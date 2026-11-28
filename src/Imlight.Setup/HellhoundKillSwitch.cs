@@ -11,7 +11,7 @@ using System.Text.Json.Nodes;
 namespace Imlight.Setup;
 
 /// <summary>
-/// The bots' kill switch. The switch is killswitch.txt at the top of the private Niduus/ahziael-bots repo; each Bot Update
+/// The bots' off switch. The switch is killswitch.txt at the top of the bots' private repository; each Bot Update
 /// round signs it into Server\bots\hive-mind.ahzhive (brain/killswitch.txt) with Niduus's key. The app checks that file
 /// exactly as the bots do (bots/BotShared/BotHive.Open + BotKillSwitch, #1667), with the same public key, so it says the same
 /// thing they will. The bots may play only when the file is signed by Niduus and unchanged, holds the switch, the switch says
@@ -24,11 +24,11 @@ internal static class HellhoundKillSwitch {
     private const string FORMAT = "ahziael-hive-mind/1";
     private const int MAX_AGE_DAYS = 7;
 
-    // Niduus's Hive Mind public key: the same one as in bots/BotShared/BotHive.cs.
+    // Niduus's public signing key: the same one as in bots/BotShared/BotHive.cs.
     private const string PUBLIC_KEY =
         "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEFhM3aqlBd1KF5GQkhDxGUQWmyX2dVn9T4bMgsDDVgDxtzGdWhM3/mer5eU1JmHa0iFEP9YSZmzu49BfXVG2Eww==";
 
-    /// <summary>Whether the bots must stop, and why, read from the server's signed Hive Mind file.</summary>
+    /// <summary>Whether the bots must stop, and why, read from the server's signed brain file.</summary>
     internal static (bool Stop, string Why) Read(string serverFolder) {
         var path = Path.Combine(serverFolder, "bots", FILE_NAME);
         if (!Open(path, out var what, out var signed, out var made)) {

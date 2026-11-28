@@ -69,7 +69,7 @@ internal static class EquipmentExtras {
         wizard.AppliedPetEffects = [];
         wizard.AppliedJewelEffects = [];
         wizard.AppliedCardEffects = [];
-        // Rebuilt stats hold the carriers' own stats again and no custom ones: nothing of Blood Moon gear to undo.
+        // Rebuilt stats hold the carriers' own stats again and no custom ones: nothing of custom gear to undo.
         CustomGear.WornOn(wizard).Clear();
     }
 
@@ -155,7 +155,7 @@ internal static class EquipmentExtras {
 
     private static void Apply(Wizard wizard) {
         var equipped = wizard.EquipmentBehavior?.EquippedItems ?? [];
-        // Blood Moon gear first, before any jewel or pet effect of the same slot is listed.
+        // Custom gear first, before any jewel or pet effect of the same slot is listed.
         foreach (var item in equipped.ToList()) {
             if (CustomGear.Of(item) is { } piece) {
                 ApplyCustomGear(wizard, item, piece);
@@ -241,7 +241,7 @@ internal static class EquipmentExtras {
     }
 
 
-    // ------------------------------------------------------------------ Blood Moon gear (Game/Equipment/CustomGear.cs)
+    // ------------------------------------------------------------------ custom gear (Game/Equipment/CustomGear.cs)
 
     /// <summary>
     /// Takes the QA carrier's own stats off a worn custom piece and puts the piece's own stats and cards on, each listed as
@@ -292,7 +292,7 @@ internal static class EquipmentExtras {
             wizard.AddedCardEffects.Add(shown);
         }
 
-        // Cards the piece gives: Blood Moon cards (CustomCards.json) and the game's own cards by name.
+        // Cards the piece gives: custom cards (CustomCards.json) and the game's own cards by name.
         foreach (var provide in CustomGearCards(piece, worn.SlotHash)) {
             provide.m_internalID = wizard.NextEffectId();
             foreach (var card in Imlight.CoreLib.Game.Spells.CustomCards.CardsFor(provide)) {

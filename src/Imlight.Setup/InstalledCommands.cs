@@ -93,10 +93,10 @@ internal static class InstalledCommands {
 
         InstallWaitingServer(installFolder);
         using var gameFiles = StartGameDataServer(installFolder);
-        // Ahziael's own kill switch for the bots (AhziaelKillSwitch): on means the server starts without any bots.
+        // Ahziael's own off switch for the bots (AhziaelKillSwitch): on means the server starts without any bots.
         var botsOff = AhziaelKillSwitch.BotsOff(ServerFolder(installFolder));
         if (botsOff) {
-            Console.WriteLine("Ahziael's bot kill switch is on: the server starts without bots.");
+            Console.WriteLine("Ahziael's bot off switch is on: the server starts without bots.");
         }
 
         // The Ahziael signal: the bots run only while this Ahziael answers them on this PC (AhziaelSignal).

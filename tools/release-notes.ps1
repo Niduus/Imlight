@@ -140,13 +140,13 @@ foreach ($record in ($log -split [char]0x1e)) {
     if ($Bots -and $botFiles.Count -eq 0 -and -not $botNotesOnly) { continue }
     if (-not $Bots -and $botOnly) { continue }
 
-    # Kept out of the app's notes: Hellhound, the bots' own app (src/Hellhound, with the build files that only build it),
+    # Kept out of the app's notes: the bots app, the bots' own app (its own folder, with the build files that only build it),
     # and any change whose message has a "No app notes" line.
     $notApp = @($code | Where-Object { -not $_.StartsWith('src/Hellhound/') -and $_ -notmatch '^src/Imlight\.Setup/(ManagerWindow\.)?Hellhound' -and -not $_.StartsWith('bots/') -and
         $_ -ne 'src/Imlight.sln' -and -not $_.StartsWith('.github/') })
     $hellhound = @($code | Where-Object { $_.StartsWith('src/Hellhound/') -or $_ -match '^src/Imlight\.Setup/(ManagerWindow\.)?Hellhound' }).Count -gt 0
     if (-not $Bots -and $hellhound -and $notApp.Count -eq 0) { continue }
-    # And out of the bot updates' public notes too (2026-11-22: bots-v165's notes named the bots' app): Hellhound and
+    # And out of the bot updates' public notes too (2026-11-22: bots-v165's notes named the bots' app): the bots app and
     # anything marked "No app notes" stay out of every changelog.
     if ($body -match '(?im)^\s*No app notes\s*$') { continue }
     if ($Bots -and $hellhound) { continue }
@@ -170,8 +170,8 @@ foreach ($record in ($log -split [char]0x1e)) {
     if ($title) { $result += ($title.Trim() -replace '\s*\(#\d+\)\s*$', '') }
 }
 
-# Private changes never appear in any notes Ahziael shows: the bot lock, Ahziael's signal, the signed Hive Mind, the kill
-# switches, Hellhound and the deprecation. Their notes stay in the repository; they are only left out here.
+# Private changes never appear in any notes Ahziael shows: the bot lock, Ahziael's signal, the signed bot brain, the off
+# switches, the bots app and the deprecation. Their notes stay in the repository; they are only left out here.
 $privateTopics = '(?i)kill ?switch|killswitch|signed hive mind|hive mind file|hive-mind\.ahzhive|hive-mind-check|hive mind (ok|not valid)|' +
     'ahziael''?s signal|ahziael signal|ahziael-signal|home-guard|homeguard|bots locked|bot lock|lock the bots|lock out|' +
     'only ever play on your own|official game|hellhound|deprecat'

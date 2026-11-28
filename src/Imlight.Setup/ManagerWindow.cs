@@ -389,7 +389,7 @@ internal sealed partial class ManagerWindow : Window {
 
         var tabs = new List<TabItem> {
 #if HELLHOUND
-            // Hellhound holds only the bots' pages, with its own Watch and Hellhound pages (ManagerWindow.Hellhound.cs).
+            // The bots app holds only the bots' pages, with its own Watch and the bots app pages (its own page file).
             Tab(WATCH_TAB, WatchTab),
             Tab(HELLHOUND_TAB, HellhoundTab),
 #else
@@ -3253,7 +3253,7 @@ internal sealed partial class ManagerWindow : Window {
         [BOT_UPDATES_TAB] = ("download", "Which bots the server runs, every bot update with its notes, and live bot updates (the bots update without a new Ahziael)."),
         [ULTIMUS_AI_TAB] = ("user", "Optional AI chat for Ultimus on your own PC (Ollama or LM Studio): setup steps, model picks, PC scan and a test."),
         [ULTIMUS_LOGS_TAB] = ("log", "Ultimus's quest log and what it did, with odd things it noticed in pink."),
-        [HIVE_MIND_TAB] = ("hive", "How the bots get each quest done: pages from the Hive mind folder on GitHub, and what this server's bots did, collected when the server starts."),
+        [HIVE_MIND_TAB] = ("hive", "How the bots get each quest done: pages from the bot guide folder on GitHub, and what this server's bots did, collected when the server starts."),
         [TCO7_TAB] = ("users", "The Calling of 7: seven wizards, one of each school, each its own Ultimus. Turn them on, let them talk and team up, and see each one."),
         ["Tulkar"] = ("user", "Tulkar, the TCO7's Ice wizard: the same page as Ultimus's, for Tulkar."),
         ["Cyndr"] = ("user", "Cyndr, the TCO7's Fire wizard: the same page as Ultimus's, for Cyndr."),

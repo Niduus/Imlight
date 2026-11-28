@@ -266,7 +266,7 @@ internal sealed class ZoneObjectSupervisor(Core.Zone zone) : ZoneEntitySuperviso
         }
     }
 
-    // Blood Moon moved some of the zone's own objects (ZoneMoves): each one that changed place leaves the players and comes
+    // The zone editor moved some of the zone's own objects (ZoneMoves): each one that changed place leaves the players and comes
     // back at its new place (one that is off or taken away by a trigger just keeps the new place for when it returns).
     private void ApplyOwnMoves() {
         var moved = 0;
@@ -282,7 +282,7 @@ internal sealed class ZoneObjectSupervisor(Core.Zone zone) : ZoneEntitySuperviso
         }
 
         if (moved > 0) {
-            Logger.Information("Zone {0}: {1} of its own objects moved (Blood Moon).", Logger.Args(Zone.ZonePath, moved));
+            Logger.Information("Zone {0}: {1} of its own objects moved (zone editor).", Logger.Args(Zone.ZonePath, moved));
         }
     }
 

@@ -159,7 +159,7 @@ internal static class BotMistakes {
     }
 
     /// <summary>
-    /// Takes out of the shared books what Zoom and True Form wrote before they were kept apart (Hive Mind audit, 2026-11-22):
+    /// Takes out of the shared books what Zoom and True Form wrote before they were kept apart (bot brain audit, 2026-11-22):
     /// their rows in this book, and the stuck spots at those rows in the shared walking memory (RouteMemory), which every
     /// bot's way finder bends round (Zoom's teleport spots beside Firecat Alley's quest people). Runs at each bots start;
     /// once nothing of theirs is left it does nothing.

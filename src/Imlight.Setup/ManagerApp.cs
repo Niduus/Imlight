@@ -48,7 +48,7 @@ internal sealed class ManagerApp : Application {
     internal static int Run(string installFolder, bool startServer = false) {
         StartServerOnOpen = startServer;
 #if HELLHOUND
-        // Hellhound only watches and steers the bots: it never starts or stops the server (Ahziael does).
+        // The bots app only watches and steers the bots: it never starts or stops the server (Ahziael does).
         StartServerOnOpen = false;
         KeepServerRunning = true;
 #else
