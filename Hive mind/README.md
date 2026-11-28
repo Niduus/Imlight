@@ -1,6 +1,6 @@
-# About the Hive mind
+# About the bot guide
 
-The Hive mind is what the questing bots know about getting the story done: Ultimus, the seven TCO7 wizards, the Kitharas Family and the Quest Team. They all share one brain, so a lesson one of them learns is known by all of them. Ahziael shows these pages on its Hive mind tab, and checks this folder on GitHub when it opens, when the server starts and every 30 minutes, so a page changed here shows in Ahziael without an update.
+The bot guide is what the questing bots know about getting the story done: Ultimus, the seven TCO7 wizards, the Kitharas Family and the Quest Team. They all share one brain, so a lesson one of them learns is known by all of them. Ahziael shows these pages on its Bot guide page, and checks this folder on GitHub when it opens, when the server starts and every 30 minutes, so a page changed here shows in Ahziael without an update.
 
 Zoom (the story scout) and True Form keep their own data. They teleport, one-shot or play at any level, so nothing they do is taken into the shared brain or these pages. Zoom's own findings (broken quests, boss cheats) are on his own page in Ahziael.
 
@@ -17,4 +17,4 @@ Zoom (the story scout) and True Form keep their own data. They teleport, one-sho
 - Quest corrections and Bot Update rounds are written each round and can hold notes that are still being looked into; those say so.
 
 ## Your own server
-The Hive mind tab also collects the same kind of facts from the bots on your own server, each time the server starts. That part stays on your computer.
+The Bot guide page also collects the same kind of facts from the bots on your own server, each time the server starts. That part stays on your computer.
