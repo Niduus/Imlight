@@ -40,7 +40,7 @@ internal sealed record UltimusAiProvider(string Id, string Name, string Url, str
 /// <summary>
 /// The AI services Ultimus's chat and stuck thinking can use. The local AI stays the default. Online ones need a key,
 /// which is kept only in Config\ultimus-ai-keys.json beside Imlight.ini: never in Imlight.ini, the logs, the log zips or
-/// the backups. No Microsoft services (Niduus's rule): no Azure, no Copilot, no Microsoft accounts. Shared with Ahziael
+/// the backups. No Microsoft services: no Azure, no Copilot, no Microsoft accounts. Shared with Ahziael
 /// (linked into Imlight.Setup), so the page and the server always agree on the list.
 /// </summary>
 internal static class UltimusAiProviders {

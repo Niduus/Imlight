@@ -1766,7 +1766,7 @@ internal static class OverlayHost {
 
 #if HELLHOUND
         /// <summary>
-        /// Hellhound links to this PC's own server on its game port (the server tells the overlay and the game apart),
+        /// The bots app links to this PC's own server on its game port (the server tells the overlay and the game apart),
         /// for the bots' maps, quests and battles. It writes no files: Ahziael's own overlay link is left as it is.
         /// </summary>
         internal static void Here(int port) {

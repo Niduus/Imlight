@@ -76,7 +76,7 @@ internal sealed class UltimusSeat {
 
     /// <summary>
     /// Zoom, the Story quest scout. Made as True Form is (the top level, the best gear, every spell), he plays Ultimus's
-    /// questing brain on the main story, reading what Ultimus and the Hive mind know, but he may teleport to each step and
+    /// questing brain on the main story, reading what Ultimus and the shared bot brain know, but he may teleport to each step and
     /// one-shot whatever he fights (UltimusDirector.Zoom.cs, bots/Zoom). Broken quests and broken steps go into his own mind
     /// file (logs/zoom/zoom-mind.json); he never finishes anything by command. He shows in Friendly Players like every bot.
     /// His runs are no player's runs: none of his fights, times or walks go into what Ultimus and the teams learn from.
@@ -111,7 +111,7 @@ internal sealed class UltimusSeat {
 
     /// <summary>
     /// The Kitharas Family: twenty more seats of Ultimus's brain, each exactly as a TCO7 member. They read everything Ultimus
-    /// and the Hive mind know, talk with each other, team up when two are on the same quest or quest alone, and think for
+    /// and the shared bot brain know, talk with each other, team up when two are on the same quest or quest alone, and think for
     /// themselves. Their schools were drawn at random once (2026-11-20) and stay with them. The short name is what a player
     /// says to call one ("Moon, heal me"), since "Kitharas" alone would call all twenty.
     /// </summary>

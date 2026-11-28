@@ -104,8 +104,8 @@ internal static class BotSheet {
             ["id"] = c.Id, ["school"] = SchoolOf(c.Id), ["off"] = c.Off,
         })]);
 
-        // What each card above looks like, for Hellhound's pictures: name, school, pips, the art and frame files in the
-        // game's.wad files. Hellhound reads the pictures from the game files on the PC; the gear rows get each piece's icon
+        // What each card above looks like, for the bots app's pictures: name, school, pips, the art and frame files in the
+        // game's .wad files. The bots app reads the pictures from the game files on the PC; the gear rows get each piece's icon
         // file the same way.
         var ids = new List<uint>();
         foreach (var grid in new[] { "deckGrid", "treasureGrid", "treasureStockGrid", "spellGrid", "itemGrid", "otherGrid" }) {

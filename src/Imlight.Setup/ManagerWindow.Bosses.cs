@@ -60,8 +60,7 @@ internal sealed partial class ManagerWindow {
     private readonly CheckBox _bossChangedOnly = new() { Content = "Only ones I changed" };
     private readonly CheckBox _bossHasStats = new() { Content = "Has extra stats from the game" };
     private readonly CheckBox _bossFavoritesOnly = FavoritesOnlyTick();
-    // Off by default, so changed ones sit where the sort puts them; on pins them first, as before (a player's idea Niduus
-    // passed on, 2026-10-28). Remembered between runs by a file next to the app.
+    // Off by default, so changed ones sit where the sort puts them; on pins them first, as before (a player's idea). Remembered between runs by a file next to the app.
     private readonly CheckBox _bossChangedFirst = new() { Content = "Changed ones at the top" };
     private const string BOSS_CHANGED_FIRST = "bosses-changed-first.txt";
     private bool _bossFiltersFilled;

@@ -259,7 +259,7 @@ internal static class UltimusFightStyles {
     }
 
     // ladder-fights.txt in Ultimus's folder: the whole ladder's results for each kind of fight and style (written by Ultimus's
-    // own read, so one copy, his and everyone's), for the Hive mind and for Niduus.
+    // own read, so one copy, his and everyone's), for the shared bot brain and for Niduus.
     private static void WriteLadderReport(UltimusSeat me, Dictionary<string, Dictionary<string, Score>> others) {
         if (!me.IsUltimus) {
             return;
