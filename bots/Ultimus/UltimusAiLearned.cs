@@ -52,7 +52,7 @@ internal static class UltimusAiLearned {
         public int Used { get; set; }
     }
 
-    internal static bool Learning => ConfigurationManager.GetValue("Ultimus.AILearn", true);
+    internal static bool Learning => BotShared.BotCasual.Learns && ConfigurationManager.GetValue("Ultimus.AILearn", true);
     internal static bool Answering => ConfigurationManager.GetValue("Ultimus.AILearnedChat", true);
 
     // Wizard101 words a game question carries (beside the game's own area names and the NPC book's names).

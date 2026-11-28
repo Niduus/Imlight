@@ -256,7 +256,10 @@ internal sealed class UltimusSeat {
     /// Whether this seat plays: Ultimus by [Ultimus] Enabled; a TCO7 member by [TCO7] Enabled (the whole team, off by default)
     /// and its own [TCO7] &lt;Name&gt; switch (on unless turned off). Live.
     /// </summary>
-    internal bool Enabled => IsUltimus
+    internal bool Enabled => BotShared.BotCasual.On && !IsUltimus
+        // Casual bots (BotCasual): Ultimus is the only one of these seats that plays.
+        ? false
+        : IsUltimus
         ? ConfigurationManager.GetValue("Ultimus.Enabled", false)
         // True Form: [TrueForm] Enabled, on unless turned off (Niduus asked for him to stand at his spot; live).
         : IsTrueForm ? ConfigurationManager.GetValue("TrueForm.Enabled", true)

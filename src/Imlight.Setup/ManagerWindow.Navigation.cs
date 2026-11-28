@@ -91,15 +91,11 @@ internal sealed partial class ManagerWindow {
         // and the street Bot Players on one page of the side bar, each a part of its own there (s_groupParts).
         // Before: Niduus, 2026-11-12 (Quest Team, ManagerWindow.QuestTeam.cs; Ultimus, ManagerWindow.Ultimus.cs) and
         // 2026-11-16 (TCO7, ManagerWindow.Tco7.cs) had a page each.
-        (BOTS, "users", "Ultimus, TCO7, street bots",
-            "Every wizard the server plays by itself: Ultimus the Solo Quester, the seven of the TCO7, " +
-            "and the Bot Players who fill the streets.",
+        // Casual bots: Ultimus and the street bots.
+        (BOTS, "users", "Ultimus, street bots",
+            "Casual bots the server plays by itself: Ultimus the Solo Quester, who works through the main story, " +
+            "and the Bot Players who fill the streets and help in your battles.",
             [.. BotParts.SelectMany(p => p.Tabs)]),
-        // Niduus, 2026-11-19: "Create a new tab in Ahziael called "Hive mind" ... tells the user how the bots complete each
-        // task" (ManagerWindow.HiveMind.cs).
-        ("Hive mind", "hive", "How the bots do it",
-            "How the bots get each quest done: pages from the Hive mind folder on GitHub, and what this server's bots did, collected when the server starts.",
-            [HIVE_MIND_TAB]),
         ("Server", "server", "Start, settings, accounts, logs",
             "Run the server and set it up: start and stop, every setting, who can log in, logs, game files, and Ahziael itself.",
             // Niduus, 2026-10-30: Ahziael on a server hosted on another PC, for its admins.
@@ -118,19 +114,15 @@ internal sealed partial class ManagerWindow {
     /// <summary>The parts of the Bots page in the side bar: a heading each that opens its tabs (Niduus, 2026-11-19).</summary>
     private static (string Name, string Icon, string[] Tabs)[] BotParts => [
         ("Ultimus", "user", [ULTIMUS_TAB, ULTIMUS_ISSUES_TAB, ULTIMUS_LOGS_TAB, ULTIMUS_AI_TAB]),
-        ("TCO7", "users", Tco7TabNames),
-        // Niduus, 2026-11-20: "a Sub Menu in Ahziael for them to do what I already do with Ahziael, True Form and TCO7".
-        // Niduus, 2026-11-23: "[Ahziael] remove QT and Family": the Kitharas Family and the Quest Team are out of Ahziael.
+        ("Street bots", "users", [STREET_BOTS_TAB]),
 #if HELLHOUND
+        ("TCO7", "users", Tco7TabNames),
         ("Kitharas Family", "users", KitharasTabNames),
         ("Quest Team", "users", [QUEST_TEAM_TAB, QUEST_TEAM_WIZARDS_TAB, QUEST_TEAM_ISSUES_TAB, QUEST_TEAM_LOGS_TAB]),
-#endif
         ("True Form", "user", [TRUE_FORM_TAB]),
-        // Niduus, 2026-11-22: "Panel in the EXE, same as the other contenders in the exact same way" (ManagerWindow.Zoom.cs).
         ("Zoom", "user", ZoomTabNames),
-        ("Street bots", "users", [STREET_BOTS_TAB]),
-        // Niduus, 2026-11-19: the bots update on their own, without a new Ahziael (ManagerWindow.BotUpdates.cs).
         ("Bot updates", "download", [BOT_UPDATES_TAB]),
+#endif
     ];
 
     /// <summary>A page's parts in the side bar, for the pages that have them.</summary>

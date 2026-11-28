@@ -90,7 +90,7 @@ internal static class UltimusSolutions {
 
     /// <summary>Whether the move got him going again.</summary>
     internal static void Result(Solution solution, bool worked) {
-        if (solution is null) {
+        if (solution is null || !BotShared.BotCasual.Learns) {
             return;
         }
 
