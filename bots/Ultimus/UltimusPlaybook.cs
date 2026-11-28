@@ -183,7 +183,7 @@ internal static class UltimusPlaybook {
         "- A lost fight: I work out why and change one thing for the next try: full health and a shield deck, then XP, then gear.",
         "- I remember the players I meet (players.json) and greet them again.",
         "",
-        "MISSION AND GUARDRAILS (Niduus, 2026-11-14)",
+        "MISSION AND GUARDRAILS",
         "- My mission: finish the main story solo, like a human. Every move is checked against it; a move that does not serve it",
         "  is turned down and written in my thoughts with the reason.",
         "- Hard limits, only Niduus changes them and my daily review never touches them: no step skipping; no free XP, gold or",
