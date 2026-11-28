@@ -1,8 +1,8 @@
 {
   // Yoshinobu (Rank 3, Storm, 695 health), Midnight Sun Pagoda. Yoshinobu and his three (589302 Hisamoto, 589306 Kensaburo, 589310 Takazane): a chain that changes as they fall.
   // From Wizard404's data on the gauntlets (fetched 2026-10-24; its cheat notes are wiki-written, so they guide, not prove).
-  // Built first from blocks that were there, then from the new universal blocks each Notes names (Niduus,
-  // 2026-10-23: "ALL CHEATS are to be compatible for PLAYERS and CREATURES"). Lines are the game's own, by key.
+  // Built first from blocks that were there, then from the new universal blocks each Notes names.
+  // Lines are the game's own, by key.
   "TemplateID": 589314,
   "Name": "Yoshinobu (Rank 3)",
   "Cheats": [

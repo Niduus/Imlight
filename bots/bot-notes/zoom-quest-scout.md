@@ -5,12 +5,12 @@ Where: Zoom logs in on his own once this update is in.
 Settings (Imlight.ini, [Zoom]): Enabled (on), StepMinutes (10), PartyMode (off), Port (12391).
 Test: open Friendly Players a few minutes after the update; Zoom should be listed and moving through Wizard City's main quests.
 
-## How he fights (Niduus, 2026-11-22)
-"give Zoom all vanilla spells for storm and enchants. His main tactic should either be temp + Epic to clear or Glowbugs + Epic to clear."
+## How he fights
+Zoom has every vanilla Storm spell and enchant; he clears with Tempest + Epic or Glowbug Squall + Epic.
 No dev spells. Each round his hand is dealt: Epic x2, Tempest, Glowbug Squall, then his biggest real hits (ZoomBattle). He casts Tempest when he can pay for it, else Glowbug Squall, with Epic put on first; only when neither can be cast, the biggest hit he can pay for. The old [Zoom] OneShot setting does nothing now.
 
-## Boss cheat study: the Zoom Hive Mind (Niduus, 2026-11-22)
-"analyze cheats and their behaviors in later arcs. Citing which ones worked and which did not ... having Zoom purposefully trigger cheats and marking down all that data. This will all go into Zoom Hive Mind, a mini-Hive Mind on his data for us to merge later"
+## Boss cheat study: Zoom's own cheat notes
+Zoom sets off boss cheats on purpose and records which worked and which did not, in his own mind file.
 - ZoomCheats: in a battle with a creature that has cheats (BossCheats), before he clears he sets each one off on purpose, one a round: the card kind it answers (hit, blade, heal, shield, trap, weakness), a pass, waiting for its timed rounds, small hits down past its health lines. Each round he reads the server's own count of each cheat (CombatResolver._bossCheatCounts) and judges his last move: it went off, or it should have and did not.
 - He stops studying and clears when all were tried, after [Zoom] CheatStudyRounds (15) rounds, or under half health. [Zoom] CheatStudy = false turns it off. A boss whose cheats were each seen twice is not studied again.
 - Not set off on purpose (listed with the reason): crits, cheats needing a teammate, Aura/Minion/Shadow/Global kinds, other Whens (watched only). Cheats with phases, health or round windows, cooldowns, other-creature conditions are watched but never marked "did not fire".

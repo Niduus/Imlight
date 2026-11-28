@@ -1,6 +1,6 @@
 # What every bot learned from True Form
 
-Corrections Niduus made while testing True Form (November 19 and 20, 2026). Each one holds for every bot, True Form, Ultimus, the TCO7, the Quest Team and the street bots, unless it says True Form only.
+Corrections made while testing True Form (November 19 and 20, 2026). Each one holds for every bot, True Form, Ultimus, the TCO7, the Quest Team and the street bots, unless it says True Form only.
 
 ## Gear
 - No bot ever wears developers', testers' or creature gear. That means QA and Dev pieces, creature stand-in hats, the "Stats Amulet", Polymorph rings, and any piece with stats no player's gear has, such as +100% critical chance on a level 1 hat.

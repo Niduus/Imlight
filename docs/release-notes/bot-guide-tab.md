@@ -1,0 +1,4 @@
+New: Bot guide tab in Ahziael
+A new bot guide page shows how the bots get each quest done. One part comes from the bot guide pages on GitHub, so when that folder changes the page shows it without an update of Ahziael, and the last copy stays on your computer for when there is no internet. The other part is collected from your own bots' logs each time the server starts: for every quest, which bot finished it by itself, its best time, its steps and fights, the moves that got a bot unstuck there, and which way of fighting wins. Only certain facts are kept, so a quest a bot did not finish fully by itself, a stuck fix that ever failed, and a fight style seen in fewer than 5 fights are left out and counted instead.
+Where: Ahziael, the bot guide in the menu.
+Test: open the bot guide, check that the GitHub pages show, start the server and check that "Collected" shows the time it started, then search for a quest such as Ghost Hunters.

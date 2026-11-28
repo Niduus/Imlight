@@ -8,7 +8,7 @@ Zoom (the story scout) and True Form keep their own data. They teleport, one-sho
 - How the bots quest: the rules every bot follows on a quest.
 - How the bots fight: which way of fighting wins for each kind of fight, from every questing bot's fights.
 - Quest corrections: every fix the bots were given for a quest, a dungeon or a puzzle, by world and place.
-- What every bot learned from True Form: the gear, jewel, pet and order rules Niduus set while testing True Form, which hold for every bot.
+- What every bot learned from True Form: the gear, jewel, pet and order rules set while testing True Form, which hold for every bot.
 - Bot Update rounds: what each quarter-hour Bot Update round saw and shipped, oldest first.
 - Bot results: one page per world, built from the server log after each bots update and kept for good: the best way to beat each creature, every quest finished, the fastest wins, and the fights lost and places stuck to avoid. Solo means the bot fought alone; Team means another of our bots was in the same battle.
 

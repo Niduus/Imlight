@@ -1,8 +1,8 @@
 {
   // Shadowwock (Rank 17, Shadow, 12,000 health), Grandfather Spider Rematch. Shadowwock: green, yellow and red light. Hurting anyone while the red aura is up is punished.
   // From Wizard404's data on the gauntlets (fetched 2026-10-24; its cheat notes are wiki-written, so they guide, not prove).
-  // Built first from blocks that were there, then from the new universal blocks each Notes names (Niduus,
-  // 2026-10-23: "ALL CHEATS are to be compatible for PLAYERS and CREATURES"). Lines are the game's own, by key.
+  // Built first from blocks that were there, then from the new universal blocks each Notes names.
+  // Lines are the game's own, by key.
   "TemplateID": 1668861,
   "Name": "Shadowwock (Rank 17)",
   "ShadowPips": 2,
