@@ -140,7 +140,7 @@ foreach ($record in ($log -split [char]0x1e)) {
     if ($Bots -and $botFiles.Count -eq 0 -and -not $botNotesOnly) { continue }
     if (-not $Bots -and $botOnly) { continue }
 
-    # Kept out of the app's notes: the bots app, the bots' own app (its own folder, with the build files that only build it),
+    # Kept out of the app's notes: the bots' own app (its own folder, with the build files that only build it),
     # and any change whose message has a "No app notes" line.
     $notApp = @($code | Where-Object { -not $_.StartsWith('src/Hellhound/') -and $_ -notmatch '^src/Imlight\.Setup/(ManagerWindow\.)?Hellhound' -and -not $_.StartsWith('bots/') -and
         $_ -ne 'src/Imlight.sln' -and -not $_.StartsWith('.github/') })
