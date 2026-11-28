@@ -127,7 +127,7 @@ internal sealed partial class UltimusDirectorActor {
             _problemSince.Remove(key);
             _breakUntil = DateTime.MinValue;
             Note("Ultimus", $"RETRY NOW, asked in Ahziael: tries \"{what ?? key}\"{(string.IsNullOrEmpty(quest) ? "" : $" ({UltimusText.Title(quest)})")} again right away.");
-            Think($"I was told to try \"{what ?? key}\" again now. I go back to it.", "retry|" + key);
+            Think($"Trying \"{what ?? key}\" again now. I go back to it.", "retry|" + key);
         }
 
         Replan();
