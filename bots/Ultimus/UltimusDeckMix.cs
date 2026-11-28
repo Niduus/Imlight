@@ -106,6 +106,11 @@ internal static class UltimusDeckMix {
     /// <param name="biggestHit">The creature's biggest hit as a share of his health (BotKnowledge), 0 when not known.</param>
     /// <param name="boss">The foe was a boss (it moves the boss deck's share, not the everyday one).</param>
     internal static string Learn(string foe, bool won, int rounds, double healthLost, double seconds, double biggestHit, bool boss = false) {
+        // Casual bots keep the mix they have (BotCasual).
+        if (!BotShared.BotCasual.Learns) {
+            return null;
+        }
+
         lock (s_lock) {
             var mix = s_mix ??= Read();
             mix.Fights++;

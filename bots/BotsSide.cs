@@ -51,6 +51,14 @@ internal sealed class BotsSide : BotSide {
             return;
         }
 
+        // Casual bots (BotCasual): only the street bots and Ultimus play, learning nothing new.
+        if (BotShared.BotCasual.On) {
+            Logger.Information("Bots: casual bots only (street bots and Ultimus, each by its own switch).");
+            BotBodies.Start(system);
+
+            return;
+        }
+
         // The kill switch (killswitch.txt in Niduus/ahziael-bots, signed into the Hive Mind file) beats everything: on, or not
         // readable from a fresh signed file, means no bot plays.
         if (!BotShared.BotKillSwitch.AllowsPlay()) {
@@ -71,7 +79,7 @@ internal sealed class BotsSide : BotSide {
     }
 
     internal override void GameServerReady(IActorRef server, ActorSystem system, string realmName) {
-        if (!BotShared.BotHomeGuard.Home || BotShared.BotKillSwitch.On) {
+        if (!BotShared.BotHomeGuard.Home || BotShared.BotKillSwitch.On || BotShared.BotCasual.On) {
             return;
         }
 
@@ -85,15 +93,24 @@ internal sealed class BotsSide : BotSide {
 
         // Bot Players: their mini server runs only while [BotPlayers] Enabled is on, and is stopped when it is turned off.
         BotLink.StartWatching();
-        // The Quest Team: its mini server and its four wizards run only while [QuestTeam] Enabled is on.
-        QuestTeamLink.StartWatching();
+        // The Quest Team: its mini server and its four wizards run only while [QuestTeam] Enabled is on (never as casual bots).
+        if (!BotShared.BotCasual.On) {
+            QuestTeamLink.StartWatching();
+        }
+
         // Ultimus and the TCO7: their mini servers and wizards run only while [Ultimus] Enabled is on.
         UltimusLink.StartWatching();
     }
 
     internal override bool RunMiniServer(string[] args) {
         // A bots mini server outside Imlight's own server does nothing and ends (it still counts as handled).
-        if (Array.Exists(args, a => a is "--bots" or "--questteam" or "--ultimus") && (!BotShared.BotHomeGuard.Home || !BotShared.BotKillSwitch.AllowsPlay())) {
+        // Casual bots run the street bots' and Ultimus's mini servers only.
+        var casual = BotShared.BotHomeGuard.Home && BotShared.BotCasual.On;
+        if (casual && Array.IndexOf(args, "--questteam") >= 0) {
+            return true;
+        }
+
+        if (!casual && Array.Exists(args, a => a is "--bots" or "--questteam" or "--ultimus") && (!BotShared.BotHomeGuard.Home || !BotShared.BotKillSwitch.AllowsPlay())) {
             return true;
         }
 

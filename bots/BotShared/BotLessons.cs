@@ -92,7 +92,7 @@ internal static class BotLessons {
     /// <summary>A move was made in this situation and it freed the wizard (or not).</summary>
     internal static void Learn(Situation situation, string move, bool worked, string where) {
         move = Canon(move);
-        if (situation is null || string.IsNullOrEmpty(move)) {
+        if (situation is null || string.IsNullOrEmpty(move) || !BotCasual.Learns) {
             return;
         }
 
