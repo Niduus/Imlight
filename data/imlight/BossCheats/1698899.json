@@ -1,8 +1,8 @@
 {
   // Beast With A Million Eyes (Rank 25, Moon, 13,115 health), Darkmoor. Beast With A Million Eyes: a Shift gives an aura, and only its two schools may defeat him; an idle round brings a big spell.
   // From Wizard404's data (fetched 2026-10-24; its cheat notes are wiki-written, so they guide, not prove; ones it marks as needing verification are made as if confirmed).
-  // Built first from blocks that were there, then from new universal blocks where a Notes names one (Niduus,
-  // 2026-10-23: "ALL CHEATS are to be compatible for PLAYERS and CREATURES"). Lines are the game's own, by key.
+  // Built first from blocks that were there, then from new universal blocks where a Notes names one.
+  // Lines are the game's own, by key.
   // Checked against its Wizard101 Central page (saved 2026-10-24): an idle round's big spell is one of seven at random (Sandstorm too), not one for each aura.
   "TemplateID": 1698899,
   "Name": "Beast With A Million Eyes (Rank 25)",

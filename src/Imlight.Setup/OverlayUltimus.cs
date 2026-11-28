@@ -518,7 +518,7 @@ internal static class OverlayUltimusData {
             var watching = (string?) answer["watching"] ?? "";
             lock (s_lock) {
 #if HELLHOUND
-                // Hellhound keeps the bot picked even while it drops off the server's list for a moment.
+                // The bots app keeps the bot picked even while it drops off the server's list for a moment.
                 if (s_anyoneId.Length == 0) {
 #else
                 if (s_anyoneId.Length == 0 || s_everyone.All(p => p.Id != s_anyoneId)) {

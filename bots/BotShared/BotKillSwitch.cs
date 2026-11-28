@@ -30,9 +30,9 @@ using Imlight.CoreLib.Game.Ultimus;
 namespace Imlight.CoreLib.Game.BotShared;
 
 /// <summary>
-/// The bots' kill switch. The switch is killswitch.txt at the top of Niduus's private bots repo (Niduus/ahziael-bots). It
+/// The bots' off switch. The switch is killswitch.txt at the top of the bots' private repository. It
 /// says "on = true" or "on = false". The bots have no way to the internet and no login to that repo: every Bot Update
-/// round signs the switch into the Hive Mind file together with the brain (tools/hive-sign/sign.py) and copies that file
+/// round signs the switch into the signed brain file together with the brain (tools/hive-sign/sign.py) and copies that file
 /// to Server\bots, so the bots read the switch from the signed file. Only Niduus's key can sign it, so nobody can change
 /// it on their own PC. The bots may play only when all of this holds; otherwise none starts, and bots already playing log
 /// out:
@@ -45,7 +45,7 @@ namespace Imlight.CoreLib.Game.BotShared;
 /// </summary>
 internal static class BotKillSwitch {
 
-    /// <summary>The switch's path in the signed Hive Mind file (and at the top of Niduus/ahziael-bots).</summary>
+    /// <summary>The switch's path in the signed brain file (and at the top of the bots' private repository).</summary>
     internal const string SIGNED_NAME = "killswitch.txt";
     internal const int MAX_AGE_DAYS = 7;
     private const string STATE_FILE = "killswitch.txt";

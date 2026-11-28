@@ -44,7 +44,7 @@ internal static class BotPuzzle {
     /// <summary>Two spots this close are the same thing.</summary>
     private const float SAME_SPOT = 150f;
 
-    /// <summary>Orders tried before the step is written up for Niduus (4 things have 24 orders).</summary>
+    /// <summary>Orders tried before the step is written up for review (4 things have 24 orders).</summary>
     internal const int MOST_TRIES = 24;
 
     /// <summary>A player waits a moment after the last click for something to happen before trying again.</summary>

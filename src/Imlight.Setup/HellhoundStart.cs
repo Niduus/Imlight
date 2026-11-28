@@ -11,8 +11,8 @@ using Avalonia.Threading;
 namespace Imlight.Setup;
 
 /// <summary>
-/// Hellhound, the bots' own app: Ahziael's bot pages in a window of its own, drawn by the app itself (no browser, nothing from
-/// Microsoft), with the kill switch, a live Watch page and its own updates. It reads the server Ahziael installed and never
+/// The bots' own app: Ahziael's bot pages in a window of its own, drawn by the app itself (no browser, nothing from
+/// Microsoft), with the off switch, a live Watch page and its own updates. It reads the server Ahziael installed and never
 /// starts or stops it.
 /// <para>
 /// Hellhound.exe                  opens the window
@@ -23,11 +23,11 @@ internal static class HellhoundStart {
 
     private static Mutex? s_single;
 
-    /// <summary>Where Hellhound keeps its own things (its log and its GitHub key): %LOCALAPPDATA%\Hellhound.</summary>
+    /// <summary>Where the bots app keeps its own things (its log and its GitHub key): its own folder under %LOCALAPPDATA%.</summary>
     internal static string DataFolder => Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Hellhound");
 
-    // The open window's name for "show yourself": a second start of Hellhound asks the open one to come to the front. (The
-    // web page Hellhound of v0.2 and v0.3 held a lock called Local\Hellhound and kept running hidden after its browser
+    // The open window's name for "show yourself": a second start of the bots app asks the open one to come to the front. (The
+    // web page the bots app of v0.2 and v0.3 held a lock of its own and kept running hidden after its browser
     // window closed)
     private const string LOCK = "Local\\Hellhound.App";
     private const string SHOW = "Local\\Hellhound.Show";
@@ -49,7 +49,7 @@ internal static class HellhoundStart {
 
             StopOlderCopies();
 
-            // One Hellhound at a time. After it updated itself, the new copy waits for the old one to step aside.
+            // One copy of the bots app at a time. After it updated itself, the new copy waits for the old one to step aside.
             s_single = new Mutex(true, LOCK, out var first);
             if (!first) {
                 try {
@@ -61,7 +61,7 @@ internal static class HellhoundStart {
             }
 
             if (!first) {
-                // Hellhound is open already: bring its window to the front instead of closing without a word.
+                // The bots app is open already: bring its window to the front instead of closing without a word.
                 Log("Hellhound was opened again while it was already open: brought the open window to the front.");
                 AskOpenOneToShow();
 
@@ -86,7 +86,7 @@ internal static class HellhoundStart {
     }
 
     /// <summary>
-    /// Closes Hellhounds older than this one that are still running: the web page Hellhound (v0.2, v0.3) had no window of
+    /// Closes copies of the bots app older than this one that are still running: the web page version of the bots app (v0.2, v0.3) had no window of
     /// its own and kept running hidden, holding its lock and its port. A copy of the same or a newer version is left alone.
     /// </summary>
     private static void StopOlderCopies() {
@@ -95,7 +95,7 @@ internal static class HellhoundStart {
         }
 
         var me = Environment.ProcessId;
-        // Downloaded again, the exe can be "Hellhound (1).exe", so every Hellhound* program counts.
+        // Downloaded again, the exe can get a " (1)" added to its name, so every copy of that program counts.
         foreach (var other in Process.GetProcesses()) {
             using (other) {
                 try {
@@ -106,7 +106,7 @@ internal static class HellhoundStart {
                     var info = other.MainModule?.FileVersionInfo;
                     var known = info is not null && (info.FileMajorPart != 0 || info.FileMinorPart != 0);
                     var older = known && (info!.FileMajorPart, info.FileMinorPart).CompareTo((mine.Major, mine.Minor)) < 0;
-                    // No version to read and no window: only the old web page Hellhound runs like that.
+                    // No version to read and no window: only the old web page version of the bots app runs like that.
                     var hiddenUnknown = !known && other.MainWindowHandle == IntPtr.Zero;
                     if (!older && !hiddenUnknown) {
                         continue;
@@ -136,7 +136,7 @@ internal static class HellhoundStart {
         }
     }
 
-    /// <summary>Waits for a second start of Hellhound and brings this window to the front when it asks.</summary>
+    /// <summary>Waits for a second start of the bots app and brings this window to the front when it asks.</summary>
     private static void ListenForShow() {
         EventWaitHandle show;
         try {

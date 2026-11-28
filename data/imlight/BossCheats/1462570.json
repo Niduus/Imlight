@@ -1,8 +1,8 @@
 {
   // Sphinx (Rank 18, Sun, 20,240 health), Empyrea. Sphinx: Desert Hound for a late wizard, and five riddles each answered with a kind of spell.
   // From Wizard404's data (fetched 2026-10-24; its cheat notes are wiki-written, so they guide, not prove; ones it marks as needing verification are made as if confirmed).
-  // Built first from blocks that were there, then from new universal blocks where a Notes names one (Niduus,
-  // 2026-10-23: "ALL CHEATS are to be compatible for PLAYERS and CREATURES"). Lines are the game's own, by key.
+  // Built first from blocks that were there, then from new universal blocks where a Notes names one.
+  // Lines are the game's own, by key.
   // Checked against its Wizard101 Central page (saved 2026-10-24): a wrong answer (a spell of another kind while a riddle stands) is punished at once; not answering and passing are not (new If NotCategory).
   "TemplateID": 1462570,
   "Name": "Sphinx (Rank 18)",

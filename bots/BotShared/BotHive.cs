@@ -29,7 +29,7 @@ using Imlight.Common;
 namespace Imlight.CoreLib.Game.BotShared;
 
 /// <summary>
-/// The signed Hive Mind file. Server\bots\hive-mind.ahzhive is made by tools/hive-sign/sign.py: a zip with manifest.json (what
+/// The signed brain file. Server\bots\hive-mind.ahzhive is made by tools/hive-sign/sign.py: a zip with manifest.json (what
 /// it is, who made it, when, the SHA-256 of every brain file), signature.bin (ECDSA P-256 / SHA-256 over manifest.json, made
 /// with Niduus's private key, which is in no repository) and brain/&lt;file&gt;. This class checks it with Niduus's public key
 /// below. Stage 1 (now): the bots check the file at start and say what they found in the server log and in
@@ -40,7 +40,7 @@ internal static class BotHive {
     internal const string FILE_NAME = "hive-mind.ahzhive";
     private const string FORMAT = "ahziael-hive-mind/1";
 
-    // Niduus's Hive Mind public key (ECDSA P-256, SubjectPublicKeyInfo, base64). Only his private key signs a file it accepts.
+    // Niduus's public signing key (ECDSA P-256, SubjectPublicKeyInfo, base64). Only his private key signs a file it accepts.
     private const string PUBLIC_KEY =
         "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEFhM3aqlBd1KF5GQkhDxGUQWmyX2dVn9T4bMgsDDVgDxtzGdWhM3/mer5eU1JmHa0iFEP9YSZmzu49BfXVG2Eww==";
 
@@ -51,7 +51,7 @@ internal static class BotHive {
     /// <summary>Where the server keeps the signed file: its own bots folder.</summary>
     internal static string FilePath => Path.Combine(AppContext.BaseDirectory, "bots", FILE_NAME);
 
-    /// <summary>True when a Hive Mind file signed by Niduus is there and nothing in it was changed. Checked once per start.</summary>
+    /// <summary>True when a brain file signed by Niduus is there and nothing in it was changed. Checked once per start.</summary>
     internal static bool Valid {
         get {
             lock (s_lock) {
@@ -75,11 +75,11 @@ internal static class BotHive {
         }
     }
 
-    /// <summary>Checks a Hive Mind file: Niduus's signature over its manifest, and every brain file against its SHA-256.</summary>
+    /// <summary>Checks a brain file: Niduus's signature over its manifest, and every brain file against its SHA-256.</summary>
     internal static bool Check(string path, out string what) => Open(path, out what, out _, out _);
 
     /// <summary>
-    /// Checks a Hive Mind file like <see cref="Check"/> and, when it is valid, hands back every signed file (by its path in the
+    /// Checks a brain file like <see cref="Check"/> and, when it is valid, hands back every signed file (by its path in the
     /// manifest) and when it was signed (UTC). Nothing comes back from a file that is not signed by Niduus or was changed.
     /// </summary>
     internal static bool Open(string path, out string what, out Dictionary<string, byte[]> signed, out DateTime made) {

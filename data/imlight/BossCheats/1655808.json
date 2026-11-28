@@ -1,10 +1,10 @@
 {
   // Winged Sorrow (Rank 24, Death, 55,037 health), Darkmoor. Winged Sorrow: Exit Combat for each wizard in round 1, and its brazier globals.
   // From Wizard404's data (fetched 2026-10-24; its cheat notes are wiki-written, so they guide, not prove; ones it marks as needing verification are made as if confirmed).
-  // Built first from blocks that were there, then from new universal blocks where a Notes names one (Niduus,
-  // 2026-10-23: "ALL CHEATS are to be compatible for PLAYERS and CREATURES"). Lines are the game's own, by key.
+  // Built first from blocks that were there, then from new universal blocks where a Notes names one.
+  // Lines are the game's own, by key.
   // Checked against its Wizard101 Central page (saved 2026-10-24): the random weakness comes only while its Sun Global is up.
-  // Re-made with the closer blocks (Niduus, 2026-10-25: "Expand on existing cheats"): its Sun and Storm Globals are looked for as globals (the If "a global is up"), as the "has" If never saw a bubble.
+  // Re-made with the closer blocks: its Sun and Storm Globals are looked for as globals (the If "a global is up"), as the "has" If never saw a bubble.
   "TemplateID": 1655808,
   "Name": "Winged Sorrow (Rank 24)",
   "ShadowPips": 2,

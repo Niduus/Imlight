@@ -26,7 +26,7 @@ namespace Imlight.Setup;
 internal static class Edition {
 
 #if HELLHOUND
-    // Hellhound, the bots' own app: Ahziael's bot pages in a window of their own. It reads the server Ahziael installed,
+    // The bots' own app: Ahziael's bot pages in a window of their own. It reads the server Ahziael installed,
     // so the folder names are Ahziael's.
     internal const bool IS_MANAGER = true;
     internal const string NAME = "Hellhound";

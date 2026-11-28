@@ -1,9 +1,9 @@
 {
   // Khonsu (Rank 24, Moon, 50,000 health), Krokotopia. Khonsu: cute polymorphs and the final arc bosses' forms.
   // From Wizard404's data (fetched 2026-10-24; its cheat notes are wiki-written, so they guide, not prove; ones it marks as needing verification are made as if confirmed).
-  // Built first from blocks that were there, then from new universal blocks where a Notes names one (Niduus,
-  // 2026-10-23: "ALL CHEATS are to be compatible for PLAYERS and CREATURES"). Lines are the game's own, by key.
-  // Re-made with the closer blocks (Niduus, 2026-10-25: "Expand on existing cheats"): Break Free once every wizard has the mark (the If "marked" for every player).
+  // Built first from blocks that were there, then from new universal blocks where a Notes names one.
+  // Lines are the game's own, by key.
+  // Re-made with the closer blocks: Break Free once every wizard has the mark (the If "marked" for every player).
   "TemplateID": 1674097,
   "Name": "Khonsu (Rank 24)",
   "ShadowPips": 2,
