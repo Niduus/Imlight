@@ -30,8 +30,8 @@ using Imlight.CoreLib.WizardData.Collections;
 namespace Imlight.CoreLib.Game.Ultimus;
 
 /// <summary>
-/// Round 4 (Niduus, 2026-11-14, "All"): patience with cutscenes, dungeon sense, hints from the quest's own text, his rival
-/// creatures, and goals for each session with a report at its end. (The friends page is in Ahziael.)
+/// Round 4: patience with cutscenes, dungeon sense, hints from the quest's own text, his rival creatures, and goals for
+/// each session with a report at its end. (The friends page is in Ahziael.)
 /// </summary>
 internal sealed partial class UltimusDirectorActor {
 

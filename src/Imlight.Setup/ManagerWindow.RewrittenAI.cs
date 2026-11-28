@@ -27,8 +27,8 @@ using Avalonia.Threading;
 namespace Imlight.Setup;
 
 /// <summary>
-/// The Rewritten AI's tuning sliders (Niduus, 2026-11-11), folded under the switch on Game Rules > Battles and World. Each
-/// slider is an Imlight.ini [RewrittenAI] setting the server reads live, so a change counts from the next round.
+/// The Rewritten AI's tuning sliders, folded under the switch on Game Rules > Battles and World. Each slider is an
+/// Imlight.ini [RewrittenAI] setting the server reads live, so a change counts from the next round.
 /// </summary>
 internal sealed partial class ManagerWindow {
 

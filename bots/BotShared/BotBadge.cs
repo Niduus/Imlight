@@ -25,8 +25,8 @@ using Imlight.CoreLib.WizardData.Models.Player;
 namespace Imlight.CoreLib.Game.BotShared;
 
 /// <summary>
-/// The badge the Quest Team and Ultimus always show under their names: Essential (Niduus, 2026-11-13: "QT and Ultimus
-/// should have their badges locked to the Essential badge for display"). It replaces "the newest story badge".
+/// The badge the Quest Team and Ultimus always show under their names: Essential. It replaces "the newest story
+/// badge".
 /// </summary>
 internal static class BotBadge {
 

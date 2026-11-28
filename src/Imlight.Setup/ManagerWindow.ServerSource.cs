@@ -31,8 +31,7 @@ namespace Imlight.Setup;
 
 /// <summary>
 /// The Server source card on the Server tab: run Niduus's server (the default), another GitHub copy of Imlight, or one
-/// in a folder on this PC (Niduus, 2026-10-22: "make the manager work with any imlight copy"). Also the short notes a
-/// page shows when the chosen copy doesn't have the feature it is for.
+/// in a folder on this PC. Also the short notes a page shows when the chosen copy doesn't have the feature it is for.
 /// </summary>
 internal sealed partial class ManagerWindow {
 

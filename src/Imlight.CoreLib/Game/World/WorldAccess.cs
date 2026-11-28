@@ -19,10 +19,9 @@
  * WORLD ACCESS
  * ========================================================================
  *
- * PURPOSE:
- * The worlds the Spiral Door lists for a wizard. A world opens the way the game opens it: with the first quest that
- * sends the wizard there (a quest step whose zone is in that world), started or done. A world once opened stays open
- * for that character (a registry entry), even if the quest is later removed or reset (Niduus 2026-10-27).
+ * PURPOSE: The worlds the Spiral Door lists for a wizard. A world opens the way the game opens it: with the first
+ * quest that sends the wizard there (a quest step whose zone is in that world), started or done. A world once opened
+ * stays open for that character (a registry entry), even if the quest is later removed or reset.
  */
 
 using System;

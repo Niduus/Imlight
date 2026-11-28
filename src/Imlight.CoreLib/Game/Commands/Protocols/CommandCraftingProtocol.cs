@@ -102,7 +102,7 @@ internal class CommandRecipeProtocol : CommandProtocol {
     }
 
     // The crafting window checks the game files' amounts before it asks the server; this crafts with the amounts the
-    // Manager's Recipes tab set (Niduus, 2026-10-25), anywhere.
+    // Manager's Recipes tab set, anywhere.
     [Command("make")]
     [AuthRequired(AuthLevel.QualityAssurance)]
     private void MakeCommand([Remainder] string recipe) {

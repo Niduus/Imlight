@@ -19,10 +19,9 @@
  * PET GAME ZONES
  * ========================================================================
  *
- * PURPOSE:
- * The rooms the pet games are played in (ThePhantomZoneWorld/PetGame<Name>), and, per character, the
- * game they went there to play, because the player arrives in a new session after the zone transfer
- * (Niduus, 2026-10-24: pet games you actually play instead of skipping them).
+ * PURPOSE: The rooms the pet games are played in (ThePhantomZoneWorld/PetGame<Name>), and, per
+ * character, the game they went there to play, because the player arrives in a new session after the
+ * zone transfer.
  *
  * USAGE EXAMPLE:
  * if (PetGameZones.TryGetZone("PetGameDance", track, out var zone)) { PetGameZones.Begin(visit); }

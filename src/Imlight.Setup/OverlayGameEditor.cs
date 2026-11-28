@@ -25,11 +25,10 @@ using Avalonia.Threading;
 namespace Imlight.Setup;
 
 /// <summary>
-/// Changing the overlay right on the game (Niduus, 2026-11-11: "I was also hoping to click the edit button over the game
-/// to make the UI in the game ... I want both methods to work"). The sparkle button opens a see-through window exactly over
-/// that game window's inside, with the same designer as Ahziael's (pick, drag, size, add, the Server and Client parts) and
-/// a small bar on top. It changes the same design, so Ahziael's designer follows along. While it is open the usual overlay
-/// steps aside, and "Done" (or Escape) puts it back.
+/// Changing the overlay right on the game. The sparkle button opens a see-through window exactly over that game window's
+/// inside, with the same designer as Ahziael's (pick, drag, size, add, the Server and Client parts) and a small bar on top.
+/// It changes the same design, so Ahziael's designer follows along. While it is open the usual overlay steps aside, and
+/// "Done" (or Escape) puts it back.
 /// </summary>
 internal sealed class OverlayGameEditor : Window {
 

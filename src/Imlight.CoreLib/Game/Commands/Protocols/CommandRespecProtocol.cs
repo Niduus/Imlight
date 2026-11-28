@@ -89,8 +89,8 @@ internal class CommandRespecProtocol : CommandProtocol {
     }
 
 
-    // Niduus, 2026-10-31: unlearn any spell. `.unlearn <spell>` says what it gives back, `.unlearn <spell> yes` does it.
-    // Ahziael's Progress > Unlearn Spells sends `.unlearn list` and `.unlearn picked yes`.
+    // Unlearn any spell. `.unlearn <spell>` says what it gives back, `.unlearn <spell> yes` does it. Ahziael's Progress
+    // > Unlearn Spells sends `.unlearn list` and `.unlearn picked yes`.
     [Command("unlearn")]
     [Alias("unlearnspell")]
     private void UnlearnCommand([Remainder] string argument = "") {
@@ -114,8 +114,8 @@ internal class CommandRespecProtocol : CommandProtocol {
             return;
         }
 
-        // Niduus, 2026-11-01: unlearning everything also took cantrips, fishing, gardening and lore spells that Collect
-        // Spells can't give back. `.unlearn undo` gives back every spell unlearned since.
+        // Unlearning everything also took cantrips, fishing, gardening and lore spells that Collect Spells can't give
+        // back. `.unlearn undo` gives back every spell unlearned since.
         if (text.ToLowerInvariant() is "undo" or "giveback" or "give back" or "back") {
             var (spells, points) = SpellUnlearn.GiveBack(Context.SessionActor, wizard);
             SpellUnlearn.WriteBook(wizard);

@@ -24,10 +24,9 @@ using System.Text.RegularExpressions;
 namespace Imlight.CoreLib.Game.BotShared;
 
 /// <summary>
-/// The words every bot reads an order with (Niduus, 2026-11-19: "Bots need better obedience to commands and to better
-/// identify them and their meaning"). Ultimus, the TCO7 and True Form read their group leader's orders through
-/// UltimusOrders, and True Form's own asks through TrueForm.Order; both use these: typos fixed by one letter, polite
-/// questions read as asks ("can you blade Mindy next round?"), and lines that are no order at all ("kill yourself") left alone.
+/// The words every bot reads an order with. Ultimus, the TCO7 and True Form read their group leader's orders through
+/// UltimusOrders, and True Form's own asks through TrueForm.Order; both use these: typos fixed by one letter, polite questions
+/// read as asks ("can you blade Mindy next round?"), and lines that are no order at all ("kill yourself") left alone.
 /// </summary>
 internal static class BotOrderWords {
 

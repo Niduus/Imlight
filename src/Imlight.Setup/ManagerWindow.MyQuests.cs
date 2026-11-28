@@ -31,15 +31,12 @@ using Avalonia.Threading;
 namespace Imlight.Setup;
 
 /// <summary>
-/// The My Quests tab (Niduus, 2026-11-04: "Make quests render in the UI so that way, players can view their next steps
-/// and so on with ability to execute commands to teleport, complete or finish quests" and "Implement quest tree in UI and
-/// make it nice and direct so people can visually see what's the next quest that they are on ... auto update based on the
-/// client"). Two parts, for the wizard picked at the top (by default whoever is playing on this PC right now):
-/// the quest book, each held quest with its steps done, the step it is on and the steps after it, with buttons to go to
-/// a step, complete it or finish the quest; and the story path, the world's main story drawn as a line of quests with
-/// the done ones ticked, the one you are on lit up and what comes next. Both refresh by themselves every two seconds
-/// from the server's quest-progress/&lt;id&gt;.txt (written when a quest or a step starts or ends, and on every zone change).
-/// In the game, .questbook says the same in chat.
+/// The My Quests tab. Two parts, for the wizard picked at the top (by default whoever is playing on this PC right now): the
+/// quest book, each held quest with its steps done, the step it is on and the steps after it, with buttons to go to a step,
+/// complete it or finish the quest; and the story path, the world's main story drawn as a line of quests with the done ones
+/// ticked, the one you are on lit up and what comes next. Both refresh by themselves every two seconds from the server's
+/// quest-progress/&lt;id&gt;.txt (written when a quest or a step starts or ends, and on every zone change). In the
+/// game,.questbook says the same in chat.
 /// </summary>
 internal sealed partial class ManagerWindow {
 

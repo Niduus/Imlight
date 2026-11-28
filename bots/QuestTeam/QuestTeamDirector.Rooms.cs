@@ -62,7 +62,7 @@ internal sealed partial class QuestTeamDirectorActor {
         }
 
         // A quest fight in this room goes first; one on another floor or further on waits until this floor is done (the
-        // floor's creatures, its lever, then up: Niduus, 2026-11-16, Counterweight East).
+        // floor's creatures, its lever).
         if (target?.Kind == QuestTeamPlanner.FIGHT && QuestTeamPlanner.Far(leader.X, leader.Y, target.X, target.Y) <= BotFloors.ROOM
             && BotFloors.OnFloor(leader.Z, FightZ(leader, target))) {
             return null;

@@ -117,8 +117,8 @@ internal static class QuestArrowGoals {
             : 0u;
 
     /// <summary>
-    /// The spots the game's quest arrow points at for this goal (zone and position), the goal's own zone first. Empty
-    /// when poi.dat has none. The Manager's step buttons teleport there (Niduus, 2026-10-28: "TP me to EXACTLY the place").
+    /// The spots the game's quest arrow points at for this goal (zone and position), the goal's own zone first. Empty when
+    /// poi.dat has none. The Manager's step buttons teleport there.
     /// </summary>
     internal static List<(string Zone, Imcodec.Math.Vector3 Spot)> GetSpots(QuestTemplate quest, GoalTemplate goal) {
         if (quest is not null && goal is not null) {

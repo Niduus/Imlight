@@ -30,10 +30,9 @@ using Avalonia.Threading;
 
 namespace Imlight.Setup;
 /// <summary>
-/// The Items tab (Niduus, 2026-10-28: "Implement more to the Database section"): every item the Gear and Furniture tabs
-/// don't show, so reagents, jewels, pins, pet snacks, elixirs, henchmen, emotes, transformations and packs, searchable and
-/// filtered by kind, school, level, rarity, marks and stats. Clicking one shows its details with a button that gives it
-/// to the wizard playing here.
+/// The Items tab: every item the Gear and Furniture tabs don't show, so reagents, jewels, pins, pet snacks, elixirs,
+/// henchmen, emotes, transformations and packs, searchable and filtered by kind, school, level, rarity, marks and stats.
+/// Clicking one shows its details with a button that gives it to the wizard playing here.
 /// </summary>
 internal sealed partial class ManagerWindow {
 

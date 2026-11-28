@@ -26,9 +26,8 @@ using Imlight.CoreLib.Game.Zone.Components;
 namespace Imlight.CoreLib.Game.Ultimus;
 
 /// <summary>
-/// Gear sets for every job, and the gear in them locked (Niduus, 2026-11-15: "Have him also make gear sets and lock gear he
-/// may need for Support, Blading, Healing, anything in between"). Out of battle, every few minutes: each job's set from the
-/// gear owned (BotGearSets), saved when it changed, then the backpack padlock on what the sets keep.
+/// Gear sets for every job, and the gear in them locked. Out of battle, every few minutes: each job's set from the gear
+/// owned (BotGearSets), saved when it changed, then the backpack padlock on what the sets keep.
 /// </summary>
 internal sealed partial class UltimusDirectorActor {
 

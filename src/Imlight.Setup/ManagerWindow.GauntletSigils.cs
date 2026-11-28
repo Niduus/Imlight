@@ -30,9 +30,9 @@ using Avalonia.Layout;
 namespace Imlight.Setup;
 
 /// <summary>
-/// The Customs tab's house gauntlet sigils (Niduus, 2026-10-24: "Can we make a feature so I can manually adjust the
-/// sigil?"): the sigils set by hand in the game with .sigil, as the server keeps them in gauntlet-sigils.json, each with a
-/// Reset that puts that gauntlet back to its defaults. The server reads the file again at once.
+/// The Customs tab's house gauntlet sigils: the sigils set by hand in the game with.sigil, as the server keeps them in
+/// gauntlet-sigils.json, each with a Reset that puts that gauntlet back to its defaults. The server reads the file again
+/// at once.
 /// </summary>
 internal sealed partial class ManagerWindow {
 

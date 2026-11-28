@@ -31,9 +31,8 @@ namespace Imlight.CoreLib.Game.Tools;
 
 /// <summary>
 /// Where a quest step happens, as exactly as the game's files say: the spot the game's quest arrow points at (poi.dat),
-/// else where the NPC of a "talk to" step stands in its zone, else the step's zone. The Manager's step buttons
-/// (.tpstep) teleport there (Niduus, 2026-10-28: "This button will TP me to EXACTLY the place I need to TP to ... directly
-/// to 'Place Gem in Celestial Bow' instead of the general area").
+/// else where the NPC of a "talk to" step stands in its zone, else the step's zone. The Manager's step buttons (.tpstep)
+/// teleport there.
 /// </summary>
 internal static class QuestStepSpots {
 

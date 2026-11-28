@@ -362,7 +362,7 @@ internal sealed class AreaCatalog {
 
     /// <summary>Templates that hold every word of the query (names, IDs, kinds), exact matches first.</summary>
     internal List<Template> Search(string query, int max, Func<Template, bool>? filter = null) {
-        // An empty search lists them by name (Niduus, 2026-10-25: "have them all generate search results if left empty").
+        // An empty search lists them by name.
         var words = SearchText.Words(query);
         var exact = query.Trim();
 

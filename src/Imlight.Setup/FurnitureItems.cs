@@ -83,9 +83,8 @@ internal sealed class FurnitureItem {
 }
 
 /// <summary>
-/// Every house item in the game (Niduus, 2026-10-28: "a furniture browser with a .furniture command for it"), read from
-/// ObjectData/Housing in Root.wad: each template with the game's Housing mark, which is what the game lets a player place
-/// in a house, and the wallpapers and floors (WallpaperCarpet).
+/// Every house item in the game, read from ObjectData/Housing in Root.wad: each template with the game's Housing mark,
+/// which is what the game lets a player place in a house, and the wallpapers and floors (WallpaperCarpet).
 /// </summary>
 internal sealed class FurnitureBook {
 

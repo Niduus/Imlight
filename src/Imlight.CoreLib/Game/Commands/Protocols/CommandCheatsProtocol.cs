@@ -26,8 +26,8 @@ namespace Imlight.CoreLib.Game.Commands.Protocols;
 
 /// <summary>
 /// `.cheats` lists the player cheats you have and whether each is on (the same as `.cheat list`); `.cheat on <name>` and
-/// `.cheat off <name>` switch one the server owner lets players switch (Niduus, 2026-10-28). Chat starting with a dot
-/// never shows to anyone else.
+/// `.cheat off <name>` switch one the server owner lets players switch. Chat starting with a dot never shows to anyone
+/// else.
 /// </summary>
 internal class CommandCheatsProtocol : CommandProtocol {
 

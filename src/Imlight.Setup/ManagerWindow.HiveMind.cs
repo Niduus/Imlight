@@ -29,11 +29,8 @@ using Avalonia.Threading;
 namespace Imlight.Setup;
 
 /// <summary>
-/// The Hive mind tab (Niduus, 2026-11-19: "Create a new tab in Ahziael called "Hive mind" while the server is loading, it
-/// collects unique data for the hive mind to present to the player. This data is bullet proof and tells the user how the
-/// bots complete each task. This is to project from a new github folder after the same name."). Two parts: the pages of the
-/// "Hive mind" folder on GitHub (<see cref="HiveMindShelf"/>), and what this server's bots did, collected each time the
-/// server starts (<see cref="HiveMind"/>).
+/// The Hive mind tab. Two parts: the pages of the "Hive mind" folder on GitHub (<see cref="HiveMindShelf"/>), and what this
+/// server's bots did, collected each time the server starts (<see cref="HiveMind"/>).
 /// </summary>
 internal sealed partial class ManagerWindow {
 

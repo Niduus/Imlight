@@ -15,8 +15,7 @@
  * You should have received a copy of the GNU Affero General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  *
- * Zone trigger and quest results that went unhandled (Niduus 2026-10-27: "make sure the server is accounting all
- * interactions, especially in puzzle quests").
+ * Zone trigger and quest results that went unhandled.
  */
 
 using System;

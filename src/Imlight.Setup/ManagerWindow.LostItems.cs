@@ -31,10 +31,10 @@ using Avalonia.Media;
 namespace Imlight.Setup;
 
 /// <summary>
-/// Home's "Lost and removed items" card (Niduus, 2026-10-28: "some items are disappearing in inventories"). The server
-/// writes a line to item-history.jsonl for every item that leaves a wizard, with a copy of it kept in the database
-/// (ItemHistory). The card lists them, newest first, and "Give back" writes the line's id to
-/// item-restore-requests.txt: the server hands the item over the next time that wizard logs in or changes area.
+/// Home's "Lost and removed items" card. The server writes a line to item-history.jsonl for every item that leaves a
+/// wizard, with a copy of it kept in the database (ItemHistory). The card lists them, newest first, and "Give back"
+/// writes the line's id to item-restore-requests.txt: the server hands the item over the next time that wizard logs in
+/// or changes area.
 /// </summary>
 internal sealed partial class ManagerWindow {
 

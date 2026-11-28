@@ -62,10 +62,10 @@ internal sealed class TamedTier {
 }
 
 /// <summary>
-/// Every number and choice of Tamed Drops (Niduus, 2026-10-23: "make this a toggle and customizeable via manager").
-/// The Manager's Tamed Drops card writes tamed-drops.json next to the server; the server reads it again whenever the file
-/// changes, so a change applies from the next round or boss without a restart. With no file (or a value missing from
-/// it) the defaults below are the behavior Tamed Drops first shipped with. The on/off switch stays [TamedDrops] Enabled.
+/// Every number and choice of Tamed Drops. The Manager's Tamed Drops card writes tamed-drops.json next to the server; the
+/// server reads it again whenever the file changes, so a change applies from the next round or boss without a restart.
+/// With no file (or a value missing from it) the defaults below are the behavior Tamed Drops first shipped with. The
+/// on/off switch stays [TamedDrops] Enabled.
 /// </summary>
 internal sealed class TamedDropsSettings {
 

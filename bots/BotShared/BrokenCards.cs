@@ -27,8 +27,7 @@ namespace Imlight.CoreLib.Game.BotShared;
 
 /// <summary>
 /// The cards Ahziael marks BROKEN on its Spells tab (the same check, SpellSupport), so Ultimus, the Quest Team and the
-/// Bot Players never pick one (Niduus, 2026-11-16: "Never picking broken cards, report problems with cards"). Each broken
-/// card a bot would have used is reported once in the server log, with why.
+/// Bot Players never pick one. Each broken card a bot would have used is reported once in the server log, with why.
 /// </summary>
 internal static class BrokenCards {
 

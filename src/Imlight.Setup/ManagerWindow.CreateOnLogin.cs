@@ -23,7 +23,7 @@ using Avalonia.Controls;
 namespace Imlight.Setup;
 
 /// <summary>
-/// Home's "Create Account on Login" switch (Niduus, 2026-10-27): [Login Server] CreateAccountOnLogin, live.
+/// Home's "Create Account on Login" switch: [Login Server] CreateAccountOnLogin, live.
 /// </summary>
 internal sealed partial class ManagerWindow {
 

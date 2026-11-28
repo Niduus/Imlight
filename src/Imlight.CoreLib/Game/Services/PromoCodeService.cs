@@ -28,8 +28,8 @@ namespace Imlight.CoreLib.Game.Services;
 
 /// <summary>
 /// Codes in game: giving a wizard what codes redeemed at character select (before 2026-10-24) are still waiting to
-/// give, and `.code watch`. The server never uses the game's promo code window (Niduus, 2026-10-24: "Completely remove
-/// Promo Code UI usage on the server"); codes are redeemed in chat with `.code HYPER`.
+/// give, and `.code watch`. The server never uses the game's promo code window; codes are redeemed in chat with `.code
+/// HYPER`.
 /// </summary>
 internal class PromoCodeService(SessionActor sessionActor) : MessageService(sessionActor) {
 

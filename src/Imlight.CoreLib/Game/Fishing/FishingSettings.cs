@@ -69,7 +69,7 @@ internal static class FishingSettings {
         return (Math.Max(0, ConfigurationManager.GetValue($"Fishing.Tournament{key}Gold", gold)), items);
     }
 
-    /// <summary>Every shop vendor also offers "Sell Fish". Off: only Lucky Hookline buys fish (Niduus 2026-10-25).</summary>
+    /// <summary>Every shop vendor also offers "Sell Fish". Off: only Lucky Hookline buys fish.</summary>
     internal static bool SellAtShops => ConfigurationManager.GetValue("Fishing.SellFishAtAllShops", false);
 
 }

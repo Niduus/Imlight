@@ -56,7 +56,7 @@ internal static class VanillaTrainers {
 
     /// <summary>
     /// [Trainers] VanillaTrainersSkipQuests: quests a spell needs count as done, for wizards who levelled without the
-    /// story (Niduus, 2026-10-29: Walter Blanco, a level 180 Death wizard, could not train Scarecrow). Applies live.
+    /// story. Applies live.
     /// </summary>
     internal static bool SkipQuests => ConfigurationManager.GetValue("Trainers.VanillaTrainersSkipQuests", true);
 

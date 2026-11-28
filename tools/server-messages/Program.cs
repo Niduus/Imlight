@@ -1,7 +1,6 @@
 // Builds src/Imlight.CoreLib/Game/Tools/ServerMessageCatalog.Generated.cs: every message the server sends a player as a
-// [Server Message] chat line or message box (MSG_SERVERMESSAGE), found in the server's source, so the Manager's
-// Messages tab can list each one with an On switch and its words (Niduus, 2026-10-26: "make sure all system
-// notifications from the server are able to be configed and able to be turned on or off individually or as a category").
+// [Server Message] chat line or message box (MSG_SERVERMESSAGE), found in the server's source, so the Manager's Messages
+// tab can list each one with an On switch and its words.
 //
 //     dotnet run --project tools/server-messages
 //

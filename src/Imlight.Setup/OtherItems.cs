@@ -90,9 +90,8 @@ internal sealed class OtherItem {
 }
 
 /// <summary>
-/// Every item of the game that the Gear and Furniture tabs don't show (Niduus, 2026-10-28: "Implement more to the
-/// Database section"): reagents, jewels and pins, pet snacks, elixirs and potions, henchmen, emotes, transformations
-/// and packs, read from ObjectData in Root.wad.
+/// Every item of the game that the Gear and Furniture tabs don't show: reagents, jewels and pins, pet snacks,
+/// elixirs and potions, henchmen, emotes, transformations and packs, read from ObjectData in Root.wad.
 /// </summary>
 internal sealed class ItemBook {
 

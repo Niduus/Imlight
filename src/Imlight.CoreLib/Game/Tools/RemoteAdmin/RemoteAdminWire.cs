@@ -34,10 +34,9 @@ using System.Threading.Tasks;
 namespace Imlight.RemoteAdmin;
 
 /// <summary>
-/// The words Ahziael and the server speak over Remote Admin (Niduus, 2026-10-30: "people are able to use Ahziael while on
-/// non-locally hosted servers, so long as they have admin perms"). The same file builds into both, so they always agree.
-/// Each message is a JSON header and an optional block of bytes: [u32 header length][header][u32 body length][body],
-/// lengths big-endian, inside TLS.
+/// The words Ahziael and the server speak over Remote Admin. The same file builds into both, so they always agree. Each
+/// message is a JSON header and an optional block of bytes: [u32 header length][header][u32 body length][body], lengths
+/// big-endian, inside TLS.
 /// </summary>
 public static class RemoteAdminWire {
 

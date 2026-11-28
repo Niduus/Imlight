@@ -23,7 +23,7 @@ using Imlight.CoreLib.Shared.Resources;
 namespace Imlight.CoreLib.Game.BotShared;
 
 /// <summary>
-/// Quest people, for Ultimus and the Quest Team (Niduus, 2026-11-15, "all" of the log check's ideas):
+/// Quest people, for Ultimus and the Quest Team:
 /// <list type="bullet">
 /// <item>A person a step names may stand in an area under another of the game's objects than the one the quest names
 /// (an area's own copy of them). Matched by their name, as a player knows them.</item>

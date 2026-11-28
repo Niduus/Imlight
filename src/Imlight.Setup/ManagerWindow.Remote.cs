@@ -31,10 +31,9 @@ using Imlight.RemoteAdmin;
 namespace Imlight.Setup;
 
 /// <summary>
-/// The Remote tab on the Server page (Niduus, 2026-10-30: "people are able to use Ahziael while on non-locally hosted
-/// servers, so long as they have admin perms"). It connects Ahziael to an Imlight server on another PC with an
-/// Administrator account there (RemoteSession), and lets the host of this PC's server turn Remote Admin on. While
-/// connected the whole window works on that server, with a banner saying so and a button back to this PC.
+/// The Remote tab on the Server page. It connects Ahziael to an Imlight server on another PC with an Administrator
+/// account there (RemoteSession), and lets the host of this PC's server turn Remote Admin on. While connected the
+/// whole window works on that server, with a banner saying so and a button back to this PC.
 /// </summary>
 internal sealed partial class ManagerWindow {
 

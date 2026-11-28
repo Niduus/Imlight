@@ -32,10 +32,9 @@ using Avalonia.Media;
 namespace Imlight.Setup;
 
 /// <summary>
-/// Game Rules > Teleport Rooms (Niduus, 2026-11-04: "allow for a instance, dungeon and tower instances section of the UI
-/// so I and others can choose what rooms/areas are able to be TP into"): every dungeon, tower and other instance, with
-/// its rooms, and for each a choice of how it can be teleported into. Kept in spiraldb-extra/Customs/TeleportRooms.json;
-/// the server's TeleportRooms.cs watches it, so a choice counts at once.
+/// Game Rules > Teleport Rooms: every dungeon, tower and other instance, with its rooms, and for each a choice of how it
+/// can be teleported into. Kept in spiraldb-extra/Customs/TeleportRooms.json; the server's TeleportRooms.cs watches it,
+/// so a choice counts at once.
 /// </summary>
 internal sealed partial class ManagerWindow {
 

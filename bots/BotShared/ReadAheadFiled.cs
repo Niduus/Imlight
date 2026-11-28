@@ -26,8 +26,7 @@ namespace Imlight.CoreLib.Game.BotShared;
 
 /// <summary>
 /// The read-ahead issues already filed, kept in a small file next to the bot's issues, so a restart does not file the same
-/// quest's read-ahead issue again (Niduus's log, 2026-11-14: "The Right Combination" and "Guardians at the Gate" were filed
-/// at every one of 5 restarts in one day).
+/// quest's read-ahead issue again.
 /// </summary>
 internal static class ReadAheadFiled {
 

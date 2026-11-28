@@ -19,11 +19,10 @@
  * SECOND CHANCE CHESTS
  * ========================================================================
  *
- * PURPOSE:
- * A boss that cheats (BossCheats.cs) leaves a Second Chance Chest where it was beaten (Niduus, 2026-10-27). The
- * wizards of that battle can open it with crowns for another roll of the boss's own drops, in the game's own paid loot
- * roll window (WizardMessages.xml MSG_PAID_LOOT_ROLL_PROMPT / _RESPONSE / _RESULT, the window the game's MonsterChest
- * objects open through their PaidLootRollService).
+ * PURPOSE: A boss that cheats (BossCheats.cs) leaves a Second Chance Chest where it was beaten. The wizards of that
+ * battle can open it with crowns for another roll of the boss's own drops, in the game's own paid loot roll window
+ * (WizardMessages.xml MSG_PAID_LOOT_ROLL_PROMPT / _RESPONSE / _RESULT, the window the game's MonsterChest objects open
+ * through their PaidLootRollService).
  *
  * NOTE:
  * Imlight.ini [SecondChanceChest] (Enabled, Free, Cost, Uses, Seconds, ChestTemplate), read each time, so a change

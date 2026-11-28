@@ -30,9 +30,8 @@ using Avalonia.Threading;
 namespace Imlight.Setup;
 
 /// <summary>
-/// Bot Updates (Niduus, 2026-11-19: "Make the bots more update-able ... soft reset only themselves ... lowers the bloat in
-/// patch notes"): which bots the server runs, the bot updates published on GitHub with their notes, and the switch for
-/// live bot updates. The server writes what it knows to its bots\state.json (Game/BotDoor/BotUpdates.cs); this reads it.
+/// Bot Updates: which bots the server runs, the bot updates published on GitHub with their notes, and the switch for live
+/// bot updates. The server writes what it knows to its bots\state.json (Game/BotDoor/BotUpdates.cs); this reads it.
 /// </summary>
 internal sealed partial class ManagerWindow {
 

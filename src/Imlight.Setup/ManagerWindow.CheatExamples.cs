@@ -25,8 +25,8 @@ using Avalonia.Media;
 namespace Imlight.Setup;
 
 /// <summary>
-/// "Examples to copy" in the cheat editor (Niduus, 2026-10-26: "You can legit do anything"): the example cheat files of
-/// spiraldb-extra/CheatExamples (CheatExamples), each with what it shows, copied into the open list of cheats as new ones.
+/// "Examples to copy" in the cheat editor: the example cheat files of spiraldb-extra/CheatExamples (CheatExamples), each
+/// with what it shows, copied into the open list of cheats as new ones.
 /// </summary>
 internal sealed partial class ManagerWindow {
 

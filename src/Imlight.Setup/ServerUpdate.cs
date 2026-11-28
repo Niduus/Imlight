@@ -24,8 +24,7 @@ using System.Linq;
 namespace Imlight.Setup;
 
 /// <summary>
-/// What an update changes in the server, sorted by whether it needs a restart (Niduus, 2026-10-28: "hotload not just new
-/// builds, but updates as a whole ... without disconnecting the server unless we absolutely have to").
+/// What an update changes in the server, sorted by whether it needs a restart.
 /// </summary>
 /// <param name="Program">The server's program files that changed. Windows can't replace them while it runs.</param>
 /// <param name="LiveData">Game data the server reads again while it runs (quests, shops, drop tables...).</param>

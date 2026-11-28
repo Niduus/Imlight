@@ -30,7 +30,7 @@ namespace Imlight.Setup;
 /// The server a running game is really playing on, read from Windows' own list of the game's open connections (nothing
 /// in the game is touched or read). The overlay links to that same address and port, the one the game plays on, so
 /// every player who can play gets their own minimap and Quest Tracker with no other port to open, however the game was
-/// started (Niduus, 2026-11-16: "They should be player sided").
+/// started.
 /// </summary>
 internal static class OverlayGameServer {
 

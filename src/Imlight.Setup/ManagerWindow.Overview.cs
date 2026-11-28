@@ -28,9 +28,8 @@ using Avalonia.Media;
 namespace Imlight.Setup;
 
 /// <summary>
-/// Server > Overview (Niduus, 2026-11-09: "Need a overview tab to see who is online, on what character, at what location
-/// and so on"): counts at the top, everyone online with their wizard, level, school, place, whether they are in a battle
-/// and how long they have been on, and the accounts that were online last, with when, on which wizard and where.
+/// Server > Overview: counts at the top, everyone online with their wizard, level, school, place, whether they are in a
+/// battle and how long they have been on, and the accounts that were online last, with when, on which wizard and where.
 /// It reads the same online-players.json as Home's "Who's online" card.
 /// </summary>
 internal sealed partial class ManagerWindow {

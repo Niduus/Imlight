@@ -30,10 +30,9 @@ using Avalonia.Threading;
 namespace Imlight.Setup;
 
 /// <summary>
-/// The Live patches switch at the top of the window (Niduus, 2026-11-20: "make this a toggle right on the top of the EXE UI
-/// so people can toggle it, if they don't, they get updates like the patches are now ... OFF by default"). On: the server is
-/// built so fixes go into it while it runs, and it takes each published live patch without a restart. Off: updates work
-/// exactly as before. The server says what it did in its live-patches\state.json (Game/LivePatches); its hover text shows it.
+/// The Live patches switch at the top of the window. On: the server is built so fixes go into it while it runs, and it takes
+/// each published live patch without a restart. Off: updates work exactly as before. The server says what it did in its
+/// live-patches\state.json (Game/LivePatches); its hover text shows it.
 /// </summary>
 internal sealed partial class ManagerWindow {
 

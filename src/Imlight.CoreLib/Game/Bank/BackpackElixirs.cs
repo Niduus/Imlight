@@ -55,7 +55,6 @@ internal static class BackpackElixirs {
 
     // The game's Expand Backpack Elixir.
     private const string DefaultTemplates = "1431039";
-    // Niduus, 2026-11-04: "backpack elixir is giving +10 when it should be +50".
     private const int DefaultAmount = 50;
 
     /// <summary>

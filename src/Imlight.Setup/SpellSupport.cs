@@ -55,8 +55,7 @@ internal sealed record SpellSupportResult(SpellStatus Status, string Reason, IRe
 /// <summary>
 /// Reads a spell's effects (through effect lists, random, X-pip, conditional, target-count and the rest) and says
 /// whether Imlight's server does them, and writes a plain-English description from them for cards whose game text is
-/// blank (Niduus, 2026-10-22: "mark cards that don't work as BROKEN ... give more explanation to the cards that have
-/// blank descriptions").
+/// blank.
 /// </summary>
 /// <remarks>
 /// KEEP IN SYNC with the server. The lists below copy what the server's combat code handles today:
