@@ -927,7 +927,7 @@ internal sealed partial class ManagerWindow {
     /// <summary>A stat icon, the game's own picture when it is in the game files, pointing at it says what it is.</summary>
     private Control GearIcon(string key, string tip, double size = 20) {
         Control icon;
-        // Health, mana and energy use the game's globes first, shortest file name holding the words. Niduus's picks: the
+        // Health, mana and energy use the game's globes first, shortest file name holding the words. Picks: the
         // HUD's liquid ball inside its glass globe, put together from the game files as the game's own HUD shows them.
         var picture = GlobePicture(key);
         picture ??= _spellBook is { } globeBook && s_gearIconGlobes.TryGetValue(key, out var globeWords)

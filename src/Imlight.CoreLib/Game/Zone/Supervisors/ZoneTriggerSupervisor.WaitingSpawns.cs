@@ -5,7 +5,7 @@
  * in the Shadow Palace (Khrysalis, "Defeat Morganthe", KR-PALA-C04-001) is one: its trigger
  * "HideHumanMorgantheSpawnMobs" hides the talking Morganthe and spawns the four Morganthes to fight only on the event
  * "Morganthe_MS6_15_Close", the end of her speech. Nothing in the game files sends that event (the live server's
- * scene does), so she stood there and the fight never started (a player's report Niduus passed on, 2026-11-09).
+ * scene does), so she stood there and the fight never started (a player's report).
  *
  * When a wizard enters a zone, this looks for such triggers: one that spawns a creature the wizard has an open
  * "defeat" step for in this zone, and that waits for an event nothing here sends (no zone trigger, no quest, not a
