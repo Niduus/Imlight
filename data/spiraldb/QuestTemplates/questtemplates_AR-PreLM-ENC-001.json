@@ -776,6 +776,28 @@
                 }
               ]
             }
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResAddDynaMod, Imcodec.ObjectProperty",
+            "m_dynaModClientTag": "AR-TextBlocker-Boss01 instance",
+            "m_dynaModRemove": true,
+            "m_useQuestAsOriginator": false,
+            "m_dynaModState": "",
+            "m_zoneName": "Arcanum/Interiors/AR_Z01_DeadArchive",
+            "m_bShowsObject": false,
+            "m_persist": true,
+            "m_requirements": null
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResAddDynaMod, Imcodec.ObjectProperty",
+            "m_dynaModClientTag": "LM-GenericBlocker-Door01 instance",
+            "m_dynaModRemove": true,
+            "m_useQuestAsOriginator": false,
+            "m_dynaModState": "",
+            "m_zoneName": "Arcanum/Interiors/AR_Z01_DeadArchive",
+            "m_bShowsObject": false,
+            "m_persist": true,
+            "m_requirements": null
           }
         ]
       },
@@ -1559,6 +1581,28 @@
                 }
               ]
             }
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResAddDynaMod, Imcodec.ObjectProperty",
+            "m_dynaModClientTag": "AR-TextBlocker-Boss02 instance",
+            "m_dynaModRemove": true,
+            "m_useQuestAsOriginator": false,
+            "m_dynaModState": "",
+            "m_zoneName": "Arcanum/Interiors/AR_Z01_DeadArchive",
+            "m_bShowsObject": false,
+            "m_persist": true,
+            "m_requirements": null
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResAddDynaMod, Imcodec.ObjectProperty",
+            "m_dynaModClientTag": "BigGenericBlocker-Boss02 instance",
+            "m_dynaModRemove": true,
+            "m_useQuestAsOriginator": false,
+            "m_dynaModState": "",
+            "m_zoneName": "Arcanum/Interiors/AR_Z01_DeadArchive",
+            "m_bShowsObject": false,
+            "m_persist": true,
+            "m_requirements": null
           }
         ]
       },

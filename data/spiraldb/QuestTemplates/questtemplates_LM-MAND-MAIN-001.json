@@ -240,11 +240,27 @@
       }
     ]
   },
-  "m_requirements": null,
+  "m_requirements": {
+    "m_requirements": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
+        "m_entryName": "Complete",
+        "m_displayName": null,
+        "m_isQuestRegistry": true,
+        "m_questName": "LM-BAD-MAIN-003",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      }
+    ],
+    "m_applyNOT": false,
+    "m_operator": "ROP_AND"
+  },
   "m_prepRequirements": null,
   "m_pruneRequirements": null,
   "m_prepAlways": false,
-  "m_clientTags": [],
+  "m_clientTags": [
+    "ImlightAutoStart"
+  ],
   "m_goalLogic": [
     {
       "m_goalsAND": [
@@ -311,11 +327,14 @@
       "m_requiredORCount": 1
     }
   ],
-  "m_questLevel": 1,
+  "m_questLevel": 134,
   "m_questRepeat": 0,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
-  "m_dialogList": null,
+  "m_dialogList": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+    "m_dialogs": []
+  },
   "m_missionDoors": [],
   "m_dynaMods": [],
   "m_isHidden": false,

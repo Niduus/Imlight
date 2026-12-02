@@ -384,3 +384,5 @@ tools/quest-rebuild/cache/
 tools/quest-rebuild/out/
 tools/quest-scenes/out/
 tools/quest-scenes/out-story/
+tools/quest-scenes/out-links/
+tools/quest-scenes/out-ways/

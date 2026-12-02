@@ -147,7 +147,9 @@
   "m_prepRequirements": null,
   "m_pruneRequirements": null,
   "m_prepAlways": false,
-  "m_clientTags": [],
+  "m_clientTags": [
+    "ImlightAutoStart"
+  ],
   "m_goalLogic": [
     {
       "m_goalsAND": [
@@ -181,7 +183,7 @@
       "m_requiredORCount": 1
     }
   ],
-  "m_questLevel": 1,
+  "m_questLevel": 130,
   "m_questRepeat": 0,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",

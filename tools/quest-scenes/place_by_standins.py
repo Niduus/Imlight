@@ -90,6 +90,13 @@ def place(quest, arrows, standins):
     moved = sum(1 for (i, _), w in zip(lines, want) if i != w[1])
     if not moved and all(e.get("m_cameraZoneName") == w[2] for (_, e), w in zip(lines, want)):
         return 0
+    rewrite(goals, lines, want, standins)
+    return moved
+
+
+def rewrite(goals, lines, want, standins):
+    """Takes every scene off the steps and puts each line back on its wanted step, staged at its stand-in in that zone.
+    want[j] is (_, step, zone, stand-in or None) for lines[j]."""
     for g in goals:
         results = (g.get("m_completeResults") or {}).get("m_results") or []
         keep, k = [], 0
@@ -115,7 +122,6 @@ def place(quest, arrows, standins):
             {"$type": M.T.format(WAIT), "m_secondsToWait": 1},
             {"$type": M.T.format(DIALOG), "m_dialogPrefix": "", "m_activePersona": "", "m_registryEntry": "",
              "m_dialog": {"m_dialogTag": "Hyperlink", "m_dialogEntries": entries}}])
-    return moved
 
 
 def self_check():

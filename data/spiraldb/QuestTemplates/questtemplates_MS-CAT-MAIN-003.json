@@ -1,18 +1,18 @@
 {
-  "m_questName": "NV-W404-742176583",
+  "m_questName": "MS-CAT-MAIN-003",
   "m_questNameID": 0,
-  "m_questTitle": "QuestTitle_1797BB",
+  "m_questTitle": "QuestTitle_1797B3",
   "m_questInfo": null,
   "m_questPrep": null,
   "m_questUnderway": null,
   "m_questComplete": null,
   "m_startGoals": [
-    "1_WizardQuestGoalsExplore"
+    "1_WizardQuestGoals00000412"
   ],
   "m_goals": [
     {
-      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 539430343,
+      "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 2559431,
       "m_goalUnderway": null,
       "m_hyperlink": null,
       "m_completeText": null,
@@ -22,34 +22,42 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "WizQst1797BB_00000007",
+        "m_descriptor": "WizQst1797B3_00000008",
         "m_descriptor2": "",
-        "m_count": 0,
+        "m_count": 1,
         "m_tallyResults": {
           "m_results": []
         }
       },
-      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Quest_MU_Balloon.dds",
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Use_MU_Fire.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "MS-Catmandu-Fire01",
+        "MS-Catmandu-Fire02",
+        "MS-Catmandu-Fire03",
+        "MS_SpotFire"
+      ],
       "m_genericEvents": [],
-      "m_autoQualify": false,
+      "m_autoQualify": true,
       "m_autoComplete": false,
       "m_dialogList": null,
       "m_noQuestHelper": false,
       "m_destinationZone": "MooShu/MS_Catmandu",
       "m_locationName": "ZoneLocName_1546130",
-      "m_goalName": "1_WizardQuestGoalsExplore",
-      "m_goalTitle": "WizardQuestGoals_Explore",
-      "m_goalType": "GOAL_TYPE_WAYPOINT",
-      "m_zoneEntry": true,
-      "m_zoneTag": "MooShu/MS_Catmandu",
-      "m_proximityTag": "",
-      "m_zoneExit": false
+      "m_goalName": "1_WizardQuestGoals00000412",
+      "m_goalTitle": "WizardQuestGoals_00000412",
+      "m_goalType": "GOAL_TYPE_USAGE",
+      "m_itemAdjectives": [
+        "MS-Catmandu-Fire01.AdjRef",
+        "MS-Catmandu-Fire02.AdjRef",
+        "MS-Catmandu-Fire03.AdjRef",
+        "MS_SpotFire.AdjRef"
+      ],
+      "m_itemTotal": 1
     },
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 572984775,
+      "m_goalNameID": 606539207,
       "m_goalUnderway": null,
       "m_hyperlink": null,
       "m_completeText": null,
@@ -65,18 +73,18 @@
       "m_autoComplete": false,
       "m_dialogList": null,
       "m_noQuestHelper": false,
-      "m_destinationZone": "MooShu/Interiors/MS_CAT_Monastery",
-      "m_locationName": "MS_CAT_Monastery",
-      "m_goalName": "Goal 1",
+      "m_destinationZone": "MooShu/MS_Catmandu",
+      "m_locationName": "MS_Catmandu",
+      "m_goalName": "Goal 2",
       "m_goalTitle": "WizardQuestGoals_Explore",
       "m_goalType": "GOAL_TYPE_WAYPOINT",
       "m_zoneEntry": true,
-      "m_zoneTag": "MooShu/Interiors/MS_CAT_Monastery",
+      "m_zoneTag": "MooShu/MS_Catmandu",
       "m_proximityTag": "",
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "MS_CAT_Monastery",
+        "m_descriptor": "MS_Catmandu",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -85,8 +93,8 @@
       }
     },
     {
-      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 606539207,
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 673648071,
       "m_goalUnderway": null,
       "m_hyperlink": null,
       "m_completeText": null,
@@ -94,16 +102,7 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_tallyCounter": {
-        "m_percentChance": 100,
-        "m_descriptor": "",
-        "m_descriptor2": "WizardMobs_00004118",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Horse_HordeOfficer_A_Mob.dds",
+      "m_displayImage1": "",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -111,20 +110,28 @@
       "m_autoComplete": false,
       "m_dialogList": null,
       "m_noQuestHelper": false,
-      "m_destinationZone": "MooShu/Interiors/MS_CAT_Monastery",
-      "m_locationName": "ZoneLocName_1546191",
-      "m_goalName": "Goal 2",
-      "m_goalTitle": "WizardQuestGoals_Kill",
-      "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [
-        "NV_Horse_HordeOfficer_A_02.AdjRef"
-      ],
-      "m_bountyTotal": 1,
-      "m_bountyType": "BT_MOB_KILL"
+      "m_destinationZone": "MooShu/MS_Catmandu",
+      "m_locationName": "MS_Catmandu",
+      "m_goalName": "Goal 4",
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_zoneEntry": true,
+      "m_zoneTag": "MooShu/MS_Catmandu",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_tallyCounter": {
+        "m_percentChance": 1.0,
+        "m_descriptor": "MS_Catmandu",
+        "m_descriptor2": "",
+        "m_count": 0,
+        "m_tallyResults": {
+          "m_results": []
+        }
+      }
     },
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 640093639,
+      "m_goalNameID": 740756935,
       "m_goalUnderway": null,
       "m_hyperlink": null,
       "m_completeText": null,
@@ -141,7 +148,7 @@
           "m_results": []
         }
       },
-      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_MonkF_A_NPC.dds",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_Acolyte_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -155,19 +162,19 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "NV-ROSE-NPC11",
-                "m_nameOverride": "",
+                "m_personaName": "MS-CAT-NPC02",
+                "m_nameOverride": "WC-NPCs_00002625",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "WizQst1797BB_00000024",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_MonkF_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/String_Caster_Fuzhi_MS-CAT_005.mp3",
+                "m_dialog": "WizQst1797B3_00000006",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_Acolyte_A_NPC.dds",
+                "m_soundFile": "Sound/Dialogue/Acolyte_Ang_MS-CAT_009.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1520464,
+                "m_actorTemplateID": 1546156,
                 "m_cameraName": ""
               }
             ]
@@ -175,12 +182,12 @@
         ]
       },
       "m_noQuestHelper": false,
-      "m_destinationZone": "Novus/Interiors/NV_Z05_MatheusHouse",
-      "m_locationName": "ZoneLocName_1520495",
-      "m_goalName": "Goal 3",
+      "m_destinationZone": "MooShu/MS_Catmandu",
+      "m_locationName": "ZoneLocName_1546130",
+      "m_goalName": "Goal 1",
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalType": "GOAL_TYPE_PERSONA",
-      "m_personaName": "NV-ROSE-NPC11",
+      "m_personaName": "MS-CAT-NPC02",
       "m_usePatron": false
     }
   ],
@@ -191,7 +198,7 @@
     "m_results": [
       {
         "$type": "Imcodec.ObjectProperty.TypeCache.ResDropTable, Imcodec.ObjectProperty",
-        "m_tableName": "NV-W404-742176583"
+        "m_tableName": "MS-CAT-MAIN-003"
       }
     ]
   },
@@ -202,7 +209,7 @@
         "m_entryName": "Complete",
         "m_displayName": null,
         "m_isQuestRegistry": true,
-        "m_questName": "NV-W404-742176519",
+        "m_questName": "MS-CAT-MAIN-002",
         "m_applyNOT": false,
         "m_operator": "ROP_AND"
       }
@@ -217,18 +224,7 @@
   "m_goalLogic": [
     {
       "m_goalsAND": [
-        "1_WizardQuestGoalsExplore"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "Goal 1"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "Goal 1"
+        "1_WizardQuestGoals00000412"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
@@ -243,14 +239,25 @@
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "Goal 3"
+        "Goal 4"
       ],
       "m_completeQuest": false,
       "m_requiredORCount": 1
     },
     {
       "m_goalsAND": [
-        "Goal 3"
+        "Goal 4"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "Goal 1"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 1
+    },
+    {
+      "m_goalsAND": [
+        "Goal 1"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [],
@@ -277,9 +284,9 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "WizQst1797BB_00000000",
+            "m_dialog": "WizQst1797B3_00000000",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_Acolyte_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/Acolyte_Ang_MS-CAT_016.mp3",
+            "m_soundFile": "Sound/Dialogue/Acolyte_Ang_MS-CAT_006.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1546156,
@@ -294,9 +301,9 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "WizQst1797BB_00000001",
+            "m_dialog": "WizQst1797B3_00000001",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cow_Ronin_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/Moo_Bu_MS-CAT_031.mp3",
+            "m_soundFile": "Sound/Dialogue/Moo_Bu_MS-CAT_028.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1546148,
@@ -311,9 +318,9 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "WizQst1797BB_00000002",
+            "m_dialog": "WizQst1797B3_00000002",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_Acolyte_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/Acolyte_Ang_MS-CAT_017.mp3",
+            "m_soundFile": "Sound/Dialogue/Acolyte_Ang_MS-CAT_007.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1546156,
@@ -328,63 +335,12 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "WizQst1797BB_00000003",
+            "m_dialog": "WizQst1797B3_00000003",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_Acolyte_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/Acolyte_Ang_MS-CAT_018.mp3",
+            "m_soundFile": "Sound/Dialogue/Acolyte_Ang_MS-CAT_008.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1546156,
-            "m_cameraName": ""
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "MS-HUB-NPC17",
-            "m_nameOverride": "",
-            "m_nameSTKey": null,
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_requirements": null,
-            "m_dialog": "WizQst1797BB_00000004",
-            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cow_Ronin_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/Moo_Bu_MS-CAT_032.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 1546148,
-            "m_cameraName": ""
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "MS-CAT-NPC02",
-            "m_nameOverride": "WC-NPCs_00002625",
-            "m_nameSTKey": null,
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_requirements": null,
-            "m_dialog": "WizQst1797BB_00000005",
-            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_Acolyte_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/Acolyte_Ang_MS-CAT_019.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 1546156,
-            "m_cameraName": ""
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "MS-HUB-NPC17",
-            "m_nameOverride": "",
-            "m_nameSTKey": null,
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_requirements": null,
-            "m_dialog": "WizQst1797BB_00000006",
-            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cow_Ronin_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/Moo_Bu_MS-CAT_033.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 1546148,
             "m_cameraName": ""
           }
         ]

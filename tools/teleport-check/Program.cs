@@ -191,6 +191,7 @@ internal static class Program {
                     if (r is ReqHasGoal g) refs.Add(new { Zone = zone, Where = where, Kind = "goal", Quest = g.m_questName.ToString(), Goal = g.m_goalName.ToString(), Status = g.m_requiredStatus.ToString(), Not = g.m_applyNOT });
                     else if (r is ReqHasQuest q) refs.Add(new { Zone = zone, Where = where, Kind = "quest", Quest = q.m_questName.ToString(), Goal = "", Status = "", Not = q.m_applyNOT });
                     else if (r is RequirementList sub) Reqs(zone, where, sub);
+                    else if (r is not null && where.StartsWith("object")) refs.Add(new { Zone = zone, Where = where, Kind = r.GetType().Name, Quest = "", Goal = "", Status = "", Not = r.m_applyNOT });
                 }
             }
             foreach (var wad in byName.Values) {
@@ -202,7 +203,7 @@ internal static class Program {
                 try { z = Read<WizZoneData>(gd); } catch { continue; }
                 var zone = z?.m_zoneName.ToString();
                 if (string.IsNullOrEmpty(zone)) continue;
-                foreach (var o in z.m_objectList?.Where(o => o is not null) ?? []) Reqs(zone, "object " + o.m_zoneTag, o.m_spawnRequirements);
+                foreach (var o in z.m_objectList?.Where(o => o is not null) ?? []) Reqs(zone, $"object {o.m_zoneTag} template {o.m_templateID}", o.m_spawnRequirements);
                 try {
                     if (parts.TryGetValue("triggers.xml", out var tx)) {
                         foreach (var t in Read<WizZoneTriggers>(tx)?.m_triggers?.Where(x => x is not null) ?? []) {

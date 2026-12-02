@@ -1,5 +1,5 @@
 {
-  "m_questName": "NV-W404-742176647",
+  "m_questName": "MS-CAT-MAIN-006",
   "m_questNameID": 0,
   "m_questTitle": "QuestTitle_00001898",
   "m_questInfo": null,
@@ -383,7 +383,7 @@
     "m_results": [
       {
         "$type": "Imcodec.ObjectProperty.TypeCache.ResDropTable, Imcodec.ObjectProperty",
-        "m_tableName": "NV-W404-742176647"
+        "m_tableName": "MS-CAT-MAIN-006"
       }
     ]
   },
@@ -394,7 +394,7 @@
         "m_entryName": "Complete",
         "m_displayName": null,
         "m_isQuestRegistry": true,
-        "m_questName": "NV-W404-742176583",
+        "m_questName": "MS-CAT-MAIN-005",
         "m_applyNOT": false,
         "m_operator": "ROP_AND"
       }

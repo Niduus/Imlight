@@ -621,6 +621,28 @@
                 }
               ]
             }
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResAddDynaMod, Imcodec.ObjectProperty",
+            "m_dynaModClientTag": "AH_EldritchRuin_A_INT_Door_01_Room1",
+            "m_dynaModRemove": false,
+            "m_useQuestAsOriginator": false,
+            "m_dynaModState": "Open",
+            "m_zoneName": "Ahmarra/Interiors/AH_Z03I04_StormManipulator",
+            "m_bShowsObject": false,
+            "m_persist": true,
+            "m_requirements": null
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResAddDynaMod, Imcodec.ObjectProperty",
+            "m_dynaModClientTag": "AH_InvisoCollision_Room1",
+            "m_dynaModRemove": true,
+            "m_useQuestAsOriginator": false,
+            "m_dynaModState": "",
+            "m_zoneName": "Ahmarra/Interiors/AH_Z03I04_StormManipulator",
+            "m_bShowsObject": false,
+            "m_persist": true,
+            "m_requirements": null
           }
         ]
       },
@@ -1223,6 +1245,28 @@
                 }
               ]
             }
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResAddDynaMod, Imcodec.ObjectProperty",
+            "m_dynaModClientTag": "AH_EldritchRuin_A_INT_Door_Room2",
+            "m_dynaModRemove": false,
+            "m_useQuestAsOriginator": false,
+            "m_dynaModState": "Open",
+            "m_zoneName": "Ahmarra/Interiors/AH_Z03I04_StormManipulator",
+            "m_bShowsObject": false,
+            "m_persist": true,
+            "m_requirements": null
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResAddDynaMod, Imcodec.ObjectProperty",
+            "m_dynaModClientTag": "AH_InvisoCollision_Room2",
+            "m_dynaModRemove": true,
+            "m_useQuestAsOriginator": false,
+            "m_dynaModState": "",
+            "m_zoneName": "Ahmarra/Interiors/AH_Z03I04_StormManipulator",
+            "m_bShowsObject": false,
+            "m_persist": true,
+            "m_requirements": null
           }
         ]
       },

@@ -1,5 +1,5 @@
 {
-  "m_questName": "NV-W404-742176391",
+  "m_questName": "MS-CAT-MAIN-002",
   "m_questNameID": 0,
   "m_questTitle": "QuestTitle_1797A9",
   "m_questInfo": null,
@@ -185,7 +185,7 @@
     "m_results": [
       {
         "$type": "Imcodec.ObjectProperty.TypeCache.ResDropTable, Imcodec.ObjectProperty",
-        "m_tableName": "NV-W404-742176391"
+        "m_tableName": "MS-CAT-MAIN-002"
       }
     ]
   },

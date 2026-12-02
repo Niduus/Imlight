@@ -18,7 +18,8 @@ For each such encounter that a zone names as its own (zone-encounters.json) this
   * voices each line from the game's dialogue sound files: an unused voice whose name holds the creature's name, one
     voice per fight; of its files, in their order, the ones whose length fits each line's.
 
-Usage: python make_scenes.py <Server folder> <zone-encounters.json> <zone-standins.json> <out folder> [--only <regex>]
+Usage: python make_scenes.py <Server folder> <zone-encounters.json> <zone-standins.json> <out folder> [--only <regex>] [--ways-only]
+--ways-only: only open the ways between fights, building no scenes.
        [--records <Wizard404 raw folder>]   (its records' step text keys pick each quest's text file)
 zone-encounters.json and zone-standins.json come from tools\teleport-check ("encounters", "standins").
 Writes changed quest files to <out>\QuestTemplates and a report; never writes into the server.
@@ -253,9 +254,10 @@ def add_ways(goals, fights, places, ways, zone):
         t = max(0.0, min(1.0, ((p["X"] - ax) * dx + (p["Y"] - ay) * dy) / ((dx * dx + dy * dy) or 1.0)))
         return math.hypot(p["X"] - (ax + t * dx), p["Y"] - (ay + t * dy)), t
 
-    gates = [w for w in ways if not WALL.search(w["Name"])]
+    gates = [w for w in ways if not WALL.search(w["Name"]) and "standin" not in w["Name"].lower()]
     walls = [w for w in ways if WALL.search(w["Name"])]
-    if json.dumps(goals).count('"m_dynaModState": "Open"'):
+    text = json.dumps(goals)
+    if '"m_dynaModState": "Open"' in text or any(json.dumps(w["Name"]) in text for w in walls):
         return 0  # opened already (an earlier run)
     opened = 0
     for k, step in enumerate(fights[:-1]):
@@ -263,15 +265,24 @@ def add_ways(goals, fights, places, ways, zone):
             break
         a, b = places[k], places[k + 1]
         between = [(d, g) for g in gates for d, t in [dist_to_segment(g, a, b)] if 0.05 < t < 0.95 and d < 800]
+        if between:
+            gate = min(between, key=lambda x: x[0])[1]
+            near = [w for w in walls if math.hypot(w["X"] - gate["X"], w["Y"] - gate["Y"]) <= 600]
+        # A button or lever used between the two fights opens the way ("Use Enter Button"); else the fight's end.
+        use = [i for i in range(step + 1, fights[k + 1]) if goals[i].get("m_goalType") == "GOAL_TYPE_USAGE"]
         if not between:
-            continue
-        gate = min(between, key=lambda x: x[0])[1]
-        near = [w for w in walls if math.hypot(w["X"] - gate["X"], w["Y"] - gate["Y"]) <= 600]
+            # No gate: only a step that uses something says the walls on the way open (The Lost Word's wall of text
+            # and the invisible blocker behind it); after a fight alone they may be the room's own walls.
+            gate, near = None, [w for w in walls for d, t in [dist_to_segment(w, a, b)] if 0.05 < t < 0.95 and d < 800]
+            if not near or not use:
+                continue
+        step = max(use, default=step)
         results = goals[step].setdefault("m_completeResults", {"m_results": []}).setdefault("m_results", [])
         mod = lambda tag, state, remove: {"$type": T.format("ResAddDynaMod"), "m_dynaModClientTag": tag, "m_dynaModRemove": remove,
                                           "m_useQuestAsOriginator": False, "m_dynaModState": state, "m_zoneName": zone,
                                           "m_bShowsObject": False, "m_persist": True, "m_requirements": None}
-        results.append(mod(gate["Name"], "Open", False))
+        if gate:
+            results.append(mod(gate["Name"], "Open", False))
         results.extend(mod(w["Name"], "", True) for w in near)
         opened += 1
     return opened
@@ -301,6 +312,12 @@ def self_check():
     g = [{"m_completeResults": {"m_results": []}} for _ in range(6)]
     assert add_ways(g, [1, 3, 5], room, ways, "z") == 2
     assert [r["m_dynaModClientTag"] for r in g[1]["m_completeResults"]["m_results"]] == ["KM-SlidingFence instance-1", "KM-SlidingFenceBlocker instance1"]
+    # The Lost Word (AR-PreLM-ENC-001): no gate, a wall of text and a blocker between the fights; the button opens them.
+    walls = [{"Name": "AR-TextBlocker-Boss01 instance", "X": 40, "Y": -3156}, {"Name": "LM-GenericBlocker-Door01 instance", "X": -46, "Y": -4515}]
+    g = [{"m_goalType": t} for t in ("GOAL_TYPE_BOUNTY", "GOAL_TYPE_WAYPOINT", "GOAL_TYPE_USAGE", "GOAL_TYPE_WAYPOINT", "GOAL_TYPE_BOUNTY")]
+    assert add_ways(g, [0, 4], [{"X": 38, "Y": -1380}, {"X": 20, "Y": -5054}], walls, "z") == 1
+    assert [r["m_dynaModClientTag"] for r in g[2]["m_completeResults"]["m_results"]] == [w["Name"] for w in walls]
+    assert add_ways(g, [0, 4], [{"X": 38, "Y": -1380}, {"X": 20, "Y": -5054}], walls, "z") == 0
     """The rules the scenes rest on, checked on the cases they were taken from."""
     assert is_name("Hangriest Gobbler") and is_name("Deeper") and not is_name("Mmmm, marshmallow.")
     # The game's close-up of Helena in Rear Courtyard: camera at (-4297, -4229) turned 2.24 to her stand-in.
@@ -402,6 +419,8 @@ def main():
             # stand-ins; the creatures stand round the circle), else the circles in the order reached from the start.
             if stands and circles:
                 places = [min(circles, key=lambda c: math.hypot(c["X"] - s["X"], c["Y"] - s["Y"])) for s in stands]
+                # Two stand-ins by one circle (Fitzhume and his adventure stand-in) are one fight's place.
+                places = [c for i, c in enumerate(places) if i == 0 or c is not places[i - 1]]
             else:
                 places = sorted(circles or stands, key=lambda c: math.hypot(c["X"] - origin[0], c["Y"] - origin[1]))
 
@@ -415,7 +434,7 @@ def main():
                     json.dump(quest, f, indent=2, ensure_ascii=False)
                 report.append(f"{name}: {note}" + (f", {opened} gates opened by its fights" if opened else ""))
 
-            if has_scenes:
+            if has_scenes or "--ways-only" in sys.argv:
                 if opened:
                     write_quest("scenes already there")
                 continue

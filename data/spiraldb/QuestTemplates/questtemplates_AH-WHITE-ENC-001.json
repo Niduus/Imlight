@@ -795,6 +795,17 @@
                 }
               ]
             }
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResAddDynaMod, Imcodec.ObjectProperty",
+            "m_dynaModClientTag": "AH_EldritchRuin_A_INT_Door_01 instance",
+            "m_dynaModRemove": false,
+            "m_useQuestAsOriginator": false,
+            "m_dynaModState": "Open",
+            "m_zoneName": "Ahmarra/Interiors/AH_Z09I04_WeaponsStockpile",
+            "m_bShowsObject": false,
+            "m_persist": true,
+            "m_requirements": null
           }
         ]
       },
