@@ -53,6 +53,9 @@ internal static class ZoneCollision {
 
     private static readonly ConcurrentDictionary<string, Solid[]> s_solids = new(StringComparer.OrdinalIgnoreCase);
 
+    /// <summary>Lets go of every place's solids (read again when next asked), near the memory limit (ServerMemory).</summary>
+    internal static void Forget() => s_solids.Clear();
+
     /// <summary>
     /// How far a wizard standing at <paramref name="feet"/> is from the nearest solid at his height, along the ground;
     /// 0 when inside one, float.MaxValue when none is near or the zone has no collision file.
@@ -90,6 +93,11 @@ internal static class ZoneCollision {
     private static Solid[] Solids(string zonePath) {
         if (string.IsNullOrEmpty(zonePath)) {
             return [];
+        }
+
+        // Each place a bot ever stood in stayed here for good; read again when needed instead.
+        if (s_solids.Count > 96) {
+            s_solids.Clear();
         }
 
         return s_solids.GetOrAdd(zonePath, Load);

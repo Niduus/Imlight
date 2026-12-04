@@ -42,6 +42,11 @@ public static class ServerHealth {
     private static int s_lastGen0, s_lastGen1, s_lastGen2;
     private static TimeSpan s_lastQuietLog = TimeSpan.Zero;
 
+    // The memory line: every 30 minutes, however quiet the server is, so a day's log shows how its memory grows and how many
+    // places it holds (the health line only shows when it is busy).
+    private static readonly TimeSpan s_memoryInterval = TimeSpan.FromMinutes(30);
+    private static readonly Stopwatch s_sinceMemoryLine = Stopwatch.StartNew();
+
     // The speed line: every 10 minutes, the server's average CPU and how long path finding takes, with how the server was
     // built ("patchable" for Live patches, else "fast"), so both builds can be compared on one PC.
     private static readonly TimeSpan s_speedInterval = TimeSpan.FromMinutes(10);
@@ -70,6 +75,19 @@ public static class ServerHealth {
         var build = typeof(ServerHealth).Assembly.GetCustomAttribute<DebuggableAttribute>() is { IsJITOptimizerDisabled: true } ? "patchable (Live patches)" : "fast";
         Logger.Information("Speed: server built {0}; CPU {1:0.0}% of {2} cores over the last 10 minutes; {3} path searches, {4:0.00} ms each on average.",
             Logger.Args(build, cpuPercent, Environment.ProcessorCount, routes, routes == 0 ? 0 : ticks * 1000.0 / Stopwatch.Frequency / routes));
+    }
+
+    private static void MemoryLine(Process process) {
+        if (s_sinceMemoryLine.Elapsed < s_memoryInterval) {
+            return;
+        }
+
+        s_sinceMemoryLine.Restart();
+        var gc = GC.GetGCMemoryInfo();
+        Logger.Information("Memory: server {0} MB ({1} MB of objects, {2} MB of gaps), {3} places loaded; limit {4}.",
+            Logger.Args(process.PrivateMemorySize64 / 1048576, gc.HeapSizeBytes / 1048576, gc.FragmentedBytes / 1048576,
+                Imlight.CoreLib.Game.Zone.Core.Zone.LoadedPlaces,
+                MemoryLimit.LimitMb > 0 ? $"{MemoryLimit.LimitMb} MB, {MemoryLimit.FamilyBytes() / 1048576} MB used with the database and helpers" : "none"));
     }
 
     public static void Start() {
@@ -106,15 +124,19 @@ public static class ServerHealth {
                 Logger.Information(
                     "Health: server CPU {0:0}% of {1} cores, server memory {2} MB (game data {3} MB), PC memory {4:0}% used of {5} MB, "
                     + "clean-ups {6}/{7}/{8} (pause {9:0.0}%), pool threads busy {10}, waiting work {11}; after the last clean-up "
-                    + "{12} MB in use, {13} MB of gaps, {14} MB set aside.",
+                    + "{12} MB in use, {13} MB of gaps, {14} MB set aside; limit {15}.",
                     Logger.Args(cpuPercent, Environment.ProcessorCount, process.WorkingSet64 / 1048576,
                         GC.GetTotalMemory(false) / 1048576, pcLoad, gc.TotalAvailableMemoryBytes / 1048576,
                         gen0 - s_lastGen0, gen1 - s_lastGen1, gen2 - s_lastGen2, gc.PauseTimePercentage,
                         maxWorkers - freeWorkers, ThreadPool.PendingWorkItemCount,
-                        gc.HeapSizeBytes / 1048576, gc.FragmentedBytes / 1048576, gc.TotalCommittedBytes / 1048576));
+                        gc.HeapSizeBytes / 1048576, gc.FragmentedBytes / 1048576, gc.TotalCommittedBytes / 1048576,
+                        MemoryLimit.LimitMb > 0 ? $"{MemoryLimit.LimitMb} MB, {MemoryLimit.FamilyBytes() / 1048576} MB used with the database and helpers" : "none"));
             }
 
             SpeedLine(process);
+            MemoryLine(process);
+            // The memory limit (Imlight.ini [Memory] ServerLimitMB) and giving memory back near it.
+            ServerMemory.Check();
             s_lastGen0 = gen0;
             s_lastGen1 = gen1;
             s_lastGen2 = gen2;

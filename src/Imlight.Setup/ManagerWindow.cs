@@ -1548,6 +1548,7 @@ internal sealed partial class ManagerWindow : Window {
                 AutoUpdateBox(),
                 AutoInstallSwitch(),
                 InstantUpdateSwitch()),
+            IsRemote ? new Panel() : MemoryCard(),
             Fold("sliders", "What's New", "Look",
                 "Interface appearance and celestial motion preferences.",
                 SwitchRow("Moving celestial background", _movingBackground,

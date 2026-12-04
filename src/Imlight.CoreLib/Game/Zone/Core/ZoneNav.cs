@@ -49,7 +49,19 @@ internal static class ZoneNav {
             return [];
         }
 
+        // Each place a bot ever planned through stayed here for good; read again when needed instead.
+        if (s_points.Count > 128) {
+            s_points.Clear();
+        }
+
         return s_points.GetOrAdd(zonePath, Load);
+    }
+
+    /// <summary>Lets go of every place's walk points and graph (read again when next asked), near the memory limit
+    /// (ServerMemory).</summary>
+    internal static void Forget() {
+        s_points.Clear();
+        s_graphs.Clear();
     }
 
     /// <summary>

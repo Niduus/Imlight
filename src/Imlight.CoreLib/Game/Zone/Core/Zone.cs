@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -498,6 +499,7 @@ public partial class Zone : ReceiveProtocolDispatcher, IWithTimers {
         _sigilSupervisor = CreateSupervisor<ZoneSigilSupervisor>();
         _supervisors.Add(_sigilSupervisor);
 
+        NotePlaceOpened();
         Timers.StartPeriodicTimer("flush-moves", new ZONE_102_PROTOCOL.MSG_FLUSHMOVES(),
             TimeSpan.FromMilliseconds(250), TimeSpan.FromMilliseconds(250));
 
@@ -554,6 +556,7 @@ public partial class Zone : ReceiveProtocolDispatcher, IWithTimers {
     protected virtual void ReceiveZoneTransfer(ZONE_102_PROTOCOL.MSG_ZONETRANSFER message) {
         // A wizard is on the way in: the copy must not close under them while their game loads it (NoteArriving).
         NoteArriving();
+        NoteSentIn();
         if (_isLoading) {
             _pendingPlayerEvents[Sender] = message;
 
@@ -603,6 +606,7 @@ public partial class Zone : ReceiveProtocolDispatcher, IWithTimers {
     }
 
     protected override void PostStop() {
+        NotePlaceClosed();
         ZoneObjects.Unregister(Self);
         ZoneStates.Unregister(Self);
         foreach (var charId in _instancedCharIds.Values) {
@@ -755,6 +759,7 @@ public partial class Zone : ReceiveProtocolDispatcher, IWithTimers {
             Logger.Information("Zone {ZoneName} loaded in {Time}ms.", Logger.Args(ZoneName, _zoneLoadTimer.ElapsedMilliseconds));
             _isLoading = false;
             ScheduleIdleExpiryIfEmpty();
+            StartEmptyPlaceChecks();
             Context.Parent.Tell(new World.GameWorld.ZoneReady { ZonePath = ZonePath });
 
             var startMsg = new ZONE_102_PROTOCOL.MSG_ZONESTART();
