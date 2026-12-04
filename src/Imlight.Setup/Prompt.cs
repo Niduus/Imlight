@@ -72,6 +72,21 @@ internal static class Prompt {
         }
     }
 
+    /// <summary>
+    /// Asks for a new password twice and keeps asking until both match, so a typo cannot lock the owner out.
+    /// </summary>
+    internal static string AskNewSecret(string question) {
+        while (true) {
+            var first = AskSecret(question);
+            var second = AskSecret("Type the password again to confirm");
+            if (first == second) {
+                return first;
+            }
+
+            Console.WriteLine("The two passwords do not match. Please type them again.");
+        }
+    }
+
     internal static bool YesNo(string question, bool defaultValue) {
         var answer = Ask($"{question} (y/n)", defaultValue ? "y" : "n");
 

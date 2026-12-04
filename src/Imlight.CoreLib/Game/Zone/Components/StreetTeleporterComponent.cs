@@ -130,7 +130,7 @@ internal sealed partial class StreetTeleporterComponent(ZoneEntity entity) : Zon
     // 2026-11-28: "the teleporters that take you back and forth between the 2 areas do not work").
     // Of the game's ~800 objects with such a bare teleport, only these arches have no other way to go (the rest are
     // doors, boats and NPCs the zone's own teleport data or triggers send), so only teleporter arches are paired.
-    private static bool IsPairedArch(GameObjectTemplate template)
+    internal static bool IsPairedArch(GameObjectTemplate template)
         => template.m_objectName.ToString().Contains("TeleporterArch", StringComparison.OrdinalIgnoreCase)
            && TemplatePromptText.HasBareTeleport(template.m_templateID);
 

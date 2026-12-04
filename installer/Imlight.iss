@@ -79,6 +79,7 @@ begin
     'Pick a username and password for your admin account. Change the password from the default.');
   AccountPage.Add('Username:', False);
   AccountPage.Add('Password:', True);
+  AccountPage.Add('Type the password again:', True);
   AccountPage.Values[0] := 'admin';
 
   PatchPage := CreateInputQueryPage(AccountPage.ID,
@@ -102,6 +103,7 @@ begin
   if CurPageID = AccountPage.ID then begin
     AccountPage.Values[0] := ExistingSetting('Database', 'AdminAccountUsername', AccountPage.Values[0]);
     AccountPage.Values[1] := ExistingSetting('Database', 'AdminAccountPassword', AccountPage.Values[1]);
+    AccountPage.Values[2] := AccountPage.Values[1];
   end
   else if CurPageID = PatchPage.ID then
     PatchPage.Values[0] := ExistingSetting('Patch Server', 'PatchServerInternalUrl', PatchPage.Values[0])
@@ -116,6 +118,10 @@ begin
   Result := True;
   if (CurPageID = AccountPage.ID) and ((Trim(AccountPage.Values[0]) = '') or (Trim(AccountPage.Values[1]) = '')) then begin
     MsgBox('Please enter both a username and a password.', mbError, MB_OK);
+    Result := False;
+  end
+  else if (CurPageID = AccountPage.ID) and (AccountPage.Values[1] <> AccountPage.Values[2]) then begin
+    MsgBox('The two passwords do not match. Please type them again.', mbError, MB_OK);
     Result := False;
   end;
 end;

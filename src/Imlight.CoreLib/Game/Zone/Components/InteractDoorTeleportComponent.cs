@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -96,6 +97,13 @@ internal sealed class InteractDoorTeleportComponent(ZoneEntity entity)
         }
 
         if (template is not GameObjectTemplate go || go.m_objectName.IsEmpty) {
+            return false;
+        }
+
+        // A teleporter arch of a pair (DS-TeleporterArch / DS-TeleporterArch02) is the street teleporter's: its bare
+        // options made it a "bare teleporter" here, which sent both arches of the Drake Hatchery back to the Necropolis
+        // and kept the pair from ever reaching each other.
+        if (StreetTeleporterComponent.IsPairedArch(go)) {
             return false;
         }
 
@@ -241,6 +249,12 @@ internal sealed class InteractDoorTeleportComponent(ZoneEntity entity)
 
         var templateName = (Entity.Template as GameObjectTemplate)?.m_objectName.ToString();
         var placedName = (string?)Entity.Info?.m_zoneTag;
+
+        // A puzzle piece is no door, even when the zone table stored a teleport under its name.
+        if (IsPuzzlePiece(placedName, templateName)) {
+            return false;
+        }
+
         var candidates = new[] { placedName, templateName }
             .Where(name => !string.IsNullOrEmpty(name))
             .SelectMany(name => new[] {
@@ -1026,6 +1040,30 @@ internal sealed class InteractDoorTeleportComponent(ZoneEntity entity)
     }
 
     /// <summary>
+    /// Whether this object is a puzzle piece whose state opens a door somewhere else, not a door itself. The Great Spyre's
+    /// crystal stand (DS_CrystalStandGreenBlue) is one: turned to green it lets the locked door's volume take wizards to
+    /// Malistaire's Lair, but the zone table also keeps that trip under the stand's own name, so pressing the stand sent
+    /// wizards straight past the whole floor. A zone trigger needs the piece in some state and none of those triggers
+    /// travels itself; portals that hold their own trip (the Tree of Life's spirit portal) are not pieces.
+    /// </summary>
+    private bool IsPuzzlePiece(string placedName, string templateName) {
+        if (Entity.Zone?.TriggersByName is not { Count: > 0 } triggers) {
+            return false;
+        }
+
+        var names = new[] { placedName, templateName }
+            .Where(name => !string.IsNullOrEmpty(name))
+            .SelectMany(name => new[] { name, name + " instance" })
+            .ToHashSet(StringComparer.OrdinalIgnoreCase);
+        var needing = triggers.Values
+            .Where(t => t?.m_requirements?.m_requirements?.OfType<ReqTriggerObjectState>()
+                .Any(r => names.Contains(r.m_triggerObjName.ToString())) == true)
+            .ToList();
+
+        return needing.Count > 0 && needing.All(t => t.m_results?.m_results?.Any(r => r is ResTeleport) != true);
+    }
+
+    /// <summary>
     /// Whether the door's own teleport option lets this wizard in now. The game files put what opens a portal on the option
     /// itself (MS_SpiritWorldPortal: ReqTriggerObjectState "MS_SpiritWorldPortal instance" On, set by using the Tree of
     /// Life). A door with no such option, no requirements, other kinds of requirement, or one the codec cannot read stays
@@ -1034,6 +1072,10 @@ internal sealed class InteractDoorTeleportComponent(ZoneEntity entity)
     private bool OwnOptionAllows(Wizard wizard) {
         if (Imlight.CoreLib.Game.World.WorldAccess.AllOpen || Entity.Template is not GameObjectTemplate template) {
             return true;
+        }
+
+        if (IsStillSwitchedOff()) {
+            return false;
         }
 
         var options = template.m_behaviors?.OfType<InteractableBehaviorTemplate>()
@@ -1060,6 +1102,31 @@ internal sealed class InteractDoorTeleportComponent(ZoneEntity entity)
 
             return true;
         }
+    }
+
+    /// <summary>
+    /// Whether this door is placed switched off (hidden) and still is, while one of the zone's scripts switches it on later.
+    /// Malistaire's Lair keeps the portal to Merle Ambrose's office Off until the end of the fight's closing scene turns it
+    /// On; before that it stood invisible in the room and already took wizards to Ravenwood before the fight.
+    /// </summary>
+    private bool IsStillSwitchedOff() {
+        var placed = PlacedName;
+        var startState = (string?)Entity.Info?.m_startState;
+        if (string.IsNullOrEmpty(placed) || !string.Equals(startState, "Off", StringComparison.OrdinalIgnoreCase)
+            || Entity.Zone?.TriggersByName is not { Count: > 0 } triggers) {
+            return false;
+        }
+
+        var switchedOn = triggers.Values.Any(t => t?.m_results?.m_results?.OfType<ResModifyTriggerObject>()
+            .Any(r => string.Equals(r.m_triggerObjName.ToString(), placed, StringComparison.OrdinalIgnoreCase)
+                      && !string.Equals(r.m_triggerObjState.ToString(), "Off", StringComparison.OrdinalIgnoreCase)) == true);
+        if (!switchedOn) {
+            return false;
+        }
+
+        var now = Entity.Zone.ScriptState.GetObjectState(placed) ?? startState;
+
+        return string.Equals(now, "Off", StringComparison.OrdinalIgnoreCase);
     }
 
     // The name the zone's scripts know this placed door by (its zone tag, else the template's name).

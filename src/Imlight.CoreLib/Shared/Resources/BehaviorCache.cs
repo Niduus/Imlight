@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -105,6 +106,7 @@ public static class BehaviorCache {
         0x5FCFCEE4 => new ClientFishBehavior(),
         0x257E5529 => new ClientGameEffectTimerDisplayBehavior(),
         0x5CEF62AC => new ClientJewelSocketBehavior(),
+        0x5411A44A => new PetJewelBehavior(),           // Pet jewels and opals (Mighty Opal, the may cast opals).
         0x2DF06F9E => new ClientObjectRemapBehavior(),
         0x640F888B => new ClientPetGameBehavior(),
         0x75588889 => new ClientPetItemBehavior(),

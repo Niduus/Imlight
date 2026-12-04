@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -86,6 +87,14 @@ internal sealed class InteractQuestSelectComponent(ZoneEntity entity)
             yield break;
         }
 
+
+        // A trip the zone sends this object's event on (ZoneObjects EventTeleports) stays offered after its step: the
+        // Young Battledrake flies a wizard who took The Final Countdown to Dragon's Roost every time, not only for the
+        // step that uses it; after the first flight it could no longer be used.
+        if (TripEventFor(playerCharacter) is not null && FindActiveMatchingGoals(playerCharacter).Count == 0) {
+            yield return new InteractableOption { m_serviceName = ServiceName };
+            yield break;
+        }
 
         // If we did not find any quests with active usage goals, don't show the interaction option at all.
         if (_usageGoalsByQuest.Count == 0) {
@@ -373,6 +382,16 @@ internal sealed class InteractQuestSelectComponent(ZoneEntity entity)
         // One use completes every active usage goal that matches this object, across all of the
         // player's quests, each through the normal goal-completion path.
         var activeGoals = FindActiveMatchingGoals(playerCharacter);
+        if (activeGoals.Count == 0 && TripEventFor(playerCharacter) is { } tripEvent) {
+            ZoneActor.Tell(new ZONE_102_PROTOCOL.MSG_POSTEVENT {
+                EventName = tripEvent,
+                PlayerActor = playerActor,
+                PlayerGameObject = playerObject,
+            });
+
+            return;
+        }
+
         if (activeGoals.Count == 0 || (playerCharacter is not null && _collectedBy.Contains(playerCharacter.CharId) && !IsTravel)) {
             return;
         }
@@ -433,6 +452,30 @@ internal sealed class InteractQuestSelectComponent(ZoneEntity entity)
         else {
             ShowUsedLook(playerActor, activeGoals);
         }
+    }
+
+    /// <summary>
+    /// The event of this object's options that the zone turns into a trip for this wizard (ZoneObjects EventTeleports
+    /// with no WhileOnGoal: the wizard has taken or finished its WhileOnQuest), or null.
+    /// </summary>
+    private string TripEventFor(Wizard wizard) {
+        if (wizard is null || Entity.Template is not GameObjectTemplate template
+            || Entity.Zone?.Extras?.EventTeleports is not { Count: > 0 } trips) {
+            return null;
+        }
+
+        var events = InteractObjectStateComponent.GetQuestEvents(template).ToHashSet(StringComparer.Ordinal);
+        foreach (var trip in trips) {
+            if (trip?.Event is null || !events.Contains(trip.Event) || !string.IsNullOrEmpty(trip.WhileOnGoal)) {
+                continue;
+            }
+
+            if (string.IsNullOrEmpty(trip.WhileOnQuest) || wizard.HasQuest(trip.WhileOnQuest) || wizard.HasCompletedQuest(trip.WhileOnQuest)) {
+                return trip.Event;
+            }
+        }
+
+        return null;
     }
 
     // A thing that must stay after a use that counts: a teleporter (the area's own way around), or the only thing of its

@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -105,6 +106,9 @@ public class Account {
     public ulong FirstLoginMachineId { get; set; }
     public int PurchasedCharacterSlots { get; set; }
     public int Crowns { get; set; }
+    // How many of the crowns the [Character] StartingCrowns setting gave this account, so a changed setting moves the
+    // balance by the difference. Null on accounts from before it was kept.
+    public int? CrownsFromSetting { get; set; }
     public AccountSharedBank SharedBank { get; set; } = new();
 
     public List<Mail> GiftMailbox { get; set; } = new();
@@ -364,6 +368,13 @@ public class Account {
     public bool SetCrowns(int crownsAmount) {
         this.Crowns = crownsAmount;
         return AccountCollection.UpdateCrowns(this.AccountId, crownsAmount);
+    }
+
+    /// <summary>Sets the crowns and how many of them the StartingCrowns setting gave (see <see cref="CrownsFromSetting"/>).</summary>
+    public bool SetCrowns(int crownsAmount, int fromSetting) {
+        this.Crowns = crownsAmount;
+        this.CrownsFromSetting = fromSetting;
+        return AccountCollection.UpdateCrowns(this.AccountId, crownsAmount, fromSetting);
     }
 
     public bool AddMail(Mail mail) {

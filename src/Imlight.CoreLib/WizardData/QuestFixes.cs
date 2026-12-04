@@ -29,8 +29,9 @@ public static class QuestFixes {
     // lacked. Type "add" or "remove"; the rest as the game's ResAddDynaMod has them.
     private sealed record Mod(string Type, string Tag, string Zone, string State, bool Shows, bool Remove, bool Persist);
 
+    // Tally: the text key the step's target is named by (its tally text), where the capture names the wrong thing.
     private sealed record Entry(string Quest, string Goal, string Tag, bool Replace, List<Line> Lines, int Count,
-        List<Mod> Start = null);
+        List<Mod> Start = null, string Tally = null);
 
     private static readonly JsonSerializerOptions s_options = new() {
         PropertyNameCaseInsensitive = true,
@@ -51,7 +52,7 @@ public static class QuestFixes {
                 .GroupBy(q => (string) q.m_questName, StringComparer.OrdinalIgnoreCase)
                 .ToDictionary(g => g.Key, g => g.First(), StringComparer.OrdinalIgnoreCase);
 
-            int lines = 0, counts = 0, mods = 0;
+            int lines = 0, counts = 0, mods = 0, tallies = 0;
             foreach (var entry in entries) {
                 if (entry?.Quest is null || !byName.TryGetValue(entry.Quest, out var quest)) {
                     continue;
@@ -77,6 +78,12 @@ public static class QuestFixes {
                         counts++;
                     }
 
+                    if (goal is not null && !string.IsNullOrEmpty(entry.Tally)) {
+                        goal.m_tallyCounter ??= new TallyCounterTemplate { m_percentChance = 1f, m_descriptor = "", m_descriptor2 = "", m_tallyResults = new ResultList() };
+                        goal.m_tallyCounter.m_descriptor = entry.Tally;
+                        tallies++;
+                    }
+
                     if (entry.Lines is { Count: > 0 } && !string.IsNullOrEmpty(entry.Tag)) {
                         lines += AddLines(quest, goal, entry);
                     }
@@ -89,8 +96,8 @@ public static class QuestFixes {
                 }
             }
 
-            Logger.Information("Quest fixes: {0} dialog lines, {1} defeat counts and {2} quest-start dynamods set to the game's own.",
-                Logger.Args(lines, counts, mods));
+            Logger.Information("Quest fixes: {0} dialog lines, {1} defeat counts, {2} quest-start dynamods and {3} step names set to the game's own.",
+                Logger.Args(lines, counts, mods, tallies));
         } catch (Exception ex) {
             Logger.Warning("Quest fixes could not be applied: {0}", Logger.Args(ex.Message));
         }
