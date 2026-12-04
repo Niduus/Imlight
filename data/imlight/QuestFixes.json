@@ -1,8 +1,10 @@
 // Repairs to captured quests, checked against the real game's quest files (Wizard404). Made by
 // /mnt/project-files/imlight/quests/main-quests-arc1/fixgen.py (thread "Check main quests: Arc 1", Niduus 2026-10-31).
 // lines: dialog added to a quest ("goal" missing) or a step, under "tag"; "replace" swaps the whole dialog.
-// count: how many creatures a defeat step needs. See src/Imlight.CoreLib/WizardData/QuestFixes.cs.
+// count: how many creatures a defeat step needs. tally: the text key the step's target is named by.
+// See src/Imlight.CoreLib/WizardData/QuestFixes.cs.
 [
+  {"quest": "DS-ACAD-C01-003", "goal": "Goal", "tally": "WizQst1ED8A_00000004"},
   {"quest": "WC-UNICORN-MAIN-003", "tag": "Underway", "lines": [{"persona": "WC-ST01-NPC01_Persona", "text": "Please go speak to Lady Oriel in the Hedge Maze at the end of Unicorn Way.", "sound": "|Sound_Dialogue_001|WorldData|Sound/Dialogue/CerenNightchant_001_15.mp3", "picture": "GUI/NpcPortraits/Art_Portrait_Boy_Life02.dds", "actor": 38121}]},
   {"quest": "WC-UNICORN-MAIN-004", "tag": "Underway", "lines": [{"persona": "WC-ST01-NPC02_Persona", "text": "There is little time to waste. Dispel the Bone Cages and carefully collect Fairy Dust from the Dark Fairies.", "sound": "|Sound_Dialogue_001|WorldData|Sound/Dialogue/LadyOriel_001_08.mp3", "picture": "GUI/NpcPortraits/Portrait_Seraph_Aerial_B_NPC.dds", "actor": 38123}]},
   {"quest": "WC-UNICORN-MAIN-007", "tag": "Underway", "lines": [{"persona": "WC-ST01-NPC01_Persona", "text": "That evil old tyrant, Rattlebones, has to be in the Archives. Go stop him. Quick!", "sound": "|Sound_Dialogue_001|WorldData|Sound/Dialogue/CerenNightchant_001_20.mp3", "picture": "GUI/NpcPortraits/Art_Portrait_Boy_Life02.dds", "actor": 38121}]},

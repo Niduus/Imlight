@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -552,6 +553,13 @@ public static class AccountCollection {
     public static bool UpdateCrowns(ulong accountId, int crownsAmount) {
         return UpdateAccount(accountId, acc => {
             acc.Crowns = crownsAmount;
+        });
+    }
+
+    public static bool UpdateCrowns(ulong accountId, int crownsAmount, int fromSetting) {
+        return UpdateAccount(accountId, acc => {
+            acc.Crowns = crownsAmount;
+            acc.CrownsFromSetting = fromSetting;
         });
     }
 

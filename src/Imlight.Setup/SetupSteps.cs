@@ -1028,7 +1028,7 @@ internal sealed class SetupSteps : IDisposable {
         var username = _options.Unattended ? "admin" : Prompt.Ask("Admin account username", "admin");
         var password = _options.AdminPassword
             ?? (_options.Unattended ? throw new SetupException("Pass --admin-password when running setup unattended.")
-                                    : Prompt.AskSecret("Admin account password"));
+                                    : Prompt.AskNewSecret("Admin account password"));
         var lines = File.ReadAllLines(ConfigFile).ToList();
         IniFile.Set(lines, "Database", "AdminAccountUsername", username);
         IniFile.Set(lines, "Database", "AdminAccountPassword", password);

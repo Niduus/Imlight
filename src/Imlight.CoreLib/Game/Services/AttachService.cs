@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -433,22 +434,59 @@ internal class AttachService(SessionActor sessionActor) : MessageService(session
     }
 
     // [Character] StartingCrowns: crowns every wizard starts with. RefillCrowns: crowns go back up to that
-    // amount every time the wizard arrives somewhere.
+    // amount every time the wizard arrives somewhere. A changed StartingCrowns moves every account by the difference
+    // at its next login or zone change, down as well as up.
     private static bool s_waitForCriticalObjects => ConfigurationManager.GetValue("Game Server.WaitForCriticalObjects", false);
     private static int s_startingCrowns => Math.Max(0, ConfigurationManager.GetValue("Character.StartingCrowns", 100_000_000));
     private static bool s_refillCrowns => ConfigurationManager.GetValue("Character.RefillCrowns", true);
+
+    // What StartingCrowns was before the server kept what it gave: an account holding at least this got it from there.
+    private const int OLD_STARTING_CROWNS = 100_000_000;
 
     private void GiveCrowns() {
         // The crown shop, seamstress and packs spend the account's crowns, so that is the one balance. A wizard
         // from before kept their own; the larger of the two carries over.
         var account = _wizard.Account;
         var crowns = Math.Max(account?.Crowns ?? 0, _wizard.Crowns);
-        if (!_wizard.StartingCrownsGiven || (s_refillCrowns && crowns < s_startingCrowns)) {
-            crowns = Math.Max(crowns, s_startingCrowns);
+        var setting = s_startingCrowns;
+        if (account is null) {
+            if (!_wizard.StartingCrownsGiven || (s_refillCrowns && crowns < setting)) {
+                crowns = Math.Max(crowns, setting);
+            }
         }
+        else {
+            // The setting's crowns are a gift on top of what the account earned or bought: lowering the setting (or
+            // setting it to 0) takes back the difference, and raising it gives the difference. Before, the balance
+            // only ever went up, so an account kept the 100,000,000 default whatever the setting said.
+            // Once the account keeps that number, its own balance is the one (a second wizard's old copy no longer
+            // carries over).
+            int given;
+            if (account.CrownsFromSetting is { } known) {
+                given = known;
+                crowns = account.Crowns;
+            }
+            else if (crowns >= OLD_STARTING_CROWNS) {
+                given = setting > OLD_STARTING_CROWNS && crowns >= setting ? setting : OLD_STARTING_CROWNS;
+            }
+            else {
+                if (!_wizard.StartingCrownsGiven) {
+                    crowns = Math.Max(crowns, setting);
+                }
 
-        if (account is not null && account.Crowns != crowns) {
-            account.SetCrowns(crowns);
+                given = setting;
+            }
+
+            if (given != setting) {
+                crowns = (int) Math.Clamp((long) crowns + setting - given, 0, int.MaxValue);
+            }
+
+            if (s_refillCrowns && crowns < setting) {
+                crowns = setting;
+            }
+
+            if (account.Crowns != crowns || account.CrownsFromSetting != setting) {
+                account.SetCrowns(crowns, setting);
+            }
         }
 
         if (_wizard.Crowns != crowns || !_wizard.StartingCrownsGiven) {

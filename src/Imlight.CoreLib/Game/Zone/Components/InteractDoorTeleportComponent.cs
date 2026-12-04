@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -96,6 +97,13 @@ internal sealed class InteractDoorTeleportComponent(ZoneEntity entity)
         }
 
         if (template is not GameObjectTemplate go || go.m_objectName.IsEmpty) {
+            return false;
+        }
+
+        // A teleporter arch of a pair (DS-TeleporterArch / DS-TeleporterArch02) is the street teleporter's: its bare
+        // options made it a "bare teleporter" here, which sent both arches of the Drake Hatchery back to the Necropolis
+        // and kept the pair from ever reaching each other.
+        if (StreetTeleporterComponent.IsPairedArch(go)) {
             return false;
         }
 
