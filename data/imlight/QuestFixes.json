@@ -2,8 +2,10 @@
 // /mnt/project-files/imlight/quests/main-quests-arc1/fixgen.py (thread "Check main quests: Arc 1", Niduus 2026-10-31).
 // lines: dialog added to a quest ("goal" missing) or a step, under "tag"; "replace" swaps the whole dialog.
 // count: how many creatures a defeat step needs. tally: the text key the step's target is named by.
+// legacy: a quest kept as legacy on purpose; never offered, only given by an admin (.quest grant).
 // See src/Imlight.CoreLib/WizardData/QuestFixes.cs.
 [
+  {"quest": "WC-ST03-C02-001", "legacy": true},
   {"quest": "DS-ACAD-C01-003", "goal": "Goal", "tally": "WizQst1ED8A_00000004"},
   {"quest": "WC-UNICORN-MAIN-003", "tag": "Underway", "lines": [{"persona": "WC-ST01-NPC01_Persona", "text": "Please go speak to Lady Oriel in the Hedge Maze at the end of Unicorn Way.", "sound": "|Sound_Dialogue_001|WorldData|Sound/Dialogue/CerenNightchant_001_15.mp3", "picture": "GUI/NpcPortraits/Art_Portrait_Boy_Life02.dds", "actor": 38121}]},
   {"quest": "WC-UNICORN-MAIN-004", "tag": "Underway", "lines": [{"persona": "WC-ST01-NPC02_Persona", "text": "There is little time to waste. Dispel the Bone Cages and carefully collect Fairy Dust from the Dark Fairies.", "sound": "|Sound_Dialogue_001|WorldData|Sound/Dialogue/LadyOriel_001_08.mp3", "picture": "GUI/NpcPortraits/Portrait_Seraph_Aerial_B_NPC.dds", "actor": 38123}]},
