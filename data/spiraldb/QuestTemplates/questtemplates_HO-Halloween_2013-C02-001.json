@@ -54,7 +54,7 @@
                   "m_cameraOffsetZ": 124.3677,
                   "m_pitch": 0.1572734,
                   "m_yaw": -0.04096452,
-                  "m_roll": -1.549721E-06,
+                  "m_roll": -1.549721e-06,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
@@ -121,7 +121,7 @@
                   "m_cameraOffsetZ": 124.3677,
                   "m_pitch": 0.1572734,
                   "m_yaw": -0.0409494,
-                  "m_roll": -9.775162E-06,
+                  "m_roll": -9.775162e-06,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
@@ -379,7 +379,7 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Name\u0027s Tarley. My brother, Carley, and I were farming these caves but everything went haywire and now he\u0027s trapped!",
+                "m_dialog": "Name's Tarley. My brother, Carley, and I were farming these caves but everything went haywire and now he's trapped!",
                 "m_picture": "GUI/NpcPortraits/Art_Portrait_Gardening_Mole4.dds",
                 "m_soundFile": "Sound/Dialogue/Tarley_HOL_05.mp3",
                 "m_action": "",
@@ -513,7 +513,7 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "However, I don\u0027t know if our process was flawed, or maybe this cave is cursed, but our crops ripened into pure evil.",
+                "m_dialog": "However, I don't know if our process was flawed, or maybe this cave is cursed, but our crops ripened into pure evil.",
                 "m_picture": "GUI/NpcPortraits/Art_Portrait_Gardening_Mole4.dds",
                 "m_soundFile": "Sound/Dialogue/Tarley_HOL_07.mp3",
                 "m_action": "",
@@ -647,7 +647,7 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Now the rest of the Dynamite we need to clear the blockage is surrounded by Bloodbats. Please, you\u0027ve got to get that Dynamite!",
+                "m_dialog": "Now the rest of the Dynamite we need to clear the blockage is surrounded by Bloodbats. Please, you've got to get that Dynamite!",
                 "m_picture": "GUI/NpcPortraits/Art_Portrait_Gardening_Mole4.dds",
                 "m_soundFile": "Sound/Dialogue/Tarley_HOL_09.mp3",
                 "m_action": "",
@@ -1052,7 +1052,7 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "The Bloodbats weren\u0027t after our veggies. The veggies were after the Bloodbats!",
+                "m_dialog": "The Bloodbats weren't after our veggies. The veggies were after the Bloodbats!",
                 "m_picture": "GUI/NpcPortraits/Art_Portrait_Gardening_Mole4.dds",
                 "m_soundFile": "Sound/Dialogue/Tarley_HOL_14.mp3",
                 "m_action": "",
@@ -1119,7 +1119,7 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "The crops are evil, Wizard! Please, you\u0027ve got to clear the blockage and rescue my dear brother!",
+                "m_dialog": "The crops are evil, Wizard! Please, you've got to clear the blockage and rescue my dear brother!",
                 "m_picture": "GUI/NpcPortraits/Art_Portrait_Gardening_Mole4.dds",
                 "m_soundFile": "Sound/Dialogue/Tarley_HOL_15.mp3",
                 "m_action": "",
@@ -1287,7 +1287,7 @@
                   "m_cameraOffsetZ": -655.171,
                   "m_pitch": 0.04778504,
                   "m_yaw": -1.452397,
-                  "m_roll": -9.536744E-07,
+                  "m_roll": -9.536744e-07,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
@@ -1612,7 +1612,7 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "This isn\u0027t just some cave system, Wizard, it\u0027s a burrow... Nosferabbit\u0027s Burrow! Surely you\u0027ve heard the tale, no?",
+                "m_dialog": "This isn't just some cave system, Wizard, it's a burrow... Nosferabbit's Burrow! Surely you've heard the tale, no?",
                 "m_picture": "GUI/NpcPortraits/Art_Portrait_Gardening_Mole3.dds",
                 "m_soundFile": "Sound/Dialogue/Carley_HOL_04.mp3",
                 "m_action": "",
@@ -1931,7 +1931,7 @@
                   "m_cameraOffsetZ": -1714.401,
                   "m_pitch": 0.1577847,
                   "m_yaw": 1.0976,
-                  "m_roll": -2.384186E-07,
+                  "m_roll": -2.384186e-07,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
@@ -1998,7 +1998,7 @@
                   "m_cameraOffsetZ": -1703.271,
                   "m_pitch": 0.04778385,
                   "m_yaw": 1.127598,
-                  "m_roll": -9.536744E-07,
+                  "m_roll": -9.536744e-07,
                   "m_cameraShakeType": "Thud",
                   "m_cameraShakeDuration": 1,
                   "m_cameraShakeAmplitude": 0,
@@ -2065,7 +2065,7 @@
                   "m_cameraOffsetZ": -1571.677,
                   "m_pitch": 0.04778385,
                   "m_yaw": 1.127613,
-                  "m_roll": -2.074242E-05,
+                  "m_roll": -2.074242e-05,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
@@ -2807,17 +2807,6 @@
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "10_WizardQuestGoalsTalkNPC"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "10_WizardQuestGoalsTalkNPC"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
         "11_WizardQuestGoals00000137"
       ],
       "m_completeQuest": false,
@@ -2848,6 +2837,17 @@
     {
       "m_goalsAND": [
         "13_WizardQuestGoalsKill"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "10_WizardQuestGoalsTalkNPC"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 1
+    },
+    {
+      "m_goalsAND": [
+        "10_WizardQuestGoalsTalkNPC"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [],

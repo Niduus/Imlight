@@ -435,7 +435,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "LM_Z07_Heap",
+        "m_descriptor": "Heap",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {

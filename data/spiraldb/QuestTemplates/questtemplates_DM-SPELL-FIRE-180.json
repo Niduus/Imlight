@@ -52,7 +52,7 @@
                 "m_requirements": null,
                 "m_dialog": "Beast tamer, you? I don't know. These are no ordinary animals. Demoxen are accursed creatures, angry enough to fight off the Weres of the Howling Lands.",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Human_Outsider_B_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Augustus_DM-SPELL_001.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Augustus_DM-SPELL_001.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1687259,
@@ -69,7 +69,7 @@
                 "m_requirements": null,
                 "m_dialog": "It takes <italics>strength </italics>and <italics>compassion </italics>and a certain <italics>magic touch</italics> to make them warm up to you. And if they don't, well, you die.",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Human_Outsider_B_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Augustus_DM-SPELL_002.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Augustus_DM-SPELL_002.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1687259,
@@ -86,7 +86,7 @@
                 "m_requirements": null,
                 "m_dialog": "There is a grazing spot nearby if you want to try your hand; I'll take you and your cat friend there.",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Human_Outsider_B_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Augustus_DM-SPELL_003.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Augustus_DM-SPELL_003.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1687259,
@@ -103,7 +103,7 @@
                 "m_requirements": null,
                 "m_dialog": "If you fail and somehow survive and are still foolish enough to try again, just come talk to me. I'll bring you back to fail once more.",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Human_Outsider_B_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Augustus_DM-SPELL_004.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Augustus_DM-SPELL_004.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1687259,
@@ -171,7 +171,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Wild Demoxen",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00005015",
         "m_count": 1,
         "m_tallyResults": {
@@ -191,7 +191,9 @@
       "m_goalName": "3_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "DM_Dox_A_02.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -237,7 +239,7 @@
                 "m_requirements": null,
                 "m_dialog": "<ITALICS>*Friendly Demonic Moo*</ITALICS>",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Dox_Base_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Demoxen_DM-SPELL_002.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Demoxen_DM-SPELL_002.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1687260,
@@ -333,10 +335,10 @@
                 "m_requirements": null,
                 "m_dialog": "Vexxors are spawned from Dasein's stress; they are physical manifestations of frustration.",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_WarriorF_F_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_022.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_022.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1687255,
+                "m_actorTemplateID": 1687256,
                 "m_cameraName": ""
               },
               {
@@ -350,10 +352,10 @@
                 "m_requirements": null,
                 "m_dialog": "So overcome them, show your drive.",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_WarriorF_F_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_023.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_023.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1687255,
+                "m_actorTemplateID": 1687256,
                 "m_cameraName": ""
               }
             ]
@@ -381,7 +383,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Vexxor",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00004124",
         "m_count": 1,
         "m_tallyResults": {
@@ -401,7 +403,9 @@
       "m_goalName": "7_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "NV_Irks_Base_C_06.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -447,10 +451,10 @@
                 "m_requirements": null,
                 "m_dialog": "Your ambition is unhindered as always, Wizard, but these cards are not simply about the positive implications of a fortune.",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_WarriorF_F_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_025.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_025.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1687255,
+                "m_actorTemplateID": 1687256,
                 "m_cameraName": ""
               },
               {
@@ -464,10 +468,10 @@
                 "m_requirements": null,
                 "m_dialog": "There are downsides to ambition and ramifications to its absence. And there is no better place to demonstrate both than on Dragonspyre.",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_WarriorF_F_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_026.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_026.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1687255,
+                "m_actorTemplateID": 1687256,
                 "m_cameraName": ""
               },
               {
@@ -481,10 +485,10 @@
                 "m_requirements": null,
                 "m_dialog": "I shall see you there.",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_WarriorF_F_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_027.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_027.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1687255,
+                "m_actorTemplateID": 1687256,
                 "m_cameraName": ""
               }
             ]
@@ -542,10 +546,10 @@
                 "m_requirements": null,
                 "m_dialog": "The fallen world. A society destroyed not by invaders, but by itself. Dragonspyre's leaders drove forth to raise a Titan, their ambition blinding them.",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_WarriorF_F_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_028.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_028.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1687255,
+                "m_actorTemplateID": 1687264,
                 "m_cameraName": ""
               },
               {
@@ -559,10 +563,10 @@
                 "m_requirements": null,
                 "m_dialog": "But this was no quick process, not an instant flash of fire and the world ended. It took years of planning and research and promising.",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_WarriorF_F_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_029.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_029.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1687255,
+                "m_actorTemplateID": 1687264,
                 "m_cameraName": ""
               },
               {
@@ -576,10 +580,10 @@
                 "m_requirements": null,
                 "m_dialog": "And, well, see for yourself. Dragonspyre is forever haunted by its mistakes. In that hall is where ambition and indolence collided...",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_WarriorF_F_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_030.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_030.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1687255,
+                "m_actorTemplateID": 1687264,
                 "m_cameraName": ""
               },
               {
@@ -593,10 +597,10 @@
                 "m_requirements": null,
                 "m_dialog": "Once you are done there, find me in the Dragon's Roost.",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_WarriorF_F_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_031.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_031.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1687255,
+                "m_actorTemplateID": 1687264,
                 "m_cameraName": ""
               }
             ]
@@ -661,7 +665,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Rising Dragon",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00005016",
         "m_count": 1,
         "m_tallyResults": {
@@ -681,7 +685,9 @@
       "m_goalName": "11_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "DM_AV_Wyrm_BroodB_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -727,10 +733,10 @@
                 "m_requirements": null,
                 "m_dialog": "Now that your spell has shape and meaning, all it needs is fire. Thus here we are, in the very lair of the Fire Titan.",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_WarriorF_F_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_032.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_032.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1687255,
+                "m_actorTemplateID": 1687265,
                 "m_cameraName": ""
               },
               {
@@ -744,10 +750,10 @@
                 "m_requirements": null,
                 "m_dialog": "Step forth and call out for the power of the Chariot...",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_WarriorF_F_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_033.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_033.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1687255,
+                "m_actorTemplateID": 1687265,
                 "m_cameraName": ""
               }
             ]
@@ -842,10 +848,10 @@
                 "m_requirements": null,
                 "m_dialog": "It worked. We inscribed old, lost magic from before the days of the written word into a modern Spell Card.",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_WarriorF_F_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_034.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_034.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1687255,
+                "m_actorTemplateID": 1687265,
                 "m_cameraName": ""
               },
               {
@@ -859,10 +865,10 @@
                 "m_requirements": null,
                 "m_dialog": "I know this may have been a divergence from your goals, my friend, but I hope that spell drives you down the rest of your path.",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_WarriorF_F_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_035.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_035.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1687255,
+                "m_actorTemplateID": 1687265,
                 "m_cameraName": ""
               }
             ]
@@ -1084,7 +1090,7 @@
             "m_requirements": null,
             "m_dialog": "Wizard! There you are! You caused quite the panic in the Arcanum rushing off as you did, so they sent the Cabal out to find you.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_WarriorF_F_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_001.mp3",
+            "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_001.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1687255,
@@ -1101,7 +1107,7 @@
             "m_requirements": null,
             "m_dialog": "Yes, I realize you don't require any help, but perhaps a little knowledge wouldn't hurt, huh? As you know, I leave copies of myself on many worlds.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_WarriorF_F_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_002.mp3",
+            "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_002.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1687255,
@@ -1118,7 +1124,7 @@
             "m_requirements": null,
             "m_dialog": "Including this one. Hello. And in my time here, I have learned things about their peculiar fortunetelling cards.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_WarriorF_F_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_003.mp3",
+            "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_003.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1687255,
@@ -1135,7 +1141,7 @@
             "m_requirements": null,
             "m_dialog": "The cards are inspired by the abject knowledge of the Scholomance, knowledge of the soul derived from drilling down into its spiritual depths.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_WarriorF_F_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_004.mp3",
+            "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_004.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1687255,
@@ -1152,7 +1158,7 @@
             "m_requirements": null,
             "m_dialog": "There are perhaps more civilized ways to achieve these results and turn these fortune cards into spell cards. The Chariot for instance.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_WarriorF_F_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_005.mp3",
+            "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_005.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1687255,
@@ -1169,7 +1175,7 @@
             "m_requirements": null,
             "m_dialog": "A card that means drive, ambition and the will to achieve it, to exert your dreams into the world; what a spell that would make, no?",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_WarriorF_F_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_006.mp3",
+            "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_006.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1687255,
@@ -1186,7 +1192,7 @@
             "m_requirements": null,
             "m_dialog": "But to craft with these ancient magicks requires ritual more than ingredients; you need components gathered through experience.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_WarriorF_F_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_007.mp3",
+            "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_007.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1687255,
@@ -1203,7 +1209,7 @@
             "m_requirements": null,
             "m_dialog": "We must give shape to the ineffable, then battle ambition itself - both positive and negative - and at last baptize the spell in elemental Fire.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_WarriorF_F_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_008.mp3",
+            "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_008.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1687255,
@@ -1220,7 +1226,7 @@
             "m_requirements": null,
             "m_dialog": "Regarding the first step, the native Demoxen the Outsiders tame to drive their wagons seem a good Chariot to me.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_WarriorF_F_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_009.mp3",
+            "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_009.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1687255,
@@ -1237,7 +1243,7 @@
             "m_requirements": null,
             "m_dialog": "Perhaps the local Beastmaster can help you tame one.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_WarriorF_F_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_010.mp3",
+            "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Copy_Qhat_DM-SPELL_010.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1687255,

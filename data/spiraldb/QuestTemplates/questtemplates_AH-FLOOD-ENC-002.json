@@ -730,7 +730,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Eldritch Warrior",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00005147",
         "m_count": 1,
         "m_tallyResults": {
@@ -750,7 +750,9 @@
       "m_goalName": "2_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "AH_Khrulhu_Soldier_A_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -1103,7 +1105,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Lapona Kelekel",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00005148",
         "m_count": 1,
         "m_tallyResults": {
@@ -1123,7 +1125,9 @@
       "m_goalName": "4_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "AH_Khrulhu_PriestF_A_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     }

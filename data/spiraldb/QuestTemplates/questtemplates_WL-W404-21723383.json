@@ -896,7 +896,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "WL_Z05_I08_WestClearing",
+        "m_descriptor": "WizardZone_00001660",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -1158,7 +1158,7 @@
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "WL-EUC-NPC02-A",
+            "m_personaName": "WL-WOBB-NPC10_Persona",
             "m_nameOverride": "NPCs_01749374",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -1170,12 +1170,12 @@
             "m_soundFile": "|Sound_Dialogue|WorldData|Sound/Dialogue/Morp_WL-WOBB_039.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1560328,
+            "m_actorTemplateID": 1594096,
             "m_cameraName": ""
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "WL-EUC-NPC02-A",
+            "m_personaName": "WL-WOBB-NPC10_Persona",
             "m_nameOverride": "NPCs_01749374",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -1187,7 +1187,7 @@
             "m_soundFile": "|Sound_Dialogue|WorldData|Sound/Dialogue/Morp_WL-WOBB_040.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1560328,
+            "m_actorTemplateID": 1594096,
             "m_cameraName": ""
           },
           {

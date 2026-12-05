@@ -464,7 +464,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM-HEAP-NPC03e",
+                "m_personaName": "LM-TELOS-NPC10-D_Persona",
                 "m_nameOverride": "WizardNPC_00000943",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -476,7 +476,7 @@
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Dog_Tracy_LM-TELOS_057.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487540,
+                "m_actorTemplateID": 1487584,
                 "m_cameraName": ""
               },
               {
@@ -519,7 +519,7 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Horse_Explorer_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -637,7 +637,7 @@
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-HEAP-NPC03e",
+            "m_personaName": "LM-TELOS-NPC10-D_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -649,7 +649,7 @@
             "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Dog_Tracy_LM-TELOS_056.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1487540,
+            "m_actorTemplateID": 1487584,
             "m_cameraName": ""
           },
           {

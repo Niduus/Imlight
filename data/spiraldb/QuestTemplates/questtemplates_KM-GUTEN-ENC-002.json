@@ -741,7 +741,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Peach Gobbler",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00003695",
         "m_count": 1,
         "m_tallyResults": {
@@ -761,7 +761,9 @@
       "m_goalName": "2_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "KM_Gobbler_Fruit_B_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -1496,7 +1498,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Cherry Gobbler",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00003696",
         "m_count": 1,
         "m_tallyResults": {
@@ -1516,7 +1518,9 @@
       "m_goalName": "4_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "KM_Gobbler_Fruit_A_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -1869,7 +1873,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Nana",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00003656",
         "m_count": 1,
         "m_tallyResults": {
@@ -1889,7 +1893,9 @@
       "m_goalName": "6_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "KM_Hamster_ImperfectF_A_02.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     }

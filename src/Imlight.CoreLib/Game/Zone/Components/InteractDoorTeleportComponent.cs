@@ -128,7 +128,7 @@ internal sealed class InteractDoorTeleportComponent(ZoneEntity entity)
             return [new InteractableOption { m_serviceName = ServiceName }];
         }
 
-        if (!TryResolveTeleport(out _) && !TryQuestStepTeleport(playerCharacter, out _) && !TryReturnTeleport(playerCharacter, out _)) {
+        if (!TryNamedTargetSpot(out _, out _) && !TryResolveTeleport(out _) && !TryQuestStepTeleport(playerCharacter, out _) && !TryReturnTeleport(playerCharacter, out _)) {
             return [];
         }
         if (!OwnOptionAllows(playerCharacter)) {
@@ -168,6 +168,14 @@ internal sealed class InteractDoorTeleportComponent(ZoneEntity entity)
                 Entity.ExecuteResults(results, playerActor, playerObject, trigger.m_triggerName);
                 return;
             }
+        }
+
+        if (TryNamedTargetSpot(out var targetSpot, out var targetName)) {
+            Logger.Information("Transport interaction: {0} in {1} goes to {2}, the zone's spot named for it.",
+                Logger.Args(PlacedName, Entity.Zone?.ZonePath, targetName));
+            playerActor.Tell(new CHARACTER_103_PROTOCOL.MSG_DOTELEPORTEFFECTS(), ActorRefs.NoSender);
+            playerActor.Tell(new CHARACTER_103_PROTOCOL.MSG_MOVEINZONE { Location = targetSpot }, ActorRefs.NoSender);
+            return;
         }
 
         if (IsTransportMesh()
@@ -210,6 +218,41 @@ internal sealed class InteractDoorTeleportComponent(ZoneEntity entity)
             ByZoneDoor = true,
             OwnerCharId = playerCharacter.CharId
         });
+    }
+
+    private static readonly System.Text.RegularExpressions.Regex s_numberedWay
+        = new(@"(?<n>\d+)[-_ ]*(?<dir>up|down)$", System.Text.RegularExpressions.RegexOptions.IgnoreCase);
+
+    /// <summary>
+    /// A climb whose object is numbered with its way ("LM_VolcanoVineTeleporter1-UP") goes to the zone's one spot named
+    /// with the same number and way ("Target location-1-up"), within the zone. The Volcano Climb's vines have no teleport
+    /// of their own and fell back to the zone's exit: up a vine landed in Ursai Village (MoMisGrand, 2026-12-04).
+    /// </summary>
+    internal static string NumberedWay(string name)
+        => s_numberedWay.Match((name ?? "").Replace(" instance", "", StringComparison.OrdinalIgnoreCase).Trim()) is { Success: true } m
+            ? m.Groups["n"].Value.TrimStart('0') + "-" + m.Groups["dir"].Value.ToLowerInvariant()
+            : null;
+
+    private bool TryNamedTargetSpot(out string spot, out string spotName) {
+        spot = spotName = null;
+        var way = NumberedWay(PlacedName);
+        if (way is null) {
+            return false;
+        }
+
+        var matches = (Entity.Zone?.ZoneData?.m_locationList ?? [])
+            .Where(l => l is not null && NumberedWay(l.m_locName) == way)
+            .ToList();
+        if (matches.Count != 1) {
+            return false;
+        }
+
+        var l = matches[0];
+        spotName = l.m_locName;
+        spot = string.Join(",", new[] { l.m_location.X, l.m_location.Y, l.m_location.Z, l.m_direction }
+            .Select(v => v.ToString(System.Globalization.CultureInfo.InvariantCulture)));
+
+        return true;
     }
 
     /// <summary>The zone this door leads to, or empty when it can't be told (for the overlay's minimap).</summary>
@@ -588,9 +631,22 @@ internal sealed class InteractDoorTeleportComponent(ZoneEntity entity)
             return true;
         }
 
-        // Else the zone the wizard came from.
+        // The one live connection of this zone (ZoneLinks) that no other way out of it names: the Atrium (LM_Z05_I01_Dungeon)
+        // leads to the Cell Room and Mandoria, its "To_Mandoria" is the way out, so LM-DungeonTeleportToJailCell is the way
+        // to the Cell Room. It took the wizard back out to Mandoria, the zone they came from (2026-12-04).
+        if (UnclaimedLink(here, template) is { } left) {
+            teleport = new ResTeleport { m_destinationZone = left, m_destinationLoc = "" };
+            Logger.Information("Teleporter {0} in {1}: no destination in the data; goes to {2}, the one connection no other way here names.",
+                Logger.Args(PlacedName, here, left));
+            return true;
+        }
+
+        // Else the zone the wizard came from, when it is a live connection of this one (or the connections are unknown):
+        // a dungeon's inner teleporter is not the way out.
         var back = wizard?.PreviousZone;
-        if (!string.IsNullOrEmpty(back) && !string.Equals(back, here, StringComparison.OrdinalIgnoreCase)) {
+        if (!string.IsNullOrEmpty(back) && !string.Equals(back, here, StringComparison.OrdinalIgnoreCase)
+            && (!Imlight.CoreLib.Game.World.ZoneLinks.Knows(here)
+                || Imlight.CoreLib.Game.World.ZoneLinks.Of(here).Contains(back, StringComparer.OrdinalIgnoreCase))) {
             teleport = new ResTeleport { m_destinationZone = back, m_destinationLoc = "Start" };
             return true;
         }
@@ -604,6 +660,44 @@ internal sealed class InteractDoorTeleportComponent(ZoneEntity entity)
     }
 
     private static readonly System.Collections.Concurrent.ConcurrentDictionary<(string, ulong), byte> s_noWayBackLoggedMap = new();
+
+    /// <summary>
+    /// The one live connection of the zone (ZoneLinks) that the zone's other ways out do not already lead to or name: a
+    /// trigger's or the teleport table's destination, or the name of another trigger or teleporter, door or exit placed
+    /// here (ResTeleportHandler.NameNamesPlace). Null when the connections are unknown or not exactly one is left.
+    /// </summary>
+    private string UnclaimedLink(string here, GameObjectTemplate template) {
+        var links = Imlight.CoreLib.Game.World.ZoneLinks.Of(here)
+            .Where(z => !string.Equals(z, here, StringComparison.OrdinalIgnoreCase)).Distinct(StringComparer.OrdinalIgnoreCase).ToList();
+        if (links.Count < 2) {
+            return null; // one connection is already the named-place answer; none is unknown
+        }
+
+        var mine = new[] { PlacedName, template.m_objectName.ToString() }.Where(n => !string.IsNullOrEmpty(n))
+            .Select(StripInstance).ToHashSet(StringComparer.OrdinalIgnoreCase);
+        var claimed = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        var names = new List<string>();
+        foreach (var trigger in Entity.Zone?.TriggersByName?.Values ?? Enumerable.Empty<Trigger>()) {
+            if (trigger is null || mine.Contains(StripInstance((string) trigger.m_triggerName ?? ""))
+                || (trigger.m_triggerObjInfo is { } info && mine.Contains(StripInstance((string) info.m_zoneTag ?? "")))) {
+                continue;
+            }
+            names.Add(trigger.m_triggerName);
+            claimed.UnionWith(trigger.m_results?.m_results?.OfType<ResTeleport>().Select(t => (string) t.m_destinationZone)
+                .Where(z => !string.IsNullOrEmpty(z)) ?? []);
+        }
+        foreach (var t in ZoneDataCollection.GetZoneData(here)?.Teleports ?? []) {
+            if (t?.Teleport?.m_destinationZone is { Length: > 0 } zone && !mine.Contains(StripInstance(t.TriggerName ?? ""))) {
+                claimed.Add(zone);
+            }
+        }
+        names.AddRange(Places(here).Objects.Select(o => StripInstance(o.Tag)).Where(tag => !mine.Contains(tag)
+            && System.Text.RegularExpressions.Regex.IsMatch(tag, "Teleport|Portal|Exit|Door", System.Text.RegularExpressions.RegexOptions.IgnoreCase)));
+
+        var left = links.Where(link => !claimed.Contains(link)
+            && !names.Any(n => Imlight.CoreLib.Game.Results.Handlers.ResTeleportHandler.NameNamesPlace(n, link))).ToList();
+        return left.Count == 1 ? left[0] : null;
+    }
 
     private static string[] s_zonePaths;
 

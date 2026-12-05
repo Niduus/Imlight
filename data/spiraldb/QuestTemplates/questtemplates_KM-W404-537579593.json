@@ -241,7 +241,7 @@
     },
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 0,
+      "m_goalNameID": 1703963088,
       "m_goalUnderway": null,
       "m_hyperlink": null,
       "m_completeText": null,
@@ -280,7 +280,7 @@
     },
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 0,
+      "m_goalNameID": 1736605292,
       "m_goalUnderway": null,
       "m_hyperlink": null,
       "m_completeText": null,

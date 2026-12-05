@@ -39,7 +39,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "NV_Z04_Splinter",
+        "m_descriptor": "Splinter Lands",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -209,7 +209,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Aberrant Marleybonian Dog",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00004208",
         "m_count": 1,
         "m_tallyResults": {
@@ -229,7 +229,9 @@
       "m_goalName": "1_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "NV_Dog_AberrantNavy_A_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -582,7 +584,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Aberrant Marleybonians Cat",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00004209",
         "m_count": 1,
         "m_tallyResults": {
@@ -602,7 +604,9 @@
       "m_goalName": "3_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "NV_Dog_AberrantDogofWar_A_02.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -738,7 +742,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Aberrant Marleybonian Dog",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00004208",
         "m_count": 1,
         "m_tallyResults": {
@@ -758,7 +762,9 @@
       "m_goalName": "5_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "NV_Dog_AberrantNavy_A_02.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     }

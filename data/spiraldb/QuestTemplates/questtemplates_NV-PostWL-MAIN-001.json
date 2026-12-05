@@ -688,7 +688,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "NV_Z05_LaVilleRose",
+        "m_descriptor": "La Ville Rose",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -1143,7 +1143,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "NV_Z05_SafeHouse",
+        "m_descriptor": "WizardZone_00001624",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -1161,7 +1161,7 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Penguin_Revolutionary_A_Mob.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -1176,11 +1176,13 @@
       "m_goalType": "GOAL_TYPE_BOUNTY",
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "WL_Penguin_Revolutionary_A_01.AdjRef"
+      ],
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Elite Citizen",
-        "m_descriptor2": "",
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00004441",
         "m_count": 1,
         "m_tallyResults": {
           "m_results": []
@@ -1280,7 +1282,7 @@
         ]
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -1334,7 +1336,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "LM_Z00_I07_HallofHeroesOuter",
+        "m_descriptor": "WizardZone_00001547",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -1352,13 +1354,39 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Dog_Hero_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "LM-TELOS-NPC10_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "Dasein's alive? And in danger? And a world now? How about that. Well, you can definitely count on us.",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Dog_Hero_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue|WorldData|Sound/Dialogue/Dog_Tracy_NV-PostWL_002.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1521344,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Lemuria/Interiors/LM_Z00_I07_HallofHeroesOuter",
       "m_locationName": "LM_Z00_I07_HallofHeroesOuter",
@@ -1595,28 +1623,6 @@
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1608196,
-            "m_cameraName": ""
-          }
-        ]
-      },
-      {
-        "m_dialogTag": "Complete",
-        "m_dialogEntries": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "NV-CON-NPC26_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": null,
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_requirements": null,
-            "m_dialog": "Dasein's alive? And in danger? And a world now? How about that. Well, you can definitely count on us.",
-            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Dog_Hero_A_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue|WorldData|Sound/Dialogue/Dog_Tracy_NV-PostWL_002.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 1608211,
             "m_cameraName": ""
           }
         ]

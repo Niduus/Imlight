@@ -39,7 +39,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "WL_Z01_Hub",
+        "m_descriptor": "Hope Springs",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -150,7 +150,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "WL_Z05_Wobbegong_JT",
+        "m_descriptor": "Wobbegong Territory",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -224,7 +224,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "WL_Z08_BillabongResort",
+        "m_descriptor": "Billabong Resort",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {

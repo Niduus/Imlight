@@ -881,7 +881,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Drop Bear",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00004421",
         "m_count": 1,
         "m_tallyResults": {
@@ -901,7 +901,9 @@
       "m_goalName": "3_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "WL_Koala_Giant_A_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -1522,7 +1524,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Phantasmanian Devil",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00004424",
         "m_count": 1,
         "m_tallyResults": {
@@ -1542,7 +1544,9 @@
       "m_goalName": "5_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "WL_Devil_Ghost_A_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -1812,7 +1816,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Tiddalik",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00004427",
         "m_count": 1,
         "m_tallyResults": {
@@ -1832,7 +1836,9 @@
       "m_goalName": "7_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "WL_Frog_Humangoish_C_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     }

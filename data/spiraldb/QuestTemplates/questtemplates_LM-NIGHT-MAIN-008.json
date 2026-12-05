@@ -22,8 +22,8 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 100,
-        "m_descriptor": "Wight Rhino Skin Flakes",
-        "m_descriptor2": "Wight Rhino",
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00003897",
         "m_count": 3,
         "m_tallyResults": {
           "m_results": []
@@ -42,7 +42,9 @@
       "m_goalName": "1_WizardQuestGoalsKillCollect",
       "m_goalTitle": "WizardQuestGoals_KillCollect",
       "m_goalType": "GOAL_TYPE_BOUNTYCOLLECT",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "LM_Rhino_Zombie_A_01.AdjRef"
+      ],
       "m_bountyTotal": 3,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -91,13 +93,39 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Crane_CitizenF_B_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "LM-NIGHT-NPC07_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "Excellent. Let me just mix these flakes and specks into a potion here. Then just dump it on your head.",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Crane_CitizenF_B_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Doctor_Witch_LM-NIGHT_008.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1520138,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Lemuria/LM_Z03_NightForest",
       "m_locationName": "LM_Z03_NightForest",
@@ -188,30 +216,7 @@
   "m_onEndQuestScript": "",
   "m_dialogList": {
     "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-    "m_dialogs": [
-      {
-        "m_dialogTag": "Complete",
-        "m_dialogEntries": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-NIGHT-NPC07_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": null,
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_requirements": null,
-            "m_dialog": "Excellent. Let me just mix these flakes and specks into a potion here. Then just dump it on your head.",
-            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Crane_CitizenF_B_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/LM/Doctor_Witch_LM-NIGHT_008.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 1520138,
-            "m_cameraName": ""
-          }
-        ]
-      }
-    ]
+    "m_dialogs": []
   },
   "m_missionDoors": [],
   "m_dynaMods": [],

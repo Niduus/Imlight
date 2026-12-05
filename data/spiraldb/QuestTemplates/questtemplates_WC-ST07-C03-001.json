@@ -55,7 +55,7 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Unfortunately, the next gate is also locked. No wonder why people think Grubb is a myth. It\u0027s hard to make it this far!",
+                "m_dialog": "Unfortunately, the next gate is also locked. No wonder why people think Grubb is a myth. It's hard to make it this far!",
                 "m_picture": "GUI/NpcPortraits/Art_Portrait_Girl_Death2.dds",
                 "m_soundFile": "Sound/Dialogue/MarlaStinger_QST_14.mp3",
                 "m_action": "",
@@ -122,7 +122,7 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Search the next tower to find something to open this gate. If not, we\u0027re going to have to leave Sunken City empty-handed.",
+                "m_dialog": "Search the next tower to find something to open this gate. If not, we're going to have to leave Sunken City empty-handed.",
                 "m_picture": "GUI/NpcPortraits/Art_Portrait_Girl_Death2.dds",
                 "m_soundFile": "Sound/Dialogue/MarlaStinger_QST_15.mp3",
                 "m_action": "",
@@ -295,7 +295,7 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Wow! You found a Knock Scroll! I\u0027ll bet that\u0027s what they used to seal the gate. Go and use the scroll on the gate and I\u0027ll meet you up ahead on the other side.",
+                "m_dialog": "Wow! You found a Knock Scroll! I'll bet that's what they used to seal the gate. Go and use the scroll on the gate and I'll meet you up ahead on the other side.",
                 "m_picture": "GUI/NpcPortraits/Art_Portrait_Girl_Death2.dds",
                 "m_soundFile": "Sound/Dialogue/MarlaStinger_QST_16.mp3",
                 "m_action": "",
@@ -387,7 +387,7 @@
       },
       "m_tallyCounter": {
         "m_percentChance": 1,
-        "m_descriptor": "Paulson\u0027s Gate",
+        "m_descriptor": "Paulson's Gate",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -412,7 +412,9 @@
     },
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "Ghost-Red-WCBoss-L31.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL",
       "m_goalName": "5_WizardQuestGoalsKillCollect",
@@ -426,8 +428,8 @@
       },
       "m_tallyCounter": {
         "m_percentChance": 100,
-        "m_descriptor": "Magic Item",
-        "m_descriptor2": "WizQst140BE_00000005",
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00000194",
         "m_count": 1,
         "m_tallyResults": {
           "m_results": []

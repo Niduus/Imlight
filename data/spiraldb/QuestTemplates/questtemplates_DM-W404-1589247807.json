@@ -151,7 +151,7 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Human_AngryMob_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -186,7 +186,7 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Player_BranchBoss_B_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -423,7 +423,7 @@
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "DM-MORT-NPC17",
+            "m_personaName": "DM-MORT-NPC17-C_Persona",
             "m_nameOverride": "NPCs_01749613",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -435,7 +435,7 @@
             "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Angry_Villager_A_DM-MORT_003.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1687177,
+            "m_actorTemplateID": 1687233,
             "m_cameraName": ""
           },
           {

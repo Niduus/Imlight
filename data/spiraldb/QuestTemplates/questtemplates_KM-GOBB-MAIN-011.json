@@ -263,7 +263,7 @@
     },
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 0,
+      "m_goalNameID": 807865799,
       "m_goalUnderway": null,
       "m_hyperlink": null,
       "m_completeText": null,
@@ -500,7 +500,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-GOBB-NPC01_D_Persona",
+                "m_personaName": "KM-KCITY-NPC20_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -512,12 +512,12 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Rosina_003_108.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487174,
+                "m_actorTemplateID": 1513269,
                 "m_cameraName": ""
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-GOBB-NPC01_D_Persona",
+                "m_personaName": "KM-KCITY-NPC20_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -529,12 +529,12 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Rosina_003_109.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487174,
+                "m_actorTemplateID": 1513269,
                 "m_cameraName": ""
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-GOBB-NPC01_D_Persona",
+                "m_personaName": "KM-KCITY-NPC20_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -546,12 +546,12 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Rosina_003_110.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487174,
+                "m_actorTemplateID": 1513269,
                 "m_cameraName": ""
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-GOBB-NPC01_Persona",
+                "m_personaName": "KM-KCITY-NPC20_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -563,7 +563,7 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Rosina_003_111.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487149,
+                "m_actorTemplateID": 1513269,
                 "m_cameraName": ""
               },
               {
@@ -585,7 +585,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-GOBB-NPC01_Persona",
+                "m_personaName": "KM-KCITY-NPC20_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -597,12 +597,12 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Rosina_003_112.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487149,
+                "m_actorTemplateID": 1513269,
                 "m_cameraName": ""
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-GOBB-NPC01_Persona",
+                "m_personaName": "KM-KCITY-NPC20_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -614,7 +614,7 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Rosina_003_113.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487149,
+                "m_actorTemplateID": 1513269,
                 "m_cameraName": ""
               },
               {
@@ -687,7 +687,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-GOBB-NPC01_Persona",
+                "m_personaName": "KM-KCITY-NPC20_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -699,7 +699,7 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Rosina_003_114.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487149,
+                "m_actorTemplateID": 1513269,
                 "m_cameraName": ""
               },
               {
@@ -721,7 +721,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-GOBB-NPC01_Persona",
+                "m_personaName": "KM-KCITY-NPC20_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -733,7 +733,7 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Rosina_003_115.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487149,
+                "m_actorTemplateID": 1513269,
                 "m_cameraName": ""
               },
               {

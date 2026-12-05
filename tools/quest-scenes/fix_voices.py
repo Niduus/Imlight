@@ -9,7 +9,8 @@ line before). For each quest the game has no file of its own for (rebuilt from W
 a speaker's lines, in the quest text's order, get that speaker's listed files, in number order, when there are as many
 of each.
 
-Usage: python fix_voices.py <Server folder> <out folder>
+Usage: python fix_voices.py <Server folder> <out folder> [--paths-only]
+--paths-only: only give voices named without their sound pack the game's full name.
 Writes changed quests to <out>\QuestTemplates and a report; never writes into the server.
 """
 import glob
@@ -109,6 +110,26 @@ def fix(quest, lists, known=None):
     return changed
 
 
+def full_paths(quest, by_file):
+    """A voice named without its sound pack ("Sound/Dialogue/LM/Supreme_Hierarch_LM-TELOS_007.mp3", as Wizard404 records
+    it) plays nothing: it gets the game's name for it ("|Sound_Dialogue_LM|WorldData|Sound/...") when the packs have that
+    file. Returns how many lines changed."""
+    changed = 0
+    def walk(o):
+        nonlocal changed
+        if isinstance(o, dict):
+            if isinstance(o.get("m_soundFile"), str) and o["m_soundFile"] in by_file:
+                o["m_soundFile"] = by_file[o["m_soundFile"]]
+                changed += 1
+            for v in o.values():
+                walk(v)
+        elif isinstance(o, list):
+            for v in o:
+                walk(v)
+    walk(quest)
+    return changed
+
+
 def self_check():
     p = "|Sound_Dialogue_003|WorldData|Sound/Dialogue/"
     q = {"m_goals": [{"r": [{"m_dialog": "WizQst1_00000008", "m_soundFile": p + "Rosina_003_16.mp3"},
@@ -121,6 +142,9 @@ def self_check():
                {"m_dialog": "WizQst1_00000002", "m_soundFile": p + "Rosina_003_52.mp3"}]}
     assert fix(q, lists, {"WizQst1_00000001": "Rosina_003_53.mp3"}) == 1
     assert [e["m_soundFile"][-6:] for e in entries(q)] == ["53.mp3", "52.mp3"]
+    q = {"m_soundFile": "Sound/Dialogue/LM/X_LM-TELOS_007.mp3", "o": [{"m_soundFile": "Sound/Dialogue/LM/Gone_1.mp3"}]}
+    assert full_paths(q, {"Sound/Dialogue/LM/X_LM-TELOS_007.mp3": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/X_LM-TELOS_007.mp3"}) == 1
+    assert q["m_soundFile"].startswith("|Sound_Dialogue_LM|") and q["o"][0]["m_soundFile"] == "Sound/Dialogue/LM/Gone_1.mp3"
 
 
 def main():
@@ -128,6 +152,8 @@ def main():
     server, out = sys.argv[1:3]
     qdir = os.path.join(server, "spiraldb-extra", "QuestTemplates")
     lists, in_game, known = voice_lists(), M.game_quest_names(), recorded()
+    M.voices()
+    by_file = {p.split("|")[-1]: p for p in M.VOICE_PLACES}
     os.makedirs(os.path.join(out, "QuestTemplates"), exist_ok=True)
     report, written, lines = [], 0, 0
     for path in sorted(glob.glob(os.path.join(qdir, "questtemplates_*.json"))):
@@ -135,7 +161,7 @@ def main():
         name = quest.get("m_questName") or ""
         if name in in_game and "--game" not in sys.argv:
             continue
-        n = fix(quest, list_for(quest, lists), known)
+        n = full_paths(quest, by_file) + (0 if "--paths-only" in sys.argv else fix(quest, list_for(quest, lists), known))
         if not n:
             continue
         with open(os.path.join(out, "QuestTemplates", os.path.basename(path)), "w", encoding="utf-8") as f:

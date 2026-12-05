@@ -92,7 +92,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "WC-ST03-KID01_Persona",
+                "m_personaName": "WC-ST03-KID01b_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": "NPCFormats_First_Only",
                 "m_guiDisplay": "",
@@ -104,7 +104,7 @@
                 "m_soundFile": "|Sound_Dialogue_005|WorldData|Sound/Dialogue/ElectraStormcloud_005_01.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 0,
+                "m_actorTemplateID": 1520062,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 1.0,
                 "m_cameraOffsetX": 580.6501,

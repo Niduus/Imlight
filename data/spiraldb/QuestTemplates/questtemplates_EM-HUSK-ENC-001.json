@@ -453,7 +453,7 @@
                 },
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "EM-HUSK-NPC02-A_Persona",
+                  "m_personaName": "EM-HUSK-NPC02-B-ENC01_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -464,7 +464,7 @@
                   "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/Mellori_EM2_82.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1448107,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 0,
                   "m_cameraOffsetX": -165.0405,
@@ -526,7 +526,7 @@
                 },
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "EM-HUSK-NPC03-A_Persona",
+                  "m_personaName": "EM-HUSK-NPC03-B-ENC01_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -537,7 +537,7 @@
                   "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/Bat_EM2_44.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1448106,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 1.25,
                   "m_cameraOffsetX": 16.7322,
@@ -723,7 +723,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "EM-HUSK-NPC02-A_Persona",
+                  "m_personaName": "EM-HUSK-NPC02-B-ENC01_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -734,7 +734,7 @@
                   "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/Mellori_EM2_83.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1448107,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 2,
                   "m_cameraOffsetX": 1447.775,

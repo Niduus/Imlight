@@ -42,7 +42,9 @@
       "m_goalName": "1_WizardQuestGoals00000464",
       "m_goalTitle": "WizardQuestGoals_00000464",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "AH-DARK-Regeneratrix_01.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {
@@ -2409,7 +2411,7 @@
                 "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Ione_Virga_AH-DARK_137.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1756313,
+                "m_actorTemplateID": 1717143,
                 "m_cameraName": ""
               }
             ]

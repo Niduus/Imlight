@@ -1231,7 +1231,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "WL_Z01_I06_SupplyStore",
+        "m_descriptor": "WizardZone_00001649",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -1306,7 +1306,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "WL_Z01_I07_GroceryStore",
+        "m_descriptor": "WizardZone_00001649",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -1379,7 +1379,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "WL_Z01_I08_BoomerangDepot",
+        "m_descriptor": "WizardZone_00001649",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {

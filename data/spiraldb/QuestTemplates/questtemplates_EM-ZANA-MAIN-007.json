@@ -112,7 +112,7 @@
                 },
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "EM-ZANA-NPC14_Persona",
+                  "m_personaName": "EM-ZANA-NPC14-B_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -123,7 +123,7 @@
                   "m_soundFile": "|Sound_Dialogue_EMP|WorldData|Sound/Dialogue/ZigiStardust_EMP_12.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1404197,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 0,
                   "m_cameraOffsetX": 2819.162,
@@ -181,7 +181,7 @@
                 },
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "EM-ZANA-NPC14_Persona",
+                  "m_personaName": "EM-ZANA-NPC14-B_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -192,7 +192,7 @@
                   "m_soundFile": "|Sound_Dialogue_EMP|WorldData|Sound/Dialogue/ZigiStardust_EMP_13.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1404197,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 1,
                   "m_cameraOffsetX": 2804.496,
@@ -317,7 +317,7 @@
                 },
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "EM-ZANA-NPC14_Persona",
+                  "m_personaName": "EM-ZANA-NPC14-B_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -328,7 +328,7 @@
                   "m_soundFile": "|Sound_Dialogue_EMP|WorldData|Sound/Dialogue/ZigiStardust_EMP_14.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1404197,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 0,
                   "m_cameraOffsetX": 2804.496,
@@ -474,7 +474,7 @@
           "m_results": []
         }
       },
-      "m_locationName": "Luminary\u0027s Office",
+      "m_locationName": "Luminary's Office",
       "m_displayImage1": "GUI/QuestButtons/Quest_EM_ArcanumContactDevice.dds",
       "m_displayImage2": "",
       "m_clientTags": [
@@ -557,7 +557,7 @@
           "m_results": []
         }
       },
-      "m_locationName": "Luminary\u0027s Office",
+      "m_locationName": "Luminary's Office",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Alphoi_CasterF_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -678,14 +678,14 @@
       },
       "m_tallyCounter": {
         "m_percentChance": 1,
-        "m_descriptor": "Zigi\u0027s Estate",
+        "m_descriptor": "Zigi's Estate",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
           "m_results": []
         }
       },
-      "m_locationName": "Zigi\u0027s Estate",
+      "m_locationName": "Zigi's Estate",
       "m_displayImage1": "GUI/QuestButtons/Location_EM_ZigisHouse.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -822,7 +822,7 @@
           "m_results": []
         }
       },
-      "m_locationName": "Zigi\u0027s Estate",
+      "m_locationName": "Zigi's Estate",
       "m_displayImage1": "GUI/NpcPortraits/Shadow_Healer_MOB.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -869,7 +869,7 @@
           "m_results": []
         }
       },
-      "m_locationName": "Zigi\u0027s Estate",
+      "m_locationName": "Zigi's Estate",
       "m_displayImage1": "GUI/QuestButtons/Quest_EM_ZigiSecretButton.dds",
       "m_displayImage2": "",
       "m_clientTags": [
@@ -1173,7 +1173,7 @@
           "m_results": []
         }
       },
-      "m_locationName": "Zigi\u0027s Estate",
+      "m_locationName": "Zigi's Estate",
       "m_displayImage1": "GUI/QuestButtons/Quest_EM_HiddenPages.dds",
       "m_displayImage2": "",
       "m_clientTags": [
@@ -2782,7 +2782,7 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "Bat seized the Aethyrium to find the Illuminated Manuscripts, which describe the three Paradox Chains that bind Spider\u0027s Chaos Heart.",
+            "m_dialog": "Bat seized the Aethyrium to find the Illuminated Manuscripts, which describe the three Paradox Chains that bind Spider's Chaos Heart.",
             "m_picture": "GUI/NpcPortraits/Portrait_Alphoi_CasterF_A_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_EMP|WorldData|Sound/Dialogue/ZigiStardust_EMP_15.mp3",
             "m_action": "",
@@ -2849,7 +2849,7 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "Suspecting a Child of Spider might seek to break those Chains, though, I hid important Pages in my Estate. I\u0027ll show you the way.",
+            "m_dialog": "Suspecting a Child of Spider might seek to break those Chains, though, I hid important Pages in my Estate. I'll show you the way.",
             "m_picture": "GUI/NpcPortraits/Portrait_Alphoi_CasterF_A_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_EMP|WorldData|Sound/Dialogue/ZigiStardust_EMP_16.mp3",
             "m_action": "",
@@ -2916,7 +2916,7 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "We must be quick. Medulla is on Bat\u0027s trail as well. And if his Cabal forces join with Bat\u0027s Shadow Creatures, we won\u0027t stand a chance.",
+            "m_dialog": "We must be quick. Medulla is on Bat's trail as well. And if his Cabal forces join with Bat's Shadow Creatures, we won't stand a chance.",
             "m_picture": "GUI/NpcPortraits/Portrait_Alphoi_CasterF_A_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_EMP|WorldData|Sound/Dialogue/ZigiStardust_EMP_17.mp3",
             "m_action": "",
@@ -2983,7 +2983,7 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "I\u0027ll go tell Khan what\u0027s happening - I\u0027m sure he\u0027s been missing me. Travel safely, Wizard.",
+            "m_dialog": "I'll go tell Khan what's happening - I'm sure he's been missing me. Travel safely, Wizard.",
             "m_picture": "GUI/NpcPortraits/Portrait_Pig_Captain_A_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_EMP|WorldData|Sound/Dialogue/Pork_EMP_124.mp3",
             "m_action": "",
@@ -3059,7 +3059,7 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "Go on, use my clandestine Comm-Link device to contact Ione at the Arcanum. I\u0027m sure the poor thing is worried sick!",
+            "m_dialog": "Go on, use my clandestine Comm-Link device to contact Ione at the Arcanum. I'm sure the poor thing is worried sick!",
             "m_picture": "",
             "m_soundFile": "|Sound_Dialogue_EMP|WorldData|Sound/Dialogue/ZigiStardust_EMP_11.mp3",
             "m_action": "",

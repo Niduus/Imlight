@@ -505,7 +505,7 @@
         ]
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Drone_Eye_B_MOB.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -520,11 +520,13 @@
       "m_goalType": "GOAL_TYPE_BOUNTY",
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "LM_EyeBot_B_01.AdjRef"
+      ],
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Primeval Eye",
-        "m_descriptor2": "",
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00004020",
         "m_count": 1,
         "m_tallyResults": {
           "m_results": []
@@ -560,7 +562,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "LM_Z02_Volcano",
+        "m_descriptor": "Killawahoo",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -747,7 +749,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "LM_Z02_UrsaiMonitoringStation",
+        "m_descriptor": "Ursai Village Monitoring Station",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {

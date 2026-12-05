@@ -22,7 +22,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Eldritch Warrior",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00005147",
         "m_count": 1,
         "m_tallyResults": {
@@ -42,7 +42,9 @@
       "m_goalName": "1_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "AH_Khrulhu_Soldier_A_04.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -58,7 +60,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Eldritch Sentinel",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00005282",
         "m_count": 1,
         "m_tallyResults": {
@@ -78,7 +80,9 @@
       "m_goalName": "2_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "AH_Khrulhu_SoldierF_A_04.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -124,7 +128,7 @@
                 "m_requirements": null,
                 "m_dialog": "Excellent. You will serve as Watchmen on a new outpost we are preparing.",
                 "m_picture": "GUI/NpcPortraits/Portrait_Khrulhu_Soldier_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/AH/Kapden_Krul_AH-BLUE_005.mp3",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Kapden_Krul_AH-BLUE_005.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1752432,

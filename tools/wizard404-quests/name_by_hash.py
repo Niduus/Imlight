@@ -82,6 +82,7 @@ def apply(folder, mapping):
 
 
 FILLED = ("m_dialogList", "m_requirements", "m_clientTags")
+DIALOG, WAIT = "ResActorDialog", "ResWait"
 
 
 def fill(named, twin, to_code):
@@ -97,6 +98,23 @@ def fill(named, twin, to_code):
     if named.get("m_questLevel") == 1 and (twin.get("m_questLevel") or 1) > 1:
         named["m_questLevel"] = twin["m_questLevel"]
         done.append("m_questLevel")
+    # The scene tools built each step's scene lines on the twin; the named copy, the one played, had none (Wild Lands'
+    # The Nothing lines). A step of the same name with no scene of its own takes the twin's, with the wait before each.
+    twin_steps = {g.get("m_goalName"): g for g in twin.get("m_goals") or []}
+    scenes = 0
+    for g in named.get("m_goals") or []:
+        mine = (g.get("m_completeResults") or {}).get("m_results") or []
+        theirs = ((twin_steps.get(g.get("m_goalName")) or {}).get("m_completeResults") or {}).get("m_results") or []
+        if any(DIALOG in r.get("$type", "") for r in mine):
+            continue
+        take = [r for i, r in enumerate(theirs) if DIALOG in r.get("$type", "")
+                or (WAIT in r.get("$type", "") and i + 1 < len(theirs) and DIALOG in theirs[i + 1].get("$type", ""))]
+        if take:
+            g.setdefault("m_completeResults", {"m_results": []}).setdefault("m_results", []).extend(
+                json.loads(to_code(json.dumps(take, ensure_ascii=False))))
+            scenes += 1
+    if scenes:
+        done.append(f"scenes on {scenes} steps")
     return done
 
 
@@ -150,6 +168,15 @@ def self_check():
     twin = {"m_questLevel": 130, "m_dialogList": {"m_dialogs": [1]}, "m_requirements": {"q": "LM-W404-5"}, "m_clientTags": ["X"]}
     assert fill(named, twin, lambda t: t.replace("LM-W404-5", "AR-PreLM-MAIN-004")) == ["m_dialogList", "m_requirements", "m_questLevel"]
     assert named == {"m_questLevel": 130, "m_dialogList": {"m_dialogs": [1]}, "m_requirements": {"q": "AR-PreLM-MAIN-004"}, "m_clientTags": ["Own"]}
+    # Wild Lands: the twin's step scene (with its wait) goes to the step of that name; a step with a scene keeps its own.
+    w, d = {"$type": "x.ResWait"}, {"$type": "x.ResActorDialog", "k": 1}
+    named = {"m_goals": [{"m_goalName": "Goal 1", "m_completeResults": {"m_results": [{"$type": "x.ResDropTable"}]}},
+                         {"m_goalName": "Goal 2", "m_completeResults": {"m_results": [w, {"$type": "x.ResActorDialog", "k": 2}]}}]}
+    twin = {"m_goals": [{"m_goalName": "Goal 1", "m_completeResults": {"m_results": [{"$type": "x.ResDropTable"}, w, d]}},
+                        {"m_goalName": "Goal 2", "m_completeResults": {"m_results": [w, d]}}]}
+    assert fill(named, twin, lambda t: t) == ["scenes on 1 steps"]
+    assert named["m_goals"][0]["m_completeResults"]["m_results"] == [{"$type": "x.ResDropTable"}, w, d]
+    assert named["m_goals"][1]["m_completeResults"]["m_results"][1]["k"] == 2
 
 
 def main():

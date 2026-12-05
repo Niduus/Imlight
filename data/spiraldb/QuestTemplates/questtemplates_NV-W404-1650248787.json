@@ -223,7 +223,7 @@
         ]
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cow_Ronin_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -277,7 +277,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "NV_Z01_Conatus",
+        "m_descriptor": "Conatus",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {

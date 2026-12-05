@@ -1085,7 +1085,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Sinek Spawn",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00005214",
         "m_count": 1,
         "m_tallyResults": {
@@ -1105,7 +1105,9 @@
       "m_goalName": "2_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "AH_Worm_DeepSea_A_03.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -2184,7 +2186,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Nahn Sapwe",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00005215",
         "m_count": 1,
         "m_tallyResults": {
@@ -2204,7 +2206,9 @@
       "m_goalName": "4_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "AH_StormTitanAvatar_B_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },

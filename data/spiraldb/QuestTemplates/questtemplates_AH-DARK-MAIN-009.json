@@ -385,7 +385,14 @@
       "m_goalName": "3_WizardQuestGoals00000163",
       "m_goalTitle": "WizardQuestGoals_00000163",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "AH-DARK-MAIN-009_Plinth01.AdjRef",
+        "AH-DARK-MAIN-009_Plinth01_B.AdjRef",
+        "AH-DARK-MAIN-009_Plinth02.AdjRef",
+        "AH-DARK-MAIN-009_Plinth02_B.AdjRef",
+        "AH-DARK-MAIN-009_Plinth03.AdjRef",
+        "AH-DARK-MAIN-009_Plinth03_B.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {
@@ -420,7 +427,14 @@
       "m_goalName": "4_WizardQuestGoals00000242",
       "m_goalTitle": "WizardQuestGoals_00000242",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "AH-DARK-MAIN-009_Plinth01.AdjRef",
+        "AH-DARK-MAIN-009_Plinth01_B.AdjRef",
+        "AH-DARK-MAIN-009_Plinth02.AdjRef",
+        "AH-DARK-MAIN-009_Plinth02_B.AdjRef",
+        "AH-DARK-MAIN-009_Plinth03.AdjRef",
+        "AH-DARK-MAIN-009_Plinth03_B.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {
@@ -455,7 +469,14 @@
       "m_goalName": "5_WizardQuestGoals00000668",
       "m_goalTitle": "WizardQuestGoals_00000668",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "AH-DARK-MAIN-009_Plinth01.AdjRef",
+        "AH-DARK-MAIN-009_Plinth01_B.AdjRef",
+        "AH-DARK-MAIN-009_Plinth02.AdjRef",
+        "AH-DARK-MAIN-009_Plinth02_B.AdjRef",
+        "AH-DARK-MAIN-009_Plinth03.AdjRef",
+        "AH-DARK-MAIN-009_Plinth03_B.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {
@@ -490,7 +511,14 @@
       "m_goalName": "6_WizardQuestGoals00000425",
       "m_goalTitle": "WizardQuestGoals_00000425",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "AH-DARK-MAIN-009_Plinth01.AdjRef",
+        "AH-DARK-MAIN-009_Plinth01_B.AdjRef",
+        "AH-DARK-MAIN-009_Plinth02.AdjRef",
+        "AH-DARK-MAIN-009_Plinth02_B.AdjRef",
+        "AH-DARK-MAIN-009_Plinth03.AdjRef",
+        "AH-DARK-MAIN-009_Plinth03_B.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {
@@ -525,7 +553,14 @@
       "m_goalName": "7_WizardQuestGoals00000192",
       "m_goalTitle": "WizardQuestGoals_00000192",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "AH-DARK-MAIN-009_Plinth01.AdjRef",
+        "AH-DARK-MAIN-009_Plinth01_B.AdjRef",
+        "AH-DARK-MAIN-009_Plinth02.AdjRef",
+        "AH-DARK-MAIN-009_Plinth02_B.AdjRef",
+        "AH-DARK-MAIN-009_Plinth03.AdjRef",
+        "AH-DARK-MAIN-009_Plinth03_B.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {
@@ -647,7 +682,14 @@
       "m_goalName": "8_WizardQuestGoals00000192",
       "m_goalTitle": "WizardQuestGoals_00000192",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "AH-DARK-MAIN-009_Plinth01.AdjRef",
+        "AH-DARK-MAIN-009_Plinth01_B.AdjRef",
+        "AH-DARK-MAIN-009_Plinth02.AdjRef",
+        "AH-DARK-MAIN-009_Plinth02_B.AdjRef",
+        "AH-DARK-MAIN-009_Plinth03.AdjRef",
+        "AH-DARK-MAIN-009_Plinth03_B.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {
@@ -1330,8 +1372,8 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Tri-Bunal Judges",
-        "m_descriptor2": "WizQst1ABCAE_00000036",
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00005213",
         "m_count": 1,
         "m_tallyResults": {
           "m_results": []
@@ -1350,7 +1392,9 @@
       "m_goalName": "10_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "AH_StormTitanAvatar_C_04.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -1749,7 +1793,9 @@
       "m_goalName": "11_WizardQuestGoals00000286",
       "m_goalTitle": "WizardQuestGoals_00000286",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "AH-DARK-MosaicTilePiece-01.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {

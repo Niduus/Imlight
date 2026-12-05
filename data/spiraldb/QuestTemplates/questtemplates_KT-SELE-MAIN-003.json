@@ -542,13 +542,39 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonDrake_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "KT-SE-TOMBS-NPC01-A_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "Name's Lockley. Drake Lockley. Independent archaeologist and puncher of things that need punching. So, you got a friend on the Field of Reeds?",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonDrake_NPC.dds",
+                "m_soundFile": "Sound/1.560_Dialogue/Drake_Lockley_KT-SELE_003.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1656135,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Krokotopia/KT_Selenopolis/KT_Z06_Forgotten",
       "m_locationName": "KT_Z06_Forgotten",
@@ -696,28 +722,6 @@
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634342,
-            "m_cameraName": ""
-          }
-        ]
-      },
-      {
-        "m_dialogTag": "Complete",
-        "m_dialogEntries": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KT-SE-DrakeLockley_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": null,
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_requirements": null,
-            "m_dialog": "Name's Lockley. Drake Lockley. Independent archaeologist and puncher of things that need punching. So, you got a friend on the Field of Reeds?",
-            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonDrake_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Drake_Lockley_KT-SELE_003.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 1656112,
             "m_cameraName": ""
           }
         ]

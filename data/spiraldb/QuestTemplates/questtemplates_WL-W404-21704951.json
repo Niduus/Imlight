@@ -527,7 +527,7 @@
         ]
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Koala_JudgeF_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -581,7 +581,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "WL_Z06_CollieRanch",
+        "m_descriptor": "Collie Ranch",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {

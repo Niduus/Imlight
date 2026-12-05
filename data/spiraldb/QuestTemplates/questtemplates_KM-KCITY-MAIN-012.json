@@ -43,7 +43,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-KCITY-NPC01_Persona",
+                "m_personaName": "AR-ARC-NPC32-F_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -55,7 +55,7 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/MaulwurfvonTrap_003_140.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1510008,
+                "m_actorTemplateID": 1608486,
                 "m_cameraName": ""
               },
               {
@@ -401,7 +401,7 @@
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KM-KCITY-NPC08-B_Persona",
+            "m_personaName": "KM-KCITY-NPC08_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -413,7 +413,7 @@
             "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_273.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1513274,
+            "m_actorTemplateID": 1510023,
             "m_cameraName": ""
           },
           {
@@ -435,7 +435,7 @@
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KM-KCITY-NPC01-K_Persona",
+            "m_personaName": "KM-KCITY-NPC01-G_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -447,12 +447,12 @@
             "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/MaulwurfvonTrap_003_138.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1513275,
+            "m_actorTemplateID": 1513173,
             "m_cameraName": ""
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KM-KCITY-NPC01-K_Persona",
+            "m_personaName": "KM-KCITY-NPC01-G_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -464,12 +464,12 @@
             "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/MaulwurfvonTrap_003_139.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1513275,
+            "m_actorTemplateID": 1513173,
             "m_cameraName": ""
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KM-KCITY-NPC08-B_Persona",
+            "m_personaName": "KM-KCITY-NPC08_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -481,7 +481,7 @@
             "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_274.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1513274,
+            "m_actorTemplateID": 1510023,
             "m_cameraName": ""
           }
         ]

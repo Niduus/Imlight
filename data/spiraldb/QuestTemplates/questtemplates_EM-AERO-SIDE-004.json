@@ -118,14 +118,14 @@
       },
       "m_tallyCounter": {
         "m_percentChance": 1,
-        "m_descriptor": "Cretan Bull\u0027s Den",
+        "m_descriptor": "Cretan Bull's Den",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
           "m_results": []
         }
       },
-      "m_locationName": "Cretan Bull\u0027s Den",
+      "m_locationName": "Cretan Bull's Den",
       "m_displayImage1": "GUI/QuestButtons/Quest_EM_PlainsCave.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -182,7 +182,7 @@
           "m_results": []
         }
       },
-      "m_locationName": "Cretan Bull\u0027s Den",
+      "m_locationName": "Cretan Bull's Den",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Oxen_Shaggy_A_MOB.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -675,7 +675,7 @@
           "m_results": []
         }
       },
-      "m_locationName": "Cretan Bull\u0027s Den",
+      "m_locationName": "Cretan Bull's Den",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Oxen_Shaggy_C_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -1397,7 +1397,7 @@
           "m_results": []
         }
       },
-      "m_locationName": "Ebenezer\u0027s House",
+      "m_locationName": "Ebenezer's House",
       "m_displayImage1": "GUI/QuestButtons/Location_EM_EbenezerHouse.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -1605,7 +1605,7 @@
           "m_results": []
         }
       },
-      "m_locationName": "Ebenezer\u0027s House",
+      "m_locationName": "Ebenezer's House",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Robot_Drone_E_MOB.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -1645,7 +1645,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "EM-AERO-NPC19_Persona",
+                  "m_personaName": "EM-AERO-NPC19_PortA_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -1656,7 +1656,7 @@
                   "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/Erasmus_EM2_04.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1447388,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 1.75,
                   "m_cameraOffsetX": -3294.704,
@@ -1716,7 +1716,7 @@
                 },
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "EM-AERO-NPC19_Persona",
+                  "m_personaName": "EM-AERO-NPC19_PortA_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -1727,7 +1727,7 @@
                   "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/Erasmus_EM2_05.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1447388,
                   "m_cameraName": "",
                   "m_interpolationDuration": 1,
                   "m_cameraOffsetX": 0,
@@ -1787,7 +1787,7 @@
                 },
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "EM-AERO-NPC19_Persona",
+                  "m_personaName": "EM-AERO-NPC19_PortA_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -1798,7 +1798,7 @@
                   "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/Erasmus_EM2_06.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1447388,
                   "m_cameraName": "",
                   "m_interpolationDuration": 1,
                   "m_cameraOffsetX": 0,
@@ -1858,7 +1858,7 @@
                 },
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "EM-AERO-NPC19_Persona",
+                  "m_personaName": "EM-AERO-NPC19_PortA_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -1869,7 +1869,7 @@
                   "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/Erasmus_EM2_07.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1447388,
                   "m_cameraName": "",
                   "m_interpolationDuration": 1,
                   "m_cameraOffsetX": 0,
@@ -1929,7 +1929,7 @@
                 },
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "EM-AERO-NPC19_Persona",
+                  "m_personaName": "EM-AERO-NPC19_PortA_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -1940,7 +1940,7 @@
                   "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/Erasmus_EM2_08.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1447388,
                   "m_cameraName": "",
                   "m_interpolationDuration": 1,
                   "m_cameraOffsetX": 0,
@@ -2000,7 +2000,7 @@
                 },
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "EM-AERO-NPC19_Persona",
+                  "m_personaName": "EM-AERO-NPC19_PortA_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -2011,7 +2011,7 @@
                   "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/Erasmus_EM2_09.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1447388,
                   "m_cameraName": "",
                   "m_interpolationDuration": 1,
                   "m_cameraOffsetX": 0,
@@ -2085,7 +2085,7 @@
       },
       "m_tallyCounter": {
         "m_percentChance": 1,
-        "m_descriptor": "Ebenezer\u0027s House",
+        "m_descriptor": "Ebenezer's House",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -2286,7 +2286,7 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "On top of that, Max and Eleanor\u0027s alibis checked out. But that dang old Aerobot never had one. I say it\u0027s time we confront the attacker.",
+                "m_dialog": "On top of that, Max and Eleanor's alibis checked out. But that dang old Aerobot never had one. I say it's time we confront the attacker.",
                 "m_picture": "GUI/NpcPortraits/Dwarf_AeroHunter_C_NPC.dds",
                 "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/HerculesPoirot_EM2_15.mp3",
                 "m_action": "",
@@ -2353,7 +2353,7 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "The jig\u0027s up, Ebenezer. We know you attacked the Cretan Bull and you\u0027re going down for it.",
+                "m_dialog": "The jig's up, Ebenezer. We know you attacked the Cretan Bull and you're going down for it.",
                 "m_picture": "GUI/NpcPortraits/Dwarf_AeroHunter_C_NPC.dds",
                 "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/HerculesPoirot_EM2_16.mp3",
                 "m_action": "",
@@ -2420,7 +2420,7 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "After him, Wizard, don\u0027t let him get away!",
+                "m_dialog": "After him, Wizard, don't let him get away!",
                 "m_picture": "GUI/NpcPortraits/Dwarf_AeroHunter_C_NPC.dds",
                 "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/HerculesPoirot_EM2_17.mp3",
                 "m_action": "",
@@ -2735,7 +2735,7 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "But Ebenezer is the only one that didn\u0027t have an alibi? Well, that\u0027s getting the old gray cells a-firin\u0027.",
+            "m_dialog": "But Ebenezer is the only one that didn't have an alibi? Well, that's getting the old gray cells a-firin'.",
             "m_picture": "GUI/NpcPortraits/Dwarf_AeroHunter_C_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/HerculesPoirot_EM2_09.mp3",
             "m_action": "",
@@ -2802,7 +2802,7 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "Still, can\u0027t be sure until I verify the other two alibis. While I do that, you should talk to the Cretan Bull himself. He\u0027s in a cave on the Plains.",
+            "m_dialog": "Still, can't be sure until I verify the other two alibis. While I do that, you should talk to the Cretan Bull himself. He's in a cave on the Plains.",
             "m_picture": "GUI/NpcPortraits/Dwarf_AeroHunter_C_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/HerculesPoirot_EM2_10.mp3",
             "m_action": "",
@@ -2869,7 +2869,7 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "He\u0027s probably gotten a bit paranoid since the attack, though. So you may have a fight on your hands. Watch yourself.",
+            "m_dialog": "He's probably gotten a bit paranoid since the attack, though. So you may have a fight on your hands. Watch yourself.",
             "m_picture": "GUI/NpcPortraits/Dwarf_AeroHunter_C_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/HerculesPoirot_EM2_11.mp3",
             "m_action": "",
@@ -2945,7 +2945,7 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "You talk to the Cretan Bull out on the Southwest Aero Plains. I\u0027ll look into Max and Eleanor\u0027s alibis.",
+            "m_dialog": "You talk to the Cretan Bull out on the Southwest Aero Plains. I'll look into Max and Eleanor's alibis.",
             "m_picture": "GUI/NpcPortraits/Dwarf_AeroHunter_C_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/HerculesPoirot_EM2_12.mp3",
             "m_action": "",

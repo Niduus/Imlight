@@ -52,7 +52,7 @@
                 "m_requirements": null,
                 "m_dialog": "WizQst173210_00000010",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Bear_Islander_B_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/LM/Grizztopher_LM-URSAI_006.mp3",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Grizztopher_LM-URSAI_006.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1487411,
@@ -69,7 +69,7 @@
                 "m_requirements": null,
                 "m_dialog": "WizQst173210_00000011",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Bear_Islander_B_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/LM/Grizztopher_LM-URSAI_007.mp3",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Grizztopher_LM-URSAI_007.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1487411,
@@ -98,7 +98,7 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Lemur_Musician_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -133,7 +133,7 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Bear_Islander_B_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -187,7 +187,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "LM_Z02_UrsaiVillage",
+        "m_descriptor": "Ursai Village",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -205,7 +205,7 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Bear_Islander_C_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -259,7 +259,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "LM_Z02_UrsaiVillage",
+        "m_descriptor": "Ursai Village",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -300,7 +300,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM-URSAI-NPC01-C",
+                "m_personaName": "LM-URSAI-NPC01_Persona",
                 "m_nameOverride": "NPCs_01749140",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -309,15 +309,15 @@
                 "m_requirements": null,
                 "m_dialog": "WizQst173210_00000008",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Lemur_Musician_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/LM/Tosh_LM-URSAI_010.mp3",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Tosh_LM-URSAI_010.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487432,
+                "m_actorTemplateID": 1520122,
                 "m_cameraName": ""
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM-URSAI-NPC01-C",
+                "m_personaName": "LM-URSAI-NPC01_Persona",
                 "m_nameOverride": "NPCs_01749140",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -326,10 +326,10 @@
                 "m_requirements": null,
                 "m_dialog": "WizQst173210_00000009",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Lemur_Musician_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/LM/Tosh_LM-URSAI_011.mp3",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Tosh_LM-URSAI_011.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487432,
+                "m_actorTemplateID": 1520122,
                 "m_cameraName": ""
               },
               {
@@ -343,7 +343,7 @@
                 "m_requirements": null,
                 "m_dialog": "WizQst173210_00000017",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Bear_Islander_C_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/LM/Kodi_LM-URSAI_006.mp3",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Kodi_LM-URSAI_006.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1487412,

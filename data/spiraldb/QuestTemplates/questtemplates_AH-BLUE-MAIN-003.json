@@ -715,7 +715,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Zand the Bandit",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00005195",
         "m_count": 1,
         "m_tallyResults": {
@@ -735,7 +735,9 @@
       "m_goalName": "3_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "AH_Koala_ZanderBandit_A_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -1179,7 +1181,9 @@
       "m_goalName": "5_WizardQuestGoals00000353",
       "m_goalTitle": "WizardQuestGoals_00000353",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "AH_AH-BLUE-MAIN-003_Goal05.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {

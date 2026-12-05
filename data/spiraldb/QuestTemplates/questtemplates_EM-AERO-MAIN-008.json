@@ -143,7 +143,7 @@
       },
       "m_tallyCounter": {
         "m_percentChance": 1,
-        "m_descriptor": "Helena\u0027s Camp",
+        "m_descriptor": "Helena's Camp",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -701,14 +701,14 @@
       },
       "m_tallyCounter": {
         "m_percentChance": 1,
-        "m_descriptor": "Helena\u0027s Clearing",
+        "m_descriptor": "Helena's Clearing",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
           "m_results": []
         }
       },
-      "m_locationName": "Helena\u0027s Clearing",
+      "m_locationName": "Helena's Clearing",
       "m_displayImage1": "GUI/QuestButtons/Location_EM_FieldExplore2.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -1086,7 +1086,7 @@
           "m_results": []
         }
       },
-      "m_locationName": "Helena\u0027s Clearing",
+      "m_locationName": "Helena's Clearing",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Nimbari_HelenaF_A_MOB.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -1201,7 +1201,7 @@
                 },
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "EM-AERO-NPC07_Persona",
+                  "m_personaName": "EM-AERO-NPC07_Camp_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -1212,7 +1212,7 @@
                   "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/Helena_EM2_41.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1447352,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 1.5,
                   "m_cameraOffsetX": 5858.876,
@@ -1341,7 +1341,7 @@
                 },
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "EM-AERO-NPC11_Persona",
+                  "m_personaName": "EM-AERO-NPC11_Camp_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -1352,7 +1352,7 @@
                   "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/Pork_EM2_68.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1447422,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 1.5,
                   "m_cameraOffsetX": 5916.647,
@@ -1481,7 +1481,7 @@
                 },
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "EM-AERO-NPC07_Persona",
+                  "m_personaName": "EM-AERO-NPC07_Camp_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -1492,7 +1492,7 @@
                   "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/Helena_EM2_42.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1447352,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 1.25,
                   "m_cameraOffsetX": 5837.054,
@@ -1566,7 +1566,7 @@
       },
       "m_tallyCounter": {
         "m_percentChance": 1,
-        "m_descriptor": "Helena\u0027s Camp",
+        "m_descriptor": "Helena's Camp",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -1633,7 +1633,7 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Mine is a hard story to tell, Wizard. But perhaps it\u0027s time. It begins the day my husband Keras and his friend Vanitus first saw the Spiral.",
+                "m_dialog": "Mine is a hard story to tell, Wizard. But perhaps it's time. It begins the day my husband Keras and his friend Vanitus first saw the Spiral.",
                 "m_picture": "GUI/NpcPortraits/Portrait_Nimbari_HelenaF_A_NPC.dds",
                 "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/Helena_EM2_43.mp3",
                 "m_action": "",
@@ -1817,7 +1817,7 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "The Nimbari must be warned about the Admiral and his Cabalist underlings. Oh, but you say there\u0027s a wounded Justicar nearby you need to check on?",
+            "m_dialog": "The Nimbari must be warned about the Admiral and his Cabalist underlings. Oh, but you say there's a wounded Justicar nearby you need to check on?",
             "m_picture": "",
             "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/Pork_EM2_58.mp3",
             "m_action": "",
@@ -1951,7 +1951,7 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "Okay, Wizard, you head there. I\u0027ll tie up these defeated Cabalists and meet you.",
+            "m_dialog": "Okay, Wizard, you head there. I'll tie up these defeated Cabalists and meet you.",
             "m_picture": "",
             "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/Pork_EM2_60.mp3",
             "m_action": "",
@@ -2027,7 +2027,7 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "Don\u0027t worry, these Cabalists aren\u0027t escaping. You just find your new Nimbari friends.",
+            "m_dialog": "Don't worry, these Cabalists aren't escaping. You just find your new Nimbari friends.",
             "m_picture": "",
             "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/Pork_EM2_61.mp3",
             "m_action": "",

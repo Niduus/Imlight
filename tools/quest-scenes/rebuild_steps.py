@@ -19,6 +19,7 @@ report; never writes into the server.
 import glob
 import json
 import os
+import re
 import sys
 
 import make_scenes as M
@@ -133,6 +134,8 @@ def rebuild(quest, arrows, kind_of, names):
     new_goals, placed, added = [], set(), 0
     for i, a in enumerate(arrows):
         g = by_hash.get(a[0])
+        if g is None and a[0] not in names and a[0] not in St.GOAL_NAMES:
+            continue  # the game names it nowhere and the arrow file is not in play order: its place is unknown
         if g is None:
             g = St.new_step(i, a, kind_of, a[1].split("/")[-1])
             g["m_goalName"] = names.get(a[0], g["m_goalName"])
@@ -154,7 +157,74 @@ def rebuild(quest, arrows, kind_of, names):
     return added, given
 
 
+UNNAMED = re.compile(r"Step \d+$")
+RAW = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "wizard404-quests", "raw")
+
+
+def zone_names():
+    """Zone -> the game's name for it, as Wizard404 recorded it on steps that go there ("Skall of War"); a zone recorded
+    under two names is left out."""
+    seen = {}
+    for path in glob.glob(os.path.join(RAW, "*.json")):
+        try:
+            goals = json.load(open(path, encoding="utf-8"))["data"]["quest"]["parsed_data"].get("goals") or []
+        except (OSError, ValueError, KeyError, TypeError, AttributeError):
+            continue
+        for g in goals:
+            if g.get("destination_zone") and g.get("destination_zone_display_name"):
+                seen.setdefault(g["destination_zone"].lower(), set()).add(g["destination_zone_display_name"])
+    out = {z: n.pop() for z, n in seen.items() if len(n) == 1}
+    # Else the zone's own name key (zone-names.json, tools	eleport-check "zonenames"); the game's quests put such keys
+    # in their step texts and the game shows the name.
+    keys = os.path.join(os.path.dirname(os.path.abspath(__file__)), "zone-names.json")
+    if os.path.exists(keys):
+        for z, k in json.load(open(keys, encoding="utf-8")).items():
+            out.setdefault(z.lower(), k)
+    return out
+
+
+def name_places(quest, names):
+    """A step whose text is its zone's file name ("LM_Z00_I04_SanctumOfPurpose", from an arrow) shows the zone's game
+    name. Returns how many changed."""
+    changed = 0
+    for g in quest.get("m_goals") or []:
+        tally, zone = g.get("m_tallyCounter") or {}, g.get("m_destinationZone") or ""
+        if zone and tally.get("m_descriptor") == zone.split("/")[-1] and zone.lower() in names:
+            tally["m_descriptor"] = names[zone.lower()]
+            changed += 1
+    return changed
+
+
+def drop_unnamed(quest):
+    """Takes out the steps made from arrows the game names nowhere ("Step 1302123"): the arrow file lists them out of play
+    order (Sancless Job began at the Sanctum of Lifeforce, before the Sanctum of Mana every record starts at), and placing
+    them by zone was right for 69% of the game's own quests. What such a step did when done goes to the step before it
+    (after it, for the first). Returns how many went."""
+    goals = quest.get("m_goals") or []
+    keep = [g for g in goals if not UNNAMED.match(g.get("m_goalName") or "")]
+    if len(keep) == len(goals) or not keep:
+        return 0
+    for i, g in enumerate(goals):
+        results = (g.get("m_completeResults") or {}).get("m_results") or []
+        if g in keep or not results:
+            continue
+        to = next((x for x in reversed(goals[:i]) if x in keep), None) or next(x for x in goals[i:] if x in keep)
+        to.setdefault("m_completeResults", {"m_results": []}).setdefault("m_results", []).extend(results)
+    quest["m_goals"] = keep
+    quest["m_goalLogic"] = St.chain(keep)
+    quest["m_startGoals"] = [keep[0]["m_goalName"]]
+    return len(goals) - len(keep)
+
+
 def self_check():
+    q = {"m_goals": [{"m_destinationZone": "Lemuria/Interiors/LM_Z00_I04_SanctumOfPurpose", "m_tallyCounter": {"m_descriptor": "LM_Z00_I04_SanctumOfPurpose"}},
+                     {"m_destinationZone": "Lemuria/Interiors/LM_Z00_I04_SanctumOfPurpose", "m_tallyCounter": {"m_descriptor": "Koolakamba Raider"}}]}
+    assert name_places(q, {"lemuria/interiors/lm_z00_i04_sanctumofpurpose": "Sanctum of Purpose"}) == 1
+    assert [g["m_tallyCounter"]["m_descriptor"] for g in q["m_goals"]] == ["Sanctum of Purpose", "Koolakamba Raider"]
+    q = {"m_goals": [{"m_goalName": "Step 1302123", "m_completeResults": {"m_results": ["r"]}},
+                     {"m_goalName": "1_Go"}, {"m_goalName": "Step 5"}, {"m_goalName": "Goal 1"}]}
+    assert drop_unnamed(q) == 2 and [g["m_goalName"] for g in q["m_goals"]] == ["1_Go", "Goal 1"]
+    assert q["m_goals"][0]["m_completeResults"]["m_results"] == ["r"] and q["m_startGoals"] == ["1_Go"]
     kind_of = {7: ("Creature", "Mock Triton", "x"), 8: ("Npc", "Duck", "LM-NPC01")}
     a = [(St.code_hash("Goal"), "Z", 1700, 0, 0, 0), (St.code_hash("Goal 1"), "Z", 7, 0, 0, 0),
          (St.code_hash("Find Key"), "Z", 1700, 1, 1, 0), (St.code_hash("Goal 3"), "Z", 8, 0, 0, 0)]
@@ -198,30 +268,41 @@ def main():
     names = {St.code_hash(r["Goal"]): r["Goal"] for r in json.load(open(refs_file, encoding="utf-8"))
              if r["Kind"] == "goal" and r["Goal"]}
     names.update(St.GOAL_NAMES)
+    places = zone_names()
     os.makedirs(os.path.join(out, "QuestTemplates"), exist_ok=True)
     report, written, total_added, total_given = [], 0, 0, 0
     for path in sorted(glob.glob(os.path.join(qdir, "questtemplates_*.json"))):
         quest = json.load(open(path, encoding="utf-8-sig"))
         name = quest.get("m_questName") or ""
+        dropped = drop_unnamed(quest) + name_places(quest, places)
         if not name.upper().startswith(WORLDS):
+            if dropped:
+                with open(os.path.join(out, "QuestTemplates", os.path.basename(path)), "w", encoding="utf-8") as f:
+                    json.dump(St.type_first(quest), f, indent=2, ensure_ascii=False)
+                written += 1
+                report.append(f"{name}: {dropped} unnamed steps taken out or places named ({len(quest['m_goals'])} steps)")
             continue
         tid = name.split("-W404-")[1] if "-W404-" in name else None
         arrows = in_order(arrow_of.get(St.code_hash(name)) or (arrow_of.get(int(tid) & 0xFFFFFFFF) if tid else None) or [])
         if not arrows:
             report.append(f"{name}: no arrows")
+            if dropped:
+                with open(os.path.join(out, "QuestTemplates", os.path.basename(path)), "w", encoding="utf-8") as f:
+                    json.dump(St.type_first(quest), f, indent=2, ensure_ascii=False)
+                written += 1
             continue
         added, given = rebuild(quest, arrows, kind_of, names)
         if added is None:
             report.append(f"{name}: {given}; left as it was")
             continue
-        if not added and not given:
+        if not added and not given and not dropped:
             continue
         with open(os.path.join(out, "QuestTemplates", os.path.basename(path)), "w", encoding="utf-8") as f:
             json.dump(St.type_first(quest), f, indent=2, ensure_ascii=False)
         written += 1
         total_added += added
         total_given += given
-        report.append(f"{name}: {added} steps added, {given} game IDs given ({len(quest['m_goals'])} steps)")
+        report.append(f"{name}: {dropped} unnamed steps taken out or places named, {added} steps added, {given} game IDs given ({len(quest['m_goals'])} steps)")
     with open(os.path.join(out, "report.txt"), "w", encoding="utf-8") as f:
         f.write("\n".join(report) + "\n")
     print(f"{written} quests written, {total_added} steps added, {total_given} game IDs given; {out}\\report.txt")

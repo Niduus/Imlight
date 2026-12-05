@@ -530,7 +530,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-GOBB-NPC01_Persona",
+                "m_personaName": "KM-GOBB-NPC01_D_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -542,7 +542,7 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Rosina_003_93.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487149,
+                "m_actorTemplateID": 1487174,
                 "m_cameraName": ""
               },
               {

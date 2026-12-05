@@ -680,7 +680,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Aberrant Valencian",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00004174",
         "m_count": 1,
         "m_tallyResults": {
@@ -700,7 +700,9 @@
       "m_goalName": "3_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "NV_Unicorn_AberrantGuard_A_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -1053,7 +1055,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Aberrant Manticore",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00004185",
         "m_count": 1,
         "m_tallyResults": {
@@ -1073,7 +1075,9 @@
       "m_goalName": "5_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "NV_Moose_AberrantMant_A_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -1089,7 +1093,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Aberrant Dragon Titan",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00004182",
         "m_count": 1,
         "m_tallyResults": {
@@ -1109,7 +1113,9 @@
       "m_goalName": "6_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "NV_Wyrm_Aberrant_A_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     }

@@ -1228,7 +1228,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "HG-SINBAD-NPC02_Persona",
+                  "m_personaName": "HG-SINBAD-NPC02_B_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -1239,7 +1239,7 @@
                   "m_soundFile": "|Sound_Dialogue_GEN|WorldData|Sound/Dialogue/GNT/2019/Sinbad_GNT19_12.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1452206,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 3,
                   "m_cameraOffsetX": -3999.838,
@@ -1299,7 +1299,7 @@
                 },
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "HG-SINBAD-NPC02_Persona",
+                  "m_personaName": "HG-SINBAD-NPC02_B_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -1310,7 +1310,7 @@
                   "m_soundFile": "|Sound_Dialogue_GEN|WorldData|Sound/Dialogue/GNT/2019/Sinbad_GNT19_13.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1452206,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 2.5,
                   "m_cameraOffsetX": -3651,
@@ -1368,7 +1368,7 @@
                 },
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "HG-SINBAD-NPC02_Persona",
+                  "m_personaName": "HG-SINBAD-NPC02_B_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -1379,7 +1379,7 @@
                   "m_soundFile": "|Sound_Dialogue_GEN|WorldData|Sound/Dialogue/GNT/2019/Sinbad_GNT19_14.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1452206,
                   "m_cameraName": "",
                   "m_interpolationDuration": 1,
                   "m_cameraOffsetX": 0,
@@ -1506,7 +1506,7 @@
                 },
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "HG-SINBAD-NPC02_Persona",
+                  "m_personaName": "HG-SINBAD-NPC02_B_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -1517,7 +1517,7 @@
                   "m_soundFile": "|Sound_Dialogue_GEN|WorldData|Sound/Dialogue/GNT/2019/Sinbad_GNT19_15.mp3",
                   "m_action": "",
                   "m_dialogEvent": "EVENT_Hide_MetallosEntry_NPCs",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1452206,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 0,
                   "m_cameraOffsetX": -3664.339,
@@ -1700,7 +1700,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "HG-SINBAD-NPC02_Persona",
+                  "m_personaName": "HG-SINBAD-NPC02_B_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -1711,7 +1711,7 @@
                   "m_soundFile": "|Sound_Dialogue_GEN|WorldData|Sound/Dialogue/GNT/2019/Sinbad_GNT19_16.mp3",
                   "m_action": "",
                   "m_dialogEvent": "Hide_Amb_Metallossus",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1452206,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 1.5,
                   "m_cameraOffsetX": -1109.4,
@@ -1830,7 +1830,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "HG-SINBAD-NPC02_Persona",
+                  "m_personaName": "HG-SINBAD-NPC02_B_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -1841,7 +1841,7 @@
                   "m_soundFile": "|Sound_Dialogue_GEN|WorldData|Sound/Dialogue/GNT/2019/Sinbad_GNT19_17.mp3",
                   "m_action": "",
                   "m_dialogEvent": "DisableWard",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1452206,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 2,
                   "m_cameraOffsetX": 183.6047,
@@ -1959,7 +1959,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "HG-SINBAD-NPC02_Persona",
+                  "m_personaName": "HG-SINBAD-NPC02_B_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -1970,7 +1970,7 @@
                   "m_soundFile": "|Sound_Dialogue_GEN|WorldData|Sound/Dialogue/GNT/2019/Sinbad_GNT19_18.mp3",
                   "m_action": "",
                   "m_dialogEvent": "EVENT_Hide_WardCollision_01",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1452206,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 0,
                   "m_cameraOffsetX": 3187.365,
@@ -2092,7 +2092,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "HG-SINBAD-NPC02_Persona",
+                  "m_personaName": "HG-SINBAD-NPC02_B_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -2103,7 +2103,7 @@
                   "m_soundFile": "|Sound_Dialogue_GEN|WorldData|Sound/Dialogue/GNT/2019/Sinbad_GNT19_19.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1452206,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 1.5,
                   "m_cameraOffsetX": 3630.656,
@@ -2222,7 +2222,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "HG-SINBAD-NPC02_Persona",
+                  "m_personaName": "HG-SINBAD-NPC02_B_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -2233,7 +2233,7 @@
                   "m_soundFile": "|Sound_Dialogue_GEN|WorldData|Sound/Dialogue/GNT/2019/Sinbad_GNT19_20.mp3",
                   "m_action": "",
                   "m_dialogEvent": "Cue_Climbing",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1452206,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 1.75,
                   "m_cameraOffsetX": 3135.7,
@@ -2674,7 +2674,7 @@
                 },
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "HG-SINBAD-NPC02_Persona",
+                  "m_personaName": "HG-SINBAD-NPC02_B_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -2685,7 +2685,7 @@
                   "m_soundFile": "|Sound_Dialogue_GEN|WorldData|Sound/Dialogue/GNT/2019/Sinbad_GNT19_21.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1452206,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 0,
                   "m_cameraOffsetX": -5050.59,
@@ -2820,7 +2820,7 @@
                 },
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "HG-SINBAD-NPC02_Persona",
+                  "m_personaName": "HG-SINBAD-NPC02_B_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -2831,7 +2831,7 @@
                   "m_soundFile": "|Sound_Dialogue_GEN|WorldData|Sound/Dialogue/GNT/2019/Sinbad_GNT19_22.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1452206,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 0,
                   "m_cameraOffsetX": -5050.59,
@@ -3093,7 +3093,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "HG-SINBAD-NPC02_Persona",
+                  "m_personaName": "HG-SINBAD-NPC02_B_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -3104,7 +3104,7 @@
                   "m_soundFile": "|Sound_Dialogue_GEN|WorldData|Sound/Dialogue/GNT/2019/Sinbad_GNT19_23.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1452206,
                   "m_cameraName": "",
                   "m_interpolationDuration": 1,
                   "m_cameraOffsetX": 0,
@@ -3362,7 +3362,7 @@
                 },
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "HG-SINBAD-NPC02_Persona",
+                  "m_personaName": "HG-SINBAD-NPC02_C_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -3373,7 +3373,7 @@
                   "m_soundFile": "|Sound_Dialogue_GEN|WorldData|Sound/Dialogue/GNT/2019/Sinbad_GNT19_26.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1452207,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 1,
                   "m_cameraOffsetX": -6031.206,

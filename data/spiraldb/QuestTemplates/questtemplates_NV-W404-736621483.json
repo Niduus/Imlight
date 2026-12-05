@@ -659,7 +659,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "NV_Z04_I03_GovernorsStoreroom",
+        "m_descriptor": "WizardZone_00001621",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -1168,7 +1168,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "NV_Z04_I02_GovernorsMansion",
+        "m_descriptor": "New Vicorgia",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -2019,7 +2019,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "NV_Z04_I02_GovernorsMansion",
+        "m_descriptor": "New Vicorgia",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {

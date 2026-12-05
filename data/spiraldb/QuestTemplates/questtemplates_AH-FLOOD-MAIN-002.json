@@ -59,7 +59,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Mysterious Girl",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00005143",
         "m_count": 1,
         "m_tallyResults": {
@@ -79,7 +79,9 @@
       "m_goalName": "2_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "AH_Khrulhu_BaseF_A_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -125,7 +127,7 @@
                 "m_requirements": null,
                 "m_dialog": "Wizard, you return just in time. The receiver is fully connected. Let us see what the Theodolites can tell us about this place.",
                 "m_picture": "GUI/NpcPortraits/Portrait_Cat_Professor_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/AH/Qismah_Shasa_AH-FLOOD_017.mp3",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Qismah_Shasa_AH-FLOOD_017.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1752090,
@@ -229,7 +231,7 @@
             "m_requirements": null,
             "m_dialog": "????!",
             "m_picture": "GUI/NpcPortraits/Portrait_Khrulhu_BaseF_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Mysterious_Girl_AH-FLOOD_005.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Mysterious_Girl_AH-FLOOD_005.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1752096,
@@ -246,7 +248,7 @@
             "m_requirements": null,
             "m_dialog": "?????!",
             "m_picture": "GUI/NpcPortraits/Portrait_Khrulhu_BaseF_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Mysterious_Girl_AH-FLOOD_006.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Mysterious_Girl_AH-FLOOD_006.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1752096,

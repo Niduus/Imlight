@@ -477,6 +477,23 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "MR-StandIn-OldOne_Persona",
+                "m_nameOverride": "Old One",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "AAAAAAAAAAAAAAAHHHHHHHHHH... lkali Barrows!",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Khrulhu_Lincoln_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_004|WorldData|Sound/Dialogue/OldOne_004_15.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 0,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                 "m_personaName": "MR-HUB-NPC25_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
@@ -827,6 +844,23 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1487380,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "MR-THIE-NPC15-B_Persona",
+                "m_nameOverride": "Old One",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1735B2_00000069",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Khrulhu_Lincoln_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_004|WorldData|Sound/Dialogue/OldOne_004_26.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1521081,
                 "m_cameraName": ""
               },
               {

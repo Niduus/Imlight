@@ -42,7 +42,10 @@
       "m_goalName": "1_WizardQuestGoalsUseItem",
       "m_goalTitle": "WizardQuestGoals_UseItem",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "AH_AH-FLOOD-MAIN-010_01.AdjRef",
+        "AH_AH-FLOOD-MAIN-010_02.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {
@@ -765,7 +768,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 100,
-        "m_descriptor": "Shells",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00005144",
         "m_count": 3,
         "m_tallyResults": {
@@ -785,7 +788,9 @@
       "m_goalName": "3_WizardQuestGoalsKillCollect",
       "m_goalTitle": "WizardQuestGoals_KillCollect",
       "m_goalType": "GOAL_TYPE_BOUNTYCOLLECT",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "AH_Turtle_FanaticF_B_01.AdjRef"
+      ],
       "m_bountyTotal": 3,
       "m_bountyType": "BT_MOB_KILL"
     },

@@ -119,7 +119,8 @@ def with_prefix(path, prefixes):
 
 
 def new_step(index, arrow, kind_of, zone_name):
-    """A step made from its arrow: defeat a creature, talk to an NPC, or go to the spot."""
+    """A step made from its arrow: defeat a creature, talk to an NPC, or go to the spot. A defeat step gets its
+    creature's adjective, name key and portrait from fill_creatures.py, run after this."""
     step_hash, zone, target, x, y, z = arrow
     name = GOAL_NAMES.get(step_hash, f"Step {step_hash}")  # a step the game names otherwise keeps its hash
     kind, display, object_name = kind_of.get(target, (None, "", ""))

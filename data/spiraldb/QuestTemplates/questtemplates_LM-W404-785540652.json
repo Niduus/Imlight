@@ -126,7 +126,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM-URSAI-NPC01",
+                "m_personaName": "LM-URSAI-NPC01_Persona",
                 "m_nameOverride": "NPCs_01749140",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -138,12 +138,12 @@
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Tosh_LM-URSAI_019.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487432,
+                "m_actorTemplateID": 1520122,
                 "m_cameraName": ""
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM-URSAI-NPC01",
+                "m_personaName": "LM-URSAI-NPC01_Persona",
                 "m_nameOverride": "NPCs_01749140",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -155,7 +155,7 @@
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Tosh_LM-URSAI_020.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487432,
+                "m_actorTemplateID": 1520122,
                 "m_cameraName": ""
               }
             ]
@@ -283,7 +283,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "LM_Z02_UrsaiVillage",
+        "m_descriptor": "Ursai Village",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -671,7 +671,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "LM_Z02_UrsaiVillage",
+        "m_descriptor": "Ursai Village",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -708,7 +708,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "LM_Z02_UrsaiVillage",
+        "m_descriptor": "Ursai Village",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -895,7 +895,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "LM_Z02_VolcanoClimb",
+        "m_descriptor": "Volcano Path",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -1344,7 +1344,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "LM_Z02_VolcanoTop",
+        "m_descriptor": "WizardZone_00001544",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -1620,7 +1620,7 @@
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-URSAI-NPC01-E",
+            "m_personaName": "LM-URSAI-NPC01_Persona",
             "m_nameOverride": "NPCs_01749140",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -1632,7 +1632,7 @@
             "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Tosh_LM-URSAI_018.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1487432,
+            "m_actorTemplateID": 1520122,
             "m_cameraName": ""
           }
         ]

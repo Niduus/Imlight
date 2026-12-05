@@ -184,7 +184,10 @@
       "m_goalName": "5_WizardQuestGoals00000168",
       "m_goalTitle": "WizardQuestGoals_00000168",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "AH_BALE_Bombshell_01.AdjRef",
+        "AH_BALE_Bombshell_02.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {
@@ -291,7 +294,10 @@
       "m_goalName": "8_WizardQuestGoals00000168",
       "m_goalTitle": "WizardQuestGoals_00000168",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "AH_BALE_Bombshell_01.AdjRef",
+        "AH_BALE_Bombshell_02.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {
@@ -380,7 +386,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Killer Whalebird",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00005168",
         "m_count": 1,
         "m_tallyResults": {
@@ -400,7 +406,9 @@
       "m_goalName": "11_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "AH_WhaleBird_Base_B_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -483,7 +491,7 @@
                 "m_requirements": null,
                 "m_dialog": "Well, young Hatchling, I think it's time we introduced ourselves.",
                 "m_picture": "GUI/NpcPortraits/Portrait_TurtleLeaderF_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/AH/Soulik_en_Sahi_Shelli_AH-BALE_005.mp3",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Soulik_en_Sahi_Shelli_AH-BALE_005.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1765005,
@@ -500,7 +508,7 @@
                 "m_requirements": null,
                 "m_dialog": "I am the leader of this expedition, called the Soulik en Sahi in the tradition of our ancestors. You can call me Shelli.",
                 "m_picture": "GUI/NpcPortraits/Portrait_TurtleLeaderF_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/AH/Soulik_en_Sahi_Shelli_AH-BALE_006.mp3",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Soulik_en_Sahi_Shelli_AH-BALE_006.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1765005,
@@ -714,7 +722,7 @@
             "m_requirements": null,
             "m_dialog": "So we can't scry for Miranda Briar, but we have to find her somehow. Any ideas?",
             "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Baba_Yaga_AH-BALE_015.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-BALE_015.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1727078,
@@ -731,7 +739,7 @@
             "m_requirements": null,
             "m_dialog": "I don't care that you found a Shellion Hat, Wizard!",
             "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Baba_Yaga_AH-BALE_016.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-BALE_016.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1727078,
@@ -748,7 +756,7 @@
             "m_requirements": null,
             "m_dialog": "Calescent Tracker? Oh, aye, a temperature-based locator cantrip. Blue means cold, red hot. I think I know of it.",
             "m_picture": "GUI/NpcPortraits/Portrait_Dwarf_Porfessor_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Ignus_Ferric_AH-BALE_013.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Ignus_Ferric_AH-BALE_013.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1727083,
@@ -765,7 +773,7 @@
             "m_requirements": null,
             "m_dialog": "So if you cast that on the Shellion Hat, it might lead to its owner and the owner's leader? Well then, drop the hat, cast the Tracker.",
             "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Baba_Yaga_AH-BALE_017.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-BALE_017.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1727078,

@@ -79,7 +79,9 @@
       "m_goalName": "2_WizardQuestGoals00000058",
       "m_goalTitle": "WizardQuestGoals_00000058",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "AH_AH-BLUE-SIDE-002_Goal02.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {
@@ -114,7 +116,9 @@
       "m_goalName": "3_WizardQuestGoals00000353",
       "m_goalTitle": "WizardQuestGoals_00000353",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "AH_AH-BLUE-SIDE-002_Goal03.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {
@@ -166,7 +170,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Hidden Preceptor",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00005236",
         "m_count": 1,
         "m_tallyResults": {
@@ -186,7 +190,9 @@
       "m_goalName": "5_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "AH_Khrulhu_Instructor_A_03.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -232,7 +238,7 @@
                 "m_requirements": null,
                 "m_dialog": "Yes, many times did the Preceptors of the Scholomance try to seize the leftover beasts of Ahmarra.",
                 "m_picture": "GUI/NpcPortraits/Portrait_Khrulhu_Soldier_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/AH/Kapden_Krul_AH-BLUE_007.mp3",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Kapden_Krul_AH-BLUE_007.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1752432,
@@ -249,7 +255,7 @@
                 "m_requirements": null,
                 "m_dialog": "But, in thanks to outposts like that, we were able to stop every attempt. Balaur would never seize this city.",
                 "m_picture": "GUI/NpcPortraits/Portrait_Khrulhu_Soldier_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/AH/Kapden_Krul_AH-BLUE_008.mp3",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Kapden_Krul_AH-BLUE_008.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1752432,
@@ -386,7 +392,7 @@
             "m_requirements": null,
             "m_dialog": "The Outpost in question is in quite poor repair at present. You two should go see what you can do to restore it.",
             "m_picture": "GUI/NpcPortraits/Portrait_Khrulhu_Soldier_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Kapden_Krul_AH-BLUE_006.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Kapden_Krul_AH-BLUE_006.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1752432,

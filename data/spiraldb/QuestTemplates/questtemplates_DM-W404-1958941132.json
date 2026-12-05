@@ -103,119 +103,7 @@
                 }
               ]
             }
-          }
-        ]
-      },
-      "m_goalRequirements": null,
-      "m_tallyCounter": {
-        "m_percentChance": 1.0,
-        "m_descriptor": "WizItems_00002146",
-        "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Art_Quest_VoiceBottle_Wand.dds",
-      "m_displayImage2": "",
-      "m_clientTags": [
-        "DM-BLACK-InstrumentOfWands"
-      ],
-      "m_genericEvents": [],
-      "m_autoQualify": true,
-      "m_autoComplete": false,
-      "m_dialogList": null,
-      "m_noQuestHelper": false,
-      "m_destinationZone": "Darkmoor/DM_Z04_BlackLagoon",
-      "m_locationName": "ZoneLocName_1700060",
-      "m_goalName": "1_WizardQuestGoals00000058",
-      "m_goalTitle": "WizardQuestGoals_00000058",
-      "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [
-        "DM-BLACK-InstrumentOfWands.AdjRef"
-      ],
-      "m_itemTotal": 1
-    },
-    {
-      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 379806241,
-      "m_goalUnderway": null,
-      "m_hyperlink": null,
-      "m_completeText": null,
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_goalRequirements": null,
-      "m_displayImage1": "",
-      "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": false,
-      "m_autoComplete": false,
-      "m_dialogList": null,
-      "m_noQuestHelper": false,
-      "m_destinationZone": "Darkmoor/Interiors/DM_Z04I18_Music4",
-      "m_locationName": "DM_Z04I18_Music4",
-      "m_goalName": "Step 379806241",
-      "m_goalTitle": "WizardQuestGoals_Explore",
-      "m_goalType": "GOAL_TYPE_WAYPOINT",
-      "m_zoneEntry": true,
-      "m_zoneTag": "Darkmoor/Interiors/DM_Z04I18_Music4",
-      "m_proximityTag": "",
-      "m_zoneExit": false,
-      "m_tallyCounter": {
-        "m_percentChance": 1.0,
-        "m_descriptor": "DM_Z04I18_Music4",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      }
-    },
-    {
-      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 530393707,
-      "m_goalUnderway": null,
-      "m_hyperlink": null,
-      "m_completeText": null,
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_goalRequirements": null,
-      "m_displayImage1": "",
-      "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": false,
-      "m_autoComplete": false,
-      "m_dialogList": null,
-      "m_noQuestHelper": false,
-      "m_destinationZone": "Darkmoor/DM_Z00_OutsidersCamp",
-      "m_locationName": "DM_Z00_OutsidersCamp",
-      "m_goalName": "Step 530393707",
-      "m_goalTitle": "WizardQuestGoals_TalkNPC",
-      "m_goalType": "GOAL_TYPE_PERSONA",
-      "m_personaName": "DM-CAMP-NPC04-C_Persona",
-      "m_usePatron": false,
-      "m_tallyCounter": {
-        "m_percentChance": 1.0,
-        "m_descriptor": "Queen Glorina",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      }
-    },
-    {
-      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 541585387,
-      "m_goalUnderway": null,
-      "m_hyperlink": null,
-      "m_completeText": null,
-      "m_completeResults": {
-        "m_results": [
+          },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
             "m_secondsToWait": 1
@@ -443,117 +331,7 @@
                 }
               ]
             }
-          }
-        ]
-      },
-      "m_goalRequirements": null,
-      "m_displayImage1": "",
-      "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": false,
-      "m_autoComplete": false,
-      "m_dialogList": null,
-      "m_noQuestHelper": false,
-      "m_destinationZone": "Darkmoor/DM_Z04_BlackLagoon",
-      "m_locationName": "DM_Z04_BlackLagoon",
-      "m_goalName": "Step 541585387",
-      "m_goalTitle": "WizardQuestGoals_Explore",
-      "m_goalType": "GOAL_TYPE_WAYPOINT",
-      "m_zoneEntry": true,
-      "m_zoneTag": "Darkmoor/DM_Z04_BlackLagoon",
-      "m_proximityTag": "",
-      "m_zoneExit": false,
-      "m_tallyCounter": {
-        "m_percentChance": 1.0,
-        "m_descriptor": "DM_Z04_BlackLagoon",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      }
-    },
-    {
-      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 569994915,
-      "m_goalUnderway": null,
-      "m_hyperlink": null,
-      "m_completeText": null,
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_goalRequirements": null,
-      "m_displayImage1": "",
-      "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": false,
-      "m_autoComplete": false,
-      "m_dialogList": null,
-      "m_noQuestHelper": false,
-      "m_destinationZone": "Darkmoor/DM_Z04_BlackLagoon",
-      "m_locationName": "DM_Z04_BlackLagoon",
-      "m_goalName": "Step 569994915",
-      "m_goalTitle": "WizardQuestGoals_TalkNPC",
-      "m_goalType": "GOAL_TYPE_PERSONA",
-      "m_personaName": "DM-BLACK-NPC-004_Persona",
-      "m_usePatron": false,
-      "m_tallyCounter": {
-        "m_percentChance": 1.0,
-        "m_descriptor": "Keziah",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      }
-    },
-    {
-      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 637953284,
-      "m_goalUnderway": null,
-      "m_hyperlink": null,
-      "m_completeText": null,
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_goalRequirements": null,
-      "m_displayImage1": "",
-      "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": false,
-      "m_autoComplete": false,
-      "m_dialogList": null,
-      "m_noQuestHelper": false,
-      "m_destinationZone": "Darkmoor/Interiors/DM_Z04I18_Music4",
-      "m_locationName": "DM_Z04I18_Music4",
-      "m_goalName": "Step 637953284",
-      "m_goalTitle": "WizardQuestGoals_Explore",
-      "m_goalType": "GOAL_TYPE_WAYPOINT",
-      "m_zoneEntry": true,
-      "m_zoneTag": "Darkmoor/Interiors/DM_Z04I18_Music4",
-      "m_proximityTag": "",
-      "m_zoneExit": false,
-      "m_tallyCounter": {
-        "m_percentChance": 1.0,
-        "m_descriptor": "DM_Z04I18_Music4",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      }
-    },
-    {
-      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 905743033,
-      "m_goalUnderway": null,
-      "m_hyperlink": null,
-      "m_completeText": null,
-      "m_completeResults": {
-        "m_results": [
+          },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
             "m_secondsToWait": 1
@@ -1396,177 +1174,34 @@
         ]
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
-      "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": false,
-      "m_autoComplete": false,
-      "m_dialogList": null,
-      "m_noQuestHelper": false,
-      "m_destinationZone": "Darkmoor/Interiors/DM_Z04I08_BogOfVengeance",
-      "m_locationName": "DM_Z04I08_BogOfVengeance",
-      "m_goalName": "Step 905743033",
-      "m_goalTitle": "WizardQuestGoals_Kill",
-      "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_bountyTotal": 1,
-      "m_bountyType": "BT_MOB_KILL",
-      "m_npcAdjectives": [],
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "The Hierophant of Destruction",
+        "m_descriptor": "WizItems_00002146",
         "m_descriptor2": "",
         "m_count": 1,
         "m_tallyResults": {
           "m_results": []
         }
-      }
-    },
-    {
-      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 939093667,
-      "m_goalUnderway": null,
-      "m_hyperlink": null,
-      "m_completeText": null,
-      "m_completeResults": {
-        "m_results": []
       },
-      "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Art_Quest_VoiceBottle_Wand.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "DM-BLACK-InstrumentOfWands"
+      ],
       "m_genericEvents": [],
-      "m_autoQualify": false,
-      "m_autoComplete": false,
-      "m_dialogList": null,
-      "m_noQuestHelper": false,
-      "m_destinationZone": "Darkmoor/Interiors/DM_Z04I07_ShadowSchool",
-      "m_locationName": "DM_Z04I07_ShadowSchool",
-      "m_goalName": "Step 939093667",
-      "m_goalTitle": "WizardQuestGoals_TalkNPC",
-      "m_goalType": "GOAL_TYPE_PERSONA",
-      "m_personaName": "DM-BLACK-NPC-004-ShadowSchool_Persona",
-      "m_usePatron": false,
-      "m_tallyCounter": {
-        "m_percentChance": 1.0,
-        "m_descriptor": "Keziah",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      }
-    },
-    {
-      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 1695935413,
-      "m_goalUnderway": null,
-      "m_hyperlink": null,
-      "m_completeText": null,
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_goalRequirements": null,
-      "m_displayImage1": "",
-      "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": false,
+      "m_autoQualify": true,
       "m_autoComplete": false,
       "m_dialogList": null,
       "m_noQuestHelper": false,
       "m_destinationZone": "Darkmoor/DM_Z04_BlackLagoon",
-      "m_locationName": "DM_Z04_BlackLagoon",
-      "m_goalName": "Step 1695935413",
-      "m_goalTitle": "WizardQuestGoals_Explore",
-      "m_goalType": "GOAL_TYPE_WAYPOINT",
-      "m_zoneEntry": true,
-      "m_zoneTag": "Darkmoor/DM_Z04_BlackLagoon",
-      "m_proximityTag": "",
-      "m_zoneExit": false,
-      "m_tallyCounter": {
-        "m_percentChance": 1.0,
-        "m_descriptor": "DM_Z04_BlackLagoon",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      }
-    },
-    {
-      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 1928630458,
-      "m_goalUnderway": null,
-      "m_hyperlink": null,
-      "m_completeText": null,
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_goalRequirements": null,
-      "m_displayImage1": "",
-      "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": false,
-      "m_autoComplete": false,
-      "m_dialogList": null,
-      "m_noQuestHelper": false,
-      "m_destinationZone": "Darkmoor/Interiors/DM_Z04I08_BogOfVengeance",
-      "m_locationName": "DM_Z04I08_BogOfVengeance",
-      "m_goalName": "Step 1928630458",
-      "m_goalTitle": "WizardQuestGoals_Explore",
-      "m_goalType": "GOAL_TYPE_WAYPOINT",
-      "m_zoneEntry": true,
-      "m_zoneTag": "Darkmoor/Interiors/DM_Z04I08_BogOfVengeance",
-      "m_proximityTag": "",
-      "m_zoneExit": false,
-      "m_tallyCounter": {
-        "m_percentChance": 1.0,
-        "m_descriptor": "DM_Z04I08_BogOfVengeance",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      }
-    },
-    {
-      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 2033883226,
-      "m_goalUnderway": null,
-      "m_hyperlink": null,
-      "m_completeText": null,
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_goalRequirements": null,
-      "m_displayImage1": "",
-      "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": false,
-      "m_autoComplete": false,
-      "m_dialogList": null,
-      "m_noQuestHelper": false,
-      "m_destinationZone": "Darkmoor/Interiors/DM_Z04I07_ShadowSchool",
-      "m_locationName": "DM_Z04I07_ShadowSchool",
-      "m_goalName": "Step 2033883226",
-      "m_goalTitle": "WizardQuestGoals_Explore",
-      "m_goalType": "GOAL_TYPE_WAYPOINT",
-      "m_zoneEntry": true,
-      "m_zoneTag": "Darkmoor/Interiors/DM_Z04I07_ShadowSchool",
-      "m_proximityTag": "",
-      "m_zoneExit": false,
-      "m_tallyCounter": {
-        "m_percentChance": 1.0,
-        "m_descriptor": "DM_Z04I07_ShadowSchool",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      }
+      "m_locationName": "ZoneLocName_1700060",
+      "m_goalName": "1_WizardQuestGoals00000058",
+      "m_goalTitle": "WizardQuestGoals_00000058",
+      "m_goalType": "GOAL_TYPE_USAGE",
+      "m_itemAdjectives": [
+        "DM-BLACK-InstrumentOfWands.AdjRef"
+      ],
+      "m_itemTotal": 1
     }
   ],
   "m_startResults": {
@@ -1603,116 +1238,6 @@
     {
       "m_goalsAND": [
         "1_WizardQuestGoals00000058"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "Step 379806241"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "Step 379806241"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "Step 530393707"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "Step 530393707"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "Step 541585387"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "Step 541585387"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "Step 569994915"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "Step 569994915"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "Step 637953284"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "Step 637953284"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "Step 905743033"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "Step 905743033"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "Step 939093667"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "Step 939093667"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "Step 1695935413"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "Step 1695935413"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "Step 1928630458"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "Step 1928630458"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "Step 2033883226"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "Step 2033883226"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [],

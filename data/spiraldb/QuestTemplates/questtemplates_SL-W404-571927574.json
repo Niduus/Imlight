@@ -291,7 +291,7 @@
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KT-SE-MARK-NPC01",
+            "m_personaName": "KT-SE-SELE-NPC-05_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -303,12 +303,12 @@
             "m_soundFile": "Sound/1.560_Dialogue/Ivan_KT-SELE_021.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1560925,
+            "m_actorTemplateID": 1634362,
             "m_cameraName": ""
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KT-SE-MARK-NPC02-A",
+            "m_personaName": "KT-SE-SELE-NPC-06_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -320,12 +320,12 @@
             "m_soundFile": "Sound/1.560_Dialogue/Dyvim_Whitehart_KT-SELE_037.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1560930,
+            "m_actorTemplateID": 1634363,
             "m_cameraName": ""
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KT-SE-SELE-NPC-07B",
+            "m_personaName": "KT-SE-SELE-NPC-07_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -337,7 +337,7 @@
             "m_soundFile": "Sound/1.560_Dialogue/Stallion_Quartermane_KT-SELE_009.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1624070,
+            "m_actorTemplateID": 1634364,
             "m_cameraName": ""
           },
           {
@@ -393,7 +393,7 @@
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KT-SE-GARD-NPC04",
+            "m_personaName": "KT-SE-SELE-NPC-10_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -405,7 +405,7 @@
             "m_soundFile": "Sound/1.560_Dialogue/Ceren_Nightchant_KT-SELE_008.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1594478,
+            "m_actorTemplateID": 1634367,
             "m_cameraName": ""
           },
           {

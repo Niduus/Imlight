@@ -32,7 +32,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "KM-NIBB-NPC01_Persona",
+                  "m_personaName": "KM-NIBB-NPC01-E_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -43,7 +43,7 @@
                   "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_97.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1487232,
                   "m_cameraName": "",
                   "m_interpolationDuration": 2,
                   "m_cameraOffsetX": 0,
@@ -143,7 +143,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-NIBB-NPC01_Persona",
+                "m_personaName": "KM-NIBB-NPC01-E_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -155,7 +155,7 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_94.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1506486,
+                "m_actorTemplateID": 1487232,
                 "m_cameraName": ""
               },
               {
@@ -177,7 +177,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-NIBB-NPC01_Persona",
+                "m_personaName": "KM-NIBB-NPC01-E_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -189,7 +189,7 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_95.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1506486,
+                "m_actorTemplateID": 1487232,
                 "m_cameraName": ""
               },
               {
@@ -211,7 +211,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-NIBB-NPC01_Persona",
+                "m_personaName": "KM-NIBB-NPC01-E_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -223,7 +223,7 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_96.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1506486,
+                "m_actorTemplateID": 1487232,
                 "m_cameraName": ""
               },
               {
@@ -278,7 +278,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "KM-NIBB-NPC01_Persona",
+                  "m_personaName": "KM-MINES-NPC02_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -289,7 +289,7 @@
                   "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_98.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1506589,
                   "m_cameraName": "",
                   "m_interpolationDuration": 2,
                   "m_cameraOffsetX": 0,

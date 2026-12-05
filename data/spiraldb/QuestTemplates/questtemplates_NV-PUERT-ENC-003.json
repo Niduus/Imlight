@@ -225,7 +225,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Demon Monkey",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00004191",
         "m_count": 1,
         "m_tallyResults": {
@@ -245,7 +245,9 @@
       "m_goalName": "2_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "NV_Monkey_Zombie_A_03.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -464,7 +466,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Dogs of War",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00004131",
         "m_count": 1,
         "m_tallyResults": {
@@ -484,7 +486,9 @@
       "m_goalName": "4_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "NV_Dog_DogofWar_A_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -620,7 +624,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Basil the Brigand",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00004132",
         "m_count": 1,
         "m_tallyResults": {
@@ -640,7 +644,9 @@
       "m_goalName": "6_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "NV_Dog_DogofWar_B_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     }

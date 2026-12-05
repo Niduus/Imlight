@@ -59,7 +59,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Sky Gazer",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00005146",
         "m_count": 1,
         "m_tallyResults": {
@@ -79,7 +79,9 @@
       "m_goalName": "2_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "AH_LandFish_Base_A_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -125,7 +127,7 @@
                 "m_requirements": null,
                 "m_dialog": "So you met Clarence, and Claudia, and Ralph, and Julio, and Taki, and Terry and-",
                 "m_picture": "GUI/NpcPortraits/Portrait_Jackalope_Professor_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/AH/Jaki_Whisperwind_AH-FLOOD_046.mp3",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Jaki_Whisperwind_AH-FLOOD_046.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1791000,
@@ -142,7 +144,7 @@
                 "m_requirements": null,
                 "m_dialog": "Hmm? Oh, I gave them all names so we could understand each other better. They just bit me. They don't want to make friends, their loss.",
                 "m_picture": "GUI/NpcPortraits/Portrait_Jackalope_Professor_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/AH/Jaki_Whisperwind_AH-FLOOD_047.mp3",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Jaki_Whisperwind_AH-FLOOD_047.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1791000,
@@ -159,7 +161,7 @@
                 "m_requirements": null,
                 "m_dialog": "Hopefully they'll stay out of our way now, because this thing...",
                 "m_picture": "GUI/NpcPortraits/Portrait_Jackalope_Professor_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/AH/Jaki_Whisperwind_AH-FLOOD_048.mp3",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Jaki_Whisperwind_AH-FLOOD_048.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1791000,
@@ -176,7 +178,7 @@
                 "m_requirements": null,
                 "m_dialog": "...Looks interesting. But worn down. I hooked up the Regeneratrix and tried aligning the images, but I can't get it right.",
                 "m_picture": "GUI/NpcPortraits/Portrait_Jackalope_Professor_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/AH/Jaki_Whisperwind_AH-FLOOD_049.mp3",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Jaki_Whisperwind_AH-FLOOD_049.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1791000,
@@ -193,7 +195,7 @@
                 "m_requirements": null,
                 "m_dialog": "I feel like there's something I'm <italics>not seeing</italics>... but what?",
                 "m_picture": "GUI/NpcPortraits/Portrait_Jackalope_Professor_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/AH/Jaki_Whisperwind_AH-FLOOD_050.mp3",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Jaki_Whisperwind_AH-FLOOD_050.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1791000,
@@ -224,7 +226,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Sky Gazer",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00005146",
         "m_count": 1,
         "m_tallyResults": {
@@ -244,7 +246,9 @@
       "m_goalName": "4_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "AH_LandFish_Base_A_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -290,7 +294,7 @@
                 "m_requirements": null,
                 "m_dialog": "So you met Clarence, and Claudia, and Ralph, and Julio, and Taki, and Terry and-",
                 "m_picture": "GUI/NpcPortraits/Portrait_Jackalope_Professor_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/AH/Jaki_Whisperwind_AH-FLOOD_046.mp3",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Jaki_Whisperwind_AH-FLOOD_046.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1791000,
@@ -307,7 +311,7 @@
                 "m_requirements": null,
                 "m_dialog": "Hmm? Oh, I gave them all names so we could understand each other better. They just bit me. They don't want to make friends, their loss.",
                 "m_picture": "GUI/NpcPortraits/Portrait_Jackalope_Professor_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/AH/Jaki_Whisperwind_AH-FLOOD_047.mp3",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Jaki_Whisperwind_AH-FLOOD_047.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1791000,
@@ -324,7 +328,7 @@
                 "m_requirements": null,
                 "m_dialog": "Hopefully they'll stay out of our way now, because this thing...",
                 "m_picture": "GUI/NpcPortraits/Portrait_Jackalope_Professor_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/AH/Jaki_Whisperwind_AH-FLOOD_048.mp3",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Jaki_Whisperwind_AH-FLOOD_048.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1791000,
@@ -341,7 +345,7 @@
                 "m_requirements": null,
                 "m_dialog": "...Looks interesting. But worn down. I hooked up the Regeneratrix and tried aligning the images, but I can't get it right.",
                 "m_picture": "GUI/NpcPortraits/Portrait_Jackalope_Professor_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/AH/Jaki_Whisperwind_AH-FLOOD_049.mp3",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Jaki_Whisperwind_AH-FLOOD_049.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1791000,
@@ -358,7 +362,7 @@
                 "m_requirements": null,
                 "m_dialog": "I feel like there's something I'm <italics>not seeing</italics>... but what?",
                 "m_picture": "GUI/NpcPortraits/Portrait_Jackalope_Professor_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/AH/Jaki_Whisperwind_AH-FLOOD_050.mp3",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Jaki_Whisperwind_AH-FLOOD_050.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1791000,
@@ -409,7 +413,9 @@
       "m_goalName": "6_WizardQuestGoals00000353",
       "m_goalTitle": "WizardQuestGoals_00000353",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "AH_QuestObject_AH-FLOOD-MAIN-006_01.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {
@@ -444,7 +450,9 @@
       "m_goalName": "7_WizardQuestGoals00000143",
       "m_goalTitle": "WizardQuestGoals_00000143",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "AH-FLOOD-MAIN-006_goal05_SecretBook.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {
@@ -489,7 +497,7 @@
                 "m_requirements": null,
                 "m_dialog": "Jaki returned and told me something about Tritons and Eldritch and another her. Do you know what it means?",
                 "m_picture": "GUI/NpcPortraits/Portrait_Cat_Professor_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/AH/Qismah_Shasa_AH-FLOOD_040.mp3",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Qismah_Shasa_AH-FLOOD_040.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1752090,
@@ -648,7 +656,7 @@
             "m_requirements": null,
             "m_dialog": "Jaki bounded off in that direction. Do keep an eye on her. She is quite enthusiastic about this adventure... I fear recklessly so.",
             "m_picture": "GUI/NpcPortraits/Portrait_Cat_Professor_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Qismah_Shasa_AH-FLOOD_039.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Qismah_Shasa_AH-FLOOD_039.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1752090,

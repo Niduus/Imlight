@@ -87,7 +87,7 @@
                 "m_requirements": null,
                 "m_dialog": "WizQst173222_00000012",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Crane_Hero_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/LM/Solomon_Crane_LM-NIGHT_051.mp3",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Solomon_Crane_LM-NIGHT_051.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1487454,
@@ -116,7 +116,7 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Crane_Hero_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],

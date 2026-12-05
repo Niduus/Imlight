@@ -337,6 +337,7 @@ internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(e
         // Remove the player from the list of players in range.
         _playersInRange.Remove(suspect);
         _questCheckedAt.Remove(suspect);
+        _formCheckedAt.Remove(suspect);
         _lastSeen.Remove(suspect);
         _sentTo.Remove(suspect);
 
@@ -374,6 +375,10 @@ internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(e
             ShowIfQuestCallsFor(playerActor, playerWizard);
 
             return;
+        }
+
+        if (IsQuestOnly && playerWizard is not null) {
+            StepBackForAnotherForm(playerActor, playerWizard);
         }
 
         if (_waitingOnRequirements.ContainsKey(playerActor)) {
@@ -855,6 +860,11 @@ internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(e
             return false;
         }
 
+        // One character stands once: another form of it here is the one the player's step talks to now.
+        if (AnotherFormIsCalled(wizard)) {
+            return false;
+        }
+
         // A dynamod of the player's shows it (only the ones that do not hide it reach here).
         var tag = Entity.Info?.m_zoneTag;
         if (wizard.DynamodSet?.Dynamods?.Any(d => !IsDespawnState(d.ModState)
@@ -991,6 +1001,66 @@ internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(e
             CreateObjectForPlayer(player);
             _playersInRange.Add(player);
         }
+    }
+
+    /// <summary>
+    /// A character has several forms (templates), each placed hidden where the story needs it: Dog Tracy is LM-HEAP-NPC03
+    /// in the Precinct when he offers Crime and PUNishment, LM-HEAP-NPC03e when its fourth step talks to him there. Each
+    /// came out as the player's quest called for it and nothing took the first away, so two Dog Tracys stood side by side
+    /// (MoMisGrand, 2026-12-04). A form steps back while the player's active talk step in this zone is with another form
+    /// of the same character placed here, and no step of the player's talks to this one.
+    /// </summary>
+    private bool AnotherFormIsCalled(Wizard wizard) {
+        if (Entity.Template is not GameObjectTemplate self || string.IsNullOrEmpty((string) self.m_displayName)
+            || !self.m_behaviors.Any(b => b is NPCBehaviorTemplate) || InteractPersonaGoalComponent.HasPendingGoalFor(Entity, wizard)) {
+            return false;
+        }
+
+        var placed = (Entity.Zone?.ZoneData?.m_objectList ?? []).Where(o => o is not null).Select(o => o.m_templateID.Full).ToHashSet();
+        foreach (var quest in (wizard.QuestBehavior?.CurrentQuestInstances ?? []).ToList()) {
+            QuestTemplate template;
+            try { template = Imlight.CoreLib.WizardData.Collections.QuestTemplateCollection.GetQuestByName(quest.QuestName); }
+            catch { continue; }
+            foreach (var goal in template?.m_goals?.OfType<PersonaGoalTemplate>() ?? []) {
+                if (!quest.IsGoalActive(goal.m_goalName)
+                    || (!string.Equals(goal.m_destinationZone, Entity.Zone?.ZonePath, System.StringComparison.OrdinalIgnoreCase)
+                        && !string.Equals(goal.m_destinationZone, Entity.Zone?.ZoneData?.m_zoneName, System.StringComparison.OrdinalIgnoreCase))) {
+                    continue;
+                }
+
+                var other = Imlight.CoreLib.Game.Madlibs.QuestMadlibs.SpeakerTemplateOf(goal.m_personaName, 0);
+                if (other != 0 && other != (ulong) self.m_templateID && placed.Contains(other)
+                    && Imlight.CoreLib.Shared.Resources.CoreObjectFactory.GetCoreTemplate(other) is GameObjectTemplate form
+                    && string.Equals((string) form.m_displayName, (string) self.m_displayName, System.StringComparison.Ordinal)) {
+                    return true;
+                }
+            }
+        }
+
+        return false;
+    }
+
+    private readonly Dictionary<IActorRef, System.DateTime> _formCheckedAt = new();
+
+    // A quest-only character the player sees goes away again when another form of it is the one called for now.
+    private void StepBackForAnotherForm(IActorRef player, Wizard wizard) {
+        var now = System.DateTime.UtcNow;
+        if (_formCheckedAt.TryGetValue(player, out var last) && now - last < QUEST_CHECK_INTERVAL) {
+            return;
+        }
+
+        _formCheckedAt[player] = now;
+        if (!_playersWithRequirementsMet.ContainsKey(wizard) || !AnotherFormIsCalled(wizard)) {
+            return;
+        }
+
+        Logger.Information("Object {0} in {1}: steps back for {2}; their step talks to another form of the same character here.",
+            Logger.Args(Entity.Info?.m_zoneTag, Entity.Zone?.ZonePath, wizard.CharId));
+        _playersWithRequirementsMet.Remove(wizard);
+        _playersInRange.Remove(player);
+        DespawnObjectForPlayer(player);
+        _hiddenUntilQuest[player] = wizard;
+        _questCheckedAt[player] = now;
     }
 
     private void Reveal(IActorRef player, Wizard wizard) {

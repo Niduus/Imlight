@@ -41,7 +41,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "PL-BORE-NPC04_Mellori_Persona",
+                  "m_personaName": "PL-BORE-NPC012_Mellori_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -52,7 +52,7 @@
                   "m_soundFile": "|Sound_Dialogue_POL|WorldData|Sound/Dialogue/Mellori_POL_72.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1240858,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 3.5,
                   "m_cameraOffsetX": -5862.226,
@@ -108,7 +108,7 @@
                 },
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "PL-BORE-NPC04_Mellori_Persona",
+                  "m_personaName": "PL-BORE-NPC012_Mellori_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -119,7 +119,7 @@
                   "m_soundFile": "|Sound_Dialogue_POL|WorldData|Sound/Dialogue/Mellori_POL_73.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1240858,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 3.5,
                   "m_cameraOffsetX": -4385.169,

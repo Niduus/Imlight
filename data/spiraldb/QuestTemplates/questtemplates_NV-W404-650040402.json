@@ -126,7 +126,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "NV-CON-NPC08",
+                "m_personaName": "NV-CON-NPC08_Persona",
                 "m_nameOverride": "WC-NPCs_00002638",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -138,7 +138,7 @@
                 "m_soundFile": "|Sound_Dialogue|WorldData|Sound/Dialogue/Principe_Mario_di_Mario_NV-CONA_009.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1520470,
+                "m_actorTemplateID": 1563033,
                 "m_cameraName": ""
               },
               {
@@ -160,7 +160,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "NV-CON-NPC08",
+                "m_personaName": "NV-CON-NPC08_Persona",
                 "m_nameOverride": "WC-NPCs_00002638",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -172,7 +172,7 @@
                 "m_soundFile": "|Sound_Dialogue|WorldData|Sound/Dialogue/Principe_Mario_di_Mario_NV-CONA_010.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1520470,
+                "m_actorTemplateID": 1563033,
                 "m_cameraName": ""
               },
               {
@@ -194,7 +194,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "NV-CON-NPC08",
+                "m_personaName": "NV-CON-NPC08_Persona",
                 "m_nameOverride": "WC-NPCs_00002638",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -206,7 +206,7 @@
                 "m_soundFile": "|Sound_Dialogue|WorldData|Sound/Dialogue/Principe_Mario_di_Mario_NV-CONA_011.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1520470,
+                "m_actorTemplateID": 1563033,
                 "m_cameraName": ""
               },
               {
@@ -228,7 +228,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "NV-STONE-NPC01",
+                "m_personaName": "NV-CON-NPC01_Persona",
                 "m_nameOverride": "WC-NPCs_00002623",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -240,7 +240,7 @@
                 "m_soundFile": "|Sound_Dialogue|WorldData|Sound/Dialogue/Moo_Bu_NV-CONA_071.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1529157,
+                "m_actorTemplateID": 1546271,
                 "m_cameraName": ""
               }
             ]
@@ -285,7 +285,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "NV_Z01_Conatus",
+        "m_descriptor": "Conatus",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -681,7 +681,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "NV_Z01_BoothsLair",
+        "m_descriptor": "Booth's Lair",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -779,7 +779,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "NV_Z01_Conatus",
+        "m_descriptor": "Conatus",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -797,7 +797,7 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cat_MonkF_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],

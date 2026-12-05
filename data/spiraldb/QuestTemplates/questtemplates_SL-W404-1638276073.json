@@ -120,7 +120,7 @@
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KT-SE-MARK-NPC02-A",
+            "m_personaName": "KT-SE-MARK-NPC02-C_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -132,7 +132,7 @@
             "m_soundFile": "Sound/1.560_Dialogue/Dyvim_Whitehart_KT-MARK_015.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1560930,
+            "m_actorTemplateID": 1560932,
             "m_cameraName": ""
           },
           {

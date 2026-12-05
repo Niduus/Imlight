@@ -42,7 +42,12 @@
       "m_goalName": "1_WizardQuestGoals00000353",
       "m_goalTitle": "WizardQuestGoals_00000353",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "AH_AH-FORB-MAIN-008_Computer_01.AdjRef",
+        "AH_AH-FORB-MAIN-008_Computer_02.AdjRef",
+        "AH_AH-FORB-MAIN-008_Computer_03.AdjRef",
+        "AH_AH-FORB-MAIN-008_Computer_04.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {
@@ -77,7 +82,12 @@
       "m_goalName": "2_WizardQuestGoals00000353",
       "m_goalTitle": "WizardQuestGoals_00000353",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "AH_AH-FORB-MAIN-008_Computer_01.AdjRef",
+        "AH_AH-FORB-MAIN-008_Computer_02.AdjRef",
+        "AH_AH-FORB-MAIN-008_Computer_03.AdjRef",
+        "AH_AH-FORB-MAIN-008_Computer_04.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {
@@ -112,7 +122,12 @@
       "m_goalName": "3_WizardQuestGoals00000353",
       "m_goalTitle": "WizardQuestGoals_00000353",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "AH_AH-FORB-MAIN-008_Computer_01.AdjRef",
+        "AH_AH-FORB-MAIN-008_Computer_02.AdjRef",
+        "AH_AH-FORB-MAIN-008_Computer_03.AdjRef",
+        "AH_AH-FORB-MAIN-008_Computer_04.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {
@@ -147,7 +162,12 @@
       "m_goalName": "4_WizardQuestGoals00000353",
       "m_goalTitle": "WizardQuestGoals_00000353",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "AH_AH-FORB-MAIN-008_Computer_01.AdjRef",
+        "AH_AH-FORB-MAIN-008_Computer_02.AdjRef",
+        "AH_AH-FORB-MAIN-008_Computer_03.AdjRef",
+        "AH_AH-FORB-MAIN-008_Computer_04.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {
@@ -199,7 +219,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Deranged Shellion",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00005220",
         "m_count": 1,
         "m_tallyResults": {
@@ -219,7 +239,9 @@
       "m_goalName": "6_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "AH_Turtle_FanaticF_A_04.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -272,7 +294,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Shellcrafter",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00005231",
         "m_count": 1,
         "m_tallyResults": {
@@ -292,7 +314,9 @@
       "m_goalName": "8_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "AH_Turtle_FanaticBoss_A_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -328,7 +352,9 @@
       "m_goalName": "9_WizardQuestGoals00000058",
       "m_goalTitle": "WizardQuestGoals_00000058",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "AH_AH-FORB-MAIN-008_Goal06.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {
@@ -373,7 +399,7 @@
                 "m_requirements": null,
                 "m_dialog": "Did you get the shell?",
                 "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/AH/Baba_Yaga_AH-FORB_162.mp3",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-FORB_162.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1752243,
@@ -572,7 +598,7 @@
             "m_requirements": null,
             "m_dialog": "Well, let's see what we learned. Oh, by the way, your Shellion friends showed up too.",
             "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Baba_Yaga_AH-FORB_154.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-FORB_154.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1752243,
@@ -589,7 +615,7 @@
             "m_requirements": null,
             "m_dialog": "Not a Shellion.",
             "m_picture": "GUI/NpcPortraits/Portrait_Turtle_NomadF_C_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Phillis_Windstone_AH-FORB_028.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Phillis_Windstone_AH-FORB_028.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1752325,
@@ -606,7 +632,7 @@
             "m_requirements": null,
             "m_dialog": "Not your friends.",
             "m_picture": "GUI/NpcPortraits/TurtleFanatic_C_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Phobus_Anchorite_AH-FORB_052.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Phobus_Anchorite_AH-FORB_052.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1752324,
@@ -623,7 +649,7 @@
             "m_requirements": null,
             "m_dialog": "Anyway, they've been mapping out those three facilities you found out about in the prosperity era: the Abyss, the Trench and the Island.",
             "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Baba_Yaga_AH-FORB_155.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-FORB_155.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1752243,
@@ -640,7 +666,7 @@
             "m_requirements": null,
             "m_dialog": "I also set up another computer like we used in the Flooded City to help process the data from the other timezones.",
             "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Baba_Yaga_AH-FORB_156.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-FORB_156.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1752243,
@@ -657,7 +683,7 @@
             "m_requirements": null,
             "m_dialog": "It probably won't explode this time; and, if it doesn't, it can sync up with the Akashic Records to find the exact location of the data Briar wants.",
             "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Baba_Yaga_AH-FORB_157.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-FORB_157.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1752243,
@@ -674,7 +700,7 @@
             "m_requirements": null,
             "m_dialog": "Use what you learned in the three Akashic Cities to input exactly what Miranda Briar thinks destroyed the Tritons, how it works and where it is now.",
             "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Baba_Yaga_AH-FORB_158.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-FORB_158.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1752243,
@@ -691,7 +717,7 @@
             "m_requirements": null,
             "m_dialog": "Talk to the other Scholars if you need reminders about what you found.",
             "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Baba_Yaga_AH-FORB_159.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-FORB_159.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1752243,

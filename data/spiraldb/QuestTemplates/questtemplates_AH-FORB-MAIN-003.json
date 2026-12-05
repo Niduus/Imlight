@@ -94,7 +94,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Shellshocker",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00005230",
         "m_count": 1,
         "m_tallyResults": {
@@ -114,7 +114,9 @@
       "m_goalName": "3_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "AH_Turtle_FanaticF_B_03.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -150,7 +152,9 @@
       "m_goalName": "4_WizardQuestGoals00000058",
       "m_goalTitle": "WizardQuestGoals_00000058",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "AH_AH-FORB-MAIN-003_Goal04.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {
@@ -257,7 +261,14 @@
       "m_goalName": "7_WizardQuestGoals00000058",
       "m_goalTitle": "WizardQuestGoals_00000058",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "AH_AH-FORB-MAIN-003_Goal_11.AdjRef",
+        "AH_AH-FORB-MAIN-003_Goal_11_01.AdjRef",
+        "AH_AH-FORB-MAIN-003_Goal_11_02.AdjRef",
+        "AH_AH-FORB-MAIN-003_Goal_11_03.AdjRef",
+        "AH_AH-FORB-MAIN-003_Goal_11_04.AdjRef",
+        "AH_AH-FORB-MAIN-003_Goal_11_05.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {
@@ -292,7 +303,14 @@
       "m_goalName": "8_WizardQuestGoals00000058",
       "m_goalTitle": "WizardQuestGoals_00000058",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "AH_AH-FORB-MAIN-003_Goal_11.AdjRef",
+        "AH_AH-FORB-MAIN-003_Goal_11_01.AdjRef",
+        "AH_AH-FORB-MAIN-003_Goal_11_02.AdjRef",
+        "AH_AH-FORB-MAIN-003_Goal_11_03.AdjRef",
+        "AH_AH-FORB-MAIN-003_Goal_11_04.AdjRef",
+        "AH_AH-FORB-MAIN-003_Goal_11_05.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {
@@ -327,7 +345,14 @@
       "m_goalName": "9_WizardQuestGoals00000058",
       "m_goalTitle": "WizardQuestGoals_00000058",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "AH_AH-FORB-MAIN-003_Goal_11.AdjRef",
+        "AH_AH-FORB-MAIN-003_Goal_11_01.AdjRef",
+        "AH_AH-FORB-MAIN-003_Goal_11_02.AdjRef",
+        "AH_AH-FORB-MAIN-003_Goal_11_03.AdjRef",
+        "AH_AH-FORB-MAIN-003_Goal_11_04.AdjRef",
+        "AH_AH-FORB-MAIN-003_Goal_11_05.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {
@@ -362,7 +387,14 @@
       "m_goalName": "10_WizardQuestGoals00000067",
       "m_goalTitle": "WizardQuestGoals_00000067",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "AH_AH-FORB-MAIN-003_Goal_11.AdjRef",
+        "AH_AH-FORB-MAIN-003_Goal_11_01.AdjRef",
+        "AH_AH-FORB-MAIN-003_Goal_11_02.AdjRef",
+        "AH_AH-FORB-MAIN-003_Goal_11_03.AdjRef",
+        "AH_AH-FORB-MAIN-003_Goal_11_04.AdjRef",
+        "AH_AH-FORB-MAIN-003_Goal_11_05.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {
@@ -397,7 +429,14 @@
       "m_goalName": "11_WizardQuestGoals00000067",
       "m_goalTitle": "WizardQuestGoals_00000067",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "AH_AH-FORB-MAIN-003_Goal_11.AdjRef",
+        "AH_AH-FORB-MAIN-003_Goal_11_01.AdjRef",
+        "AH_AH-FORB-MAIN-003_Goal_11_02.AdjRef",
+        "AH_AH-FORB-MAIN-003_Goal_11_03.AdjRef",
+        "AH_AH-FORB-MAIN-003_Goal_11_04.AdjRef",
+        "AH_AH-FORB-MAIN-003_Goal_11_05.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {
@@ -432,7 +471,14 @@
       "m_goalName": "12_WizardQuestGoals00000058",
       "m_goalTitle": "WizardQuestGoals_00000058",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "AH_AH-FORB-MAIN-003_Goal_11.AdjRef",
+        "AH_AH-FORB-MAIN-003_Goal_11_01.AdjRef",
+        "AH_AH-FORB-MAIN-003_Goal_11_02.AdjRef",
+        "AH_AH-FORB-MAIN-003_Goal_11_03.AdjRef",
+        "AH_AH-FORB-MAIN-003_Goal_11_04.AdjRef",
+        "AH_AH-FORB-MAIN-003_Goal_11_05.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {
@@ -519,7 +565,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Whalebird",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00005159",
         "m_count": 1,
         "m_tallyResults": {
@@ -539,7 +585,9 @@
       "m_goalName": "15_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "AH_WhaleBird_Base_A_05.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -585,7 +633,7 @@
                 "m_requirements": null,
                 "m_dialog": "You found all three symbols? What do they mean?",
                 "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/AH/Baba_Yaga_AH-FORB_130.mp3",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-FORB_130.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1752243,
@@ -602,7 +650,7 @@
                 "m_requirements": null,
                 "m_dialog": "Yellow means \"Ascension\" or \"Yikes!\" as Miranda said. Raven knows why. So that's probably early history, just as the Eldritch established themselves.",
                 "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/AH/Baba_Yaga_AH-FORB_131.mp3",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-FORB_131.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1752243,
@@ -619,7 +667,7 @@
                 "m_requirements": null,
                 "m_dialog": "Blue means \"Prosperity.\" I would guess this is the height of their civilization. Weird Miranda thought that was \"Boring!\"",
                 "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/AH/Baba_Yaga_AH-FORB_132.mp3",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-FORB_132.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1752243,
@@ -636,7 +684,7 @@
                 "m_requirements": null,
                 "m_dialog": "Finally, White means \"Downfall,\" likely when the Song of Creation was done and they fell into feuding tribes. Or \"Wah Wah,\" according to Briar.",
                 "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/AH/Baba_Yaga_AH-FORB_133.mp3",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-FORB_133.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1752243,
@@ -653,7 +701,7 @@
                 "m_requirements": null,
                 "m_dialog": "Now all we have to do is figure out which one she went into and what she's looking for there.",
                 "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/AH/Baba_Yaga_AH-FORB_134.mp3",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-FORB_134.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1752243,
@@ -900,7 +948,7 @@
             "m_requirements": null,
             "m_dialog": "Oh, good, split up in the Forbidden City. I don't see how that could possibly go wrong.",
             "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Baba_Yaga_AH-FORB_124.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-FORB_124.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1752243,
@@ -917,7 +965,7 @@
             "m_requirements": null,
             "m_dialog": "We're hammering in the dark at any rate until we find out what those places are.",
             "m_picture": "GUI/NpcPortraits/Portrait_Dwarf_Porfessor_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Ignus_Ferric_AH-FORB_072.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Ignus_Ferric_AH-FORB_072.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1752282,
@@ -934,7 +982,7 @@
             "m_requirements": null,
             "m_dialog": "Well, obviously they're this city, but in ages past. Knowing which ages might help us a bit, but Miranda's labels do not.",
             "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Baba_Yaga_AH-FORB_125.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-FORB_125.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1752243,
@@ -951,7 +999,7 @@
             "m_requirements": null,
             "m_dialog": "These Eldritch symbols could though, if we could translate them.",
             "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Baba_Yaga_AH-FORB_126.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-FORB_126.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1752243,
@@ -968,7 +1016,7 @@
             "m_requirements": null,
             "m_dialog": "Didya not figure that out already?",
             "m_picture": "GUI/NpcPortraits/Portrait_Dwarf_Porfessor_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Ignus_Ferric_AH-FORB_073.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Ignus_Ferric_AH-FORB_073.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1752282,
@@ -985,7 +1033,7 @@
             "m_requirements": null,
             "m_dialog": "Maybe. But language has a way of drifting over time, softening, changing. Or we just learned the Triton language the Eldritch used in their infancy.",
             "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Baba_Yaga_AH-FORB_127.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-FORB_127.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1752243,
@@ -1002,7 +1050,7 @@
             "m_requirements": null,
             "m_dialog": "If we can find examples of these three symbols in context, Myth Photomancy can help you understand them. Look around.",
             "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Baba_Yaga_AH-FORB_128.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-FORB_128.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1752243,
@@ -1019,7 +1067,7 @@
             "m_requirements": null,
             "m_dialog": "Find Libraries, Schools or Galleries, maybe you'll find them written somewhere.",
             "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Baba_Yaga_AH-FORB_129.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-FORB_129.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1752243,

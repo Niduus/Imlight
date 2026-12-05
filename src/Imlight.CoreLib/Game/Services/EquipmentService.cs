@@ -773,7 +773,9 @@ internal partial class EquipmentService(SessionActor sessionActor) : MessageServ
                     SpawnPetEntity();
                 }
             }
-            else if (wizard.InteriorStowedMountId != 0 && !wizard.IsInDuel) {
+            // In the pet look the mount stays away (it hides the look), even in zones that allow it.
+            else if (wizard.InteriorStowedMountId != 0 && !wizard.IsInDuel
+                     && !Commands.Protocols.CommandPetFormProtocol.IsInPetForm(wizard)) {
                 var gid = wizard.InteriorStowedMountId;
                 wizard.InteriorStowedMountId = 0;
                 WizardCollection.UpdateCharacterInteriorStowedMount(wizard);

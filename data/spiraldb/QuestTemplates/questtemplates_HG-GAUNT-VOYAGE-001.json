@@ -4618,7 +4618,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "HG-GAUNT-VOYAGE-NPC01_Persona",
+                "m_personaName": "HG-GAUNT-VOYAGE-NPC01-C_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": "",
                 "m_guiDisplay": "",
@@ -4629,7 +4629,7 @@
                 "m_soundFile": "|Sound_Dialogue_GEN|WorldData|Sound/Dialogue/VOY/JockCoosto_VOY_34.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 0,
+                "m_actorTemplateID": 1397303,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 1.75,
                 "m_cameraOffsetX": 609.7386,
@@ -4687,7 +4687,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "HG-GAUNT-VOYAGE-NPC01_Persona",
+                "m_personaName": "HG-GAUNT-VOYAGE-NPC01-C_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": "",
                 "m_guiDisplay": "",
@@ -4698,7 +4698,7 @@
                 "m_soundFile": "|Sound_Dialogue_GEN|WorldData|Sound/Dialogue/VOY/JockCoosto_VOY_35.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 0,
+                "m_actorTemplateID": 1397303,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 3,
                 "m_cameraOffsetX": 742.7107,
@@ -4756,7 +4756,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "HG-GAUNT-VOYAGE-NPC01_Persona",
+                "m_personaName": "HG-GAUNT-VOYAGE-NPC01-C_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": "",
                 "m_guiDisplay": "",
@@ -4767,7 +4767,7 @@
                 "m_soundFile": "|Sound_Dialogue_GEN|WorldData|Sound/Dialogue/VOY/JockCoosto_VOY_36.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 0,
+                "m_actorTemplateID": 1397303,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2.5,
                 "m_cameraOffsetX": 516.4261,

@@ -424,7 +424,7 @@
         ]
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Irk_Base_F_MOB.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -439,11 +439,13 @@
       "m_goalType": "GOAL_TYPE_BOUNTY",
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "WL_Irk_Base_F_01.AdjRef"
+      ],
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Rage",
-        "m_descriptor2": "",
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00004395",
         "m_count": 1,
         "m_tallyResults": {
           "m_results": []
@@ -479,7 +481,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "WL_Z02_Outback",
+        "m_descriptor": "Outback",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -915,7 +917,7 @@
         ]
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "GUI/NpcPortraits/Portrait_Dromel_Wizard_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -969,7 +971,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "WL_Z01_Hub",
+        "m_descriptor": "Hope Springs",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -987,7 +989,7 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Kangaroos_Judge_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -1155,7 +1157,7 @@
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "WL-EUC-NPC05-A",
+            "m_personaName": "WL-OUT-NPC01_Persona",
             "m_nameOverride": "NPCs_01748570",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -1167,7 +1169,7 @@
             "m_soundFile": "|Sound_Dialogue|WorldData|Sound/Dialogue/Sandiago_WL-OUT_046.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1560335,
+            "m_actorTemplateID": 1608160,
             "m_cameraName": ""
           },
           {
@@ -1189,7 +1191,7 @@
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "WL-EUC-NPC05-A",
+            "m_personaName": "WL-OUT-NPC01_Persona",
             "m_nameOverride": "NPCs_01748570",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -1201,7 +1203,7 @@
             "m_soundFile": "|Sound_Dialogue|WorldData|Sound/Dialogue/Sandiago_WL-OUT_047.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1560335,
+            "m_actorTemplateID": 1608160,
             "m_cameraName": ""
           },
           {
@@ -1223,7 +1225,7 @@
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "WL-EUC-NPC05-A",
+            "m_personaName": "WL-OUT-NPC01_Persona",
             "m_nameOverride": "NPCs_01748570",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -1235,7 +1237,7 @@
             "m_soundFile": "|Sound_Dialogue|WorldData|Sound/Dialogue/Sandiago_WL-OUT_048.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1560335,
+            "m_actorTemplateID": 1608160,
             "m_cameraName": ""
           }
         ]

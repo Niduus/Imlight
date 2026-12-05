@@ -322,7 +322,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Gumberjack",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00003697",
         "m_count": 1,
         "m_tallyResults": {
@@ -342,7 +342,9 @@
       "m_goalName": "1_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "KM_Gummy_Bear_B_02.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -1689,7 +1691,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Gumberjack",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00003697",
         "m_count": 1,
         "m_tallyResults": {
@@ -1709,7 +1711,9 @@
       "m_goalName": "5_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "KM_Gummy_Bear_B_03.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -1991,7 +1995,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Creme Beret",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00003702",
         "m_count": 1,
         "m_tallyResults": {
@@ -2011,7 +2015,9 @@
       "m_goalName": "7_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "KM_Gummy_BearHat_A_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     }

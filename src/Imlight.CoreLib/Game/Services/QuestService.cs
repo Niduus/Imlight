@@ -688,7 +688,8 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
         foreach (var qInstance in wizard.QuestBehavior.CurrentQuestInstances.ToList()) {
             var qTemplate = CachedQuestTemplates.FirstOrDefault(q => q.m_questName == qInstance.QuestName);
             foreach (var goal in qTemplate?.m_goals ?? []) {
-                if (goal is not ScavengeGoalTemplate scavenge || !qInstance.IsGoalActive(goal.m_goalName) || !Names(scavenge)) {
+                if (goal is not ScavengeGoalTemplate scavenge || !qInstance.IsGoalActive(goal.m_goalName)
+                    || !(Names(scavenge) || NamedByCounter(scavenge, template, wizard, anyFish: true))) {
                     continue;
                 }
 
@@ -823,6 +824,11 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
                                     && (string.Equals(text, p.FileName, StringComparison.OrdinalIgnoreCase)
                                         || string.Equals(text, p.ObjectName, StringComparison.OrdinalIgnoreCase)))
                                 || (scavenge.m_itemAdjectives ?? []).Any(a => p.Adjectives.Contains(a))));
+                        if (match.Id == 0 && photoStep) {
+                            match = photographed.FirstOrDefault(p => NamedByCounter(scavenge,
+                                Imlight.CoreLib.Shared.Resources.CoreObjectFactory.GetCoreTemplate(p.Id) as GameObjectTemplate, wizard, anyFish: false));
+                        }
+
                         if (match.Id == 0) {
                             continue;
                         }
@@ -863,6 +869,38 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
         catch (Exception ex) {
             Logger.Error("Quest photo steps: counting a photo failed. {0}", Logger.Args(ex));
         }
+    }
+
+    /// <summary>
+    /// A step that names no object (no tag, no adjective) counts the thing whose English name its counter text gives,
+    /// caught or photographed in the step's own zone: the photo and fishing steps rebuilt from Wizard404 kept only that
+    /// text ("Take Photo of Whalebird", "Catch Bright Unicorn Fish" in Ahmarra), so no photo or catch counted for them.
+    /// A fishing step whose counter is just "Fish" counts any fish caught there.
+    /// </summary>
+    private static bool NamedByCounter(ScavengeGoalTemplate goal, GameObjectTemplate thing, Wizard wizard, bool anyFish) {
+        if (thing is null || (goal.m_clientTags?.Count ?? 0) > 0 || (goal.m_itemAdjectives?.Count ?? 0) > 0
+            || !string.Equals(goal.m_destinationZone, wizard?.Zone, StringComparison.OrdinalIgnoreCase)) {
+            return false;
+        }
+
+        static string English(string text) {
+            if (string.IsNullOrWhiteSpace(text)) {
+                return "";
+            }
+
+            try { text = Imlight.CoreLib.Shared.Resources.Locale.GetEnglishName(text) ?? text; }
+            catch (Exception) { }
+
+            text = new string(text.Where(char.IsLetterOrDigit).ToArray()).ToLowerInvariant();
+            return text.Length > 4 && text.EndsWith('s') ? text[..^1] : text;
+        }
+
+        var counter = English(goal.m_tallyCounter?.m_descriptor);
+        if (counter.Length < 3) {
+            return false;
+        }
+
+        return counter == English(thing.m_displayName) || (anyFish && counter == "fish");
     }
 
     // A "Photomance" step: its picture is the photo one, or its title says Photomance.
@@ -1028,6 +1066,35 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
         ReleaseChainedTalk(quest.m_questName, accepted: true);
     }
 
+    /// <summary>
+    /// The wizard turned into their pet (Play as Pet, CommandPetFormProtocol): a "use" step that names nothing to use and
+    /// whose counter says "Pet Mode" is done, in its zone. Nose for Clues (LM-HEAP-MAIN-006, "Use Pet Mode to Find
+    /// Bumbles") was rebuilt from Wizard404 with no object on its step, so nothing ever counted it (MoMisGrand, 2026-12-04).
+    /// Steps that name a thing (Karamelle's Nana's key) keep waiting for it.
+    /// </summary>
+    private void CompletePetModeSteps(Wizard wizard) {
+        if (wizard?.QuestBehavior is null) {
+            return;
+        }
+        foreach (var instance in wizard.QuestBehavior.CurrentQuestInstances.ToList()) {
+            var quest = CachedQuestTemplates.FirstOrDefault(q => q.m_questName == instance.QuestName);
+            foreach (var goal in quest?.m_goals?.OfType<ScavengeGoalTemplate>().ToList() ?? []) {
+                string counter = goal.m_tallyCounter?.m_descriptor;
+                if (!instance.IsGoalActive(goal.m_goalName)
+                    || goal.m_clientTags is { Count: > 0 } || goal.m_itemAdjectives is { Count: > 0 }
+                    || string.IsNullOrEmpty(counter)
+                    || !(Imlight.CoreLib.Shared.Resources.Locale.GetEnglishName(counter) ?? counter).StartsWith("Pet Mode", StringComparison.OrdinalIgnoreCase)
+                    || !string.IsNullOrEmpty(goal.m_destinationZone)
+                        && !string.Equals(goal.m_destinationZone, wizard.Zone, StringComparison.OrdinalIgnoreCase)) {
+                    continue;
+                }
+                Logger.Information("Quest {0} step {1}: done by turning into the pet (\"{2}\").",
+                    Logger.Args(instance.QuestName, goal.m_goalName, counter));
+                CompleteGoal(instance, goal);
+            }
+        }
+    }
+
     [MessageHandler(typeof(CHARACTER_103_PROTOCOL.MSG_QUESTCOMMAND))]
     private void ReceiveQuestCommand(CHARACTER_103_PROTOCOL.MSG_QUESTCOMMAND message) {
         var wizard = GetActiveWizard();
@@ -1056,6 +1123,9 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
                 }
                 return;
             }
+            case "petmode":
+                CompletePetModeSteps(wizard);
+                return;
             case "remove":
                 CommandRemoveQuest(wizard, questName);
                 return;
@@ -2351,6 +2421,50 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
     }
 
     /// <summary>
+    /// A won "defeat" step in a dungeon of combat rooms opens the gates and walls up to the next room's fight, for this
+    /// wizard (QuestLeftovers.WaysPastFight). When the quest has as many defeat steps in the zone as the zone has fights,
+    /// the step's place in that order says which fight it was (also on arrival, with <paramref name="at"/> null);
+    /// otherwise the fight nearest where it was won. The mods are kept, as OpenWaysAt's.
+    /// </summary>
+    private void OpenWaysPastFight(QuestTemplate quest, GoalTemplate goal, string zone, Imcodec.Math.Vector3? at) {
+        if (string.IsNullOrEmpty(zone) || quest?.m_goals is null) {
+            return;
+        }
+        var fightsHere = quest.m_goals.Where(g => g?.m_goalType == GOAL_TYPE.GOAL_TYPE_BOUNTY
+            && string.Equals(g.m_destinationZone, zone, StringComparison.OrdinalIgnoreCase)).ToList();
+        if (!fightsHere.Contains(goal)) {
+            return;
+        }
+        List<(string Tag, string State, bool Remove)> ways;
+        try {
+            var nth = fightsHere.IndexOf(goal);
+            ways = QuestLeftovers.FightCount(zone) == fightsHere.Count
+                ? QuestLeftovers.WaysPastFight(zone, nth, null)
+                : at is { } spot ? QuestLeftovers.WaysPastFight(zone, null, spot) : [];
+        }
+        catch (Exception e) {
+            Logger.Warning("Quest {0} step {1}: the ways its fight opens could not be worked out: {2}",
+                Logger.Args(quest.m_questName, goal.m_goalName, e.Message));
+            return;
+        }
+        foreach (var (tag, state, remove) in ways) {
+            Logger.Information("Quest {0} step {1}: {2} {3} past the won fight ({4}).",
+                Logger.Args(quest.m_questName, goal.m_goalName, tag, remove ? "goes, a wall on the way," : $"opens to {state}", zone));
+            SessionActor.ActorRef.Tell(new CHARACTER_103_PROTOCOL.MSG_ADDDYNAMOD {
+                DynaMod = new ResAddDynaMod {
+                    m_dynaModClientTag = tag,
+                    m_dynaModState = state,
+                    m_zoneName = zone,
+                    m_bShowsObject = false,
+                    m_dynaModRemove = remove,
+                    m_persist = true,
+                },
+                ContextActor = SessionActor.ActorRef,
+            });
+        }
+    }
+
+    /// <summary>
     /// A finished "use" step opens the way it works on the quest's road, in whichever zone it is (QuestLeftovers.LinkedWays):
     /// a lever's bridge lowers and the wall on it goes, for this wizard. The mods are kept, so a way in another zone is
     /// there on arrival. With <paramref name="onlyZone"/>, only the ways in that zone (on arrival, for steps finished
@@ -2405,6 +2519,10 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
                 }
                 if (goal.m_goalType == GOAL_TYPE.GOAL_TYPE_USAGE) {
                     OpenLinkedWays(quest, goal, onlyZone: zone);
+                    continue;
+                }
+                if (goal.m_goalType == GOAL_TYPE.GOAL_TYPE_BOUNTY) {
+                    OpenWaysPastFight(quest, goal, zone, at: null);
                     continue;
                 }
                 if (goal.m_goalType != GOAL_TYPE.GOAL_TYPE_WAYPOINT) {
@@ -2483,6 +2601,9 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
         QuestLeftovers.ReleaseHidesBlockingActivePersonaGoals(GetActiveWizard());
         if (goalTemplate?.m_goalType == GOAL_TYPE.GOAL_TYPE_WAYPOINT && GetActiveGameObject()?.m_location is { } finishedAt) {
             OpenWaysAt(questName, goalName, GetActiveWizard()?.Zone, finishedAt);
+        }
+        if (goalTemplate?.m_goalType == GOAL_TYPE.GOAL_TYPE_BOUNTY && GetActiveGameObject()?.m_location is { } wonAt) {
+            OpenWaysPastFight(quest, goalTemplate, GetActiveWizard()?.Zone, wonAt);
         }
         if (goalTemplate?.m_goalType == GOAL_TYPE.GOAL_TYPE_USAGE) {
             OpenLinkedWays(quest, goalTemplate);

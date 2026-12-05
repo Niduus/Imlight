@@ -161,7 +161,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "LM_Z03_Courtyard",
+        "m_descriptor": "WizardZone_00001545",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -987,7 +987,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "LM_Z03_Courtyard",
+        "m_descriptor": "WizardZone_00001545",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -1442,7 +1442,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "LM_Z03__StationThree",
+        "m_descriptor": "WizardZone_00001545",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -1514,7 +1514,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "LM_Z03__StationThree",
+        "m_descriptor": "WizardZone_00001545",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {

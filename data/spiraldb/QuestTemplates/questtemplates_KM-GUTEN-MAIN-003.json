@@ -226,7 +226,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-GUTEN-NPC06_Persona",
+                "m_personaName": "KM-GUTEN-NPC06-C_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -238,12 +238,12 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Gerhart_003_02.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1488245,
+                "m_actorTemplateID": 1487221,
                 "m_cameraName": ""
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-GUTEN-NPC06_Persona",
+                "m_personaName": "KM-GUTEN-NPC06-C_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -255,7 +255,7 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Gerhart_003_03.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1488245,
+                "m_actorTemplateID": 1487221,
                 "m_cameraName": ""
               },
               {
@@ -277,7 +277,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-GUTEN-NPC06_Persona",
+                "m_personaName": "KM-GUTEN-NPC06-C_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -289,7 +289,7 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Gerhart_003_04.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1488245,
+                "m_actorTemplateID": 1487221,
                 "m_cameraName": ""
               },
               {
@@ -311,7 +311,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-GUTEN-NPC06_Persona",
+                "m_personaName": "KM-GUTEN-NPC06-C_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -323,12 +323,12 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Gerhart_003_01.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1488245,
+                "m_actorTemplateID": 1487221,
                 "m_cameraName": ""
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-GUTEN-NPC06_Persona",
+                "m_personaName": "KM-GUTEN-NPC06-C_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -340,12 +340,12 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Gerhart_003_05.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1488245,
+                "m_actorTemplateID": 1487221,
                 "m_cameraName": ""
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-GUTEN-NPC06_Persona",
+                "m_personaName": "KM-GUTEN-NPC06-C_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -357,7 +357,7 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Gerhart_003_06.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1488245,
+                "m_actorTemplateID": 1487221,
                 "m_cameraName": ""
               },
               {

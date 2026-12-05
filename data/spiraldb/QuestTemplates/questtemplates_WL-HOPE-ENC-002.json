@@ -239,7 +239,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Furryosa",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00004396",
         "m_count": 1,
         "m_tallyResults": {
@@ -259,7 +259,9 @@
       "m_goalName": "1_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "WL_KoalaRider_BaseF_B_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -783,7 +785,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Chris Collie",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00004397",
         "m_count": 1,
         "m_tallyResults": {
@@ -803,7 +805,9 @@
       "m_goalName": "4_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "WL_Dingo_Base_A_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     }

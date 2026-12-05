@@ -176,7 +176,10 @@ internal sealed partial class ZoneTriggerSupervisor {
         }
 
         foreach (var quest in SpiralDB.QuestTemplates ?? []) {
-            if (quest is null) {
+            // A quest nobody plays sends nothing: QuestGoalEvents.json had the Ancient Temple's "SpawnGaurdians" on the
+            // Wizard404 copy LM-W404-1477398668, which is off (The Search Continues is played), so the Shrine Guardians
+            // waited for good and this check thought the event was sent.
+            if (quest is null || Imlight.CoreLib.Game.Quests.QuestOptions.IsOff(quest.m_questName)) {
                 continue;
             }
 

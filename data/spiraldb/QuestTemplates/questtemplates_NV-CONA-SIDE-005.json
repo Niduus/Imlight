@@ -39,7 +39,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "NV_Z01_TentOfTime",
+        "m_descriptor": "WizardZone_00001627",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -76,7 +76,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "NV_Z03_ChronomongerWorkshop",
+        "m_descriptor": "Chronomonger Workshop",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -96,7 +96,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "The Mad Chronomonger",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00004236",
         "m_count": 1,
         "m_tallyResults": {
@@ -116,7 +116,9 @@
       "m_goalName": "1_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "NV_Unicorn_Guard_C_04.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -130,7 +132,7 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Monkey_Worker_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],

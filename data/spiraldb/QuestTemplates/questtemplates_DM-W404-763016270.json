@@ -126,7 +126,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "DM-GRAVE-NPC12A",
+                "m_personaName": "DM-CAMP-NPC03-E_Persona",
                 "m_nameOverride": "NPCs_01748506",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -138,7 +138,7 @@
                 "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Velma_von_Venkman_DM-OUT_171.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1675533,
+                "m_actorTemplateID": 1675594,
                 "m_cameraName": ""
               },
               {
@@ -160,7 +160,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "DM-GRAVE-NPC12A",
+                "m_personaName": "DM-CAMP-NPC03-E_Persona",
                 "m_nameOverride": "NPCs_01748506",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -172,12 +172,12 @@
                 "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Velma_von_Venkman_DM-OUT_172.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1675533,
+                "m_actorTemplateID": 1675594,
                 "m_cameraName": ""
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "DM-GRAVE-NPC12A",
+                "m_personaName": "DM-CAMP-NPC03-E_Persona",
                 "m_nameOverride": "NPCs_01748506",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -189,12 +189,12 @@
                 "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Velma_von_Venkman_DM-OUT_173.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1675533,
+                "m_actorTemplateID": 1675594,
                 "m_cameraName": ""
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "DM-GRAVE-NPC12A",
+                "m_personaName": "DM-CAMP-NPC03-E_Persona",
                 "m_nameOverride": "NPCs_01748506",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -206,12 +206,12 @@
                 "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Velma_von_Venkman_DM-OUT_174.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1675533,
+                "m_actorTemplateID": 1675594,
                 "m_cameraName": ""
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "DM-GRAVE-NPC12A",
+                "m_personaName": "DM-CAMP-NPC03-E_Persona",
                 "m_nameOverride": "NPCs_01748506",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -223,12 +223,12 @@
                 "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Velma_von_Venkman_DM-OUT_175.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1675533,
+                "m_actorTemplateID": 1675594,
                 "m_cameraName": ""
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "DM-GRAVE-NPC12A",
+                "m_personaName": "DM-CAMP-NPC03-E_Persona",
                 "m_nameOverride": "NPCs_01748506",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -240,12 +240,12 @@
                 "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Velma_von_Venkman_DM-OUT_176.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1675533,
+                "m_actorTemplateID": 1675594,
                 "m_cameraName": ""
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "DM-GRAVE-NPC12A",
+                "m_personaName": "DM-CAMP-NPC03-E_Persona",
                 "m_nameOverride": "NPCs_01748506",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -257,12 +257,12 @@
                 "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Velma_von_Venkman_DM-OUT_177.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1675533,
+                "m_actorTemplateID": 1675594,
                 "m_cameraName": ""
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "DM-GRAVE-NPC12A",
+                "m_personaName": "DM-CAMP-NPC03-E_Persona",
                 "m_nameOverride": "NPCs_01748506",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -274,7 +274,7 @@
                 "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Velma_von_Venkman_DM-OUT_178.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1675533,
+                "m_actorTemplateID": 1675594,
                 "m_cameraName": ""
               }
             ]
@@ -319,7 +319,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "DM_Z01I11_ParliamentOfNightThroneRoom",
+        "m_descriptor": "Graveholm",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -337,7 +337,7 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Gargoyle_CommanderF_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],

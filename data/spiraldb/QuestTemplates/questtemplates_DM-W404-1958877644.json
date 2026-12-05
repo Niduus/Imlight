@@ -134,76 +134,6 @@
       ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
-    },
-    {
-      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 110638491,
-      "m_goalUnderway": null,
-      "m_hyperlink": null,
-      "m_completeText": null,
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_goalRequirements": null,
-      "m_displayImage1": "",
-      "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": false,
-      "m_autoComplete": false,
-      "m_dialogList": null,
-      "m_noQuestHelper": false,
-      "m_destinationZone": "Darkmoor/DM_Z04_BlackLagoon",
-      "m_locationName": "DM_Z04_BlackLagoon",
-      "m_goalName": "Step 110638491",
-      "m_goalTitle": "WizardQuestGoals_TalkNPC",
-      "m_goalType": "GOAL_TYPE_PERSONA",
-      "m_personaName": "DM-BLACK-NPC-001-B_Persona",
-      "m_usePatron": false,
-      "m_tallyCounter": {
-        "m_percentChance": 1.0,
-        "m_descriptor": "Velma von Venkman",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      }
-    },
-    {
-      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 1196615314,
-      "m_goalUnderway": null,
-      "m_hyperlink": null,
-      "m_completeText": null,
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_goalRequirements": null,
-      "m_displayImage1": "",
-      "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": false,
-      "m_autoComplete": false,
-      "m_dialogList": null,
-      "m_noQuestHelper": false,
-      "m_destinationZone": "Darkmoor/DM_Z04_BlackLagoon",
-      "m_locationName": "DM_Z04_BlackLagoon",
-      "m_goalName": "Step 1196615314",
-      "m_goalTitle": "WizardQuestGoals_TalkNPC",
-      "m_goalType": "GOAL_TYPE_PERSONA",
-      "m_personaName": "DM-BLACK-NPC-002_Persona",
-      "m_usePatron": false,
-      "m_tallyCounter": {
-        "m_percentChance": 1.0,
-        "m_descriptor": "The Hierophant",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      }
     }
   ],
   "m_startResults": {
@@ -240,28 +170,6 @@
     {
       "m_goalsAND": [
         "1_WizardQuestGoalsKill"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "Step 110638491"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "Step 110638491"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "Step 1196615314"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "Step 1196615314"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [],

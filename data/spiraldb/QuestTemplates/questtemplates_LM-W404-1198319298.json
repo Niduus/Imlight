@@ -629,7 +629,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "LM_Z03_NightForest",
+        "m_descriptor": "Night Forest",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -727,7 +727,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "LM_Z03_Basement",
+        "m_descriptor": "Solomon Crane's House",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {

@@ -35,7 +35,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "MR-THIE-NPC12_Persona",
+                  "m_personaName": "MR-CARA-NPC22_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -46,7 +46,7 @@
                   "m_soundFile": "|Sound_Dialogue_MIR|WorldData|Sound/Dialogue/Sinbad_MIR_01.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1404048,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 3,
                   "m_cameraOffsetX": -75.7955,
@@ -125,7 +125,7 @@
           "m_results": []
         }
       },
-      "m_locationName": "Scaled Demon\u0027s Den",
+      "m_locationName": "Scaled Demon's Den",
       "m_displayImage1": "GUI/QuestButtons/Location_MR_Caravan_CaveEntrance.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -170,7 +170,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "MR-THIE-NPC12_Persona",
+                  "m_personaName": "MR-CARA-NPC22_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -181,7 +181,7 @@
                   "m_soundFile": "|Sound_Dialogue_MIR|WorldData|Sound/Dialogue/Sinbad_MIR_02.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1404048,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 2,
                   "m_cameraOffsetX": 198.8615,
@@ -239,7 +239,7 @@
                 },
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "MR-THIE-NPC12_Persona",
+                  "m_personaName": "MR-CARA-NPC22_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -250,7 +250,7 @@
                   "m_soundFile": "|Sound_Dialogue_MIR|WorldData|Sound/Dialogue/Sinbad_MIR_03.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1404048,
                   "m_cameraName": "",
                   "m_interpolationDuration": 1,
                   "m_cameraOffsetX": 0,
@@ -308,7 +308,7 @@
                 },
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "MR-THIE-NPC12_Persona",
+                  "m_personaName": "MR-CARA-NPC22_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -319,7 +319,7 @@
                   "m_soundFile": "|Sound_Dialogue_MIR|WorldData|Sound/Dialogue/Sinbad_MIR_04.mp3",
                   "m_action": "",
                   "m_dialogEvent": "Hide_Sinbad_Cave",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1404048,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 1.5,
                   "m_cameraOffsetX": 92.16583,
@@ -423,7 +423,7 @@
           "m_results": []
         }
       },
-      "m_locationName": "Scaled Demon\u0027s Den",
+      "m_locationName": "Scaled Demon's Den",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Trengil_Warrior_A_MOB.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -704,7 +704,7 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Come now, we must sprint back to the Thieves Den. I\u0027ll hand the Dune Star to Ali Baboon personally, you muster the crew. To the Thieves Den!",
+                "m_dialog": "Come now, we must sprint back to the Thieves Den. I'll hand the Dune Star to Ali Baboon personally, you muster the crew. To the Thieves Den!",
                 "m_picture": "GUI/NpcPortraits/Portrait_Cat_Warrior_F_NPC.dds",
                 "m_soundFile": "|Sound_Dialogue_MIR|WorldData|Sound/Dialogue/Sinbad_MIR_08.mp3",
                 "m_action": "",
@@ -801,7 +801,7 @@
           "m_results": []
         }
       },
-      "m_locationName": "Thieves\u0027 Den",
+      "m_locationName": "Thieves' Den",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Rat_Brigand_B_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -890,7 +890,7 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "You are an adventurer, no? Could you the brave the Scaled Demons\u0027 Nest and secure the Dune Star to pay our ransom? Yes? Thank you!",
+                "m_dialog": "You are an adventurer, no? Could you the brave the Scaled Demons' Nest and secure the Dune Star to pay our ransom? Yes? Thank you!",
                 "m_picture": "GUI/NpcPortraits/Portrait_Rat_Brigand_B_NPC.dds",
                 "m_soundFile": "|Sound_Dialogue_MIR|WorldData|Sound/Dialogue/Rahim_MIR_03.mp3",
                 "m_action": "",
@@ -1287,7 +1287,7 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "Do what our brave Captain and First Mate could not - secure the Dune Star from the Scaled Demon\u0027s Den to pay our ransom to Ali Baboon.",
+            "m_dialog": "Do what our brave Captain and First Mate could not - secure the Dune Star from the Scaled Demon's Den to pay our ransom to Ali Baboon.",
             "m_picture": "GUI/NpcPortraits/Portrait_Rat_Brigand_B_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_MIR|WorldData|Sound/Dialogue/Rahim_MIR_04.mp3",
             "m_action": "",

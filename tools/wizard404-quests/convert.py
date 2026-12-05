@@ -176,6 +176,19 @@ def stage_tag(stage, goal_index):
     return None
 
 
+def same_npc(a, b):
+    """One NPC, whichever of its forms: AR-ARC-NPC05_Persona and AR-ARC-NPC05-C_Persona (Zander), LM-URSAI-NPC02B,
+    LM-HEAP-NPC02b, LM-Mandoria-NPC05-01 and -02, KM-GOBB-NPC01_D (Rosina)."""
+    form = lambda p: re.sub(r"(NPC\d+)(?:[^_]*|_[A-Za-z0-9]{1,2})_Persona$", r"\1_Persona", p or "")
+    return bool(a) and form(a) == form(b)
+
+
+assert same_npc("AR-ARC-NPC05_Persona", "AR-ARC-NPC05-C_Persona") and not same_npc("AR-ARC-NPC05_Persona", "AR-ARC-NPC50_Persona")
+assert same_npc("LM-Mandoria-NPC05-01_Persona", "LM-Mandoria-NPC05-02_Persona") and same_npc("LM-URSAI-NPC02B_Persona", "LM-URSAI-NPC02_Persona")
+assert not same_npc("LM-SKY-NPC14_Persona", "LM-Mandoria-NPC14_Persona")
+assert same_npc("KM-GOBB-NPC01_D_Persona", "KM-GOBB-NPC01_Persona") and same_npc("KM-NIBB-NPC06-B_Persona", "KM-NIBB-NPC06_Persona")
+
+
 def place_unstaged(dialogs, goals, quest_dialogs, goal_dialogs):
     """
     Older records list a quest's lines in game order with no stage. The first run of lines by one speaker is the giver's:
@@ -457,25 +470,32 @@ def main():
             dialogs = []
         talk_steps = [(i, persona_of({"persona": text(g.get("persona_display_name")) or text(g.get("persona"))}))
                       for i, g in enumerate(goals) if g.get("goal_type_enum") == "GOAL_TYPE_PERSONA"]
+        last = None  # the step talk the line before went to
         for d in dialogs:
             STAGES[d.get("stage")] += 1
             where = stage_tag(d.get("stage"), d.get("goal_index"))
             if where is None:
                 problems.append(f"dialog stage '{d.get('stage')}' not placed: {text(d.get('dialog'))[:60]}")
+                last = None
                 continue
             if where[0] == "skip":
+                last = None
                 continue
             if where[0] == "quest" and where[1] == "Complete":
-                # A closing line with no step number: the last talk step whose NPC says it, else the quest's own end.
+                # A closing line with no step number: the last talk step whose NPC says it; else, cutting into a talk
+                # (The Nothing between Sybil's lines), that talk; else the quest's own end.
                 speaker = persona_of(d)
-                step = next((i for i, p in reversed(talk_steps) if speaker and p == speaker), None)
-                if step is not None:
-                    goal_dialogs[step].append(d)
+                step = next((i for i, p in reversed(talk_steps) if speaker and same_npc(p, speaker)), None)
+                if step is not None or last is not None:
+                    last = goal_dialogs[step] if step is not None else last
+                    last.append(d)
                     continue
             if where[0] == "quest":
                 quest_dialogs[where[1]].append(d)
+                last = None
             else:
-                goal_dialogs[int(d.get("goal_index"))].append(d)
+                last = goal_dialogs[int(d.get("goal_index"))]
+                last.append(d)
         if not quest_dialogs.get("Prep"):
             problems.append("no offer (Prep) dialog: no NPC will offer it until a giver is set in the Quest Editor")
 

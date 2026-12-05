@@ -208,7 +208,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM-URSAI-NPC01-C",
+                "m_personaName": "LM-URSAI-NPC01-C_Persona",
                 "m_nameOverride": "NPCs_01749140",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -220,12 +220,12 @@
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Tosh_LM-URSAI_012.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487432,
+                "m_actorTemplateID": 1520174,
                 "m_cameraName": ""
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM-URSAI-NPC01-C",
+                "m_personaName": "LM-URSAI-NPC01-C_Persona",
                 "m_nameOverride": "NPCs_01749140",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -237,12 +237,12 @@
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Tosh_LM-URSAI_013.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487432,
+                "m_actorTemplateID": 1520174,
                 "m_cameraName": ""
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM-URSAI-NPC01-C",
+                "m_personaName": "LM-URSAI-NPC01-C_Persona",
                 "m_nameOverride": "NPCs_01749140",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -254,12 +254,12 @@
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Tosh_LM-URSAI_014.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487432,
+                "m_actorTemplateID": 1520174,
                 "m_cameraName": ""
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM-URSAI-NPC01-C",
+                "m_personaName": "LM-URSAI-NPC01-C_Persona",
                 "m_nameOverride": "NPCs_01749140",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -271,12 +271,12 @@
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Tosh_LM-URSAI_015.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487432,
+                "m_actorTemplateID": 1520174,
                 "m_cameraName": ""
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM-URSAI-NPC01-C",
+                "m_personaName": "LM-URSAI-NPC01-C_Persona",
                 "m_nameOverride": "NPCs_01749140",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -288,7 +288,7 @@
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Tosh_LM-URSAI_016.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487432,
+                "m_actorTemplateID": 1520174,
                 "m_cameraName": ""
               }
             ]
@@ -598,7 +598,7 @@
         ]
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Lemur_Musician_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -1014,7 +1014,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "LM_Z02_UrsaiVillage",
+        "m_descriptor": "Ursai Village",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {

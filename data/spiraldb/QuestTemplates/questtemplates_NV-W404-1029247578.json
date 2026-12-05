@@ -939,7 +939,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "NV_Z03_PuertoNuovo_MQ",
+        "m_descriptor": "Puerto Nuovo",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -1229,7 +1229,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "NV_Z03_PuertoNuovo_MQ",
+        "m_descriptor": "Puerto Nuovo",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -1266,7 +1266,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "NV_Z03_PuertoNuovo_VA",
+        "m_descriptor": "Puerto Nuovo",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -1338,7 +1338,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "NV_Z03_PuertoNuovo_VA",
+        "m_descriptor": "Puerto Nuovo",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -1453,7 +1453,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "NV_Z06_NucleusGallery",
+        "m_descriptor": "WizardZone_00001629",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {

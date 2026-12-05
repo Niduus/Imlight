@@ -52,7 +52,7 @@
                 "m_requirements": null,
                 "m_dialog": "Greetings, young Wizard. I am Diego, the Duelmaster. You have heard of the illustrious Wizard versus Wizard duels, yes?",
                 "m_picture": "GUI/NpcPortraits/Art_Portrait_Diego_Duelmaster.dds",
-                "m_soundFile": "Sound/Dialogue/DiegoTheDuelmaster_PVP_01.mp3",
+                "m_soundFile": "|Sound_Dialogue_GEN|WorldData|Sound/Dialogue/DiegoTheDuelmaster_PVP_01.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 38226,

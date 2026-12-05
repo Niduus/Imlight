@@ -143,6 +143,63 @@ internal sealed class VolumeComponent(ZoneEntity entity) : ZoneEntityComponent(e
                 RememberGoalVolume(zonePath, quest.m_questName, goal.m_goalName);
             }
         }
+
+        // A volume named after an encounter is where that encounter starts: the Ancient Temple's "LM-MAND-ENC-001". The
+        // encounters rebuilt from Wizard404 (Lemuria, Novus, Wallaru, ...) are plain quests and their rooms name no
+        // encounter (ZoneEncounters), so nothing started them. Most such volumes add a step to the code, as the Mandoria
+        // dungeon's "LM-MAND-ENC-002Goal0Volume" does (also "_Goal03", "-Goal15", "_1-2"), so the code at the start counts.
+        if ((EncounterCode(volumeName) is { } code ? QuestTemplateCollection.GetQuestByName(code) : AreaEncounter(volumeName, zonePath))
+                is { } encounter
+            && !_namedEncounters.Contains(encounter.m_questName)) {
+            _namedEncounters.Add(encounter.m_questName);
+        }
+    }
+
+    private static readonly System.Text.RegularExpressions.Regex s_areaEncounter
+        = new(@"^AV_(?<area>[A-Za-z]+)ENC(?<n>\d+)[-_]", System.Text.RegularExpressions.RegexOptions.Compiled);
+
+    /// <summary>
+    /// The Heap's dungeons name their encounter by area and number instead of code: the Honeybee Diner's "AV_HeapENC1-1"
+    /// is LM-HEAP-ENC-001 (Prune's Day), the Lock-Up's "AV_HeapENC2_1" LM-HEAP-ENC-002 (MoMisGrand, 2026-12-04: the
+    /// Lock-Up's encounter never started). The one encounter whose code has that area and number and a step in this zone.
+    /// </summary>
+    internal static QuestTemplate AreaEncounter(string volumeName, string zonePath) {
+        if (s_areaEncounter.Match(volumeName ?? "") is not { Success: true } m || string.IsNullOrEmpty(zonePath)) {
+            return null;
+        }
+
+        var ending = $"-ENC-{int.Parse(m.Groups["n"].Value):000}";
+        var found = Imlight.CoreLib.WizardData.SpiralDB.QuestTemplates
+            .Where(q => q?.m_questName is { } name && ((string) name).EndsWith(ending, StringComparison.OrdinalIgnoreCase)
+                        && ((string) name).Split('-') is { Length: > 3 } parts
+                        && string.Equals(parts[1], m.Groups["area"].Value, StringComparison.OrdinalIgnoreCase)
+                        && q.m_goals?.Any(g => string.Equals(g?.m_destinationZone, zonePath, StringComparison.OrdinalIgnoreCase)) == true)
+            .Take(2)
+            .ToList();
+
+        return found.Count == 1 ? found[0] : null;
+    }
+
+    private static readonly System.Text.RegularExpressions.Regex s_encounterCode
+        = new(@"^[A-Za-z]{2,4}-[A-Za-z0-9]+-ENC-\d{3}", System.Text.RegularExpressions.RegexOptions.Compiled);
+
+    /// <summary>The encounter code a volume's name starts with ("LM-MAND-ENC-002Goal0Volume" → "LM-MAND-ENC-002"), or null.</summary>
+    internal static string EncounterCode(string volumeName)
+        => s_encounterCode.Match(volumeName ?? "") is { Success: true } m ? m.Value : null;
+
+    /// <summary>Encounters this volume is named after (ReceiveVolumeDetails): they start when a player walks in.</summary>
+    private readonly List<string> _namedEncounters = [];
+
+    private void StartNamedEncounters(IActorRef playerActor, Wizard playerWizard) {
+        foreach (var questName in _namedEncounters) {
+            if (playerWizard.HasQuest(questName) || playerWizard.HasCompletedQuest(questName)) {
+                continue;
+            }
+
+            Logger.Information("Volume {0} in {1} is named after encounter {2}; it starts as {3} walks in.",
+                Logger.Args((string) _volume.m_volumeName, Entity.Zone?.ZonePath, questName, playerWizard.CharId));
+            playerActor.Tell(new CHARACTER_103_PROTOCOL.MSG_QUESTCOMMAND { Action = "encounter", QuestName = questName });
+        }
     }
 
     // Zone path -> the names of its volumes (volumes.xml), read once.
@@ -343,6 +400,10 @@ internal sealed class VolumeComponent(ZoneEntity entity) : ZoneEntityComponent(e
     }
 
     private void NotifyProximityGoals(CoreObject playerObj, IActorRef playerActor, Wizard playerWizard) {
+        if (_namedEncounters.Count > 0 && playerWizard is not null) {
+            StartNamedEncounters(playerActor, playerWizard);
+        }
+
         if (_volumeGoals.Count == 0 || playerWizard is null) {
             return;
         }

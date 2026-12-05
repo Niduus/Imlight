@@ -528,8 +528,8 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Whatchamagolem",
-        "m_descriptor2": "WizardMobs_00003675",
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00003792",
         "m_count": 1,
         "m_tallyResults": {
           "m_results": []
@@ -548,7 +548,9 @@
       "m_goalName": "2_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "KM_Robot_Candy_A_05.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -1181,7 +1183,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Creme Beret",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00003702",
         "m_count": 1,
         "m_tallyResults": {
@@ -1201,7 +1203,9 @@
       "m_goalName": "5_WizardQuestGoals00000201",
       "m_goalTitle": "WizardQuestGoals_00000201",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "KM_Gummy_BearHat_A_02.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -1676,7 +1680,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "The Jellymancer",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00003713",
         "m_count": 1,
         "m_tallyResults": {
@@ -1696,7 +1700,9 @@
       "m_goalName": "8_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "KM_Hamster_WizardF_A_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     }

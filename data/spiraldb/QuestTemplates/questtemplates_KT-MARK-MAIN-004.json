@@ -105,8 +105,8 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Street Player",
-        "m_descriptor2": "",
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00004621",
         "m_count": 3,
         "m_tallyResults": {
           "m_results": []
@@ -125,7 +125,9 @@
       "m_goalName": "1_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "KT_SE_Player_DramaGhost_A_02.AdjRef"
+      ],
       "m_bountyTotal": 3,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -375,7 +377,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "KT_Z05I09_Storage_B_Int",
+        "m_descriptor": "Grand Exposition",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -562,7 +564,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "KT_Z05I09_Storage_B_Int",
+        "m_descriptor": "Grand Exposition",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -682,7 +684,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "KT_Z05I09_Storage_B_Int",
+        "m_descriptor": "Grand Exposition",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -1204,7 +1206,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "KT_Z05I04_LieBrary",
+        "m_descriptor": "The Great Lie-Brary",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -1222,7 +1224,7 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Baboon_Thoth_MOB.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -1237,11 +1239,13 @@
       "m_goalType": "GOAL_TYPE_BOUNTY",
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "KT_SE_Baboon_Thoth_A_01.AdjRef"
+      ],
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Thoth",
-        "m_descriptor2": "",
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00004630",
         "m_count": 1,
         "m_tallyResults": {
           "m_results": []
@@ -1258,13 +1262,39 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonQuack_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "KT-SE-MARK-NPC04-A_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "Thoth himself read my works? And they changed him? I don't believe it.",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonQuack_NPC.dds",
+                "m_soundFile": "Sound/1.560_Dialogue/Old_Quack_KT-MARK_031.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1560937,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Krokotopia/KT_Selenopolis/KT_Z05_Market",
       "m_locationName": "KT_Z05_Market",
@@ -1464,28 +1494,6 @@
             "m_dialog": "But they were taken from me by the Street Players in the Grand Exposition. FACE THEM! And ask about my Scrawls.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonQuack_NPC.dds",
             "m_soundFile": "Sound/1.560_Dialogue/Old_Quack_KT-MARK_024.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 1634382,
-            "m_cameraName": ""
-          }
-        ]
-      },
-      {
-        "m_dialogTag": "Complete",
-        "m_dialogEntries": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KT-SE-SELE-NPC-12_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": null,
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_requirements": null,
-            "m_dialog": "Thoth himself read my works? And they changed him? I don't believe it.",
-            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonQuack_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Old_Quack_KT-MARK_031.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634382,

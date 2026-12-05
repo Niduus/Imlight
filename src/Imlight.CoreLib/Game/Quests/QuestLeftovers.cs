@@ -242,6 +242,85 @@ internal static class QuestLeftovers {
         return result.Distinct().ToList();
     }
 
+    /// <summary>
+    /// The ways a won fight opens in a dungeon of combat rooms: the gates (OpenState) and walls (named collision, blocker
+    /// or barrier, or a bare collision) between that room's fight and the next one, counted from the zone's start spot.
+    /// The Lock-Up's bars LM-LockUp_Gate_R1 and wall LM-FortressDoor_Blocker_R1 stayed shut after Room 1's Moo Crew
+    /// (LM-HEAP-ENC-002, MoMisGrand 2026-12-04): live opens them with the encounter's step results, which the rebuilt quest
+    /// lacks, and no trigger of the room names them (its Monster_Killed triggers only respawn the mobs). Water Treatment's
+    /// fences are the same. A fight is a combat sigil a room trigger starts (ResInitiateCombat); only zones with two or
+    /// more. The fight is the <paramref name="nth"/> one from the start, or else the one nearest <paramref name="at"/>.
+    /// Objects a quest or a trigger of the zone names are left to them.
+    /// </summary>
+    public static List<(string Tag, string State, bool Remove)> WaysPastFight(string zonePath, int? nth, Imcodec.Math.Vector3? at) {
+        var result = new List<(string Tag, string State, bool Remove)>();
+        if (!ReadFightRooms(zonePath, out var zone, out var triggers, out var start, out var sigils, out var fights)) return result;
+        var results = triggers.SelectMany(t => t.m_results?.m_results ?? []).Where(r => r is not null).ToList();
+
+        int won;
+        if (nth is { } n && n >= 0 && n < fights.Count) won = n;
+        else if (at is { } spot) {
+            var sigilSpots = zone.m_objectList.Where(o => o is not null && sigils.Contains((string)o.m_zoneTag)).ToList();
+            var nearest = sigilSpots.OrderBy(o => DistanceSquared(o.m_location, spot)).First();
+            won = fights.IndexOf(Flat(start.m_location, nearest.m_location));
+        }
+        else return result;
+        var from = fights[won];
+        var to = won + 1 < fights.Count ? fights[won + 1] : double.MaxValue;
+
+        var named = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        foreach (var r in results) {
+            if (r is ResRemoveTriggerObject rm) named.Add(Norm((string)rm.m_triggerObjName));
+            if (r is ResModifyTriggerObject md) named.Add(Norm((string)md.m_triggerObjName));
+            if (r is ResAddTriggerObject ad) named.Add(Norm((string)ad.m_triggerObjName));
+        }
+        foreach (var t in triggers) {
+            if (t.m_triggerObjInfo?.m_zoneTag is { } tag) named.Add(Norm((string)tag));
+        }
+        var touched = QuestTouchedTags();
+        foreach (var o in zone.m_objectList) {
+            var tag = (string?)o?.m_zoneTag;
+            if (string.IsNullOrEmpty(tag) || touched.Contains(Norm(tag)) || named.Contains(Norm(tag))) continue;
+            var d = Flat(start.m_location, o.m_location);
+            if (d <= from || d >= to) continue;
+            var template = CoreObjectFactory.GetCoreTemplate(o.m_templateID) as GameObjectTemplate;
+            if (OpenState(template) is { } open) result.Add((tag, open, false));
+            else if (s_wallWord.IsMatch(tag) || Imlight.CoreLib.Game.Zone.Components.UsedQuestObjects.IsBareBlocker(template)) result.Add((tag, "", true));
+        }
+        return result;
+    }
+
+    /// <summary>How many room fights (combat sigils a room trigger starts) a dungeon has; 0 when fewer than two.</summary>
+    public static int FightCount(string zonePath)
+        => ReadFightRooms(zonePath, out _, out _, out _, out _, out var fights) ? fights.Count : 0;
+
+    // A zone's objects and triggers, its start spot, its fight sigils' tags and their floor distances from the start (sorted);
+    // false unless it has a start spot and two fights or more.
+    private static bool ReadFightRooms(string zonePath, out WizZoneData zone, out List<Trigger> triggers, out LocationTemplate start,
+        out HashSet<string> sigils, out List<double> fights) {
+        zone = null; triggers = []; start = null; sigils = []; fights = [];
+        if (s_off || string.IsNullOrEmpty(zonePath) || !ResourceManager.TryLoadArchive(zonePath, out var wad)) return false;
+        var data = ResourceManager.OpenZoneData(wad)?.ToArray();
+        var triggerBytes = wad.OpenFile("triggers.xml")?.ToArray();
+        if (data is null || triggerBytes is null
+            || !new BindSerializer().Deserialize<WizZoneData>(data, 1u, out zone) || zone?.m_objectList is null
+            || !new BindSerializer().Deserialize<WizZoneTriggers>(triggerBytes, 1u, out var zoneTriggers)) return false;
+        triggers = zoneTriggers?.m_triggers?.Where(t => t is not null).ToList() ?? [];
+        sigils = triggers.SelectMany(t => t.m_results?.m_results ?? []).OfType<ResInitiateCombat>()
+            .Select(r => (string)r.m_sigilLabel).Where(s => !string.IsNullOrEmpty(s)).ToHashSet(StringComparer.OrdinalIgnoreCase);
+        start = zone.m_locationList?.FirstOrDefault(l => l is not null && string.Equals(l.m_locName, "Start", StringComparison.OrdinalIgnoreCase));
+        if (start is null) return false;
+        var from = start.m_location;
+        var tags = sigils;
+        fights = zone.m_objectList.Where(o => o is not null && tags.Contains((string)o.m_zoneTag))
+            .Select(o => Flat(from, o.m_location)).OrderBy(d => d).ToList();
+        return fights.Count >= 2;
+    }
+
+    // How far a spot is from the start on the floor (height left out: a wall's center stands higher than its gate's).
+    private static double Flat(Imcodec.Math.Vector3 a, Imcodec.Math.Vector3 b)
+        => Math.Sqrt((a.X - b.X) * (double)(a.X - b.X) + (a.Y - b.Y) * (double)(a.Y - b.Y));
+
     // Words that say what kind of thing an object is, not which one: a lever named for the bridge it works is
     // "PL_Bridge_Control_Lever", and only "Bridge" ties it to PL_TrollBridge and PL-BridgeBlago_Collision.
     private static readonly HashSet<string> s_kindWords = new(StringComparer.OrdinalIgnoreCase) {

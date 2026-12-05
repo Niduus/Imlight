@@ -32,7 +32,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "KM-FARM-NPC01-C_Persona",
+                  "m_personaName": "KM-FARM-NPC01-E_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -43,7 +43,7 @@
                   "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_187.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1513139,
                   "m_cameraName": "",
                   "m_interpolationDuration": 2,
                   "m_cameraOffsetX": 0,
@@ -114,7 +114,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "KM-FARM-NPC01-C_Persona",
+                  "m_personaName": "KM-FARM-NPC01-E_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -125,7 +125,7 @@
                   "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_188.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1513139,
                   "m_cameraName": "",
                   "m_interpolationDuration": 2,
                   "m_cameraOffsetX": 0,
@@ -196,7 +196,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "KM-FARM-NPC01-C_Persona",
+                  "m_personaName": "KM-FARM-NPC01-E_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -207,7 +207,7 @@
                   "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_189.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1513139,
                   "m_cameraName": "",
                   "m_interpolationDuration": 2,
                   "m_cameraOffsetX": 0,
@@ -316,7 +316,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "KM-FARM-NPC01-C_Persona",
+                  "m_personaName": "KM-FARM-NPC01-E_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -327,7 +327,7 @@
                   "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_194.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1513139,
                   "m_cameraName": "",
                   "m_interpolationDuration": 2,
                   "m_cameraOffsetX": 0,
@@ -398,7 +398,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "KM-FARM-NPC01-C_Persona",
+                  "m_personaName": "KM-FARM-NPC01-E_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -409,7 +409,7 @@
                   "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_195.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1513139,
                   "m_cameraName": "",
                   "m_interpolationDuration": 2,
                   "m_cameraOffsetX": 0,

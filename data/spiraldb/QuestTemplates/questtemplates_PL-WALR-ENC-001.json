@@ -53,7 +53,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "PL-WAL-NPC09_Persona",
+                "m_personaName": "PL-WAL-NPC09-C_Persona",
                 "m_nameOverride": "WizQst129515_00000001",
                 "m_nameSTKey": "",
                 "m_guiDisplay": "",
@@ -64,7 +64,7 @@
                 "m_soundFile": "|Sound_Dialogue_POL|WorldData|Sound/Dialogue/RedRosa_POL_20.mp3",
                 "m_action": "",
                 "m_dialogEvent": "EVENT-SpawnOnDeck",
-                "m_actorTemplateID": 0,
+                "m_actorTemplateID": 1346112,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 1,
                 "m_cameraOffsetX": 4586.065,
@@ -293,7 +293,7 @@
                 },
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "PL-WAL-NPC09_Persona",
+                  "m_personaName": "PL-WAL-NPC09-C_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -304,7 +304,7 @@
                   "m_soundFile": "|Sound_Dialogue_POL|WorldData|Sound/Dialogue/RedRosa_POL_21.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1346112,
                   "m_cameraName": "",
                   "m_interpolationDuration": 0,
                   "m_cameraOffsetX": 0,

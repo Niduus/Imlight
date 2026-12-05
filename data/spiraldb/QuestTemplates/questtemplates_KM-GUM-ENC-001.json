@@ -233,7 +233,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Hangry Gobbler",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00003665",
         "m_count": 1,
         "m_tallyResults": {
@@ -253,7 +253,9 @@
       "m_goalName": "2_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "KM_Gobbler_Skinny_A_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -480,7 +482,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Hangry Gobbler",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00003665",
         "m_count": 1,
         "m_tallyResults": {
@@ -500,7 +502,9 @@
       "m_goalName": "4_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "KM_Gobbler_Skinny_A_02.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -640,7 +644,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Hangriest Gobbler",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00003666",
         "m_count": 1,
         "m_tallyResults": {
@@ -660,7 +664,9 @@
       "m_goalName": "6_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "KM_Gobbler_Fat_A_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     }

@@ -94,7 +94,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Feral Bauk",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00005009",
         "m_count": 1,
         "m_tallyResults": {
@@ -114,7 +114,9 @@
       "m_goalName": "3_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "DM_Bauk_Base_A_04.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -160,7 +162,7 @@
                 "m_requirements": null,
                 "m_dialog": "Bauks, eh? Yeah, natural beasties, those. Sounds like you got what you need from this world. But, uh, we should go to a couple more.",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_015.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_015.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1634715,
@@ -177,7 +179,7 @@
                 "m_requirements": null,
                 "m_dialog": "See, our World spell needs to harness the meanings of the World fortune. Both the good meaning, and the bad, yeah? And the World means unity.",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_016.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_016.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1634715,
@@ -194,7 +196,7 @@
                 "m_requirements": null,
                 "m_dialog": "Or it can, it can be a fusion of the individual and the communal, of mind and matter, of self and other. Fulfillment through belonging.",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_017.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_017.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1634715,
@@ -211,7 +213,7 @@
                 "m_requirements": null,
                 "m_dialog": "I don't know about you, but it sounds like Novus to me. So head back there and fight some of the creatures formed by mortal minds.",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_018.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_018.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1634715,
@@ -228,7 +230,7 @@
                 "m_requirements": null,
                 "m_dialog": "My incantation will record this energy. Then come find me in the Zocalo. There, we will channel the reverse of the World.",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_019.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_019.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1634715,
@@ -259,7 +261,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Follicle Falcon",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00004194",
         "m_count": 3,
         "m_tallyResults": {
@@ -279,7 +281,9 @@
       "m_goalName": "5_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "NV_Mustache_Bird_A_05.AdjRef"
+      ],
       "m_bountyTotal": 3,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -325,10 +329,10 @@
                 "m_requirements": null,
                 "m_dialog": "So the World, when it appears reversed in a fortune, means an unfulfilling ending. Which... yeah, Azteca obviously.",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_020.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_020.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1634715,
+                "m_actorTemplateID": 1634724,
                 "m_cameraName": ""
               },
               {
@@ -342,10 +346,10 @@
                 "m_requirements": null,
                 "m_dialog": "This world is still pelted with the detritus of Xibalba. More of it burns every day. Its people either flee or accept their end.",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_021.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_021.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1634715,
+                "m_actorTemplateID": 1634724,
                 "m_cameraName": ""
               },
               {
@@ -359,7 +363,7 @@
                 "m_requirements": null,
                 "m_dialog": "The end is nigh! Very nigh! Look up! The sky cries for the end is nigh!",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Art_Portrait_AZ_Parasaur_drkPriestF_A.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Crying_Sky_Street_Priestess_DM-SPELL_001.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Crying_Sky_Street_Priestess_DM-SPELL_001.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
@@ -376,10 +380,10 @@
                 "m_requirements": null,
                 "m_dialog": "It can't be stopped, can't be reversed, this just is. Come on, there's something we should do in the Mangrove Marsh.",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_022.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_022.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1634715,
+                "m_actorTemplateID": 1634724,
                 "m_cameraName": ""
               }
             ]
@@ -437,10 +441,10 @@
                 "m_requirements": null,
                 "m_dialog": "Despite the fire, this jungle still thrives. Life amidst death, surviving against that which should diminish it. We can-",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_023.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_023.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1634715,
+                "m_actorTemplateID": 1634726,
                 "m_cameraName": ""
               },
               {
@@ -454,7 +458,7 @@
                 "m_requirements": null,
                 "m_dialog": "Help! Help! Oh, someone help!",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Parrot_HunterF_B_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Sky_Sacrifice_DM-SPELL_001.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Sky_Sacrifice_DM-SPELL_001.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1624447,
@@ -471,7 +475,7 @@
                 "m_requirements": null,
                 "m_dialog": "Ha! She ran right into our altar! Quickly, we must make the sacrifice.",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Jaguar_Shaman_D_MOB.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Upset_Up-Place_Warrior_DM-SPELL_001.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Upset_Up-Place_Warrior_DM-SPELL_001.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1634728,
@@ -488,10 +492,10 @@
                 "m_requirements": null,
                 "m_dialog": "Did they just say 'sacrifice?'",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_024.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_024.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1634715,
+                "m_actorTemplateID": 1634726,
                 "m_cameraName": ""
               }
             ]
@@ -556,7 +560,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Upset Up-Place Warrior",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00004962",
         "m_count": 1,
         "m_tallyResults": {
@@ -576,7 +580,9 @@
       "m_goalName": "9_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "DM_Jaguar_Shaman_D_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -622,10 +628,10 @@
                 "m_requirements": null,
                 "m_dialog": "I guess everyone needs their own shelter at the end of the world.",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_025.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_025.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1634715,
+                "m_actorTemplateID": 1634726,
                 "m_cameraName": ""
               },
               {
@@ -639,10 +645,10 @@
                 "m_requirements": null,
                 "m_dialog": "And that sounds like a solid representation of the World in reverse. So let's return to Zocalo and see if we can't conjure our spell.",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_026.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_026.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1634715,
+                "m_actorTemplateID": 1634726,
                 "m_cameraName": ""
               }
             ]
@@ -774,10 +780,10 @@
                 "m_requirements": null,
                 "m_dialog": "That was some killer vegetation. My kind of spell. Should be fun turning that against Briar, yeah?",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_029.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_029.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1634715,
+                "m_actorTemplateID": 1634724,
                 "m_cameraName": ""
               },
               {
@@ -791,10 +797,10 @@
                 "m_requirements": null,
                 "m_dialog": "Best of luck, Wizard, and try not to get lost in the weeds.",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_030.mp3",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_030.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1634715,
+                "m_actorTemplateID": 1634724,
                 "m_cameraName": ""
               }
             ]
@@ -1005,7 +1011,7 @@
             "m_requirements": null,
             "m_dialog": "Wizard. You didn't have to run off on your own, you know. I would have come with you. But I get it. Some things are too personal for allies.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_005.mp3",
+            "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_005.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634715,
@@ -1022,7 +1028,7 @@
             "m_requirements": null,
             "m_dialog": "But maybe not for a little indirect help? It probably won't surprise you that the Cabal was interested in this world. It's evil, we were evil.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_006.mp3",
+            "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_006.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634715,
@@ -1039,7 +1045,7 @@
             "m_requirements": null,
             "m_dialog": "It's thematic, you know.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_007.mp3",
+            "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_007.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634715,
@@ -1056,7 +1062,7 @@
             "m_requirements": null,
             "m_dialog": "I'll leave you to your quest; but first I'll infuse all I know of this world into a Spell, one based off the strange fortunetelling cards they have.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_008.mp3",
+            "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_008.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634715,
@@ -1073,7 +1079,7 @@
             "m_requirements": null,
             "m_dialog": "The World card specifically, a card that can represent endings, either through fulfillment and accomplishment, or through bitter failure.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_009.mp3",
+            "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_009.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634715,
@@ -1090,7 +1096,7 @@
             "m_requirements": null,
             "m_dialog": "But we get ahead of ourselves. First our new spell needs a shape, a form to manifest in battle. This place looks intimidating enough.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_010.mp3",
+            "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_010.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634715,
@@ -1107,7 +1113,7 @@
             "m_requirements": null,
             "m_dialog": "Find a symbol here of what this world was and record it, then follow the horrid things of the world as it is into the dark.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_011.mp3",
+            "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_011.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634715,
@@ -1124,7 +1130,7 @@
             "m_requirements": null,
             "m_dialog": "This invocation will absorb the experience and attach appearance to your spell. 'Caro et anima, aether et substantia, tarocchi et Spell Cards.'",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_012.mp3",
+            "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_012.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634715,
@@ -1141,7 +1147,7 @@
             "m_requirements": null,
             "m_dialog": "Now go, see what you can find.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_013.mp3",
+            "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Judge_Veg_DM-SPELL_013.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634715,

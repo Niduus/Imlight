@@ -627,7 +627,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Punk Wallaby",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00004379",
         "m_count": 1,
         "m_tallyResults": {
@@ -647,7 +647,9 @@
       "m_goalName": "2_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "WL_Wallaby_Punk_A_03.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -900,7 +902,11 @@
       "m_goalName": "3_WizardQuestGoals00000142",
       "m_goalTitle": "WizardQuestGoals_00000142",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "WL-OUT-EmuCannon.AdjRef",
+        "WL-OUT-EmuCannon_03.AdjRef",
+        "WL-OUT-EmuCannon_04.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {
@@ -1453,7 +1459,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Air Rider",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00004380",
         "m_count": 1,
         "m_tallyResults": {
@@ -1473,7 +1479,9 @@
       "m_goalName": "5_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "WL_KoalaRider_CapF_A_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -1793,7 +1801,11 @@
       "m_goalName": "6_WizardQuestGoals00000142",
       "m_goalTitle": "WizardQuestGoals_00000142",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "WL-OUT-EmuCannon.AdjRef",
+        "WL-OUT-EmuCannon_03.AdjRef",
+        "WL-OUT-EmuCannon_04.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {
@@ -2062,7 +2074,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Arcane Toad",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00004400",
         "m_count": 1,
         "m_tallyResults": {
@@ -2082,7 +2094,9 @@
       "m_goalName": "8_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "WL_Toad_EvilClaw_B_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     }

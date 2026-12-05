@@ -572,7 +572,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-NIBB-NPC06_Persona",
+                "m_personaName": "KM-NIBB-NPC06-B_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -584,7 +584,7 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/MaulwurfvonTrap_003_66.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1506491,
+                "m_actorTemplateID": 1487230,
                 "m_cameraName": ""
               },
               {
@@ -772,7 +772,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "KM-NIBB-NPC01_Persona",
+                  "m_personaName": "KM-MINES-NPC02_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -783,7 +783,7 @@
                   "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_58.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1506589,
                   "m_cameraName": "",
                   "m_interpolationDuration": 2,
                   "m_cameraOffsetX": 0,

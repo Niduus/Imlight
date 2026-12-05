@@ -224,6 +224,24 @@ internal static class Program {
             return 0;
         }
 
+        // "zonenames <out.json>": each zone's name key (m_zoneDisplayName, "WizardZone_00001562"), for quest steps that go there.
+        if (args.Length == 2 && args[0] == "zonenames") {
+            var names = new SortedDictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+            foreach (var wad in Directory.GetFiles(DEFAULT_GAME, "*.wad")) {
+                try {
+                    var gd = WadEntries(wad, n => n == "gamedata.bin").Select(e => e.Data).FirstOrDefault();
+                    if (gd is null) continue;
+                    var z = Read<WizZoneData>(gd);
+                    var key = z?.m_zoneDisplayName.ToString();
+                    if (!string.IsNullOrEmpty(key) && z.m_zoneName.ToString() is { Length: > 0 } zone) names[zone] = key;
+                }
+                catch { }
+            }
+            File.WriteAllText(args[1], JsonSerializer.Serialize(names, new JsonSerializerOptions { WriteIndented = true }));
+            Console.WriteLine($"{names.Count} zones");
+            return 0;
+        }
+
         if (args.Length == 2 && args[0] == "zonedata") {
             foreach (var wad in Directory.GetFiles(DEFAULT_GAME, "*.wad")
                          .Where(w => Path.GetFileName(w).Contains(args[1], StringComparison.OrdinalIgnoreCase))) {

@@ -268,7 +268,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "NV_Z01_Conatus",
+        "m_descriptor": "Conatus",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {

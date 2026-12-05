@@ -1977,7 +1977,7 @@
           "m_results": []
         }
       },
-      "m_locationName": "Thieves\u0027 Den",
+      "m_locationName": "Thieves' Den",
       "m_displayImage1": "GUI/QuestButtons/Location_MR_Underden.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -2019,7 +2019,7 @@
           "m_results": []
         }
       },
-      "m_locationName": "Thieves\u0027 Den",
+      "m_locationName": "Thieves' Den",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Dromel_Merchant_D_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -2278,7 +2278,7 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "My main concern... I just hope he doesn\u0027t leave us down here to rot. I\u0027ve done enough of that, thank you very much.",
+            "m_dialog": "My main concern... I just hope he doesn't leave us down here to rot. I've done enough of that, thank you very much.",
             "m_picture": "",
             "m_soundFile": "|Sound_Dialogue_MIR|WorldData|Sound/Dialogue/Ozzy_MIR_76.mp3",
             "m_action": "",
@@ -2479,7 +2479,7 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "Whatever. Are you trying to make us scared? Nice try! I say he\u0027s underestimating us. They always do, don\u0027t they?",
+            "m_dialog": "Whatever. Are you trying to make us scared? Nice try! I say he's underestimating us. They always do, don't they?",
             "m_picture": "GUI/NpcPortraits/Portrait_Skull_King_A_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_MIR|WorldData|Sound/Dialogue/Ozzy_MIR_77.mp3",
             "m_action": "",
@@ -2546,7 +2546,7 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "I\u0027m afraid not, my bony friend. You will suffer humiliating defeat here, but it should be a terrific show! With that, let the games begin...!",
+            "m_dialog": "I'm afraid not, my bony friend. You will suffer humiliating defeat here, but it should be a terrific show! With that, let the games begin...!",
             "m_picture": "GUI/NpcPortraits/Portrait_Baboon_Boss_A_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_MIR|WorldData|Sound/Dialogue/AliBaboon_MIR_20.mp3",
             "m_action": "",

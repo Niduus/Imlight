@@ -96,7 +96,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Bartle-A",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00004980",
         "m_count": 1,
         "m_tallyResults": {
@@ -116,7 +116,9 @@
       "m_goalName": "3_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "DM_Tree_MiniBartleby_A_02.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -169,7 +171,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Bartle-C",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00004982",
         "m_count": 1,
         "m_tallyResults": {
@@ -189,7 +191,9 @@
       "m_goalName": "5_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "DM_Tree_MiniBartleby_A_04.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -242,7 +246,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Bartle-D",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00005049",
         "m_count": 1,
         "m_tallyResults": {
@@ -262,7 +266,9 @@
       "m_goalName": "7_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "DM_Tree_MiniBartleby_A_05.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     }

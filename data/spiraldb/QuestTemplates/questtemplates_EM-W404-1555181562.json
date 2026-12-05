@@ -43,7 +43,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "EM-HUSK-NPC03-E_Persona",
+                "m_personaName": "EM-HUSK-NPC03-K_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -52,10 +52,10 @@
                 "m_requirements": null,
                 "m_dialog": "WizQst1618A7_00000011",
                 "m_picture": "GUI/NpcPortraits/Portrait_Shadow_Bat_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/Bat_EM2_58.mp3",
+                "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/Bat_EM2_58.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1448092,
+                "m_actorTemplateID": 1448160,
                 "m_cameraName": ""
               },
               {
@@ -69,7 +69,7 @@
                 "m_requirements": null,
                 "m_dialog": "WizQst1618A7_00000012",
                 "m_picture": "GUI/NpcPortraits/Human_Mellori_C_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/Mellori_EM2_92.mp3",
+                "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/Mellori_EM2_92.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1448072,
@@ -77,7 +77,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "EM-HUSK-NPC03-E_Persona",
+                "m_personaName": "EM-HUSK-NPC03-K_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -86,10 +86,10 @@
                 "m_requirements": null,
                 "m_dialog": "WizQst1618A7_00000013",
                 "m_picture": "GUI/NpcPortraits/Portrait_Shadow_Bat_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/Bat_EM2_59.mp3",
+                "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/Bat_EM2_59.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1448092,
+                "m_actorTemplateID": 1448160,
                 "m_cameraName": ""
               }
             ]
@@ -138,7 +138,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "EM-HUSK-NPC03-E_Persona",
+                "m_personaName": "EM-HUSK-NPC03-K_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -147,10 +147,10 @@
                 "m_requirements": null,
                 "m_dialog": "Oh great...",
                 "m_picture": "GUI/NpcPortraits/Portrait_Shadow_Bat_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/Bat_EM2_60.mp3",
+                "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/Bat_EM2_60.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1448092,
+                "m_actorTemplateID": 1448160,
                 "m_cameraName": ""
               },
               {
@@ -164,7 +164,7 @@
                 "m_requirements": null,
                 "m_dialog": "Ahh... Hello, Wizard... Little brother.",
                 "m_picture": "GUI/NpcPortraits/Portrait_Shadow_Raspoutine_A_MOB.dds",
-                "m_soundFile": "Sound/Dialogue/Rat_EM2_03.mp3",
+                "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/Rat_EM2_03.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
@@ -181,7 +181,7 @@
                 "m_requirements": null,
                 "m_dialog": "We've been waiting a long time for this.",
                 "m_picture": "GUI/NpcPortraits/Portrait_Shadow_Xerxes_A_MOB.dds",
-                "m_soundFile": "Sound/Dialogue/OverlordXerxesScorpion_EM2_02.mp3",
+                "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/OverlordXerxesScorpion_EM2_02.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
@@ -189,7 +189,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "EM-HUSK-NPC03-E_Persona",
+                "m_personaName": "EM-HUSK-NPC03-K_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -198,10 +198,10 @@
                 "m_requirements": null,
                 "m_dialog": "You mean you've been waiting for Wizard to say they're sorry for forcing Daddy to banish you to the Shadow Realm?",
                 "m_picture": "GUI/NpcPortraits/Portrait_Shadow_Bat_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/Bat_EM2_61.mp3",
+                "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/Bat_EM2_61.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1448092,
+                "m_actorTemplateID": 1448160,
                 "m_cameraName": ""
               },
               {
@@ -215,7 +215,7 @@
                 "m_requirements": null,
                 "m_dialog": "Oh, Bat. You always were the mouthy one. No, Father sent us to offer you one last chance to forsake your riffraff friends and fall in line.",
                 "m_picture": "GUI/NpcPortraits/Portrait_Shadow_Xerxes_A_MOB.dds",
-                "m_soundFile": "Sound/Dialogue/OverlordXerxesScorpion_EM2_03.mp3",
+                "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/OverlordXerxesScorpion_EM2_03.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
@@ -232,7 +232,7 @@
                 "m_requirements": null,
                 "m_dialog": "Ha! So is saying 'riffraff', like, a thing in your family? So lame.",
                 "m_picture": "GUI/NpcPortraits/Human_Mellori_C_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/Mellori_EM2_93.mp3",
+                "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/Mellori_EM2_93.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1448072,
@@ -249,7 +249,7 @@
                 "m_requirements": null,
                 "m_dialog": "Ah, good, the Raven-Child is here too. That'll save us the trouble of hunting you down after Bat comes to his senses and betrays this Wizard.",
                 "m_picture": "GUI/NpcPortraits/Portrait_Shadow_Raspoutine_A_MOB.dds",
-                "m_soundFile": "Sound/Dialogue/Rat_EM2_04.mp3",
+                "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/Rat_EM2_04.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
@@ -257,7 +257,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "EM-HUSK-NPC03-E_Persona",
+                "m_personaName": "EM-HUSK-NPC03-K_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -266,15 +266,15 @@
                 "m_requirements": null,
                 "m_dialog": "That would be what a Child of Chaos would do. I mean, it wouldn't even be wholly unexpected, would it?",
                 "m_picture": "GUI/NpcPortraits/Portrait_Shadow_Bat_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/Bat_EM2_62.mp3",
+                "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/Bat_EM2_62.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1448092,
+                "m_actorTemplateID": 1448160,
                 "m_cameraName": ""
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "EM-HUSK-NPC03-E_Persona",
+                "m_personaName": "EM-HUSK-NPC03-K_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -283,10 +283,10 @@
                 "m_requirements": null,
                 "m_dialog": "The thing is, my grim brothers, unlike you, I've got a true purpose that's far greater than just being Father's puppet. Wizard, attack!",
                 "m_picture": "GUI/NpcPortraits/Portrait_Shadow_Bat_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/Bat_EM2_63.mp3",
+                "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/Bat_EM2_63.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1448092,
+                "m_actorTemplateID": 1448160,
                 "m_cameraName": ""
               }
             ]
