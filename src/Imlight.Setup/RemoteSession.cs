@@ -171,6 +171,10 @@ internal sealed class RemoteSession : IDisposable {
             throw new PanelException("Click \"Back to my PC\" first, then connect to another server.");
         }
 
+        if (await HostCheck.MatchesAsync(server.Host)) {
+            throw new PanelException("That is the live Wizard101 game. Ahziael only connects to private servers.");
+        }
+
         var session = new RemoteSession(installFolder, server, password);
         try {
             progress.Report($"Connecting to {server.Label}…");
