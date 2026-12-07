@@ -267,7 +267,7 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "WizQst1A0049_00000044",
+                "m_dialog": "WizQst16B56D_00000013",
                 "m_picture": "GUI/NpcPortraits/Portrait_Gnome_Worker_A_NPC.dds",
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Gnomes_003_01.mp3",
                 "m_action": "",
@@ -443,6 +443,23 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1488241,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "",
+                "m_nameOverride": "",
+                "m_nameSTKey": "",
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst16B56D_00000007",
+                "m_picture": "|_Shared|WorldData|GUI/QuestButtons/Art_Quest_SpeakeasyDoor.dds",
+                "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Bouncer_003_06.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 0,
                 "m_cameraName": ""
               }
             ]

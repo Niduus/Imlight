@@ -20,7 +20,7 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Location_Universal.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -739,7 +739,7 @@
           "m_results": []
         }
       },
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Location_Universal.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -1449,7 +1449,7 @@
           "m_results": []
         }
       },
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Location_Universal.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],

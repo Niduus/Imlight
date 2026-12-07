@@ -2,56 +2,43 @@
   "$type": "Imcodec.ObjectProperty.TypeCache.QuestTemplate, Imcodec.ObjectProperty",
   "m_questName": "AV-ABBEY-C13-001",
   "m_questNameID": 0,
-  "m_questTitle": "From Whole Cloth",
+  "m_questTitle": "QuestTitle_96B63",
   "m_questInfo": "",
   "m_questPrep": "",
   "m_questUnderway": "",
   "m_questComplete": "",
   "m_startGoals": [
-    "1_WizardQuestGoals00000058"
+    "Goal",
+    "Goal 1",
+    "Goal 2",
+    "Goal 3",
+    "Goal 4",
+    "Goal 5"
   ],
   "m_goals": [
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "AV-TapestryPiece01.AdjRef",
-        "AV-TapestryPiece02.AdjRef",
-        "AV-TapestryPiece03.AdjRef",
-        "AV-TapestryPiece04.AdjRef",
-        "AV-TapestryPiece05.AdjRef",
-        "AV-TapestryPiece06.AdjRef",
-        "AV-Tapestry.AdjRef"
+        "AV-TapestryPiece01.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "1_WizardQuestGoals00000058",
+      "m_goalName": "Goal",
       "m_goalNameID": 0,
-      "m_goalTitle": "WizardQuestGoals_00000058",
+      "m_goalTitle": "WizardQuestGoals_00000083",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Tapestry",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst96B63_00000006",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Red Thorn Tower",
+      "m_locationName": "ZoneLocName_617273",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_Tapestry_piece1.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "AV-TapestryPiece01",
-        "AV-TapestryPiece02",
-        "AV-TapestryPiece03",
-        "AV-TapestryPiece04",
-        "AV-TapestryPiece05",
-        "AV-TapestryPiece06",
-        "AV-Tapestry"
+        "AV-TapestryPiece01"
       ],
       "m_genericEvents": [
         "AV-TapestryPiece01"
@@ -60,7 +47,7 @@
       "m_autoComplete": false,
       "m_destinationZone": "Avalon/Interiors/AV_Z02_TowerRedThorn",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_noQuestHelper": false,
+      "m_noQuestHelper": true,
       "m_petOnlyQuest": false,
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
@@ -70,44 +57,26 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "AV-TapestryPiece01.AdjRef",
-        "AV-TapestryPiece02.AdjRef",
-        "AV-TapestryPiece03.AdjRef",
-        "AV-TapestryPiece04.AdjRef",
-        "AV-TapestryPiece05.AdjRef",
-        "AV-TapestryPiece06.AdjRef",
-        "AV-Tapestry.AdjRef"
+        "AV-TapestryPiece02.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "2_WizardQuestGoals00000058",
+      "m_goalName": "Goal 1",
       "m_goalNameID": 0,
-      "m_goalTitle": "WizardQuestGoals_00000058",
+      "m_goalTitle": "WizardQuestGoals_00000232",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Tapestry",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst96B63_00000006",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Nosebiter\u0027s Hideout",
+      "m_locationName": "ZoneLocName_537866",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_Tapestry_piece2.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "AV-TapestryPiece01",
-        "AV-TapestryPiece02",
-        "AV-TapestryPiece03",
-        "AV-TapestryPiece04",
-        "AV-TapestryPiece05",
-        "AV-TapestryPiece06",
-        "AV-Tapestry"
+        "AV-TapestryPiece02"
       ],
       "m_genericEvents": [
         "AV-TapestryPiece02"
@@ -116,7 +85,7 @@
       "m_autoComplete": false,
       "m_destinationZone": "Avalon/Interiors/AV_Z03_Froudling01",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_noQuestHelper": false,
+      "m_noQuestHelper": true,
       "m_petOnlyQuest": false,
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
@@ -126,44 +95,26 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "AV-TapestryPiece01.AdjRef",
-        "AV-TapestryPiece02.AdjRef",
-        "AV-TapestryPiece03.AdjRef",
-        "AV-TapestryPiece04.AdjRef",
-        "AV-TapestryPiece05.AdjRef",
-        "AV-TapestryPiece06.AdjRef",
-        "AV-Tapestry.AdjRef"
+        "AV-TapestryPiece03.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "3_WizardQuestGoals00000058",
+      "m_goalName": "Goal 2",
       "m_goalNameID": 0,
-      "m_goalTitle": "WizardQuestGoals_00000058",
+      "m_goalTitle": "WizardQuestGoals_00000160",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Tapestry",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst96B63_00000006",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "The Wild",
+      "m_locationName": "ZoneLocName_537872",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_Tapestry_piece3.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "AV-TapestryPiece01",
-        "AV-TapestryPiece02",
-        "AV-TapestryPiece03",
-        "AV-TapestryPiece04",
-        "AV-TapestryPiece05",
-        "AV-TapestryPiece06",
-        "AV-Tapestry"
+        "AV-TapestryPiece03"
       ],
       "m_genericEvents": [
         "AV-TapestryPiece03"
@@ -172,7 +123,7 @@
       "m_autoComplete": false,
       "m_destinationZone": "Avalon/Interiors/AV_Z04_WhiteOwlTower",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_noQuestHelper": false,
+      "m_noQuestHelper": true,
       "m_petOnlyQuest": false,
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
@@ -182,44 +133,26 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "AV-TapestryPiece01.AdjRef",
-        "AV-TapestryPiece02.AdjRef",
-        "AV-TapestryPiece03.AdjRef",
-        "AV-TapestryPiece04.AdjRef",
-        "AV-TapestryPiece05.AdjRef",
-        "AV-TapestryPiece06.AdjRef",
-        "AV-Tapestry.AdjRef"
+        "AV-TapestryPiece04.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "4_WizardQuestGoals00000058",
+      "m_goalName": "Goal 3",
       "m_goalNameID": 0,
-      "m_goalTitle": "WizardQuestGoals_00000058",
+      "m_goalTitle": "WizardQuestGoals_00000067",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Tapestry",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst96B63_00000006",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Tomb of the Nameless",
+      "m_locationName": "ZoneLocName_611173",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_Tapestry_piece4.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "AV-TapestryPiece01",
-        "AV-TapestryPiece02",
-        "AV-TapestryPiece03",
-        "AV-TapestryPiece04",
-        "AV-TapestryPiece05",
-        "AV-TapestryPiece06",
-        "AV-Tapestry"
+        "AV-TapestryPiece04"
       ],
       "m_genericEvents": [
         "AV-TapestryPiece04"
@@ -228,7 +161,7 @@
       "m_autoComplete": false,
       "m_destinationZone": "Avalon/Interiors/AV_Z05_TombNameless",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_noQuestHelper": false,
+      "m_noQuestHelper": true,
       "m_petOnlyQuest": false,
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
@@ -238,44 +171,26 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "AV-TapestryPiece01.AdjRef",
-        "AV-TapestryPiece02.AdjRef",
-        "AV-TapestryPiece03.AdjRef",
-        "AV-TapestryPiece04.AdjRef",
-        "AV-TapestryPiece05.AdjRef",
-        "AV-TapestryPiece06.AdjRef",
-        "AV-Tapestry.AdjRef"
+        "AV-TapestryPiece05.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "5_WizardQuestGoals00000058",
+      "m_goalName": "Goal 4",
       "m_goalNameID": 0,
-      "m_goalTitle": "WizardQuestGoals_00000058",
+      "m_goalTitle": "WizardQuestGoals_00000157",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Tapestry",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst96B63_00000006",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Tower of Belle Regard",
+      "m_locationName": "ZoneLocName_611174",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_Tapestry_piece5.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "AV-TapestryPiece01",
-        "AV-TapestryPiece02",
-        "AV-TapestryPiece03",
-        "AV-TapestryPiece04",
-        "AV-TapestryPiece05",
-        "AV-TapestryPiece06",
-        "AV-Tapestry"
+        "AV-TapestryPiece05"
       ],
       "m_genericEvents": [
         "AV-TapestryPiece05"
@@ -284,7 +199,7 @@
       "m_autoComplete": false,
       "m_destinationZone": "Avalon/Interiors/AV_Z06_TowerBelleRegard",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_noQuestHelper": false,
+      "m_noQuestHelper": true,
       "m_petOnlyQuest": false,
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
@@ -294,44 +209,26 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "AV-TapestryPiece01.AdjRef",
-        "AV-TapestryPiece02.AdjRef",
-        "AV-TapestryPiece03.AdjRef",
-        "AV-TapestryPiece04.AdjRef",
-        "AV-TapestryPiece05.AdjRef",
-        "AV-TapestryPiece06.AdjRef",
-        "AV-Tapestry.AdjRef"
+        "AV-TapestryPiece06.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "6_WizardQuestGoals00000058",
+      "m_goalName": "Goal 5",
       "m_goalNameID": 0,
-      "m_goalTitle": "WizardQuestGoals_00000058",
+      "m_goalTitle": "WizardQuestGoals_00000153",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Tapestry",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst96B63_00000006",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Captain\u0027s Chamber",
+      "m_locationName": "ZoneLocName_602095",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_Tapestry_piece6.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "AV-TapestryPiece01",
-        "AV-TapestryPiece02",
-        "AV-TapestryPiece03",
-        "AV-TapestryPiece04",
-        "AV-TapestryPiece05",
-        "AV-TapestryPiece06",
-        "AV-Tapestry"
+        "AV-TapestryPiece06"
       ],
       "m_genericEvents": [
         "AV-TapestryPiece06"
@@ -340,7 +237,7 @@
       "m_autoComplete": false,
       "m_destinationZone": "Avalon/Interiors/AV_Z10_CptnChamber",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_noQuestHelper": false,
+      "m_noQuestHelper": true,
       "m_petOnlyQuest": false,
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
@@ -351,41 +248,13 @@
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
       "m_personaName": "AV-ABBEY-NPC20_Persona",
       "m_usePatron": false,
-      "m_goalName": "7_WizardQuestGoalsTalkNPC",
+      "m_goalName": "Goal 6",
       "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResRemoveDynaMod, Imcodec.ObjectProperty",
-            "m_dynaModClientTag": "AV-QuestLight_AV-Z01_Library",
-            "m_useQuestAsOriginator": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResAddDynaMod, Imcodec.ObjectProperty",
-            "m_dynaModClientTag": "AV-QuestLight_AV-Z01_Library",
-            "m_dynaModRemove": false,
-            "m_useQuestAsOriginator": false,
-            "m_dynaModState": "On",
-            "m_zoneName": "Avalon/AV_Z01_AbbeyRoad",
-            "m_bShowsObject": false,
-            "m_persist": false
-          }
-        ]
-      },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Abbey Road",
+      "m_locationName": "ZoneLocName_617244",
       "m_displayImage1": "GUI/NpcPortraits/Art_Portrait_AV_Otter_Scribe_Francis.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -397,7 +266,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -405,14 +274,14 @@
                 "m_nameOverride": "",
                 "m_nameSTKey": "",
                 "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
+                "m_maxTimeSeconds": -1,
                 "m_invisible": false,
-                "m_dialog": "Hmm, I didn\u0027t even know some of these parts existed!",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_AV_Otter_Scribe_Francis.dds",
-                "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/FrancisLux_AVA_30.mp3",
+                "m_dialog": "WizQst96B63_00000004",
+                "m_picture": "",
+                "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/FrancisLux_AVA_28.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 617241,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -424,7 +293,74 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 0,
+                "m_walkAwayNpcTemplateID": 0,
+                "m_walkAwayExitDirectionInDegrees": 0,
+                "m_walkAwayFadeTime": 0,
+                "m_walkAwayUseCurrentFacing": false,
+                "m_standInPlayerTag": "",
+                "m_fadeOutCamera": false,
+                "m_snapCameraToPlayerAtExit": false,
+                "m_secondaryCameraName": "",
+                "m_secondaryInterpolationDuration": 0,
+                "m_npcStandInList": [],
+                "m_dialogAnimationList": [],
+                "m_dialogTurningList": [],
+                "m_npcYawOffsetInDegrees": 0,
+                "m_allowPlayerToMove": false,
+                "m_soundEffectFile": "",
+                "m_musicFile": "",
+                "m_nonStackableMusic": false,
+                "m_nonRepeatableMusic": false,
+                "m_playMusicAtSFXVolume": false,
+                "m_soundEffectDelay": 0,
+                "m_musicDelay": 0,
+                "m_musicFadeTime": 0,
+                "m_dontReleaseCameraAtExit": false,
+                "m_disableBackButton": false,
+                "m_enableExitButton": false,
+                "m_cameraFadeType": "",
+                "m_cameraFadeTime": 0,
+                "m_idleAnimation": "",
+                "m_spamTime": 0,
+                "m_playSoundIfSpamming": false,
+                "m_playMusicIfSpamming": false,
+                "m_stopMusicFadeTime": 0,
+                "m_restartMusicFadeTime": 0,
+                "m_meetsRequirements": false,
+                "m_secondaryCameraInitalDelay": 0,
+                "m_displayButtonsOnTimedDialog": false
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "AV-ABBEY-NPC20_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": "",
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": -1,
+                "m_invisible": false,
+                "m_dialog": "WizQst96B63_00000005",
+                "m_picture": "",
+                "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/FrancisLux_AVA_30.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 0,
+                "m_cameraName": "",
+                "m_interpolationDuration": 0,
+                "m_cameraOffsetX": 0,
+                "m_cameraOffsetY": 0,
+                "m_cameraOffsetZ": 0,
+                "m_pitch": 0,
+                "m_yaw": 0,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -483,9 +419,6 @@
       "m_behaviors": []
     }
   ],
-  "m_startResults": {
-    "m_results": []
-  },
   "m_endResults": {
     "m_results": [
       {
@@ -499,10 +432,10 @@
     "m_requirements": [
       {
         "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
-        "m_entryName": "Complete",
+        "m_entryName": "AV-CALI-C14-001_Complete",
         "m_displayName": "",
-        "m_isQuestRegistry": true,
-        "m_questName": "AV-CALI-C14-001",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
         "m_applyNOT": false,
         "m_operator": "ROP_AND"
       }
@@ -515,81 +448,31 @@
   "m_goalLogic": [
     {
       "m_goalsAND": [
-        "1_WizardQuestGoals00000058"
+        "Goal 5",
+        "Goal 4",
+        "Goal 3",
+        "Goal 2",
+        "Goal 1",
+        "Goal"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "2_WizardQuestGoals00000058"
+        "Goal 6"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "2_WizardQuestGoals00000058"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "3_WizardQuestGoals00000058"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "3_WizardQuestGoals00000058"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "4_WizardQuestGoals00000058"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "4_WizardQuestGoals00000058"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "5_WizardQuestGoals00000058"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "5_WizardQuestGoals00000058"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "6_WizardQuestGoals00000058"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "6_WizardQuestGoals00000058"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "7_WizardQuestGoalsTalkNPC"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "7_WizardQuestGoalsTalkNPC"
+        "Goal 6"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [],
       "m_completeQuest": true,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     }
   ],
-  "m_questLevel": 68,
+  "m_questLevel": 0,
   "m_questRepeat": 0,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
@@ -597,7 +480,7 @@
     "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
     "m_dialogs": [
       {
-        "m_dialogTag": "Prep",
+        "m_dialogTag": "Underway",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -605,14 +488,14 @@
             "m_nameOverride": "",
             "m_nameSTKey": "",
             "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
+            "m_maxTimeSeconds": -1,
             "m_invisible": false,
-            "m_dialog": "The tapestry was commissioned by Queen Gwendolyn during King Artorius\u0027s golden reign, though it was finished after his death.",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_AV_Otter_Scribe_Francis.dds",
-            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/FrancisLux_AVA_25.mp3",
+            "m_dialog": "WizQst96B63_00000000",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/FrancisLux_AVA_29.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 617241,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -624,208 +507,7 @@
             "m_cameraShakeType": "",
             "m_cameraShakeDuration": 0,
             "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
-            "m_cameraZoneName": "",
-            "m_duration": 0,
-            "m_delay": 0,
-            "m_cameraHidePlayers": 0,
-            "m_walkAwayNpcTemplateID": 0,
-            "m_walkAwayExitDirectionInDegrees": 0,
-            "m_walkAwayFadeTime": 0,
-            "m_walkAwayUseCurrentFacing": false,
-            "m_standInPlayerTag": "",
-            "m_fadeOutCamera": false,
-            "m_snapCameraToPlayerAtExit": false,
-            "m_secondaryCameraName": "",
-            "m_secondaryInterpolationDuration": 0,
-            "m_npcStandInList": [],
-            "m_dialogAnimationList": [],
-            "m_dialogTurningList": [],
-            "m_npcYawOffsetInDegrees": 0,
-            "m_allowPlayerToMove": false,
-            "m_soundEffectFile": "",
-            "m_musicFile": "",
-            "m_nonStackableMusic": false,
-            "m_nonRepeatableMusic": false,
-            "m_playMusicAtSFXVolume": false,
-            "m_soundEffectDelay": 0,
-            "m_musicDelay": 0,
-            "m_musicFadeTime": 0,
-            "m_dontReleaseCameraAtExit": false,
-            "m_disableBackButton": false,
-            "m_enableExitButton": false,
-            "m_cameraFadeType": "",
-            "m_cameraFadeTime": 0,
-            "m_idleAnimation": "",
-            "m_spamTime": 0,
-            "m_playSoundIfSpamming": false,
-            "m_playMusicIfSpamming": false,
-            "m_stopMusicFadeTime": 0,
-            "m_restartMusicFadeTime": 0,
-            "m_meetsRequirements": false,
-            "m_secondaryCameraInitalDelay": 0,
-            "m_displayButtonsOnTimedDialog": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "AV-ABBEY-NPC20_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": "",
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_dialog": "Before Avalon fell, it was separated into pieces and hidden away. But some parts have been lost to the Froudlings.",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_AV_Otter_Scribe_Francis.dds",
-            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/FrancisLux_AVA_26.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 617241,
-            "m_cameraName": "",
-            "m_interpolationDuration": 0,
-            "m_cameraOffsetX": 0,
-            "m_cameraOffsetY": 0,
-            "m_cameraOffsetZ": 0,
-            "m_pitch": 0,
-            "m_yaw": 0,
-            "m_roll": 0,
-            "m_cameraShakeType": "",
-            "m_cameraShakeDuration": 0,
-            "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
-            "m_cameraZoneName": "",
-            "m_duration": 0,
-            "m_delay": 0,
-            "m_cameraHidePlayers": 0,
-            "m_walkAwayNpcTemplateID": 0,
-            "m_walkAwayExitDirectionInDegrees": 0,
-            "m_walkAwayFadeTime": 0,
-            "m_walkAwayUseCurrentFacing": false,
-            "m_standInPlayerTag": "",
-            "m_fadeOutCamera": false,
-            "m_snapCameraToPlayerAtExit": false,
-            "m_secondaryCameraName": "",
-            "m_secondaryInterpolationDuration": 0,
-            "m_npcStandInList": [],
-            "m_dialogAnimationList": [],
-            "m_dialogTurningList": [],
-            "m_npcYawOffsetInDegrees": 0,
-            "m_allowPlayerToMove": false,
-            "m_soundEffectFile": "",
-            "m_musicFile": "",
-            "m_nonStackableMusic": false,
-            "m_nonRepeatableMusic": false,
-            "m_playMusicAtSFXVolume": false,
-            "m_soundEffectDelay": 0,
-            "m_musicDelay": 0,
-            "m_musicFadeTime": 0,
-            "m_dontReleaseCameraAtExit": false,
-            "m_disableBackButton": false,
-            "m_enableExitButton": false,
-            "m_cameraFadeType": "",
-            "m_cameraFadeTime": 0,
-            "m_idleAnimation": "",
-            "m_spamTime": 0,
-            "m_playSoundIfSpamming": false,
-            "m_playMusicIfSpamming": false,
-            "m_stopMusicFadeTime": 0,
-            "m_restartMusicFadeTime": 0,
-            "m_meetsRequirements": false,
-            "m_secondaryCameraInitalDelay": 0,
-            "m_displayButtonsOnTimedDialog": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "AV-ABBEY-NPC20_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": "",
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_dialog": "If you could recover all the pieces of the Tapestry of Queen Gwendolyn, that would be wonderful! Let me know if you succeed!",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_AV_Otter_Scribe_Francis.dds",
-            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/FrancisLux_AVA_27.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 617241,
-            "m_cameraName": "",
-            "m_interpolationDuration": 0,
-            "m_cameraOffsetX": 0,
-            "m_cameraOffsetY": 0,
-            "m_cameraOffsetZ": 0,
-            "m_pitch": 0,
-            "m_yaw": 0,
-            "m_roll": 0,
-            "m_cameraShakeType": "",
-            "m_cameraShakeDuration": 0,
-            "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
-            "m_cameraZoneName": "",
-            "m_duration": 0,
-            "m_delay": 0,
-            "m_cameraHidePlayers": 0,
-            "m_walkAwayNpcTemplateID": 0,
-            "m_walkAwayExitDirectionInDegrees": 0,
-            "m_walkAwayFadeTime": 0,
-            "m_walkAwayUseCurrentFacing": false,
-            "m_standInPlayerTag": "",
-            "m_fadeOutCamera": false,
-            "m_snapCameraToPlayerAtExit": false,
-            "m_secondaryCameraName": "",
-            "m_secondaryInterpolationDuration": 0,
-            "m_npcStandInList": [],
-            "m_dialogAnimationList": [],
-            "m_dialogTurningList": [],
-            "m_npcYawOffsetInDegrees": 0,
-            "m_allowPlayerToMove": false,
-            "m_soundEffectFile": "",
-            "m_musicFile": "",
-            "m_nonStackableMusic": false,
-            "m_nonRepeatableMusic": false,
-            "m_playMusicAtSFXVolume": false,
-            "m_soundEffectDelay": 0,
-            "m_musicDelay": 0,
-            "m_musicFadeTime": 0,
-            "m_dontReleaseCameraAtExit": false,
-            "m_disableBackButton": false,
-            "m_enableExitButton": false,
-            "m_cameraFadeType": "",
-            "m_cameraFadeTime": 0,
-            "m_idleAnimation": "",
-            "m_spamTime": 0,
-            "m_playSoundIfSpamming": false,
-            "m_playMusicIfSpamming": false,
-            "m_stopMusicFadeTime": 0,
-            "m_restartMusicFadeTime": 0,
-            "m_meetsRequirements": false,
-            "m_secondaryCameraInitalDelay": 0,
-            "m_displayButtonsOnTimedDialog": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "AV-ABBEY-NPC20_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": "",
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_dialog": "You recovered all the pieces of the Tapestry of Gwendolyn? That is a remarkable feat.",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_AV_Otter_Scribe_Francis.dds",
-            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/FrancisLux_AVA_28.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 617241,
-            "m_cameraName": "",
-            "m_interpolationDuration": 0,
-            "m_cameraOffsetX": 0,
-            "m_cameraOffsetY": 0,
-            "m_cameraOffsetZ": 0,
-            "m_pitch": 0,
-            "m_yaw": 0,
-            "m_roll": 0,
-            "m_cameraShakeType": "",
-            "m_cameraShakeDuration": 0,
-            "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
+            "m_bypassCameraOnReview": true,
             "m_cameraZoneName": "",
             "m_duration": 0,
             "m_delay": 0,
@@ -874,7 +556,7 @@
         "m_noAggroNoDelay": false
       },
       {
-        "m_dialogTag": "Underway",
+        "m_dialogTag": "QuestInfo",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -882,14 +564,14 @@
             "m_nameOverride": "",
             "m_nameSTKey": "",
             "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
+            "m_maxTimeSeconds": -1,
             "m_invisible": false,
-            "m_dialog": "Search high and low for all the pieces of the Tapestry of Gwendolyn and bring them back here!",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_AV_Otter_Scribe_Francis.dds",
-            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/FrancisLux_AVA_29.mp3",
+            "m_dialog": "WizQst96B63_00000001",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/FrancisLux_AVA_25.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 617241,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -901,7 +583,141 @@
             "m_cameraShakeType": "",
             "m_cameraShakeDuration": 0,
             "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
+            "m_bypassCameraOnReview": true,
+            "m_cameraZoneName": "",
+            "m_duration": 0,
+            "m_delay": 0,
+            "m_cameraHidePlayers": 0,
+            "m_walkAwayNpcTemplateID": 0,
+            "m_walkAwayExitDirectionInDegrees": 0,
+            "m_walkAwayFadeTime": 0,
+            "m_walkAwayUseCurrentFacing": false,
+            "m_standInPlayerTag": "",
+            "m_fadeOutCamera": false,
+            "m_snapCameraToPlayerAtExit": false,
+            "m_secondaryCameraName": "",
+            "m_secondaryInterpolationDuration": 0,
+            "m_npcStandInList": [],
+            "m_dialogAnimationList": [],
+            "m_dialogTurningList": [],
+            "m_npcYawOffsetInDegrees": 0,
+            "m_allowPlayerToMove": false,
+            "m_soundEffectFile": "",
+            "m_musicFile": "",
+            "m_nonStackableMusic": false,
+            "m_nonRepeatableMusic": false,
+            "m_playMusicAtSFXVolume": false,
+            "m_soundEffectDelay": 0,
+            "m_musicDelay": 0,
+            "m_musicFadeTime": 0,
+            "m_dontReleaseCameraAtExit": false,
+            "m_disableBackButton": false,
+            "m_enableExitButton": false,
+            "m_cameraFadeType": "",
+            "m_cameraFadeTime": 0,
+            "m_idleAnimation": "",
+            "m_spamTime": 0,
+            "m_playSoundIfSpamming": false,
+            "m_playMusicIfSpamming": false,
+            "m_stopMusicFadeTime": 0,
+            "m_restartMusicFadeTime": 0,
+            "m_meetsRequirements": false,
+            "m_secondaryCameraInitalDelay": 0,
+            "m_displayButtonsOnTimedDialog": false
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "AV-ABBEY-NPC20_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": "",
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": -1,
+            "m_invisible": false,
+            "m_dialog": "WizQst96B63_00000002",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/FrancisLux_AVA_26.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 0,
+            "m_cameraName": "",
+            "m_interpolationDuration": 0,
+            "m_cameraOffsetX": 0,
+            "m_cameraOffsetY": 0,
+            "m_cameraOffsetZ": 0,
+            "m_pitch": 0,
+            "m_yaw": 0,
+            "m_roll": 0,
+            "m_cameraShakeType": "",
+            "m_cameraShakeDuration": 0,
+            "m_cameraShakeAmplitude": 0,
+            "m_bypassCameraOnReview": true,
+            "m_cameraZoneName": "",
+            "m_duration": 0,
+            "m_delay": 0,
+            "m_cameraHidePlayers": 0,
+            "m_walkAwayNpcTemplateID": 0,
+            "m_walkAwayExitDirectionInDegrees": 0,
+            "m_walkAwayFadeTime": 0,
+            "m_walkAwayUseCurrentFacing": false,
+            "m_standInPlayerTag": "",
+            "m_fadeOutCamera": false,
+            "m_snapCameraToPlayerAtExit": false,
+            "m_secondaryCameraName": "",
+            "m_secondaryInterpolationDuration": 0,
+            "m_npcStandInList": [],
+            "m_dialogAnimationList": [],
+            "m_dialogTurningList": [],
+            "m_npcYawOffsetInDegrees": 0,
+            "m_allowPlayerToMove": false,
+            "m_soundEffectFile": "",
+            "m_musicFile": "",
+            "m_nonStackableMusic": false,
+            "m_nonRepeatableMusic": false,
+            "m_playMusicAtSFXVolume": false,
+            "m_soundEffectDelay": 0,
+            "m_musicDelay": 0,
+            "m_musicFadeTime": 0,
+            "m_dontReleaseCameraAtExit": false,
+            "m_disableBackButton": false,
+            "m_enableExitButton": false,
+            "m_cameraFadeType": "",
+            "m_cameraFadeTime": 0,
+            "m_idleAnimation": "",
+            "m_spamTime": 0,
+            "m_playSoundIfSpamming": false,
+            "m_playMusicIfSpamming": false,
+            "m_stopMusicFadeTime": 0,
+            "m_restartMusicFadeTime": 0,
+            "m_meetsRequirements": false,
+            "m_secondaryCameraInitalDelay": 0,
+            "m_displayButtonsOnTimedDialog": false
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "AV-ABBEY-NPC20_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": "",
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": -1,
+            "m_invisible": false,
+            "m_dialog": "WizQst96B63_00000003",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/FrancisLux_AVA_27.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 0,
+            "m_cameraName": "",
+            "m_interpolationDuration": 0,
+            "m_cameraOffsetX": 0,
+            "m_cameraOffsetY": 0,
+            "m_cameraOffsetZ": 0,
+            "m_pitch": 0,
+            "m_yaw": 0,
+            "m_roll": 0,
+            "m_cameraShakeType": "",
+            "m_cameraShakeDuration": 0,
+            "m_cameraShakeAmplitude": 0,
+            "m_bypassCameraOnReview": true,
             "m_cameraZoneName": "",
             "m_duration": 0,
             "m_delay": 0,

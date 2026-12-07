@@ -1,0 +1,2315 @@
+{
+ "_about": "Encounter lines placed by reading (apply_scene_plans.py). Line numbers are the quest's own text file's; steps are 0-based; voices only where a speaker's unused files match their lines one for one.",
+ "MS-CAT-ENC-001": {
+  "who": {
+   "sa": {
+    "name": 12,
+    "mob": "Golden Horde Soldier",
+    "voice": "Golden_Horde_Soldier_Temple_A_MS-CAT",
+    "files": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "sb": {
+    "name": 12,
+    "mob": "Golden Horde Soldier",
+    "voice": "Golden_Horde_Soldier_Temple_B_MS-CAT",
+    "files": [
+     1
+    ]
+   },
+   "mb": {
+    "voice": "Moo_Bu_MS-CAT"
+   },
+   "bk": {
+    "name": 20,
+    "picture": "Portrait_Dog_Bankhar_B_MOB.dds",
+    "voice": "Bankhar_MS-CAT",
+    "files": [
+     1,
+     2,
+     3
+    ]
+   },
+   "cap": {
+    "name": 26,
+    "mob": "Golden Horde Captain"
+   },
+   "ang": {
+    "voice": "Acolyte_Ang_MS-CAT",
+    "files": [
+     4,
+     5
+    ]
+   }
+  },
+  "at": {
+   "start": [
+    [
+     0,
+     "sa"
+    ],
+    [
+     1,
+     "sb"
+    ],
+    [
+     2,
+     "sa"
+    ],
+    [
+     3,
+     "mb"
+    ],
+    [
+     4,
+     "sa"
+    ],
+    [
+     5,
+     "mb"
+    ],
+    [
+     6,
+     "sa"
+    ],
+    [
+     7,
+     "mb"
+    ],
+    [
+     8,
+     "sa"
+    ],
+    [
+     9,
+     "mb"
+    ],
+    [
+     10,
+     "sa"
+    ],
+    [
+     11,
+     "mb"
+    ]
+   ],
+   "0": [
+    [
+     13,
+     "mb"
+    ]
+   ],
+   "2": [
+    [
+     14,
+     "bk"
+    ],
+    [
+     15,
+     "bk!"
+    ],
+    [
+     16,
+     "bk"
+    ],
+    [
+     17,
+     "bk!"
+    ],
+    [
+     18,
+     "mb"
+    ],
+    [
+     19,
+     "bk"
+    ]
+   ],
+   "4": [
+    [
+     21,
+     "cap"
+    ],
+    [
+     22,
+     "ang"
+    ],
+    [
+     23,
+     "cap"
+    ],
+    [
+     24,
+     "ang"
+    ],
+    [
+     25,
+     "cap"
+    ]
+   ]
+  }
+ },
+ "NV-DOOM-ENC-001": {
+  "who": {
+   "dt": {
+    "name": 27,
+    "mob": "Doom Trooper",
+    "voice": "Doom_Trooper_NV-DOOM",
+    "files": [
+     1,
+     2
+    ]
+   },
+   "man": {
+    "voice": "Mandar_NV-DOOM",
+    "files": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "dog": {
+    "voice": "Dog_Tracy_NV-DOOM",
+    "files": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   },
+   "cd": {
+    "name": 12,
+    "mob": "Citizen Doomsayer"
+   },
+   "mm": {
+    "name": 26,
+    "mob": "Mr. Montgomery"
+   }
+  },
+  "at": {
+   "0": [
+    [
+     0,
+     "dt"
+    ],
+    [
+     1,
+     "man"
+    ],
+    [
+     2,
+     "dt"
+    ],
+    [
+     3,
+     "man"
+    ],
+    [
+     4,
+     "dog"
+    ],
+    [
+     5,
+     "man"
+    ]
+   ],
+   "1": [
+    [
+     7,
+     "dog"
+    ],
+    [
+     8,
+     "man"
+    ],
+    [
+     9,
+     "dog"
+    ],
+    [
+     10,
+     "dog"
+    ]
+   ],
+   "2": [
+    [
+     11,
+     "cd"
+    ],
+    [
+     13,
+     "cd"
+    ],
+    [
+     15,
+     "cd"
+    ],
+    [
+     17,
+     "cd"
+    ],
+    [
+     19,
+     "cd"
+    ]
+   ],
+   "3": [
+    [
+     21,
+     "man"
+    ]
+   ],
+   "4": [
+    [
+     22,
+     "dog"
+    ],
+    [
+     23,
+     "mm"
+    ],
+    [
+     24,
+     "dog"
+    ],
+    [
+     25,
+     "mm"
+    ]
+   ]
+  }
+ },
+ "DM-W404-1016193": {
+  "who": {
+   "la": {
+    "name": "Lab Assistant",
+    "mob": "Lab Assistant",
+    "voice": "Lab_Assistant_A_DM-GRAVE",
+    "files": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   "lb": {
+    "name": "Lab Assistant",
+    "mob": "Lab Assistant",
+    "voice": "Lab_Assistant_B_DM-GRAVE",
+    "files": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "gm": {
+    "voice": "The_Gray_Man_DM-SCHOL"
+   },
+   "gar": {
+    "name": "Demimortal Gargoyle",
+    "mob": "Demimortal Gargoyle",
+    "voice": "Demimortal_Gargoyle_DM-GRAVE",
+    "files": [
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "vam": {
+    "name": "Demimortal Vampire",
+    "mob": "Demimortal Vampire",
+    "voice": "Demimortal_Vampire_Lab_DM-GRAVE",
+    "files": [
+     1,
+     2
+    ]
+   },
+   "gol": {
+    "name": "Gray Man Golem",
+    "mob": "Gray Man Golem",
+    "voice": "Gray_Man_Golem_DM-GRAVE",
+    "files": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   }
+  },
+  "at": {
+   "0": [
+    [
+     0,
+     "la"
+    ],
+    [
+     1,
+     "lb"
+    ],
+    [
+     2,
+     "lb"
+    ],
+    [
+     3,
+     "la"
+    ],
+    [
+     4,
+     "la"
+    ],
+    [
+     5,
+     "lb"
+    ],
+    [
+     6,
+     "la"
+    ]
+   ],
+   "1": [
+    [
+     7,
+     "la"
+    ],
+    [
+     8,
+     "la"
+    ],
+    [
+     9,
+     "lb"
+    ],
+    [
+     10,
+     "la"
+    ],
+    [
+     11,
+     "lb"
+    ],
+    [
+     12,
+     "lb"
+    ]
+   ],
+   "2": [
+    [
+     13,
+     "gm"
+    ],
+    [
+     14,
+     "gm"
+    ],
+    [
+     15,
+     "gm"
+    ],
+    [
+     16,
+     "gm"
+    ],
+    [
+     17,
+     "gm"
+    ]
+   ],
+   "3": [
+    [
+     18,
+     "gm"
+    ],
+    [
+     19,
+     "gm"
+    ],
+    [
+     20,
+     "lb!"
+    ],
+    [
+     21,
+     "gm"
+    ],
+    [
+     22,
+     "gm"
+    ]
+   ],
+   "4": [
+    [
+     23,
+     "gar"
+    ],
+    [
+     24,
+     "vam"
+    ],
+    [
+     25,
+     "gar"
+    ],
+    [
+     26,
+     "gar"
+    ],
+    [
+     27,
+     "vam"
+    ],
+    [
+     28,
+     "gar"
+    ]
+   ],
+   "5": [
+    [
+     29,
+     "gm"
+    ],
+    [
+     30,
+     "gm"
+    ],
+    [
+     31,
+     "gm"
+    ],
+    [
+     32,
+     "gm"
+    ],
+    [
+     33,
+     "gm"
+    ]
+   ],
+   "6": [
+    [
+     34,
+     "gol"
+    ],
+    [
+     35,
+     "gol"
+    ],
+    [
+     36,
+     "gol"
+    ],
+    [
+     37,
+     "gol"
+    ],
+    [
+     38,
+     "gol"
+    ],
+    [
+     39,
+     "gol"
+    ],
+    [
+     40,
+     "gol"
+    ],
+    [
+     41,
+     "gol"
+    ],
+    [
+     42,
+     "gol"
+    ],
+    [
+     43,
+     "gol"
+    ],
+    [
+     44,
+     "gol"
+    ],
+    [
+     45,
+     "gol"
+    ],
+    [
+     46,
+     "gol"
+    ]
+   ]
+  }
+ },
+ "WL-W404-1597313503": {
+  "who": {
+   "ned": {
+    "name": 7,
+    "mob": "Ned Collie"
+   },
+   "judi": {
+    "name": 30,
+    "mob": "Judge Judi"
+   },
+   "dg": {
+    "name": 12,
+    "mob": "Dingo Guard"
+   }
+  },
+  "at": {
+   "0": [
+    [
+     0,
+     "ned"
+    ],
+    [
+     1,
+     "ned"
+    ],
+    [
+     2,
+     "judi"
+    ],
+    [
+     3,
+     "ned"
+    ],
+    [
+     4,
+     "ned"
+    ],
+    [
+     6,
+     "dg"
+    ]
+   ],
+   "1": [
+    [
+     8,
+     "dg"
+    ],
+    [
+     9,
+     "dg"
+    ],
+    [
+     10,
+     "dg"
+    ],
+    [
+     11,
+     "judi"
+    ]
+   ],
+   "2": [
+    [
+     13,
+     "dg"
+    ],
+    [
+     14,
+     "judi"
+    ],
+    [
+     15,
+     "dg"
+    ],
+    [
+     16,
+     "judi"
+    ],
+    [
+     17,
+     "dg"
+    ]
+   ],
+   "3": [
+    [
+     19,
+     "dg"
+    ],
+    [
+     20,
+     "dg"
+    ],
+    [
+     21,
+     "judi"
+    ],
+    [
+     22,
+     "dg"
+    ],
+    [
+     23,
+     "judi"
+    ]
+   ],
+   "4": [
+    [
+     25,
+     "ned"
+    ],
+    [
+     26,
+     "judi"
+    ],
+    [
+     27,
+     "ned"
+    ]
+   ]
+  }
+ },
+ "WL-W404-451662636": {
+  "who": {
+   "md": {
+    "name": 8,
+    "mob": "Master Duelist"
+   },
+   "ban": {
+    "voice": "Bantam_NV-DOOM",
+    "files": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   },
+   "sol": {
+    "voice": "Solomon_Crane_NV-DOOM"
+   },
+   "mag": {
+    "name": 25,
+    "mob": "Magus Monquistador"
+   },
+   "mar": {
+    "name": 26,
+    "mob": "Major Marado",
+    "voice": "Major_Marado_NV-DOOM",
+    "files": [
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "at": {
+   "0": [
+    [
+     0,
+     "md"
+    ],
+    [
+     1,
+     "ban"
+    ],
+    [
+     2,
+     "md"
+    ],
+    [
+     3,
+     "ban"
+    ],
+    [
+     4,
+     "md"
+    ],
+    [
+     5,
+     "md"
+    ]
+   ],
+   "1": [
+    [
+     7,
+     "md"
+    ],
+    [
+     9,
+     "sol"
+    ]
+   ],
+   "2": [
+    [
+     11,
+     "ban"
+    ],
+    [
+     12,
+     "ban"
+    ],
+    [
+     13,
+     "ban"
+    ],
+    [
+     14,
+     "mag"
+    ],
+    [
+     15,
+     "mag"
+    ]
+   ],
+   "3": [
+    [
+     17,
+     "ban"
+    ]
+   ],
+   "4": [
+    [
+     18,
+     "sol"
+    ],
+    [
+     19,
+     "mar"
+    ],
+    [
+     20,
+     "mar"
+    ],
+    [
+     21,
+     "ban"
+    ],
+    [
+     22,
+     "mar"
+    ],
+    [
+     23,
+     "mar"
+    ]
+   ]
+  }
+ },
+ "DM-GRAVE-MAIN-009": {
+  "table": "WizQst1A0049",
+  "_note": "Lines 14-29 and 60 (strangers passing the player while disguised as a gargoyle) need the spies in the zone; left out.",
+  "who": {
+   "bb": {
+    "name": 55,
+    "picture": "Portrait_Player_BranchBoss_A_NPC.dds"
+   },
+   "hp": {
+    "name": "Broken Branch High Priestess",
+    "picture": "Portrait_Player_BranchBoss_A_NPC.dds"
+   },
+   "lucy": {
+    "voice": "Lucy_Easton_DM-GRAVE",
+    "files": [
+     16,
+     17,
+     18,
+     19,
+     20,
+     22,
+     23,
+     24,
+     25
+    ],
+    "picture": "Portraits_Player_LucyF_A_NPC.dds",
+    "persona": "DM-GRAVE-NPC16C_Persona"
+   },
+   "lord": {
+    "voice": "Lord_Arthur_Easton_DM-GRAVE",
+    "files": [
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34
+    ],
+    "persona": "DM-GRAVE-NPC08A_Persona"
+   },
+   "cmd": {
+    "voice": "Commander_Ahk_To_DM-GRAVE",
+    "files": [
+     90,
+     91,
+     92
+    ],
+    "persona": "DM-GRAVE-NPC01F_Persona"
+   }
+  },
+  "at": {
+   "0": [
+    [
+     30,
+     "bb"
+    ],
+    [
+     31,
+     "hp"
+    ],
+    [
+     32,
+     "hp"
+    ],
+    [
+     33,
+     "lucy"
+    ],
+    [
+     34,
+     "lucy"
+    ],
+    [
+     35,
+     "lucy"
+    ],
+    [
+     36,
+     "lucy"
+    ],
+    [
+     37,
+     "lucy"
+    ],
+    [
+     38,
+     "lord"
+    ],
+    [
+     39,
+     "lucy"
+    ],
+    [
+     40,
+     "lord"
+    ],
+    [
+     41,
+     "lucy"
+    ],
+    [
+     42,
+     "lord"
+    ],
+    [
+     43,
+     "lord"
+    ],
+    [
+     44,
+     "lucy"
+    ],
+    [
+     45,
+     "lord"
+    ],
+    [
+     46,
+     "lucy"
+    ],
+    [
+     47,
+     "lord"
+    ],
+    [
+     48,
+     "cmd"
+    ],
+    [
+     49,
+     "lord"
+    ],
+    [
+     50,
+     "cmd"
+    ],
+    [
+     51,
+     "cmd"
+    ]
+   ]
+  }
+ },
+ "AR-PreLM-MAIN-001": {
+  "who": {
+   "zan": {
+    "voice": "Zander_004",
+    "files": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "old": {
+    "voice": "OldOne_004",
+    "files": [
+     11,
+     12,
+     13,
+     14,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     27,
+     28
+    ]
+   },
+   "bush": {
+    "name": 26,
+    "mob": "Bushmaster",
+    "voice": "Bushmaster_004",
+    "files": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "cot": {
+    "name": 28,
+    "mob": "Cottonmouth",
+    "voice": "Cottonmouth_004",
+    "files": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "bear": {
+    "name": 93,
+    "mob": "Very Prickley Bear",
+    "voice": "VeryPricklyBear_004",
+    "files": [
+     1
+    ]
+   },
+   "vip": {
+    "name": 91,
+    "mob": "Mrs. Viper",
+    "voice": "MrsViper_004",
+    "files": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "dia": {
+    "name": 92,
+    "mob": "Diamondback",
+    "voice": "Diamondback_004",
+    "files": [
+     1,
+     2
+    ]
+   }
+  },
+  "at": {
+   "0": [
+    [
+     7,
+     "zan"
+    ],
+    [
+     8,
+     "zan"
+    ],
+    [
+     9,
+     "zan"
+    ],
+    [
+     10,
+     "zan"
+    ],
+    [
+     11,
+     "zan"
+    ]
+   ],
+   "2": [
+    [
+     15,
+     "old"
+    ],
+    [
+     16,
+     "old"
+    ]
+   ],
+   "6": [
+    [
+     25,
+     "bush"
+    ],
+    [
+     27,
+     "cot"
+    ],
+    [
+     29,
+     "bush"
+    ],
+    [
+     31,
+     "cot"
+    ],
+    [
+     33,
+     "bush"
+    ],
+    [
+     35,
+     "cot"
+    ]
+   ],
+   "7": [
+    [
+     38,
+     "bush"
+    ],
+    [
+     40,
+     "cot"
+    ],
+    [
+     42,
+     "old"
+    ],
+    [
+     43,
+     "old"
+    ]
+   ],
+   "8": [
+    [
+     49,
+     "old"
+    ]
+   ],
+   "9": [
+    [
+     52,
+     "old"
+    ]
+   ],
+   "10": [
+    [
+     53,
+     "old"
+    ],
+    [
+     54,
+     "bear"
+    ],
+    [
+     55,
+     "old"
+    ]
+   ],
+   "11": [
+    [
+     61,
+     "old"
+    ],
+    [
+     62,
+     "old"
+    ],
+    [
+     63,
+     "old"
+    ],
+    [
+     64,
+     "old"
+    ],
+    [
+     65,
+     "old"
+    ]
+   ],
+   "12": [
+    [
+     71,
+     "old"
+    ]
+   ],
+   "14": [
+    [
+     72,
+     "vip"
+    ],
+    [
+     73,
+     "dia"
+    ],
+    [
+     74,
+     "old"
+    ],
+    [
+     75,
+     "vip"
+    ]
+   ],
+   "15": [
+    [
+     77,
+     "dia"
+    ],
+    [
+     78,
+     "vip"
+    ],
+    [
+     79,
+     "vip"
+    ],
+    [
+     80,
+     "vip"
+    ],
+    [
+     81,
+     "old"
+    ],
+    [
+     82,
+     "vip"
+    ]
+   ]
+  }
+ },
+ "WL-DREAM-MAIN-006": {
+  "_note": "Dasein's 12 files match his lines one for one; who voices Sybil's questions here is unclear, so they stay silent.",
+  "who": {
+   "das": {
+    "voice": "Dasein_WL-DREAM",
+    "files": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "syb": {
+    "name": "Sybil",
+    "picture": "Portrait_Tree_Sybil_A_NPC.dds"
+   },
+   "san": {
+    "name": "Sandiago",
+    "picture": "Portrait_Dromel_Wizard_A_NPC.dds"
+   }
+  },
+  "at": {
+   "0^": [
+    [
+     25,
+     "syb"
+    ],
+    [
+     26,
+     "syb"
+    ],
+    [
+     27,
+     "das"
+    ],
+    [
+     28,
+     "san"
+    ],
+    [
+     29,
+     "das"
+    ],
+    [
+     30,
+     "syb"
+    ],
+    [
+     31,
+     "das"
+    ],
+    [
+     32,
+     "das"
+    ],
+    [
+     33,
+     "das"
+    ],
+    [
+     34,
+     "syb"
+    ],
+    [
+     35,
+     "das"
+    ],
+    [
+     36,
+     "syb"
+    ],
+    [
+     37,
+     "das"
+    ],
+    [
+     38,
+     "das"
+    ],
+    [
+     39,
+     "syb"
+    ],
+    [
+     40,
+     "das"
+    ],
+    [
+     41,
+     "das"
+    ],
+    [
+     42,
+     "das"
+    ],
+    [
+     43,
+     "syb"
+    ],
+    [
+     44,
+     "das"
+    ]
+   ]
+  }
+ },
+ "DM-GRAVE-MAIN-010": {
+  "who": {
+   "gm": {
+    "voice": "The_Gray_Man_DM-GRAVE",
+    "files": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   }
+  },
+  "at": {
+   "0": [
+    [
+     21,
+     "gm"
+    ],
+    [
+     22,
+     "gm"
+    ],
+    [
+     23,
+     "gm"
+    ],
+    [
+     24,
+     "gm"
+    ],
+    [
+     25,
+     "gm"
+    ],
+    [
+     26,
+     "gm"
+    ],
+    [
+     27,
+     "gm"
+    ],
+    [
+     28,
+     "gm"
+    ],
+    [
+     29,
+     "gm"
+    ]
+   ]
+  }
+ },
+ "DM-W404-1793970246": {
+  "_note": "Camp lines 0-3 stay silent: the camp's two speakers have no files that clearly match.",
+  "who": {
+   "q": {
+    "persona": "DM-HOWL-NPC05C_Persona"
+   },
+   "k": {
+    "persona": "DM-HOWL-NPC04F_Persona"
+   },
+   "mw": {
+    "name": "Mysterious Werewolf",
+    "mob": "Mysterious Werewolf",
+    "voice": "Mysterious_Werewolf_DM-HOWL",
+    "files": [
+     6,
+     7
+    ]
+   },
+   "kez": {
+    "voice": "Keziah_DM-HOWL",
+    "files": [
+     38
+    ]
+   },
+   "bar": {
+    "voice": "Lord_Barghest_DM-HOWL",
+    "files": [
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ]
+   }
+  },
+  "at": {
+   "0": [
+    [
+     0,
+     "q"
+    ],
+    [
+     1,
+     "k"
+    ],
+    [
+     2,
+     "q"
+    ],
+    [
+     3,
+     "k"
+    ]
+   ],
+   "1": [
+    [
+     5,
+     "mw"
+    ],
+    [
+     6,
+     "mw"
+    ]
+   ],
+   "4": [
+    [
+     17,
+     "bar"
+    ],
+    [
+     18,
+     "kez"
+    ],
+    [
+     19,
+     "bar"
+    ],
+    [
+     20,
+     "bar"
+    ],
+    [
+     21,
+     "bar"
+    ],
+    [
+     22,
+     "bar"
+    ],
+    [
+     23,
+     "bar"
+    ]
+   ]
+  }
+ },
+ "EM-AERO-SIDE-006": {
+  "_note": "Erasmus has six unused files for these three lines, so his stay silent.",
+  "who": {
+   "eb": {
+    "persona": "EM-AERO-NPC17_PortA_Persona",
+    "voice": "EbenezertheButler_EM2",
+    "files": [
+     19,
+     20
+    ]
+   },
+   "er": {
+    "persona": "EM-AERO-NPC19_PortA_Persona"
+   }
+  },
+  "at": {
+   "start": [
+    [
+     2,
+     "er"
+    ],
+    [
+     3,
+     "eb"
+    ],
+    [
+     4,
+     "er"
+    ],
+    [
+     5,
+     "eb"
+    ],
+    [
+     6,
+     "er"
+    ]
+   ]
+  }
+ },
+ "WC-PreAH-MAIN-001": {
+  "who": {
+   "bart": {
+    "persona": "WC-RAV-NPC07_Persona",
+    "voice": "Bartleby_WC-PreAH",
+    "files": [
+     9,
+     10,
+     11
+    ]
+   }
+  },
+  "at": {
+   "after:64": [
+    [
+     65,
+     "bart"
+    ],
+    [
+     66,
+     "bart"
+    ],
+    [
+     67,
+     "bart"
+    ]
+   ]
+  }
+ },
+ "KT-SELE-MAIN-006": {
+  "_note": "Mellori has three unused files for two lines here, so both stay silent.",
+  "who": {
+   "mel": {
+    "voice": "Mellori_KT-SELE"
+   },
+   "mom": {
+    "persona": "AR-ARC-NPC14-E_Persona"
+   }
+  },
+  "at": {
+   "4c": [
+    [
+     53,
+     "mel!"
+    ],
+    [
+     54,
+     "mom"
+    ],
+    [
+     55,
+     "mom"
+    ],
+    [
+     56,
+     "mel!"
+    ]
+   ]
+  }
+ },
+ "WL-RANCH-MAIN-005": {
+  "who": {
+   "veg": {
+    "persona": "WL-RANCH-NPC05_Persona"
+   },
+   "judi": {
+    "persona": "WL-RANCH-NPC01_Persona"
+   },
+   "vegb": {
+    "persona": "WL-RANCH-NPC05-B_Persona"
+   }
+  },
+  "at": {
+   "4": [
+    [
+     26,
+     "veg"
+    ],
+    [
+     27,
+     "judi"
+    ]
+   ],
+   "5c": [
+    [
+     29,
+     "vegb"
+    ]
+   ]
+  }
+ },
+ "EM-AERO-SIDE-008": {
+  "who": {
+   "dw": {
+    "persona": "EM-AERO-NPC20_OutSphinx_Persona"
+   }
+  },
+  "at": {
+   "7c": [
+    [
+     33,
+     "dw"
+    ],
+    [
+     34,
+     "dw"
+    ],
+    [
+     35,
+     "dw"
+    ]
+   ]
+  }
+ },
+ "LM-NIGHT-MAIN-007": {
+  "_note": "Lines 4-7 (who wronged the Old One) have no speaker we can name; left out.",
+  "who": {
+   "doc": {
+    "persona": "LM-NIGHT-NPC07_Persona",
+    "voice": "Doctor_Witch_LM-NIGHT",
+    "files": [
+     1
+    ]
+   }
+  },
+  "at": {
+   "2": [
+    [
+     8,
+     "doc"
+    ]
+   ]
+  }
+ },
+ "KM-GOBB-MAIN-007": {
+  "_note": "King Gobbsmack's audience (33-40) needs his herald, whom no quest names; left out.",
+  "who": {
+   "ros": {
+    "persona": "KM-GOBB-NPC01_D_Persona"
+   }
+  },
+  "at": {
+   "4c": [
+    [
+     29,
+     "ros"
+    ]
+   ]
+  }
+ },
+ "WL-W404-1597323743": {
+  "_note": "Judge Judi's files here don't line up clearly, so her two lines stay silent.",
+  "who": {
+   "har": {
+    "name": 1,
+    "mob": "Judge Harriman",
+    "voice": "Judge_Harriman_WL-RANCH",
+    "files": [
+     1,
+     2
+    ]
+   },
+   "ned": {
+    "voice": "Ned_Collie_WL-RANCH",
+    "files": [
+     64,
+     65,
+     66,
+     67,
+     68,
+     69,
+     70,
+     71,
+     72
+    ]
+   },
+   "good": {
+    "name": 13,
+    "mob": "Judge Goodman",
+    "voice": "Judge_Goodman_WL-RANCH",
+    "files": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "judi": {
+    "name": 30,
+    "mob": "Judge Judi"
+   }
+  },
+  "at": {
+   "0": [
+    [
+     0,
+     "har"
+    ],
+    [
+     2,
+     "ned"
+    ],
+    [
+     4,
+     "har"
+    ],
+    [
+     6,
+     "ned"
+    ],
+    [
+     8,
+     "ned"
+    ]
+   ],
+   "1": [
+    [
+     10,
+     "ned"
+    ]
+   ],
+   "2": [
+    [
+     12,
+     "good"
+    ],
+    [
+     14,
+     "ned"
+    ],
+    [
+     16,
+     "good"
+    ],
+    [
+     18,
+     "ned"
+    ],
+    [
+     20,
+     "good"
+    ],
+    [
+     22,
+     "ned"
+    ]
+   ],
+   "3": [
+    [
+     25,
+     "good"
+    ],
+    [
+     27,
+     "ned"
+    ]
+   ],
+   "4": [
+    [
+     29,
+     "judi"
+    ],
+    [
+     31,
+     "ned"
+    ],
+    [
+     33,
+     "judi"
+    ]
+   ]
+  }
+ },
+ "WL-W404-1597309407": {
+  "who": {
+   "lo": {
+    "name": 1,
+    "mob": "War Judge Logan",
+    "voice": "War_Judge_Logan_WL-RANCH",
+    "files": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   "st": {
+    "name": 3,
+    "mob": "Corrections Judge Steel",
+    "voice": "Corrections_Judge_Steel_WL-RANCH",
+    "files": [
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "at": {
+   "0": [
+    [
+     0,
+     "lo"
+    ],
+    [
+     2,
+     "st"
+    ],
+    [
+     4,
+     "lo"
+    ],
+    [
+     6,
+     "st"
+    ],
+    [
+     8,
+     "lo"
+    ]
+   ],
+   "1": [
+    [
+     11,
+     "lo"
+    ],
+    [
+     13,
+     "st"
+    ],
+    [
+     15,
+     "lo"
+    ]
+   ]
+  }
+ },
+ "DM-W404-1393920463": {
+  "_note": "Line 32 is an item's description, not speech.",
+  "who": {
+   "reg": {
+    "voice": "Scholomance_Registrar_DM-SCHOL",
+    "files": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   },
+   "bal": {
+    "name": 29,
+    "mob": "Balaur",
+    "voice": "Balaur_DM-SCHOL",
+    "files": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  "at": {
+   "0": [
+    [
+     0,
+     "reg"
+    ],
+    [
+     1,
+     "reg"
+    ],
+    [
+     2,
+     "reg"
+    ]
+   ],
+   "1": [
+    [
+     3,
+     "reg"
+    ],
+    [
+     4,
+     "reg"
+    ],
+    [
+     33,
+     "reg"
+    ],
+    [
+     6,
+     "reg"
+    ],
+    [
+     7,
+     "reg"
+    ]
+   ],
+   "8": [
+    [
+     24,
+     "bal"
+    ],
+    [
+     25,
+     "bal"
+    ],
+    [
+     26,
+     "bal"
+    ],
+    [
+     27,
+     "bal"
+    ],
+    [
+     28,
+     "bal"
+    ]
+   ]
+  }
+ },
+ "PL-PreLM-ENC-001": {
+  "_note": "The journal (5-8) has no named reader, so it is left out; the Old One's voice files for this part were not found.",
+  "who": {
+   "old": {
+    "persona": "AR-ARC-NPC33_Persona",
+    "picture": "Portrait_Khrulhu_Lincoln_A_NPC.dds"
+   }
+  },
+  "at": {
+   "0": [
+    [
+     0,
+     "old"
+    ],
+    [
+     1,
+     "old"
+    ]
+   ],
+   "1": [
+    [
+     2,
+     "old"
+    ],
+    [
+     3,
+     "old"
+    ],
+    [
+     4,
+     "old"
+    ]
+   ],
+   "2": [
+    [
+     9,
+     "old"
+    ]
+   ],
+   "3": [
+    [
+     10,
+     "old"
+    ]
+   ]
+  }
+ },
+ "WL-W404-619565239": {
+  "who": {
+   "dun": {
+    "voice": "Krokodile_Dundara_WL-HOPE"
+   },
+   "bw": {
+    "name": 4,
+    "mob": "Kangaroo Bushwhacker"
+   }
+  },
+  "at": {
+   "0": [
+    [
+     0,
+     "dun"
+    ]
+   ],
+   "1": [
+    [
+     2,
+     "dun"
+    ]
+   ],
+   "2": [
+    [
+     3,
+     "bw"
+    ],
+    [
+     5,
+     "dun"
+    ]
+   ],
+   "3": [
+    [
+     8,
+     "bw"
+    ],
+    [
+     9,
+     "dun"
+    ]
+   ],
+   "4": [
+    [
+     10,
+     "dun"
+    ]
+   ]
+  }
+ },
+ "KR-PreKARA-ENC-001": {
+  "_note": "The ally who calls you Spellbinder (5, 9) is unnamed here; left out.",
+  "who": {
+   "ar": {
+    "name": 11,
+    "mob": "Arachna Soldier",
+    "voice": "ArachnaSoldierA_003",
+    "files": [
+     1
+    ]
+   },
+   "sc": {
+    "voice": "ScarletShrimpernel_003",
+    "files": [
+     4,
+     5,
+     6
+    ],
+    "persona": "KR_StandIn_ScarletShrimpernel_Persona"
+   }
+  },
+  "at": {
+   "0": [
+    [
+     0,
+     "ar"
+    ]
+   ],
+   "2": [
+    [
+     6,
+     "sc"
+    ],
+    [
+     7,
+     "sc"
+    ],
+    [
+     8,
+     "sc"
+    ]
+   ]
+  }
+ },
+ "NV-NEWV-MAIN-008": {
+  "who": {
+   "pd": {
+    "persona": "NV-NEWV-NPC03-J_Persona",
+    "voice": "Phileas_Dogg_NV-NEWV",
+    "files": [
+     34
+    ]
+   }
+  },
+  "at": {
+   "4c": [
+    [
+     20,
+     "pd"
+    ]
+   ]
+  }
+ },
+ "LM-MAND-MAIN-006": {
+  "who": {
+   "m": {
+    "persona": "LM-Mandoria-NPC05-03_Persona",
+    "voice": "Mandar_LM-MAND",
+    "files": [
+     40
+    ]
+   }
+  },
+  "at": {
+   "5c": [
+    [
+     20,
+     "m"
+    ]
+   ]
+  }
+ },
+ "AH-BLUE-MAIN-003": {
+  "who": {
+   "z": {
+    "persona": "AH-BLUE-NPC01_Persona"
+   }
+  },
+  "at": {
+   "after:3": [
+    [
+     4,
+     "z"
+    ]
+   ]
+  }
+ },
+ "NV-GALL-MAIN-007": {
+  "who": {
+   "p": {
+    "persona": "NV-CON-NPC16_Persona",
+    "voice": "Princess_Pesca_NV-GALL",
+    "files": [
+     11
+    ]
+   }
+  },
+  "at": {
+   "after:23": [
+    [
+     24,
+     "p"
+    ]
+   ]
+  }
+ },
+ "LM-TELOS-MAIN-004": {
+  "who": {
+   "d": {
+    "voice": "Dasein_LM-TELOS",
+    "files": [
+     53
+    ]
+   }
+  },
+  "at": {
+   "after:15": [
+    [
+     16,
+     "d"
+    ]
+   ]
+  }
+ },
+ "KM-KCITY-MAIN-010": {
+  "who": {
+   "m": {
+    "persona": "KM-KCITY-NPC01-J_Persona"
+   }
+  },
+  "at": {
+   "2c": [
+    [
+     7,
+     "m"
+    ]
+   ]
+  }
+ },
+ "WL-WOBB-MAIN-009": {
+  "who": {
+   "a": {
+    "voice": "Angry_Ali_WL-WOBB"
+   }
+  },
+  "at": {
+   "0^": [
+    [
+     25,
+     "a"
+    ]
+   ]
+  }
+ },
+ "LM-TELOS-MAIN-002": {
+  "who": {
+   "n": {
+    "voice": "The_Nothing_LM-TELOS",
+    "files": [
+     16
+    ]
+   }
+  },
+  "at": {
+   "after:38": [
+    [
+     39,
+     "n"
+    ]
+   ]
+  }
+ },
+ "KM-MINE-MAIN-002": {
+  "who": {
+   "g": {
+    "persona": "KM-NIBB-NPC01-D_Persona",
+    "voice": "Greta_003",
+    "files": [
+     88
+    ]
+   }
+  },
+  "at": {
+   "after:28": [
+    [
+     29,
+     "g"
+    ]
+   ]
+  }
+ },
+ "KM-NIBB-MAIN-007": {
+  "who": {
+   "g": {
+    "persona": "KM-NIBB-NPC01-E_Persona",
+    "voice": "Greta_003",
+    "files": [
+     92
+    ]
+   }
+  },
+  "at": {
+   "3c": [
+    [
+     4,
+     "g"
+    ]
+   ]
+  }
+ },
+ "KM-NIBB-MAIN-003": {
+  "who": {
+   "m": {
+    "persona": "KM-NIBB-NPC06-B_Persona"
+   }
+  },
+  "at": {
+   "3c": [
+    [
+     16,
+     "m"
+    ]
+   ]
+  }
+ },
+ "NV-ROSE-MAIN-004": {
+  "who": {
+   "m": {
+    "persona": "NV-ROSE-NPC08_Persona",
+    "voice": "Mathilda_NV-ROSE",
+    "files": [
+     2
+    ]
+   }
+  },
+  "at": {
+   "6c": [
+    [
+     24,
+     "m"
+    ]
+   ]
+  }
+ }
+}

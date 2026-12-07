@@ -297,7 +297,60 @@
                   "m_meetsRequirements": true,
                   "m_secondaryCameraInitalDelay": 0,
                   "m_displayButtonsOnTimedDialog": false
-                },
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "m_goalRequirements": null,
+      "m_tallyCounter": {
+        "m_percentChance": 1.0,
+        "m_descriptor": "Canopic Jar Stand",
+        "m_descriptor2": "",
+        "m_count": 1,
+        "m_tallyResults": {
+          "m_results": []
+        }
+      },
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Quest_KT_JarHolder.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [
+        "KT-SE-TOMBS-FOR-CanopicJarStand instance"
+      ],
+      "m_genericEvents": [],
+      "m_autoQualify": true,
+      "m_autoComplete": false,
+      "m_dialogList": null,
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Krokotopia/KT_Selenopolis/KT_Z06_Forgotten",
+      "m_locationName": "Tomb of the Forgotten",
+      "m_goalName": "1_WizardQuestGoalsUseItem",
+      "m_goalTitle": "WizardQuestGoals_UseItem",
+      "m_goalType": "GOAL_TYPE_USAGE",
+      "m_itemAdjectives": [],
+      "m_itemTotal": 1
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 572984775,
+      "m_goalUnderway": null,
+      "m_hyperlink": null,
+      "m_completeText": null,
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 1
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
+            "m_dialogPrefix": "",
+            "m_activePersona": "",
+            "m_registryEntry": "",
+            "m_dialog": {
+              "m_dialogTag": "Hyperlink",
+              "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                   "m_personaName": "",
@@ -324,7 +377,7 @@
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/KT_Z06_Forgotten",
+                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I04_FieldReeds_Int",
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 3,
@@ -391,7 +444,7 @@
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/KT_Z06_Forgotten",
+                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I04_FieldReeds_Int",
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 3,
@@ -458,7 +511,7 @@
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/KT_Z06_Forgotten",
+                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I04_FieldReeds_Int",
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 3,
@@ -525,7 +578,7 @@
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/KT_Z06_Forgotten",
+                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I04_FieldReeds_Int",
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 3,
@@ -572,42 +625,7 @@
         ]
       },
       "m_goalRequirements": null,
-      "m_tallyCounter": {
-        "m_percentChance": 1.0,
-        "m_descriptor": "Canopic Jar Stand",
-        "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Quest_KT_JarHolder.dds",
-      "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": true,
-      "m_autoComplete": false,
-      "m_dialogList": null,
-      "m_noQuestHelper": false,
-      "m_destinationZone": "Krokotopia/KT_Selenopolis/KT_Z06_Forgotten",
-      "m_locationName": "Tomb of the Forgotten",
-      "m_goalName": "1_WizardQuestGoalsUseItem",
-      "m_goalTitle": "WizardQuestGoals_UseItem",
-      "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
-      "m_itemTotal": 1
-    },
-    {
-      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 572984775,
-      "m_goalUnderway": null,
-      "m_hyperlink": null,
-      "m_completeText": null,
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Location_Universal.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -626,7 +644,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "WizardZone_00001713",
+        "m_descriptor": "KT_Z06I04_FieldReeds_Int",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -1323,7 +1341,61 @@
                   "m_meetsRequirements": true,
                   "m_secondaryCameraInitalDelay": 0,
                   "m_displayButtonsOnTimedDialog": false
-                },
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "m_goalRequirements": null,
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_WolfGryphon_Shadow_A_MOB.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_dialogList": null,
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I04_FieldReeds_Int",
+      "m_locationName": "KT_Z06I04_FieldReeds_Int",
+      "m_goalName": "Goal 2",
+      "m_goalTitle": "WizardQuestGoals_Kill",
+      "m_goalType": "GOAL_TYPE_BOUNTY",
+      "m_bountyTotal": 1,
+      "m_bountyType": "BT_MOB_KILL",
+      "m_npcAdjectives": [
+        "KT_SE_WolfGryphon_Shadow_A_01.AdjRef"
+      ],
+      "m_tallyCounter": {
+        "m_percentChance": 1.0,
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00004721",
+        "m_count": 1,
+        "m_tallyResults": {
+          "m_results": []
+        }
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 640093639,
+      "m_goalUnderway": null,
+      "m_hyperlink": null,
+      "m_completeText": null,
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 1
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
+            "m_dialogPrefix": "",
+            "m_activePersona": "",
+            "m_registryEntry": "",
+            "m_dialog": {
+              "m_dialogTag": "Hyperlink",
+              "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                   "m_personaName": "",
@@ -1350,7 +1422,7 @@
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I04_FieldReeds_Int",
+                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/KT_Z06_Forgotten",
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 3,
@@ -1417,7 +1489,7 @@
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I04_FieldReeds_Int",
+                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/KT_Z06_Forgotten",
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 3,
@@ -1484,7 +1556,7 @@
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I04_FieldReeds_Int",
+                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/KT_Z06_Forgotten",
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 3,
@@ -1551,7 +1623,7 @@
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I04_FieldReeds_Int",
+                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/KT_Z06_Forgotten",
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 3,
@@ -1618,7 +1690,7 @@
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I04_FieldReeds_Int",
+                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/KT_Z06_Forgotten",
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 3,
@@ -1685,7 +1757,7 @@
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I04_FieldReeds_Int",
+                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/KT_Z06_Forgotten",
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 3,
@@ -1752,7 +1824,7 @@
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I04_FieldReeds_Int",
+                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/KT_Z06_Forgotten",
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 3,
@@ -1797,44 +1869,6 @@
             }
           }
         ]
-      },
-      "m_goalRequirements": null,
-      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_WolfGryphon_Shadow_A_MOB.dds",
-      "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": false,
-      "m_autoComplete": false,
-      "m_dialogList": null,
-      "m_noQuestHelper": false,
-      "m_destinationZone": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I04_FieldReeds_Int",
-      "m_locationName": "KT_Z06I04_FieldReeds_Int",
-      "m_goalName": "Goal 2",
-      "m_goalTitle": "WizardQuestGoals_Kill",
-      "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_bountyTotal": 1,
-      "m_bountyType": "BT_MOB_KILL",
-      "m_npcAdjectives": [
-        "KT_SE_WolfGryphon_Shadow_A_01.AdjRef"
-      ],
-      "m_tallyCounter": {
-        "m_percentChance": 1.0,
-        "m_descriptor": "",
-        "m_descriptor2": "WizardMobs_00004721",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      }
-    },
-    {
-      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 640093639,
-      "m_goalUnderway": null,
-      "m_hyperlink": null,
-      "m_completeText": null,
-      "m_completeResults": {
-        "m_results": []
       },
       "m_goalRequirements": null,
       "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Skull_King_A_NPC.dds",
@@ -1983,7 +2017,7 @@
       "m_requiredORCount": 1
     }
   ],
-  "m_questLevel": 167,
+  "m_questLevel": 1,
   "m_questRepeat": 0,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
@@ -2004,7 +2038,7 @@
             "m_requirements": null,
             "m_dialog": "It swooped in from the darkness - monstrous and terrible, screeching and growling, and demanding vengeance. It was... it was...",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Pig_Captain_A_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Pork_KT-TOMBS_022.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Pork_KT-TOMBS_022.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634414,
@@ -2021,7 +2055,7 @@
             "m_requirements": null,
             "m_dialog": "Now we are ready! We are formed. And no Gateway can bar us!",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_WolfGryphon_Shadow_A_MOB.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Luminous_Prophet_KT-TOMBS_001.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Luminous_Prophet_KT-TOMBS_001.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1656125,
@@ -2038,7 +2072,7 @@
             "m_requirements": null,
             "m_dialog": "What the quack was that?",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonDrake_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Drake_Lockley_KT-TOMBS_049.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Drake_Lockley_KT-TOMBS_049.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1656112,
@@ -2055,7 +2089,7 @@
             "m_requirements": null,
             "m_dialog": "I think... I think it's the Prophet and the Heretic... combined...",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Pig_Captain_A_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Pork_KT-TOMBS_023.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Pork_KT-TOMBS_023.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634414,
@@ -2072,7 +2106,7 @@
             "m_requirements": null,
             "m_dialog": "Sweet Raven. Well, it went right through the Gateway like it wasn't even there. We got to hurry before it gets to your friend.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonDrake_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Drake_Lockley_KT-TOMBS_050.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Drake_Lockley_KT-TOMBS_050.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1656112,
@@ -2089,7 +2123,7 @@
             "m_requirements": null,
             "m_dialog": "Place those Canopic Jars by the Gateway. Let's hope this works.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonDrake_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Drake_Lockley_KT-TOMBS_051.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Drake_Lockley_KT-TOMBS_051.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1656112,
@@ -2102,7 +2136,7 @@
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KT-SE-SELE-NPC-04_Persona",
+            "m_personaName": "KT-SE-Ozzy_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -2111,10 +2145,10 @@
             "m_requirements": null,
             "m_dialog": "Good to be back among the living. Who are you?",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Skull_King_A_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Ozzy_KT-TOMBS_005.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Ozzy_KT-TOMBS_005.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1634361,
+            "m_actorTemplateID": 1656133,
             "m_cameraName": ""
           },
           {
@@ -2128,7 +2162,7 @@
             "m_requirements": null,
             "m_dialog": "You can see through my guise? Are you a Light Seer?",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Chameleon_Split_D_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Brother_Helio_KT-TOMBS_026.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Brother_Helio_KT-TOMBS_026.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1656109,
@@ -2136,7 +2170,7 @@
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KT-SE-SELE-NPC-04_Persona",
+            "m_personaName": "KT-SE-Ozzy_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -2145,10 +2179,10 @@
             "m_requirements": null,
             "m_dialog": "Brother, I don't even have a full set of eyes.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Skull_King_A_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Ozzy_KT-TOMBS_006.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Ozzy_KT-TOMBS_006.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1634361,
+            "m_actorTemplateID": 1656133,
             "m_cameraName": ""
           },
           {
@@ -2162,7 +2196,7 @@
             "m_requirements": null,
             "m_dialog": "You have done much here, friend. Yes, I wish to preserve the forgotten faces wiped away by Khonsu, so that we might reassemble them.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Chameleon_Split_D_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Brother_Helio_KT-TOMBS_027.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Brother_Helio_KT-TOMBS_027.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1656109,
@@ -2179,7 +2213,7 @@
             "m_requirements": null,
             "m_dialog": "You helped one person find themselves and then find peace. For this, the Covenant of Ra is grateful.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Chameleon_Split_D_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Brother_Helio_KT-TOMBS_028.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Brother_Helio_KT-TOMBS_028.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1656109,
@@ -2196,7 +2230,7 @@
             "m_requirements": null,
             "m_dialog": "With luck, one day we will discover a way to restore the Soul Eaters as well.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Chameleon_Split_D_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Brother_Helio_KT-TOMBS_029.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Brother_Helio_KT-TOMBS_029.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1656109,
@@ -2204,7 +2238,7 @@
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KT-SE-SELE-NPC-04_Persona",
+            "m_personaName": "KT-SE-Ozzy_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -2213,15 +2247,15 @@
             "m_requirements": null,
             "m_dialog": "Hopefully. But first, we should find and rescue Mellori.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Skull_King_A_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Ozzy_KT-TOMBS_007.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Ozzy_KT-TOMBS_007.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1634361,
+            "m_actorTemplateID": 1656133,
             "m_cameraName": ""
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KT-SE-SELE-NPC-04_Persona",
+            "m_personaName": "KT-SE-Ozzy_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -2230,10 +2264,10 @@
             "m_requirements": null,
             "m_dialog": "You already found and rescued Mellori? Fantastic. Let's go say 'hi.'",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Skull_King_A_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Ozzy_KT-TOMBS_008.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Ozzy_KT-TOMBS_008.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1634361,
+            "m_actorTemplateID": 1656133,
             "m_cameraName": ""
           },
           {
@@ -2247,7 +2281,7 @@
             "m_requirements": null,
             "m_dialog": "Hi.",
             "m_picture": "GUI/NpcPortraits/Portrait_Skull_King_A_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Ozzy_KT-TOMBS_009.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Ozzy_KT-TOMBS_009.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634342,
@@ -2264,7 +2298,7 @@
             "m_requirements": null,
             "m_dialog": "Hi.",
             "m_picture": "GUI/NpcPortraits/Human_Mellori_C_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Mellori_KT-TOMBS_032.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Mellori_KT-TOMBS_032.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634342,
@@ -2281,7 +2315,7 @@
             "m_requirements": null,
             "m_dialog": "Well that was fun. Anything else we need to do?",
             "m_picture": "GUI/NpcPortraits/Portrait_Skull_King_A_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Ozzy_KT-TOMBS_010.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Ozzy_KT-TOMBS_010.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634342,
@@ -2298,7 +2332,7 @@
             "m_requirements": null,
             "m_dialog": "A bit, yeah. You're only three of the seven people who need saving tonight.",
             "m_picture": "GUI/NpcPortraits/Human_Mellori_C_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Mellori_KT-TOMBS_033.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Mellori_KT-TOMBS_033.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634342,

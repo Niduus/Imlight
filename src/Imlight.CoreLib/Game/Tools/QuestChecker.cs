@@ -76,6 +76,8 @@ internal static class QuestChecker {
         public readonly HashSet<string> FoeAdjectives = new(StringComparer.Ordinal);
         public readonly HashSet<string> FoeNames = new(StringComparer.OrdinalIgnoreCase);
         public readonly HashSet<string> Areas = new(StringComparer.Ordinal);
+        // Placed objects by their zone tag, which steps rebuilt from Wizard404 name.
+        public readonly List<(string Tag, ulong Template)> Tagged = [];
     }
 
     /// <summary>Starts a check on a low-priority thread. False when one is running already.</summary>
@@ -167,6 +169,14 @@ internal static class QuestChecker {
                     if (goal is not null) {
                         usable.Add((quest, (string) goal.m_goalName));
                     }
+                }
+            }
+        }
+
+        foreach (var (tag, id) in zones.Values.SelectMany(facts => facts.Tagged)) {
+            if (Template(id) is { } template && InteractQuestSelectComponent.ShouldAttachToEntity(template)) {
+                foreach (var (quest, goal) in InteractQuestSelectComponent.UsageGoalsOfTag(tag)) {
+                    usable.Add((quest, (string) goal.m_goalName));
                 }
             }
         }
@@ -401,6 +411,9 @@ internal static class QuestChecker {
             foreach (var info in zoneData?.m_objectList ?? []) {
                 if (info is not null) {
                     AddTemplate(facts, info.m_templateID);
+                    if ((string) info.m_zoneTag is { Length: > 0 } zoneTag) {
+                        facts.Tagged.Add((zoneTag, info.m_templateID));
+                    }
                 }
             }
 

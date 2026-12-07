@@ -109,6 +109,7 @@ internal sealed class InteractPersonaGoalComponent(ZoneEntity entity)
         // Check if this NPC is referenced as a persona goal target in any quest (or the Manager's Quest Editor made it one).
         var personas = PersonaNames();
         if (!string.IsNullOrEmpty(npcName) && personas.Contains(Imlight.CoreLib.Game.Quests.PersonaName.Key(npcName))
+            || personas.Contains("#" + (ulong) goTemplate.m_templateID)
             || IsRegistrarTemplate(npcName) && personas.Any(IsRegistrarTemplate)
             || Imlight.CoreLib.Game.Quests.QuestOptions.NamesNpc(goTemplate.m_templateID)) {
             return true;
@@ -149,7 +150,10 @@ internal sealed class InteractPersonaGoalComponent(ZoneEntity entity)
                 .SelectMany(quest => quest.m_goals.OfType<PersonaGoalTemplate>())
                 .Select(goal => (string) goal.m_personaName)
                 .Where(name => !string.IsNullOrEmpty(name))
-                .SelectMany(name => new[] { name, Imlight.CoreLib.Game.Quests.PersonaName.Key(name) })
+                .Distinct(StringComparer.Ordinal)
+                // "#<template id>" of the persona's object file too: a file can name its object otherwise (IsTemplateOfPersona).
+                .SelectMany(name => new[] { name, Imlight.CoreLib.Game.Quests.PersonaName.Key(name),
+                    "#" + Imlight.CoreLib.Game.Madlibs.QuestMadlibs.SpeakerTemplateOf(name, 0) })
                 .ToHashSet(StringComparer.Ordinal);
             s_personaNames = Tuple.Create(version, names);
 
@@ -275,7 +279,10 @@ internal sealed class InteractPersonaGoalComponent(ZoneEntity entity)
 
         foreach (var questTemplate in questTemplates) {
             foreach (var goal in questTemplate.m_goals.OfType<PersonaGoalTemplate>()) {
-                if (!PersonaNamesMatch(goal.m_personaName, _npcName, _npcDisplayName, Entity.Zone?.ZoneData?.m_zoneName)) {
+                // Or the persona's object file is this NPC's template: Princess Pesca's NV-PUERT-NPC28.xml names its object NV-PUERT-NPC29.
+                if (!PersonaNamesMatch(goal.m_personaName, _npcName, _npcDisplayName, Entity.Zone?.ZoneData?.m_zoneName)
+                    && !IsVariantInGoalZone(goal)
+                    && !IsTemplateOfPersona(goal)) {
                     continue;
                 }
 
@@ -310,6 +317,37 @@ internal sealed class InteractPersonaGoalComponent(ZoneEntity entity)
             || IsRegistrarTemplate(personaName)
                 && (IsRegistrarTemplate(npcName) || npcDisplayName.Contains("Lincoln", StringComparison.OrdinalIgnoreCase))
                 && zoneName?.Contains("Ravenwood", StringComparison.OrdinalIgnoreCase) == true;
+
+    /// <summary>
+    /// The quests rebuilt from Wizard404 know a talk step's NPC only by its name ("Dog Tracy") and give it the main
+    /// object (LM-HEAP-NPC03), while the step's room holds a copy of it (LM-HEAP-NPC03d in Tamarin House): there the
+    /// copy is that NPC too.
+    /// </summary>
+    private bool IsVariantInGoalZone(PersonaGoalTemplate goal) {
+        var zone = Entity.Zone?.ZonePath;
+        return !string.IsNullOrEmpty(zone)
+            && string.Equals(goal.m_destinationZone, zone, StringComparison.OrdinalIgnoreCase)
+            && (Imlight.CoreLib.Game.Quests.PersonaName.SameNpc(goal.m_personaName, _npcName) || IsSameCharacterStandingIn(goal));
+    }
+
+    // The step's own NPC is not placed in its zone, but this NPC of the same name is: Rottingham Weiler's Conatus form
+    // NV-CON-NPC15 is asked for in the Governor's Mansion, where only his New Vicorgia form NV-NEWV-NPC02 stands.
+    private bool IsSameCharacterStandingIn(PersonaGoalTemplate goal) {
+        // Only one that already stands there: a hidden copy (NV-NEWV-NPC02-B) brought out too would make two of him.
+        var persona = Imlight.CoreLib.Game.Madlibs.QuestMadlibs.SpeakerTemplateOf(goal.m_personaName, 0);
+        if (persona == 0 || Entity.Info?.m_bUndetectable == true || Entity.Template is not GameObjectTemplate self || persona == (ulong) self.m_templateID
+            || string.IsNullOrEmpty((string) self.m_displayName)
+            || Imlight.CoreLib.Shared.Resources.CoreObjectFactory.GetCoreTemplate(persona) is not GameObjectTemplate form
+            || !string.Equals((string) form.m_displayName, (string) self.m_displayName, StringComparison.Ordinal)) {
+            return false;
+        }
+
+        return (Entity.Zone?.ZoneData?.m_objectList ?? []).All(o => o is null || o.m_templateID.Full != persona);
+    }
+
+    private bool IsTemplateOfPersona(PersonaGoalTemplate goal)
+        => Entity.Template is GameObjectTemplate self && self.m_templateID != 0
+           && Imlight.CoreLib.Game.Madlibs.QuestMadlibs.SpeakerTemplateOf(goal.m_personaName, 0) == (ulong) self.m_templateID;
 
     private static bool IsRegistrarTemplate(string name)
         => name is "WC-HUB-NPC08" or "WC-HUB-NPC08-B" or "WC-HUB-NPC08-B_Persona";
@@ -417,7 +455,7 @@ internal sealed class InteractPersonaGoalComponent(ZoneEntity entity)
             }
 
             foreach (var goal in questPersonaGoals) {
-                if (exactTargetInZone && (!IsPersonaOf(goal.m_personaName, _npcName)
+                if (exactTargetInZone && ((!IsPersonaOf(goal.m_personaName, _npcName) && !IsVariantInGoalZone(goal) && !IsTemplateOfPersona(goal))
                     || string.IsNullOrEmpty(goal.m_destinationZone)
                     || (!string.Equals(goal.m_destinationZone, Entity.Zone?.ZonePath, StringComparison.OrdinalIgnoreCase)
                         && !string.Equals(goal.m_destinationZone, Entity.Zone?.ZoneData?.m_zoneName, StringComparison.OrdinalIgnoreCase)))) {

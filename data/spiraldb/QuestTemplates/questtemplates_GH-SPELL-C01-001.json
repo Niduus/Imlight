@@ -2,23 +2,23 @@
   "$type": "Imcodec.ObjectProperty.TypeCache.QuestTemplate, Imcodec.ObjectProperty",
   "m_questName": "GH-SPELL-C01-001",
   "m_questNameID": 0,
-  "m_questTitle": "Thief of Spells",
+  "m_questTitle": "QuestTitle_00000391",
   "m_questInfo": "",
   "m_questPrep": "",
   "m_questUnderway": "",
   "m_questComplete": "",
   "m_startGoals": [
-    "1_WizardQuestGoalsExplore"
+    "Goal"
   ],
   "m_goals": [
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
       "m_zoneEntry": false,
-      "m_zoneTag": "Grizzleheim/Interiors/GH_RavenFortress_T12",
+      "m_zoneTag": "",
       "m_proximityTag": "Enter_VognirTauntVolume",
       "m_zoneExit": false,
-      "m_goalName": "1_WizardQuestGoalsExplore",
-      "m_goalNameID": 2559431,
+      "m_goalName": "Goal",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Explore",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -39,7 +39,7 @@
                   "m_nameOverride": "WizQst538FC_00000007",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQst538FC_00000006",
                   "m_picture": "GUI/NpcPortraits/Art_Portrait_Raven_Mage_Blue.dds",
@@ -47,19 +47,19 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
+                  "m_cameraName": "",
                   "m_interpolationDuration": 0,
-                  "m_cameraOffsetX": 405.3484,
-                  "m_cameraOffsetY": 192.8083,
-                  "m_cameraOffsetZ": 106.2352,
-                  "m_pitch": -0.01250693,
-                  "m_yaw": -2.417531,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Grizzleheim/Interiors/GH_RavenFortress_T12",
+                  "m_bypassCameraOnReview": false,
+                  "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 0,
@@ -115,18 +115,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Vognir\u0027s Cave",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst538FC_00000011",
         "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Ravenscar",
+      "m_locationName": "ZoneLocName_882494",
       "m_displayImage1": "GUI/NpcPortraits/Art_Portrait_Raven_Mage_Blue.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "DDL_GH_VognirRunethief"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -146,18 +145,14 @@
       ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL",
-      "m_goalName": "2_WizardQuestGoalsKill",
-      "m_goalNameID": 572984775,
+      "m_goalName": "Goal 1",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
       "m_completeResults": {
         "m_results": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
-            "m_secondsToWait": 2
-          },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
             "m_dialogPrefix": "",
@@ -172,7 +167,7 @@
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQst538FC_00000005",
                   "m_picture": "GUI/QuestButtons/Art_Quest_Resource_Parchment.dds",
@@ -180,22 +175,22 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
-                  "m_interpolationDuration": 2,
-                  "m_cameraOffsetX": 472.9493,
-                  "m_cameraOffsetY": 1223.237,
-                  "m_cameraOffsetZ": 422.423,
-                  "m_pitch": 0.2874933,
-                  "m_yaw": -0.8543537,
+                  "m_cameraName": "",
+                  "m_interpolationDuration": 0,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Grizzleheim/Interiors/GH_RavenFortress_T12",
+                  "m_bypassCameraOnReview": false,
+                  "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -250,16 +245,15 @@
       "m_tallyCounter": {
         "m_percentChance": 100,
         "m_descriptor": "",
-        "m_descriptor2": "Vognir Runethief",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_descriptor2": "WizardMobs_00000924",
+        "m_count": 0
       },
-      "m_locationName": "Ravenscar",
+      "m_locationName": "ZoneLocName_923986",
       "m_displayImage1": "GUI/NpcPortraits/Art_Portrait_Raven_Mage_Blue.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "DDL_GH_VognirRunethief"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -275,11 +269,11 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
       "m_zoneEntry": false,
-      "m_zoneTag": "Grizzleheim/Interiors/GH_RavenFortress_T12",
+      "m_zoneTag": "",
       "m_proximityTag": "Enter_ScrollStandVolume",
       "m_zoneExit": false,
-      "m_goalName": "3_WizardQuestGoalsExplore",
-      "m_goalNameID": 606539207,
+      "m_goalName": "Goal 2",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Explore",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -300,7 +294,7 @@
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQst538FC_00000009",
                   "m_picture": "GUI/QuestButtons/Art_Quest_Resource_Parchment.dds",
@@ -308,19 +302,19 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
-                  "m_interpolationDuration": 3,
-                  "m_cameraOffsetX": 689.4012,
-                  "m_cameraOffsetY": 1523.936,
-                  "m_cameraOffsetZ": 605.8873,
-                  "m_pitch": 0.5174931,
-                  "m_yaw": -1.254353,
+                  "m_cameraName": "",
+                  "m_interpolationDuration": 0,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Grizzleheim/Interiors/GH_RavenFortress_T12",
+                  "m_bypassCameraOnReview": false,
+                  "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 0,
@@ -381,15 +375,12 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Scroll",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst538FC_00000012",
         "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Ravenscar",
+      "m_locationName": "ZoneLocName_912930",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_Resource_Parchment.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -409,28 +400,18 @@
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
       "m_personaName": "GH-HUB-NPC03_Persona",
       "m_usePatron": false,
-      "m_goalName": "4_WizardQuestGoalsTalkNPC",
-      "m_goalNameID": 640093639,
+      "m_goalName": "Goal 3",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Northguard",
+      "m_locationName": "ZoneLocName_164447",
       "m_displayImage1": "GUI/NpcPortraits/Art_Portrait_BearScout_Peasant_Purple.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "DDL_GH_ErikWyrdrune"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -439,7 +420,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -449,12 +430,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "My spells! Thank you so much. I am as good as my word. Here is a spell for you.",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_BearScout_Peasant_Purple.dds",
+                "m_dialog": "WizQst538FC_00000010",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_GH1|WorldData|Sound/Dialogue/ErikWyrdrune_GH2_16.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 164451,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -547,147 +528,6 @@
   },
   "m_endResults": {
     "m_results": [
-      {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ResDropTable, Imcodec.ObjectProperty",
-        "m_tableName": "GH-SPELL-C01-001",
-        "m_maxRolls": 0
-      },
-      {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ResAddSpell, Imcodec.ObjectProperty",
-        "m_templateID": 0,
-        "m_spellName": "Fuel",
-        "m_requirements": {
-          "m_requirements": [
-            {
-              "$type": "Imcodec.ObjectProperty.TypeCache.ReqSchoolOfFocus, Imcodec.ObjectProperty",
-              "m_magicSchool": "Fire",
-              "m_applyNOT": false,
-              "m_operator": "ROP_AND"
-            }
-          ],
-          "m_applyNOT": false,
-          "m_operator": "ROP_AND"
-        }
-      },
-      {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ResAddSpell, Imcodec.ObjectProperty",
-        "m_templateID": 0,
-        "m_spellName": "Legion Shield",
-        "m_requirements": {
-          "m_requirements": [
-            {
-              "$type": "Imcodec.ObjectProperty.TypeCache.ReqSchoolOfFocus, Imcodec.ObjectProperty",
-              "m_magicSchool": "Ice",
-              "m_applyNOT": false,
-              "m_operator": "ROP_AND"
-            }
-          ],
-          "m_applyNOT": false,
-          "m_operator": "ROP_AND"
-        }
-      },
-      {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ResAddSpell, Imcodec.ObjectProperty",
-        "m_templateID": 0,
-        "m_spellName": "Supercharge",
-        "m_requirements": {
-          "m_requirements": [
-            {
-              "$type": "Imcodec.ObjectProperty.TypeCache.ReqSchoolOfFocus, Imcodec.ObjectProperty",
-              "m_magicSchool": "Storm",
-              "m_applyNOT": false,
-              "m_operator": "ROP_AND"
-            }
-          ],
-          "m_applyNOT": false,
-          "m_operator": "ROP_AND"
-        }
-      },
-      {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ResAddSpell, Imcodec.ObjectProperty",
-        "m_templateID": 0,
-        "m_spellName": "Dark Pact",
-        "m_requirements": {
-          "m_requirements": [
-            {
-              "$type": "Imcodec.ObjectProperty.TypeCache.ReqSchoolOfFocus, Imcodec.ObjectProperty",
-              "m_magicSchool": "Death",
-              "m_applyNOT": false,
-              "m_operator": "ROP_AND"
-            }
-          ],
-          "m_applyNOT": false,
-          "m_operator": "ROP_AND"
-        }
-      },
-      {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ResAddSpell, Imcodec.ObjectProperty",
-        "m_templateID": 0,
-        "m_spellName": "Shatter",
-        "m_requirements": {
-          "m_requirements": [
-            {
-              "$type": "Imcodec.ObjectProperty.TypeCache.ReqSchoolOfFocus, Imcodec.ObjectProperty",
-              "m_magicSchool": "Myth",
-              "m_applyNOT": false,
-              "m_operator": "ROP_AND"
-            }
-          ],
-          "m_applyNOT": false,
-          "m_operator": "ROP_AND"
-        }
-      },
-      {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ResAddSpell, Imcodec.ObjectProperty",
-        "m_templateID": 0,
-        "m_spellName": "Spirit Defuse",
-        "m_requirements": {
-          "m_requirements": [
-            {
-              "$type": "Imcodec.ObjectProperty.TypeCache.ReqSchoolOfFocus, Imcodec.ObjectProperty",
-              "m_magicSchool": "Balance",
-              "m_applyNOT": false,
-              "m_operator": "ROP_AND"
-            }
-          ],
-          "m_applyNOT": false,
-          "m_operator": "ROP_AND"
-        }
-      },
-      {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ResAddSpell, Imcodec.ObjectProperty",
-        "m_templateID": 0,
-        "m_spellName": "Triage",
-        "m_requirements": {
-          "m_requirements": [
-            {
-              "$type": "Imcodec.ObjectProperty.TypeCache.ReqSchoolOfFocus, Imcodec.ObjectProperty",
-              "m_magicSchool": "Life",
-              "m_applyNOT": false,
-              "m_operator": "ROP_AND"
-            }
-          ],
-          "m_applyNOT": false,
-          "m_operator": "ROP_AND"
-        }
-      },
-      {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ResAddSpell, Imcodec.ObjectProperty",
-        "m_templateID": 0,
-        "m_spellName": "Elemental Defuse",
-        "m_requirements": {
-          "m_requirements": [
-            {
-              "$type": "Imcodec.ObjectProperty.TypeCache.ReqSchoolOfFocus, Imcodec.ObjectProperty",
-              "m_magicSchool": "Balance",
-              "m_applyNOT": false,
-              "m_operator": "ROP_AND"
-            }
-          ],
-          "m_applyNOT": false,
-          "m_operator": "ROP_AND"
-        }
-      },
       {
         "$type": "Imcodec.ObjectProperty.TypeCache.ResFallthrough, Imcodec.ObjectProperty",
         "m_options": [
@@ -881,6 +721,11 @@
             }
           }
         ]
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ResDropTable, Imcodec.ObjectProperty",
+        "m_tableName": "GH-SPELL-C01-001",
+        "m_maxRolls": 0
       }
     ]
   },
@@ -888,10 +733,10 @@
     "m_requirements": [
       {
         "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
-        "m_entryName": "Complete",
+        "m_entryName": "WC-SPELL-C01-001_Complete",
         "m_displayName": "",
-        "m_isQuestRegistry": true,
-        "m_questName": "WC-SPELL-C01-001",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
         "m_applyNOT": false,
         "m_operator": "ROP_AND"
       }
@@ -904,48 +749,48 @@
   "m_goalLogic": [
     {
       "m_goalsAND": [
-        "1_WizardQuestGoalsExplore"
+        "Goal"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "2_WizardQuestGoalsKill"
+        "Goal 1"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "2_WizardQuestGoalsKill"
+        "Goal 1"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "3_WizardQuestGoalsExplore"
+        "Goal 2"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "3_WizardQuestGoalsExplore"
+        "Goal 2"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "4_WizardQuestGoalsTalkNPC"
+        "Goal 3"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "4_WizardQuestGoalsTalkNPC"
+        "Goal 3"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [],
       "m_completeQuest": true,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     }
   ],
-  "m_questLevel": 35,
+  "m_questLevel": 0,
   "m_questRepeat": 0,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
@@ -953,7 +798,7 @@
     "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
     "m_dialogs": [
       {
-        "m_dialogTag": "Prep",
+        "m_dialogTag": "Underway",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -963,213 +808,12 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "I do modest trade dealing with spells, and would greatly enjoy sharing my spells with a Wizard of Wizard City!",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_BearScout_Peasant_Purple.dds",
-            "m_soundFile": "|Sound_Dialogue_GH1|WorldData|Sound/Dialogue/ErikWyrdrune_GH2_11.mp3",
+            "m_dialog": "WizQst538FC_00000000",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_GH1|WorldData|Sound/Dialogue/ErikWyrdrune_GH2_15.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 164451,
-            "m_cameraName": "",
-            "m_interpolationDuration": 0,
-            "m_cameraOffsetX": 0,
-            "m_cameraOffsetY": 0,
-            "m_cameraOffsetZ": 0,
-            "m_pitch": 0,
-            "m_yaw": 0,
-            "m_roll": 0,
-            "m_cameraShakeType": "",
-            "m_cameraShakeDuration": 0,
-            "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
-            "m_cameraZoneName": "",
-            "m_duration": 0,
-            "m_delay": 0,
-            "m_cameraHidePlayers": 0,
-            "m_walkAwayNpcTemplateID": 0,
-            "m_walkAwayExitDirectionInDegrees": 0,
-            "m_walkAwayFadeTime": 0,
-            "m_walkAwayUseCurrentFacing": false,
-            "m_standInPlayerTag": "",
-            "m_fadeOutCamera": false,
-            "m_snapCameraToPlayerAtExit": false,
-            "m_secondaryCameraName": "",
-            "m_secondaryInterpolationDuration": 0,
-            "m_npcStandInList": [],
-            "m_dialogAnimationList": [],
-            "m_dialogTurningList": [],
-            "m_npcYawOffsetInDegrees": 0,
-            "m_allowPlayerToMove": false,
-            "m_soundEffectFile": "",
-            "m_musicFile": "",
-            "m_nonStackableMusic": false,
-            "m_nonRepeatableMusic": false,
-            "m_playMusicAtSFXVolume": false,
-            "m_soundEffectDelay": 0,
-            "m_musicDelay": 0,
-            "m_musicFadeTime": 0,
-            "m_dontReleaseCameraAtExit": false,
-            "m_disableBackButton": false,
-            "m_enableExitButton": false,
-            "m_cameraFadeType": "",
-            "m_cameraFadeTime": 0,
-            "m_idleAnimation": "",
-            "m_spamTime": 0,
-            "m_playSoundIfSpamming": false,
-            "m_playMusicIfSpamming": false,
-            "m_stopMusicFadeTime": 0,
-            "m_restartMusicFadeTime": 0,
-            "m_meetsRequirements": false,
-            "m_secondaryCameraInitalDelay": 0,
-            "m_displayButtonsOnTimedDialog": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "GH-HUB-NPC03_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": "",
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_dialog": "There is one problem, though... a minor one you may be able to help me with.",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_BearScout_Peasant_Purple.dds",
-            "m_soundFile": "|Sound_Dialogue_GH1|WorldData|Sound/Dialogue/ErikWyrdrune_GH2_12.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 164451,
-            "m_cameraName": "",
-            "m_interpolationDuration": 0,
-            "m_cameraOffsetX": 0,
-            "m_cameraOffsetY": 0,
-            "m_cameraOffsetZ": 0,
-            "m_pitch": 0,
-            "m_yaw": 0,
-            "m_roll": 0,
-            "m_cameraShakeType": "",
-            "m_cameraShakeDuration": 0,
-            "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
-            "m_cameraZoneName": "",
-            "m_duration": 0,
-            "m_delay": 0,
-            "m_cameraHidePlayers": 0,
-            "m_walkAwayNpcTemplateID": 0,
-            "m_walkAwayExitDirectionInDegrees": 0,
-            "m_walkAwayFadeTime": 0,
-            "m_walkAwayUseCurrentFacing": false,
-            "m_standInPlayerTag": "",
-            "m_fadeOutCamera": false,
-            "m_snapCameraToPlayerAtExit": false,
-            "m_secondaryCameraName": "",
-            "m_secondaryInterpolationDuration": 0,
-            "m_npcStandInList": [],
-            "m_dialogAnimationList": [],
-            "m_dialogTurningList": [],
-            "m_npcYawOffsetInDegrees": 0,
-            "m_allowPlayerToMove": false,
-            "m_soundEffectFile": "",
-            "m_musicFile": "",
-            "m_nonStackableMusic": false,
-            "m_nonRepeatableMusic": false,
-            "m_playMusicAtSFXVolume": false,
-            "m_soundEffectDelay": 0,
-            "m_musicDelay": 0,
-            "m_musicFadeTime": 0,
-            "m_dontReleaseCameraAtExit": false,
-            "m_disableBackButton": false,
-            "m_enableExitButton": false,
-            "m_cameraFadeType": "",
-            "m_cameraFadeTime": 0,
-            "m_idleAnimation": "",
-            "m_spamTime": 0,
-            "m_playSoundIfSpamming": false,
-            "m_playMusicIfSpamming": false,
-            "m_stopMusicFadeTime": 0,
-            "m_restartMusicFadeTime": 0,
-            "m_meetsRequirements": false,
-            "m_secondaryCameraInitalDelay": 0,
-            "m_displayButtonsOnTimedDialog": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "GH-HUB-NPC03_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": "",
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_dialog": "A warlock named Vognir Runethief stole my spell-scrolls from me. Vognir skulks in a cave in Mirkholm Keep, a place I cannot go.",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_BearScout_Peasant_Purple.dds",
-            "m_soundFile": "|Sound_Dialogue_GH1|WorldData|Sound/Dialogue/ErikWyrdrune_GH2_13.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 164451,
-            "m_cameraName": "",
-            "m_interpolationDuration": 0,
-            "m_cameraOffsetX": 0,
-            "m_cameraOffsetY": 0,
-            "m_cameraOffsetZ": 0,
-            "m_pitch": 0,
-            "m_yaw": 0,
-            "m_roll": 0,
-            "m_cameraShakeType": "",
-            "m_cameraShakeDuration": 0,
-            "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
-            "m_cameraZoneName": "",
-            "m_duration": 0,
-            "m_delay": 0,
-            "m_cameraHidePlayers": 0,
-            "m_walkAwayNpcTemplateID": 0,
-            "m_walkAwayExitDirectionInDegrees": 0,
-            "m_walkAwayFadeTime": 0,
-            "m_walkAwayUseCurrentFacing": false,
-            "m_standInPlayerTag": "",
-            "m_fadeOutCamera": false,
-            "m_snapCameraToPlayerAtExit": false,
-            "m_secondaryCameraName": "",
-            "m_secondaryInterpolationDuration": 0,
-            "m_npcStandInList": [],
-            "m_dialogAnimationList": [],
-            "m_dialogTurningList": [],
-            "m_npcYawOffsetInDegrees": 0,
-            "m_allowPlayerToMove": false,
-            "m_soundEffectFile": "",
-            "m_musicFile": "",
-            "m_nonStackableMusic": false,
-            "m_nonRepeatableMusic": false,
-            "m_playMusicAtSFXVolume": false,
-            "m_soundEffectDelay": 0,
-            "m_musicDelay": 0,
-            "m_musicFadeTime": 0,
-            "m_dontReleaseCameraAtExit": false,
-            "m_disableBackButton": false,
-            "m_enableExitButton": false,
-            "m_cameraFadeType": "",
-            "m_cameraFadeTime": 0,
-            "m_idleAnimation": "",
-            "m_spamTime": 0,
-            "m_playSoundIfSpamming": false,
-            "m_playMusicIfSpamming": false,
-            "m_stopMusicFadeTime": 0,
-            "m_restartMusicFadeTime": 0,
-            "m_meetsRequirements": false,
-            "m_secondaryCameraInitalDelay": 0,
-            "m_displayButtonsOnTimedDialog": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "GH-HUB-NPC03_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": "",
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_dialog": "If you can go to Vognir Runethief\u0027s cave in Mirkholm Keep, defeat Vognir, and get my spells back, I will gladly share a spell with you!",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_BearScout_Peasant_Purple.dds",
-            "m_soundFile": "|Sound_Dialogue_GH1|WorldData|Sound/Dialogue/ErikWyrdrune_GH2_14.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 164451,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -1230,7 +874,7 @@
         "m_noAggroNoDelay": false
       },
       {
-        "m_dialogTag": "Underway",
+        "m_dialogTag": "QuestInfo",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1240,12 +884,213 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "If you find that ruffian Vognir Runethief in his cave in Mirkholm Keep and recover my spells, I\u0027ll share a spell with you!",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_BearScout_Peasant_Purple.dds",
-            "m_soundFile": "|Sound_Dialogue_GH1|WorldData|Sound/Dialogue/ErikWyrdrune_GH2_15.mp3",
+            "m_dialog": "WizQst538FC_00000001",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_GH1|WorldData|Sound/Dialogue/ErikWyrdrune_GH2_11.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 164451,
+            "m_actorTemplateID": 0,
+            "m_cameraName": "",
+            "m_interpolationDuration": 0,
+            "m_cameraOffsetX": 0,
+            "m_cameraOffsetY": 0,
+            "m_cameraOffsetZ": 0,
+            "m_pitch": 0,
+            "m_yaw": 0,
+            "m_roll": 0,
+            "m_cameraShakeType": "",
+            "m_cameraShakeDuration": 0,
+            "m_cameraShakeAmplitude": 0,
+            "m_bypassCameraOnReview": false,
+            "m_cameraZoneName": "",
+            "m_duration": 0,
+            "m_delay": 0,
+            "m_cameraHidePlayers": 0,
+            "m_walkAwayNpcTemplateID": 0,
+            "m_walkAwayExitDirectionInDegrees": 0,
+            "m_walkAwayFadeTime": 0,
+            "m_walkAwayUseCurrentFacing": false,
+            "m_standInPlayerTag": "",
+            "m_fadeOutCamera": false,
+            "m_snapCameraToPlayerAtExit": false,
+            "m_secondaryCameraName": "",
+            "m_secondaryInterpolationDuration": 0,
+            "m_npcStandInList": [],
+            "m_dialogAnimationList": [],
+            "m_dialogTurningList": [],
+            "m_npcYawOffsetInDegrees": 0,
+            "m_allowPlayerToMove": false,
+            "m_soundEffectFile": "",
+            "m_musicFile": "",
+            "m_nonStackableMusic": false,
+            "m_nonRepeatableMusic": false,
+            "m_playMusicAtSFXVolume": false,
+            "m_soundEffectDelay": 0,
+            "m_musicDelay": 0,
+            "m_musicFadeTime": 0,
+            "m_dontReleaseCameraAtExit": false,
+            "m_disableBackButton": false,
+            "m_enableExitButton": false,
+            "m_cameraFadeType": "",
+            "m_cameraFadeTime": 0,
+            "m_idleAnimation": "",
+            "m_spamTime": 0,
+            "m_playSoundIfSpamming": false,
+            "m_playMusicIfSpamming": false,
+            "m_stopMusicFadeTime": 0,
+            "m_restartMusicFadeTime": 0,
+            "m_meetsRequirements": false,
+            "m_secondaryCameraInitalDelay": 0,
+            "m_displayButtonsOnTimedDialog": false
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "GH-HUB-NPC03_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": "",
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_dialog": "WizQst538FC_00000002",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_GH1|WorldData|Sound/Dialogue/ErikWyrdrune_GH2_12.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 0,
+            "m_cameraName": "",
+            "m_interpolationDuration": 0,
+            "m_cameraOffsetX": 0,
+            "m_cameraOffsetY": 0,
+            "m_cameraOffsetZ": 0,
+            "m_pitch": 0,
+            "m_yaw": 0,
+            "m_roll": 0,
+            "m_cameraShakeType": "",
+            "m_cameraShakeDuration": 0,
+            "m_cameraShakeAmplitude": 0,
+            "m_bypassCameraOnReview": false,
+            "m_cameraZoneName": "",
+            "m_duration": 0,
+            "m_delay": 0,
+            "m_cameraHidePlayers": 0,
+            "m_walkAwayNpcTemplateID": 0,
+            "m_walkAwayExitDirectionInDegrees": 0,
+            "m_walkAwayFadeTime": 0,
+            "m_walkAwayUseCurrentFacing": false,
+            "m_standInPlayerTag": "",
+            "m_fadeOutCamera": false,
+            "m_snapCameraToPlayerAtExit": false,
+            "m_secondaryCameraName": "",
+            "m_secondaryInterpolationDuration": 0,
+            "m_npcStandInList": [],
+            "m_dialogAnimationList": [],
+            "m_dialogTurningList": [],
+            "m_npcYawOffsetInDegrees": 0,
+            "m_allowPlayerToMove": false,
+            "m_soundEffectFile": "",
+            "m_musicFile": "",
+            "m_nonStackableMusic": false,
+            "m_nonRepeatableMusic": false,
+            "m_playMusicAtSFXVolume": false,
+            "m_soundEffectDelay": 0,
+            "m_musicDelay": 0,
+            "m_musicFadeTime": 0,
+            "m_dontReleaseCameraAtExit": false,
+            "m_disableBackButton": false,
+            "m_enableExitButton": false,
+            "m_cameraFadeType": "",
+            "m_cameraFadeTime": 0,
+            "m_idleAnimation": "",
+            "m_spamTime": 0,
+            "m_playSoundIfSpamming": false,
+            "m_playMusicIfSpamming": false,
+            "m_stopMusicFadeTime": 0,
+            "m_restartMusicFadeTime": 0,
+            "m_meetsRequirements": false,
+            "m_secondaryCameraInitalDelay": 0,
+            "m_displayButtonsOnTimedDialog": false
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "GH-HUB-NPC03_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": "",
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_dialog": "WizQst538FC_00000003",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_GH1|WorldData|Sound/Dialogue/ErikWyrdrune_GH2_13.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 0,
+            "m_cameraName": "",
+            "m_interpolationDuration": 0,
+            "m_cameraOffsetX": 0,
+            "m_cameraOffsetY": 0,
+            "m_cameraOffsetZ": 0,
+            "m_pitch": 0,
+            "m_yaw": 0,
+            "m_roll": 0,
+            "m_cameraShakeType": "",
+            "m_cameraShakeDuration": 0,
+            "m_cameraShakeAmplitude": 0,
+            "m_bypassCameraOnReview": false,
+            "m_cameraZoneName": "",
+            "m_duration": 0,
+            "m_delay": 0,
+            "m_cameraHidePlayers": 0,
+            "m_walkAwayNpcTemplateID": 0,
+            "m_walkAwayExitDirectionInDegrees": 0,
+            "m_walkAwayFadeTime": 0,
+            "m_walkAwayUseCurrentFacing": false,
+            "m_standInPlayerTag": "",
+            "m_fadeOutCamera": false,
+            "m_snapCameraToPlayerAtExit": false,
+            "m_secondaryCameraName": "",
+            "m_secondaryInterpolationDuration": 0,
+            "m_npcStandInList": [],
+            "m_dialogAnimationList": [],
+            "m_dialogTurningList": [],
+            "m_npcYawOffsetInDegrees": 0,
+            "m_allowPlayerToMove": false,
+            "m_soundEffectFile": "",
+            "m_musicFile": "",
+            "m_nonStackableMusic": false,
+            "m_nonRepeatableMusic": false,
+            "m_playMusicAtSFXVolume": false,
+            "m_soundEffectDelay": 0,
+            "m_musicDelay": 0,
+            "m_musicFadeTime": 0,
+            "m_dontReleaseCameraAtExit": false,
+            "m_disableBackButton": false,
+            "m_enableExitButton": false,
+            "m_cameraFadeType": "",
+            "m_cameraFadeTime": 0,
+            "m_idleAnimation": "",
+            "m_spamTime": 0,
+            "m_playSoundIfSpamming": false,
+            "m_playMusicIfSpamming": false,
+            "m_stopMusicFadeTime": 0,
+            "m_restartMusicFadeTime": 0,
+            "m_meetsRequirements": false,
+            "m_secondaryCameraInitalDelay": 0,
+            "m_displayButtonsOnTimedDialog": false
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "GH-HUB-NPC03_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": "",
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_dialog": "WizQst538FC_00000004",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_GH1|WorldData|Sound/Dialogue/ErikWyrdrune_GH2_14.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,

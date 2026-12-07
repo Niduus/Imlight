@@ -19,7 +19,7 @@
       "m_proximityTag": "Enter_DM-CAST-C03-001",
       "m_zoneExit": false,
       "m_goalName": "Goal",
-      "m_goalNameID": 2559431,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_00000055",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -480,7 +480,7 @@
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL",
       "m_goalName": "Goal 1",
-      "m_goalNameID": 572984775,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -605,7 +605,7 @@
       "m_proximityTag": "",
       "m_zoneExit": false,
       "m_goalName": "Goal 2",
-      "m_goalNameID": 606539207,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_00000369",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -932,7 +932,7 @@
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL",
       "m_goalName": "Goal 3",
-      "m_goalNameID": 640093639,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -1191,7 +1191,7 @@
       "m_proximityTag": "Enter_ShanevonShaneVolTaunt",
       "m_zoneExit": false,
       "m_goalName": "Goal 4",
-      "m_goalNameID": 673648071,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_00000017",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -1383,7 +1383,7 @@
       "m_proximityTag": "Enter_EndPt1",
       "m_zoneExit": false,
       "m_goalName": "Goal 5",
-      "m_goalNameID": 707202503,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_00000456",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -1418,9 +1418,6 @@
       "m_behaviors": []
     }
   ],
-  "m_startResults": {
-    "m_results": []
-  },
   "m_endResults": {
     "m_results": [
       {

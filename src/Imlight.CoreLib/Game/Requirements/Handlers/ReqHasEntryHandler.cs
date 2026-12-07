@@ -58,6 +58,17 @@ internal sealed class ReqHasEntryHandler : BaseRequirementHandler<ReqHasEntry> {
             return true;
         }
 
+        // The game sets "<quest>_Complete" when the quest ends; the rebuilt quests do not all set it, so a door that asks
+        // for it stayed shut for a wizard who finished the quest (Arcanum's way to the Musicology Office waits for
+        // "AR-PreKARA-MAIN-001_Complete"). Having finished the quest counts.
+        if (!Requirement.m_isQuestRegistry
+            && entryName.ToString() is var doneEntry
+            && doneEntry.EndsWith("_Complete", StringComparison.OrdinalIgnoreCase)
+            && wizard.HasCompletedQuest(Imlight.CoreLib.WizardData.QuestCodeAliases.Resolve(doneEntry[..^"_Complete".Length])
+                                         ?? doneEntry[..^"_Complete".Length])) {
+            return true;
+        }
+
         if (Requirement.m_isQuestRegistry
             && string.Equals(entryName, "Complete", StringComparison.OrdinalIgnoreCase)
             && context is IZoneStateContext { InstanceQuestCompleted: { } instanceCompleted }

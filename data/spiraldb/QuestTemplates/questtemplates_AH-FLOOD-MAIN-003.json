@@ -68,7 +68,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Art_Quest_Photomancy.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH_QuestObject_AH-FLOOD-MAIN-003_01 instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -140,7 +142,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Art_Quest_Photomancy.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH_QuestObject_AH-FLOOD-MAIN-003_02 instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -212,7 +216,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Art_Quest_Photomancy.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH_QuestObject_AH-FLOOD-MAIN-003_03 instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,

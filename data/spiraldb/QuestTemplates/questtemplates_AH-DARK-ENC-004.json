@@ -3846,7 +3846,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Art_Portrait_AH_Token_Disconnect_A.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH-DARK-Dungeon-AntiBloopDevice instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,

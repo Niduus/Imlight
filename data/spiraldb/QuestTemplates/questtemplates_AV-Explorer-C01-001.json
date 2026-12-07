@@ -2,40 +2,42 @@
   "$type": "Imcodec.ObjectProperty.TypeCache.QuestTemplate, Imcodec.ObjectProperty",
   "m_questName": "AV-Explorer-C01-001",
   "m_questNameID": 0,
-  "m_questTitle": "Crowology",
+  "m_questTitle": "QuestTitle_96AE9",
   "m_questInfo": "",
   "m_questPrep": "",
   "m_questUnderway": "",
   "m_questComplete": "",
   "m_startGoals": [
-    "1_WizardQuestGoals00000165"
+    "Goal 1",
+    "Goal",
+    "Goal 2",
+    "Goal 3",
+    "Goal 4",
+    "Goal 5",
+    "Goal 6",
+    "Goal 7",
+    "Goal 8"
   ],
   "m_goals": [
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
       "m_zoneEntry": false,
-      "m_zoneTag": "Avalon/Interiors/AV_Z00_FairyCircle_Cave",
+      "m_zoneTag": "",
       "m_proximityTag": "Enter_AV-Explorer-C01-001 Zone00",
       "m_zoneExit": false,
-      "m_goalName": "1_WizardQuestGoals00000165",
+      "m_goalName": "Goal 1",
       "m_goalNameID": 0,
-      "m_goalTitle": "WizardQuestGoals_00000165",
+      "m_goalTitle": "WizardQuestGoals_00000095",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Black Crows",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst96AE9_00000005",
         "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Lair of the Bane Wyrm",
+      "m_locationName": "ZoneLocName_617077",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_AV_Black_Crow.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -44,7 +46,7 @@
       "m_autoComplete": false,
       "m_destinationZone": "Avalon/Interiors/AV_Z00_FairyCircle_Cave",
       "m_goalType": "GOAL_TYPE_WAYPOINT",
-      "m_noQuestHelper": false,
+      "m_noQuestHelper": true,
       "m_petOnlyQuest": false,
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
@@ -54,28 +56,22 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
       "m_zoneEntry": false,
-      "m_zoneTag": "Avalon/AV_Z01_AbbeyRoad",
+      "m_zoneTag": "",
       "m_proximityTag": "Enter_AV-Explorer-C01-001 Zone01",
       "m_zoneExit": false,
-      "m_goalName": "2_WizardQuestGoals00000165",
+      "m_goalName": "Goal",
       "m_goalNameID": 0,
-      "m_goalTitle": "WizardQuestGoals_00000165",
+      "m_goalTitle": "WizardQuestGoals_00000121",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Black Crows",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst96AE9_00000005",
         "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Abbey Road",
+      "m_locationName": "ZoneLocName_617149",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_AV_Black_Crow.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -84,7 +80,7 @@
       "m_autoComplete": false,
       "m_destinationZone": "Avalon/AV_Z01_AbbeyRoad",
       "m_goalType": "GOAL_TYPE_WAYPOINT",
-      "m_noQuestHelper": false,
+      "m_noQuestHelper": true,
       "m_petOnlyQuest": false,
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
@@ -94,28 +90,22 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
       "m_zoneEntry": false,
-      "m_zoneTag": "Avalon/Interiors/AV_Z02_TowerHarlequin",
+      "m_zoneTag": "",
       "m_proximityTag": "Enter_AV-Explorer-C01-001 Zone02",
       "m_zoneExit": false,
-      "m_goalName": "3_WizardQuestGoals00000165",
+      "m_goalName": "Goal 2",
       "m_goalNameID": 0,
-      "m_goalTitle": "WizardQuestGoals_00000165",
+      "m_goalTitle": "WizardQuestGoals_00000195",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Black Crows",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst96AE9_00000005",
         "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Harlequin Tower",
+      "m_locationName": "ZoneLocName_617275",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_AV_Black_Crow.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -124,7 +114,7 @@
       "m_autoComplete": false,
       "m_destinationZone": "Avalon/Interiors/AV_Z02_TowerHarlequin",
       "m_goalType": "GOAL_TYPE_WAYPOINT",
-      "m_noQuestHelper": false,
+      "m_noQuestHelper": true,
       "m_petOnlyQuest": false,
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
@@ -134,28 +124,22 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
       "m_zoneEntry": false,
-      "m_zoneTag": "Avalon/Interiors/AV_Z03_TowerBoss",
+      "m_zoneTag": "",
       "m_proximityTag": "Enter_AV-Explorer-C01-001 Zone03",
       "m_zoneExit": false,
-      "m_goalName": "4_WizardQuestGoals00000165",
+      "m_goalName": "Goal 3",
       "m_goalNameID": 0,
-      "m_goalTitle": "WizardQuestGoals_00000165",
+      "m_goalTitle": "WizardQuestGoals_00000095",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Black Crows",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst96AE9_00000005",
         "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Barca\u0027s Tower",
+      "m_locationName": "ZoneLocName_537863",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_AV_Black_Crow.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -164,7 +148,7 @@
       "m_autoComplete": false,
       "m_destinationZone": "Avalon/Interiors/AV_Z03_TowerBoss",
       "m_goalType": "GOAL_TYPE_WAYPOINT",
-      "m_noQuestHelper": false,
+      "m_noQuestHelper": true,
       "m_petOnlyQuest": false,
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
@@ -174,28 +158,22 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
       "m_zoneEntry": false,
-      "m_zoneTag": "Avalon/Interiors/AV_Z04_TowerDreadKeep",
+      "m_zoneTag": "",
       "m_proximityTag": "Enter_Volume-AV-ExplorerZone4",
       "m_zoneExit": false,
-      "m_goalName": "5_WizardQuestGoals00000165",
+      "m_goalName": "Goal 4",
       "m_goalNameID": 0,
-      "m_goalTitle": "WizardQuestGoals_00000165",
+      "m_goalTitle": "WizardQuestGoals_00000095",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Black Crows",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst96AE9_00000005",
         "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Dread Keep",
+      "m_locationName": "ZoneLocName_617152",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_AV_Black_Crow.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -204,7 +182,7 @@
       "m_autoComplete": false,
       "m_destinationZone": "Avalon/Interiors/AV_Z04_TowerDreadKeep",
       "m_goalType": "GOAL_TYPE_WAYPOINT",
-      "m_noQuestHelper": false,
+      "m_noQuestHelper": true,
       "m_petOnlyQuest": false,
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
@@ -214,28 +192,22 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
       "m_zoneEntry": false,
-      "m_zoneTag": "Avalon/Interiors/AV_Z05_LostAbbey",
+      "m_zoneTag": "",
       "m_proximityTag": "Enter_AV-Explorer-C01-001 Zone05",
       "m_zoneExit": false,
-      "m_goalName": "6_WizardQuestGoals00000165",
+      "m_goalName": "Goal 5",
       "m_goalNameID": 0,
-      "m_goalTitle": "WizardQuestGoals_00000165",
+      "m_goalTitle": "WizardQuestGoals_00000077",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Black Crows",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst96AE9_00000005",
         "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "The Lost Abbey",
+      "m_locationName": "ZoneLocName_617079",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_AV_Black_Crow.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -244,7 +216,7 @@
       "m_autoComplete": false,
       "m_destinationZone": "Avalon/Interiors/AV_Z05_LostAbbey",
       "m_goalType": "GOAL_TYPE_WAYPOINT",
-      "m_noQuestHelper": false,
+      "m_noQuestHelper": true,
       "m_petOnlyQuest": false,
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
@@ -254,28 +226,22 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
       "m_zoneEntry": false,
-      "m_zoneTag": "Avalon/Interiors/AV_Z06_Cave01",
+      "m_zoneTag": "",
       "m_proximityTag": "Enter_AV-Explorer-C01-001 Zone06",
       "m_zoneExit": false,
-      "m_goalName": "7_WizardQuestGoals00000165",
+      "m_goalName": "Goal 6",
       "m_goalNameID": 0,
-      "m_goalTitle": "WizardQuestGoals_00000165",
+      "m_goalTitle": "WizardQuestGoals_00000077",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Black Crows",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst96AE9_00000005",
         "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "The Lightning Lizard Cave",
+      "m_locationName": "ZoneLocName_611142",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_AV_Black_Crow.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -284,7 +250,7 @@
       "m_autoComplete": false,
       "m_destinationZone": "Avalon/Interiors/AV_Z06_Cave01",
       "m_goalType": "GOAL_TYPE_WAYPOINT",
-      "m_noQuestHelper": false,
+      "m_noQuestHelper": true,
       "m_petOnlyQuest": false,
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
@@ -294,28 +260,22 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
       "m_zoneEntry": false,
-      "m_zoneTag": "Avalon/AV_Z07_OuterYard",
+      "m_zoneTag": "",
       "m_proximityTag": "Enter_AV-ExplorerOuterYardVol",
       "m_zoneExit": false,
-      "m_goalName": "8_WizardQuestGoals00000165",
+      "m_goalName": "Goal 7",
       "m_goalNameID": 0,
-      "m_goalTitle": "WizardQuestGoals_00000165",
+      "m_goalTitle": "WizardQuestGoals_00000121",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Black Crows",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst96AE9_00000005",
         "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Outer Yard",
+      "m_locationName": "ZoneLocName_592079",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_AV_Black_Crow.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -324,7 +284,7 @@
       "m_autoComplete": false,
       "m_destinationZone": "Avalon/AV_Z07_OuterYard",
       "m_goalType": "GOAL_TYPE_WAYPOINT",
-      "m_noQuestHelper": false,
+      "m_noQuestHelper": true,
       "m_petOnlyQuest": false,
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
@@ -334,28 +294,22 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
       "m_zoneEntry": false,
-      "m_zoneTag": "Avalon/Interiors/AV_Z08_BogWitch",
+      "m_zoneTag": "",
       "m_proximityTag": "Enter_AV-Explorer-C01-001 Zone08",
       "m_zoneExit": false,
-      "m_goalName": "9_WizardQuestGoals00000165",
+      "m_goalName": "Goal 8",
       "m_goalNameID": 0,
-      "m_goalTitle": "WizardQuestGoals_00000165",
+      "m_goalTitle": "WizardQuestGoals_00000095",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Black Crows",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst96AE9_00000005",
         "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Black Annie\u0027s Hut",
+      "m_locationName": "ZoneLocName_617078",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_AV_Black_Crow.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -364,7 +318,7 @@
       "m_autoComplete": false,
       "m_destinationZone": "Avalon/Interiors/AV_Z08_BogWitch",
       "m_goalType": "GOAL_TYPE_WAYPOINT",
-      "m_noQuestHelper": false,
+      "m_noQuestHelper": true,
       "m_petOnlyQuest": false,
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
@@ -375,26 +329,14 @@
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
       "m_personaName": "AV-ABBEY-NPC02_Persona",
       "m_usePatron": false,
-      "m_goalName": "10_WizardQuestGoalsTalkNPC",
+      "m_goalName": "Goal 9",
       "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Abbey Road",
-      "m_displayImage1": "GUI/NpcPortraits/Portrait_Human_Zeke_A_NPC.dds",
+      "m_locationName": "ZoneLocName_617149",
+      "m_displayImage1": "GUI/NpcPortraits/Art_Portrait_Explorer.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -405,7 +347,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -415,12 +357,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Ya found \u0027em! Good work, as always. Now I can see about findin\u0027 a new home fer these little critters...",
-                "m_picture": "GUI/NpcPortraits/Portrait_Human_Zeke_A_NPC.dds",
+                "m_dialog": "WizQst96AE9_00000004",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/ProspectorZeke_AVA_05.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 617157,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -491,11 +433,11 @@
       "m_behaviors": []
     }
   ],
-  "m_startResults": {
-    "m_results": []
-  },
   "m_endResults": {
     "m_results": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ResAddTrainingPoints, Imcodec.ObjectProperty"
+      },
       {
         "$type": "Imcodec.ObjectProperty.TypeCache.ResDropTable, Imcodec.ObjectProperty",
         "m_tableName": "AV-Explorer-C01-001",
@@ -507,10 +449,10 @@
     "m_requirements": [
       {
         "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
-        "m_entryName": "Complete",
+        "m_entryName": "WC-PreAV-C04-001_Complete",
         "m_displayName": "",
-        "m_isQuestRegistry": true,
-        "m_questName": "WC-PreAV-C04-001",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
         "m_applyNOT": false,
         "m_operator": "ROP_AND"
       }
@@ -523,114 +465,34 @@
   "m_goalLogic": [
     {
       "m_goalsAND": [
-        "1_WizardQuestGoals00000165"
+        "Goal 1",
+        "Goal",
+        "Goal 2",
+        "Goal 3",
+        "Goal 4",
+        "Goal 5",
+        "Goal 6",
+        "Goal 7",
+        "Goal 8"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "2_WizardQuestGoals00000165"
+        "Goal 9"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "2_WizardQuestGoals00000165"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "3_WizardQuestGoals00000165"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "3_WizardQuestGoals00000165"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "4_WizardQuestGoals00000165"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "4_WizardQuestGoals00000165"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "5_WizardQuestGoals00000165"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "5_WizardQuestGoals00000165"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "6_WizardQuestGoals00000165"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "6_WizardQuestGoals00000165"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "7_WizardQuestGoals00000165"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "7_WizardQuestGoals00000165"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "8_WizardQuestGoals00000165"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "8_WizardQuestGoals00000165"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "9_WizardQuestGoals00000165"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "9_WizardQuestGoals00000165"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "10_WizardQuestGoalsTalkNPC"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "10_WizardQuestGoalsTalkNPC"
+        "Goal 9"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [],
       "m_completeQuest": true,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     }
   ],
-  "m_questLevel": 68,
+  "m_questLevel": 0,
   "m_questRepeat": 0,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
@@ -638,7 +500,7 @@
     "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
     "m_dialogs": [
       {
-        "m_dialogTag": "Prep",
+        "m_dialogTag": "Underway",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -648,146 +510,12 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "Well hello dere, lil Wizard! Fancy meeting you here? This is passin\u0027 peculiar, meetin\u0027 you everywhere I go!",
-            "m_picture": "GUI/NpcPortraits/Portrait_Human_Zeke_A_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/ProspectorZeke_AVA_01.mp3",
+            "m_dialog": "WizQst96AE9_00000000",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/ProspectorZeke_AVA_04.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 617157,
-            "m_cameraName": "",
-            "m_interpolationDuration": 0,
-            "m_cameraOffsetX": 0,
-            "m_cameraOffsetY": 0,
-            "m_cameraOffsetZ": 0,
-            "m_pitch": 0,
-            "m_yaw": 0,
-            "m_roll": 0,
-            "m_cameraShakeType": "",
-            "m_cameraShakeDuration": 0,
-            "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
-            "m_cameraZoneName": "",
-            "m_duration": 0,
-            "m_delay": 0,
-            "m_cameraHidePlayers": 0,
-            "m_walkAwayNpcTemplateID": 0,
-            "m_walkAwayExitDirectionInDegrees": 0,
-            "m_walkAwayFadeTime": 0,
-            "m_walkAwayUseCurrentFacing": false,
-            "m_standInPlayerTag": "",
-            "m_fadeOutCamera": false,
-            "m_snapCameraToPlayerAtExit": false,
-            "m_secondaryCameraName": "",
-            "m_secondaryInterpolationDuration": 0,
-            "m_npcStandInList": [],
-            "m_dialogAnimationList": [],
-            "m_dialogTurningList": [],
-            "m_npcYawOffsetInDegrees": 0,
-            "m_allowPlayerToMove": false,
-            "m_soundEffectFile": "",
-            "m_musicFile": "",
-            "m_nonStackableMusic": false,
-            "m_nonRepeatableMusic": false,
-            "m_playMusicAtSFXVolume": false,
-            "m_soundEffectDelay": 0,
-            "m_musicDelay": 0,
-            "m_musicFadeTime": 0,
-            "m_dontReleaseCameraAtExit": false,
-            "m_disableBackButton": false,
-            "m_enableExitButton": false,
-            "m_cameraFadeType": "",
-            "m_cameraFadeTime": 0,
-            "m_idleAnimation": "",
-            "m_spamTime": 0,
-            "m_playSoundIfSpamming": false,
-            "m_playMusicIfSpamming": false,
-            "m_stopMusicFadeTime": 0,
-            "m_restartMusicFadeTime": 0,
-            "m_meetsRequirements": false,
-            "m_secondaryCameraInitalDelay": 0,
-            "m_displayButtonsOnTimedDialog": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "AV-ABBEY-NPC02_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": "",
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_dialog": "As ya know, my work\u0027s never done. I\u0027ve heard tell of another type of critter needin\u0027 some lookin\u0027 after, through thick n\u0027 thin.",
-            "m_picture": "GUI/NpcPortraits/Portrait_Human_Zeke_A_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/ProspectorZeke_AVA_02.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 617157,
-            "m_cameraName": "",
-            "m_interpolationDuration": 0,
-            "m_cameraOffsetX": 0,
-            "m_cameraOffsetY": 0,
-            "m_cameraOffsetZ": 0,
-            "m_pitch": 0,
-            "m_yaw": 0,
-            "m_roll": 0,
-            "m_cameraShakeType": "",
-            "m_cameraShakeDuration": 0,
-            "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
-            "m_cameraZoneName": "",
-            "m_duration": 0,
-            "m_delay": 0,
-            "m_cameraHidePlayers": 0,
-            "m_walkAwayNpcTemplateID": 0,
-            "m_walkAwayExitDirectionInDegrees": 0,
-            "m_walkAwayFadeTime": 0,
-            "m_walkAwayUseCurrentFacing": false,
-            "m_standInPlayerTag": "",
-            "m_fadeOutCamera": false,
-            "m_snapCameraToPlayerAtExit": false,
-            "m_secondaryCameraName": "",
-            "m_secondaryInterpolationDuration": 0,
-            "m_npcStandInList": [],
-            "m_dialogAnimationList": [],
-            "m_dialogTurningList": [],
-            "m_npcYawOffsetInDegrees": 0,
-            "m_allowPlayerToMove": false,
-            "m_soundEffectFile": "",
-            "m_musicFile": "",
-            "m_nonStackableMusic": false,
-            "m_nonRepeatableMusic": false,
-            "m_playMusicAtSFXVolume": false,
-            "m_soundEffectDelay": 0,
-            "m_musicDelay": 0,
-            "m_musicFadeTime": 0,
-            "m_dontReleaseCameraAtExit": false,
-            "m_disableBackButton": false,
-            "m_enableExitButton": false,
-            "m_cameraFadeType": "",
-            "m_cameraFadeTime": 0,
-            "m_idleAnimation": "",
-            "m_spamTime": 0,
-            "m_playSoundIfSpamming": false,
-            "m_playMusicIfSpamming": false,
-            "m_stopMusicFadeTime": 0,
-            "m_restartMusicFadeTime": 0,
-            "m_meetsRequirements": false,
-            "m_secondaryCameraInitalDelay": 0,
-            "m_displayButtonsOnTimedDialog": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "AV-ABBEY-NPC02_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": "",
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_dialog": "I\u0027m talkin\u0027 about the Black Crows of Avalon. Solitary critters, they are. Think ya can find \u0027em fer me, or is that too hard to handle?",
-            "m_picture": "GUI/NpcPortraits/Portrait_Human_Zeke_A_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/ProspectorZeke_AVA_03.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 617157,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -848,7 +576,7 @@
         "m_noAggroNoDelay": false
       },
       {
-        "m_dialogTag": "Underway",
+        "m_dialogTag": "QuestInfo",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -858,12 +586,146 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "Can ya keep yer eye open as ya travel through Avalon... see if ya can spot all of the Black Crows that\u0027ve gone inta hiding?",
-            "m_picture": "GUI/NpcPortraits/Portrait_Human_Zeke_A_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/ProspectorZeke_AVA_04.mp3",
+            "m_dialog": "WizQst96AE9_00000001",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/ProspectorZeke_AVA_01.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 617157,
+            "m_actorTemplateID": 0,
+            "m_cameraName": "",
+            "m_interpolationDuration": 0,
+            "m_cameraOffsetX": 0,
+            "m_cameraOffsetY": 0,
+            "m_cameraOffsetZ": 0,
+            "m_pitch": 0,
+            "m_yaw": 0,
+            "m_roll": 0,
+            "m_cameraShakeType": "",
+            "m_cameraShakeDuration": 0,
+            "m_cameraShakeAmplitude": 0,
+            "m_bypassCameraOnReview": false,
+            "m_cameraZoneName": "",
+            "m_duration": 0,
+            "m_delay": 0,
+            "m_cameraHidePlayers": 0,
+            "m_walkAwayNpcTemplateID": 0,
+            "m_walkAwayExitDirectionInDegrees": 0,
+            "m_walkAwayFadeTime": 0,
+            "m_walkAwayUseCurrentFacing": false,
+            "m_standInPlayerTag": "",
+            "m_fadeOutCamera": false,
+            "m_snapCameraToPlayerAtExit": false,
+            "m_secondaryCameraName": "",
+            "m_secondaryInterpolationDuration": 0,
+            "m_npcStandInList": [],
+            "m_dialogAnimationList": [],
+            "m_dialogTurningList": [],
+            "m_npcYawOffsetInDegrees": 0,
+            "m_allowPlayerToMove": false,
+            "m_soundEffectFile": "",
+            "m_musicFile": "",
+            "m_nonStackableMusic": false,
+            "m_nonRepeatableMusic": false,
+            "m_playMusicAtSFXVolume": false,
+            "m_soundEffectDelay": 0,
+            "m_musicDelay": 0,
+            "m_musicFadeTime": 0,
+            "m_dontReleaseCameraAtExit": false,
+            "m_disableBackButton": false,
+            "m_enableExitButton": false,
+            "m_cameraFadeType": "",
+            "m_cameraFadeTime": 0,
+            "m_idleAnimation": "",
+            "m_spamTime": 0,
+            "m_playSoundIfSpamming": false,
+            "m_playMusicIfSpamming": false,
+            "m_stopMusicFadeTime": 0,
+            "m_restartMusicFadeTime": 0,
+            "m_meetsRequirements": false,
+            "m_secondaryCameraInitalDelay": 0,
+            "m_displayButtonsOnTimedDialog": false
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "AV-ABBEY-NPC02_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": "",
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_dialog": "WizQst96AE9_00000002",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/ProspectorZeke_AVA_02.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 0,
+            "m_cameraName": "",
+            "m_interpolationDuration": 0,
+            "m_cameraOffsetX": 0,
+            "m_cameraOffsetY": 0,
+            "m_cameraOffsetZ": 0,
+            "m_pitch": 0,
+            "m_yaw": 0,
+            "m_roll": 0,
+            "m_cameraShakeType": "",
+            "m_cameraShakeDuration": 0,
+            "m_cameraShakeAmplitude": 0,
+            "m_bypassCameraOnReview": false,
+            "m_cameraZoneName": "",
+            "m_duration": 0,
+            "m_delay": 0,
+            "m_cameraHidePlayers": 0,
+            "m_walkAwayNpcTemplateID": 0,
+            "m_walkAwayExitDirectionInDegrees": 0,
+            "m_walkAwayFadeTime": 0,
+            "m_walkAwayUseCurrentFacing": false,
+            "m_standInPlayerTag": "",
+            "m_fadeOutCamera": false,
+            "m_snapCameraToPlayerAtExit": false,
+            "m_secondaryCameraName": "",
+            "m_secondaryInterpolationDuration": 0,
+            "m_npcStandInList": [],
+            "m_dialogAnimationList": [],
+            "m_dialogTurningList": [],
+            "m_npcYawOffsetInDegrees": 0,
+            "m_allowPlayerToMove": false,
+            "m_soundEffectFile": "",
+            "m_musicFile": "",
+            "m_nonStackableMusic": false,
+            "m_nonRepeatableMusic": false,
+            "m_playMusicAtSFXVolume": false,
+            "m_soundEffectDelay": 0,
+            "m_musicDelay": 0,
+            "m_musicFadeTime": 0,
+            "m_dontReleaseCameraAtExit": false,
+            "m_disableBackButton": false,
+            "m_enableExitButton": false,
+            "m_cameraFadeType": "",
+            "m_cameraFadeTime": 0,
+            "m_idleAnimation": "",
+            "m_spamTime": 0,
+            "m_playSoundIfSpamming": false,
+            "m_playMusicIfSpamming": false,
+            "m_stopMusicFadeTime": 0,
+            "m_restartMusicFadeTime": 0,
+            "m_meetsRequirements": false,
+            "m_secondaryCameraInitalDelay": 0,
+            "m_displayButtonsOnTimedDialog": false
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "AV-ABBEY-NPC02_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": "",
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_dialog": "WizQst96AE9_00000003",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/ProspectorZeke_AVA_03.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -932,7 +794,7 @@
   "m_noQuestHelper": false,
   "m_mainline": false,
   "m_defaultDialogAnimation": [],
-  "m_skipQHAutoSelect": false,
+  "m_skipQHAutoSelect": true,
   "m_questEffectInfoList": [],
   "m_forceInteraction": false,
   "m_checkInventoryForCrafting": false,

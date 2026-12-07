@@ -17,125 +17,13 @@
       "m_personaName": "MSC-PAGODA-NPC01_Persona",
       "m_usePatron": false,
       "m_goalName": "Goal",
-      "m_goalNameID": 2559431,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
       "m_completeResults": {
         "m_results": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
-            "m_spawnID": 5199487,
-            "m_activate": true,
-            "templateID": 0,
-            "nodes": []
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
-            "m_spawnID": 5199488,
-            "m_activate": true,
-            "templateID": 0,
-            "nodes": []
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
-            "m_spawnID": 5199489,
-            "m_activate": true,
-            "templateID": 0,
-            "nodes": []
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
-            "m_spawnID": 5199490,
-            "m_activate": true,
-            "templateID": 0,
-            "nodes": []
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
-            "m_spawnID": 5199487,
-            "m_activate": true,
-            "templateID": 0,
-            "nodes": []
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
-            "m_spawnID": 5199488,
-            "m_activate": true,
-            "templateID": 0,
-            "nodes": []
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
-            "m_spawnID": 5199489,
-            "m_activate": true,
-            "templateID": 0,
-            "nodes": []
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
-            "m_spawnID": 5199490,
-            "m_activate": true,
-            "templateID": 0,
-            "nodes": []
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
-            "m_spawnID": 5199487,
-            "m_activate": true,
-            "templateID": 0,
-            "nodes": []
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
-            "m_spawnID": 5199488,
-            "m_activate": true,
-            "templateID": 0,
-            "nodes": []
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
-            "m_spawnID": 5199489,
-            "m_activate": true,
-            "templateID": 0,
-            "nodes": []
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
-            "m_spawnID": 5199490,
-            "m_activate": true,
-            "templateID": 0,
-            "nodes": []
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
-            "m_spawnID": 5199487,
-            "m_activate": true,
-            "templateID": 0,
-            "nodes": []
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
-            "m_spawnID": 5199488,
-            "m_activate": true,
-            "templateID": 0,
-            "nodes": []
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
-            "m_spawnID": 5199489,
-            "m_activate": true,
-            "templateID": 0,
-            "nodes": []
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
-            "m_spawnID": 5199490,
-            "m_activate": true,
-            "templateID": 0,
-            "nodes": []
-          },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
             "m_spawnID": 5199487,
@@ -404,7 +292,7 @@
       "m_proximityTag": "Enter_MSC-PAGODA1-Vol1",
       "m_zoneExit": false,
       "m_goalName": "Goal 1",
-      "m_goalNameID": 572984775,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_00000017",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -597,7 +485,7 @@
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL",
       "m_goalName": "Goal 2",
-      "m_goalNameID": 606539207,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -856,7 +744,7 @@
       "m_proximityTag": "Enter_MSC-Pagoda-Vol2",
       "m_zoneExit": false,
       "m_goalName": "Goal 3",
-      "m_goalNameID": 640093639,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Explore",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -982,7 +870,7 @@
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL",
       "m_goalName": "Goal 4",
-      "m_goalNameID": 673648071,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -1017,9 +905,6 @@
       "m_behaviors": []
     }
   ],
-  "m_startResults": {
-    "m_results": []
-  },
   "m_endResults": {
     "m_results": [
       {

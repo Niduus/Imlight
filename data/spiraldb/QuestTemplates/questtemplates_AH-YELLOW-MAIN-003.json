@@ -68,7 +68,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Art_Portrait_Unknown.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH_AH-YELLOW-MAIN-003_Goal_02 instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,

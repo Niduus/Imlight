@@ -958,7 +958,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Use_KT_Tall_Ladder.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "NV-ROSE-FloorCrack"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,

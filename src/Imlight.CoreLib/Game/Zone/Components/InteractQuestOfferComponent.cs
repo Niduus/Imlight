@@ -173,6 +173,11 @@ internal sealed class InteractQuestOfferComponent(ZoneEntity entity)
     private void CacheGivenQuests() {
         _givesVersion = QuestOptions.Version;
         _givesQuests.Clear();
+        var self = entity.ActiveGameObject.m_templateID;
+        // A copy some quest ends with a talk to: the wizard stands there when the next quest is due. String Caster Fuzhi's
+        // Conatus copy NV-CON-NPC02-F ends NV-GALL-MAIN-001, while Piece Conference names his Tent copy as its giver.
+        var endsAQuest = QuestTemplateCollection.GetAllQuests().Any(q => q?.m_goals?.LastOrDefault(g => g is not null) is PersonaGoalTemplate last
+            && QuestMadlibs.SpeakerTemplateOf(last.m_personaName, 0) == self);
         foreach (var questTemplate in QuestTemplateCollection.GetAllQuests()) {
             if (questTemplate?.m_dialogList is not ActorDialogList && QuestOptions.GiverOf(questTemplate?.m_questName) == 0) {
                 continue;
@@ -181,7 +186,7 @@ internal sealed class InteractQuestOfferComponent(ZoneEntity entity)
             var templateId = QuestMadlibs.GiverTemplateOf(questTemplate);
 
             if (templateId == entity.ActiveGameObject.m_templateID
-                || IsSameCharacterHandIn(questTemplate, templateId, entity.ActiveGameObject.m_templateID)) {
+                || IsSameCharacterHandIn(questTemplate, templateId, entity.ActiveGameObject.m_templateID, endsAQuest)) {
                 _givesQuests.Add(questTemplate);
             }
         }
@@ -196,7 +201,7 @@ internal sealed class InteractQuestOfferComponent(ZoneEntity entity)
     /// while the data names his Foothold copy (KR-LastWood-NPC02) as the giver of First Through the Breach, so he took the
     /// quest in and offered nothing (2026-11-26). The one handed in to now offers the next quest too, as live.
     /// </summary>
-    private static bool IsSameCharacterHandIn(QuestTemplate quest, ulong giverId, ulong npcId) {
+    private static bool IsSameCharacterHandIn(QuestTemplate quest, ulong giverId, ulong npcId, bool endsAQuest) {
         if (giverId == 0 || npcId == 0 || quest?.m_requirements is null
             || Imlight.CoreLib.Shared.Resources.CoreObjectFactory.GetCoreTemplate(giverId) is not GameObjectTemplate giver
             || Imlight.CoreLib.Shared.Resources.CoreObjectFactory.GetCoreTemplate(npcId) is not GameObjectTemplate npc) {
@@ -208,7 +213,7 @@ internal sealed class InteractQuestOfferComponent(ZoneEntity entity)
             return false;
         }
 
-        return Imlight.CoreLib.Game.Tools.QuestGuide.NeededQuests(quest.m_requirements)
+        return endsAQuest || Imlight.CoreLib.Game.Tools.QuestGuide.NeededQuests(quest.m_requirements)
             .Select(QuestTemplateCollection.GetQuestByName)
             .Any(needed => needed?.m_goals?.Any(goal => goal is PersonaGoalTemplate persona
                 && QuestMadlibs.SpeakerTemplateOf(persona.m_personaName, 0) == npcId) == true);

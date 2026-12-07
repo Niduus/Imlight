@@ -31,7 +31,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Art_Quest_Photomancy.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH_AH-FORB-MAIN-003_Goal01 instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -141,7 +143,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Art_Quest_BombShellion.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH_AH-FORB-MAIN-003_Goal04 instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -178,7 +182,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Art_Quest_Photomancy.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH_AH-FORB-MAIN-003_Goal_05 instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -250,7 +256,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Art_Quest_BombShellion.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH_AH-FORB-MAIN-003_Goal_11 instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -292,7 +300,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Art_Quest_BombShellion.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH_AH-FORB-MAIN-003_Goal_11_01 instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -334,7 +344,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Art_Quest_BombShellion.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH_AH-FORB-MAIN-003_Goal_11_02 instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -376,7 +388,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Art_Quest_BombShellion.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH_AH-FORB-MAIN-003_Goal_11_03 instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -418,7 +432,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Art_Quest_BombShellion.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH_AH-FORB-MAIN-003_Goal_11_04 instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -460,7 +476,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Art_Quest_BombShellion.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH_AH-FORB-MAIN-003_Goal_11_05 instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -539,7 +557,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Art_Quest_Photomancy.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH_AH-FORB-MAIN-003_Goal07 instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,

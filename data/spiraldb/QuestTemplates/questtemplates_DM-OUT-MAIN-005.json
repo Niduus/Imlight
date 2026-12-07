@@ -262,7 +262,9 @@
       },
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_Book_Pedestal.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "DM-CAMP-NPC03-D instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -425,7 +427,9 @@
       },
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_Book_Pedestal.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "DM-BLACK-NPC-001 instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -486,7 +490,9 @@
       },
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_Book_Pedestal.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "DM-CAMP-NPC01B instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -652,7 +658,9 @@
       },
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_Book_Pedestal.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "DM-CAMP-NPC01B instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,

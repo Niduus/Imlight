@@ -1,7 +1,6 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
- * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -97,13 +96,6 @@ internal sealed class InteractDoorTeleportComponent(ZoneEntity entity)
         }
 
         if (template is not GameObjectTemplate go || go.m_objectName.IsEmpty) {
-            return false;
-        }
-
-        // A teleporter arch of a pair (DS-TeleporterArch / DS-TeleporterArch02) is the street teleporter's: its bare
-        // options made it a "bare teleporter" here, which sent both arches of the Drake Hatchery back to the Necropolis
-        // and kept the pair from ever reaching each other.
-        if (StreetTeleporterComponent.IsPairedArch(go)) {
             return false;
         }
 
@@ -292,12 +284,6 @@ internal sealed class InteractDoorTeleportComponent(ZoneEntity entity)
 
         var templateName = (Entity.Template as GameObjectTemplate)?.m_objectName.ToString();
         var placedName = (string?)Entity.Info?.m_zoneTag;
-
-        // A puzzle piece is no door, even when the zone table stored a teleport under its name.
-        if (IsPuzzlePiece(placedName, templateName)) {
-            return false;
-        }
-
         var candidates = new[] { placedName, templateName }
             .Where(name => !string.IsNullOrEmpty(name))
             .SelectMany(name => new[] {
@@ -564,7 +550,9 @@ internal sealed class InteractDoorTeleportComponent(ZoneEntity entity)
     }
 
     private static (string Name, Imcodec.Math.Vector3 At)? PairedSpot(string zonePath, string name) {
-        static string Family(string tag) => System.Text.RegularExpressions.Regex.Replace(StripInstance(tag ?? ""), @"[\s_-]*\d+$", "");
+        // "...01"/"...02", and "_Up"/"_Down" (Catmandu's MS-CatmanduElevator_Up and _Down).
+        static string Family(string tag) => System.Text.RegularExpressions.Regex.Replace(StripInstance(tag ?? ""),
+            @"[\s_-]*(\d+|Up|Down|Top|Bottom|Upper|Lower)$", "", System.Text.RegularExpressions.RegexOptions.IgnoreCase);
 
         var family = Family(name);
         if (family.Length < 4 || family.Length == StripInstance(name).Length) {
@@ -576,8 +564,19 @@ internal sealed class InteractDoorTeleportComponent(ZoneEntity entity)
         var mine = objects.Where(o => string.Equals(StripInstance(o.Tag), StripInstance(name), StringComparison.OrdinalIgnoreCase)).ToList();
         var others = objects.Where(o => !string.Equals(StripInstance(o.Tag), StripInstance(name), StringComparison.OrdinalIgnoreCase)
             && string.Equals(Family(o.Tag), family, StringComparison.OrdinalIgnoreCase)).ToList();
-        if (mine.Count != 1 || others.Count != 1 || spots.Count == 0) {
+        if (mine.Count != 1 || others.Count != 1) {
             return null;
+        }
+
+        // An up/down pair with no named spots by them: the wizard comes out at the other one.
+        var upDown = System.Text.RegularExpressions.Regex.IsMatch(StripInstance(name), "(Up|Down|Top|Bottom|Upper|Lower)$",
+            System.Text.RegularExpressions.RegexOptions.IgnoreCase);
+        if (spots.Count == 0) {
+            if (!upDown) {
+                return null;
+            }
+
+            return ("its pair " + others[0].Tag, others[0].At);
         }
 
         static float Far(Imcodec.Math.Vector3 a, Imcodec.Math.Vector3 b) => ((a.X - b.X) * (a.X - b.X)) + ((a.Y - b.Y) * (a.Y - b.Y));
@@ -585,7 +584,7 @@ internal sealed class InteractDoorTeleportComponent(ZoneEntity entity)
         var theirSpot = spots.OrderBy(s => Far(s.At, others[0].At)).First();
         if (Far(ownSpot.At, mine[0].At) > 800f * 800f || Far(theirSpot.At, others[0].At) > 800f * 800f
             || string.Equals(ownSpot.Name, theirSpot.Name, StringComparison.Ordinal)) {
-            return null;
+            return upDown ? ("its pair " + others[0].Tag, others[0].At) : null;
         }
 
         return theirSpot;
@@ -1134,30 +1133,6 @@ internal sealed class InteractDoorTeleportComponent(ZoneEntity entity)
     }
 
     /// <summary>
-    /// Whether this object is a puzzle piece whose state opens a door somewhere else, not a door itself. The Great Spyre's
-    /// crystal stand (DS_CrystalStandGreenBlue) is one: turned to green it lets the locked door's volume take wizards to
-    /// Malistaire's Lair, but the zone table also keeps that trip under the stand's own name, so pressing the stand sent
-    /// wizards straight past the whole floor. A zone trigger needs the piece in some state and none of those triggers
-    /// travels itself; portals that hold their own trip (the Tree of Life's spirit portal) are not pieces.
-    /// </summary>
-    private bool IsPuzzlePiece(string placedName, string templateName) {
-        if (Entity.Zone?.TriggersByName is not { Count: > 0 } triggers) {
-            return false;
-        }
-
-        var names = new[] { placedName, templateName }
-            .Where(name => !string.IsNullOrEmpty(name))
-            .SelectMany(name => new[] { name, name + " instance" })
-            .ToHashSet(StringComparer.OrdinalIgnoreCase);
-        var needing = triggers.Values
-            .Where(t => t?.m_requirements?.m_requirements?.OfType<ReqTriggerObjectState>()
-                .Any(r => names.Contains(r.m_triggerObjName.ToString())) == true)
-            .ToList();
-
-        return needing.Count > 0 && needing.All(t => t.m_results?.m_results?.Any(r => r is ResTeleport) != true);
-    }
-
-    /// <summary>
     /// Whether the door's own teleport option lets this wizard in now. The game files put what opens a portal on the option
     /// itself (MS_SpiritWorldPortal: ReqTriggerObjectState "MS_SpiritWorldPortal instance" On, set by using the Tree of
     /// Life). A door with no such option, no requirements, other kinds of requirement, or one the codec cannot read stays
@@ -1166,10 +1141,6 @@ internal sealed class InteractDoorTeleportComponent(ZoneEntity entity)
     private bool OwnOptionAllows(Wizard wizard) {
         if (Imlight.CoreLib.Game.World.WorldAccess.AllOpen || Entity.Template is not GameObjectTemplate template) {
             return true;
-        }
-
-        if (IsStillSwitchedOff()) {
-            return false;
         }
 
         var options = template.m_behaviors?.OfType<InteractableBehaviorTemplate>()
@@ -1196,31 +1167,6 @@ internal sealed class InteractDoorTeleportComponent(ZoneEntity entity)
 
             return true;
         }
-    }
-
-    /// <summary>
-    /// Whether this door is placed switched off (hidden) and still is, while one of the zone's scripts switches it on later.
-    /// Malistaire's Lair keeps the portal to Merle Ambrose's office Off until the end of the fight's closing scene turns it
-    /// On; before that it stood invisible in the room and already took wizards to Ravenwood before the fight.
-    /// </summary>
-    private bool IsStillSwitchedOff() {
-        var placed = PlacedName;
-        var startState = (string?)Entity.Info?.m_startState;
-        if (string.IsNullOrEmpty(placed) || !string.Equals(startState, "Off", StringComparison.OrdinalIgnoreCase)
-            || Entity.Zone?.TriggersByName is not { Count: > 0 } triggers) {
-            return false;
-        }
-
-        var switchedOn = triggers.Values.Any(t => t?.m_results?.m_results?.OfType<ResModifyTriggerObject>()
-            .Any(r => string.Equals(r.m_triggerObjName.ToString(), placed, StringComparison.OrdinalIgnoreCase)
-                      && !string.Equals(r.m_triggerObjState.ToString(), "Off", StringComparison.OrdinalIgnoreCase)) == true);
-        if (!switchedOn) {
-            return false;
-        }
-
-        var now = Entity.Zone.ScriptState.GetObjectState(placed) ?? startState;
-
-        return string.Equals(now, "Off", StringComparison.OrdinalIgnoreCase);
     }
 
     // The name the zone's scripts know this placed door by (its zone tag, else the template's name).

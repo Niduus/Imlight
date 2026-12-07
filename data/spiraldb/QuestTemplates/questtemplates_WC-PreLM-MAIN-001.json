@@ -32,7 +32,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "WC-RAV-NPC18_Persona",
+                  "m_personaName": "MB-HUB-NPC17-B_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -43,7 +43,7 @@
                   "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/PreLM/TheNothing_PreLM2_06.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 1521157,
+                  "m_actorTemplateID": 0,
                   "m_cameraName": "",
                   "m_interpolationDuration": 2,
                   "m_cameraOffsetX": 0,
@@ -114,7 +114,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "WC-RAV-NPC18_Persona",
+                  "m_personaName": "MB-HUB-NPC17-B_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -125,7 +125,7 @@
                   "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/PreLM/TheNothing_PreLM2_07.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 1521157,
+                  "m_actorTemplateID": 0,
                   "m_cameraName": "",
                   "m_interpolationDuration": 2,
                   "m_cameraOffsetX": 0,
@@ -837,40 +837,6 @@
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1521158,
                 "m_cameraName": ""
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "MB-HUB-NPC16_Persona",
-                "m_nameOverride": "NPCs_01749125",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst173603_00000064",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Dog_CuratorF_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/PreLM/ConservatorOlivia_PreLM2_09.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1521158,
-                "m_cameraName": ""
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "MB-HUB-NPC16_Persona",
-                "m_nameOverride": "NPCs_01749125",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst173603_00000066",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Dog_CuratorF_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/PreLM/ConservatorOlivia_PreLM2_10.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1521158,
-                "m_cameraName": ""
               }
             ]
           }
@@ -1480,7 +1446,50 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "MB-HUB-NPC16_Persona",
+                "m_nameOverride": "NPCs_01749125",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst173603_00000064",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Dog_CuratorF_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/PreLM/ConservatorOlivia_PreLM2_09.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1521158,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "MB-HUB-NPC16_Persona",
+                "m_nameOverride": "NPCs_01749125",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst173603_00000066",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Dog_CuratorF_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/PreLM/ConservatorOlivia_PreLM2_10.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1521158,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Marleybone/MB_BigBen/MB_Museum",
       "m_locationName": "Regent's Square",
@@ -2892,7 +2901,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "PL-WAL-NPC45-B_Persona",
+                  "m_personaName": "PL-WAL-NPC45_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -2903,7 +2912,7 @@
                   "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/PreLM/StallionQuartermane_PreLM2_04.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 1521194,
+                  "m_actorTemplateID": 0,
                   "m_cameraName": "",
                   "m_interpolationDuration": 2,
                   "m_cameraOffsetX": 0,
@@ -3094,7 +3103,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "PL-WAL-NPC45-B_Persona",
+                  "m_personaName": "MB-HUB-NPC18_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -3105,7 +3114,7 @@
                   "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/PreLM/StallionQuartermane_PreLM2_10.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 1521194,
+                  "m_actorTemplateID": 0,
                   "m_cameraName": "",
                   "m_interpolationDuration": 2,
                   "m_cameraOffsetX": 0,
@@ -3220,7 +3229,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "PL-WAL-NPC45-B_Persona",
+                  "m_personaName": "MB-HUB-NPC18_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -3231,7 +3240,7 @@
                   "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/PreLM/StallionQuartermane_PreLM2_11.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 1521194,
+                  "m_actorTemplateID": 0,
                   "m_cameraName": "",
                   "m_interpolationDuration": 2,
                   "m_cameraOffsetX": 0,
@@ -3903,7 +3912,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "MB-HUB-NPC18_Persona",
+                  "m_personaName": "PL-WAL-NPC45_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -3914,7 +3923,7 @@
                   "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/PreLM/StallionQuartermane_PreLM2_13.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 1521167,
+                  "m_actorTemplateID": 0,
                   "m_cameraName": "",
                   "m_interpolationDuration": 2,
                   "m_cameraOffsetX": 0,
@@ -3985,7 +3994,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "MB-HUB-NPC18_Persona",
+                  "m_personaName": "PL-WAL-NPC45_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -3996,7 +4005,7 @@
                   "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/PreLM/StallionQuartermane_PreLM2_14.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 1521167,
+                  "m_actorTemplateID": 0,
                   "m_cameraName": "",
                   "m_interpolationDuration": 2,
                   "m_cameraOffsetX": 0,
@@ -4937,7 +4946,7 @@
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                 "m_personaName": "AR-ARC-NPC33_Persona",
                 "m_nameOverride": "",
-                "m_nameSTKey": null,
+                "m_nameSTKey": "",
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
@@ -4971,7 +4980,7 @@
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                 "m_personaName": "AR-ARC-NPC33_Persona",
                 "m_nameOverride": "",
-                "m_nameSTKey": null,
+                "m_nameSTKey": "",
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,

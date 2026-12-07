@@ -572,7 +572,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Quest_NV_Dinghy.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "NV-PUERT-DingyInviso"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,

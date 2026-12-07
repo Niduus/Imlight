@@ -143,7 +143,9 @@
       },
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_AZ_Quetzal_Cage.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH_Cage instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,

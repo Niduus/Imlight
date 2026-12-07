@@ -334,7 +334,9 @@ internal sealed partial class CombatDuelComponent(ZoneEntity entity)
         // (the Ronin Keyholders of Tatakai Outpost, MooShu) walked in one after another and filled all four circles
         // against one wizard, past the battle's size rule (his log, 2026-11-19: Ultimus lost 40+ fights to four
         // Keyholders).
-        var bossGroup = Entity.Zone?.IsInstance == true && (bossOfThisFight || (Duel.m_roundNum == 0 && HasBossInBattle()));
+        // Not only a boss's: any group standing at the circle as the battle is made fights together in a private copy, as
+        // the Tent Antechamber's four guards of Piece Conference (NV-CONA-MAIN-004) do on live (two of them vanished).
+        var bossGroup = Entity.Zone?.IsInstance == true && (bossOfThisFight || Duel.m_roundNum == 0);
         if (bossGroup ? GetAvailableSubCircleTeamCreature() is null : !IsSlotAvailable(CombatTeam.Monster)) {
             Refused(bossGroup ? $"the enemy side is full ({CreatureCount} monsters); it vanishes"
                 : s_maxMonsters is >= 1 and <= 4 ? $"the battle is full ({CreatureCount} monsters, MaxMonsters is {s_maxMonsters}); it vanishes"

@@ -69,7 +69,10 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Use_WispDandruff_RedBlue.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "LM_WispDandruff_Blue",
+        "LM_WispDandruff_Red"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,

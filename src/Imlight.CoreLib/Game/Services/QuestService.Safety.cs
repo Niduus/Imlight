@@ -71,6 +71,7 @@ internal partial class QuestService {
     /// </summary>
     private List<string> RepairActiveQuests(Wizard wizard, bool fromCommand) {
         var lines = new List<string>();
+        TakeUpRetiredCopies(wizard);
         try {
             if (wizard?.QuestBehavior is null || !QuestSafety.Enabled) {
                 return lines;
@@ -177,6 +178,60 @@ internal partial class QuestService {
             Logger.Args(wizard.CharId, qInstance.QuestName));
         CompleteQuest(qInstance);
         return wizard.HasQuest(qInstance.QuestName) ? null : "every step was done, so it is finished now.";
+    }
+
+    /// <summary>
+    /// A quest code the server no longer has that points at one it has (QuestCodeAliases) is that quest: the Wizard404
+    /// copies (DM-W404-763016334, one step, 5 lines) were retired for the game-named quests they copied (DM-OUT-MAIN-005,
+    /// 9 steps, 44 lines). What the wizard finished or noted under the old code moves to the named one, and a copy they
+    /// hold is swapped for the named quest from its start.
+    /// </summary>
+    private void TakeUpRetiredCopies(Wizard wizard) {
+        try {
+            var behavior = wizard?.QuestBehavior;
+            if (behavior is null) {
+                return;
+            }
+
+            static string Ours(string code)
+                => Imlight.CoreLib.WizardData.QuestCodeAliases.Resolve(code) is { } ours && ours != code
+                   && !WizardData.SpiralDB.QuestExists(code) && WizardData.SpiralDB.QuestExists(ours) ? ours : null;
+
+            var moved = 0;
+            foreach (var key in behavior.Registry.Keys.ToList()) {
+                var cut = key.IndexOf('_');
+                if (cut <= 0 || Ours(key[..cut]) is not { } ours) {
+                    continue;
+                }
+
+                behavior.Registry.TryAdd(ours + key[cut..], behavior.Registry[key]);
+                behavior.Registry.Remove(key);
+                moved++;
+            }
+
+            if (moved > 0) {
+                WizardData.Collections.WizardCollection.UpdateCharacterQuestBehavior(wizard);
+                Logger.Information("Retired quests: {0} registry entries of {1} moved to the named quests.", Logger.Args(moved, wizard.CharId));
+            }
+
+            foreach (var held in behavior.CurrentQuestInstances.Where(q => q is not null).Select(q => q.QuestName).Distinct().ToList()) {
+                if (Ours(held) is not { } ours || GetQuestTemplate(ours) is not { } named) {
+                    continue;
+                }
+
+                RemoveQuestEverywhere(wizard, held);
+                var start = !wizard.HasQuest(ours) && !wizard.HasCompletedQuest(ours);
+                if (start) {
+                    StartQuest(named, wizard);
+                }
+
+                Logger.Information("Retired quests: {0} held '{1}', a retired copy; {2}.",
+                    Logger.Args(wizard.CharId, held, start ? $"'{ours}' starts in its place" : $"they already have or finished '{ours}'"));
+            }
+        }
+        catch (Exception ex) {
+            Logger.Error("Retired quests could not be taken up for {0}: {1}", Logger.Args(wizard?.CharId, ex.Message));
+        }
     }
 
     /// <summary>

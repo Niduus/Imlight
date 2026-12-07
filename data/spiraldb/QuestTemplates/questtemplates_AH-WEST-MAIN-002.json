@@ -282,7 +282,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Art_Quest_PortalCore.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH-WEST-Main002-Goal03-GatewayCore instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,

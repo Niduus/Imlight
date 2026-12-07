@@ -846,7 +846,9 @@
       },
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Jackalope_Professor_A_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH-WEST-Jaki-Teleport-02"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -1039,7 +1041,9 @@
       },
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Dwarf_Porfessor_A_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH-WEST-ENC-001-ShipTeleporterB"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -1819,7 +1823,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Use_PL_Cannon.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH-WEST-ENC-001-ShipCannonsB instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -2015,7 +2021,9 @@
       },
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Jackalope_Professor_A_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH-WEST-Jaki-Teleport-02"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -2670,7 +2678,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Use_PL_Cannon.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH-WEST-ENC-001-ShipCannonsA"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -3061,7 +3071,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Use_PL_Cannon.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH-WEST-ENC-001-ShipCannonsA"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -3257,7 +3269,9 @@
       },
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Dwarf_Porfessor_A_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH-WEST-ENC-001-ShipTeleporterB"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -3450,7 +3464,9 @@
       },
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Zander_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH-WEST-Zander-Teleport-03"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -4034,7 +4050,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Use_PL_Cannon.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH-WEST-ENC-001-ShipCannonsB instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -4230,7 +4248,9 @@
       },
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Moose_Professor_A_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH-WEST-ENC-001-ShipTeleporterC"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,

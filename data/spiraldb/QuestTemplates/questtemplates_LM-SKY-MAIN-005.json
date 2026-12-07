@@ -44,13 +44,13 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "",
+                  "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 2,
-                  "m_cameraOffsetX": 0,
-                  "m_cameraOffsetY": 0,
-                  "m_cameraOffsetZ": 0,
-                  "m_pitch": 0,
-                  "m_yaw": 0,
+                  "m_cameraOffsetX": 4540.476,
+                  "m_cameraOffsetY": -4535.912,
+                  "m_cameraOffsetZ": 53.865,
+                  "m_pitch": 0.15,
+                  "m_yaw": 2.716658,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
@@ -59,7 +59,7 @@
                   "m_cameraZoneName": "Lemuria/LM_Z06_SkyCity",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 3,
+                  "m_cameraHidePlayers": 1,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -69,8 +69,12 @@
                   "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [],
-                  "m_dialogAnimationList": [],
+                  "m_npcStandInList": [
+                    "LM_Standin_BuckGordon_Fortress"
+                  ],
+                  "m_dialogAnimationList": [
+                    "0|LM_Standin_BuckGordon_Fortress|Gen_Dial_01|4"
+                  ],
                   "m_dialogTurningList": [],
                   "m_npcYawOffsetInDegrees": 0,
                   "m_allowPlayerToMove": false,
@@ -178,13 +182,13 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "",
+                  "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 2,
-                  "m_cameraOffsetX": 0,
-                  "m_cameraOffsetY": 0,
-                  "m_cameraOffsetZ": 0,
-                  "m_pitch": 0,
-                  "m_yaw": 0,
+                  "m_cameraOffsetX": 4540.476,
+                  "m_cameraOffsetY": -4535.912,
+                  "m_cameraOffsetZ": 53.865,
+                  "m_pitch": 0.15,
+                  "m_yaw": 2.716658,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
@@ -193,7 +197,7 @@
                   "m_cameraZoneName": "Lemuria/LM_Z06_SkyCity",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 3,
+                  "m_cameraHidePlayers": 1,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -203,8 +207,12 @@
                   "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [],
-                  "m_dialogAnimationList": [],
+                  "m_npcStandInList": [
+                    "LM_Standin_BuckGordon_Fortress"
+                  ],
+                  "m_dialogAnimationList": [
+                    "0|LM_Standin_BuckGordon_Fortress|Gen_Dial_01|4"
+                  ],
                   "m_dialogTurningList": [],
                   "m_npcYawOffsetInDegrees": 0,
                   "m_allowPlayerToMove": false,
@@ -272,90 +280,7 @@
       "m_hyperlink": null,
       "m_completeText": null,
       "m_completeResults": {
-        "m_results": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
-            "m_secondsToWait": 1
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
-            "m_dialogPrefix": "",
-            "m_activePersona": "",
-            "m_registryEntry": "",
-            "m_dialog": {
-              "m_dialogTag": "Hyperlink",
-              "m_dialogEntries": [
-                {
-                  "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "",
-                  "m_nameOverride": "Buck Gordon",
-                  "m_nameSTKey": "",
-                  "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
-                  "m_invisible": false,
-                  "m_dialog": "WizQst174422_00000012",
-                  "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Deer_Hero_NPC.dds",
-                  "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Buck_Gordon_LM-SKY_033.mp3",
-                  "m_action": "",
-                  "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
-                  "m_cameraName": "",
-                  "m_interpolationDuration": 2,
-                  "m_cameraOffsetX": 0,
-                  "m_cameraOffsetY": 0,
-                  "m_cameraOffsetZ": 0,
-                  "m_pitch": 0,
-                  "m_yaw": 0,
-                  "m_roll": 0,
-                  "m_cameraShakeType": "",
-                  "m_cameraShakeDuration": 0,
-                  "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Lemuria/Interiors/LM_Z06_Headquarters",
-                  "m_duration": 0,
-                  "m_delay": 0,
-                  "m_cameraHidePlayers": 3,
-                  "m_walkAwayNpcTemplateID": 0,
-                  "m_walkAwayExitDirectionInDegrees": 0,
-                  "m_walkAwayFadeTime": 0,
-                  "m_walkAwayUseCurrentFacing": false,
-                  "m_standInPlayerTag": "",
-                  "m_fadeOutCamera": false,
-                  "m_snapCameraToPlayerAtExit": false,
-                  "m_secondaryCameraName": "",
-                  "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [],
-                  "m_dialogAnimationList": [],
-                  "m_dialogTurningList": [],
-                  "m_npcYawOffsetInDegrees": 0,
-                  "m_allowPlayerToMove": false,
-                  "m_soundEffectFile": "",
-                  "m_musicFile": "",
-                  "m_nonStackableMusic": false,
-                  "m_nonRepeatableMusic": false,
-                  "m_playMusicAtSFXVolume": false,
-                  "m_soundEffectDelay": 0,
-                  "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
-                  "m_dontReleaseCameraAtExit": false,
-                  "m_disableBackButton": false,
-                  "m_enableExitButton": false,
-                  "m_cameraFadeType": "",
-                  "m_cameraFadeTime": 0.5,
-                  "m_idleAnimation": "",
-                  "m_spamTime": 1,
-                  "m_playSoundIfSpamming": true,
-                  "m_playMusicIfSpamming": true,
-                  "m_stopMusicFadeTime": 0,
-                  "m_restartMusicFadeTime": 0,
-                  "m_meetsRequirements": true,
-                  "m_secondaryCameraInitalDelay": 0,
-                  "m_displayButtonsOnTimedDialog": false
-                }
-              ]
-            }
-          }
-        ]
+        "m_results": []
       },
       "m_goalRequirements": null,
       "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_HeroineF_B_NPC.dds",
@@ -416,10 +341,97 @@
       "m_hyperlink": null,
       "m_completeText": null,
       "m_completeResults": {
-        "m_results": []
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 1
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
+            "m_dialogPrefix": "",
+            "m_activePersona": "",
+            "m_registryEntry": "",
+            "m_dialog": {
+              "m_dialogTag": "Hyperlink",
+              "m_dialogEntries": [
+                {
+                  "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                  "m_personaName": "",
+                  "m_nameOverride": "Buck Gordon",
+                  "m_nameSTKey": "",
+                  "m_guiDisplay": "",
+                  "m_maxTimeSeconds": -1,
+                  "m_invisible": false,
+                  "m_dialog": "WizQst174422_00000012",
+                  "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Deer_Hero_NPC.dds",
+                  "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Buck_Gordon_LM-SKY_033.mp3",
+                  "m_action": "",
+                  "m_dialogEvent": "",
+                  "m_actorTemplateID": 0,
+                  "m_cameraName": "LOCATION",
+                  "m_interpolationDuration": 2,
+                  "m_cameraOffsetX": -119.156,
+                  "m_cameraOffsetY": 421.188,
+                  "m_cameraOffsetZ": 162,
+                  "m_pitch": 0.15,
+                  "m_yaw": -0.03488,
+                  "m_roll": 0,
+                  "m_cameraShakeType": "",
+                  "m_cameraShakeDuration": 0,
+                  "m_cameraShakeAmplitude": 0,
+                  "m_bypassCameraOnReview": true,
+                  "m_cameraZoneName": "Lemuria/Interiors/LM_Z06_Fortress",
+                  "m_duration": 0,
+                  "m_delay": 0,
+                  "m_cameraHidePlayers": 1,
+                  "m_walkAwayNpcTemplateID": 0,
+                  "m_walkAwayExitDirectionInDegrees": 0,
+                  "m_walkAwayFadeTime": 0,
+                  "m_walkAwayUseCurrentFacing": false,
+                  "m_standInPlayerTag": "",
+                  "m_fadeOutCamera": false,
+                  "m_snapCameraToPlayerAtExit": false,
+                  "m_secondaryCameraName": "",
+                  "m_secondaryInterpolationDuration": 0,
+                  "m_npcStandInList": [
+                    "LM_Standin_BuckGordon_1"
+                  ],
+                  "m_dialogAnimationList": [
+                    "0|LM_Standin_BuckGordon_1|Gen_Dial_01|4"
+                  ],
+                  "m_dialogTurningList": [],
+                  "m_npcYawOffsetInDegrees": 0,
+                  "m_allowPlayerToMove": false,
+                  "m_soundEffectFile": "",
+                  "m_musicFile": "",
+                  "m_nonStackableMusic": false,
+                  "m_nonRepeatableMusic": false,
+                  "m_playMusicAtSFXVolume": false,
+                  "m_soundEffectDelay": 0,
+                  "m_musicDelay": 0,
+                  "m_musicFadeTime": 3,
+                  "m_dontReleaseCameraAtExit": false,
+                  "m_disableBackButton": false,
+                  "m_enableExitButton": false,
+                  "m_cameraFadeType": "",
+                  "m_cameraFadeTime": 0.5,
+                  "m_idleAnimation": "",
+                  "m_spamTime": 1,
+                  "m_playSoundIfSpamming": true,
+                  "m_playMusicIfSpamming": true,
+                  "m_stopMusicFadeTime": 0,
+                  "m_restartMusicFadeTime": 0,
+                  "m_meetsRequirements": true,
+                  "m_secondaryCameraInitalDelay": 0,
+                  "m_displayButtonsOnTimedDialog": false
+                }
+              ]
+            }
+          }
+        ]
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Location_Universal.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -547,13 +559,13 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "",
+                  "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 2,
-                  "m_cameraOffsetX": 0,
-                  "m_cameraOffsetY": 0,
-                  "m_cameraOffsetZ": 0,
-                  "m_pitch": 0,
-                  "m_yaw": 0,
+                  "m_cameraOffsetX": -119.156,
+                  "m_cameraOffsetY": 421.188,
+                  "m_cameraOffsetZ": 162,
+                  "m_pitch": 0.15,
+                  "m_yaw": -0.03488,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
@@ -562,7 +574,7 @@
                   "m_cameraZoneName": "Lemuria/Interiors/LM_Z06_Fortress",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 3,
+                  "m_cameraHidePlayers": 1,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -572,8 +584,12 @@
                   "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [],
-                  "m_dialogAnimationList": [],
+                  "m_npcStandInList": [
+                    "LM_Standin_BuckGordon_1"
+                  ],
+                  "m_dialogAnimationList": [
+                    "0|LM_Standin_BuckGordon_1|Gen_Dial_01|4"
+                  ],
                   "m_dialogTurningList": [],
                   "m_npcYawOffsetInDegrees": 0,
                   "m_allowPlayerToMove": false,
@@ -599,7 +615,61 @@
                   "m_meetsRequirements": true,
                   "m_secondaryCameraInitalDelay": 0,
                   "m_displayButtonsOnTimedDialog": false
-                },
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "m_goalRequirements": null,
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Platypus_Villain_A_MOB.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_dialogList": null,
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Lemuria/Interiors/LM_Z06_Fortress",
+      "m_locationName": "LM_Z06_Fortress",
+      "m_goalName": "Goal 3",
+      "m_goalTitle": "WizardQuestGoals_Kill",
+      "m_goalType": "GOAL_TYPE_BOUNTY",
+      "m_bountyTotal": 1,
+      "m_bountyType": "BT_MOB_KILL",
+      "m_npcAdjectives": [
+        "LM_Platypus_Villan_A_01.AdjRef"
+      ],
+      "m_tallyCounter": {
+        "m_percentChance": 1.0,
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00003929",
+        "m_count": 1,
+        "m_tallyResults": {
+          "m_results": []
+        }
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 673648071,
+      "m_goalUnderway": null,
+      "m_hyperlink": null,
+      "m_completeText": null,
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 1
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
+            "m_dialogPrefix": "",
+            "m_activePersona": "",
+            "m_registryEntry": "",
+            "m_dialog": {
+              "m_dialogTag": "Hyperlink",
+              "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                   "m_personaName": "",
@@ -673,70 +743,32 @@
         ]
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Platypus_Villain_A_MOB.dds",
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Location_Universal.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": false,
-      "m_autoComplete": false,
-      "m_dialogList": null,
-      "m_noQuestHelper": false,
-      "m_destinationZone": "Lemuria/Interiors/LM_Z06_Fortress",
-      "m_locationName": "LM_Z06_Fortress",
-      "m_goalName": "Goal 3",
-      "m_goalTitle": "WizardQuestGoals_Kill",
-      "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_bountyTotal": 1,
-      "m_bountyType": "BT_MOB_KILL",
-      "m_npcAdjectives": [
-        "LM_Platypus_Villan_A_01.AdjRef"
+      "m_clientTags": [
+        "LM_AscensionBeam_01"
       ],
-      "m_tallyCounter": {
-        "m_percentChance": 1.0,
-        "m_descriptor": "",
-        "m_descriptor2": "WizardMobs_00003929",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      }
-    },
-    {
-      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 673648071,
-      "m_goalUnderway": null,
-      "m_hyperlink": null,
-      "m_completeText": null,
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_goalRequirements": null,
-      "m_displayImage1": "",
-      "m_displayImage2": "",
-      "m_clientTags": [],
       "m_genericEvents": [],
-      "m_autoQualify": false,
+      "m_autoQualify": true,
       "m_autoComplete": false,
       "m_dialogList": null,
       "m_noQuestHelper": false,
       "m_destinationZone": "Lemuria/Interiors/LM_Z06_Fortress",
       "m_locationName": "LM_Z06_Fortress",
       "m_goalName": "Goal 4",
-      "m_goalTitle": "WizardQuestGoals_Explore",
-      "m_goalType": "GOAL_TYPE_WAYPOINT",
-      "m_zoneEntry": true,
-      "m_zoneTag": "Lemuria/Interiors/LM_Z06_Fortress",
-      "m_proximityTag": "",
-      "m_zoneExit": false,
+      "m_goalTitle": "WizardQuestGoals_UseItem",
+      "m_goalType": "GOAL_TYPE_USAGE",
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Morg Fortress",
+        "m_descriptor": "Ascension Beam",
         "m_descriptor2": "",
-        "m_count": 0,
+        "m_count": 1,
         "m_tallyResults": {
           "m_results": []
         }
-      }
+      },
+      "m_itemAdjectives": [],
+      "m_itemTotal": 1
     },
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
@@ -748,7 +780,7 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/LM-Location-Sky-RHeadquarters.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -979,6 +1011,28 @@
             "m_dialog": "The Mongonium Badges are ready. Take one, Buck. The Resistance will go distract the Neighborhood Watch - you attack the Eye Robots. Let's go!",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Deer_Scientist_B_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Wilma_Deering_LM-SKY_014.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 1524736,
+            "m_cameraName": ""
+          }
+        ]
+      },
+      {
+        "m_dialogTag": "Underway",
+        "m_dialogEntries": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "LM-SKY-NPC11_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": null,
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_requirements": null,
+            "m_dialog": "WizQst174422_00000000",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Deer_Scientist_B_NPC.dds",
+            "m_soundFile": "",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1524736,

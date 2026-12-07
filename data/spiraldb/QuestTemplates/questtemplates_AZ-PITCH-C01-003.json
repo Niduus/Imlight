@@ -2,13 +2,13 @@
   "$type": "Imcodec.ObjectProperty.TypeCache.QuestTemplate, Imcodec.ObjectProperty",
   "m_questName": "AZ-PITCH-C01-003",
   "m_questNameID": 0,
-  "m_questTitle": "When the Thunder Rolls",
+  "m_questTitle": "QuestTitle_72E5A",
   "m_questInfo": "",
   "m_questPrep": "",
   "m_questUnderway": "",
   "m_questComplete": "",
   "m_startGoals": [
-    "1_WizardQuestGoalsUseItem"
+    "Goal"
   ],
   "m_goals": [
     {
@@ -17,7 +17,7 @@
         "AZ-ShellBridgeUseable.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "1_WizardQuestGoalsUseItem",
+      "m_goalName": "Goal",
       "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_UseItem",
       "m_goalUnderway": "",
@@ -48,19 +48,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Large Shell",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst72E5A_00000003",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "Pitch Black Lake",
+      "m_locationName": "ZoneLocName_470546",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_AZ_Large_Shell.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "AZ-ShellBridgeUseable"
+        "AZ-ShellBridgeUseable",
+        "Ddl_AZ_PL_ShellBridgeUseable"
       ],
       "m_genericEvents": [
         "AZ-ShellBridgeUseable"
@@ -83,7 +81,7 @@
       ],
       "m_bountyTotal": 3,
       "m_bountyType": "BT_MOB_KILL",
-      "m_goalName": "2_WizardQuestGoalsKill",
+      "m_goalName": "Goal 1",
       "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalUnderway": "",
@@ -111,16 +109,15 @@
       "m_tallyCounter": {
         "m_percentChance": 100,
         "m_descriptor": "",
-        "m_descriptor2": "Pira\u0027Nya Scissor Teeth",
-        "m_count": 3,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_descriptor2": "WizardMobs_00001382",
+        "m_count": 1
       },
-      "m_locationName": "Pitch Black Lake",
+      "m_locationName": "ZoneLocName_470546",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Piranha_Hunter_B_MOB.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_AZ_PL_SissorTeeth"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -137,28 +134,18 @@
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
       "m_personaName": "AZ-LAKE-NPC01-1_Persona",
       "m_usePatron": false,
-      "m_goalName": "3_WizardQuestGoalsTalkNPC",
+      "m_goalName": "Goal 2",
       "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Pitch Black Lake",
+      "m_locationName": "ZoneLocName_470546",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Seamonster_Ancient_A_NPC2.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_AZ_PL_Nahuel-1"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -167,7 +154,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -177,12 +164,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Bitey, those guys are. Takes a good smack to send them on their way.",
-                "m_picture": "GUI/NpcPortraits/Portrait_Seamonster_Ancient_A_NPC2.dds",
+                "m_dialog": "WizQst72E5A_00000004",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/NahuelRivertooth_AZT_16.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 470621,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -253,9 +240,6 @@
       "m_behaviors": []
     }
   ],
-  "m_startResults": {
-    "m_results": []
-  },
   "m_endResults": {
     "m_results": [
       {
@@ -265,65 +249,50 @@
       }
     ]
   },
-  "m_requirements": {
-    "m_requirements": [
-      {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
-        "m_entryName": "Complete",
-        "m_displayName": "",
-        "m_isQuestRegistry": true,
-        "m_questName": "AZ-PITCH-C01-002",
-        "m_applyNOT": false,
-        "m_operator": "ROP_AND"
-      }
-    ],
-    "m_applyNOT": false,
-    "m_operator": "ROP_AND"
-  },
   "m_prepAlways": false,
   "m_clientTags": [],
   "m_goalLogic": [
     {
       "m_goalsAND": [
-        "1_WizardQuestGoalsUseItem"
+        "Goal"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "2_WizardQuestGoalsKill"
+        "Goal 1"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "2_WizardQuestGoalsKill"
+        "Goal 1"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "3_WizardQuestGoalsTalkNPC"
+        "Goal 2"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "3_WizardQuestGoalsTalkNPC"
+        "Goal 2"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [],
       "m_completeQuest": true,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     }
   ],
-  "m_questLevel": 85,
-  "m_questRepeat": 0,
+  "m_questLevel": 1,
+  "m_questRepeat": 1,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
   "m_dialogList": {
     "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
     "m_dialogs": [
       {
-        "m_dialogTag": "Prep",
+        "m_dialogTag": "Underway",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -333,12 +302,88 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "Use the Giant Shell to create a bridge over the White Smokers, to keep your skin from getting red and delicious. Burnt, I mean.",
+            "m_dialog": "WizQst72E5A_00000002",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/NahuelRivertooth_AZT_15.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 0,
+            "m_cameraName": "",
+            "m_interpolationDuration": 0,
+            "m_cameraOffsetX": 0,
+            "m_cameraOffsetY": 0,
+            "m_cameraOffsetZ": 0,
+            "m_pitch": 0,
+            "m_yaw": 0,
+            "m_roll": 0,
+            "m_cameraShakeType": "",
+            "m_cameraShakeDuration": 0,
+            "m_cameraShakeAmplitude": 0,
+            "m_bypassCameraOnReview": false,
+            "m_cameraZoneName": "",
+            "m_duration": 0,
+            "m_delay": 0,
+            "m_cameraHidePlayers": 0,
+            "m_walkAwayNpcTemplateID": 0,
+            "m_walkAwayExitDirectionInDegrees": 0,
+            "m_walkAwayFadeTime": 0,
+            "m_walkAwayUseCurrentFacing": false,
+            "m_standInPlayerTag": "",
+            "m_fadeOutCamera": false,
+            "m_snapCameraToPlayerAtExit": false,
+            "m_secondaryCameraName": "",
+            "m_secondaryInterpolationDuration": 0,
+            "m_npcStandInList": [],
+            "m_dialogAnimationList": [],
+            "m_dialogTurningList": [],
+            "m_npcYawOffsetInDegrees": 0,
+            "m_allowPlayerToMove": false,
+            "m_soundEffectFile": "",
+            "m_musicFile": "",
+            "m_nonStackableMusic": false,
+            "m_nonRepeatableMusic": false,
+            "m_playMusicAtSFXVolume": false,
+            "m_soundEffectDelay": 0,
+            "m_musicDelay": 0,
+            "m_musicFadeTime": 0,
+            "m_dontReleaseCameraAtExit": false,
+            "m_disableBackButton": false,
+            "m_enableExitButton": false,
+            "m_cameraFadeType": "",
+            "m_cameraFadeTime": 0,
+            "m_idleAnimation": "",
+            "m_spamTime": 0,
+            "m_playSoundIfSpamming": false,
+            "m_playMusicIfSpamming": false,
+            "m_stopMusicFadeTime": 0,
+            "m_restartMusicFadeTime": 0,
+            "m_meetsRequirements": false,
+            "m_secondaryCameraInitalDelay": 0,
+            "m_displayButtonsOnTimedDialog": false
+          }
+        ],
+        "m_madlibs": [],
+        "m_dialogEvents": [],
+        "m_noAggroWhileDialogIsUp": false,
+        "m_noAggroNoDelay": false
+      },
+      {
+        "m_dialogTag": "QuestInfo",
+        "m_dialogEntries": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "AZ-LAKE-NPC01_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": "",
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_dialog": "WizQst72E5A_00000000",
             "m_picture": "",
             "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/NahuelRivertooth_AZT_13.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 470556,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -400,88 +445,12 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "When you get to the other side, knock some of the Pira\u0027Nya Scissor Teeth around. Just to be safe. Find me over there.",
+            "m_dialog": "WizQst72E5A_00000001",
             "m_picture": "",
             "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/NahuelRivertooth_AZT_14.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 470556,
-            "m_cameraName": "",
-            "m_interpolationDuration": 0,
-            "m_cameraOffsetX": 0,
-            "m_cameraOffsetY": 0,
-            "m_cameraOffsetZ": 0,
-            "m_pitch": 0,
-            "m_yaw": 0,
-            "m_roll": 0,
-            "m_cameraShakeType": "",
-            "m_cameraShakeDuration": 0,
-            "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
-            "m_cameraZoneName": "",
-            "m_duration": 0,
-            "m_delay": 0,
-            "m_cameraHidePlayers": 0,
-            "m_walkAwayNpcTemplateID": 0,
-            "m_walkAwayExitDirectionInDegrees": 0,
-            "m_walkAwayFadeTime": 0,
-            "m_walkAwayUseCurrentFacing": false,
-            "m_standInPlayerTag": "",
-            "m_fadeOutCamera": false,
-            "m_snapCameraToPlayerAtExit": false,
-            "m_secondaryCameraName": "",
-            "m_secondaryInterpolationDuration": 0,
-            "m_npcStandInList": [],
-            "m_dialogAnimationList": [],
-            "m_dialogTurningList": [],
-            "m_npcYawOffsetInDegrees": 0,
-            "m_allowPlayerToMove": false,
-            "m_soundEffectFile": "",
-            "m_musicFile": "",
-            "m_nonStackableMusic": false,
-            "m_nonRepeatableMusic": false,
-            "m_playMusicAtSFXVolume": false,
-            "m_soundEffectDelay": 0,
-            "m_musicDelay": 0,
-            "m_musicFadeTime": 0,
-            "m_dontReleaseCameraAtExit": false,
-            "m_disableBackButton": false,
-            "m_enableExitButton": false,
-            "m_cameraFadeType": "",
-            "m_cameraFadeTime": 0,
-            "m_idleAnimation": "",
-            "m_spamTime": 0,
-            "m_playSoundIfSpamming": false,
-            "m_playMusicIfSpamming": false,
-            "m_stopMusicFadeTime": 0,
-            "m_restartMusicFadeTime": 0,
-            "m_meetsRequirements": false,
-            "m_secondaryCameraInitalDelay": 0,
-            "m_displayButtonsOnTimedDialog": false
-          }
-        ],
-        "m_madlibs": [],
-        "m_dialogEvents": [],
-        "m_noAggroWhileDialogIsUp": false,
-        "m_noAggroNoDelay": false
-      },
-      {
-        "m_dialogTag": "Underway",
-        "m_dialogEntries": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "AZ-LAKE-NPC01_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": "",
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_dialog": "Make a bridge over the White Smokers with the Giant Shell. Find me over there, after you drive off the Pira\u0027Nya Scissor Teeth!",
-            "m_picture": "",
-            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/NahuelRivertooth_AZT_15.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 470556,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,

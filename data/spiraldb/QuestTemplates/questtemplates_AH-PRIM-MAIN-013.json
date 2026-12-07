@@ -31,7 +31,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Art_Quest_AH_Bucket_Water.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH-PRIM-Water instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -68,7 +70,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Use_AH_PrimalArch_Crystal_A.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH-PRIM-Crystal instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -105,7 +109,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Art_Quest_AH_Bucket_Water.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH-PRIM-Water instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -142,7 +148,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Use_AH_PrimalArch_Crystal_A.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH-PRIM-Crystal instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,

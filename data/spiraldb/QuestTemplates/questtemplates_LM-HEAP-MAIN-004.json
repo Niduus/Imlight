@@ -21,48 +21,6 @@
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
             "m_secondsToWait": 1
-          }
-        ]
-      },
-      "m_goalRequirements": null,
-      "m_tallyCounter": {
-        "m_percentChance": 1.0,
-        "m_descriptor": "Honeybee Diner",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/LM-Location-Heap-HoneyBDiner.dds",
-      "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": false,
-      "m_autoComplete": false,
-      "m_dialogList": null,
-      "m_noQuestHelper": false,
-      "m_destinationZone": "Lemuria/LM_Z07_Heap",
-      "m_locationName": "Heap",
-      "m_goalName": "1_WizardQuestGoalsExplore",
-      "m_goalTitle": "WizardQuestGoals_Explore",
-      "m_goalType": "GOAL_TYPE_WAYPOINT",
-      "m_zoneEntry": true,
-      "m_zoneTag": "Lemuria/LM_Z07_Heap",
-      "m_proximityTag": "",
-      "m_zoneExit": false
-    },
-    {
-      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 606539207,
-      "m_goalUnderway": null,
-      "m_hyperlink": null,
-      "m_completeText": null,
-      "m_completeResults": {
-        "m_results": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
-            "m_secondsToWait": 1
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
@@ -86,22 +44,22 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "",
+                  "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 2,
-                  "m_cameraOffsetX": 0,
-                  "m_cameraOffsetY": 0,
-                  "m_cameraOffsetZ": 0,
-                  "m_pitch": 0,
-                  "m_yaw": 0,
+                  "m_cameraOffsetX": 13240.879,
+                  "m_cameraOffsetY": -4334.462,
+                  "m_cameraOffsetZ": -1891.59,
+                  "m_pitch": 0.15,
+                  "m_yaw": 0.992635,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Diner",
+                  "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 3,
+                  "m_cameraHidePlayers": 1,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -111,8 +69,12 @@
                   "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [],
-                  "m_dialogAnimationList": [],
+                  "m_npcStandInList": [
+                    "LM_Standin_DogTracy_Tamarin"
+                  ],
+                  "m_dialogAnimationList": [
+                    "0|LM_Standin_DogTracy_Tamarin|Gen_Dial_01|4"
+                  ],
                   "m_dialogTurningList": [],
                   "m_npcYawOffsetInDegrees": 0,
                   "m_allowPlayerToMove": false,
@@ -141,45 +103,7 @@
                 }
               ]
             }
-          }
-        ]
-      },
-      "m_goalRequirements": null,
-      "m_displayImage1": "",
-      "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": false,
-      "m_autoComplete": false,
-      "m_dialogList": null,
-      "m_noQuestHelper": false,
-      "m_destinationZone": "Lemuria/Interiors/LM_Z07_Diner",
-      "m_locationName": "LM_Z07_Diner",
-      "m_goalName": "Goal 2",
-      "m_goalTitle": "WizardQuestGoals_Explore",
-      "m_goalType": "GOAL_TYPE_WAYPOINT",
-      "m_zoneEntry": true,
-      "m_zoneTag": "Lemuria/Interiors/LM_Z07_Diner",
-      "m_proximityTag": "",
-      "m_zoneExit": false,
-      "m_tallyCounter": {
-        "m_percentChance": 1.0,
-        "m_descriptor": "Honeybee Diner",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      }
-    },
-    {
-      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 640093639,
-      "m_goalUnderway": null,
-      "m_hyperlink": null,
-      "m_completeText": null,
-      "m_completeResults": {
-        "m_results": [
+          },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
             "m_secondsToWait": 1
@@ -218,7 +142,7 @@
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Diner",
+                  "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 3,
@@ -273,22 +197,22 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "",
+                  "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 2,
-                  "m_cameraOffsetX": 0,
-                  "m_cameraOffsetY": 0,
-                  "m_cameraOffsetZ": 0,
-                  "m_pitch": 0,
-                  "m_yaw": 0,
+                  "m_cameraOffsetX": 13240.879,
+                  "m_cameraOffsetY": -4334.462,
+                  "m_cameraOffsetZ": -1891.59,
+                  "m_pitch": 0.15,
+                  "m_yaw": 0.992635,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Diner",
+                  "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 3,
+                  "m_cameraHidePlayers": 1,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -298,8 +222,12 @@
                   "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [],
-                  "m_dialogAnimationList": [],
+                  "m_npcStandInList": [
+                    "LM_Standin_DogTracy_Tamarin"
+                  ],
+                  "m_dialogAnimationList": [
+                    "0|LM_Standin_DogTracy_Tamarin|Gen_Dial_01|4"
+                  ],
                   "m_dialogTurningList": [],
                   "m_npcYawOffsetInDegrees": 0,
                   "m_allowPlayerToMove": false,
@@ -325,7 +253,60 @@
                   "m_meetsRequirements": true,
                   "m_secondaryCameraInitalDelay": 0,
                   "m_displayButtonsOnTimedDialog": false
-                },
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "m_goalRequirements": null,
+      "m_tallyCounter": {
+        "m_percentChance": 1.0,
+        "m_descriptor": "Honeybee Diner",
+        "m_descriptor2": "",
+        "m_count": 0,
+        "m_tallyResults": {
+          "m_results": []
+        }
+      },
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/LM-Location-Heap-HoneyBDiner.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_dialogList": null,
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Lemuria/LM_Z07_Heap",
+      "m_locationName": "Heap",
+      "m_goalName": "1_WizardQuestGoalsExplore",
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_zoneEntry": true,
+      "m_zoneTag": "Lemuria/LM_Z07_Heap",
+      "m_proximityTag": "",
+      "m_zoneExit": false
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 606539207,
+      "m_goalUnderway": null,
+      "m_hyperlink": null,
+      "m_completeText": null,
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 1
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
+            "m_dialogPrefix": "",
+            "m_activePersona": "",
+            "m_registryEntry": "",
+            "m_dialog": {
+              "m_dialogTag": "Hyperlink",
+              "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                   "m_personaName": "",
@@ -340,13 +321,13 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "",
+                  "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 2,
-                  "m_cameraOffsetX": 0,
-                  "m_cameraOffsetY": 0,
-                  "m_cameraOffsetZ": 0,
-                  "m_pitch": 0,
-                  "m_yaw": 0,
+                  "m_cameraOffsetX": -734.352,
+                  "m_cameraOffsetY": 7213.121,
+                  "m_cameraOffsetZ": 162.2,
+                  "m_pitch": 0.15,
+                  "m_yaw": -0.35179,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
@@ -355,7 +336,7 @@
                   "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Diner",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 3,
+                  "m_cameraHidePlayers": 1,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -365,8 +346,12 @@
                   "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [],
-                  "m_dialogAnimationList": [],
+                  "m_npcStandInList": [
+                    "LM_Standin_Dasein_Room3"
+                  ],
+                  "m_dialogAnimationList": [
+                    "0|LM_Standin_Dasein_Room3|Gen_Dial_01|4"
+                  ],
                   "m_dialogTurningList": [],
                   "m_npcYawOffsetInDegrees": 0,
                   "m_allowPlayerToMove": false,
@@ -407,13 +392,13 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "",
+                  "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 2,
-                  "m_cameraOffsetX": 0,
-                  "m_cameraOffsetY": 0,
-                  "m_cameraOffsetZ": 0,
-                  "m_pitch": 0,
-                  "m_yaw": 0,
+                  "m_cameraOffsetX": -734.825,
+                  "m_cameraOffsetY": 6994.956,
+                  "m_cameraOffsetZ": 162.2,
+                  "m_pitch": 0.15,
+                  "m_yaw": -0.373247,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
@@ -422,7 +407,7 @@
                   "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Diner",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 3,
+                  "m_cameraHidePlayers": 1,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -432,8 +417,12 @@
                   "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [],
-                  "m_dialogAnimationList": [],
+                  "m_npcStandInList": [
+                    "LM_Standin_Bumbles_Room3"
+                  ],
+                  "m_dialogAnimationList": [
+                    "0|LM_Standin_Bumbles_Room3|Gen_Dial_01|4"
+                  ],
                   "m_dialogTurningList": [],
                   "m_npcYawOffsetInDegrees": 0,
                   "m_allowPlayerToMove": false,
@@ -474,13 +463,13 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "",
+                  "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 2,
-                  "m_cameraOffsetX": 0,
-                  "m_cameraOffsetY": 0,
-                  "m_cameraOffsetZ": 0,
-                  "m_pitch": 0,
-                  "m_yaw": 0,
+                  "m_cameraOffsetX": -734.352,
+                  "m_cameraOffsetY": 7213.121,
+                  "m_cameraOffsetZ": 162.2,
+                  "m_pitch": 0.15,
+                  "m_yaw": -0.35179,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
@@ -489,7 +478,7 @@
                   "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Diner",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 3,
+                  "m_cameraHidePlayers": 1,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -499,8 +488,12 @@
                   "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [],
-                  "m_dialogAnimationList": [],
+                  "m_npcStandInList": [
+                    "LM_Standin_Dasein_Room3"
+                  ],
+                  "m_dialogAnimationList": [
+                    "0|LM_Standin_Dasein_Room3|Gen_Dial_01|4"
+                  ],
                   "m_dialogTurningList": [],
                   "m_npcYawOffsetInDegrees": 0,
                   "m_allowPlayerToMove": false,
@@ -526,7 +519,60 @@
                   "m_meetsRequirements": true,
                   "m_secondaryCameraInitalDelay": 0,
                   "m_displayButtonsOnTimedDialog": false
-                },
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "m_goalRequirements": null,
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/LM-Location-Heap-HoneyBDiner.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_dialogList": null,
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Lemuria/Interiors/LM_Z07_Diner",
+      "m_locationName": "LM_Z07_Diner",
+      "m_goalName": "Goal 2",
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_zoneEntry": true,
+      "m_zoneTag": "Lemuria/Interiors/LM_Z07_Diner",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_tallyCounter": {
+        "m_percentChance": 1.0,
+        "m_descriptor": "Honeybee Diner",
+        "m_descriptor2": "",
+        "m_count": 0,
+        "m_tallyResults": {
+          "m_results": []
+        }
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 640093639,
+      "m_goalUnderway": null,
+      "m_hyperlink": null,
+      "m_completeText": null,
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 1
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
+            "m_dialogPrefix": "",
+            "m_activePersona": "",
+            "m_registryEntry": "",
+            "m_dialog": {
+              "m_dialogTag": "Hyperlink",
+              "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                   "m_personaName": "",
@@ -541,13 +587,13 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "",
+                  "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 2,
-                  "m_cameraOffsetX": 0,
-                  "m_cameraOffsetY": 0,
-                  "m_cameraOffsetZ": 0,
-                  "m_pitch": 0,
-                  "m_yaw": 0,
+                  "m_cameraOffsetX": 623.774,
+                  "m_cameraOffsetY": 3751.69,
+                  "m_cameraOffsetZ": 162.2,
+                  "m_pitch": 0.15,
+                  "m_yaw": -2.053823,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
@@ -556,7 +602,7 @@
                   "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Diner",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 3,
+                  "m_cameraHidePlayers": 1,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -566,8 +612,12 @@
                   "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [],
-                  "m_dialogAnimationList": [],
+                  "m_npcStandInList": [
+                    "LM_Standin_DogTracy_Entrance"
+                  ],
+                  "m_dialogAnimationList": [
+                    "0|LM_Standin_DogTracy_Entrance|Gen_Dial_01|4"
+                  ],
                   "m_dialogTurningList": [],
                   "m_npcYawOffsetInDegrees": 0,
                   "m_allowPlayerToMove": false,
@@ -662,13 +712,13 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "",
+                  "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 2,
-                  "m_cameraOffsetX": 0,
-                  "m_cameraOffsetY": 0,
-                  "m_cameraOffsetZ": 0,
-                  "m_pitch": 0,
-                  "m_yaw": 0,
+                  "m_cameraOffsetX": 7181.439,
+                  "m_cameraOffsetY": 1178.644,
+                  "m_cameraOffsetZ": -708.908,
+                  "m_pitch": 0.15,
+                  "m_yaw": 0.223726,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
@@ -677,7 +727,7 @@
                   "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 3,
+                  "m_cameraHidePlayers": 1,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -687,8 +737,12 @@
                   "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [],
-                  "m_dialogAnimationList": [],
+                  "m_npcStandInList": [
+                    "LM_Standin_Shadoe_PrecinctRoom"
+                  ],
+                  "m_dialogAnimationList": [
+                    "0|LM_Standin_Shadoe_PrecinctRoom|Gen_Dial_01|4"
+                  ],
                   "m_dialogTurningList": [],
                   "m_npcYawOffsetInDegrees": 0,
                   "m_allowPlayerToMove": false,
@@ -729,13 +783,13 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "",
+                  "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 2,
-                  "m_cameraOffsetX": 0,
-                  "m_cameraOffsetY": 0,
-                  "m_cameraOffsetZ": 0,
-                  "m_pitch": 0,
-                  "m_yaw": 0,
+                  "m_cameraOffsetX": 5841.11,
+                  "m_cameraOffsetY": 1658.826,
+                  "m_cameraOffsetZ": -1305.933,
+                  "m_pitch": 0.15,
+                  "m_yaw": 0.102193,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
@@ -744,7 +798,7 @@
                   "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 3,
+                  "m_cameraHidePlayers": 1,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -754,8 +808,12 @@
                   "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [],
-                  "m_dialogAnimationList": [],
+                  "m_npcStandInList": [
+                    "LM_Standin_Dasein_Precinct"
+                  ],
+                  "m_dialogAnimationList": [
+                    "0|LM_Standin_Dasein_Precinct|Gen_Dial_01|4"
+                  ],
                   "m_dialogTurningList": [],
                   "m_npcYawOffsetInDegrees": 0,
                   "m_allowPlayerToMove": false,
@@ -796,13 +854,13 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "",
+                  "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 2,
-                  "m_cameraOffsetX": 0,
-                  "m_cameraOffsetY": 0,
-                  "m_cameraOffsetZ": 0,
-                  "m_pitch": 0,
-                  "m_yaw": 0,
+                  "m_cameraOffsetX": 7181.439,
+                  "m_cameraOffsetY": 1178.644,
+                  "m_cameraOffsetZ": -708.908,
+                  "m_pitch": 0.15,
+                  "m_yaw": 0.223726,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
@@ -811,7 +869,7 @@
                   "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 3,
+                  "m_cameraHidePlayers": 1,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -821,8 +879,12 @@
                   "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [],
-                  "m_dialogAnimationList": [],
+                  "m_npcStandInList": [
+                    "LM_Standin_Shadoe_PrecinctRoom"
+                  ],
+                  "m_dialogAnimationList": [
+                    "0|LM_Standin_Shadoe_PrecinctRoom|Gen_Dial_01|4"
+                  ],
                   "m_dialogTurningList": [],
                   "m_npcYawOffsetInDegrees": 0,
                   "m_allowPlayerToMove": false,
@@ -863,13 +925,13 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "",
+                  "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 2,
-                  "m_cameraOffsetX": 0,
-                  "m_cameraOffsetY": 0,
-                  "m_cameraOffsetZ": 0,
-                  "m_pitch": 0,
-                  "m_yaw": 0,
+                  "m_cameraOffsetX": 7181.439,
+                  "m_cameraOffsetY": 1178.644,
+                  "m_cameraOffsetZ": -708.908,
+                  "m_pitch": 0.15,
+                  "m_yaw": 0.223726,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
@@ -878,7 +940,7 @@
                   "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 3,
+                  "m_cameraHidePlayers": 1,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -888,8 +950,12 @@
                   "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [],
-                  "m_dialogAnimationList": [],
+                  "m_npcStandInList": [
+                    "LM_Standin_Shadoe_PrecinctRoom"
+                  ],
+                  "m_dialogAnimationList": [
+                    "0|LM_Standin_Shadoe_PrecinctRoom|Gen_Dial_01|4"
+                  ],
                   "m_dialogTurningList": [],
                   "m_npcYawOffsetInDegrees": 0,
                   "m_allowPlayerToMove": false,
@@ -930,13 +996,13 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "",
+                  "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 2,
-                  "m_cameraOffsetX": 0,
-                  "m_cameraOffsetY": 0,
-                  "m_cameraOffsetZ": 0,
-                  "m_pitch": 0,
-                  "m_yaw": 0,
+                  "m_cameraOffsetX": 5841.11,
+                  "m_cameraOffsetY": 1658.826,
+                  "m_cameraOffsetZ": -1305.933,
+                  "m_pitch": 0.15,
+                  "m_yaw": 0.102193,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
@@ -945,7 +1011,7 @@
                   "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 3,
+                  "m_cameraHidePlayers": 1,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -955,8 +1021,12 @@
                   "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [],
-                  "m_dialogAnimationList": [],
+                  "m_npcStandInList": [
+                    "LM_Standin_Dasein_Precinct"
+                  ],
+                  "m_dialogAnimationList": [
+                    "0|LM_Standin_Dasein_Precinct|Gen_Dial_01|4"
+                  ],
                   "m_dialogTurningList": [],
                   "m_npcYawOffsetInDegrees": 0,
                   "m_allowPlayerToMove": false,
@@ -989,7 +1059,7 @@
         ]
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Location_Universal.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],

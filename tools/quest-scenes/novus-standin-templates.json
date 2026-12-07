@@ -1,0 +1,530 @@
+{
+  "1488275": {
+    "Object": "KM_StandIn_CopyQhat",
+    "Display": "NPCs_01749051"
+  },
+  "1488316": {
+    "Object": "KM_StandIn_QuakeCharmer",
+    "Display": "WizardNPC_00000882"
+  },
+  "1513124": {
+    "Object": "KM_StandIn_JudgeVeg",
+    "Display": "NPCs_01749058"
+  },
+  "1520452": {
+    "Object": "NV_Standin_Megrim",
+    "Display": "NPCs_01749255"
+  },
+  "1520454": {
+    "Object": "NV_Standin_Fuzhi",
+    "Display": "NPCs_01749257"
+  },
+  "1520465": {
+    "Object": "NV_Standin_CabalSoldier",
+    "Display": "NPCs_01749265"
+  },
+  "1520468": {
+    "Object": "NV_Standin_PingouinGuard",
+    "Display": "NPCs_01749268"
+  },
+  "1520469": {
+    "Object": "NV_Standin_PingouinGuard-B",
+    "Display": "NPCs_01749268"
+  },
+  "1520518": {
+    "Object": "NV_Standin_RevCaptain",
+    "Display": "NPCs_01749277"
+  },
+  "1520519": {
+    "Object": "NV_Standin_CitizenPatrol",
+    "Display": "NPCs_01749276"
+  },
+  "1520535": {
+    "Object": "NV_Standin_CabalSoldier-B",
+    "Display": "NPCs_01749286"
+  },
+  "1520536": {
+    "Object": "NV_Standin_CabalSoldier-C",
+    "Display": "NPCs_01749286"
+  },
+  "1520538": {
+    "Object": "NV_Standin_AvantGuard",
+    "Display": "NPCs_01749285"
+  },
+  "1520539": {
+    "Object": "NV_Standin_PersonOne",
+    "Display": "NPCs_01749292"
+  },
+  "1520540": {
+    "Object": "NV_Standin_PersonOne-B",
+    "Display": "NPCs_01749292"
+  },
+  "1520547": {
+    "Object": "NV_Standin_Oiseau",
+    "Display": "NPCs_01749288"
+  },
+  "1520548": {
+    "Object": "NV_Standin_Rententen",
+    "Display": "NPCs_01749287"
+  },
+  "1520556": {
+    "Object": "NV_Standin_Maxine",
+    "Display": "NPCs_01749309"
+  },
+  "1520558": {
+    "Object": "NV_StandIn_ValencianGuard",
+    "Display": "WizardNPC_00001084"
+  },
+  "1520561": {
+    "Object": "NV_StandIn_MonquistanGuard",
+    "Display": "WizardNPC_00001087"
+  },
+  "1529179": {
+    "Object": "NV-StandIn-STONE_MooBu_01",
+    "Display": "NPCs_01749254"
+  },
+  "1529180": {
+    "Object": "NV-StandIn-STONE_AberrantTung-Ak_01",
+    "Display": "NPCs_01749305"
+  },
+  "1529181": {
+    "Object": "NV-StandIn-STONE_GoldenTung_01",
+    "Display": "NPCs_01749306"
+  },
+  "1529183": {
+    "Object": "NV-StandIn-STONE_GoldenTung_02",
+    "Display": "NPCs_01749306"
+  },
+  "1546240": {
+    "Object": "NV-Standin-Timothy",
+    "Display": ""
+  },
+  "1546251": {
+    "Object": "NV-Standin-MooBu",
+    "Display": "WC-NPCs_00002623"
+  },
+  "1546252": {
+    "Object": "NV-Standin-MooBu-02",
+    "Display": "NPCs_01749254"
+  },
+  "1546253": {
+    "Object": "NV-Standin-DogOfWar",
+    "Display": ""
+  },
+  "1546254": {
+    "Object": "NV-Standin-MooBu-03",
+    "Display": "WC-NPCs_00002623"
+  },
+  "1546259": {
+    "Object": "NV-Standin-MooBu-04",
+    "Display": "WC-NPCs_00002623"
+  },
+  "1546263": {
+    "Object": "NV-Standin-GeneralBooth",
+    "Display": "WC-NPCs_00002632"
+  },
+  "1546266": {
+    "Object": "NV-Standin-NavalOfficer",
+    "Display": ""
+  },
+  "1546290": {
+    "Object": "NV-Standin-PhileasDogg",
+    "Display": ""
+  },
+  "1546300": {
+    "Object": "NV-Standin-RoyalGuard",
+    "Display": ""
+  },
+  "1546301": {
+    "Object": "NV-Standin-PingouinRevolutionary",
+    "Display": ""
+  },
+  "1546303": {
+    "Object": "NV-Standin-NavalOfficer02",
+    "Display": ""
+  },
+  "1546321": {
+    "Object": "NV-Standin-Tung-Ak",
+    "Display": ""
+  },
+  "1546389": {
+    "Object": "NV-Standin-Irk",
+    "Display": ""
+  },
+  "1546410": {
+    "Object": "NV-Standin-CatOfWarAberrant",
+    "Display": ""
+  },
+  "1546411": {
+    "Object": "NV-Standin-DogOfWarAberrant",
+    "Display": ""
+  },
+  "1562161": {
+    "Object": "NV_Standin_Basil",
+    "Display": "NPCs_01749249"
+  },
+  "1562162": {
+    "Object": "NV_Standin_DemonMonkey",
+    "Display": "NPCs_01749250"
+  },
+  "1562163": {
+    "Object": "NV_Standin_DogofWarPN",
+    "Display": "NPCs_01749251"
+  },
+  "1562169": {
+    "Object": "NV_Standin_PingouinNegotiator",
+    "Display": "NPCs_01749252"
+  },
+  "1562175": {
+    "Object": "NV_Standin_MonqSoldier",
+    "Display": "WizardNPC_00001063"
+  },
+  "1562180": {
+    "Object": "NV_Standin_Weiler",
+    "Display": "WizardNPC_00001069"
+  },
+  "1562181": {
+    "Object": "NV_Standin_NavalOfficer",
+    "Display": "WizardNPC_00001070"
+  },
+  "1562182": {
+    "Object": "NV_Standin_PingouinRevolutionary",
+    "Display": "WizardNPC_00001071"
+  },
+  "1562187": {
+    "Object": "NV_Standin_Ramsey",
+    "Display": "NPCs_01749270"
+  },
+  "1562190": {
+    "Object": "NV_Standin_Ponce",
+    "Display": "WizardNPC_00001043"
+  },
+  "1562209": {
+    "Object": "NV_Standin_DonManzana",
+    "Display": "WizardNPC_00001045"
+  },
+  "1562223": {
+    "Object": "NV_Standin_Fernanda",
+    "Display": "WizardNPC_00001044"
+  },
+  "1562228": {
+    "Object": "NV_Standin_ManticorePN_A",
+    "Display": "WizardNPC_00001062"
+  },
+  "1562231": {
+    "Object": "NV_Standin_Spy",
+    "Display": "WizardNPC_00001058"
+  },
+  "1562277": {
+    "Object": "NV_Standin_MonqLieutenant",
+    "Display": "WizardNPC_00001051"
+  },
+  "1562280": {
+    "Object": "NV_Standin_Mario",
+    "Display": "WizardNPC_00001053"
+  },
+  "1562285": {
+    "Object": "NV_Standin_Argento",
+    "Display": "WizardNPC_00001052"
+  },
+  "1562292": {
+    "Object": "NV_Standin_Pesca",
+    "Display": "WizardNPC_00001068"
+  },
+  "1562293": {
+    "Object": "NV_Standin_AberrantMarleybonian",
+    "Display": "WizardMobs_00004245"
+  },
+  "1575039": {
+    "Object": "NV_Standin_Dasein_TungAk_01",
+    "Display": "WizardNPC_00000930"
+  },
+  "1575044": {
+    "Object": "NV_Standin_Dasein_Maulwurf_01",
+    "Display": "WizardNPC_00000930"
+  },
+  "1575045": {
+    "Object": "NV_Standin_Dasein_CopyQhat_01",
+    "Display": "WizardNPC_00000930"
+  },
+  "1575046": {
+    "Object": "NV_Standin_Dasein_JudgeVeg_01",
+    "Display": "WizardNPC_00000930"
+  },
+  "1575047": {
+    "Object": "NV_Standin_Dasein_QuakeCharmer_01",
+    "Display": "WizardNPC_00000930"
+  },
+  "1575048": {
+    "Object": "NV_Standin_Dasein_Nana_01",
+    "Display": "WizardNPC_00000930"
+  },
+  "1575059": {
+    "Object": "NV_Standin_Dasein_Isobel_01",
+    "Display": "WizardNPC_00000930"
+  },
+  "1575060": {
+    "Object": "NV_Standin_Dasein_Maxine_01",
+    "Display": "WizardNPC_00000930"
+  },
+  "1575061": {
+    "Object": "NV_Standin_Dasein_Contessa_01",
+    "Display": "WizardNPC_00000930"
+  },
+  "1575062": {
+    "Object": "NV_Standin_Dasein_Mario_01",
+    "Display": "WizardNPC_00000930"
+  },
+  "1575063": {
+    "Object": "NV_Standin_Dasein_Manzana_01",
+    "Display": "WizardNPC_00000930"
+  },
+  "1575064": {
+    "Object": "NV_Standin_Dasein_BabyPonce_01",
+    "Display": "WizardNPC_00000930"
+  },
+  "1575076": {
+    "Object": "NV_Standin_Dasein_Scion_01",
+    "Display": "WizardNPC_00000930"
+  },
+  "1575079": {
+    "Object": "NV_Standin_Dasein_Rottingham_01",
+    "Display": "WizardNPC_00000930"
+  },
+  "1575080": {
+    "Object": "NV_Standin_Dasein_LemuriaFormB_01",
+    "Display": "WizardNPC_00000930"
+  },
+  "1575118": {
+    "Object": "NV_StandIn_RoyalGuard_01",
+    "Display": "WizardNPC_00001093"
+  },
+  "1575122": {
+    "Object": "NV_Standin_Manticore_01",
+    "Display": "WizardNPC_00001090"
+  },
+  "1575124": {
+    "Object": "NV_StandIn_PingouinCitizen_01",
+    "Display": "NPCs_01749263"
+  },
+  "1575129": {
+    "Object": "NV_StandIn_Chronomonger_01",
+    "Display": "WizardMobs_00004236"
+  },
+  "1575142": {
+    "Object": "NV_StandIn_AmbassadorRaoul_01",
+    "Display": "NPCs_01749303"
+  },
+  "1575156": {
+    "Object": "NV_Standin_Dasein-AberrantManticore_01",
+    "Display": "WizardNPC_00000930"
+  },
+  "1575157": {
+    "Object": "NV_Standin_Megrim_02",
+    "Display": "NPCs_01749255"
+  },
+  "1575160": {
+    "Object": "NV_Standin_PingouinGuard-C",
+    "Display": "NPCs_01749268"
+  },
+  "1575161": {
+    "Object": "NV_Standin_Ponce_02",
+    "Display": "WizardNPC_00001043"
+  },
+  "1575162": {
+    "Object": "NV_Standin_Ponce_03",
+    "Display": "WizardNPC_00001043"
+  },
+  "1575163": {
+    "Object": "NV_Standin_Ponce_04",
+    "Display": "WizardNPC_00001043"
+  },
+  "1575168": {
+    "Object": "NV_Standin_Ponce_05",
+    "Display": "WizardNPC_00001043"
+  },
+  "1575170": {
+    "Object": "NV_Standin_Monquistan_Guard",
+    "Display": "WizardNPC_00001087"
+  },
+  "1575171": {
+    "Object": "NV_StandIn_Monquistan_Guardian_01",
+    "Display": "WizardNPC_00001087"
+  },
+  "1575176": {
+    "Object": "NV_Standin_ManticorePN_C",
+    "Display": "WizardNPC_00001062"
+  },
+  "1575177": {
+    "Object": "NV_Standin_ManticorePN_D",
+    "Display": "WizardNPC_00001062"
+  },
+  "1575179": {
+    "Object": "NV_Standin_Monquistan_Guard_02",
+    "Display": "WizardNPC_00001087"
+  },
+  "1575180": {
+    "Object": "NV_Standin_Monquistan_Guard_03",
+    "Display": "WizardNPC_00001087"
+  },
+  "1575181": {
+    "Object": "NV_Standin_Monquistan_Guard_04",
+    "Display": "WizardNPC_00001087"
+  },
+  "1575189": {
+    "Object": "NV_StandIn_Dasein_AberrantUnicorn_01",
+    "Display": "WizardNPC_00000930"
+  },
+  "1575200": {
+    "Object": "NV_StandIn_TheManticore_01",
+    "Display": "NPCs_01749314"
+  },
+  "1575201": {
+    "Object": "NV_Standin_Dasein_AberrantMaxine_01",
+    "Display": "WizardNPC_00000930"
+  },
+  "1575271": {
+    "Object": "NV_StandIn_NigelScruffington",
+    "Display": "NPCs_01749304"
+  },
+  "1583000": {
+    "Object": "NV_Standin_FollicleFalcon",
+    "Display": ""
+  },
+  "1583005": {
+    "Object": "NV-Standin-IrkFetching",
+    "Display": ""
+  },
+  "1608042": {
+    "Object": "NV_StandIn_ErasmusSnifflesworth",
+    "Display": ""
+  },
+  "1608246": {
+    "Object": "MS-StandIn-StringCasterFuzhi-Dasein",
+    "Display": "NPCs_01749368"
+  },
+  "1608247": {
+    "Object": "NV_Standin_DogTracy",
+    "Display": "WizardNPC_00000943"
+  },
+  "1608248": {
+    "Object": "NV-Standin-DuckSavage",
+    "Display": "WizardNPC_00000929"
+  },
+  "1608249": {
+    "Object": "NV_Standin_BuckGordon",
+    "Display": "WizardNPC_00000935"
+  },
+  "1608250": {
+    "Object": "NV-StandIn-StallionQuartermane",
+    "Display": "NPCs_01749127"
+  },
+  "1608272": {
+    "Object": "NV-StandIn-JudgeVeg-Dasein",
+    "Display": "NPCs_01749137"
+  },
+  "1608274": {
+    "Object": "NV-StandIn-Mandar",
+    "Display": ""
+  },
+  "1608275": {
+    "Object": "NV-StandIn-Mandar-B",
+    "Display": ""
+  },
+  "1608276": {
+    "Object": "NV-StandIn-DogTracy",
+    "Display": ""
+  },
+  "1608277": {
+    "Object": "NV-StandIn-DogTracy-B",
+    "Display": ""
+  },
+  "1608278": {
+    "Object": "NV-StandIn-TheBantam",
+    "Display": ""
+  },
+  "1608279": {
+    "Object": "NV-StandIn-TheBantam-B",
+    "Display": ""
+  },
+  "1608280": {
+    "Object": "NV-StandIn-SolomonCrane",
+    "Display": ""
+  },
+  "1608281": {
+    "Object": "NV-StandIn-SolomonCrane-B",
+    "Display": ""
+  },
+  "1608442": {
+    "Object": "NV-StandIn-CitizenDoomsayer",
+    "Display": ""
+  },
+  "1608443": {
+    "Object": "NV-StandIn-CitizenDoomsayer-B",
+    "Display": ""
+  },
+  "1608444": {
+    "Object": "NV-StandIn-DogTracy-C",
+    "Display": ""
+  },
+  "1608445": {
+    "Object": "NV-StandIn-Mandar-C",
+    "Display": ""
+  },
+  "1608456": {
+    "Object": "NV-StandIn-MasterDuelist",
+    "Display": ""
+  },
+  "1608457": {
+    "Object": "NV-StandIn-TheBantam-C",
+    "Display": ""
+  },
+  "1608458": {
+    "Object": "NV-StandIn-SolomonCrane-C",
+    "Display": ""
+  },
+  "1608459": {
+    "Object": "NV-StandIn-MagusMonquistador",
+    "Display": ""
+  },
+  "1608460": {
+    "Object": "NV-StandIn-MagusMonquistador-B",
+    "Display": ""
+  },
+  "1608461": {
+    "Object": "NV-StandIn-MagusMonquistador-C",
+    "Display": ""
+  },
+  "1608462": {
+    "Object": "NV-StandIn-MagusMonquistador-D",
+    "Display": ""
+  },
+  "1608484": {
+    "Object": "KM_StandIn_JudgeVeg02",
+    "Display": "NPCs_01749058"
+  },
+  "1624005": {
+    "Object": "NV-StandIn-Dasein_v3",
+    "Display": "NPCs_01749368"
+  },
+  "1717144": {
+    "Object": "LM-StandIn-BrainFog",
+    "Display": "WizardNPC_00001297"
+  },
+  "1717149": {
+    "Object": "LM-AH-StandIn-SuppressedMemory",
+    "Display": "WizardNPC_00001325"
+  },
+  "1779202": {
+    "Object": "NV-StandIn-Dasein-01",
+    "Display": "NPCs_01749368"
+  },
+  "1779203": {
+    "Object": "NV-StandIn-Dasein-02",
+    "Display": "NPCs_01749368"
+  },
+  "1779204": {
+    "Object": "NV-StandIn-Dasein-03",
+    "Display": "NPCs_01749368"
+  }
+}

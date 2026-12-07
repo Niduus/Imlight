@@ -514,7 +514,7 @@
       "m_autoComplete": false,
       "m_dialogList": null,
       "m_noQuestHelper": false,
-      "m_destinationZone": "",
+      "m_destinationZone": "Darkmoor/Interiors/DM_Z01I06_EastonHouseDayEncounter",
       "m_locationName": "Graveholm",
       "m_goalName": "3_WizardQuestGoals00000349",
       "m_goalTitle": "WizardQuestGoals_00000349",
@@ -905,7 +905,7 @@
       "m_autoComplete": false,
       "m_dialogList": null,
       "m_noQuestHelper": false,
-      "m_destinationZone": "",
+      "m_destinationZone": "Darkmoor/Interiors/DM_Z01I06_EastonHouseDayEncounter",
       "m_locationName": "Graveholm",
       "m_goalName": "5_WizardQuestGoalsExplore",
       "m_goalTitle": "WizardQuestGoals_Explore",
@@ -1045,7 +1045,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Art_Quest_Photomancy.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "DM_GRAVE_Photomancy_Object_Enc-001 instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,

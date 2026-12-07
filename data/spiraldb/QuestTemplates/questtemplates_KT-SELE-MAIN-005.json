@@ -967,7 +967,60 @@
                   "m_meetsRequirements": true,
                   "m_secondaryCameraInitalDelay": 0,
                   "m_displayButtonsOnTimedDialog": false
-                },
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "m_goalRequirements": null,
+      "m_tallyCounter": {
+        "m_percentChance": 1.0,
+        "m_descriptor": "Celestial Pyramid",
+        "m_descriptor2": "",
+        "m_count": 0,
+        "m_tallyResults": {
+          "m_results": []
+        }
+      },
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Use_Sigil_4_Player.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_dialogList": null,
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Krokotopia/KT_Selenopolis/Interiors/KT_Z04_Pyramid",
+      "m_locationName": "Selenopolis",
+      "m_goalName": "1_WizardQuestGoals00000274",
+      "m_goalTitle": "WizardQuestGoals_00000274",
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_zoneEntry": true,
+      "m_zoneTag": "Krokotopia/KT_Selenopolis/Interiors/KT_Z04_Pyramid",
+      "m_proximityTag": "",
+      "m_zoneExit": false
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 606539207,
+      "m_goalUnderway": null,
+      "m_hyperlink": null,
+      "m_completeText": null,
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 1
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
+            "m_dialogPrefix": "",
+            "m_activePersona": "",
+            "m_registryEntry": "",
+            "m_dialog": {
+              "m_dialogTag": "Hyperlink",
+              "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                   "m_personaName": "",
@@ -1101,7 +1154,61 @@
                   "m_meetsRequirements": true,
                   "m_secondaryCameraInitalDelay": 0,
                   "m_displayButtonsOnTimedDialog": false
-                },
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "m_goalRequirements": null,
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonMoon_MOB.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_dialogList": null,
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Krokotopia/KT_Selenopolis/Interiors/KT_Z04_Pyramid",
+      "m_locationName": "KT_Z04_Pyramid",
+      "m_goalName": "Goal 2",
+      "m_goalTitle": "WizardQuestGoals_Kill",
+      "m_goalType": "GOAL_TYPE_BOUNTY",
+      "m_bountyTotal": 1,
+      "m_bountyType": "BT_MOB_KILL",
+      "m_npcAdjectives": [
+        "KT_SE_Duck_Moon_A_01.AdjRef"
+      ],
+      "m_tallyCounter": {
+        "m_percentChance": 1.0,
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00004689",
+        "m_count": 1,
+        "m_tallyResults": {
+          "m_results": []
+        }
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 640093639,
+      "m_goalUnderway": null,
+      "m_hyperlink": null,
+      "m_completeText": null,
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 1
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
+            "m_dialogPrefix": "",
+            "m_activePersona": "",
+            "m_registryEntry": "",
+            "m_dialog": {
+              "m_dialogTag": "Hyperlink",
+              "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                   "m_personaName": "",
@@ -1116,22 +1223,22 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "",
+                  "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 2,
-                  "m_cameraOffsetX": 0,
-                  "m_cameraOffsetY": 0,
-                  "m_cameraOffsetZ": 0,
-                  "m_pitch": 0,
-                  "m_yaw": 0,
+                  "m_cameraOffsetX": 25808.022,
+                  "m_cameraOffsetY": -2711.122,
+                  "m_cameraOffsetZ": 3532.271,
+                  "m_pitch": 0.15,
+                  "m_yaw": 1.680792,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z04_Pyramid",
+                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/KT_Z04_Selenopolis",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 3,
+                  "m_cameraHidePlayers": 1,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -1141,8 +1248,12 @@
                   "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [],
-                  "m_dialogAnimationList": [],
+                  "m_npcStandInList": [
+                    "KT-StandIn-Holo-Khonsu_Balcony"
+                  ],
+                  "m_dialogAnimationList": [
+                    "0|KT-StandIn-Holo-Khonsu_Balcony|Gen_Dial_01|4"
+                  ],
                   "m_dialogTurningList": [],
                   "m_npcYawOffsetInDegrees": 0,
                   "m_allowPlayerToMove": false,
@@ -1183,22 +1294,22 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "",
+                  "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 2,
-                  "m_cameraOffsetX": 0,
-                  "m_cameraOffsetY": 0,
-                  "m_cameraOffsetZ": 0,
-                  "m_pitch": 0,
-                  "m_yaw": 0,
+                  "m_cameraOffsetX": 21780.667,
+                  "m_cameraOffsetY": -2606.346,
+                  "m_cameraOffsetZ": 3014.503,
+                  "m_pitch": 0.15,
+                  "m_yaw": 1.697575,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z04_Pyramid",
+                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/KT_Z04_Selenopolis",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 3,
+                  "m_cameraHidePlayers": 1,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -1208,8 +1319,12 @@
                   "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [],
-                  "m_dialogAnimationList": [],
+                  "m_npcStandInList": [
+                    "KT-StandIn-Istar_Balcony1"
+                  ],
+                  "m_dialogAnimationList": [
+                    "0|KT-StandIn-Istar_Balcony1|Gen_Dial_01|4"
+                  ],
                   "m_dialogTurningList": [],
                   "m_npcYawOffsetInDegrees": 0,
                   "m_allowPlayerToMove": false,
@@ -1242,82 +1357,7 @@
         ]
       },
       "m_goalRequirements": null,
-      "m_tallyCounter": {
-        "m_percentChance": 1.0,
-        "m_descriptor": "Celestial Pyramid",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Use_Sigil_4_Player.dds",
-      "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": false,
-      "m_autoComplete": false,
-      "m_dialogList": null,
-      "m_noQuestHelper": false,
-      "m_destinationZone": "Krokotopia/KT_Selenopolis/Interiors/KT_Z04_Pyramid",
-      "m_locationName": "Selenopolis",
-      "m_goalName": "1_WizardQuestGoals00000274",
-      "m_goalTitle": "WizardQuestGoals_00000274",
-      "m_goalType": "GOAL_TYPE_WAYPOINT",
-      "m_zoneEntry": true,
-      "m_zoneTag": "Krokotopia/KT_Selenopolis/Interiors/KT_Z04_Pyramid",
-      "m_proximityTag": "",
-      "m_zoneExit": false
-    },
-    {
-      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 606539207,
-      "m_goalUnderway": null,
-      "m_hyperlink": null,
-      "m_completeText": null,
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_goalRequirements": null,
-      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonMoon_MOB.dds",
-      "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": false,
-      "m_autoComplete": false,
-      "m_dialogList": null,
-      "m_noQuestHelper": false,
-      "m_destinationZone": "Krokotopia/KT_Selenopolis/Interiors/KT_Z04_Pyramid",
-      "m_locationName": "KT_Z04_Pyramid",
-      "m_goalName": "Goal 2",
-      "m_goalTitle": "WizardQuestGoals_Kill",
-      "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_bountyTotal": 1,
-      "m_bountyType": "BT_MOB_KILL",
-      "m_npcAdjectives": [
-        "KT_SE_Duck_Moon_A_01.AdjRef"
-      ],
-      "m_tallyCounter": {
-        "m_percentChance": 1.0,
-        "m_descriptor": "",
-        "m_descriptor2": "WizardMobs_00004689",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      }
-    },
-    {
-      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 640093639,
-      "m_goalUnderway": null,
-      "m_hyperlink": null,
-      "m_completeText": null,
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Location_Universal.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -1336,7 +1376,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Selenopolis",
+        "m_descriptor": "KT_Z04_Selenopolis",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -1360,50 +1400,7 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": [
-          {
-            "m_dialogTag": "Completion",
-            "m_dialogEntries": [
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KT-SE-SELE-NPC-14_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "All our work led only to destruction. While I was away... our settlement was destroyed. By the risen legend, the so-called Storm Titan.",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Celestian_Khonsu_B_NPC.dds",
-                "m_soundFile": "Sound/1.560_Dialogue/Holo-Khonsu_KT-SELE_002.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1624067,
-                "m_cameraName": ""
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KT-SE-SELE-NPC-14_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "I tried to fight it, to seek... vengeance. But I was... inadequate. My ship was hurled across the skies. It was all I could do to steer it here.",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Celestian_Khonsu_B_NPC.dds",
-                "m_soundFile": "Sound/1.560_Dialogue/Holo-Khonsu_KT-SELE_003.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1624067,
-                "m_cameraName": ""
-              }
-            ]
-          }
-        ]
-      },
+      "m_dialogList": null,
       "m_noQuestHelper": false,
       "m_destinationZone": "Krokotopia/KT_Selenopolis/KT_Z04_Selenopolis",
       "m_locationName": "KT_Z04_Selenopolis",
@@ -1497,7 +1494,7 @@
       "m_requiredORCount": 1
     }
   ],
-  "m_questLevel": 169,
+  "m_questLevel": 1,
   "m_questRepeat": 0,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
@@ -1518,7 +1515,7 @@
             "m_requirements": null,
             "m_dialog": "Everyone's safe. For now.",
             "m_picture": "GUI/NpcPortraits/Human_Mellori_C_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Mellori_KT-SELE_040.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Mellori_KT-SELE_040.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634342,
@@ -1526,7 +1523,7 @@
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KT-SE-SELE-NPC-04_Persona",
+            "m_personaName": "KT-SE-Ozzy_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -1535,15 +1532,15 @@
             "m_requirements": null,
             "m_dialog": "Not until we deal with this Khonsu.",
             "m_picture": "GUI/NpcPortraits/Portrait_Skull_King_A_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Ozzy_KT-SELE_011.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Ozzy_KT-SELE_011.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1634361,
+            "m_actorTemplateID": 1656133,
             "m_cameraName": ""
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KT-SE-SELE-NPC-05_Persona",
+            "m_personaName": "KT-SE-MARK-NPC01_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -1552,10 +1549,10 @@
             "m_requirements": null,
             "m_dialog": "Da. We crush Moon Man, then all go for stroganoff.",
             "m_picture": "GUI/NpcPortraits/Portrait_Bear_Strongman_A_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Ivan_KT-SELE_021.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Ivan_KT-SELE_021.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1634362,
+            "m_actorTemplateID": 1560925,
             "m_cameraName": ""
           },
           {
@@ -1569,7 +1566,7 @@
             "m_requirements": null,
             "m_dialog": "I know not what this stroganoff is, but-",
             "m_picture": "GUI/NpcPortraits/Portrait_Mice_Knight_A_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Dyvim_Whitehart_KT-SELE_037.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Dyvim_Whitehart_KT-SELE_037.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 0,
@@ -1586,7 +1583,7 @@
             "m_requirements": null,
             "m_dialog": "It is like a soup, but made of mustard.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Horse_Explorer_A_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Stallion_Quartermane_KT-SELE_009.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Stallion_Quartermane_KT-SELE_009.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634364,
@@ -1603,7 +1600,7 @@
             "m_requirements": null,
             "m_dialog": "Maybe something else then?",
             "m_picture": "GUI/NpcPortraits/Portrait_Djinn_MageF_A_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Istar_KT-SELE_011.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Istar_KT-SELE_011.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1594441,
@@ -1611,7 +1608,7 @@
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KT-SE-SELE-NPC-09_Persona",
+            "m_personaName": "KT-SE-Pork_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -1620,10 +1617,10 @@
             "m_requirements": null,
             "m_dialog": "Well, hello there. My name's Captain James T. Pork. The T stands for \"terribly nice to meet you.\"",
             "m_picture": "GUI/NpcPortraits/Portrait_Pig_Captain_A_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Pork_KT-SELE_026.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Pork_KT-SELE_026.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1634366,
+            "m_actorTemplateID": 1656132,
             "m_cameraName": ""
           },
           {
@@ -1637,7 +1634,7 @@
             "m_requirements": null,
             "m_dialog": "Uh-huh.",
             "m_picture": "GUI/NpcPortraits/Portrait_Djinn_MageF_A_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Istar_KT-SELE_012.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Istar_KT-SELE_012.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1594441,
@@ -1645,7 +1642,7 @@
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KT-SE-SELE-NPC-10_Persona",
+            "m_personaName": "KT-SE-GARD-NPC04_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -1654,10 +1651,10 @@
             "m_requirements": null,
             "m_dialog": "Can I assume we're staying out here while the Wizard does all the heroics?",
             "m_picture": "GUI/NpcPortraits/Art_Portrait_Boy_Life02.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Ceren_Nightchant_KT-SELE_008.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Ceren_Nightchant_KT-SELE_008.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1634367,
+            "m_actorTemplateID": 1594478,
             "m_cameraName": ""
           },
           {
@@ -1671,10 +1668,49 @@
             "m_requirements": null,
             "m_dialog": "You guys are. But I'm going with. Pork, you hold the fort. Come on, Wizard, let's slap this Khonsu straight back to the Moon.",
             "m_picture": "GUI/NpcPortraits/Human_Mellori_C_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Mellori_KT-SELE_041.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Mellori_KT-SELE_041.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634342,
+            "m_cameraName": ""
+          }
+        ]
+      },
+      {
+        "m_dialogTag": "Complete",
+        "m_dialogEntries": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "KT-SE-SELE-NPC-14_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": null,
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_requirements": null,
+            "m_dialog": "All our work led only to destruction. While I was away... our settlement was destroyed. By the risen legend, the so-called Storm Titan.",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Celestian_Khonsu_B_NPC.dds",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Holo-Khonsu_KT-SELE_002.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 1624067,
+            "m_cameraName": ""
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "KT-SE-SELE-NPC-14_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": null,
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_requirements": null,
+            "m_dialog": "I tried to fight it, to seek... vengeance. But I was... inadequate. My ship was hurled across the skies. It was all I could do to steer it here.",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Celestian_Khonsu_B_NPC.dds",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Holo-Khonsu_KT-SELE_003.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 1624067,
             "m_cameraName": ""
           }
         ]

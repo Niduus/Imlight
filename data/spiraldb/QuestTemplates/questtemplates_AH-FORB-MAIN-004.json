@@ -31,7 +31,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/Buttons/Button_Cantrips.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH_AH-FORB-MAIN-004_Goal01_01 instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,

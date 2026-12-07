@@ -268,6 +268,12 @@ internal static class QuestLeftovers {
         var from = fights[won];
         var to = won + 1 < fights.Count ? fights[won + 1] : double.MaxValue;
 
+        // A trigger that waits only on events nothing posts never fires, so the objects it names are not left to it: the
+        // Bass Chamber's doors open on "OpenDoor01" and "OpenDoor02", which live's encounter steps post and the rebuilt
+        // quest (LM-TELOS-ENC-001) does not.
+        var posted = results.OfType<ResPostEvent>().Select(r => (string)r.m_eventName).Concat(QuestPostedEvents())
+            .Where(e => !string.IsNullOrEmpty(e)).ToHashSet(StringComparer.OrdinalIgnoreCase);
+        results = triggers.Where(t => !WaitsOnNothing(t, posted)).SelectMany(t => t.m_results?.m_results ?? []).Where(r => r is not null).ToList();
         var named = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         foreach (var r in results) {
             if (r is ResRemoveTriggerObject rm) named.Add(Norm((string)rm.m_triggerObjName));
@@ -328,7 +334,9 @@ internal static class QuestLeftovers {
         "collision", "collide", "blocker", "block", "blocking", "instance", "object", "quest", "item", "use", "the", "and",
         "of", "int", "ext", "anim", "fx", "state", "states", "trigger", "volume", "npc", "mob", "new", "old", "big", "small",
     };
-    private static readonly Regex s_wallWord = new("collision|blocker|barrier", RegexOptions.IgnoreCase | RegexOptions.Compiled);
+    // Also "block" and a "Col" of its own: the Wellspring's LM_ComplexBlock_Col (and LM_CombelxBlock_Col) is the wall behind
+    // LM_ComplexBlocker, so the door opened past the won fight while its wall stayed.
+    private static readonly Regex s_wallWord = new(@"collision|blocker|barrier|block|(^|[_\- ])col($|[_\- \d])", RegexOptions.IgnoreCase | RegexOptions.Compiled);
     private static readonly Regex s_words =new("[A-Z]+(?![a-z])|[A-Z]?[a-z]+|\\d+", RegexOptions.Compiled);
 
     private static HashSet<string> NameWords(string name) {
@@ -468,6 +476,47 @@ internal static class QuestLeftovers {
     }
 
     /// <summary>Tags any quest names in its results or steps: those objects are the quest's to change.</summary>
+    // Events the game or the server raises on its own, which no result posts.
+    private static readonly HashSet<string> s_raisedEvents = new(StringComparer.OrdinalIgnoreCase) {
+        "StartZone", "EnterZone", "ExitZone", "Monster_Killed", "QuestStateChanged", "ExplodeIt", "AZ-SkyPillarRise",
+    };
+    private static readonly Regex s_questCode = new(@"[A-Z]{2,4}-[A-Za-z0-9]+-", RegexOptions.Compiled);
+
+    /// <summary>Whether every event a trigger fires on is one nothing posts: not raised by the game or the server (an
+    /// entered volume, a state change, a step's own event), and posted by no result of the zone or of any quest.</summary>
+    private static bool WaitsOnNothing(Trigger trigger, HashSet<string> posted)
+        => trigger.m_fireEvents is { Count: > 0 } fires && fires.All(f => {
+            var e = (string)f ?? "";
+            return e.Length > 0 && !posted.Contains(e) && !s_raisedEvents.Contains(e) && !e.Contains('.')
+                   && !e.StartsWith("Enter_", StringComparison.OrdinalIgnoreCase) && !e.StartsWith("Exit_", StringComparison.OrdinalIgnoreCase)
+                   && !e.StartsWith("CLIENTEVENT", StringComparison.OrdinalIgnoreCase) && !s_questCode.IsMatch(e);
+        });
+
+    private static Tuple<int, HashSet<string>> s_questPosted;
+
+    /// <summary>Every event a quest's results post.</summary>
+    private static HashSet<string> QuestPostedEvents() {
+        var version = QuestOptions.Version;
+        var cached = s_questPosted;
+        if (cached is not null && cached.Item1 == version) return cached.Item2;
+        var events = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        void Results(ResultList list) {
+            foreach (var r in list?.m_results ?? []) {
+                if (r is ResPostEvent post && (string)post.m_eventName is { Length: > 0 } name) events.Add(name);
+            }
+        }
+        foreach (var quest in QuestTemplateCollection.GetAllQuests()) {
+            if (quest is null) continue;
+            Results(quest.m_startResults);
+            Results(quest.m_endResults);
+            foreach (var goal in quest.m_goals ?? []) {
+                if (goal is not null) Results(goal.m_completeResults);
+            }
+        }
+        s_questPosted = Tuple.Create(version, events);
+        return events;
+    }
+
     private static HashSet<string> QuestTouchedTags() {
         var version = QuestOptions.Version;
         var cached = s_questTouched;

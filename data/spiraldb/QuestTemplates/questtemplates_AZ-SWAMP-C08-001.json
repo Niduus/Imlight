@@ -2,13 +2,14 @@
   "$type": "Imcodec.ObjectProperty.TypeCache.QuestTemplate, Imcodec.ObjectProperty",
   "m_questName": "AZ-SWAMP-C08-001",
   "m_questNameID": 0,
-  "m_questTitle": "Floodland",
+  "m_questTitle": "QuestTitle_AB2DF",
   "m_questInfo": "",
   "m_questPrep": "",
   "m_questUnderway": "",
   "m_questComplete": "",
   "m_startGoals": [
-    "1_WizardQuestGoalsKillCollect"
+    "Goal",
+    "Goal 1"
   ],
   "m_goals": [
     {
@@ -18,28 +19,24 @@
       ],
       "m_bountyTotal": 3,
       "m_bountyType": "BT_MOB_KILL",
-      "m_goalName": "1_WizardQuestGoalsKillCollect",
+      "m_goalName": "Goal",
       "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_KillCollect",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
       "m_tallyCounter": {
-        "m_percentChance": 80,
-        "m_descriptor": "Night Weaver Cloak",
-        "m_descriptor2": "Night Weaver",
-        "m_count": 3,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_percentChance": 40,
+        "m_descriptor": "WizQstAB2DF_00000004",
+        "m_descriptor2": "WizardMobs_00001405",
+        "m_count": 1
       },
-      "m_locationName": "Saltmeadow Swamp",
+      "m_locationName": "ZoneLocName_701169",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Shdweave_Warrior_C_MOB.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "DDL_AZ_SS_NightWeaver"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -57,30 +54,25 @@
       "m_itemAdjectives": [
         "AZ-Moonflower.AdjRef"
       ],
-      "m_itemTotal": 1,
-      "m_goalName": "2_WizardQuestGoals00000018",
+      "m_itemTotal": 4,
+      "m_goalName": "Goal 1",
       "m_goalNameID": 0,
-      "m_goalTitle": "WizardQuestGoals_00000018",
+      "m_goalTitle": "WizardQuestGoals_00000294",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Moonflower",
+        "m_percentChance": 100,
+        "m_descriptor": "WizardGameObjects_00000545",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "Saltmeadow Swamp",
+      "m_locationName": "ZoneLocName_701169",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_AZ_Moon_Flower.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "AZ-Moonflower"
+        "AZ-SWAMP-C08-001Flower",
+        "DDL_AZ_SS_Moonflower"
       ],
       "m_genericEvents": [
         "AZ-SWAMP-C08-001Flower"
@@ -100,28 +92,18 @@
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
       "m_personaName": "AZ-SWAMP-NPC06_Persona",
       "m_usePatron": false,
-      "m_goalName": "3_WizardQuestGoalsTalkNPC",
+      "m_goalName": "Goal 2",
       "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Saltmeadow Swamp",
+      "m_locationName": "ZoneLocName_701169",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Jaguar_ShamanF_A_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "DDL_AZ_SS_WindSunNumberTwo"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -130,7 +112,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -138,14 +120,14 @@
                 "m_nameOverride": "",
                 "m_nameSTKey": "",
                 "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
+                "m_maxTimeSeconds": -1,
                 "m_invisible": false,
-                "m_dialog": "Those Night Weavers were no match for you! I\u0027m sure you could take them all on, if you had to, but this way will be faster.",
-                "m_picture": "GUI/NpcPortraits/Portrait_Jaguar_ShamanF_A_NPC.dds",
+                "m_dialog": "WizQstAB2DF_00000006",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/JadeWindSun_AZT_23.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 701137,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -157,7 +139,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -216,9 +198,6 @@
       "m_behaviors": []
     }
   ],
-  "m_startResults": {
-    "m_results": []
-  },
   "m_endResults": {
     "m_results": [
       {
@@ -232,10 +211,10 @@
     "m_requirements": [
       {
         "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
-        "m_entryName": "Complete",
+        "m_entryName": "AZ-SWAMP-C07-003_Complete",
         "m_displayName": "",
-        "m_isQuestRegistry": true,
-        "m_questName": "AZ-SWAMP-C07-003",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
         "m_applyNOT": false,
         "m_operator": "ROP_AND"
       }
@@ -248,45 +227,35 @@
   "m_goalLogic": [
     {
       "m_goalsAND": [
-        "1_WizardQuestGoalsKillCollect"
+        "Goal 1",
+        "Goal"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "2_WizardQuestGoals00000018"
+        "Goal 2"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "2_WizardQuestGoals00000018"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "3_WizardQuestGoalsTalkNPC"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "3_WizardQuestGoalsTalkNPC"
+        "Goal 2"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [],
       "m_completeQuest": true,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     }
   ],
-  "m_questLevel": 80,
-  "m_questRepeat": 0,
+  "m_questLevel": 1,
+  "m_questRepeat": 1,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
   "m_dialogList": {
     "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
     "m_dialogs": [
       {
-        "m_dialogTag": "Prep",
+        "m_dialogTag": "Underway",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -294,14 +263,14 @@
             "m_nameOverride": "",
             "m_nameSTKey": "",
             "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
+            "m_maxTimeSeconds": -1,
             "m_invisible": false,
-            "m_dialog": "The Shadow Queen\u0027s minions are crawling all over the Pyramid of the Storm Eye. I need to disguise you so you can slip in.",
-            "m_picture": "GUI/NpcPortraits/Portrait_Jaguar_ShamanF_A_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/JadeWindSun_AZT_20.mp3",
+            "m_dialog": "WizQstAB2DF_00000000",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/JadeWindSun_AZT_22.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 701137,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -313,74 +282,7 @@
             "m_cameraShakeType": "",
             "m_cameraShakeDuration": 0,
             "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
-            "m_cameraZoneName": "",
-            "m_duration": 0,
-            "m_delay": 0,
-            "m_cameraHidePlayers": 0,
-            "m_walkAwayNpcTemplateID": 0,
-            "m_walkAwayExitDirectionInDegrees": 0,
-            "m_walkAwayFadeTime": 0,
-            "m_walkAwayUseCurrentFacing": false,
-            "m_standInPlayerTag": "",
-            "m_fadeOutCamera": false,
-            "m_snapCameraToPlayerAtExit": false,
-            "m_secondaryCameraName": "",
-            "m_secondaryInterpolationDuration": 0,
-            "m_npcStandInList": [],
-            "m_dialogAnimationList": [],
-            "m_dialogTurningList": [],
-            "m_npcYawOffsetInDegrees": 0,
-            "m_allowPlayerToMove": false,
-            "m_soundEffectFile": "",
-            "m_musicFile": "",
-            "m_nonStackableMusic": false,
-            "m_nonRepeatableMusic": false,
-            "m_playMusicAtSFXVolume": false,
-            "m_soundEffectDelay": 0,
-            "m_musicDelay": 0,
-            "m_musicFadeTime": 0,
-            "m_dontReleaseCameraAtExit": false,
-            "m_disableBackButton": false,
-            "m_enableExitButton": false,
-            "m_cameraFadeType": "",
-            "m_cameraFadeTime": 0,
-            "m_idleAnimation": "",
-            "m_spamTime": 0,
-            "m_playSoundIfSpamming": false,
-            "m_playMusicIfSpamming": false,
-            "m_stopMusicFadeTime": 0,
-            "m_restartMusicFadeTime": 0,
-            "m_meetsRequirements": false,
-            "m_secondaryCameraInitalDelay": 0,
-            "m_displayButtonsOnTimedDialog": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "AZ-SWAMP-NPC06_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": "",
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_dialog": "Get some Cloaks from the Night Weavers down amongst the columns. I\u0027ll also need some Moonflowers from the Nesting Grounds.",
-            "m_picture": "GUI/NpcPortraits/Portrait_Jaguar_ShamanF_A_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/JadeWindSun_AZT_21.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 701137,
-            "m_cameraName": "",
-            "m_interpolationDuration": 0,
-            "m_cameraOffsetX": 0,
-            "m_cameraOffsetY": 0,
-            "m_cameraOffsetZ": 0,
-            "m_pitch": 0,
-            "m_yaw": 0,
-            "m_roll": 0,
-            "m_cameraShakeType": "",
-            "m_cameraShakeDuration": 0,
-            "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
+            "m_bypassCameraOnReview": true,
             "m_cameraZoneName": "",
             "m_duration": 0,
             "m_delay": 0,
@@ -429,7 +331,7 @@
         "m_noAggroNoDelay": false
       },
       {
-        "m_dialogTag": "Underway",
+        "m_dialogTag": "QuestInfo",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -437,14 +339,14 @@
             "m_nameOverride": "",
             "m_nameSTKey": "",
             "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
+            "m_maxTimeSeconds": -1,
             "m_invisible": false,
-            "m_dialog": "Fight some Night Weavers for their Cloaks, and get some Moonflowers from the Nesting Grounds. Hurry!",
-            "m_picture": "GUI/NpcPortraits/Portrait_Jaguar_ShamanF_A_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/JadeWindSun_AZT_22.mp3",
+            "m_dialog": "WizQstAB2DF_00000001",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/JadeWindSun_AZT_20.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 701137,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -456,7 +358,74 @@
             "m_cameraShakeType": "",
             "m_cameraShakeDuration": 0,
             "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
+            "m_bypassCameraOnReview": true,
+            "m_cameraZoneName": "",
+            "m_duration": 0,
+            "m_delay": 0,
+            "m_cameraHidePlayers": 0,
+            "m_walkAwayNpcTemplateID": 0,
+            "m_walkAwayExitDirectionInDegrees": 0,
+            "m_walkAwayFadeTime": 0,
+            "m_walkAwayUseCurrentFacing": false,
+            "m_standInPlayerTag": "",
+            "m_fadeOutCamera": false,
+            "m_snapCameraToPlayerAtExit": false,
+            "m_secondaryCameraName": "",
+            "m_secondaryInterpolationDuration": 0,
+            "m_npcStandInList": [],
+            "m_dialogAnimationList": [],
+            "m_dialogTurningList": [],
+            "m_npcYawOffsetInDegrees": 0,
+            "m_allowPlayerToMove": false,
+            "m_soundEffectFile": "",
+            "m_musicFile": "",
+            "m_nonStackableMusic": false,
+            "m_nonRepeatableMusic": false,
+            "m_playMusicAtSFXVolume": false,
+            "m_soundEffectDelay": 0,
+            "m_musicDelay": 0,
+            "m_musicFadeTime": 0,
+            "m_dontReleaseCameraAtExit": false,
+            "m_disableBackButton": false,
+            "m_enableExitButton": false,
+            "m_cameraFadeType": "",
+            "m_cameraFadeTime": 0,
+            "m_idleAnimation": "",
+            "m_spamTime": 0,
+            "m_playSoundIfSpamming": false,
+            "m_playMusicIfSpamming": false,
+            "m_stopMusicFadeTime": 0,
+            "m_restartMusicFadeTime": 0,
+            "m_meetsRequirements": false,
+            "m_secondaryCameraInitalDelay": 0,
+            "m_displayButtonsOnTimedDialog": false
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "AZ-SWAMP-NPC06_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": "",
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": -1,
+            "m_invisible": false,
+            "m_dialog": "WizQstAB2DF_00000002",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/JadeWindSun_AZT_21.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 0,
+            "m_cameraName": "",
+            "m_interpolationDuration": 0,
+            "m_cameraOffsetX": 0,
+            "m_cameraOffsetY": 0,
+            "m_cameraOffsetZ": 0,
+            "m_pitch": 0,
+            "m_yaw": 0,
+            "m_roll": 0,
+            "m_cameraShakeType": "",
+            "m_cameraShakeDuration": 0,
+            "m_cameraShakeAmplitude": 0,
+            "m_bypassCameraOnReview": true,
             "m_cameraZoneName": "",
             "m_duration": 0,
             "m_delay": 0,

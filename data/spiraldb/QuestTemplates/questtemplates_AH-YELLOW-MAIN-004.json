@@ -31,7 +31,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Use_WC_Open_Book.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH_AH-YELLOW-MAIN-004_Goal01 instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -68,7 +70,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Use_AH_TritonStatueSmall_A.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH_AH-YELLOW-MAIN-004_Goal02 instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -180,7 +184,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Art_Quest_Painting_StolenCity_A.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH_AH-YELLOW-MAIN-004_Goal05 instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,

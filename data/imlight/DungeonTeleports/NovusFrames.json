@@ -1,0 +1,88 @@
+[
+ {
+  "ZoneName": "Novus/NV_Z03_PuertoNuovo_VA",
+  "Teleports": [
+   {
+    "TriggerName": "NV_FrameTeleport_ToPN",
+    "Teleport": {
+     "m_destinationLoc": "From_PN_FoM",
+     "m_destinationZone": "Novus/NV_Z06_NucleusGallery",
+     "m_exitTeleporter": 0,
+     "m_teleporterTag": 0,
+     "m_teleportType": "TELEPORT_STATIC",
+     "m_transitionID": 0
+    }
+   }
+  ]
+ },
+ {
+  "ZoneName": "Novus/NV_Z05_LaVilleRose",
+  "Teleports": [
+   {
+    "TriggerName": "NV_FrameTeleport_LVR_To_NucGallery",
+    "Teleport": {
+     "m_destinationLoc": "From_LVR_FoM",
+     "m_destinationZone": "Novus/NV_Z06_NucleusGallery",
+     "m_exitTeleporter": 0,
+     "m_teleporterTag": 0,
+     "m_teleportType": "TELEPORT_STATIC",
+     "m_transitionID": 0
+    }
+   }
+  ]
+ },
+ {
+  "ZoneName": "Novus/NV_Z02_StoneOfHeaven",
+  "Teleports": [
+   {
+    "TriggerName": "NV_FrameTeleport_SoH_To_NucGallery",
+    "Teleport": {
+     "m_destinationLoc": "From_SoH_FoM",
+     "m_destinationZone": "Novus/NV_Z06_NucleusGallery",
+     "m_exitTeleporter": 0,
+     "m_teleporterTag": 0,
+     "m_teleportType": "TELEPORT_STATIC",
+     "m_transitionID": 0
+    }
+   }
+  ]
+ },
+ {
+  "ZoneName": "Novus/NV_Z06_NucleusGallery",
+  "Teleports": [
+   {
+    "TriggerName": "NV_Gallery_FrameTeleport_PN",
+    "Teleport": {
+     "m_destinationLoc": "Target_From_Gallery",
+     "m_destinationZone": "Novus/NV_Z03_PuertoNuovo_VA",
+     "m_exitTeleporter": 0,
+     "m_teleporterTag": 0,
+     "m_teleportType": "TELEPORT_STATIC",
+     "m_transitionID": 0
+    }
+   },
+   {
+    "TriggerName": "NV_Gallery_FrameTeleport_LVR",
+    "Teleport": {
+     "m_destinationLoc": "From_NucleusGallery_FoM",
+     "m_destinationZone": "Novus/NV_Z05_LaVilleRose",
+     "m_exitTeleporter": 0,
+     "m_teleporterTag": 0,
+     "m_teleportType": "TELEPORT_STATIC",
+     "m_transitionID": 0
+    }
+   },
+   {
+    "TriggerName": "NV_Gallery_FrameTeleport_SoH",
+    "Teleport": {
+     "m_destinationLoc": "Target-Location-NV-GALL-MAIN-001",
+     "m_destinationZone": "Novus/NV_Z02_StoneOfHeaven",
+     "m_exitTeleporter": 0,
+     "m_teleporterTag": 0,
+     "m_teleportType": "TELEPORT_STATIC",
+     "m_transitionID": 0
+    }
+   }
+  ]
+ }
+]

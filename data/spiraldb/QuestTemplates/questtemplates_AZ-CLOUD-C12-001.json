@@ -2,26 +2,23 @@
   "$type": "Imcodec.ObjectProperty.TypeCache.QuestTemplate, Imcodec.ObjectProperty",
   "m_questName": "AZ-CLOUD-C12-001",
   "m_questNameID": 0,
-  "m_questTitle": "Scout it Out",
+  "m_questTitle": "QuestTitle_B0CEA",
   "m_questInfo": "",
   "m_questPrep": "",
   "m_questUnderway": "",
   "m_questComplete": "",
   "m_startGoals": [
-    "1_WizardQuestGoals00000018"
+    "Goal 2"
   ],
   "m_goals": [
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "AZ-Cloud-Youngling.AdjRef",
-        "AZ-Cloud-Youngling-02.AdjRef",
-        "AZ-Cloud-Youngling-03.AdjRef",
-        "AZ-Cloud-Youngling-04.AdjRef"
+        "AZ-Cloud-Youngling-03.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "1_WizardQuestGoals00000018",
-      "m_goalNameID": 606539207,
+      "m_goalName": "Goal 2",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_00000018",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -41,22 +38,16 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Youngling",
+        "m_percentChance": 100,
+        "m_descriptor": "WizardGameObjects_00000550",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "Cloudburst Forest",
+      "m_locationName": "ZoneLocName_724108",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Parrot_Young_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "AZ-Cloud-Youngling",
-        "AZ-Cloud-Youngling-02",
-        "AZ-Cloud-Youngling-03",
-        "AZ-Cloud-Youngling-04"
+        "DDL_AZ_CF_Youngling"
       ],
       "m_genericEvents": [
         "AZ-Cloud-Youngling03"
@@ -75,14 +66,11 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "AZ-Cloud-Youngling.AdjRef",
-        "AZ-Cloud-Youngling-02.AdjRef",
-        "AZ-Cloud-Youngling-03.AdjRef",
-        "AZ-Cloud-Youngling-04.AdjRef"
+        "AZ-Cloud-Youngling-02.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "2_WizardQuestGoals00000018",
-      "m_goalNameID": 572984775,
+      "m_goalName": "Goal 1",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_00000018",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -102,22 +90,16 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Youngling",
+        "m_percentChance": 100,
+        "m_descriptor": "WizardGameObjects_00000550",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "Cloudburst Forest",
+      "m_locationName": "ZoneLocName_724108",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Parrot_Young_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "AZ-Cloud-Youngling",
-        "AZ-Cloud-Youngling-02",
-        "AZ-Cloud-Youngling-03",
-        "AZ-Cloud-Youngling-04"
+        "DDL_AZ_CF_Youngling2"
       ],
       "m_genericEvents": [
         "AZ-Cloud-Youngling02"
@@ -136,14 +118,11 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "AZ-Cloud-Youngling.AdjRef",
-        "AZ-Cloud-Youngling-02.AdjRef",
-        "AZ-Cloud-Youngling-03.AdjRef",
         "AZ-Cloud-Youngling-04.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "3_WizardQuestGoals00000018",
-      "m_goalNameID": 640093639,
+      "m_goalName": "Goal 3",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_00000018",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -163,22 +142,16 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Youngling",
+        "m_percentChance": 100,
+        "m_descriptor": "WizardGameObjects_00000550",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "Cloudburst Forest",
+      "m_locationName": "ZoneLocName_724108",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Parrot_Young_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "AZ-Cloud-Youngling",
-        "AZ-Cloud-Youngling-02",
-        "AZ-Cloud-Youngling-03",
-        "AZ-Cloud-Youngling-04"
+        "DDL_AZ_CF_Youngling3"
       ],
       "m_genericEvents": [
         "AZ-Cloud-Youngling04"
@@ -197,14 +170,11 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "AZ-Cloud-Youngling.AdjRef",
-        "AZ-Cloud-Youngling-02.AdjRef",
-        "AZ-Cloud-Youngling-03.AdjRef",
-        "AZ-Cloud-Youngling-04.AdjRef"
+        "AZ-Cloud-Youngling.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "4_WizardQuestGoals00000018",
-      "m_goalNameID": 2559431,
+      "m_goalName": "Goal",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_00000018",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -245,7 +215,7 @@
                   "m_nameOverride": "WizQstB0CEA_00000013",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQstB0CEA_00000012",
                   "m_picture": "GUI/NpcPortraits/Portrait_Parrot_Young_A_NPC.dds",
@@ -264,11 +234,11 @@
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
+                  "m_bypassCameraOnReview": false,
                   "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -290,7 +260,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -331,22 +301,16 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Youngling",
+        "m_percentChance": 100,
+        "m_descriptor": "WizardGameObjects_00000550",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "Cloudburst Forest",
+      "m_locationName": "ZoneLocName_724108",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Parrot_Young_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "AZ-Cloud-Youngling",
-        "AZ-Cloud-Youngling-02",
-        "AZ-Cloud-Youngling-03",
-        "AZ-Cloud-Youngling-04"
+        "DDL_AZ_CF_Youngling4"
       ],
       "m_genericEvents": [
         "AZ-Cloud-Youngling01"
@@ -365,11 +329,11 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
       "m_zoneEntry": false,
-      "m_zoneTag": "Azteca/Interiors/AZ_Z06_Clearing02",
+      "m_zoneTag": "",
       "m_proximityTag": "Enter_AZ-Bacab Vol",
       "m_zoneExit": false,
-      "m_goalName": "5_WizardQuestGoalsExplore",
-      "m_goalNameID": 673648071,
+      "m_goalName": "Goal 4",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Explore",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -390,7 +354,7 @@
                   "m_nameOverride": "WizardMobs_00001421",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQstB0CEA_00000007",
                   "m_picture": "GUI/NpcPortraits/Portrait_Toucan_Warrior_E_MOB.dds",
@@ -398,22 +362,22 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
+                  "m_cameraName": "",
                   "m_interpolationDuration": 0,
-                  "m_cameraOffsetX": 629.8087,
-                  "m_cameraOffsetY": 1669.227,
-                  "m_cameraOffsetZ": 260.9381,
-                  "m_pitch": 0.2299998,
-                  "m_yaw": -0.5299994,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Azteca/Interiors/AZ_Z06_Clearing02",
+                  "m_bypassCameraOnReview": false,
+                  "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -435,7 +399,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -466,18 +430,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Bacab\u0027s Clearing",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQstB0CEA_00000014",
         "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "Bacab\u0027s Clearing",
+      "m_locationName": "ZoneLocName_724207",
       "m_displayImage1": "GUI/QuestButtons/Location_AZ_Cloudsong_Clearing.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "DDL_AZ_CF_Clearing2"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -497,18 +460,14 @@
       ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL",
-      "m_goalName": "6_WizardQuestGoalsKill",
-      "m_goalNameID": 707202503,
+      "m_goalName": "Goal 5",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
       "m_completeResults": {
         "m_results": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
-            "m_secondsToWait": 1
-          },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
             "m_dialogPrefix": "",
@@ -523,7 +482,7 @@
                   "m_nameOverride": "WizardMobs_00001421",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQstB0CEA_00000008",
                   "m_picture": "GUI/NpcPortraits/Portrait_Toucan_Warrior_E_MOB.dds",
@@ -531,34 +490,32 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
-                  "m_interpolationDuration": 2,
-                  "m_cameraOffsetX": 97.85871,
-                  "m_cameraOffsetY": 1765.356,
-                  "m_cameraOffsetZ": 76.32103,
-                  "m_pitch": -0.183272,
-                  "m_yaw": -0.07311003,
+                  "m_cameraName": "",
+                  "m_interpolationDuration": 0,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Azteca/Interiors/AZ_Z06_Clearing02",
+                  "m_bypassCameraOnReview": false,
+                  "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
-                  "m_walkAwayNpcTemplateID": 1397234,
+                  "m_cameraHidePlayers": 0,
+                  "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
-                  "m_walkAwayFadeTime": 1,
-                  "m_walkAwayUseCurrentFacing": true,
+                  "m_walkAwayFadeTime": 0,
+                  "m_walkAwayUseCurrentFacing": false,
                   "m_standInPlayerTag": "",
                   "m_fadeOutCamera": false,
                   "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [
-                    "AZ-Toucan-Warrior-E_StandIn instance"
-                  ],
+                  "m_npcStandInList": [],
                   "m_dialogAnimationList": [],
                   "m_dialogTurningList": [],
                   "m_npcYawOffsetInDegrees": 0,
@@ -570,7 +527,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -603,16 +560,15 @@
       "m_tallyCounter": {
         "m_percentChance": 100,
         "m_descriptor": "",
-        "m_descriptor2": "Bacab Skycarrier",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_descriptor2": "WizardMobs_00001421",
+        "m_count": 1
       },
-      "m_locationName": "Bacab\u0027s Clearing",
+      "m_locationName": "ZoneLocName_724207",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Toucan_Warrior_E_MOB.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "DDL_AZ_CF_Bacab"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -629,8 +585,8 @@
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
       "m_personaName": "AZ-CLOUD-NPC09_Persona",
       "m_usePatron": false,
-      "m_goalName": "7_WizardQuestGoalsTalkNPC",
-      "m_goalNameID": 740756935,
+      "m_goalName": "Goal 6",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -674,19 +630,12 @@
           }
         ]
       },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Bacab\u0027s Clearing",
+      "m_locationName": "ZoneLocName_724207",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Parrot_Hunter_B_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "DDL_AZ_CF_Tohil"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -695,7 +644,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -705,12 +654,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "I sought a way out of the forest, but ended up trapped in this clearing. Are the Younglings safe?",
-                "m_picture": "GUI/NpcPortraits/Portrait_Parrot_Hunter_B_NPC.dds",
+                "m_dialog": "WizQstB0CEA_00000009",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/ScoutMasterTohil_AZT_01.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 724208,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -772,12 +721,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Good work! I\u0027ll head home and check on them there! Thank you for your help!",
-                "m_picture": "GUI/NpcPortraits/Portrait_Parrot_Hunter_B_NPC.dds",
+                "m_dialog": "WizQstB0CEA_00000010",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/ScoutMasterTohil_AZT_02.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 724208,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -851,28 +800,18 @@
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
       "m_personaName": "AZ-CLOUD-NPC01_Persona",
       "m_usePatron": false,
-      "m_goalName": "8_WizardQuestGoalsTalkNPC",
-      "m_goalNameID": 774311367,
+      "m_goalName": "Goal 7",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Cloudburst Forest",
+      "m_locationName": "ZoneLocName_724108",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Parrot_Hunter_I_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_AZ_CF_Chantico_FromZD"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -881,7 +820,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -891,12 +830,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "There is little we can do before Xibalba\u0027s wrath but cling together as a people. You have done us a great service this day.",
-                "m_picture": "GUI/NpcPortraits/Portrait_Parrot_Hunter_I_NPC.dds",
+                "m_dialog": "WizQstB0CEA_00000011",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/ChanticoBlueAir_AZT_39.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 724123,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -967,9 +906,6 @@
       "m_behaviors": []
     }
   ],
-  "m_startResults": {
-    "m_results": []
-  },
   "m_endResults": {
     "m_results": [
       {
@@ -983,10 +919,10 @@
     "m_requirements": [
       {
         "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
-        "m_entryName": "Complete",
+        "m_entryName": "AZ-ZULT-C04-001_Complete",
         "m_displayName": "",
-        "m_isQuestRegistry": true,
-        "m_questName": "AZ-ZULT-C04-001",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
         "m_applyNOT": false,
         "m_operator": "ROP_AND"
       }
@@ -999,100 +935,106 @@
   "m_goalLogic": [
     {
       "m_goalsAND": [
-        "1_WizardQuestGoals00000018"
+        "Goal 2"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "2_WizardQuestGoals00000018"
+        "Goal 1"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "2_WizardQuestGoals00000018"
+        "Goal 2",
+        "Goal 1"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "3_WizardQuestGoals00000018"
+        "Goal 3"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "3_WizardQuestGoals00000018"
+        "Goal 3",
+        "Goal 2",
+        "Goal 1"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "4_WizardQuestGoals00000018"
+        "Goal"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "4_WizardQuestGoals00000018"
+        "Goal",
+        "Goal 3",
+        "Goal 2",
+        "Goal 1"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "5_WizardQuestGoalsExplore"
+        "Goal 4"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "5_WizardQuestGoalsExplore"
+        "Goal 4"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "6_WizardQuestGoalsKill"
+        "Goal 5"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "6_WizardQuestGoalsKill"
+        "Goal 5"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "7_WizardQuestGoalsTalkNPC"
+        "Goal 6"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "7_WizardQuestGoalsTalkNPC"
+        "Goal 6"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "8_WizardQuestGoalsTalkNPC"
+        "Goal 7"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "8_WizardQuestGoalsTalkNPC"
+        "Goal 7"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [],
       "m_completeQuest": true,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     }
   ],
-  "m_questLevel": 78,
-  "m_questRepeat": 0,
+  "m_questLevel": 1,
+  "m_questRepeat": 1,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
   "m_dialogList": {
     "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
     "m_dialogs": [
       {
-        "m_dialogTag": "Prep",
+        "m_dialogTag": "Underway",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1102,213 +1044,12 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "Magician, I have a great favor to ask of you, one that you are uniquely suited for.",
-            "m_picture": "GUI/NpcPortraits/Portrait_Parrot_Hunter_I_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/ChanticoBlueAir_AZT_34.mp3",
+            "m_dialog": "WizQstB0CEA_00000000",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/ChanticoBlueAir_AZT_38.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 724123,
-            "m_cameraName": "",
-            "m_interpolationDuration": 0,
-            "m_cameraOffsetX": 0,
-            "m_cameraOffsetY": 0,
-            "m_cameraOffsetZ": 0,
-            "m_pitch": 0,
-            "m_yaw": 0,
-            "m_roll": 0,
-            "m_cameraShakeType": "",
-            "m_cameraShakeDuration": 0,
-            "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
-            "m_cameraZoneName": "",
-            "m_duration": 0,
-            "m_delay": 0,
-            "m_cameraHidePlayers": 0,
-            "m_walkAwayNpcTemplateID": 0,
-            "m_walkAwayExitDirectionInDegrees": 0,
-            "m_walkAwayFadeTime": 0,
-            "m_walkAwayUseCurrentFacing": false,
-            "m_standInPlayerTag": "",
-            "m_fadeOutCamera": false,
-            "m_snapCameraToPlayerAtExit": false,
-            "m_secondaryCameraName": "",
-            "m_secondaryInterpolationDuration": 0,
-            "m_npcStandInList": [],
-            "m_dialogAnimationList": [],
-            "m_dialogTurningList": [],
-            "m_npcYawOffsetInDegrees": 0,
-            "m_allowPlayerToMove": false,
-            "m_soundEffectFile": "",
-            "m_musicFile": "",
-            "m_nonStackableMusic": false,
-            "m_nonRepeatableMusic": false,
-            "m_playMusicAtSFXVolume": false,
-            "m_soundEffectDelay": 0,
-            "m_musicDelay": 0,
-            "m_musicFadeTime": 0,
-            "m_dontReleaseCameraAtExit": false,
-            "m_disableBackButton": false,
-            "m_enableExitButton": false,
-            "m_cameraFadeType": "",
-            "m_cameraFadeTime": 0,
-            "m_idleAnimation": "",
-            "m_spamTime": 0,
-            "m_playSoundIfSpamming": false,
-            "m_playMusicIfSpamming": false,
-            "m_stopMusicFadeTime": 0,
-            "m_restartMusicFadeTime": 0,
-            "m_meetsRequirements": false,
-            "m_secondaryCameraInitalDelay": 0,
-            "m_displayButtonsOnTimedDialog": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "AZ-CLOUD-NPC01_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": "",
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_dialog": "Several of our Younglings have gotten lost in Cloudburst Forest, likely hiding from Shadow Weavers and Splinter Wings.",
-            "m_picture": "GUI/NpcPortraits/Portrait_Parrot_Hunter_I_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/ChanticoBlueAir_AZT_35.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 724123,
-            "m_cameraName": "",
-            "m_interpolationDuration": 0,
-            "m_cameraOffsetX": 0,
-            "m_cameraOffsetY": 0,
-            "m_cameraOffsetZ": 0,
-            "m_pitch": 0,
-            "m_yaw": 0,
-            "m_roll": 0,
-            "m_cameraShakeType": "",
-            "m_cameraShakeDuration": 0,
-            "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
-            "m_cameraZoneName": "",
-            "m_duration": 0,
-            "m_delay": 0,
-            "m_cameraHidePlayers": 0,
-            "m_walkAwayNpcTemplateID": 0,
-            "m_walkAwayExitDirectionInDegrees": 0,
-            "m_walkAwayFadeTime": 0,
-            "m_walkAwayUseCurrentFacing": false,
-            "m_standInPlayerTag": "",
-            "m_fadeOutCamera": false,
-            "m_snapCameraToPlayerAtExit": false,
-            "m_secondaryCameraName": "",
-            "m_secondaryInterpolationDuration": 0,
-            "m_npcStandInList": [],
-            "m_dialogAnimationList": [],
-            "m_dialogTurningList": [],
-            "m_npcYawOffsetInDegrees": 0,
-            "m_allowPlayerToMove": false,
-            "m_soundEffectFile": "",
-            "m_musicFile": "",
-            "m_nonStackableMusic": false,
-            "m_nonRepeatableMusic": false,
-            "m_playMusicAtSFXVolume": false,
-            "m_soundEffectDelay": 0,
-            "m_musicDelay": 0,
-            "m_musicFadeTime": 0,
-            "m_dontReleaseCameraAtExit": false,
-            "m_disableBackButton": false,
-            "m_enableExitButton": false,
-            "m_cameraFadeType": "",
-            "m_cameraFadeTime": 0,
-            "m_idleAnimation": "",
-            "m_spamTime": 0,
-            "m_playSoundIfSpamming": false,
-            "m_playMusicIfSpamming": false,
-            "m_stopMusicFadeTime": 0,
-            "m_restartMusicFadeTime": 0,
-            "m_meetsRequirements": false,
-            "m_secondaryCameraInitalDelay": 0,
-            "m_displayButtonsOnTimedDialog": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "AZ-CLOUD-NPC01_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": "",
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_dialog": "Worse yet, their Scout Master\u0027s courage must have fled, for we have heard no word from him.",
-            "m_picture": "GUI/NpcPortraits/Portrait_Parrot_Hunter_I_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/ChanticoBlueAir_AZT_36.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 724123,
-            "m_cameraName": "",
-            "m_interpolationDuration": 0,
-            "m_cameraOffsetX": 0,
-            "m_cameraOffsetY": 0,
-            "m_cameraOffsetZ": 0,
-            "m_pitch": 0,
-            "m_yaw": 0,
-            "m_roll": 0,
-            "m_cameraShakeType": "",
-            "m_cameraShakeDuration": 0,
-            "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
-            "m_cameraZoneName": "",
-            "m_duration": 0,
-            "m_delay": 0,
-            "m_cameraHidePlayers": 0,
-            "m_walkAwayNpcTemplateID": 0,
-            "m_walkAwayExitDirectionInDegrees": 0,
-            "m_walkAwayFadeTime": 0,
-            "m_walkAwayUseCurrentFacing": false,
-            "m_standInPlayerTag": "",
-            "m_fadeOutCamera": false,
-            "m_snapCameraToPlayerAtExit": false,
-            "m_secondaryCameraName": "",
-            "m_secondaryInterpolationDuration": 0,
-            "m_npcStandInList": [],
-            "m_dialogAnimationList": [],
-            "m_dialogTurningList": [],
-            "m_npcYawOffsetInDegrees": 0,
-            "m_allowPlayerToMove": false,
-            "m_soundEffectFile": "",
-            "m_musicFile": "",
-            "m_nonStackableMusic": false,
-            "m_nonRepeatableMusic": false,
-            "m_playMusicAtSFXVolume": false,
-            "m_soundEffectDelay": 0,
-            "m_musicDelay": 0,
-            "m_musicFadeTime": 0,
-            "m_dontReleaseCameraAtExit": false,
-            "m_disableBackButton": false,
-            "m_enableExitButton": false,
-            "m_cameraFadeType": "",
-            "m_cameraFadeTime": 0,
-            "m_idleAnimation": "",
-            "m_spamTime": 0,
-            "m_playSoundIfSpamming": false,
-            "m_playMusicIfSpamming": false,
-            "m_stopMusicFadeTime": 0,
-            "m_restartMusicFadeTime": 0,
-            "m_meetsRequirements": false,
-            "m_secondaryCameraInitalDelay": 0,
-            "m_displayButtonsOnTimedDialog": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "AZ-CLOUD-NPC01_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": "",
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_dialog": "I cannot venture into the forest without risking Zultun Dock. But I sense you could bring them home to safety. Please find them!",
-            "m_picture": "GUI/NpcPortraits/Portrait_Parrot_Hunter_I_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/ChanticoBlueAir_AZT_37.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 724123,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -1369,7 +1110,7 @@
         "m_noAggroNoDelay": false
       },
       {
-        "m_dialogTag": "Underway",
+        "m_dialogTag": "QuestInfo",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1379,12 +1120,213 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "Can you seek out our missing Younglings and their Scout Master in the Cloudburst Forest and send them home?",
-            "m_picture": "GUI/NpcPortraits/Portrait_Parrot_Hunter_I_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/ChanticoBlueAir_AZT_38.mp3",
+            "m_dialog": "WizQstB0CEA_00000001",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/ChanticoBlueAir_AZT_34.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 724123,
+            "m_actorTemplateID": 0,
+            "m_cameraName": "",
+            "m_interpolationDuration": 0,
+            "m_cameraOffsetX": 0,
+            "m_cameraOffsetY": 0,
+            "m_cameraOffsetZ": 0,
+            "m_pitch": 0,
+            "m_yaw": 0,
+            "m_roll": 0,
+            "m_cameraShakeType": "",
+            "m_cameraShakeDuration": 0,
+            "m_cameraShakeAmplitude": 0,
+            "m_bypassCameraOnReview": false,
+            "m_cameraZoneName": "",
+            "m_duration": 0,
+            "m_delay": 0,
+            "m_cameraHidePlayers": 0,
+            "m_walkAwayNpcTemplateID": 0,
+            "m_walkAwayExitDirectionInDegrees": 0,
+            "m_walkAwayFadeTime": 0,
+            "m_walkAwayUseCurrentFacing": false,
+            "m_standInPlayerTag": "",
+            "m_fadeOutCamera": false,
+            "m_snapCameraToPlayerAtExit": false,
+            "m_secondaryCameraName": "",
+            "m_secondaryInterpolationDuration": 0,
+            "m_npcStandInList": [],
+            "m_dialogAnimationList": [],
+            "m_dialogTurningList": [],
+            "m_npcYawOffsetInDegrees": 0,
+            "m_allowPlayerToMove": false,
+            "m_soundEffectFile": "",
+            "m_musicFile": "",
+            "m_nonStackableMusic": false,
+            "m_nonRepeatableMusic": false,
+            "m_playMusicAtSFXVolume": false,
+            "m_soundEffectDelay": 0,
+            "m_musicDelay": 0,
+            "m_musicFadeTime": 0,
+            "m_dontReleaseCameraAtExit": false,
+            "m_disableBackButton": false,
+            "m_enableExitButton": false,
+            "m_cameraFadeType": "",
+            "m_cameraFadeTime": 0,
+            "m_idleAnimation": "",
+            "m_spamTime": 0,
+            "m_playSoundIfSpamming": false,
+            "m_playMusicIfSpamming": false,
+            "m_stopMusicFadeTime": 0,
+            "m_restartMusicFadeTime": 0,
+            "m_meetsRequirements": false,
+            "m_secondaryCameraInitalDelay": 0,
+            "m_displayButtonsOnTimedDialog": false
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "AZ-CLOUD-NPC01_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": "",
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_dialog": "WizQstB0CEA_00000002",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/ChanticoBlueAir_AZT_35.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 0,
+            "m_cameraName": "",
+            "m_interpolationDuration": 0,
+            "m_cameraOffsetX": 0,
+            "m_cameraOffsetY": 0,
+            "m_cameraOffsetZ": 0,
+            "m_pitch": 0,
+            "m_yaw": 0,
+            "m_roll": 0,
+            "m_cameraShakeType": "",
+            "m_cameraShakeDuration": 0,
+            "m_cameraShakeAmplitude": 0,
+            "m_bypassCameraOnReview": false,
+            "m_cameraZoneName": "",
+            "m_duration": 0,
+            "m_delay": 0,
+            "m_cameraHidePlayers": 0,
+            "m_walkAwayNpcTemplateID": 0,
+            "m_walkAwayExitDirectionInDegrees": 0,
+            "m_walkAwayFadeTime": 0,
+            "m_walkAwayUseCurrentFacing": false,
+            "m_standInPlayerTag": "",
+            "m_fadeOutCamera": false,
+            "m_snapCameraToPlayerAtExit": false,
+            "m_secondaryCameraName": "",
+            "m_secondaryInterpolationDuration": 0,
+            "m_npcStandInList": [],
+            "m_dialogAnimationList": [],
+            "m_dialogTurningList": [],
+            "m_npcYawOffsetInDegrees": 0,
+            "m_allowPlayerToMove": false,
+            "m_soundEffectFile": "",
+            "m_musicFile": "",
+            "m_nonStackableMusic": false,
+            "m_nonRepeatableMusic": false,
+            "m_playMusicAtSFXVolume": false,
+            "m_soundEffectDelay": 0,
+            "m_musicDelay": 0,
+            "m_musicFadeTime": 0,
+            "m_dontReleaseCameraAtExit": false,
+            "m_disableBackButton": false,
+            "m_enableExitButton": false,
+            "m_cameraFadeType": "",
+            "m_cameraFadeTime": 0,
+            "m_idleAnimation": "",
+            "m_spamTime": 0,
+            "m_playSoundIfSpamming": false,
+            "m_playMusicIfSpamming": false,
+            "m_stopMusicFadeTime": 0,
+            "m_restartMusicFadeTime": 0,
+            "m_meetsRequirements": false,
+            "m_secondaryCameraInitalDelay": 0,
+            "m_displayButtonsOnTimedDialog": false
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "AZ-CLOUD-NPC01_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": "",
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_dialog": "WizQstB0CEA_00000003",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/ChanticoBlueAir_AZT_36.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 0,
+            "m_cameraName": "",
+            "m_interpolationDuration": 0,
+            "m_cameraOffsetX": 0,
+            "m_cameraOffsetY": 0,
+            "m_cameraOffsetZ": 0,
+            "m_pitch": 0,
+            "m_yaw": 0,
+            "m_roll": 0,
+            "m_cameraShakeType": "",
+            "m_cameraShakeDuration": 0,
+            "m_cameraShakeAmplitude": 0,
+            "m_bypassCameraOnReview": false,
+            "m_cameraZoneName": "",
+            "m_duration": 0,
+            "m_delay": 0,
+            "m_cameraHidePlayers": 0,
+            "m_walkAwayNpcTemplateID": 0,
+            "m_walkAwayExitDirectionInDegrees": 0,
+            "m_walkAwayFadeTime": 0,
+            "m_walkAwayUseCurrentFacing": false,
+            "m_standInPlayerTag": "",
+            "m_fadeOutCamera": false,
+            "m_snapCameraToPlayerAtExit": false,
+            "m_secondaryCameraName": "",
+            "m_secondaryInterpolationDuration": 0,
+            "m_npcStandInList": [],
+            "m_dialogAnimationList": [],
+            "m_dialogTurningList": [],
+            "m_npcYawOffsetInDegrees": 0,
+            "m_allowPlayerToMove": false,
+            "m_soundEffectFile": "",
+            "m_musicFile": "",
+            "m_nonStackableMusic": false,
+            "m_nonRepeatableMusic": false,
+            "m_playMusicAtSFXVolume": false,
+            "m_soundEffectDelay": 0,
+            "m_musicDelay": 0,
+            "m_musicFadeTime": 0,
+            "m_dontReleaseCameraAtExit": false,
+            "m_disableBackButton": false,
+            "m_enableExitButton": false,
+            "m_cameraFadeType": "",
+            "m_cameraFadeTime": 0,
+            "m_idleAnimation": "",
+            "m_spamTime": 0,
+            "m_playSoundIfSpamming": false,
+            "m_playMusicIfSpamming": false,
+            "m_stopMusicFadeTime": 0,
+            "m_restartMusicFadeTime": 0,
+            "m_meetsRequirements": false,
+            "m_secondaryCameraInitalDelay": 0,
+            "m_displayButtonsOnTimedDialog": false
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "AZ-CLOUD-NPC01_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": "",
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_dialog": "WizQstB0CEA_00000004",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/ChanticoBlueAir_AZT_37.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,

@@ -2568,7 +2568,8 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
             var wizard = GetActiveWizard();
             if (index < 0 || index + 1 >= goals.Count || wizard is null
                 || Imlight.CoreLib.Game.Tools.QuestStepSpots.Find(quest, index + 2) is not { } spot
-                || string.IsNullOrEmpty(spot.Zone) || string.Equals(spot.Zone, wizard.Zone, StringComparison.OrdinalIgnoreCase)) {
+                || string.IsNullOrEmpty(spot.Zone)
+                || string.Equals(spot.Zone, wizard.Zone, StringComparison.OrdinalIgnoreCase) && !FarInZone(spot.Location)) {
                 return;
             }
 
@@ -2587,6 +2588,16 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
             Logger.Warning("Quest {0} step {1}: could not take the wizard on: {2}", Logger.Args(quest?.m_questName, used?.m_goalName, e.Message));
         }
     }
+    // A ride whose next step is in its own zone still carries the wizard there when that step is far off: Contested Shard's
+    // dinghy (NV-PUERT-ENC-005) rows to the next island, and its event has no trigger in the zone file.
+    private bool FarInZone(string location) {
+        var parts = (location ?? "").Split(',');
+        return parts.Length >= 2 && GetActiveGameObject()?.m_location is { } at
+            && float.TryParse(parts[0], System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var x)
+            && float.TryParse(parts[1], System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var y)
+            && (x - at.X) * (x - at.X) + (y - at.Y) * (y - at.Y) > 2000f * 2000f;
+    }
+
     // Zone triggers listen for this event to react to a goal (an NPC walks to a new spot, a barricade falls).
     private void PostGoalCompleteEvent(string questName, string goalName) {
         var zoneActor = SessionActor.GetZoneActor();

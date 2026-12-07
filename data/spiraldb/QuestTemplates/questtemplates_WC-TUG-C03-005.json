@@ -124,7 +124,9 @@
       "m_locationName": "ZoneLocName_439103",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_Lever.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Tri_Gauntlet_Lever_4 instance"
+      ],
       "m_genericEvents": [
         "TriDoor4Open"
       ],
@@ -389,7 +391,9 @@
       "m_locationName": "ZoneLocName_439082",
       "m_displayImage1": "GUI/QuestButtons/Quest_WC_Valve.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Tri-UW-ValvePipe instance"
+      ],
       "m_genericEvents": [
         "TriValveOn"
       ],

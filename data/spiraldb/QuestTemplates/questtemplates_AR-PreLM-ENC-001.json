@@ -815,7 +815,10 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Use_AR_EnterKey.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AR-EnterButton instance 01",
+        "AR-EnterButton instance 02"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -1624,7 +1627,10 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Use_AR_EnterKey.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AR-EnterButton instance 01",
+        "AR-EnterButton instance 02"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,

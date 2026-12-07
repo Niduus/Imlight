@@ -31,7 +31,9 @@
       },
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_Book_Pedestal.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "KT_BookofVengeance_01"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -66,7 +68,9 @@
       },
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_Book_Pedestal.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "KT_BookofVengeance_02 instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -101,7 +105,9 @@
       },
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_Book_Pedestal.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "KT_BookofVengeance_03"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -136,7 +142,9 @@
       },
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_Book_Pedestal.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "KT_BookofVengeance_04"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -171,7 +179,9 @@
       },
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_Book_Pedestal.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "KT_BookofVengeance_05"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,

@@ -438,6 +438,17 @@ internal class DynaModService(SessionActor sessionActor) : MessageService(sessio
             mods.Add(new Dynamod { ZoneName = wizard.Zone, ClientTag = tag, ModState = state });
         }
 
+        // The room's other copy of an NPC a current step names (NpcCopies); a mod of the wizard's own for it wins.
+        foreach (var tag in Imlight.CoreLib.Game.Quests.NpcCopies.HiddenFor(wizard, wizard.Zone)) {
+            var own = mods.FirstOrDefault(m => string.Equals(m.ClientTag, tag, StringComparison.OrdinalIgnoreCase));
+            if (own is null) {
+                mods.Insert(0, new Dynamod { ZoneName = wizard.Zone, ClientTag = tag, ModState = "" });
+            }
+
+            Logger.Information("NPC copies: {0} in {1} is {2} for {3}: a current step names another copy.",
+                Logger.Args(tag, wizard.Zone, own is null ? "hidden" : $"left to the wizard's own mod ('{own.ModState}')", wizard.CharId));
+        }
+
         if (look is not null) {
             mods.Add(look);
         }

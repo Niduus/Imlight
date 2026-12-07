@@ -828,7 +828,9 @@
       "m_locationName": "ZoneLocName_1217800",
       "m_displayImage1": "GUI/QuestButtons/Quest_PL_Tuna_Crates.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "PL_FishCrates_Collision"
+      ],
       "m_genericEvents": [
         "EVENT-MoveCrates"
       ],
@@ -1762,7 +1764,9 @@
       "m_locationName": "ZoneLocName_1217802",
       "m_displayImage1": "GUI/QuestButtons/Quest_PL_Tuna_Crates.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "PL_FishCrates_01 instance"
+      ],
       "m_genericEvents": [
         "EVENT-MoveCrates"
       ],

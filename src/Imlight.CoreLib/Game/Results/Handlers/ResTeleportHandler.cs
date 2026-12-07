@@ -421,9 +421,20 @@ internal sealed class ResTeleportHandler : BaseResultHandler<ResTeleport> {
         try {
             if (ResourceManager.TryLoadArchive(zone, out var wad) && wad.OpenFile("gamedata.bin")?.ToArray() is { } bytes
                 && new BindSerializer().Deserialize<WizZoneData>(bytes, 1, out var data)) {
-                return data?.m_locationList?
-                    .Select(l => (string) l?.m_locName)
-                    .FirstOrDefault(n => n is not null && string.Equals(n, "Target_" + name, StringComparison.OrdinalIgnoreCase));
+                var spots = data?.m_locationList?.Select(l => (string) l?.m_locName).Where(n => n is not null).ToList() ?? [];
+                var exact = spots.FirstOrDefault(n => string.Equals(n, "Target_" + name, StringComparison.OrdinalIgnoreCase));
+                if (exact is not null) {
+                    return exact;
+                }
+
+                // A floor-to-floor way lands on the one spot of the same "01_to_02" ending: the Stone of Heaven passages'
+                // "TeleportSource_Level_01_to_02" lands on "TargetLocation_Floor_01_to_02" (it went to Stone of Heaven).
+                var floors = System.Text.RegularExpressions.Regex.Match(name, @"(\d+_to_\d+)$");
+                var paired = floors.Success
+                    ? spots.Where(n => n.StartsWith("Target", StringComparison.OrdinalIgnoreCase)
+                                       && n.EndsWith("_" + floors.Groups[1].Value, StringComparison.OrdinalIgnoreCase)).ToList()
+                    : [];
+                return paired.Count == 1 ? paired[0] : null;
             }
         }
         catch (Exception e) {

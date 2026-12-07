@@ -163,7 +163,60 @@
                   "m_meetsRequirements": true,
                   "m_secondaryCameraInitalDelay": 0,
                   "m_displayButtonsOnTimedDialog": false
-                },
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "m_goalRequirements": null,
+      "m_tallyCounter": {
+        "m_percentChance": 1.0,
+        "m_descriptor": "Knowledge",
+        "m_descriptor2": "",
+        "m_count": 1,
+        "m_tallyResults": {
+          "m_results": []
+        }
+      },
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Art_Quest_KT_FloatingHieroglyphs.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": true,
+      "m_autoComplete": false,
+      "m_dialogList": null,
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Krokotopia/KT_Selenopolis/KT_Z05_Market",
+      "m_locationName": "Marketplace of Ideas",
+      "m_goalName": "1_WizardQuestGoals00000058",
+      "m_goalTitle": "WizardQuestGoals_00000058",
+      "m_goalType": "GOAL_TYPE_USAGE",
+      "m_itemAdjectives": [
+        "KT-MARK-Collect_Knowledge_KT-MARK-MAIN-003.AdjRef"
+      ],
+      "m_itemTotal": 1
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 572984775,
+      "m_goalUnderway": null,
+      "m_hyperlink": null,
+      "m_completeText": null,
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 1
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
+            "m_dialogPrefix": "",
+            "m_activePersona": "",
+            "m_registryEntry": "",
+            "m_dialog": {
+              "m_dialogTag": "Hyperlink",
+              "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                   "m_personaName": "",
@@ -190,7 +243,7 @@
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/KT_Z05_Market",
+                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I03_PropDepartment",
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 3,
@@ -257,7 +310,7 @@
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/KT_Z05_Market",
+                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I03_PropDepartment",
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 3,
@@ -324,7 +377,7 @@
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/KT_Z05_Market",
+                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I03_PropDepartment",
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 3,
@@ -391,7 +444,7 @@
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/KT_Z05_Market",
+                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I03_PropDepartment",
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 3,
@@ -438,44 +491,7 @@
         ]
       },
       "m_goalRequirements": null,
-      "m_tallyCounter": {
-        "m_percentChance": 1.0,
-        "m_descriptor": "Knowledge",
-        "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Art_Quest_KT_FloatingHieroglyphs.dds",
-      "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": true,
-      "m_autoComplete": false,
-      "m_dialogList": null,
-      "m_noQuestHelper": false,
-      "m_destinationZone": "Krokotopia/KT_Selenopolis/KT_Z05_Market",
-      "m_locationName": "Marketplace of Ideas",
-      "m_goalName": "1_WizardQuestGoals00000058",
-      "m_goalTitle": "WizardQuestGoals_00000058",
-      "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [
-        "KT-MARK-Collect_Knowledge_KT-MARK-MAIN-003.AdjRef"
-      ],
-      "m_itemTotal": 1
-    },
-    {
-      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 572984775,
-      "m_goalUnderway": null,
-      "m_hyperlink": null,
-      "m_completeText": null,
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Location_Universal.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -556,50 +572,7 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": [
-          {
-            "m_dialogTag": "Completion",
-            "m_dialogEntries": [
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KT-SE-MARK-NPC04-A_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "You recruited Anubis? Ironic given the deal the real Immortal made with Khonsu...",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonQuack_NPC.dds",
-                "m_soundFile": "Sound/1.560_Dialogue/Old_Quack_KT-MARK_020.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1560937,
-                "m_cameraName": ""
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KT-SE-MARK-NPC04-A_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "...To be fed the spirits of lost Avatars in exchange for building Selenopolis here, near the Gateway to his domain.",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonQuack_NPC.dds",
-                "m_soundFile": "Sound/1.560_Dialogue/Old_Quack_KT-MARK_021.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1560937,
-                "m_cameraName": ""
-              }
-            ]
-          }
-        ]
-      },
+      "m_dialogList": null,
       "m_noQuestHelper": false,
       "m_destinationZone": "Krokotopia/KT_Selenopolis/KT_Z05_Market",
       "m_locationName": "KT_Z05_Market",
@@ -693,7 +666,7 @@
       "m_requiredORCount": 1
     }
   ],
-  "m_questLevel": 168,
+  "m_questLevel": 1,
   "m_questRepeat": 0,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
@@ -714,7 +687,7 @@
             "m_requirements": null,
             "m_dialog": "Beware the Moon! It kills the self and fills your husk with its light. This is how Khonsu's Avatars are made.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonQuack_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Old_Quack_KT-MARK_015.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Old_Quack_KT-MARK_015.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634382,
@@ -731,7 +704,7 @@
             "m_requirements": null,
             "m_dialog": "But their old self can be resurrected with knowledge of who they were. That light will guide you through the darkness of death.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonQuack_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Old_Quack_KT-MARK_017.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Old_Quack_KT-MARK_017.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634382,
@@ -748,7 +721,7 @@
             "m_requirements": null,
             "m_dialog": "You speak insanity.",
             "m_picture": "GUI/NpcPortraits/Portrait_Mice_Knight_A_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Dyvim_Whitehart_KT-MARK_014.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Dyvim_Whitehart_KT-MARK_014.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 0,
@@ -765,7 +738,7 @@
             "m_requirements": null,
             "m_dialog": "I speak Moon truths! Now go gather knowledge in this, the Marketplace of Ideas.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonQuack_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Old_Quack_KT-MARK_018.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Old_Quack_KT-MARK_018.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634382,
@@ -782,7 +755,46 @@
             "m_requirements": null,
             "m_dialog": "Then let it guide you through the Propaganda Department in the Underground Market.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonQuack_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Old_Quack_KT-MARK_019.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Old_Quack_KT-MARK_019.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 1634382,
+            "m_cameraName": ""
+          }
+        ]
+      },
+      {
+        "m_dialogTag": "Complete",
+        "m_dialogEntries": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "KT-SE-SELE-NPC-12_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": null,
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_requirements": null,
+            "m_dialog": "You recruited Anubis? Ironic given the deal the real Immortal made with Khonsu...",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonQuack_NPC.dds",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Old_Quack_KT-MARK_020.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 1634382,
+            "m_cameraName": ""
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "KT-SE-SELE-NPC-12_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": null,
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_requirements": null,
+            "m_dialog": "...To be fed the spirits of lost Avatars in exchange for building Selenopolis here, near the Gateway to his domain.",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonQuack_NPC.dds",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Old_Quack_KT-MARK_021.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634382,

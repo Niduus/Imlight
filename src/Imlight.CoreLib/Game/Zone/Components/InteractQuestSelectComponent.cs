@@ -1,7 +1,6 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
- * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -88,14 +87,6 @@ internal sealed class InteractQuestSelectComponent(ZoneEntity entity)
         }
 
 
-        // A trip the zone sends this object's event on (ZoneObjects EventTeleports) stays offered after its step: the
-        // Young Battledrake flies a wizard who took The Final Countdown to Dragon's Roost every time, not only for the
-        // step that uses it; after the first flight it could no longer be used.
-        if (TripEventFor(playerCharacter) is not null && FindActiveMatchingGoals(playerCharacter).Count == 0) {
-            yield return new InteractableOption { m_serviceName = ServiceName };
-            yield break;
-        }
-
         // If we did not find any quests with active usage goals, don't show the interaction option at all.
         if (_usageGoalsByQuest.Count == 0) {
             yield break;
@@ -149,8 +140,10 @@ internal sealed class InteractQuestSelectComponent(ZoneEntity entity)
             goalList.Add(goal);
         }
 
+        // Steps rebuilt from Wizard404 name the placed object by its zone tag, not its kind.
         foreach (var (questName, goal) in StandInGoalsOf(gameObjectTemplate, Entity.Zone?.ZonePath)
-                     .Concat(UnnamedUsageGoals.Of(gameObjectTemplate, Entity.Zone?.ZonePath))) {
+                     .Concat(UnnamedUsageGoals.Of(gameObjectTemplate, Entity.Zone?.ZonePath))
+                     .Concat(UsageGoals.OfTag(Entity.Info?.m_zoneTag))) {
             if (!_usageGoalsByQuest.TryGetValue(questName, out var goalList)) {
                 goalList = [];
                 _usageGoalsByQuest[questName] = goalList;
@@ -315,7 +308,7 @@ internal sealed class InteractQuestSelectComponent(ZoneEntity entity)
     // Words that mark a thing as a ride or a way somewhere.
     private static readonly string[] s_travelWords =
         ["Teleport", "Portal", "Pod", "Wing", "Ship", "Boat", "Balloon", "Glider", "Cannon", "Zeppelin", "Blimp", "Raft",
-         "Carriage", "Lift", "Elevator", "Gondola", "Catapult", "Launcher"];
+         "Carriage", "Lift", "Elevator", "Gondola", "Catapult", "Launcher", "Dingy", "Dinghy", "Rowboat"];
 
     /// <summary>
     /// A ride the live server runs: a thing used for a step that does nothing itself (no state, no results of its own),
@@ -382,16 +375,6 @@ internal sealed class InteractQuestSelectComponent(ZoneEntity entity)
         // One use completes every active usage goal that matches this object, across all of the
         // player's quests, each through the normal goal-completion path.
         var activeGoals = FindActiveMatchingGoals(playerCharacter);
-        if (activeGoals.Count == 0 && TripEventFor(playerCharacter) is { } tripEvent) {
-            ZoneActor.Tell(new ZONE_102_PROTOCOL.MSG_POSTEVENT {
-                EventName = tripEvent,
-                PlayerActor = playerActor,
-                PlayerGameObject = playerObject,
-            });
-
-            return;
-        }
-
         if (activeGoals.Count == 0 || (playerCharacter is not null && _collectedBy.Contains(playerCharacter.CharId) && !IsTravel)) {
             return;
         }
@@ -452,30 +435,6 @@ internal sealed class InteractQuestSelectComponent(ZoneEntity entity)
         else {
             ShowUsedLook(playerActor, activeGoals);
         }
-    }
-
-    /// <summary>
-    /// The event of this object's options that the zone turns into a trip for this wizard (ZoneObjects EventTeleports
-    /// with no WhileOnGoal: the wizard has taken or finished its WhileOnQuest), or null.
-    /// </summary>
-    private string TripEventFor(Wizard wizard) {
-        if (wizard is null || Entity.Template is not GameObjectTemplate template
-            || Entity.Zone?.Extras?.EventTeleports is not { Count: > 0 } trips) {
-            return null;
-        }
-
-        var events = InteractObjectStateComponent.GetQuestEvents(template).ToHashSet(StringComparer.Ordinal);
-        foreach (var trip in trips) {
-            if (trip?.Event is null || !events.Contains(trip.Event) || !string.IsNullOrEmpty(trip.WhileOnGoal)) {
-                continue;
-            }
-
-            if (string.IsNullOrEmpty(trip.WhileOnQuest) || wizard.HasQuest(trip.WhileOnQuest) || wizard.HasCompletedQuest(trip.WhileOnQuest)) {
-                return trip.Event;
-            }
-        }
-
-        return null;
     }
 
     // A thing that must stay after a use that counts: a teleporter (the area's own way around), or the only thing of its
@@ -620,6 +579,10 @@ internal sealed class InteractQuestSelectComponent(ZoneEntity entity)
     internal static IEnumerable<(string Quest, GoalTemplate Goal)> UsageGoalsOf(GameObjectTemplate template)
         => UsageGoals.Of(template);
 
+    /// <summary>The usage goals that name one placed object by its zone tag ("AH_AH-FORB-MAIN-004_Goal01_01 instance").</summary>
+    internal static IEnumerable<(string Quest, GoalTemplate Goal)> UsageGoalsOfTag(string zoneTag)
+        => UsageGoals.OfTag(zoneTag);
+
     private static IEnumerable<InteractOptionTemplate> InteractOptions(GameObjectTemplate gameObjectTemplate)
         => gameObjectTemplate.m_behaviors
             .OfType<InteractableBehaviorTemplate>()
@@ -758,6 +721,19 @@ internal sealed class InteractQuestSelectComponent(ZoneEntity entity)
             var goals = Current();
 
             return Matches(template).Distinct().Order().Select(index => goals._all[index]);
+        }
+
+        internal static IEnumerable<(string Quest, GoalTemplate Goal)> OfTag(string zoneTag) {
+            if (string.IsNullOrEmpty(zoneTag)) {
+                return [];
+            }
+
+            var goals = Current();
+            var bare = zoneTag.EndsWith(" instance", StringComparison.OrdinalIgnoreCase) ? zoneTag[..^" instance".Length] : zoneTag;
+
+            return new[] { zoneTag, bare, bare + " instance" }.Distinct()
+                .SelectMany(tag => goals._byTag.TryGetValue(tag, out var list) ? list : [])
+                .Distinct().Order().Select(index => goals._all[index]).ToList();
         }
 
         private static IEnumerable<int> Matches(GameObjectTemplate template) {

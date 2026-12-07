@@ -2,13 +2,13 @@
   "$type": "Imcodec.ObjectProperty.TypeCache.QuestTemplate, Imcodec.ObjectProperty",
   "m_questName": "ZF-SAVA-C02-002",
   "m_questNameID": 0,
-  "m_questTitle": "Open Cages",
+  "m_questTitle": "QuestTitle_7E404",
   "m_questInfo": "",
   "m_questPrep": "",
   "m_questUnderway": "",
   "m_questComplete": "",
   "m_startGoals": [
-    "1_WizardQuestGoals00000015"
+    "Goal"
   ],
   "m_goals": [
     {
@@ -17,7 +17,7 @@
         "ZF_Cage_Wooden.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "1_WizardQuestGoals00000015",
+      "m_goalName": "Goal",
       "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_00000015",
       "m_goalUnderway": "",
@@ -52,26 +52,24 @@
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.ResReInteract, Imcodec.ObjectProperty",
-            "m_delay": 2,
+            "m_delay": 1,
             "m_personaName": "ZF-SAV-NPC03_Persona",
             "m_source": true
           }
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Cage",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst7E404_00000011",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Savannah",
+      "m_locationName": "ZoneLocName_465259",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_ZF_Cage_Wooden.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "ZF_Cage_Wooden"
+        "ZF_Caged_Used",
+        "Ddl_ZF_WoodenCage"
       ],
       "m_genericEvents": [
         "ZF_Caged_Used"
@@ -91,9 +89,9 @@
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
       "m_personaName": "ZF-SAV-NPC03_Persona",
       "m_usePatron": false,
-      "m_goalName": "2_WizardQuestGoalsTalkNPC",
+      "m_goalName": "Goal 1",
       "m_goalNameID": 0,
-      "m_goalTitle": "WizardQuestGoals_TalkNPC",
+      "m_goalTitle": "WizardQuestGoals_00000007",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
@@ -116,19 +114,12 @@
           }
         ]
       },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Savannah",
+      "m_locationName": "ZoneLocName_465259",
       "m_displayImage1": "GUI/NpcPortraits/Art_Portrait_ZF_Student_Edwin Trollstrider_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_ZF_EdwinTrollstrider"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -137,7 +128,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -147,20 +138,20 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Ah, the sweet taste of freedom.",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_ZF_Student_Edwin Trollstrider_NPC.dds",
+                "m_dialog": "WizQst7E404_00000003",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/EdwinTrollstrider_ZFA_01.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 466163,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
-                "m_interpolationDuration": 0,
-                "m_cameraOffsetX": 0,
-                "m_cameraOffsetY": 0,
-                "m_cameraOffsetZ": 0,
-                "m_pitch": 0,
-                "m_yaw": 0,
-                "m_roll": 0,
+                "m_interpolationDuration": 1,
+                "m_cameraOffsetX": 16350.96,
+                "m_cameraOffsetY": -1384.505,
+                "m_cameraOffsetZ": 255.6546,
+                "m_pitch": 0.3615931,
+                "m_yaw": 2.117954,
+                "m_roll": -1.192093E-07,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
@@ -214,12 +205,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "The other students? Are they lost, too?",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_ZF_Student_Edwin Trollstrider_NPC.dds",
+                "m_dialog": "WizQst7E404_00000004",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/EdwinTrollstrider_ZFA_02.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 466163,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -281,12 +272,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "I don\u0027t know what happened to the rest of the group.",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_ZF_Student_Edwin Trollstrider_NPC.dds",
+                "m_dialog": "WizQst7E404_00000005",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/EdwinTrollstrider_ZFA_03.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 466163,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -348,12 +339,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "The guide, Msizi Redband, brought us out here from Baobab with Professor Sunchaser.",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_ZF_Student_Edwin Trollstrider_NPC.dds",
+                "m_dialog": "WizQst7E404_00000006",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/EdwinTrollstrider_ZFA_04.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 466163,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -415,12 +406,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "I saw a neat little cave I wanted to investigate, but when I came back out everyone was gone.",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_ZF_Student_Edwin Trollstrider_NPC.dds",
+                "m_dialog": "WizQst7E404_00000007",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/EdwinTrollstrider_ZFA_05.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 466163,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -482,12 +473,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "I tried to head back, but I got lost and stumbled into these Thornpaws defending their tents. I guess I surprised them.",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_ZF_Student_Edwin Trollstrider_NPC.dds",
+                "m_dialog": "WizQst7E404_00000008",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/EdwinTrollstrider_ZFA_06.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 466163,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -549,12 +540,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "If you point me in the right direction, I think I can make it back to Baobab, and then Wizard City. I\u0027m getting out of here!",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_ZF_Student_Edwin Trollstrider_NPC.dds",
+                "m_dialog": "WizQst7E404_00000009",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/EdwinTrollstrider_ZFA_07.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 466163,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -628,28 +619,19 @@
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
       "m_personaName": "ZF-SAV-NPC02_Persona",
       "m_usePatron": false,
-      "m_goalName": "3_WizardQuestGoalsTalkNPC",
+      "m_goalName": "Goal 2",
       "m_goalNameID": 0,
-      "m_goalTitle": "WizardQuestGoals_TalkNPC",
+      "m_goalTitle": "WizardQuestGoals_00000007",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Savannah",
+      "m_locationName": "ZoneLocName_465259",
       "m_displayImage1": "GUI/NpcPortraits/Art_Portrait_Chief_Olemeeli_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "ZF_Caged_Used",
+        "Ddl_ZF_OlemeeliThornpaw"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -658,7 +640,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -668,12 +650,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "You see? We are an honorable people.",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_Chief_Olemeeli_NPC.dds",
+                "m_dialog": "WizQst7E404_00000010",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/OlemeeliThornpaw_ZFA_11.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 466162,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -744,9 +726,6 @@
       "m_behaviors": []
     }
   ],
-  "m_startResults": {
-    "m_results": []
-  },
   "m_endResults": {
     "m_results": [
       {
@@ -756,57 +735,42 @@
       }
     ]
   },
-  "m_requirements": {
-    "m_requirements": [
-      {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
-        "m_entryName": "Complete",
-        "m_displayName": "",
-        "m_isQuestRegistry": true,
-        "m_questName": "ZF-SAVA-C02-001",
-        "m_applyNOT": false,
-        "m_operator": "ROP_AND"
-      }
-    ],
-    "m_applyNOT": false,
-    "m_operator": "ROP_AND"
-  },
   "m_prepAlways": false,
   "m_clientTags": [],
   "m_goalLogic": [
     {
       "m_goalsAND": [
-        "1_WizardQuestGoals00000015"
+        "Goal"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "2_WizardQuestGoalsTalkNPC"
+        "Goal 1"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "2_WizardQuestGoalsTalkNPC"
+        "Goal 1"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "3_WizardQuestGoalsTalkNPC"
+        "Goal 2"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "3_WizardQuestGoalsTalkNPC"
+        "Goal 2"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [],
       "m_completeQuest": true,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     }
   ],
-  "m_questLevel": 59,
+  "m_questLevel": 0,
   "m_questRepeat": 0,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
@@ -814,7 +778,7 @@
     "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
     "m_dialogs": [
       {
-        "m_dialogTag": "Prep",
+        "m_dialogTag": "Underway",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -824,12 +788,88 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "This will give us the strength to hunt farther afield in search of the herds.",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_Chief_Olemeeli_NPC.dds",
+            "m_dialog": "WizQst7E404_00000000",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/OlemeeliThornpaw_ZFA_10.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 0,
+            "m_cameraName": "",
+            "m_interpolationDuration": 0,
+            "m_cameraOffsetX": 0,
+            "m_cameraOffsetY": 0,
+            "m_cameraOffsetZ": 0,
+            "m_pitch": 0,
+            "m_yaw": 0,
+            "m_roll": 0,
+            "m_cameraShakeType": "",
+            "m_cameraShakeDuration": 0,
+            "m_cameraShakeAmplitude": 0,
+            "m_bypassCameraOnReview": false,
+            "m_cameraZoneName": "",
+            "m_duration": 0,
+            "m_delay": 0,
+            "m_cameraHidePlayers": 0,
+            "m_walkAwayNpcTemplateID": 0,
+            "m_walkAwayExitDirectionInDegrees": 0,
+            "m_walkAwayFadeTime": 0,
+            "m_walkAwayUseCurrentFacing": false,
+            "m_standInPlayerTag": "",
+            "m_fadeOutCamera": false,
+            "m_snapCameraToPlayerAtExit": false,
+            "m_secondaryCameraName": "",
+            "m_secondaryInterpolationDuration": 0,
+            "m_npcStandInList": [],
+            "m_dialogAnimationList": [],
+            "m_dialogTurningList": [],
+            "m_npcYawOffsetInDegrees": 0,
+            "m_allowPlayerToMove": false,
+            "m_soundEffectFile": "",
+            "m_musicFile": "",
+            "m_nonStackableMusic": false,
+            "m_nonRepeatableMusic": false,
+            "m_playMusicAtSFXVolume": false,
+            "m_soundEffectDelay": 0,
+            "m_musicDelay": 0,
+            "m_musicFadeTime": 0,
+            "m_dontReleaseCameraAtExit": false,
+            "m_disableBackButton": false,
+            "m_enableExitButton": false,
+            "m_cameraFadeType": "",
+            "m_cameraFadeTime": 0,
+            "m_idleAnimation": "",
+            "m_spamTime": 0,
+            "m_playSoundIfSpamming": false,
+            "m_playMusicIfSpamming": false,
+            "m_stopMusicFadeTime": 0,
+            "m_restartMusicFadeTime": 0,
+            "m_meetsRequirements": false,
+            "m_secondaryCameraInitalDelay": 0,
+            "m_displayButtonsOnTimedDialog": false
+          }
+        ],
+        "m_madlibs": [],
+        "m_dialogEvents": [],
+        "m_noAggroWhileDialogIsUp": false,
+        "m_noAggroNoDelay": false
+      },
+      {
+        "m_dialogTag": "QuestInfo",
+        "m_dialogEntries": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "ZF-SAV-NPC02_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": "",
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_dialog": "WizQst7E404_00000001",
+            "m_picture": "",
             "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/OlemeeliThornpaw_ZFA_08.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 466162,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -891,88 +931,12 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "Go free your classmate, then speak to me.",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_Chief_Olemeeli_NPC.dds",
+            "m_dialog": "WizQst7E404_00000002",
+            "m_picture": "",
             "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/OlemeeliThornpaw_ZFA_09.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 466162,
-            "m_cameraName": "",
-            "m_interpolationDuration": 0,
-            "m_cameraOffsetX": 0,
-            "m_cameraOffsetY": 0,
-            "m_cameraOffsetZ": 0,
-            "m_pitch": 0,
-            "m_yaw": 0,
-            "m_roll": 0,
-            "m_cameraShakeType": "",
-            "m_cameraShakeDuration": 0,
-            "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
-            "m_cameraZoneName": "",
-            "m_duration": 0,
-            "m_delay": 0,
-            "m_cameraHidePlayers": 0,
-            "m_walkAwayNpcTemplateID": 0,
-            "m_walkAwayExitDirectionInDegrees": 0,
-            "m_walkAwayFadeTime": 0,
-            "m_walkAwayUseCurrentFacing": false,
-            "m_standInPlayerTag": "",
-            "m_fadeOutCamera": false,
-            "m_snapCameraToPlayerAtExit": false,
-            "m_secondaryCameraName": "",
-            "m_secondaryInterpolationDuration": 0,
-            "m_npcStandInList": [],
-            "m_dialogAnimationList": [],
-            "m_dialogTurningList": [],
-            "m_npcYawOffsetInDegrees": 0,
-            "m_allowPlayerToMove": false,
-            "m_soundEffectFile": "",
-            "m_musicFile": "",
-            "m_nonStackableMusic": false,
-            "m_nonRepeatableMusic": false,
-            "m_playMusicAtSFXVolume": false,
-            "m_soundEffectDelay": 0,
-            "m_musicDelay": 0,
-            "m_musicFadeTime": 0,
-            "m_dontReleaseCameraAtExit": false,
-            "m_disableBackButton": false,
-            "m_enableExitButton": false,
-            "m_cameraFadeType": "",
-            "m_cameraFadeTime": 0,
-            "m_idleAnimation": "",
-            "m_spamTime": 0,
-            "m_playSoundIfSpamming": false,
-            "m_playMusicIfSpamming": false,
-            "m_stopMusicFadeTime": 0,
-            "m_restartMusicFadeTime": 0,
-            "m_meetsRequirements": false,
-            "m_secondaryCameraInitalDelay": 0,
-            "m_displayButtonsOnTimedDialog": false
-          }
-        ],
-        "m_madlibs": [],
-        "m_dialogEvents": [],
-        "m_noAggroWhileDialogIsUp": false,
-        "m_noAggroNoDelay": false
-      },
-      {
-        "m_dialogTag": "Underway",
-        "m_dialogEntries": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "ZF-SAV-NPC02_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": "",
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_dialog": "Release the young Wizard from the cage, and then come and speak to me again.",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_Chief_Olemeeli_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/OlemeeliThornpaw_ZFA_10.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 466162,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,

@@ -711,7 +711,9 @@
       "m_locationName": "ZoneLocName_439082",
       "m_displayImage1": "GUI/QuestButtons/Quest_WC_Valve.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Tri-UW-ValvePipe instance"
+      ],
       "m_genericEvents": [
         "TriFailTurn"
       ],

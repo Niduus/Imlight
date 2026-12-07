@@ -2,13 +2,14 @@
   "$type": "Imcodec.ObjectProperty.TypeCache.QuestTemplate, Imcodec.ObjectProperty",
   "m_questName": "AV-CALI-C05-001",
   "m_questNameID": 0,
-  "m_questTitle": "Arrow To the Face",
+  "m_questTitle": "QuestTitle_96A82",
   "m_questInfo": "",
   "m_questPrep": "",
   "m_questUnderway": "",
   "m_questComplete": "",
   "m_startGoals": [
-    "1_WizardQuestGoalsKillCollect"
+    "Goal",
+    "Goal 3"
   ],
   "m_goals": [
     {
@@ -18,28 +19,24 @@
       ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL",
-      "m_goalName": "1_WizardQuestGoalsKillCollect",
-      "m_goalNameID": 2559431,
+      "m_goalName": "Goal",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_KillCollect",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
       "m_tallyCounter": {
-        "m_percentChance": 80,
-        "m_descriptor": "Courageous Shield",
-        "m_descriptor2": "Fomori Giant",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_percentChance": 40,
+        "m_descriptor": "WizQst96A82_00000008",
+        "m_descriptor2": "WizardMobs_00001192",
+        "m_count": 0
       },
-      "m_locationName": "High Road",
+      "m_locationName": "ZoneLocName_602093",
       "m_displayImage1": "GUI/NpcPortraits/Art_Portrait_AV_Giant_Formori.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_AV_HR_FormoriGiant"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -59,28 +56,24 @@
       ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL",
-      "m_goalName": "2_WizardQuestGoalsKillCollect",
-      "m_goalNameID": 640093639,
+      "m_goalName": "Goal 3",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_KillCollect",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
       "m_tallyCounter": {
-        "m_percentChance": 80,
-        "m_descriptor": "Courageous Sword",
-        "m_descriptor2": "Fomori Giant",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_percentChance": 40,
+        "m_descriptor": "WizQst96A82_00000009",
+        "m_descriptor2": "WizardMobs_00001192",
+        "m_count": 0
       },
-      "m_locationName": "High Road",
+      "m_locationName": "ZoneLocName_602093",
       "m_displayImage1": "GUI/NpcPortraits/Art_Portrait_AV_Giant_Formori.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_AV_HR_FormoriGiant"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -96,13 +89,12 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "AV-Shrine-Z02.AdjRef",
-        "AV-Shrine-Z02-Object.AdjRef"
+        "AV-Shrine-Z02.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "3_Restore",
-      "m_goalNameID": 572984775,
-      "m_goalTitle": "Restore",
+      "m_goalName": "Goal 1",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000364",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
@@ -150,7 +142,7 @@
                   "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -172,7 +164,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -217,7 +209,7 @@
                   "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -239,7 +231,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -270,20 +262,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Shrine to Courage",
+        "m_percentChance": 100,
+        "m_descriptor": "WizItems_00001816",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "High Road",
+      "m_locationName": "ZoneLocName_602093",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_AV_Shrine.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "AV-Shrine-Z02",
-        "AV-Shrine-Z02-Object"
+        "AV-ShrineToCourage",
+        "Ddl_AV_HRShrineToCourage"
       ],
       "m_genericEvents": [
         "AV-ShrineToCourage"
@@ -291,10 +280,6 @@
       "m_autoQualify": true,
       "m_autoComplete": false,
       "m_destinationZone": "Avalon/AV_Z02_HighRoad",
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": []
-      },
       "m_goalType": "GOAL_TYPE_USAGE",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
@@ -307,28 +292,18 @@
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
       "m_personaName": "AV-HUB-NPC02_Persona",
       "m_usePatron": false,
-      "m_goalName": "4_WizardQuestGoalsTalkNPC",
-      "m_goalNameID": 606539207,
+      "m_goalName": "Goal 2",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Caliburn",
+      "m_locationName": "ZoneLocName_602072",
       "m_displayImage1": "GUI/NpcPortraits/Art_Portrait_AV_Otter_Friar_Nolan.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_AV_FriarNolan"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -337,7 +312,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -345,14 +320,14 @@
                 "m_nameOverride": "",
                 "m_nameSTKey": "",
                 "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
+                "m_maxTimeSeconds": -1,
                 "m_invisible": false,
-                "m_dialog": "You are truly a disciple of Courage!",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_AV_Otter_Friar_Nolan.dds",
+                "m_dialog": "WizQst96A82_00000004",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/FriarNolan_AVA_06.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 602075,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -364,7 +339,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -412,14 +387,14 @@
                 "m_nameOverride": "",
                 "m_nameSTKey": "",
                 "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
+                "m_maxTimeSeconds": -1,
                 "m_invisible": false,
-                "m_dialog": "I hereby dub thee Squire, and charge you to serve with valor and courage, to protect the weak and defenseless, to live by honor and for glory.",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_AV_Otter_Friar_Nolan.dds",
+                "m_dialog": "WizQst96A82_00000005",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/FriarNolan_AVA_07.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 602075,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -431,7 +406,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -490,19 +465,16 @@
       "m_behaviors": []
     }
   ],
-  "m_startResults": {
-    "m_results": []
-  },
   "m_endResults": {
     "m_results": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ResAddBadge, Imcodec.ObjectProperty",
+        "m_badgeName": "AVKnight1"
+      },
       {
         "$type": "Imcodec.ObjectProperty.TypeCache.ResDropTable, Imcodec.ObjectProperty",
         "m_tableName": "AV-CALI-C05-001",
         "m_maxRolls": 0
-      },
-      {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ResAddBadge, Imcodec.ObjectProperty",
-        "m_badgeName": "AVKnight1"
       }
     ]
   },
@@ -510,10 +482,10 @@
     "m_requirements": [
       {
         "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
-        "m_entryName": "Complete",
+        "m_entryName": "AV-CALI-C04-001_Complete",
         "m_displayName": "",
-        "m_isQuestRegistry": true,
-        "m_questName": "AV-CALI-C04-001",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
         "m_applyNOT": false,
         "m_operator": "ROP_AND"
       }
@@ -526,48 +498,38 @@
   "m_goalLogic": [
     {
       "m_goalsAND": [
-        "1_WizardQuestGoalsKillCollect"
+        "Goal 3",
+        "Goal"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "2_WizardQuestGoalsKillCollect"
+        "Goal 1"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "2_WizardQuestGoalsKillCollect"
+        "Goal 1"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "3_Restore"
+        "Goal 2"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "3_Restore"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "4_WizardQuestGoalsTalkNPC"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "4_WizardQuestGoalsTalkNPC"
+        "Goal 2"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [],
       "m_completeQuest": true,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     }
   ],
-  "m_questLevel": 69,
+  "m_questLevel": 0,
   "m_questRepeat": 0,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
@@ -575,7 +537,7 @@
     "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
     "m_dialogs": [
       {
-        "m_dialogTag": "Prep",
+        "m_dialogTag": "Underway",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -583,14 +545,14 @@
             "m_nameOverride": "",
             "m_nameSTKey": "",
             "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
+            "m_maxTimeSeconds": -1,
             "m_invisible": false,
-            "m_dialog": "The Shrine to Courage in the Face of Axe, Sword, and Poisoned Arrow was sullied by Fomori Giants!",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_AV_Otter_Friar_Nolan.dds",
-            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/FriarNolan_AVA_02.mp3",
+            "m_dialog": "WizQst96A82_00000000",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/FriarNolan_AVA_04.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 602075,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -602,7 +564,7 @@
             "m_cameraShakeType": "",
             "m_cameraShakeDuration": 0,
             "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
+            "m_bypassCameraOnReview": true,
             "m_cameraZoneName": "",
             "m_duration": 0,
             "m_delay": 0,
@@ -650,14 +612,14 @@
             "m_nameOverride": "",
             "m_nameSTKey": "",
             "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
+            "m_maxTimeSeconds": -1,
             "m_invisible": false,
-            "m_dialog": "Defeat the Fomori to retrieve the Sacred Shield and Sword, and restore the Shrine. Then I can squire you for your act of courage!",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_AV_Otter_Friar_Nolan.dds",
-            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/FriarNolan_AVA_03.mp3",
+            "m_dialog": "WizQst96A82_00000001",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/FriarNolan_AVA_05.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 602075,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -669,7 +631,7 @@
             "m_cameraShakeType": "",
             "m_cameraShakeDuration": 0,
             "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
+            "m_bypassCameraOnReview": true,
             "m_cameraZoneName": "",
             "m_duration": 0,
             "m_delay": 0,
@@ -718,7 +680,7 @@
         "m_noAggroNoDelay": false
       },
       {
-        "m_dialogTag": "Underway",
+        "m_dialogTag": "QuestInfo",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -726,14 +688,14 @@
             "m_nameOverride": "",
             "m_nameSTKey": "",
             "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
+            "m_maxTimeSeconds": -1,
             "m_invisible": false,
-            "m_dialog": "You\u0027ll find the Fomori Giants lurking near the Shrine. Defeat them to retrieve the stolen Shield and Sword!",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_AV_Otter_Friar_Nolan.dds",
-            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/FriarNolan_AVA_04.mp3",
+            "m_dialog": "WizQst96A82_00000002",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/FriarNolan_AVA_02.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 602075,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -745,7 +707,7 @@
             "m_cameraShakeType": "",
             "m_cameraShakeDuration": 0,
             "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
+            "m_bypassCameraOnReview": true,
             "m_cameraZoneName": "",
             "m_duration": 0,
             "m_delay": 0,
@@ -793,14 +755,14 @@
             "m_nameOverride": "",
             "m_nameSTKey": "",
             "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
+            "m_maxTimeSeconds": -1,
             "m_invisible": false,
-            "m_dialog": "Once you\u0027ve restored the Shrine to Courage in the Face of Axe, Sword, and Poisoned Arrow, I\u0027ll grant you a squireship.",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_AV_Otter_Friar_Nolan.dds",
-            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/FriarNolan_AVA_05.mp3",
+            "m_dialog": "WizQst96A82_00000003",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/FriarNolan_AVA_03.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 602075,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -812,7 +774,7 @@
             "m_cameraShakeType": "",
             "m_cameraShakeDuration": 0,
             "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
+            "m_bypassCameraOnReview": true,
             "m_cameraZoneName": "",
             "m_duration": 0,
             "m_delay": 0,

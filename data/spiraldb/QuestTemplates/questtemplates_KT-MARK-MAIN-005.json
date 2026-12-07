@@ -110,7 +110,7 @@
             "m_requirements": null,
             "m_dialog": "You beam like the sun! That either means you won against the Moon or are about to explode.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonQuack_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Old_Quack_KT-MARK_037.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Old_Quack_KT-MARK_037.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634382,

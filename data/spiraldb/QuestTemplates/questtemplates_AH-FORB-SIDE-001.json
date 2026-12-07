@@ -215,7 +215,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Art_Portrait_Golem_Wood_B_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH_AH-FORB-SIDE-001_Goal05 instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,

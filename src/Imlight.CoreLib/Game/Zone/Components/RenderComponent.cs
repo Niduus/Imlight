@@ -233,6 +233,16 @@ internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(e
                      || d.ZoneName.Equals(Entity.Zone?.ZonePath, System.StringComparison.OrdinalIgnoreCase)
                      || d.ZoneName.Equals(Entity.Zone.ZoneData.m_zoneName, System.StringComparison.OrdinalIgnoreCase))
             .ToList() ?? [];
+        // The room's other copy of an NPC the wizard's current step names (NpcCopies) is not sent, unless a mod says otherwise.
+        if (relevantDynaMods.Count == 0 && IsHiddenCopyFor(wizard)) {
+            // Looked at again as the player moves (ShowIfQuestCallsFor): the next step can name this copy.
+            _hiddenUntilQuest[suspect] = wizard;
+            _questCheckedAt[suspect] = System.DateTime.UtcNow;
+            RemoveClientCopy(suspect);
+
+            return;
+        }
+
         string persistedState = null;
         foreach (var mod in relevantDynaMods) {
             // If the player has a dynamod that disables this object, do not spawn it for them.
@@ -860,8 +870,8 @@ internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(e
             return false;
         }
 
-        // One character stands once: another form of it here is the one the player's step talks to now.
-        if (AnotherFormIsCalled(wizard)) {
+        // One character stands once: another form or copy of it here is the one the player's step talks to now.
+        if (AnotherFormIsCalled(wizard) || IsHiddenCopyFor(wizard)) {
             return false;
         }
 
@@ -971,7 +981,8 @@ internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(e
 
         _questCheckedAt[player] = now;
         wizard ??= _hiddenUntilQuest[player];
-        if (QuestCallsFor(wizard)) {
+        // A copy hidden for another copy (not quest-only) comes back once no step names the other.
+        if (IsQuestOnly ? QuestCallsFor(wizard) : !IsHiddenCopyFor(wizard)) {
             Reveal(player, wizard);
         }
     }
@@ -1010,6 +1021,12 @@ internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(e
     /// (MoMisGrand, 2026-12-04). A form steps back while the player's active talk step in this zone is with another form
     /// of the same character placed here, and no step of the player's talks to this one.
     /// </summary>
+    // The room's other copy of an NPC the wizard's current step names (NpcCopies).
+    private bool IsHiddenCopyFor(Wizard wizard)
+        => wizard is not null && Entity.Info?.m_zoneTag is { } copyTag
+           && System.Text.RegularExpressions.Regex.IsMatch((string) copyTag, @"\d-?[A-Za-z]?( instance)?$")
+           && NpcCopies.HiddenFor(wizard, Entity.Zone?.ZonePath).Contains((string) copyTag, System.StringComparer.OrdinalIgnoreCase);
+
     private bool AnotherFormIsCalled(Wizard wizard) {
         if (Entity.Template is not GameObjectTemplate self || string.IsNullOrEmpty((string) self.m_displayName)
             || !self.m_behaviors.Any(b => b is NPCBehaviorTemplate) || InteractPersonaGoalComponent.HasPendingGoalFor(Entity, wizard)) {

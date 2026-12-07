@@ -1130,7 +1130,11 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Art_Quest_AZ_Quetzal_Cage.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "KM-Cage-Rosina",
+        "KM-Cage-Hans",
+        "KM-Cage-Greta"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -1931,7 +1935,11 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Art_Quest_AZ_Quetzal_Cage.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "KM-Cage-Rosina",
+        "KM-Cage-Hans",
+        "KM-Cage-Greta"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,

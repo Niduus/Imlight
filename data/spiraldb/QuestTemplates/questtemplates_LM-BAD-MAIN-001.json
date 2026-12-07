@@ -36,7 +36,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Quest_LM_Sulfur.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "LM_Sulfur"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -73,7 +75,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Quest_LM_Manganese_Vein.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "LM_Manganese"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,

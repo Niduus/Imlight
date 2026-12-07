@@ -207,39 +207,13 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Bear_Strongman_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": [
-          {
-            "m_dialogTag": "Completion",
-            "m_dialogEntries": [
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KT-SE-MARK-NPC01_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "Ah, Wizard. It is good to smell you again! Ivan would give you great big hug, but is not time for hugs. Is time for crushing.",
-                "m_picture": "GUI/NpcPortraits/Portrait_Bear_Strongman_A_NPC.dds",
-                "m_soundFile": "Sound/1.560_Dialogue/Ivan_KT-SELE_003.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1560925,
-                "m_cameraName": ""
-              }
-            ]
-          }
-        ]
-      },
+      "m_dialogList": null,
       "m_noQuestHelper": false,
       "m_destinationZone": "Krokotopia/KT_Selenopolis/KT_Z05_Market",
       "m_locationName": "KT_Z05_Market",
@@ -311,7 +285,7 @@
       "m_requiredORCount": 1
     }
   ],
-  "m_questLevel": 167,
+  "m_questLevel": 1,
   "m_questRepeat": 0,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
@@ -332,7 +306,7 @@
             "m_requirements": null,
             "m_dialog": "The Marketplace of Ideas is one of the more active districts in the city. I'm guessing our kidnappers wanted to get lost in the crowd.",
             "m_picture": "GUI/NpcPortraits/Human_Mellori_C_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Mellori_KT-SELE_034.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Mellori_KT-SELE_034.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634342,
@@ -349,7 +323,7 @@
             "m_requirements": null,
             "m_dialog": "Still, though, shouldn't be hard to spot a giant polar bear in all that. Find Ivan and your mouse buddy... Dyvim, was it?",
             "m_picture": "GUI/NpcPortraits/Human_Mellori_C_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Mellori_KT-SELE_035.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Mellori_KT-SELE_035.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634342,
@@ -366,10 +340,32 @@
             "m_requirements": null,
             "m_dialog": "I'll look after them here when you get them free.",
             "m_picture": "GUI/NpcPortraits/Human_Mellori_C_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Mellori_KT-SELE_036.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Mellori_KT-SELE_036.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634342,
+            "m_cameraName": ""
+          }
+        ]
+      },
+      {
+        "m_dialogTag": "Complete",
+        "m_dialogEntries": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "KT-SE-MARK-NPC01_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": null,
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_requirements": null,
+            "m_dialog": "Ah, Wizard. It is good to smell you again! Ivan would give you great big hug, but is not time for hugs. Is time for crushing.",
+            "m_picture": "GUI/NpcPortraits/Portrait_Bear_Strongman_A_NPC.dds",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Ivan_KT-SELE_003.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 1560925,
             "m_cameraName": ""
           }
         ]

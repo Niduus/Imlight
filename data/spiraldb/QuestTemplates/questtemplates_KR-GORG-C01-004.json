@@ -2,45 +2,42 @@
   "$type": "Imcodec.ObjectProperty.TypeCache.QuestTemplate, Imcodec.ObjectProperty",
   "m_questName": "KR-GORG-C01-004",
   "m_questNameID": 0,
-  "m_questTitle": "Dig Dug",
+  "m_questTitle": "QuestTitle_00001217",
   "m_questInfo": "",
   "m_questPrep": "",
   "m_questUnderway": "",
   "m_questComplete": "",
   "m_startGoals": [
-    "1_WizardQuestGoalsKill"
+    "Goal"
   ],
   "m_goals": [
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
       "m_npcAdjectives": [
-        "KR_Milipede_Warrior_B.AdjRef",
-        "Millipede"
+        "Millipede",
+        "KR_Milipede_Warrior_B.AdjRef"
       ],
       "m_bountyTotal": 5,
       "m_bountyType": "BT_MOB_KILL",
-      "m_goalName": "1_WizardQuestGoalsKill",
+      "m_goalName": "Goal",
       "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
       "m_tallyCounter": {
         "m_percentChance": 100,
         "m_descriptor": "",
-        "m_descriptor2": "Digger Drone",
-        "m_count": 5,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_descriptor2": "WizardMobs_00001676",
+        "m_count": 1
       },
-      "m_locationName": "Tyrian Gorge",
+      "m_locationName": "ZoneLocName_1233046",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Millipede_Warrior_B_MOB.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "DDL_KR_TG_DiggerDrone",
+        "DDL_KR_TG_HundredLegger"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -57,28 +54,18 @@
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
       "m_personaName": "KR-TyrianGorge-NPC09_Persona",
       "m_usePatron": false,
-      "m_goalName": "2_WizardQuestGoalsTalkNPC",
+      "m_goalName": "Goal 1",
       "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Tyrian Gorge",
+      "m_locationName": "ZoneLocName_1233046",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_SuGlider_RougeF_B.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "DDL_KR_TG_Sidra"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -87,7 +74,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -95,14 +82,14 @@
                 "m_nameOverride": "",
                 "m_nameSTKey": "",
                 "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
+                "m_maxTimeSeconds": -1,
                 "m_invisible": false,
-                "m_dialog": "You drove them off! I\u0027ve never seen them run so fast on their hundred legs!",
-                "m_picture": "GUI/NpcPortraits/Portrait_SuGlider_RougeF_B.dds",
+                "m_dialog": "WizQst12D09C_00000002",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_KHR|WorldData|Sound/Dialogue/SidraSoaringKnife_KHR_21.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1223200,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -114,7 +101,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -173,9 +160,6 @@
       "m_behaviors": []
     }
   ],
-  "m_startResults": {
-    "m_results": []
-  },
   "m_endResults": {
     "m_results": [
       {
@@ -189,10 +173,10 @@
     "m_requirements": [
       {
         "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
-        "m_entryName": "Complete",
+        "m_entryName": "KR-GORG-C01-003_Complete",
         "m_displayName": "",
-        "m_isQuestRegistry": true,
-        "m_questName": "KR-GORG-C01-003",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
         "m_applyNOT": false,
         "m_operator": "ROP_AND"
       }
@@ -205,34 +189,34 @@
   "m_goalLogic": [
     {
       "m_goalsAND": [
-        "1_WizardQuestGoalsKill"
+        "Goal"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "2_WizardQuestGoalsTalkNPC"
+        "Goal 1"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "2_WizardQuestGoalsTalkNPC"
+        "Goal 1"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [],
       "m_completeQuest": true,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     }
   ],
-  "m_questLevel": 90,
-  "m_questRepeat": 0,
+  "m_questLevel": 1,
+  "m_questRepeat": 1,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
   "m_dialogList": {
     "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
     "m_dialogs": [
       {
-        "m_dialogTag": "Prep",
+        "m_dialogTag": "Underway",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -240,14 +224,14 @@
             "m_nameOverride": "",
             "m_nameSTKey": "",
             "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
+            "m_maxTimeSeconds": -1,
             "m_invisible": false,
-            "m_dialog": "Before we get to the Dragonflies, however, we\u0027ll need to scatter the guards. Defeat some Digger Drones so we have an opening.",
-            "m_picture": "GUI/NpcPortraits/Portrait_SuGlider_RougeF_B.dds",
-            "m_soundFile": "|Sound_Dialogue_KHR|WorldData|Sound/Dialogue/SidraSoaringKnife_KHR_19.mp3",
+            "m_dialog": "WizQst12D09C_00000000",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_KHR|WorldData|Sound/Dialogue/SidraSoaringKnife_KHR_20.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1223200,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -259,7 +243,7 @@
             "m_cameraShakeType": "",
             "m_cameraShakeDuration": 0,
             "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
+            "m_bypassCameraOnReview": true,
             "m_cameraZoneName": "",
             "m_duration": 0,
             "m_delay": 0,
@@ -308,7 +292,7 @@
         "m_noAggroNoDelay": false
       },
       {
-        "m_dialogTag": "Underway",
+        "m_dialogTag": "QuestInfo",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -316,14 +300,14 @@
             "m_nameOverride": "",
             "m_nameSTKey": "",
             "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
+            "m_maxTimeSeconds": -1,
             "m_invisible": false,
-            "m_dialog": "Defeat some Digger Drones to give us an opening to get to the Dragonflies.",
-            "m_picture": "GUI/NpcPortraits/Portrait_SuGlider_RougeF_B.dds",
-            "m_soundFile": "|Sound_Dialogue_KHR|WorldData|Sound/Dialogue/SidraSoaringKnife_KHR_20.mp3",
+            "m_dialog": "WizQst12D09C_00000001",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_KHR|WorldData|Sound/Dialogue/SidraSoaringKnife_KHR_19.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1223200,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -335,7 +319,7 @@
             "m_cameraShakeType": "",
             "m_cameraShakeDuration": 0,
             "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
+            "m_bypassCameraOnReview": true,
             "m_cameraZoneName": "",
             "m_duration": 0,
             "m_delay": 0,

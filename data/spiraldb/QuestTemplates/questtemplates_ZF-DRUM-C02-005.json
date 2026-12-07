@@ -2,13 +2,13 @@
   "$type": "Imcodec.ObjectProperty.TypeCache.QuestTemplate, Imcodec.ObjectProperty",
   "m_questName": "ZF-DRUM-C02-005",
   "m_questNameID": 0,
-  "m_questTitle": "Making a Mask",
+  "m_questTitle": "QuestTitle_71D10",
   "m_questInfo": "",
   "m_questPrep": "",
   "m_questUnderway": "",
   "m_questComplete": "",
   "m_startGoals": [
-    "1_WizardQuestGoalsKillCollect"
+    "Goal"
   ],
   "m_goals": [
     {
@@ -16,30 +16,26 @@
       "m_npcAdjectives": [
         "ZF-Gorilla-SpiderWitch-R11.AdjRef"
       ],
-      "m_bountyTotal": 3,
+      "m_bountyTotal": 4,
       "m_bountyType": "BT_MOB_KILL",
-      "m_goalName": "1_WizardQuestGoalsKillCollect",
+      "m_goalName": "Goal",
       "m_goalNameID": 0,
-      "m_goalTitle": "WizardQuestGoals_KillCollect",
+      "m_goalTitle": "WizardQuestGoals_00000115",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
       "m_tallyCounter": {
-        "m_percentChance": 80,
-        "m_descriptor": "Gorilla Spider Witch Hat",
-        "m_descriptor2": "Gorilla Spider Witch",
-        "m_count": 3,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_percentChance": 40,
+        "m_descriptor": "WizQst71D10_00000000",
+        "m_descriptor2": "WizardMobs_00001015",
+        "m_count": 0
       },
-      "m_locationName": "Drum Jungle",
+      "m_locationName": "ZoneLocName_465256",
       "m_displayImage1": "GUI/NpcPortraits/Art_Portrait_ZF_Spider_Witch_MOB.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_ZF_GorillaSpiderwitch"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -57,30 +53,25 @@
       "m_itemAdjectives": [
         "ZF_Gazania_Flower.AdjRef"
       ],
-      "m_itemTotal": 1,
-      "m_goalName": "2_WizardQuestGoals00000058",
+      "m_itemTotal": 6,
+      "m_goalName": "Goal 1",
       "m_goalNameID": 0,
-      "m_goalTitle": "WizardQuestGoals_00000058",
+      "m_goalTitle": "WizardQuestGoals_00000088",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Gazania Flower",
+        "m_percentChance": 100,
+        "m_descriptor": "WizItems_00001781",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Drum Jungle",
+      "m_locationName": "ZoneLocName_465256",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_Magic_Flowers_Yellow.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "ZF_Gazania_Flower"
+        "ZF_Gazanaia-Found",
+        "Ddl_ZF_GazaniaFlower"
       ],
       "m_genericEvents": [
         "ZF_Gazanaia-Found"
@@ -88,23 +79,51 @@
       "m_autoQualify": true,
       "m_autoComplete": false,
       "m_destinationZone": "Zafaria/ZF_Z09_Drum_Jungle",
+      "m_goalType": "GOAL_TYPE_USAGE",
+      "m_noQuestHelper": true,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": []
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
+      "m_personaName": "ZF-DRUM-NPC02_Persona",
+      "m_usePatron": false,
+      "m_goalName": "Goal 2",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_TalkNPC",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_locationName": "ZoneLocName_465256",
+      "m_displayImage1": "GUI/NpcPortraits/Art_Portrait_Hanabiko_Smokesign_NPC.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [
+        "Ddl_ZF_KokoSmokesign"
+      ],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Zafaria/ZF_Z09_Drum_Jungle",
       "m_dialogList": {
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "",
+                "m_personaName": "ZF-DRUM-NPC02_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": "",
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "\u003CITALICS\u003EKoko shreds the hats and the flower petals and weaves them into a simple shroud. Then she waves her Wand and chants... \u003C/ITALICS\u003E",
-                "m_picture": "GUI/QuestButtons/Art_Quest_Magic_Flowers_Yellow.dds",
-                "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/Narrator_ZFA_104.mp3",
+                "m_dialog": "WizQst71D10_00000004",
+                "m_picture": "",
+                "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/KokoSmokesign_ZFA_23.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
@@ -160,73 +179,21 @@
                 "m_meetsRequirements": false,
                 "m_secondaryCameraInitalDelay": 0,
                 "m_displayButtonsOnTimedDialog": false
-              }
-            ],
-            "m_madlibs": [],
-            "m_dialogEvents": [],
-            "m_noAggroWhileDialogIsUp": false,
-            "m_noAggroNoDelay": false
-          }
-        ]
-      },
-      "m_goalType": "GOAL_TYPE_USAGE",
-      "m_noQuestHelper": false,
-      "m_petOnlyQuest": false,
-      "m_hideGoalFloatyText": false,
-      "m_hideGoal": false,
-      "m_requiresMagicWeavingSchool": "",
-      "m_behaviors": []
-    },
-    {
-      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
-      "m_personaName": "ZF-DRUM-NPC02_Persona",
-      "m_usePatron": false,
-      "m_goalName": "3_WizardQuestGoalsTalkNPC",
-      "m_goalNameID": 0,
-      "m_goalTitle": "WizardQuestGoals_TalkNPC",
-      "m_goalUnderway": "",
-      "m_hyperlink": "",
-      "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Drum Jungle",
-      "m_displayImage1": "GUI/NpcPortraits/Art_Portrait_Hanabiko_Smokesign_NPC.dds",
-      "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": false,
-      "m_autoComplete": false,
-      "m_destinationZone": "Zafaria/ZF_Z09_Drum_Jungle",
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": [
-          {
-            "m_dialogTag": "Completion",
-            "m_dialogEntries": [
+              },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "ZF-DRUM-NPC02_Persona",
+                "m_personaName": "",
                 "m_nameOverride": "",
                 "m_nameSTKey": "",
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Very good materials!",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_Hanabiko_Smokesign_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/KokoSmokesign_ZFA_23.mp3",
+                "m_dialog": "WizQst71D10_00000006",
+                "m_picture": "GUI/QuestButtons/Art_Quest_Magic_Flowers_Yellow.dds",
+                "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/Narrator_ZFA_104.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 466186,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -297,9 +264,6 @@
       "m_behaviors": []
     }
   ],
-  "m_startResults": {
-    "m_results": []
-  },
   "m_endResults": {
     "m_results": [
       {
@@ -309,57 +273,43 @@
       }
     ]
   },
-  "m_requirements": {
-    "m_requirements": [
-      {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
-        "m_entryName": "Complete",
-        "m_displayName": "",
-        "m_isQuestRegistry": true,
-        "m_questName": "ZF-DRUM-C02-004",
-        "m_applyNOT": false,
-        "m_operator": "ROP_AND"
-      }
-    ],
-    "m_applyNOT": false,
-    "m_operator": "ROP_AND"
-  },
   "m_prepAlways": false,
   "m_clientTags": [],
   "m_goalLogic": [
     {
       "m_goalsAND": [
-        "1_WizardQuestGoalsKillCollect"
+        "Goal"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "2_WizardQuestGoals00000058"
+        "Goal 1"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "2_WizardQuestGoals00000058"
+        "Goal 1",
+        "Goal"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "3_WizardQuestGoalsTalkNPC"
+        "Goal 2"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "3_WizardQuestGoalsTalkNPC"
+        "Goal 2"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [],
       "m_completeQuest": true,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     }
   ],
-  "m_questLevel": 66,
+  "m_questLevel": 0,
   "m_questRepeat": 0,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
@@ -367,7 +317,7 @@
     "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
     "m_dialogs": [
       {
-        "m_dialogTag": "Prep",
+        "m_dialogTag": "Underway",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -377,12 +327,12 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "I need a few of the Hats that the Gorilla Spider Witches wear, and some Yellow Gazania petals from the jungle. Bring them back.",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_Hanabiko_Smokesign_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/KokoSmokesign_ZFA_21.mp3",
+            "m_dialog": "WizQst71D10_00000001",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/KokoSmokesign_ZFA_22.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 466186,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -443,7 +393,7 @@
         "m_noAggroNoDelay": false
       },
       {
-        "m_dialogTag": "Underway",
+        "m_dialogTag": "QuestInfo",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -453,12 +403,79 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "To do the spell, I\u0027ll need some Hats that the Gorilla Spider Witches wear, and some of the Yellow Gazania Flowers you\u0027ll find nearby.",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_Hanabiko_Smokesign_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/KokoSmokesign_ZFA_22.mp3",
+            "m_dialog": "WizQst71D10_00000002",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/KokoSmokesign_ZFA_20.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 466186,
+            "m_actorTemplateID": 0,
+            "m_cameraName": "",
+            "m_interpolationDuration": 0,
+            "m_cameraOffsetX": 0,
+            "m_cameraOffsetY": 0,
+            "m_cameraOffsetZ": 0,
+            "m_pitch": 0,
+            "m_yaw": 0,
+            "m_roll": 0,
+            "m_cameraShakeType": "",
+            "m_cameraShakeDuration": 0,
+            "m_cameraShakeAmplitude": 0,
+            "m_bypassCameraOnReview": false,
+            "m_cameraZoneName": "",
+            "m_duration": 0,
+            "m_delay": 0,
+            "m_cameraHidePlayers": 0,
+            "m_walkAwayNpcTemplateID": 0,
+            "m_walkAwayExitDirectionInDegrees": 0,
+            "m_walkAwayFadeTime": 0,
+            "m_walkAwayUseCurrentFacing": false,
+            "m_standInPlayerTag": "",
+            "m_fadeOutCamera": false,
+            "m_snapCameraToPlayerAtExit": false,
+            "m_secondaryCameraName": "",
+            "m_secondaryInterpolationDuration": 0,
+            "m_npcStandInList": [],
+            "m_dialogAnimationList": [],
+            "m_dialogTurningList": [],
+            "m_npcYawOffsetInDegrees": 0,
+            "m_allowPlayerToMove": false,
+            "m_soundEffectFile": "",
+            "m_musicFile": "",
+            "m_nonStackableMusic": false,
+            "m_nonRepeatableMusic": false,
+            "m_playMusicAtSFXVolume": false,
+            "m_soundEffectDelay": 0,
+            "m_musicDelay": 0,
+            "m_musicFadeTime": 0,
+            "m_dontReleaseCameraAtExit": false,
+            "m_disableBackButton": false,
+            "m_enableExitButton": false,
+            "m_cameraFadeType": "",
+            "m_cameraFadeTime": 0,
+            "m_idleAnimation": "",
+            "m_spamTime": 0,
+            "m_playSoundIfSpamming": false,
+            "m_playMusicIfSpamming": false,
+            "m_stopMusicFadeTime": 0,
+            "m_restartMusicFadeTime": 0,
+            "m_meetsRequirements": false,
+            "m_secondaryCameraInitalDelay": 0,
+            "m_displayButtonsOnTimedDialog": false
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "ZF-DRUM-NPC02_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": "",
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_dialog": "WizQst71D10_00000003",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/KokoSmokesign_ZFA_21.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,

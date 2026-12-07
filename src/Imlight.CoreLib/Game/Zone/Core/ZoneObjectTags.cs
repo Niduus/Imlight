@@ -126,6 +126,10 @@ internal static class ZoneObjectTags {
         return tags.Count == 0 || tags.Contains(tag);
     }
 
+    /// <summary>The tags of every object the zone file places (empty when it can't be read).</summary>
+    internal static IReadOnlyCollection<string> Tags(string zonePath)
+        => string.IsNullOrEmpty(zonePath) ? [] : s_tags.GetOrAdd(zonePath, Read);
+
     private static HashSet<string> Read(string zonePath) {
         var tags = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         try {

@@ -544,7 +544,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Use_AH_Theodolite_A.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH-DARK-Theodolite-01 instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -608,7 +610,7 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Use_Sigil_4_Player.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],

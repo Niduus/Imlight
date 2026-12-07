@@ -4259,7 +4259,9 @@
       "m_locationName": "ZoneLocName_1217419",
       "m_displayImage1": "GUI/QuestButtons/KR_PA_Vines_TournamentCommonArea.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "PA-HousingGauntlet-VineGateway instance"
+      ],
       "m_genericEvents": [
         "EVENT-UsedVines"
       ],

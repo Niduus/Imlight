@@ -1,0 +1,190 @@
+{
+  "1487420": {
+    "Object": "LM_SacredWrits_01",
+    "Display": "WizardGameObjects_00000946"
+  },
+  "1487443": {
+    "Object": "LM_AttunementStone-2-Life",
+    "Display": "WizItems_00002089"
+  },
+  "1487468": {
+    "Object": "LM_AttunementStone-4-Myth",
+    "Display": "WizItems_00002089"
+  },
+  "1487520": {
+    "Object": "LM_Autogyro_TeleportTo_SkyCity",
+    "Display": ""
+  },
+  "1507668": {
+    "Object": "LM_SecretPanel",
+    "Display": ""
+  },
+  "1507686": {
+    "Object": "LM_MandoriaRubble",
+    "Display": ""
+  },
+  "1507693": {
+    "Object": "LM_Cell",
+    "Display": ""
+  },
+  "1520109": {
+    "Object": "LM_Driftwood",
+    "Display": "WizItems_00002075"
+  },
+  "1520171": {
+    "Object": "LM-FishingPole",
+    "Display": ""
+  },
+  "1520176": {
+    "Object": "LM_HibiscusFlower",
+    "Display": "WizItems_00002076"
+  },
+  "1520187": {
+    "Object": "LM_CourtyardKey",
+    "Display": "WizItems_00002083"
+  },
+  "1520193": {
+    "Object": "LM_BrokenWall-2",
+    "Display": "WizItems_00002084"
+  },
+  "1520195": {
+    "Object": "LM_BrokenWall-3",
+    "Display": "WizItems_00002084"
+  },
+  "1520196": {
+    "Object": "LM_BoardWindowl-1",
+    "Display": "WizItems_00002085"
+  },
+  "1520197": {
+    "Object": "LM_BoardWindowl-2",
+    "Display": "WizItems_00002085"
+  },
+  "1520198": {
+    "Object": "LM_BoardWindowl-3",
+    "Display": "WizItems_00002085"
+  },
+  "1520199": {
+    "Object": "LM_BrokenWall-1",
+    "Display": "WizItems_00002084"
+  },
+  "1520201": {
+    "Object": "LM_DurianFruit",
+    "Display": "WizItems_00002087"
+  },
+  "1520209": {
+    "Object": "LM_AttunementStone-1",
+    "Display": "WizItems_00002089"
+  },
+  "1520223": {
+    "Object": "LM_AttunementStone-3-Death",
+    "Display": "WizItems_00002089"
+  },
+  "1520325": {
+    "Object": "LM_SynthesizerInteractable",
+    "Display": ""
+  },
+  "1520490": {
+    "Object": "NV-ROSE-Dingy",
+    "Display": ""
+  },
+  "1521333": {
+    "Object": "LM-TomeofPurpose",
+    "Display": "WizItems_00002081"
+  },
+  "1521417": {
+    "Object": "LM-Autogyro",
+    "Display": "WizItems_00002103"
+  },
+  "1524819": {
+    "Object": "LM_ControlRods",
+    "Display": "WizItems_00002079"
+  },
+  "1524917": {
+    "Object": "LM-Heap-Memory1",
+    "Display": "Items_00023250"
+  },
+  "1524918": {
+    "Object": "LM-Heap-Memory2",
+    "Display": "Items_00023251"
+  },
+  "1524919": {
+    "Object": "LM-Heap-Memory3",
+    "Display": "Items_00023252"
+  },
+  "1524985": {
+    "Object": "LM_AscensionBeam_01",
+    "Display": "WizItems_00002082"
+  },
+  "1529175": {
+    "Object": "NV-STONE-FrameOfMind",
+    "Display": "Items_00025054"
+  },
+  "1546239": {
+    "Object": "NV-Lever-Mine",
+    "Display": "WizItems_00002108"
+  },
+  "1546246": {
+    "Object": "NV-Well",
+    "Display": ""
+  },
+  "1546376": {
+    "Object": "NV-BoatToNP",
+    "Display": "WizItems_00002109"
+  },
+  "1562195": {
+    "Object": "NV-DamagedClockwork",
+    "Display": "WizardGameObjects_00000966"
+  },
+  "1562200": {
+    "Object": "NV-GroomingSupplies",
+    "Display": "WizardGameObjects_00000969"
+  },
+  "1562210": {
+    "Object": "NV-SilverBerries",
+    "Display": "WizardGameObjects_00000970"
+  },
+  "1562213": {
+    "Object": "NV-DarkCrucible",
+    "Display": ""
+  },
+  "1562225": {
+    "Object": "NV-PUERT-FrameOfMind",
+    "Display": "WizQst17D615_00000032"
+  },
+  "1562227": {
+    "Object": "NV-Nest",
+    "Display": "WizardGameObjects_00000972"
+  },
+  "1562240": {
+    "Object": "NV-PUERT-CageDoor",
+    "Display": ""
+  },
+  "1562244": {
+    "Object": "NV-ClockworkRemains",
+    "Display": "WizardGameObjects_00000967"
+  },
+  "1562245": {
+    "Object": "NV-Trees",
+    "Display": "WizardGameObjects_00000968"
+  },
+  "1575257": {
+    "Object": "NV_FrameTeleport_LVR_To_NucGallery",
+    "Display": ""
+  },
+  "1583002": {
+    "Object": "NV-NEWVIC-FrameOfMind",
+    "Display": "Items_00025065"
+  },
+  "1608405": {
+    "Object": "WL-Rocket-Usable",
+    "Display": "WizItems_00002117"
+  },
+  "1608416": {
+    "Object": "WL-Rocket-Usable02",
+    "Display": "WizItems_00002117"
+  },
+  "1656426": {
+    "Object": "LM_AttunementStone_LMRaid",
+    "Display": "WizItems_00002089"
+  }
+}

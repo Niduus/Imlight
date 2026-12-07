@@ -2,25 +2,25 @@
   "$type": "Imcodec.ObjectProperty.TypeCache.QuestTemplate, Imcodec.ObjectProperty",
   "m_questName": "CL-CAMP-C01-004",
   "m_questNameID": 0,
-  "m_questTitle": "Off the Map",
+  "m_questTitle": "QuestTitle_00000099",
   "m_questInfo": "",
   "m_questPrep": "",
   "m_questUnderway": "",
   "m_questComplete": "",
   "m_startGoals": [
-    "1_WizardQuestGoals00000018"
+    "Goal Clue 1",
+    "Goal",
+    "Goal 5"
   ],
   "m_goals": [
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "CL-CLUE01.AdjRef",
-        "CL-CLUE02.AdjRef",
-        "CL-CLUE03.AdjRef"
+        "CL-CLUE01.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "1_WizardQuestGoals00000018",
-      "m_goalNameID": 1180912252,
+      "m_goalName": "Goal Clue 1",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_00000018",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -41,7 +41,7 @@
                   "m_nameOverride": "WizQst37734_00000033",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQst37734_00000016",
                   "m_picture": "GUI/QuestButtons/Quest_CL_crab_shell.dds",
@@ -49,19 +49,19 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
+                  "m_cameraName": "",
                   "m_interpolationDuration": 0,
-                  "m_cameraOffsetX": 28107.81,
-                  "m_cameraOffsetY": -8754.953,
-                  "m_cameraOffsetZ": -350.0469,
-                  "m_pitch": 0.9877883,
-                  "m_yaw": -0.4355729,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Celestia/CL_Z01_Survey_Camp",
+                  "m_bypassCameraOnReview": false,
+                  "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 0,
@@ -71,7 +71,7 @@
                   "m_walkAwayUseCurrentFacing": false,
                   "m_standInPlayerTag": "",
                   "m_fadeOutCamera": false,
-                  "m_snapCameraToPlayerAtExit": true,
+                  "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
                   "m_npcStandInList": [],
@@ -117,21 +117,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Clue",
+        "m_percentChance": 100,
+        "m_descriptor": "WizItems_00001635",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Survey Camp",
+      "m_locationName": "ZoneLocName_00000027",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_Clue_Search.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "CL-CLUE01",
-        "CL-CLUE02",
-        "CL-CLUE03"
+        "CL_Clue01",
+        "DDL_CL_Clue01"
       ],
       "m_genericEvents": [
         "CL_Clue01_Found"
@@ -139,10 +135,6 @@
       "m_autoQualify": true,
       "m_autoComplete": false,
       "m_destinationZone": "Celestia/CL_Z01_Survey_Camp",
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": []
-      },
       "m_goalType": "GOAL_TYPE_USAGE",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
@@ -154,13 +146,11 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "CL-CLUE01.AdjRef",
-        "CL-CLUE02.AdjRef",
-        "CL-CLUE03.AdjRef"
+        "CL-CLUE02.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "2_WizardQuestGoals00000018",
-      "m_goalNameID": 2559431,
+      "m_goalName": "Goal",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_00000018",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -181,7 +171,7 @@
                   "m_nameOverride": "WizQst37734_00000031",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQst37734_00000017",
                   "m_picture": "GUI/QuestButtons/Quest_CL_golden_watch.dds",
@@ -189,29 +179,29 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
+                  "m_cameraName": "",
                   "m_interpolationDuration": 0,
-                  "m_cameraOffsetX": 22911.81,
-                  "m_cameraOffsetY": -3236.403,
-                  "m_cameraOffsetZ": -522.3284,
-                  "m_pitch": 0.757879,
-                  "m_yaw": -1.477334,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Celestia/CL_Z01_Survey_Camp",
+                  "m_bypassCameraOnReview": false,
+                  "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
                   "m_walkAwayUseCurrentFacing": false,
                   "m_standInPlayerTag": "",
                   "m_fadeOutCamera": false,
-                  "m_snapCameraToPlayerAtExit": true,
+                  "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
                   "m_npcStandInList": [],
@@ -257,21 +247,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Clue",
+        "m_percentChance": 100,
+        "m_descriptor": "WizardGameObjects_00000242",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Survey Camp",
+      "m_locationName": "ZoneLocName_00000027",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_Clue_Search.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "CL-CLUE01",
-        "CL-CLUE02",
-        "CL-CLUE03"
+        "CL_Clue02",
+        "DDL_CL_Clue02"
       ],
       "m_genericEvents": [
         "CL_Clue02_Found"
@@ -279,10 +265,6 @@
       "m_autoQualify": true,
       "m_autoComplete": false,
       "m_destinationZone": "Celestia/CL_Z01_Survey_Camp",
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": []
-      },
       "m_goalType": "GOAL_TYPE_USAGE",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
@@ -294,13 +276,11 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "CL-CLUE01.AdjRef",
-        "CL-CLUE02.AdjRef",
         "CL-CLUE03.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "3_WizardQuestGoals00000018",
-      "m_goalNameID": 707202503,
+      "m_goalName": "Goal 5",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_00000018",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -321,7 +301,7 @@
                   "m_nameOverride": "WizQst37734_00000032",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQst37734_00000018",
                   "m_picture": "GUI/QuestButtons/Quest_CL_carved_rubble.dds",
@@ -329,29 +309,29 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
+                  "m_cameraName": "",
                   "m_interpolationDuration": 0,
-                  "m_cameraOffsetX": 22271.1,
-                  "m_cameraOffsetY": -8157.47,
-                  "m_cameraOffsetZ": -727.6805,
-                  "m_pitch": 0.9675887,
-                  "m_yaw": 2.486275,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Celestia/CL_Z01_Survey_Camp",
+                  "m_bypassCameraOnReview": false,
+                  "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
                   "m_walkAwayUseCurrentFacing": false,
                   "m_standInPlayerTag": "",
                   "m_fadeOutCamera": false,
-                  "m_snapCameraToPlayerAtExit": true,
+                  "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
                   "m_npcStandInList": [],
@@ -397,21 +377,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Clue",
+        "m_percentChance": 100,
+        "m_descriptor": "WizardGameObjects_00000243",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Survey Camp",
+      "m_locationName": "ZoneLocName_00000027",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_Clue_Search.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "CL-CLUE01",
-        "CL-CLUE02",
-        "CL-CLUE03"
+        "CL_Clue03",
+        "DDL_CL_Clue03"
       ],
       "m_genericEvents": [
         "CL_Clue03_Found"
@@ -419,10 +395,6 @@
       "m_autoQualify": true,
       "m_autoComplete": false,
       "m_destinationZone": "Celestia/CL_Z01_Survey_Camp",
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": []
-      },
       "m_goalType": "GOAL_TYPE_USAGE",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
@@ -435,28 +407,18 @@
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
       "m_personaName": "CL-CAMP-NPC05_Persona",
       "m_usePatron": false,
-      "m_goalName": "4_WizardQuestGoalsTalkNPC",
-      "m_goalNameID": 572984775,
+      "m_goalName": "Goal 1",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Survey Camp",
+      "m_locationName": "ZoneLocName_1161320",
       "m_displayImage1": "GUI/NpcPortraits/Art_Portrait_CL_Excavator01.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_CL_DaltonPrescott"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -465,7 +427,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -475,12 +437,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "I\u2019m no Sherlock Bones, but by the look of things, this is some incontrovertible evidence! One, two, three!",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_CL_Excavator01.dds",
+                "m_dialog": "WizQst37734_00000002",
+                "m_picture": "",
                 "m_soundFile": "|Celestia|WorldData|Sound/Dialogue/DaltonPrescott_CEL_25.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 227125,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -542,12 +504,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "One: That piece of shell belongs to a Crustacean.",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_CL_Excavator01.dds",
+                "m_dialog": "WizQst37734_00000019",
+                "m_picture": "",
                 "m_soundFile": "|Celestia|WorldData|Sound/Dialogue/DaltonPrescott_CEL_26.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 227125,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -609,12 +571,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Two: That watch belongs to Barclay O\u2019Brian, one of our expedition. He was so proud of that watch! He mail-ordered it from a dealer on Firecat Alley, in Wizard City. Barclay wouldn\u2019t part with it for anything!",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_CL_Excavator01.dds",
+                "m_dialog": "WizQst37734_00000020",
+                "m_picture": "",
                 "m_soundFile": "|Celestia|WorldData|Sound/Dialogue/DaltonPrescott_CEL_27.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 227125,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -676,12 +638,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "And three: That piece of stone looks like it has the same pattern as the two big stone towers at the center of the Pinnacles.",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_CL_Excavator01.dds",
+                "m_dialog": "WizQst37734_00000021",
+                "m_picture": "",
                 "m_soundFile": "|Celestia|WorldData|Sound/Dialogue/DaltonPrescott_CEL_28.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 227125,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -743,12 +705,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "It looks like the Crustaceans took our members of our expedition and locked them into one of the Pinnacle towers!",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_CL_Excavator01.dds",
+                "m_dialog": "WizQst37734_00000022",
+                "m_picture": "",
                 "m_soundFile": "|Celestia|WorldData|Sound/Dialogue/DaltonPrescott_CEL_29.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 227125,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -810,12 +772,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "I\u2019ll bet that one of the Crustaceans in the area has to have a key. Go and defeat one of them and take it, then make your way into the tower!",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_CL_Excavator01.dds",
+                "m_dialog": "WizQst37734_00000023",
+                "m_picture": "",
                 "m_soundFile": "|Celestia|WorldData|Sound/Dialogue/DaltonPrescott_CEL_30.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 227125,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -892,8 +854,8 @@
       ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL",
-      "m_goalName": "5_WizardQuestGoalsKillCollect",
-      "m_goalNameID": 606539207,
+      "m_goalName": "Goal 2",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_KillCollect",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -908,26 +870,21 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 80,
-        "m_descriptor": "Tower Key",
-        "m_descriptor2": "Crustacean Clawcutter",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_percentChance": 33,
+        "m_descriptor": "WizQst37734_00000003",
+        "m_descriptor2": "WizardMobs_00000718",
+        "m_count": 0
       },
-      "m_locationName": "Survey Camp",
+      "m_locationName": "ZoneLocName_00000031",
       "m_displayImage1": "GUI/NpcPortraits/Art_Portrait_CL_Crab_Warrior_02.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "DDL_CL_Clawcutter"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
       "m_destinationZone": "Celestia/CL_Z01_Survey_Camp",
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": []
-      },
       "m_goalType": "GOAL_TYPE_BOUNTYCOLLECT",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
@@ -940,8 +897,8 @@
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
       "m_personaName": "CL-CAMP-NPC06_Persona",
       "m_usePatron": false,
-      "m_goalName": "6_WizardQuestGoalsTalkNPC",
-      "m_goalNameID": 807865799,
+      "m_goalName": "Goal 8",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -970,19 +927,12 @@
           }
         ]
       },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Survey Camp",
+      "m_locationName": "ZoneLocName_00000027",
       "m_displayImage1": "GUI/NpcPortraits/Art_Portrait_Excavator04.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "DDL_CL_Barclay_OBrian"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -991,7 +941,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1001,12 +951,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "You\u2019re right on time! Or perhaps early. Or late? If only I had my nice gold watch!",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_Excavator04.dds",
+                "m_dialog": "WizQst37734_00000025",
+                "m_picture": "",
                 "m_soundFile": "|Celestia|WorldData|Sound/Dialogue/BarclayOBrian_CEL_02.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 227126,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -1068,12 +1018,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "What\u2019s that? My watch! Oh, thank you mightily! Rutherford\u2019s upstairs... you go get him and I\u2019ll scoot! See you back at the Promenade!",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_Excavator04.dds",
+                "m_dialog": "WizQst37734_00000026",
+                "m_picture": "",
                 "m_soundFile": "|Celestia|WorldData|Sound/Dialogue/BarclayOBrian_CEL_03.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 227126,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -1135,12 +1085,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Look me up when you get back to the Promenade, won\u2019t you?",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_Excavator04.dds",
+                "m_dialog": "WizQst37734_00000027",
+                "m_picture": "",
                 "m_soundFile": "|Celestia|WorldData|Sound/Dialogue/BarclayOBrian_CEL_04.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 227126,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -1213,11 +1163,11 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
       "m_zoneEntry": false,
-      "m_zoneTag": "Celestia/Interiors/CL_Z01i1_Survey_Camp",
+      "m_zoneTag": "",
       "m_proximityTag": "Enter_Activator Volume MeetCrabLT",
       "m_zoneExit": false,
-      "m_goalName": "7_WizardQuestGoalsExplore",
-      "m_goalNameID": 1496960614,
+      "m_goalName": "Goal Locate Lt",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Explore",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -1238,7 +1188,7 @@
                   "m_nameOverride": "WizQst37734_00000034",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQst37734_00000010",
                   "m_picture": "GUI/NpcPortraits/Art_Portrait_CL_Crab_Warrior_02.dds",
@@ -1246,22 +1196,22 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
-                  "m_interpolationDuration": 1,
-                  "m_cameraOffsetX": 233.5068,
-                  "m_cameraOffsetY": -318.1676,
-                  "m_cameraOffsetZ": 119.1261,
-                  "m_pitch": 0.04744706,
-                  "m_yaw": -0.5717046,
+                  "m_cameraName": "",
+                  "m_interpolationDuration": 0,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Celestia/Interiors/CL_Z01i1_Survey_Camp",
+                  "m_bypassCameraOnReview": false,
+                  "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -1314,26 +1264,22 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Optio Agenor\u0027s Camp",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst37734_00000008",
         "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Optio Agenor\u0027s Camp",
+      "m_locationName": "ZoneLocName_00000027",
       "m_displayImage1": "GUI/NpcPortraits/Art_Portrait_CL_Crab_Warrior_02.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "CL_Z01_QLight_Cels_Glass_01",
+        "DDL_CL_LTCrab"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
       "m_destinationZone": "Celestia/Interiors/CL_Z01i1_Survey_Camp",
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": []
-      },
       "m_goalType": "GOAL_TYPE_WAYPOINT",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
@@ -1349,28 +1295,14 @@
       ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL",
-      "m_goalName": "8_WizardQuestGoalsKillCollect",
-      "m_goalNameID": 673648071,
+      "m_goalName": "Goal 4",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_KillCollect",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
       "m_completeResults": {
         "m_results": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
-            "m_secondsToWait": 2
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResAddDynaMod, Imcodec.ObjectProperty",
-            "m_dynaModClientTag": "DDL_CL_LTCrab",
-            "m_dynaModRemove": false,
-            "m_useQuestAsOriginator": false,
-            "m_dynaModState": "",
-            "m_zoneName": "",
-            "m_bShowsObject": false,
-            "m_persist": false
-          },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
             "m_dialogPrefix": "",
@@ -1385,7 +1317,7 @@
                   "m_nameOverride": "WizQst37734_00000035",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQst37734_00000024",
                   "m_picture": "GUI/QuestButtons/Quest_CL_astral_portal_relic_star.dds",
@@ -1393,22 +1325,22 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
-                  "m_interpolationDuration": 1,
-                  "m_cameraOffsetX": -175.242,
-                  "m_cameraOffsetY": -1055.272,
-                  "m_cameraOffsetZ": 996.7877,
-                  "m_pitch": 0.8174468,
-                  "m_yaw": 0.1582964,
+                  "m_cameraName": "",
+                  "m_interpolationDuration": 0,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Celestia/Interiors/CL_Z01i1_Survey_Camp",
+                  "m_bypassCameraOnReview": false,
+                  "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -1457,22 +1389,32 @@
             "m_broadcastToZone": false,
             "m_displayInQuestList": false,
             "m_oneShot": false
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResAddDynaMod, Imcodec.ObjectProperty",
+            "m_dynaModClientTag": "DDL_CL_LTCrab",
+            "m_dynaModRemove": false,
+            "m_useQuestAsOriginator": false,
+            "m_dynaModState": "",
+            "m_zoneName": "",
+            "m_bShowsObject": false,
+            "m_persist": false
           }
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 80,
-        "m_descriptor": "Portal Piece",
-        "m_descriptor2": "Optio Agenor",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst37734_00000004",
+        "m_descriptor2": "WizardMobs_00000750",
+        "m_count": 0
       },
-      "m_locationName": "Optio Agenor\u0027s Camp",
+      "m_locationName": "ZoneLocName_00000027",
       "m_displayImage1": "GUI/NpcPortraits/Art_Portrait_CL_Crab_Warrior_02.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "DDL_CL_LTCrab",
+        "CL_Z01_QLight_Cels_Glass_01"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -1489,8 +1431,8 @@
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
       "m_personaName": "CL-CAMP-NPC07_Persona",
       "m_usePatron": false,
-      "m_goalName": "9_WizardQuestGoalsTalkNPC",
-      "m_goalNameID": 640093639,
+      "m_goalName": "Goal 3",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -1509,19 +1451,13 @@
           }
         ]
       },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Optio Agenor\u0027s Camp",
+      "m_locationName": "ZoneLocName_00000027",
       "m_displayImage1": "GUI/NpcPortraits/Art_Portrait_Excavator_Diver_01.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "CL_Z01_QLight_Cels_Glass_01",
+        "DDL_CL_Rutherford_West"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -1530,7 +1466,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1540,12 +1476,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "I heard the sounds of a duel, and wondered if the cavalry was on its way! Huzzah!",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_Excavator_Diver_01.dds",
+                "m_dialog": "WizQst37734_00000011",
+                "m_picture": "",
                 "m_soundFile": "|Celestia|WorldData|Sound/Dialogue/RutherfordWest_CEL_01b.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 227150,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -1607,12 +1543,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "I hate to leave my work unfinished, though, but I\u2019d best get going now that the coast is clear!",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_Excavator_Diver_01.dds",
+                "m_dialog": "WizQst37734_00000030",
+                "m_picture": "",
                 "m_soundFile": "|Celestia|WorldData|Sound/Dialogue/RutherfordWest_CEL_02b.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 227150,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -1697,11 +1633,6 @@
   "m_endResults": {
     "m_results": [
       {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ResDropTable, Imcodec.ObjectProperty",
-        "m_tableName": "CL-CAMP-C01-004",
-        "m_maxRolls": 0
-      },
-      {
         "$type": "Imcodec.ObjectProperty.TypeCache.ResRemoveDynaMod, Imcodec.ObjectProperty",
         "m_dynaModClientTag": "CL-CAMP-NPC09_instance",
         "m_useQuestAsOriginator": false
@@ -1715,134 +1646,106 @@
         "m_zoneName": "Celestia/CL_Z02_Crab_Realm",
         "m_bShowsObject": false,
         "m_persist": false
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ResDropTable, Imcodec.ObjectProperty",
+        "m_tableName": "CL-CAMP-C01-004",
+        "m_maxRolls": 0
       }
     ]
-  },
-  "m_requirements": {
-    "m_requirements": [
-      {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
-        "m_entryName": "Complete",
-        "m_displayName": "",
-        "m_isQuestRegistry": true,
-        "m_questName": "CL-CAMP-C01-003",
-        "m_applyNOT": false,
-        "m_operator": "ROP_AND"
-      }
-    ],
-    "m_applyNOT": false,
-    "m_operator": "ROP_AND"
   },
   "m_prepAlways": false,
   "m_clientTags": [],
   "m_goalLogic": [
     {
       "m_goalsAND": [
-        "1_WizardQuestGoals00000018"
+        "Goal 5",
+        "Goal",
+        "Goal Clue 1"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "2_WizardQuestGoals00000018"
+        "Goal 1"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "2_WizardQuestGoals00000018"
+        "Goal 1"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "3_WizardQuestGoals00000018"
+        "Goal 2"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "3_WizardQuestGoals00000018"
+        "Goal 2"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "4_WizardQuestGoalsTalkNPC"
+        "Goal 8"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "4_WizardQuestGoalsTalkNPC"
+        "Goal 2",
+        "Goal 8"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "5_WizardQuestGoalsKillCollect"
+        "Goal Locate Lt"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "5_WizardQuestGoalsKillCollect"
+        "Goal 2",
+        "Goal Locate Lt"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "6_WizardQuestGoalsTalkNPC"
+        "Goal 4"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "6_WizardQuestGoalsTalkNPC"
+        "Goal 4"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "7_WizardQuestGoalsExplore"
+        "Goal 3"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "7_WizardQuestGoalsExplore"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "8_WizardQuestGoalsKillCollect"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "8_WizardQuestGoalsKillCollect"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "9_WizardQuestGoalsTalkNPC"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "9_WizardQuestGoalsTalkNPC"
+        "Goal 3"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [],
       "m_completeQuest": true,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     }
   ],
-  "m_questLevel": 48,
-  "m_questRepeat": 0,
+  "m_questLevel": 1,
+  "m_questRepeat": 1,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
   "m_dialogList": {
     "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
     "m_dialogs": [
       {
-        "m_dialogTag": "Prep",
+        "m_dialogTag": "Underway",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1852,146 +1755,12 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "I\u2019ve taken a roll call, and it came up short! Some of my fellow researchers are still among the missing.",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_CL_Excavator01.dds",
-            "m_soundFile": "|Celestia|WorldData|Sound/Dialogue/DaltonPrescott_CEL_21.mp3",
+            "m_dialog": "WizQst37734_00000012",
+            "m_picture": "",
+            "m_soundFile": "|Celestia|WorldData|Sound/Dialogue/DaltonPrescott_CEL_24.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 227125,
-            "m_cameraName": "",
-            "m_interpolationDuration": 0,
-            "m_cameraOffsetX": 0,
-            "m_cameraOffsetY": 0,
-            "m_cameraOffsetZ": 0,
-            "m_pitch": 0,
-            "m_yaw": 0,
-            "m_roll": 0,
-            "m_cameraShakeType": "",
-            "m_cameraShakeDuration": 0,
-            "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
-            "m_cameraZoneName": "",
-            "m_duration": 0,
-            "m_delay": 0,
-            "m_cameraHidePlayers": 0,
-            "m_walkAwayNpcTemplateID": 0,
-            "m_walkAwayExitDirectionInDegrees": 0,
-            "m_walkAwayFadeTime": 0,
-            "m_walkAwayUseCurrentFacing": false,
-            "m_standInPlayerTag": "",
-            "m_fadeOutCamera": false,
-            "m_snapCameraToPlayerAtExit": false,
-            "m_secondaryCameraName": "",
-            "m_secondaryInterpolationDuration": 0,
-            "m_npcStandInList": [],
-            "m_dialogAnimationList": [],
-            "m_dialogTurningList": [],
-            "m_npcYawOffsetInDegrees": 0,
-            "m_allowPlayerToMove": false,
-            "m_soundEffectFile": "",
-            "m_musicFile": "",
-            "m_nonStackableMusic": false,
-            "m_nonRepeatableMusic": false,
-            "m_playMusicAtSFXVolume": false,
-            "m_soundEffectDelay": 0,
-            "m_musicDelay": 0,
-            "m_musicFadeTime": 0,
-            "m_dontReleaseCameraAtExit": false,
-            "m_disableBackButton": false,
-            "m_enableExitButton": false,
-            "m_cameraFadeType": "",
-            "m_cameraFadeTime": 0,
-            "m_idleAnimation": "",
-            "m_spamTime": 0,
-            "m_playSoundIfSpamming": false,
-            "m_playMusicIfSpamming": false,
-            "m_stopMusicFadeTime": 0,
-            "m_restartMusicFadeTime": 0,
-            "m_meetsRequirements": false,
-            "m_secondaryCameraInitalDelay": 0,
-            "m_displayButtonsOnTimedDialog": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "CL-CAMP-NPC05_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": "",
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_dialog": "We\u2019ve searched the entirety of the Promenade, and found no trace of them.",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_CL_Excavator01.dds",
-            "m_soundFile": "|Celestia|WorldData|Sound/Dialogue/DaltonPrescott_CEL_22.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 227125,
-            "m_cameraName": "",
-            "m_interpolationDuration": 0,
-            "m_cameraOffsetX": 0,
-            "m_cameraOffsetY": 0,
-            "m_cameraOffsetZ": 0,
-            "m_pitch": 0,
-            "m_yaw": 0,
-            "m_roll": 0,
-            "m_cameraShakeType": "",
-            "m_cameraShakeDuration": 0,
-            "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
-            "m_cameraZoneName": "",
-            "m_duration": 0,
-            "m_delay": 0,
-            "m_cameraHidePlayers": 0,
-            "m_walkAwayNpcTemplateID": 0,
-            "m_walkAwayExitDirectionInDegrees": 0,
-            "m_walkAwayFadeTime": 0,
-            "m_walkAwayUseCurrentFacing": false,
-            "m_standInPlayerTag": "",
-            "m_fadeOutCamera": false,
-            "m_snapCameraToPlayerAtExit": false,
-            "m_secondaryCameraName": "",
-            "m_secondaryInterpolationDuration": 0,
-            "m_npcStandInList": [],
-            "m_dialogAnimationList": [],
-            "m_dialogTurningList": [],
-            "m_npcYawOffsetInDegrees": 0,
-            "m_allowPlayerToMove": false,
-            "m_soundEffectFile": "",
-            "m_musicFile": "",
-            "m_nonStackableMusic": false,
-            "m_nonRepeatableMusic": false,
-            "m_playMusicAtSFXVolume": false,
-            "m_soundEffectDelay": 0,
-            "m_musicDelay": 0,
-            "m_musicFadeTime": 0,
-            "m_dontReleaseCameraAtExit": false,
-            "m_disableBackButton": false,
-            "m_enableExitButton": false,
-            "m_cameraFadeType": "",
-            "m_cameraFadeTime": 0,
-            "m_idleAnimation": "",
-            "m_spamTime": 0,
-            "m_playSoundIfSpamming": false,
-            "m_playMusicIfSpamming": false,
-            "m_stopMusicFadeTime": 0,
-            "m_restartMusicFadeTime": 0,
-            "m_meetsRequirements": false,
-            "m_secondaryCameraInitalDelay": 0,
-            "m_displayButtonsOnTimedDialog": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "CL-CAMP-NPC05_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": "",
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_dialog": "As we say in the explorer business, it\u2019s hat and whip time! Could you search the Pinnacles for clues to their whereabouts?",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_CL_Excavator01.dds",
-            "m_soundFile": "|Celestia|WorldData|Sound/Dialogue/DaltonPrescott_CEL_23.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 227125,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -2052,7 +1821,7 @@
         "m_noAggroNoDelay": false
       },
       {
-        "m_dialogTag": "Underway",
+        "m_dialogTag": "QuestInfo",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2062,12 +1831,146 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "Have you found any clues to the whereabouts of our missing researchers in the Pinnacles?",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_CL_Excavator01.dds",
-            "m_soundFile": "|Celestia|WorldData|Sound/Dialogue/DaltonPrescott_CEL_24.mp3",
+            "m_dialog": "WizQst37734_00000013",
+            "m_picture": "",
+            "m_soundFile": "|Celestia|WorldData|Sound/Dialogue/DaltonPrescott_CEL_21.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 227125,
+            "m_actorTemplateID": 0,
+            "m_cameraName": "",
+            "m_interpolationDuration": 0,
+            "m_cameraOffsetX": 0,
+            "m_cameraOffsetY": 0,
+            "m_cameraOffsetZ": 0,
+            "m_pitch": 0,
+            "m_yaw": 0,
+            "m_roll": 0,
+            "m_cameraShakeType": "",
+            "m_cameraShakeDuration": 0,
+            "m_cameraShakeAmplitude": 0,
+            "m_bypassCameraOnReview": false,
+            "m_cameraZoneName": "",
+            "m_duration": 0,
+            "m_delay": 0,
+            "m_cameraHidePlayers": 0,
+            "m_walkAwayNpcTemplateID": 0,
+            "m_walkAwayExitDirectionInDegrees": 0,
+            "m_walkAwayFadeTime": 0,
+            "m_walkAwayUseCurrentFacing": false,
+            "m_standInPlayerTag": "",
+            "m_fadeOutCamera": false,
+            "m_snapCameraToPlayerAtExit": false,
+            "m_secondaryCameraName": "",
+            "m_secondaryInterpolationDuration": 0,
+            "m_npcStandInList": [],
+            "m_dialogAnimationList": [],
+            "m_dialogTurningList": [],
+            "m_npcYawOffsetInDegrees": 0,
+            "m_allowPlayerToMove": false,
+            "m_soundEffectFile": "",
+            "m_musicFile": "",
+            "m_nonStackableMusic": false,
+            "m_nonRepeatableMusic": false,
+            "m_playMusicAtSFXVolume": false,
+            "m_soundEffectDelay": 0,
+            "m_musicDelay": 0,
+            "m_musicFadeTime": 0,
+            "m_dontReleaseCameraAtExit": false,
+            "m_disableBackButton": false,
+            "m_enableExitButton": false,
+            "m_cameraFadeType": "",
+            "m_cameraFadeTime": 0,
+            "m_idleAnimation": "",
+            "m_spamTime": 0,
+            "m_playSoundIfSpamming": false,
+            "m_playMusicIfSpamming": false,
+            "m_stopMusicFadeTime": 0,
+            "m_restartMusicFadeTime": 0,
+            "m_meetsRequirements": false,
+            "m_secondaryCameraInitalDelay": 0,
+            "m_displayButtonsOnTimedDialog": false
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "CL-CAMP-NPC05_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": "",
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_dialog": "WizQst37734_00000014",
+            "m_picture": "",
+            "m_soundFile": "|Celestia|WorldData|Sound/Dialogue/DaltonPrescott_CEL_22.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 0,
+            "m_cameraName": "",
+            "m_interpolationDuration": 0,
+            "m_cameraOffsetX": 0,
+            "m_cameraOffsetY": 0,
+            "m_cameraOffsetZ": 0,
+            "m_pitch": 0,
+            "m_yaw": 0,
+            "m_roll": 0,
+            "m_cameraShakeType": "",
+            "m_cameraShakeDuration": 0,
+            "m_cameraShakeAmplitude": 0,
+            "m_bypassCameraOnReview": false,
+            "m_cameraZoneName": "",
+            "m_duration": 0,
+            "m_delay": 0,
+            "m_cameraHidePlayers": 0,
+            "m_walkAwayNpcTemplateID": 0,
+            "m_walkAwayExitDirectionInDegrees": 0,
+            "m_walkAwayFadeTime": 0,
+            "m_walkAwayUseCurrentFacing": false,
+            "m_standInPlayerTag": "",
+            "m_fadeOutCamera": false,
+            "m_snapCameraToPlayerAtExit": false,
+            "m_secondaryCameraName": "",
+            "m_secondaryInterpolationDuration": 0,
+            "m_npcStandInList": [],
+            "m_dialogAnimationList": [],
+            "m_dialogTurningList": [],
+            "m_npcYawOffsetInDegrees": 0,
+            "m_allowPlayerToMove": false,
+            "m_soundEffectFile": "",
+            "m_musicFile": "",
+            "m_nonStackableMusic": false,
+            "m_nonRepeatableMusic": false,
+            "m_playMusicAtSFXVolume": false,
+            "m_soundEffectDelay": 0,
+            "m_musicDelay": 0,
+            "m_musicFadeTime": 0,
+            "m_dontReleaseCameraAtExit": false,
+            "m_disableBackButton": false,
+            "m_enableExitButton": false,
+            "m_cameraFadeType": "",
+            "m_cameraFadeTime": 0,
+            "m_idleAnimation": "",
+            "m_spamTime": 0,
+            "m_playSoundIfSpamming": false,
+            "m_playMusicIfSpamming": false,
+            "m_stopMusicFadeTime": 0,
+            "m_restartMusicFadeTime": 0,
+            "m_meetsRequirements": false,
+            "m_secondaryCameraInitalDelay": 0,
+            "m_displayButtonsOnTimedDialog": false
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "CL-CAMP-NPC05_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": "",
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_dialog": "WizQst37734_00000015",
+            "m_picture": "",
+            "m_soundFile": "|Celestia|WorldData|Sound/Dialogue/DaltonPrescott_CEL_23.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,

@@ -43,7 +43,7 @@
                   "m_invisible": false,
                   "m_dialog": "WizQst151341_00000006",
                   "m_picture": "GUI/QuestButtons/Location_MR_AggrobahOverlordsOssuaryInterior.dds",
-                  "m_soundFile": "|Sound_Dialogue_EMP|WorldData|Sound/Dialogue/Narrator_MIR_82.mp3",
+                  "m_soundFile": "|Sound_Dialogue_MIR|WorldData|Sound/Dialogue/Narrator_MIR_82.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,

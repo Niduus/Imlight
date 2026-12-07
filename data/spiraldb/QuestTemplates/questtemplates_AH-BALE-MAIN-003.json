@@ -31,7 +31,9 @@
       },
       "m_displayImage1": "GUI/QuestButtons/HOUSE_SP_Fireworks_B.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH-BALE-Rocket-NotPlaced"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -66,7 +68,9 @@
       },
       "m_displayImage1": "GUI/QuestButtons/HOUSE_SP_Fireworks_B.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH-BALE-Rocket-Placed"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -101,7 +105,9 @@
       },
       "m_displayImage1": "GUI/QuestButtons/HOUSE_SP_Fireworks_B.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH-BALE-Rocket-NotPlaced-02"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -136,7 +142,9 @@
       },
       "m_displayImage1": "GUI/QuestButtons/HOUSE_SP_Fireworks_B.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH-BALE-Rocket-Placed-02"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -171,7 +179,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Art_Quest_AH_ShellionHat.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH-BALE-ShellionHat-01"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,

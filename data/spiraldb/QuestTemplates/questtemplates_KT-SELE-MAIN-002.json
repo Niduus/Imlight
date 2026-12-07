@@ -146,67 +146,7 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": [
-          {
-            "m_dialogTag": "Completion",
-            "m_dialogEntries": [
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KT-SE-GARD-NPC01_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "Me? Oh my, my name is Quentin Quail, Researcher and Scribe with the Spiral Geographic Expedition.",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonQuail_NPC.dds",
-                "m_soundFile": "Sound/1.560_Dialogue/Quentin_Quail_KT-SELE_002.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1594437,
-                "m_cameraName": ""
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KT-SE-GARD-NPC01_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "I'm here to study the fabled Garden of Khonsu, which is said to have bloomed like stars in the light of the Moon.",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonQuail_NPC.dds",
-                "m_soundFile": "Sound/1.560_Dialogue/Quentin_Quail_KT-SELE_003.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1594437,
-                "m_cameraName": ""
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KT-SE-GARD-NPC01_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "Clearly, it has... well, seen better times.",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonQuail_NPC.dds",
-                "m_soundFile": "Sound/1.560_Dialogue/Quentin_Quail_KT-SELE_004.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1594437,
-                "m_cameraName": ""
-              }
-            ]
-          }
-        ]
-      },
+      "m_dialogList": null,
       "m_noQuestHelper": false,
       "m_destinationZone": "Krokotopia/KT_Selenopolis/KT_Z07_Garden",
       "m_locationName": "KT_Z07_Garden",
@@ -278,7 +218,7 @@
       "m_requiredORCount": 1
     }
   ],
-  "m_questLevel": 160,
+  "m_questLevel": 1,
   "m_questRepeat": 0,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
@@ -299,7 +239,7 @@
             "m_requirements": null,
             "m_dialog": "Ceren the Salesman, huh? I was wondering why he was taken.",
             "m_picture": "GUI/NpcPortraits/Human_Mellori_C_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Mellori_KT-SELE_021.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Mellori_KT-SELE_021.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634342,
@@ -316,7 +256,7 @@
             "m_requirements": null,
             "m_dialog": "Oh, really? He was one of the first people you met after Merle brought you to the Spiral? Guess that makes sense.",
             "m_picture": "GUI/NpcPortraits/Human_Mellori_C_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Mellori_KT-SELE_022.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Mellori_KT-SELE_022.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634342,
@@ -333,10 +273,66 @@
             "m_requirements": null,
             "m_dialog": "Anyway, he's in the old defunct Garden of Khonsu. Find him, send him out to me, and I'll take care of him.",
             "m_picture": "GUI/NpcPortraits/Human_Mellori_C_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Mellori_KT-SELE_023.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Mellori_KT-SELE_023.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634342,
+            "m_cameraName": ""
+          }
+        ]
+      },
+      {
+        "m_dialogTag": "Complete",
+        "m_dialogEntries": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "KT-SE-GARD-NPC01_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": null,
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_requirements": null,
+            "m_dialog": "Me? Oh my, my name is Quentin Quail, Researcher and Scribe with the Spiral Geographic Expedition.",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonQuail_NPC.dds",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Quentin_Quail_KT-SELE_002.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 1594437,
+            "m_cameraName": ""
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "KT-SE-GARD-NPC01_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": null,
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_requirements": null,
+            "m_dialog": "I'm here to study the fabled Garden of Khonsu, which is said to have bloomed like stars in the light of the Moon.",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonQuail_NPC.dds",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Quentin_Quail_KT-SELE_003.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 1594437,
+            "m_cameraName": ""
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "KT-SE-GARD-NPC01_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": null,
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_requirements": null,
+            "m_dialog": "Clearly, it has... well, seen better times.",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonQuail_NPC.dds",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Quentin_Quail_KT-SELE_004.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 1594437,
             "m_cameraName": ""
           }
         ]

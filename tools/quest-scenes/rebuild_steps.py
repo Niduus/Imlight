@@ -110,8 +110,11 @@ def game_ids(goals, arrows, kind_of):
 
 def in_order(arrows):
     """The arrows in the game's step order: the file mostly has it, but not always (AH-BALE-MAIN-004 lists "Goal 10"
-    first). Numbered steps are put in number order in the places numbered steps hold; steps named by words stay put."""
+    first, and the file goes by name hash, so Detective Mission's "2" ... "10" came before its "Goal"). Numbered steps
+    ("Goal", "Goal N", bare "N") are put in number order in the places numbered steps hold; steps named by words stay
+    put."""
     number = {h: int(n[5:] or 0) for h, n in St.GOAL_NAMES.items()}
+    number.update({St.code_hash(str(i)): i for i in range(60)})
     slots = [i for i, a in enumerate(arrows) if a[0] in number]
     out = list(arrows)
     for i, a in zip(slots, sorted((arrows[i] for i in slots), key=lambda a: number[a[0]])):

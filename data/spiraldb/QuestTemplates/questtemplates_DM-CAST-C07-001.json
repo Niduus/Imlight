@@ -19,7 +19,7 @@
       "m_proximityTag": "Enter_NightCreeperTaunt",
       "m_zoneExit": false,
       "m_goalName": "Goal",
-      "m_goalNameID": 2559431,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_00000069",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -346,7 +346,7 @@
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL",
       "m_goalName": "Goal 1",
-      "m_goalNameID": 572984775,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -538,7 +538,7 @@
       "m_proximityTag": "",
       "m_zoneExit": false,
       "m_goalName": "Goal 2",
-      "m_goalNameID": 606539207,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_00000069",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -730,7 +730,7 @@
       "m_proximityTag": "Enter_StatueVol",
       "m_zoneExit": false,
       "m_goalName": "Goal 3",
-      "m_goalNameID": 640093639,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_00000369",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -1579,62 +1579,6 @@
             "m_activate": true,
             "templateID": 0,
             "nodes": []
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
-            "m_spawnID": 7283763,
-            "m_activate": true,
-            "templateID": 0,
-            "nodes": []
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
-            "m_spawnID": 7283770,
-            "m_activate": true,
-            "templateID": 0,
-            "nodes": []
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
-            "m_spawnID": 7283763,
-            "m_activate": true,
-            "templateID": 0,
-            "nodes": []
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
-            "m_spawnID": 7283770,
-            "m_activate": true,
-            "templateID": 0,
-            "nodes": []
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
-            "m_spawnID": 7283763,
-            "m_activate": true,
-            "templateID": 0,
-            "nodes": []
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
-            "m_spawnID": 7283770,
-            "m_activate": true,
-            "templateID": 0,
-            "nodes": []
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
-            "m_spawnID": 7283763,
-            "m_activate": true,
-            "templateID": 0,
-            "nodes": []
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
-            "m_spawnID": 7283770,
-            "m_activate": true,
-            "templateID": 0,
-            "nodes": []
           }
         ]
       },
@@ -1668,7 +1612,7 @@
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL",
       "m_goalName": "Goal 4",
-      "m_goalNameID": 673648071,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -1927,7 +1871,7 @@
       "m_proximityTag": "",
       "m_zoneExit": false,
       "m_goalName": "Goal 5",
-      "m_goalNameID": 707202503,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_00000369",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -2455,7 +2399,7 @@
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL",
       "m_goalName": "Goal 6",
-      "m_goalNameID": 740756935,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -2501,9 +2445,6 @@
       "m_behaviors": []
     }
   ],
-  "m_startResults": {
-    "m_results": []
-  },
   "m_endResults": {
     "m_results": [
       {

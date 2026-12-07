@@ -44,13 +44,13 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "",
+                  "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 2,
-                  "m_cameraOffsetX": 0,
-                  "m_cameraOffsetY": 0,
-                  "m_cameraOffsetZ": 0,
-                  "m_pitch": 0,
-                  "m_yaw": 0,
+                  "m_cameraOffsetX": 179.954,
+                  "m_cameraOffsetY": -734.064,
+                  "m_cameraOffsetZ": 154.282,
+                  "m_pitch": 0.15,
+                  "m_yaw": 0.473219,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
@@ -59,7 +59,7 @@
                   "m_cameraZoneName": "Lemuria/Interiors/LM_Z01_CentaurzanCabin",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 3,
+                  "m_cameraHidePlayers": 1,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -69,8 +69,12 @@
                   "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [],
-                  "m_dialogAnimationList": [],
+                  "m_npcStandInList": [
+                    "LM_Standin_Dasein-WildLands instance"
+                  ],
+                  "m_dialogAnimationList": [
+                    "0|LM_Standin_Dasein-WildLands instance|Gen_Dial_01|4"
+                  ],
                   "m_dialogTurningList": [],
                   "m_npcYawOffsetInDegrees": 0,
                   "m_allowPlayerToMove": false,
@@ -349,7 +353,7 @@
       }
     },
     {
-      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_goalNameID": 640093639,
       "m_goalUnderway": null,
       "m_hyperlink": null,
@@ -382,13 +386,13 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "",
+                  "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 2,
-                  "m_cameraOffsetX": 0,
-                  "m_cameraOffsetY": 0,
-                  "m_cameraOffsetZ": 0,
-                  "m_pitch": 0,
-                  "m_yaw": 0,
+                  "m_cameraOffsetX": 1685.08,
+                  "m_cameraOffsetY": 13825.647,
+                  "m_cameraOffsetZ": 662.083,
+                  "m_pitch": 0.15,
+                  "m_yaw": -0.239428,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
@@ -397,7 +401,7 @@
                   "m_cameraZoneName": "Lemuria/LM_Z01_WildLands",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 3,
+                  "m_cameraHidePlayers": 1,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -407,8 +411,12 @@
                   "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [],
-                  "m_dialogAnimationList": [],
+                  "m_npcStandInList": [
+                    "LM_StandIn_Tosh instance"
+                  ],
+                  "m_dialogAnimationList": [
+                    "0|LM_StandIn_Tosh instance|Gen_Dial_01|4"
+                  ],
                   "m_dialogTurningList": [],
                   "m_npcYawOffsetInDegrees": 0,
                   "m_allowPlayerToMove": false,
@@ -449,13 +457,13 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "",
+                  "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 2,
-                  "m_cameraOffsetX": 0,
-                  "m_cameraOffsetY": 0,
-                  "m_cameraOffsetZ": 0,
-                  "m_pitch": 0,
-                  "m_yaw": 0,
+                  "m_cameraOffsetX": -330.254,
+                  "m_cameraOffsetY": 12034.774,
+                  "m_cameraOffsetZ": 657.968,
+                  "m_pitch": 0.15,
+                  "m_yaw": -0.359244,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
@@ -464,7 +472,7 @@
                   "m_cameraZoneName": "Lemuria/LM_Z01_WildLands",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 3,
+                  "m_cameraHidePlayers": 1,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -474,8 +482,12 @@
                   "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [],
-                  "m_dialogAnimationList": [],
+                  "m_npcStandInList": [
+                    "LM_Standin_Dasein_01_SolomonKoolakamba"
+                  ],
+                  "m_dialogAnimationList": [
+                    "0|LM_Standin_Dasein_01_SolomonKoolakamba|Gen_Dial_01|4"
+                  ],
                   "m_dialogTurningList": [],
                   "m_npcYawOffsetInDegrees": 0,
                   "m_allowPlayerToMove": false,
@@ -508,32 +520,32 @@
         ]
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/LM-Location-Wildlands.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "LM_DurianFruit instance"
+      ],
       "m_genericEvents": [],
-      "m_autoQualify": false,
+      "m_autoQualify": true,
       "m_autoComplete": false,
       "m_dialogList": null,
       "m_noQuestHelper": false,
       "m_destinationZone": "Lemuria/LM_Z01_WildLands",
       "m_locationName": "LM_Z01_WildLands",
       "m_goalName": "Goal 3",
-      "m_goalTitle": "WizardQuestGoals_Explore",
-      "m_goalType": "GOAL_TYPE_WAYPOINT",
-      "m_zoneEntry": true,
-      "m_zoneTag": "Lemuria/LM_Z01_WildLands",
-      "m_proximityTag": "",
-      "m_zoneExit": false,
+      "m_goalTitle": "WizardQuestGoals_UseItem",
+      "m_goalType": "GOAL_TYPE_USAGE",
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Wildlands",
+        "m_descriptor": "Durian Fruit",
         "m_descriptor2": "",
-        "m_count": 0,
+        "m_count": 1,
         "m_tallyResults": {
           "m_results": []
         }
-      }
+      },
+      "m_itemAdjectives": [],
+      "m_itemTotal": 1
     },
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
@@ -580,7 +592,7 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/LM-Location-Wildlands.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -617,7 +629,7 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Quest_LM_HeroFlower.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -931,6 +943,28 @@
             "m_dialog": "If Softfoot clear out Cabin, Centaurzan, MISSER OF ROOF, show Softfoot way into Ursai Village.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Centaur_TarzanF_B_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Centaurzan_LM-WILD_005.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 1520121,
+            "m_cameraName": ""
+          }
+        ]
+      },
+      {
+        "m_dialogTag": "Underway",
+        "m_dialogEntries": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "LM-WILD-NPC06_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": null,
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_requirements": null,
+            "m_dialog": "WizQst17320E_00000000",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Centaur_TarzanF_B_NPC.dds",
+            "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Centaurzan_LM-WILD_006.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1520121,

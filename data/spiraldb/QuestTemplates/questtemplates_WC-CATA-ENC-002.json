@@ -407,7 +407,7 @@
                   "m_cameraOffsetZ": 196.4226,
                   "m_pitch": 0.03749572,
                   "m_yaw": -0.2309003,
-                  "m_roll": 5.235988E-08,
+                  "m_roll": 5.235988e-08,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
@@ -480,7 +480,9 @@
       "m_locationName": "ZoneLocName_1487016",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_SP_NotebookRed_01.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "WC-HargroveNote-D instance"
+      ],
       "m_genericEvents": [
         "WC-CATA-ENC-002_Goal"
       ],
@@ -684,7 +686,9 @@
       "m_locationName": "ZoneLocName_1487016",
       "m_displayImage1": "GUI/QuestButtons/Quest_SP_KnowledgeCrystals.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "WC-KnowledgeCrystal_Blocker_01"
+      ],
       "m_genericEvents": [
         "WC-CATA-ENC-002_Use_KnowlegeCrystal"
       ],
@@ -1804,7 +1808,9 @@
       "m_locationName": "ZoneLocName_1487016",
       "m_displayImage1": "GUI/QuestButtons/Quest_SP_KnowledgeCrystals.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "WC-KnowledgeCrystal_Blocker_02 instance"
+      ],
       "m_genericEvents": [
         "WC-CATA-ENC-002_Use_KnowlegeCrystal_02"
       ],

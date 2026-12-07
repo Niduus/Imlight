@@ -57,6 +57,11 @@ internal static class Program {
                             Console.WriteLine($"    {pr.Name} = {pr.GetValue(osb)}");
                         }
                     }
+                    if (b is NPCBehaviorTemplate or WizardQuestingBehaviorTemplate) {
+                        foreach (var pr in b.GetType().GetProperties().Where(x => x.Name.StartsWith("m_"))) {
+                            Console.WriteLine($"    {pr.Name} = {pr.GetValue(b)}");
+                        }
+                    }
                     if (b is AnimationBehaviorTemplate ab) {
                         foreach (var pr in ab.GetType().GetProperties().Where(x => x.Name.StartsWith("m_"))) {
                             Console.WriteLine($"    {pr.Name} = {pr.GetValue(ab)}");
@@ -242,6 +247,38 @@ internal static class Program {
             return 0;
         }
 
+        // "questtriggers <out.json> [<other game folder>]": every zone trigger that fires on a quest event
+        // ("GoalComplete_<quest>_<step>") or waits on a quest step (ReqHasGoal), with what it does: what a quest's
+        // cutscenes and scenes hang on.
+        if (args.Length is 2 or 3 && args[0] == "questtriggers") {
+            var qtRows = new List<object>();
+            var seen = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+            foreach (var wad in Directory.GetFiles(DEFAULT_GAME, "*.wad").Concat(args.Length == 3 ? Directory.GetFiles(args[2], "*.wad") : [])) {
+                if (!seen.Add(Path.GetFileName(wad))) continue;
+                byte[] tx;
+                try { tx = WadEntries(wad, n => n is "triggers.xml").Select(e => e.Data).FirstOrDefault(); } catch { continue; }
+                if (tx is null) continue;
+                WizZoneTriggers zt;
+                try { zt = Read<WizZoneTriggers>(tx); } catch { continue; }
+                foreach (var t in zt?.m_triggers?.Where(x => x is not null) ?? []) {
+                    var events = (t.m_fireEvents ?? []).Concat(t.m_activateEvents ?? []).Select(e => e.ToString()).ToList();
+                    var goals = (t.m_requirements?.m_requirements ?? []).OfType<ReqHasGoal>()
+                        .Select(g => new { Quest = g.m_questName.ToString(), Goal = g.m_goalName.ToString(), Status = g.m_requiredStatus.ToString(), Not = g.m_applyNOT }).ToList();
+                    if (!events.Any(e => e.StartsWith("GoalComplete_", StringComparison.OrdinalIgnoreCase)) && goals.Count == 0) continue;
+                    qtRows.Add(new {
+                        Wad = Path.GetFileNameWithoutExtension(wad), Trigger = t.m_triggerName.ToString(),
+                        Fire = (t.m_fireEvents ?? []).Select(e => e.ToString()).ToList(),
+                        Activate = (t.m_activateEvents ?? []).Select(e => e.ToString()).ToList(),
+                        Goals = goals,
+                        Results = (t.m_results?.m_results ?? []).Select(r => r?.GetType().Name ?? "?").ToList(),
+                    });
+                }
+            }
+            File.WriteAllText(args[1], System.Text.Json.JsonSerializer.Serialize(qtRows, new System.Text.Json.JsonSerializerOptions { WriteIndented = true }));
+            Console.WriteLine($"{qtRows.Count} quest triggers");
+            return 0;
+        }
+
         if (args.Length == 2 && args[0] == "zonedata") {
             foreach (var wad in Directory.GetFiles(DEFAULT_GAME, "*.wad")
                          .Where(w => Path.GetFileName(w).Contains(args[1], StringComparison.OrdinalIgnoreCase))) {
@@ -257,11 +294,11 @@ internal static class Program {
             return 0;
         }
 
-        if (args.Length == 2 && args[0] == "zone") {
-            foreach (var wad in Directory.GetFiles(DEFAULT_GAME, "*.wad")
+        if (args.Length is 2 or 3 && args[0] == "zone") {
+            foreach (var wad in Directory.GetFiles(args.Length == 3 ? args[2] : DEFAULT_GAME, "*.wad")
                          .Where(w => Path.GetFileName(w).Contains(args[1], StringComparison.OrdinalIgnoreCase))) {
                 Console.WriteLine($"==== {Path.GetFileName(wad)}");
-                var parts = WadEntries(wad, n => n is "triggers.xml" or "gamedata.bin" or "volumes.xml").ToDictionary(e => e.Name, e => e.Data);
+                var parts = WadEntries(wad, n => n is "triggers.xml" or "gamedata.bin" or "gamedata.xml" or "volumes.xml").ToDictionary(e => e.Name, e => e.Data);
                 if (parts.TryGetValue("volumes.xml", out var vx)) {
                     foreach (var v in Read<WizZoneVolumes>(vx)?.m_volumes?.Where(x => x is not null) ?? []) {
                         Console.WriteLine("volume " + string.Join(" ", v.GetType().GetProperties().Where(pr => pr.Name.StartsWith("m_"))
@@ -281,13 +318,13 @@ internal static class Program {
                     }
                 }
 
-                if (parts.TryGetValue("gamedata.bin", out var gd)) {
+                if ((parts.TryGetValue("gamedata.bin", out var gd) || parts.TryGetValue("gamedata.xml", out gd))) {
                     foreach (var l in Read<WizZoneData>(gd)?.m_locationList?.Where(l => l is not null) ?? []) {
                         Console.WriteLine($"spot '{l.m_locName}' {l.m_location.X:0},{l.m_location.Y:0},{l.m_location.Z:0}");
                     }
 
                     foreach (var o in Read<WizZoneData>(gd)?.m_objectList?.Where(o => o is not null) ?? []) {
-                        Console.WriteLine($"object '{o.m_zoneTag}' template {o.m_templateID.Full} {o.m_location.X:0},{o.m_location.Y:0},{o.m_location.Z:0} start='{o.m_startState}' needs: {(o.m_spawnRequirements is null ? "-" : string.Join(" ", o.m_spawnRequirements.m_requirements?.Select(r => r is ReqHasGoal g ? $"ReqHasGoal({g.m_questName}/{g.m_goalName} {g.m_requiredStatus} not={g.m_applyNOT})" : r is ReqHasQuest hq ? $"ReqHasQuest({hq.m_questName} not={hq.m_applyNOT})" : r?.GetType().Name) ?? []))}");
+                        Console.WriteLine($"object '{o.m_zoneTag}' template {o.m_templateID.Full} {o.m_location.X:0},{o.m_location.Y:0},{o.m_location.Z:0} start='{o.m_startState}'{(o.m_bUndetectable ? " undetectable" : "")} needs: {(o.m_spawnRequirements is null ? "-" : string.Join(" ", o.m_spawnRequirements.m_requirements?.Select(r => r is ReqHasGoal g ? $"ReqHasGoal({g.m_questName}/{g.m_goalName} {g.m_requiredStatus} not={g.m_applyNOT})" : r is ReqHasQuest hq ? $"ReqHasQuest({hq.m_questName} not={hq.m_applyNOT})" : r?.GetType().Name) ?? []))}");
                     }
                 }
             }

@@ -519,6 +519,23 @@
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1488222,
                 "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "",
+                "m_nameOverride": "",
+                "m_nameSTKey": "",
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst16B55D_00000022",
+                "m_picture": "|_Shared|WorldData|GUI/QuestButtons/Art_Quest_Start.dds",
+                "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/CavitySound_003_01.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 0,
+                "m_cameraName": ""
               }
             ]
           }

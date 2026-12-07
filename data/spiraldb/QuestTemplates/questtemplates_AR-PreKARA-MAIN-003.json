@@ -32,7 +32,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "AR-ARC-NPC32-B_Persona",
+                  "m_personaName": "AR-ARC-NPC32_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -43,7 +43,7 @@
                   "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/MaulwurfvonTrap_003_09.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 1488207,
+                  "m_actorTemplateID": 0,
                   "m_cameraName": "",
                   "m_interpolationDuration": 2,
                   "m_cameraOffsetX": 0,
@@ -114,7 +114,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "AR-ARC-NPC32-B_Persona",
+                  "m_personaName": "AR-ARC-NPC32_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -125,7 +125,7 @@
                   "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/MaulwurfvonTrap_003_10.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 1488207,
+                  "m_actorTemplateID": 0,
                   "m_cameraName": "",
                   "m_interpolationDuration": 2,
                   "m_cameraOffsetX": 0,
@@ -234,7 +234,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "AR-ARC-NPC32-B_Persona",
+                  "m_personaName": "AR-ARC-NPC32_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -245,7 +245,7 @@
                   "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/MaulwurfvonTrap_003_12.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 1488207,
+                  "m_actorTemplateID": 0,
                   "m_cameraName": "",
                   "m_interpolationDuration": 2,
                   "m_cameraOffsetX": 0,
@@ -316,7 +316,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "AR-ARC-NPC32-B_Persona",
+                  "m_personaName": "AR-ARC-NPC32_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -327,7 +327,7 @@
                   "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/MaulwurfvonTrap_003_13.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 1488207,
+                  "m_actorTemplateID": 0,
                   "m_cameraName": "",
                   "m_interpolationDuration": 2,
                   "m_cameraOffsetX": 0,
@@ -519,7 +519,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "AR-ARC-NPC04-E_Persona",
+                  "m_personaName": "AR-ARC-NPC04_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -530,7 +530,7 @@
                   "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/IoneVirga_003_14.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 1488206,
+                  "m_actorTemplateID": 0,
                   "m_cameraName": "",
                   "m_interpolationDuration": 2,
                   "m_cameraOffsetX": 0,
@@ -832,9 +832,9 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "AR-ARC-NPC04-E_Persona",
+                "m_personaName": "AR-ARC-NPC04_Persona",
                 "m_nameOverride": "",
-                "m_nameSTKey": null,
+                "m_nameSTKey": "",
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
@@ -844,7 +844,7 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/IoneVirga_003_15.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1488206,
+                "m_actorTemplateID": 0,
                 "m_cameraName": ""
               },
               {
@@ -900,9 +900,9 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "AR-ARC-NPC04-E_Persona",
+                "m_personaName": "AR-ARC-NPC04_Persona",
                 "m_nameOverride": "",
-                "m_nameSTKey": null,
+                "m_nameSTKey": "",
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
@@ -912,7 +912,7 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/IoneVirga_003_16.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1488206,
+                "m_actorTemplateID": 0,
                 "m_cameraName": ""
               },
               {

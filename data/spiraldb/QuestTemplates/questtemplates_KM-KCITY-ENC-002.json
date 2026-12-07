@@ -733,7 +733,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Gummy_Bear_D_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "KM-UnsweetenedGummies01"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -1459,7 +1461,9 @@
       },
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Gummy_Bear_C_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "KM-UnsweetenedGummies02"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,

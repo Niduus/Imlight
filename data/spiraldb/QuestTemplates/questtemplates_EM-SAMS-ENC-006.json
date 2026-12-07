@@ -970,6 +970,143 @@
       "m_behaviors": []
     },
     {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_zoneEntry": false,
+      "m_zoneTag": "Empyrea/Interiors/EM_Z14_SecondClearing",
+      "m_proximityTag": "Enter_Activator Volume EM-SAMS-ENC-005_Goal06",
+      "m_zoneExit": false,
+      "m_goalName": "Goal 6",
+      "m_goalNameID": 740756935,
+      "m_goalTitle": "WizardQuestGoals_00000196",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResMarkZoneNoWarn, Imcodec.ObjectProperty"
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResToggleAccompanyNPC, Imcodec.ObjectProperty",
+            "m_add": false,
+            "m_templateID": 1397680
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
+            "m_dialogPrefix": "",
+            "m_activePersona": "",
+            "m_registryEntry": "",
+            "m_dialog": {
+              "m_dialogTag": "Hyperlink",
+              "m_dialogEntries": [
+                {
+                  "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                  "m_personaName": "EM-CHAOS-NPC02-C_Persona",
+                  "m_nameOverride": "",
+                  "m_nameSTKey": "",
+                  "m_guiDisplay": "",
+                  "m_maxTimeSeconds": -1,
+                  "m_invisible": false,
+                  "m_dialog": "WizQst162460_00000016",
+                  "m_picture": "",
+                  "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/Pork_EM2_121.mp3",
+                  "m_action": "",
+                  "m_dialogEvent": "",
+                  "m_actorTemplateID": 1451102,
+                  "m_cameraName": "LOCATION",
+                  "m_interpolationDuration": 0,
+                  "m_cameraOffsetX": -630.3488,
+                  "m_cameraOffsetY": -4960.587,
+                  "m_cameraOffsetZ": 114.9298,
+                  "m_pitch": 0.1074672,
+                  "m_yaw": -2.601136,
+                  "m_roll": 0,
+                  "m_cameraShakeType": "",
+                  "m_cameraShakeDuration": 0,
+                  "m_cameraShakeAmplitude": 0,
+                  "m_bypassCameraOnReview": true,
+                  "m_cameraZoneName": "Empyrea/Interiors/EM_Z14_SecondClearing",
+                  "m_duration": 0,
+                  "m_delay": 0,
+                  "m_cameraHidePlayers": 2,
+                  "m_walkAwayNpcTemplateID": 1397675,
+                  "m_walkAwayExitDirectionInDegrees": 340,
+                  "m_walkAwayFadeTime": 2,
+                  "m_walkAwayUseCurrentFacing": true,
+                  "m_standInPlayerTag": "",
+                  "m_fadeOutCamera": false,
+                  "m_snapCameraToPlayerAtExit": false,
+                  "m_secondaryCameraName": "",
+                  "m_secondaryInterpolationDuration": 0,
+                  "m_npcStandInList": [
+                    "EM_StandIn_Pork02 instance"
+                  ],
+                  "m_dialogAnimationList": [
+                    "0|EM_StandIn_Pork02 instance|Gen_Dial_01|4"
+                  ],
+                  "m_dialogTurningList": [],
+                  "m_npcYawOffsetInDegrees": 0,
+                  "m_allowPlayerToMove": false,
+                  "m_soundEffectFile": "",
+                  "m_musicFile": "",
+                  "m_nonStackableMusic": false,
+                  "m_nonRepeatableMusic": false,
+                  "m_playMusicAtSFXVolume": false,
+                  "m_soundEffectDelay": 0,
+                  "m_musicDelay": 0,
+                  "m_musicFadeTime": 3,
+                  "m_dontReleaseCameraAtExit": false,
+                  "m_disableBackButton": false,
+                  "m_enableExitButton": false,
+                  "m_cameraFadeType": "",
+                  "m_cameraFadeTime": 0.5,
+                  "m_idleAnimation": "",
+                  "m_spamTime": 1,
+                  "m_playSoundIfSpamming": true,
+                  "m_playMusicIfSpamming": true,
+                  "m_stopMusicFadeTime": 0,
+                  "m_restartMusicFadeTime": 0,
+                  "m_meetsRequirements": false,
+                  "m_secondaryCameraInitalDelay": 0,
+                  "m_displayButtonsOnTimedDialog": false
+                }
+              ],
+              "m_madlibs": [],
+              "m_dialogEvents": [],
+              "m_noAggroWhileDialogIsUp": false,
+              "m_noAggroNoDelay": false
+            },
+            "m_randomDialog": false,
+            "m_quest": "",
+            "m_broadcastToZone": false,
+            "m_displayInQuestList": false,
+            "m_oneShot": false
+          }
+        ]
+      },
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst162460_00000014",
+        "m_descriptor2": "",
+        "m_count": 1
+      },
+      "m_locationName": "ZoneLocName_1451097",
+      "m_displayImage1": "GUI/QuestButtons/EM_Z14_Take2ndReading.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Empyrea/Interiors/EM_Z14_SecondClearing",
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": []
+    },
+    {
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
       "m_personaName": "EM-CHAOS-NPC03_Persona",
       "m_usePatron": false,
@@ -1295,143 +1432,6 @@
       "m_hideGoal": false,
       "m_requiresMagicWeavingSchool": "",
       "m_behaviors": []
-    },
-    {
-      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
-      "m_zoneEntry": false,
-      "m_zoneTag": "Empyrea/Interiors/EM_Z14_SecondClearing",
-      "m_proximityTag": "Enter_Activator Volume EM-SAMS-ENC-005_Goal06",
-      "m_zoneExit": false,
-      "m_goalName": "Goal 6",
-      "m_goalNameID": 740756935,
-      "m_goalTitle": "WizardQuestGoals_00000196",
-      "m_goalUnderway": "",
-      "m_hyperlink": "",
-      "m_completeText": "",
-      "m_completeResults": {
-        "m_results": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResMarkZoneNoWarn, Imcodec.ObjectProperty"
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResToggleAccompanyNPC, Imcodec.ObjectProperty",
-            "m_add": false,
-            "m_templateID": 1397680
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
-            "m_dialogPrefix": "",
-            "m_activePersona": "",
-            "m_registryEntry": "",
-            "m_dialog": {
-              "m_dialogTag": "Hyperlink",
-              "m_dialogEntries": [
-                {
-                  "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "EM-CHAOS-NPC02-C_Persona",
-                  "m_nameOverride": "",
-                  "m_nameSTKey": "",
-                  "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
-                  "m_invisible": false,
-                  "m_dialog": "WizQst162460_00000016",
-                  "m_picture": "",
-                  "m_soundFile": "|Sound_Dialogue_EM2|WorldData|Sound/Dialogue/Pork_EM2_121.mp3",
-                  "m_action": "",
-                  "m_dialogEvent": "",
-                  "m_actorTemplateID": 1451102,
-                  "m_cameraName": "LOCATION",
-                  "m_interpolationDuration": 0,
-                  "m_cameraOffsetX": -630.3488,
-                  "m_cameraOffsetY": -4960.587,
-                  "m_cameraOffsetZ": 114.9298,
-                  "m_pitch": 0.1074672,
-                  "m_yaw": -2.601136,
-                  "m_roll": 0,
-                  "m_cameraShakeType": "",
-                  "m_cameraShakeDuration": 0,
-                  "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Empyrea/Interiors/EM_Z14_SecondClearing",
-                  "m_duration": 0,
-                  "m_delay": 0,
-                  "m_cameraHidePlayers": 2,
-                  "m_walkAwayNpcTemplateID": 1397675,
-                  "m_walkAwayExitDirectionInDegrees": 340,
-                  "m_walkAwayFadeTime": 2,
-                  "m_walkAwayUseCurrentFacing": true,
-                  "m_standInPlayerTag": "",
-                  "m_fadeOutCamera": false,
-                  "m_snapCameraToPlayerAtExit": false,
-                  "m_secondaryCameraName": "",
-                  "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [
-                    "EM_StandIn_Pork02 instance"
-                  ],
-                  "m_dialogAnimationList": [
-                    "0|EM_StandIn_Pork02 instance|Gen_Dial_01|4"
-                  ],
-                  "m_dialogTurningList": [],
-                  "m_npcYawOffsetInDegrees": 0,
-                  "m_allowPlayerToMove": false,
-                  "m_soundEffectFile": "",
-                  "m_musicFile": "",
-                  "m_nonStackableMusic": false,
-                  "m_nonRepeatableMusic": false,
-                  "m_playMusicAtSFXVolume": false,
-                  "m_soundEffectDelay": 0,
-                  "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
-                  "m_dontReleaseCameraAtExit": false,
-                  "m_disableBackButton": false,
-                  "m_enableExitButton": false,
-                  "m_cameraFadeType": "",
-                  "m_cameraFadeTime": 0.5,
-                  "m_idleAnimation": "",
-                  "m_spamTime": 1,
-                  "m_playSoundIfSpamming": true,
-                  "m_playMusicIfSpamming": true,
-                  "m_stopMusicFadeTime": 0,
-                  "m_restartMusicFadeTime": 0,
-                  "m_meetsRequirements": false,
-                  "m_secondaryCameraInitalDelay": 0,
-                  "m_displayButtonsOnTimedDialog": false
-                }
-              ],
-              "m_madlibs": [],
-              "m_dialogEvents": [],
-              "m_noAggroWhileDialogIsUp": false,
-              "m_noAggroNoDelay": false
-            },
-            "m_randomDialog": false,
-            "m_quest": "",
-            "m_broadcastToZone": false,
-            "m_displayInQuestList": false,
-            "m_oneShot": false
-          }
-        ]
-      },
-      "m_tallyCounter": {
-        "m_percentChance": 100,
-        "m_descriptor": "WizQst162460_00000014",
-        "m_descriptor2": "",
-        "m_count": 1
-      },
-      "m_locationName": "ZoneLocName_1451097",
-      "m_displayImage1": "GUI/QuestButtons/EM_Z14_Take2ndReading.dds",
-      "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": false,
-      "m_autoComplete": false,
-      "m_destinationZone": "Empyrea/Interiors/EM_Z14_SecondClearing",
-      "m_goalType": "GOAL_TYPE_WAYPOINT",
-      "m_noQuestHelper": false,
-      "m_petOnlyQuest": false,
-      "m_hideGoalFloatyText": false,
-      "m_hideGoal": false,
-      "m_requiresMagicWeavingSchool": "",
-      "m_behaviors": []
     }
   ],
   "m_startResults": {
@@ -1499,25 +1499,25 @@
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "Goal 5"
+        "Goal 6"
       ],
       "m_completeQuest": false,
       "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "Goal 5"
+        "Goal 6"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "Goal 6"
+        "Goal 5"
       ],
       "m_completeQuest": false,
       "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "Goal 6"
+        "Goal 5"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [],

@@ -536,6 +536,11 @@ internal sealed class InteractServiceMementoComponent(ZoneEntity entity)
 
         serviceComponent.OnServiceInteraction(playerActor, playerCharacter, playerObject, localIndex);
         questUseToo?.OnServiceInteraction(playerActor, playerCharacter, playerObject, 0);
+
+        // A thing whose use waits on a quest step and counts for none takes the wizard on to where that quest goes on.
+        if (serviceComponent is InteractObjectStateComponent && questUseToo is null) {
+            QuestObjectTravel.AfterUse(Entity, playerActor, playerCharacter);
+        }
     }
 
     // A click without a service name (or a component without one) is taken as meant for that component.
@@ -739,7 +744,8 @@ internal sealed class InteractServiceMementoComponent(ZoneEntity entity)
 
         RefreshServiceMomento(wizard);
 
-        if (SizeFactor() > 1.5f) {
+        if (SizeFactor() > 1.5f || (Entity.Template is GameObjectTemplate transportOffer
+                                    && InteractDoorTeleportComponent.HasTransportName(transportOffer.m_objectName.ToString()))) {
             Logger.Information("Reach: {0} ({1}) offers {2} option(s) to {3}: {4}.",
                 Logger.Args(Entity.Info?.m_zoneTag, (Entity.Template as GameObjectTemplate)?.m_objectName,
                     _serviceMemento.m_serviceOptions.Count, wizard.CharId,

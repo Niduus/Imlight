@@ -31,7 +31,12 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Use_AH_Theodolite_A.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH_QuestObject_AH-FLOOD-MAIN-001_01 instance",
+        "AH_QuestObject_AH-FLOOD-MAIN-001_01 instance_A",
+        "AH_QuestObject_AH-FLOOD-MAIN-001_01 instance_B",
+        "AH_QuestObject_AH-FLOOD-MAIN-001_01 instance_C"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -73,7 +78,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Use_AH_Theodolite_A.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH_QuestObject_AH-FLOOD-MAIN-001_02-Interact instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -153,7 +160,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Use_AH_Theodolite_A.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH_QuestObject_AH-FLOOD-MAIN-001_02-Interact instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -195,7 +204,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Use_AH_Theodolite_A.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH_QuestObject_AH-FLOOD-MAIN-001_03-Interact instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -237,7 +248,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Art_Quest_Photomancy.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH_QuestObject_AH-FLOOD-MAIN-001_04 instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,

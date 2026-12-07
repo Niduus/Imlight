@@ -33,7 +33,7 @@
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                   "m_personaName": "",
-                  "m_nameOverride": "Tut Tough A",
+                  "m_nameOverride": "Tut Tough",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
                   "m_maxTimeSeconds": -1,
@@ -100,7 +100,7 @@
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                   "m_personaName": "",
-                  "m_nameOverride": "Tut Tough A",
+                  "m_nameOverride": "Tut Tough",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
                   "m_maxTimeSeconds": -1,
@@ -220,7 +220,7 @@
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                   "m_personaName": "",
-                  "m_nameOverride": "Tut Tough B",
+                  "m_nameOverride": "Tut Tough",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
                   "m_maxTimeSeconds": -1,
@@ -325,67 +325,6 @@
       "m_hyperlink": null,
       "m_completeText": null,
       "m_completeResults": {
-        "m_results": []
-      },
-      "m_goalRequirements": null,
-      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Gator_Henchman_A_NPC.dds",
-      "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": false,
-      "m_autoComplete": false,
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": [
-          {
-            "m_dialogTag": "Completion",
-            "m_dialogEntries": [
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KT-SE-GARD-NPC03_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "I hate fighting. I wish, oh wish, someone would pop out of the sky and offer me a job tending a garden. Oh well. Wait... what? Sure!",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Gator_Henchman_A_NPC.dds",
-                "m_soundFile": "Sound/1.560_Dialogue/Tut_Tough_C_KT-GARD_001.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1594465,
-                "m_cameraName": ""
-              }
-            ]
-          }
-        ]
-      },
-      "m_noQuestHelper": false,
-      "m_destinationZone": "Krokotopia/KT_Selenopolis/Interiors/KT_Z07I01_Vivarium",
-      "m_locationName": "KT_Z07I01_Vivarium",
-      "m_goalName": "Goal 2",
-      "m_goalTitle": "WizardQuestGoals_TalkNPC",
-      "m_goalType": "GOAL_TYPE_PERSONA",
-      "m_personaName": "KT-SE-GARD-NPC03D_Persona",
-      "m_usePatron": false,
-      "m_tallyCounter": {
-        "m_percentChance": 1.0,
-        "m_descriptor": "Tut Tough",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      }
-    },
-    {
-      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 640093639,
-      "m_goalUnderway": null,
-      "m_hyperlink": null,
-      "m_completeText": null,
-      "m_completeResults": {
         "m_results": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
@@ -402,7 +341,7 @@
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                   "m_personaName": "",
-                  "m_nameOverride": "Tut Tough A",
+                  "m_nameOverride": "Tut Tough",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
                   "m_maxTimeSeconds": -1,
@@ -469,7 +408,7 @@
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                   "m_personaName": "",
-                  "m_nameOverride": "Tut Tough A",
+                  "m_nameOverride": "Tut Tough",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
                   "m_maxTimeSeconds": -1,
@@ -536,7 +475,7 @@
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                   "m_personaName": "",
-                  "m_nameOverride": "Tut Tough B",
+                  "m_nameOverride": "Tut Tough",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
                   "m_maxTimeSeconds": -1,
@@ -603,7 +542,7 @@
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                   "m_personaName": "",
-                  "m_nameOverride": "Tut Tough A",
+                  "m_nameOverride": "Tut Tough",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
                   "m_maxTimeSeconds": -1,
@@ -670,7 +609,7 @@
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                   "m_personaName": "",
-                  "m_nameOverride": "Tut Tough B",
+                  "m_nameOverride": "Tut Tough",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
                   "m_maxTimeSeconds": -1,
@@ -733,7 +672,58 @@
                   "m_meetsRequirements": true,
                   "m_secondaryCameraInitalDelay": 0,
                   "m_displayButtonsOnTimedDialog": false
-                },
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "m_goalRequirements": null,
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Gator_Henchman_A_NPC.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_dialogList": null,
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Krokotopia/KT_Selenopolis/Interiors/KT_Z07I01_Vivarium",
+      "m_locationName": "KT_Z07I01_Vivarium",
+      "m_goalName": "Goal 2",
+      "m_goalTitle": "WizardQuestGoals_TalkNPC",
+      "m_goalType": "GOAL_TYPE_PERSONA",
+      "m_personaName": "KT-SE-GARD-NPC03D_Persona",
+      "m_usePatron": false,
+      "m_tallyCounter": {
+        "m_percentChance": 1.0,
+        "m_descriptor": "Tut Tough",
+        "m_descriptor2": "",
+        "m_count": 0,
+        "m_tallyResults": {
+          "m_results": []
+        }
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 640093639,
+      "m_goalUnderway": null,
+      "m_hyperlink": null,
+      "m_completeText": null,
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 1
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
+            "m_dialogPrefix": "",
+            "m_activePersona": "",
+            "m_registryEntry": "",
+            "m_dialog": {
+              "m_dialogTag": "Hyperlink",
+              "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                   "m_personaName": "",
@@ -804,7 +794,7 @@
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                   "m_personaName": "",
-                  "m_nameOverride": "Tut Tough A",
+                  "m_nameOverride": "Tut Tough",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
                   "m_maxTimeSeconds": -1,
@@ -871,7 +861,7 @@
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                   "m_personaName": "",
-                  "m_nameOverride": "Tut Tough A",
+                  "m_nameOverride": "Tut Tough",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
                   "m_maxTimeSeconds": -1,
@@ -938,7 +928,7 @@
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                   "m_personaName": "",
-                  "m_nameOverride": "Tut Tough A",
+                  "m_nameOverride": "Tut Tough",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
                   "m_maxTimeSeconds": -1,
@@ -1046,7 +1036,7 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Location_Universal.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -1065,7 +1055,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Vivarium",
+        "m_descriptor": "KT_Z07I01_Vivarium",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -1089,33 +1079,7 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": [
-          {
-            "m_dialogTag": "Completion",
-            "m_dialogEntries": [
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KT-SE-GARD-NPC01E_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "Who are you? Oh, right. You restored the Font of Cultivation? Splendid. Next is the Font of Blossoms.",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonQuail_NPC.dds",
-                "m_soundFile": "Sound/1.560_Dialogue/Quentin_Quail_KT-GARD_044.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1594433,
-                "m_cameraName": ""
-              }
-            ]
-          }
-        ]
-      },
+      "m_dialogList": null,
       "m_noQuestHelper": false,
       "m_destinationZone": "Krokotopia/KT_Selenopolis/Interiors/KT_Z07I01_Vivarium",
       "m_locationName": "KT_Z07I01_Vivarium",
@@ -1231,7 +1195,7 @@
       "m_requiredORCount": 1
     }
   ],
-  "m_questLevel": 161,
+  "m_questLevel": 1,
   "m_questRepeat": 0,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
@@ -1252,7 +1216,7 @@
             "m_requirements": null,
             "m_dialog": "At any rate, the records state that to restore the Font of Cultivation, it must be... eh, turn the page...",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonQuail_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Quentin_Quail_KT-GARD_038.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Quentin_Quail_KT-GARD_038.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1594437,
@@ -1269,7 +1233,7 @@
             "m_requirements": null,
             "m_dialog": "Cultivated! Well, that tracks. \"In turn,\" they say, \"the font will nourish the tarnished soul.\" What the blinking blimey does that mean?",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonQuail_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Quentin_Quail_KT-GARD_039.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Quentin_Quail_KT-GARD_039.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1594437,
@@ -1286,7 +1250,7 @@
             "m_requirements": null,
             "m_dialog": "This is proving to be a lot of work. What say we stop and go fishing or some such? Do you really care about this random student from ages ago?",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonQuail_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Quentin_Quail_KT-GARD_040.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Quentin_Quail_KT-GARD_040.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1594437,
@@ -1303,7 +1267,7 @@
             "m_requirements": null,
             "m_dialog": "Oh, very well, he greeted you into the Spiral, fine. Then this \"tarnished soul\" bit is the key, I expect.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonQuail_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Quentin_Quail_KT-GARD_041.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Quentin_Quail_KT-GARD_041.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1594437,
@@ -1320,7 +1284,7 @@
             "m_requirements": null,
             "m_dialog": "The font seeks redemption, not mere attention. Forgiveness is how we cultivate a harmonious world and all that rot.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonQuail_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Quentin_Quail_KT-GARD_042.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Quentin_Quail_KT-GARD_042.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1594437,
@@ -1337,7 +1301,46 @@
             "m_requirements": null,
             "m_dialog": "Some of the Tuts' former lackeys still linger here, reduced to squalor. Perhaps you can convince them to do something with their lives.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonQuail_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Quentin_Quail_KT-GARD_043.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Quentin_Quail_KT-GARD_043.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 1594437,
+            "m_cameraName": ""
+          }
+        ]
+      },
+      {
+        "m_dialogTag": "Complete",
+        "m_dialogEntries": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "KT-SE-GARD-NPC03_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": null,
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_requirements": null,
+            "m_dialog": "I hate fighting. I wish, oh wish, someone would pop out of the sky and offer me a job tending a garden. Oh well. Wait... what? Sure!",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Gator_Henchman_A_NPC.dds",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Tut_Tough_C_KT-GARD_001.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 1594465,
+            "m_cameraName": ""
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "KT-SE-GARD-NPC01_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": null,
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_requirements": null,
+            "m_dialog": "Who are you? Oh, right. You restored the Font of Cultivation? Splendid. Next is the Font of Blossoms.",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonQuail_NPC.dds",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Quentin_Quail_KT-GARD_044.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1594437,

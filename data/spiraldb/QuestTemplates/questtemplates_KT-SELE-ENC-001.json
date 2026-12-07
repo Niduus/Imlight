@@ -516,7 +516,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Interact_KT_CelestianConsole_A.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "KT_DataConsole_01"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -2539,7 +2541,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Interact_KT_CelestianConsole_A.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "KT_DataConsole_02 instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,

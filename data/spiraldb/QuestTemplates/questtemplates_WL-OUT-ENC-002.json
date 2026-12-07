@@ -891,7 +891,10 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Use_WL_Emu_Cannon.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "WL-OUT-EmuCannon_03",
+        "WL-OUT-EmuCannon_04"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -1790,7 +1793,10 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Use_WL_Emu_Cannon.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "WL-OUT-EmuCannon_03",
+        "WL-OUT-EmuCannon_04"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,

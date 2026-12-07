@@ -12,7 +12,7 @@
   "m_goals": [
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 121439021,
+      "m_goalNameID": 0,
       "m_goalUnderway": null,
       "m_hyperlink": null,
       "m_completeText": null,
@@ -126,13 +126,13 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "",
+                  "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 2,
-                  "m_cameraOffsetX": 0,
-                  "m_cameraOffsetY": 0,
-                  "m_cameraOffsetZ": 0,
-                  "m_pitch": 0,
-                  "m_yaw": 0,
+                  "m_cameraOffsetX": -456.128,
+                  "m_cameraOffsetY": -563.586,
+                  "m_cameraOffsetZ": 163.002,
+                  "m_pitch": 0.15,
+                  "m_yaw": -0.078067,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
@@ -141,7 +141,7 @@
                   "m_cameraZoneName": "Karamelle/KM_Z09_CandyCornFarm",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 3,
+                  "m_cameraHidePlayers": 1,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -151,8 +151,12 @@
                   "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [],
-                  "m_dialogAnimationList": [],
+                  "m_npcStandInList": [
+                    "KM_Standin_Greta_01"
+                  ],
+                  "m_dialogAnimationList": [
+                    "0|KM_Standin_Greta_01|Gen_Dial_01|4"
+                  ],
                   "m_dialogTurningList": [],
                   "m_npcYawOffsetInDegrees": 0,
                   "m_allowPlayerToMove": false,
@@ -216,7 +220,7 @@
     },
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 922895543,
+      "m_goalNameID": 0,
       "m_goalUnderway": null,
       "m_hyperlink": null,
       "m_completeText": null,
@@ -428,7 +432,7 @@
     },
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 535084711,
+      "m_goalNameID": 0,
       "m_goalUnderway": null,
       "m_hyperlink": null,
       "m_completeText": null,
@@ -548,7 +552,7 @@
     },
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 992761981,
+      "m_goalNameID": 0,
       "m_goalUnderway": null,
       "m_hyperlink": null,
       "m_completeText": null,
@@ -668,7 +672,7 @@
     },
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 1384792428,
+      "m_goalNameID": 0,
       "m_goalUnderway": null,
       "m_hyperlink": null,
       "m_completeText": null,
@@ -789,7 +793,7 @@
     },
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 494861735,
+      "m_goalNameID": 0,
       "m_goalUnderway": null,
       "m_hyperlink": null,
       "m_completeText": null,

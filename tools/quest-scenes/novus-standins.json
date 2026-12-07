@@ -1,0 +1,4452 @@
+{
+  "Novus/Interiors/NV_Z01_BoothsLair": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": 10818.69,
+        "Y": -8759.055,
+        "Z": -884.4934
+      },
+      {
+        "Name": "From_Conatus",
+        "X": 10878.16,
+        "Y": -8757.003,
+        "Z": -884.4934
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV-Standin-MooBu_01",
+        "Template": 1546251,
+        "X": 7767.545,
+        "Y": -7364.565,
+        "Z": -906.0793
+      },
+      {
+        "Name": "NV-Standin-MooBu_01B",
+        "Template": 1546251,
+        "X": 7291.062,
+        "Y": -4580.67,
+        "Z": -346.7349
+      },
+      {
+        "Name": "NV-Standin-MooBu-02",
+        "Template": 1546252,
+        "X": 5876.507,
+        "Y": -3562.653,
+        "Z": -346.7347
+      },
+      {
+        "Name": "NV-Standin-MooBu-03",
+        "Template": 1546254,
+        "X": 3557.133,
+        "Y": -3845.516,
+        "Z": -448.1987
+      },
+      {
+        "Name": "NV-Standin-MooBu-04",
+        "Template": 1546259,
+        "X": 1604.28,
+        "Y": -3498.496,
+        "Z": -497.0841
+      },
+      {
+        "Name": "NV-Standin-GeneralBooth",
+        "Template": 1546263,
+        "X": 1241.409,
+        "Y": -4656.913,
+        "Z": -485.3208
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": 8246.495,
+        "Y": -8835.353,
+        "Z": -906.0793
+      },
+      {
+        "Name": "Combat for 8 sigil (1)",
+        "X": 6647.328,
+        "Y": -3100.766,
+        "Z": -346.7348
+      },
+      {
+        "Name": "Combat for 8 sigil (2)",
+        "X": 1444.518,
+        "Y": -4417.034,
+        "Z": -485.3709
+      }
+    ],
+    "Ways": [
+      {
+        "Name": "NV_Generic_StoneBlocker_02",
+        "Template": 1575143,
+        "Start": "",
+        "X": 4750.984,
+        "Y": -10203.13,
+        "Z": -591.3844
+      },
+      {
+        "Name": "NV_Generic_StoneBlocker_01 instance",
+        "Template": 1575143,
+        "Start": "",
+        "X": 7087.252,
+        "Y": -5284.233,
+        "Z": -533.353
+      },
+      {
+        "Name": "NV_Generic_StoneBlocker_03",
+        "Template": 1575143,
+        "Start": "",
+        "X": 4537.846,
+        "Y": -3876.114,
+        "Z": -346.7349
+      }
+    ]
+  },
+  "Novus/Interiors/NV_Z01_ConferenceTent": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -102.2535,
+        "Y": 1007.378,
+        "Z": -3.027771
+      },
+      {
+        "Name": "From_Antechamber",
+        "X": -102.2535,
+        "Y": 1007.378,
+        "Z": -3.027771
+      }
+    ],
+    "StandIns": [],
+    "Circles": [],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z01_DuelingTent": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -0.441974,
+        "Y": -1032.569,
+        "Z": -4.171643
+      },
+      {
+        "Name": "From_Conatus",
+        "X": -0.6409389,
+        "Y": -1031.191,
+        "Z": -4.17164
+      }
+    ],
+    "StandIns": [],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": 4.476652,
+        "Y": 163.9392,
+        "Z": -4.171631
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z01_TentAntechamber": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -0.441974,
+        "Y": -1058.615,
+        "Z": -4.171643
+      },
+      {
+        "Name": "From_Conatus",
+        "X": -0.7387063,
+        "Y": -1056.795,
+        "Z": -4.171643
+      },
+      {
+        "Name": "From_ConferenceTent",
+        "X": 1.537893,
+        "Y": 994.6045,
+        "Z": -4.171509
+      }
+    ],
+    "StandIns": [],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": 4.667778,
+        "Y": 85.65669,
+        "Z": -4.171631
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z01_TentOfTime": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": 35.21926,
+        "Y": 603.8583,
+        "Z": -11.98572
+      },
+      {
+        "Name": "From_Conatus",
+        "X": 35.21926,
+        "Y": 603.8583,
+        "Z": -11.98572
+      }
+    ],
+    "StandIns": [],
+    "Circles": [],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z02_Fortress": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": 6518.13,
+        "Y": -3997.412,
+        "Z": -17.31915
+      }
+    ],
+    "StandIns": [],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": 6393.414,
+        "Y": 569.7285,
+        "Z": -17.31925
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z02_LowerPassage": {
+    "Spots": [
+      {
+        "Name": "TargetLocation_Floor_01_to_02",
+        "X": 2095.885,
+        "Y": 8022.079,
+        "Z": 4179.552
+      },
+      {
+        "Name": "TargetLocation_Floor_03_to_02",
+        "X": 1058.933,
+        "Y": 9537.159,
+        "Z": 4204.517
+      },
+      {
+        "Name": "TargetLocation_Floor_02_to_03",
+        "X": 202.1213,
+        "Y": 14940.36,
+        "Z": 9358.804
+      },
+      {
+        "Name": "Start",
+        "X": 1152.535,
+        "Y": -2277.628,
+        "Z": 222.605
+      },
+      {
+        "Name": "TargetLocation_Floor_02_to_01",
+        "X": 743.4393,
+        "Y": 1623.525,
+        "Z": 172.7752
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV-StandIn-STONE_AberrantTung-Ak_01 instance",
+        "Template": 1529180,
+        "X": 674.2117,
+        "Y": 16821.79,
+        "Z": 9351.968
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "CombatRoom_02",
+        "X": 441.6549,
+        "Y": 7823.453,
+        "Z": 4179.552
+      },
+      {
+        "Name": "CombatRoom_03",
+        "X": 358.5527,
+        "Y": 16683.78,
+        "Z": 9351.968
+      },
+      {
+        "Name": "CombatRoom_01",
+        "X": 818.7452,
+        "Y": -80.60181,
+        "Z": 133.8737
+      }
+    ],
+    "Ways": [
+      {
+        "Name": "BigGenericBlockerInstance_for_TeleportSource_02",
+        "Template": 1397203,
+        "Start": "",
+        "X": 250.1841,
+        "Y": 10409.56,
+        "Z": 4317.793
+      },
+      {
+        "Name": "BigGenericBlockerInstance_for_TeleportSource_03",
+        "Template": 1397203,
+        "Start": "",
+        "X": 2698.28,
+        "Y": 15776.25,
+        "Z": 9456.563
+      },
+      {
+        "Name": "BigGenericBlockerInstance_for_TeleportSource_01",
+        "Template": 1397203,
+        "Start": "",
+        "X": 451.351,
+        "Y": 2605.231,
+        "Z": 349.4561
+      }
+    ]
+  },
+  "Novus/Interiors/NV_Z02_UpperPassage": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": 1344.347,
+        "Y": -2531.331,
+        "Z": 222.605
+      },
+      {
+        "Name": "TargetLocation_Upper_Level_02_to_01",
+        "X": 836.3173,
+        "Y": 1421.073,
+        "Z": 135.9179
+      },
+      {
+        "Name": "TargetLocation_Upper_Level_01_to_02",
+        "X": 2198.705,
+        "Y": 8202.354,
+        "Z": 4188.65
+      },
+      {
+        "Name": "TargetLocation_Upper_Level_03_to_02",
+        "X": 1067.615,
+        "Y": 9427.087,
+        "Z": 4179.552
+      },
+      {
+        "Name": "TargetLocation_Upper_Level_02_to_03",
+        "X": 241.2394,
+        "Y": 14995.31,
+        "Z": 9351.968
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV-StandIn-STONE_GoldenTung_01 instance",
+        "Template": 1529181,
+        "X": 562.1686,
+        "Y": 179.3145,
+        "Z": 133.8738
+      },
+      {
+        "Name": "NV-StandIn-STONE_GoldenTung_02 instance",
+        "Template": 1529183,
+        "X": 400.1046,
+        "Y": 16594.69,
+        "Z": 9351.968
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "CombatSigil_01",
+        "X": 750.7638,
+        "Y": 50.58008,
+        "Z": 133.8737
+      },
+      {
+        "Name": "CombatSigil_02",
+        "X": 449.5139,
+        "Y": 7862.422,
+        "Z": 4179.552
+      },
+      {
+        "Name": "CombatSigil_03",
+        "X": 428.4977,
+        "Y": 16622.83,
+        "Z": 9351.968
+      }
+    ],
+    "Ways": [
+      {
+        "Name": "BigGenericBlockerInstance_for_TeleportSource_01",
+        "Template": 1397203,
+        "Start": "",
+        "X": 586.2975,
+        "Y": 2265.535,
+        "Z": 189.7943
+      },
+      {
+        "Name": "BigGenericBlockerInstance_for_TeleportSource_02",
+        "Template": 1397203,
+        "Start": "",
+        "X": 337.3657,
+        "Y": 10633.81,
+        "Z": 4256.563
+      },
+      {
+        "Name": "BigGenericBlockerInstance_for_TeleportSource_03",
+        "Template": 1397203,
+        "Start": "",
+        "X": 2549.52,
+        "Y": 15614.57,
+        "Z": 9381.232
+      }
+    ]
+  },
+  "Novus/Interiors/NV_Z03_AngryTent": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -22.8657,
+        "Y": 1150.159,
+        "Z": -4.171387
+      },
+      {
+        "Name": "Target_From_PuertoNuovo",
+        "X": -22.20715,
+        "Y": 1149.467,
+        "Z": -4.171631
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV_Standin_Ramsey instance",
+        "Template": 1562187,
+        "X": 289.3393,
+        "Y": -420.7649,
+        "Z": -9.918213E-05
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": -21.2196,
+        "Y": -34.18115,
+        "Z": -9.918213E-05
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z03_CabalCave": {
+    "Spots": [
+      {
+        "Name": "Target_From_PuertoNuovo",
+        "X": -5879.078,
+        "Y": -6067.741,
+        "Z": -1391.967
+      },
+      {
+        "Name": "Start",
+        "X": -5879.078,
+        "Y": -6067.741,
+        "Z": -1391.967
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV_Standin_ManticorePN_A_InCave",
+        "Template": 1575176,
+        "X": -4706.843,
+        "Y": -8142.555,
+        "Z": -1394.652
+      },
+      {
+        "Name": "NV_Standin_ManticorePN_B_InCave",
+        "Template": 1575177,
+        "X": -4810.8,
+        "Y": -8322.159,
+        "Z": -1395.163
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": -5115.323,
+        "Y": -7980.577,
+        "Z": -1393.982
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z03_ChronomongerWorkshop": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -8.816181,
+        "Y": 1154.677,
+        "Z": -9.918289E-05
+      },
+      {
+        "Name": "From_ValeOfPerfection",
+        "X": -8.816181,
+        "Y": 1154.677,
+        "Z": -9.918289E-05
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV_StandIn_Chronomonger_01",
+        "Template": 1575129,
+        "X": 346.2357,
+        "Y": -401.3933,
+        "Z": -9.918213E-05
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": 12.59213,
+        "Y": -20.23193,
+        "Z": -0.0001068115
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z03_CliffsideNest": {
+    "Spots": [
+      {
+        "Name": "Target_From_PuertoNuovo",
+        "X": 1035.754,
+        "Y": -2642.372,
+        "Z": 222.8736
+      },
+      {
+        "Name": "Start",
+        "X": 1035.754,
+        "Y": -2642.372,
+        "Z": 222.8736
+      },
+      {
+        "Name": "Target_From_Room2",
+        "X": 2291.047,
+        "Y": 411.937,
+        "Z": 167.7106
+      },
+      {
+        "Name": "Target_From_Room1",
+        "X": 2383.757,
+        "Y": 378.6318,
+        "Z": 4223.445
+      },
+      {
+        "Name": "Target_From_Room3",
+        "X": 1021.681,
+        "Y": -1294.411,
+        "Z": 4256.657
+      },
+      {
+        "Name": "Target_Top_From_Room2",
+        "X": 1010.201,
+        "Y": -1332.367,
+        "Z": 9405.62
+      }
+    ],
+    "StandIns": [],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": 960.1924,
+        "Y": -47.8186,
+        "Z": 134.1423
+      },
+      {
+        "Name": "Combat for 8 sigil (2)",
+        "X": 675.1682,
+        "Y": 47,
+        "Z": 4179.532
+      },
+      {
+        "Name": "Combat for 8 sigil (1)",
+        "X": 479.1371,
+        "Y": 90.40137,
+        "Z": 9350.975
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z03_ContestedShard": {
+    "Spots": [
+      {
+        "Name": "Target_From_PuertoNuovo",
+        "X": -14194.99,
+        "Y": -4352.27,
+        "Z": 1151.603
+      },
+      {
+        "Name": "Start",
+        "X": -14192.13,
+        "Y": -4335.156,
+        "Z": 1151.603
+      },
+      {
+        "Name": "Target_From_RowboatStart",
+        "X": -3268.33,
+        "Y": -303.8735,
+        "Z": 13.21878
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV_Standin_PingouinRevolutionary instance",
+        "Template": 1562182,
+        "X": -15317.25,
+        "Y": -3218.358,
+        "Z": 1149.971
+      },
+      {
+        "Name": "NV_Standin_Mario instance",
+        "Template": 1562280,
+        "X": -1929.308,
+        "Y": -93.28269,
+        "Z": 161.6737
+      },
+      {
+        "Name": "NV_Standin_AberrantMarleybonian instance",
+        "Template": 1562293,
+        "X": 3737.093,
+        "Y": -4037.563,
+        "Z": 524.779
+      },
+      {
+        "Name": "NV_Standin_Weiler instance",
+        "Template": 1562180,
+        "X": -542.1705,
+        "Y": -7971.445,
+        "Z": 887.973
+      },
+      {
+        "Name": "NV_Standin_NavalOfficer instance",
+        "Template": 1562181,
+        "X": -1227.132,
+        "Y": -6125.455,
+        "Z": 887.4219
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": -14696.8,
+        "Y": -3071.276,
+        "Z": 1149.971
+      },
+      {
+        "Name": "Combat for 8 sigil (1)",
+        "X": -293.6465,
+        "Y": -120.4248,
+        "Z": 161.6736
+      },
+      {
+        "Name": "Combat for 8 sigil (2)",
+        "X": 3328.26,
+        "Y": -3721.173,
+        "Z": 524.779
+      },
+      {
+        "Name": "Combat for 8 sigil (3)",
+        "X": -323.6123,
+        "Y": -7585.515,
+        "Z": 887.9731
+      }
+    ],
+    "Ways": [
+      {
+        "Name": "NV-ContestedShard_Blocker_Room2",
+        "Template": 1562296,
+        "Start": "",
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      {
+        "Name": "NV-ContestedShard_Blocker_3 instance",
+        "Template": 1562297,
+        "Start": "",
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      {
+        "Name": "NV-ContestedShard_Blocker_4",
+        "Template": 1562298,
+        "Start": "",
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      }
+    ]
+  },
+  "Novus/Interiors/NV_Z03_CrazyStairs": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -467.3812,
+        "Y": 299.2576,
+        "Z": 124.8364
+      },
+      {
+        "Name": "Target_From_PuertoNuovo",
+        "X": -496.6229,
+        "Y": 329.4539,
+        "Z": 155.893
+      },
+      {
+        "Name": "Target_Room1-1_01",
+        "X": -427.3582,
+        "Y": 804.2706,
+        "Z": 749.4053
+      },
+      {
+        "Name": "Target_Room1-1_02",
+        "X": -757.9921,
+        "Y": 83.65747,
+        "Z": 1122.041
+      },
+      {
+        "Name": "Target_Room1-1_03",
+        "X": 1104.407,
+        "Y": -2682.17,
+        "Z": 658.8535
+      },
+      {
+        "Name": "Target_Room1-1_04",
+        "X": 2128.916,
+        "Y": -2467.878,
+        "Z": 121.7994
+      },
+      {
+        "Name": "Target_Room1-1_05",
+        "X": 598.9421,
+        "Y": -2088.883,
+        "Z": -13.14881
+      },
+      {
+        "Name": "Target_Room1-1_06",
+        "X": 542.696,
+        "Y": 805.4785,
+        "Z": 221.5114
+      },
+      {
+        "Name": "Target_Room1-1_10",
+        "X": 459.9688,
+        "Y": -2324.435,
+        "Z": 924.6543
+      },
+      {
+        "Name": "Target_Room1-1_09",
+        "X": -667.0647,
+        "Y": -1385.053,
+        "Z": 1250.463
+      },
+      {
+        "Name": "Target_Room1-1_08",
+        "X": 302.9658,
+        "Y": -2600.198,
+        "Z": 1646.443
+      },
+      {
+        "Name": "Target_Room1-1_07",
+        "X": -781.4928,
+        "Y": -757.5884,
+        "Z": 491.9763
+      },
+      {
+        "Name": "Target_Room1-1_11",
+        "X": 1674.282,
+        "Y": -2928.647,
+        "Z": 1235.51
+      },
+      {
+        "Name": "Target_Room1-2_01",
+        "X": -585.4922,
+        "Y": -1833.658,
+        "Z": 256.4933
+      },
+      {
+        "Name": "Target_Room2-1_01",
+        "X": 172.7531,
+        "Y": 3826.298,
+        "Z": 495.7043
+      },
+      {
+        "Name": "Target_Room2_From_Room3",
+        "X": 1546.36,
+        "Y": 4008.883,
+        "Z": 812.9509
+      },
+      {
+        "Name": "Target_Room3_From_Room2",
+        "X": 1487.096,
+        "Y": 10317.53,
+        "Z": -714.9371
+      },
+      {
+        "Name": "Target_Room4_Penalty",
+        "X": 6409.929,
+        "Y": 5760.583,
+        "Z": -645.4487
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV_Standin_Ponce_CrazyStairs_01",
+        "Template": 1562190,
+        "X": 294.4087,
+        "Y": -279.3435,
+        "Z": -6.295246
+      },
+      {
+        "Name": "NV_Standin_Ponce_02_StSimian",
+        "Template": 1575161,
+        "X": 2423.222,
+        "Y": 846.0873,
+        "Z": 1327.696
+      },
+      {
+        "Name": "NV_Standin_Ponce_03_OneDoorLeft",
+        "Template": 1575162,
+        "X": 367.5286,
+        "Y": -2557.14,
+        "Z": 1644.454
+      },
+      {
+        "Name": "NV_Standin_Ponce_Room2",
+        "Template": 1562190,
+        "X": 369.8569,
+        "Y": 865.1611,
+        "Z": 232.5724
+      },
+      {
+        "Name": "NV_Standin_Ponce_Room3",
+        "Template": 1562190,
+        "X": 1833.067,
+        "Y": 10911.4,
+        "Z": -652.8849
+      },
+      {
+        "Name": "NV_Standin_Ponce_04_WinCombat",
+        "Template": 1575163,
+        "X": 1979.795,
+        "Y": 11025.98,
+        "Z": -652.7606
+      },
+      {
+        "Name": "NV_Standin_Ponce_LetsLeave",
+        "Template": 1575168,
+        "X": 1636.373,
+        "Y": 12415.69,
+        "Z": -652.0782
+      },
+      {
+        "Name": "NV_Standin_Ponce_Penalty",
+        "Template": 1562190,
+        "X": 6998.39,
+        "Y": 6377.073,
+        "Z": -681.6552
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": 1857.321,
+        "Y": 12138.94,
+        "Z": -651.3528
+      },
+      {
+        "Name": "Combat for 8 sigil (1)",
+        "X": 6367.356,
+        "Y": 5185.136,
+        "Z": -644.7311
+      }
+    ],
+    "Ways": [
+      {
+        "Name": "NV_Standin_Ponce_03_OneDoorLeft",
+        "Template": 1575162,
+        "Start": "",
+        "X": 367.5286,
+        "Y": -2557.14,
+        "Z": 1644.454
+      },
+      {
+        "Name": "NV_DoorNumbers_Door_1",
+        "Template": 1562310,
+        "Start": "",
+        "X": 1998.043,
+        "Y": 3814.774,
+        "Z": 858.4939
+      },
+      {
+        "Name": "NV_DoorNumbers_Door_4",
+        "Template": 1562310,
+        "Start": "",
+        "X": 1260.089,
+        "Y": 3625.723,
+        "Z": 906.837
+      },
+      {
+        "Name": "NV_DoorNumbers_Door_2",
+        "Template": 1562310,
+        "Start": "",
+        "X": 1743.519,
+        "Y": 3750.377,
+        "Z": 874.5041
+      },
+      {
+        "Name": "NV_DoorNumbers_Door_3",
+        "Template": 1562310,
+        "Start": "",
+        "X": 1502.819,
+        "Y": 3688.4,
+        "Z": 890.7422
+      }
+    ]
+  },
+  "Novus/Interiors/NV_Z03_FlowerCave": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": 8743.862,
+        "Y": -1626.002,
+        "Z": -323.6687
+      },
+      {
+        "Name": "Target_From_PuertoNuovo",
+        "X": 8708.905,
+        "Y": -1647.017,
+        "Z": -323.6685
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV_Standin_DemonMonkey instance",
+        "Template": 1562162,
+        "X": 5915.093,
+        "Y": -3187.356,
+        "Z": -323.6687
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": 6576.349,
+        "Y": -2811.686,
+        "Z": -323.6687
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z03_FortressCell": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": 4496.027,
+        "Y": 3.432293,
+        "Z": 0.9999731
+      },
+      {
+        "Name": "Target_From_PuertoNuovo",
+        "X": 4485.958,
+        "Y": 3.103673,
+        "Z": 0.9999735
+      }
+    ],
+    "StandIns": [],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": 3230.538,
+        "Y": 2.100258,
+        "Z": 0.9998119
+      }
+    ],
+    "Ways": [
+      {
+        "Name": "NV-PUERT-CageDoor",
+        "Template": 1562240,
+        "Start": "",
+        "X": 2199.084,
+        "Y": 1250.758,
+        "Z": 1.392153
+      }
+    ]
+  },
+  "Novus/Interiors/NV_Z03_FortressInt": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -23.33474,
+        "Y": -1269.009,
+        "Z": 0.9999921
+      },
+      {
+        "Name": "Target_From_PuertoNuovo",
+        "X": -23.6679,
+        "Y": -1263.904,
+        "Z": 0.9999926
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV_Standin_Ponce_Room1",
+        "Template": 1562190,
+        "X": -313.5213,
+        "Y": 412.7343,
+        "Z": 1.000151
+      },
+      {
+        "Name": "NV_StandIn_Monquistan_Guardian_PostFight2",
+        "Template": 1575171,
+        "X": -248.4634,
+        "Y": 3594.58,
+        "Z": 0.9998743
+      },
+      {
+        "Name": "NV_Standin_MonqLieutenant instance",
+        "Template": 1562277,
+        "X": 3591.528,
+        "Y": 3553.736,
+        "Z": 1.000024
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": -31.65552,
+        "Y": -2.38855,
+        "Z": 1
+      },
+      {
+        "Name": "Combat for 8 sigil (1)",
+        "X": -21.10913,
+        "Y": 3242.392,
+        "Z": 0.9997559
+      },
+      {
+        "Name": "Combat for 8 sigil (2)",
+        "X": 3200.018,
+        "Y": 3237.662,
+        "Z": 0.9998779
+      }
+    ],
+    "Ways": [
+      {
+        "Name": "NV-FortressDoor_Room1",
+        "Template": 1562274,
+        "Start": "",
+        "X": -28.43901,
+        "Y": 1521.297,
+        "Z": 0.6658268
+      },
+      {
+        "Name": "NV-FortressDoor_Room2",
+        "Template": 1562274,
+        "Start": "",
+        "X": 1490.52,
+        "Y": 3248.278,
+        "Z": 1.240145
+      }
+    ]
+  },
+  "Novus/Interiors/NV_Z03_LoggingBuilding": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -30.4973,
+        "Y": -1235.317,
+        "Z": 1.000067
+      },
+      {
+        "Name": "Target_From_PuertoNuovo",
+        "X": -29.09081,
+        "Y": -1231.947,
+        "Z": 1.000056
+      }
+    ],
+    "StandIns": [],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": -28.62842,
+        "Y": -3.479126,
+        "Z": 0.9998779
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z03_SabotuerCave": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": 2961.942,
+        "Y": -16774.5,
+        "Z": -884.4689
+      },
+      {
+        "Name": "Target_From_PuertoNuovo",
+        "X": 2961.942,
+        "Y": -16774.5,
+        "Z": -884.4689
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV_Standin_DemonMonkey instance",
+        "Template": 1562162,
+        "X": 4375.487,
+        "Y": -14760.06,
+        "Z": -884.5361
+      },
+      {
+        "Name": "NV_Standin_DogofWarPN_Room2",
+        "Template": 1562163,
+        "X": 7955.282,
+        "Y": -8744.852,
+        "Z": -906.0792
+      },
+      {
+        "Name": "NV_Standin_Basil_Room3",
+        "Template": 1562161,
+        "X": 6488.156,
+        "Y": -2510.824,
+        "Z": -346.7346
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": 4118.916,
+        "Y": -15183.79,
+        "Z": -884.1138
+      },
+      {
+        "Name": "Combat for 8 sigil (1)",
+        "X": 8299.808,
+        "Y": -8996.793,
+        "Z": -906.0793
+      },
+      {
+        "Name": "Combat for 8 sigil (2)",
+        "X": 6755.118,
+        "Y": -2829.261,
+        "Z": -346.7347
+      }
+    ],
+    "Ways": [
+      {
+        "Name": "NV_Blocker_Cave_Room1",
+        "Template": 1562279,
+        "Start": "",
+        "X": 6893.176,
+        "Y": -14583.85,
+        "Z": -884.44
+      },
+      {
+        "Name": "NV_Blocker_Cave_Room2",
+        "Template": 1562279,
+        "Start": "",
+        "X": 7430.427,
+        "Y": -6683.943,
+        "Z": -819.6191
+      }
+    ]
+  },
+  "Novus/Interiors/NV_Z03_Safehouse": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -94.72659,
+        "Y": -4027.654,
+        "Z": -86.1375
+      },
+      {
+        "Name": "Target_From_PuertoNuovo",
+        "X": -93.49642,
+        "Y": -4048.876,
+        "Z": -86.13751
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV_Standin_DonManzana instance",
+        "Template": 1562209,
+        "X": -460.8889,
+        "Y": -1956.285,
+        "Z": -86.13974
+      },
+      {
+        "Name": "NV_Standin_Pesca",
+        "Template": 1562292,
+        "X": -402.2412,
+        "Y": -3647.419,
+        "Z": -86.10544
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": -41.34254,
+        "Y": -2305.466,
+        "Z": -86.13995
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z03_SketchyCave": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -672.1078,
+        "Y": -10.75541,
+        "Z": 3.172967
+      },
+      {
+        "Name": "Target_From_PuertoNuovo",
+        "X": -675.3513,
+        "Y": -32.42977,
+        "Z": 3.17296
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV_Standin_Ponce instance",
+        "Template": 1562190,
+        "X": 3659.351,
+        "Y": -394.1096,
+        "Z": 3.170468
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": 3624.708,
+        "Y": -11.43481,
+        "Z": 3.170364
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z03_SoldiersHideout": {
+    "Spots": [
+      {
+        "Name": "Target_From_PuertoNuovo",
+        "X": -23.72873,
+        "Y": 1097.041,
+        "Z": -9.727487E-05
+      },
+      {
+        "Name": "Start",
+        "X": -25.56466,
+        "Y": 1097.966,
+        "Z": -9.727465E-05
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV_StandIn_Dasein_AberrantUnicorn_01 instance",
+        "Template": 1575189,
+        "X": 756.72,
+        "Y": -693.413,
+        "Z": 3.645407E-05
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": -11.28386,
+        "Y": -8.629401,
+        "Z": -9.917641E-05
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z03_UnicornTent": {
+    "Spots": [
+      {
+        "Name": "Target_From_PuertoNuovo",
+        "X": -9.318769,
+        "Y": 1109.871,
+        "Z": -9.918249E-05
+      },
+      {
+        "Name": "Start",
+        "X": -8.671596,
+        "Y": 1112.608,
+        "Z": -9.918298E-05
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV_Standin_Argento instance",
+        "Template": 1562285,
+        "X": 281.2151,
+        "Y": -372.9126,
+        "Z": -8.94958E-05
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": -21.54657,
+        "Y": 11.04883,
+        "Z": -9.918213E-05
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z04_I01_GeneralQuarters": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": 33.52368,
+        "Y": -265.7949,
+        "Z": 1.999969
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV-Standin-MooBu instance",
+        "Template": 1546251,
+        "X": -0.9973145,
+        "Y": -971.6313,
+        "Z": 2.100311
+      },
+      {
+        "Name": "NV-Standin-DogOfWar instance",
+        "Template": 1546253,
+        "X": 3058.534,
+        "Y": -1344.775,
+        "Z": 52.60001
+      },
+      {
+        "Name": "NV-Standin-MooBu-04 instance",
+        "Template": 1546259,
+        "X": -2338.581,
+        "Y": -1164.392,
+        "Z": 2.000214
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": 3271.074,
+        "Y": -1339.062,
+        "Z": 2.100006
+      },
+      {
+        "Name": "Combat for 8 sigil (1)",
+        "X": 25.51221,
+        "Y": -4703.129,
+        "Z": 2.000092
+      }
+    ],
+    "Ways": [
+      {
+        "Name": "NV-CageDoor-GeneralQuarters instance",
+        "Template": 1546257,
+        "Start": "",
+        "X": -0.1532316,
+        "Y": -2834.86,
+        "Z": 1.999984
+      },
+      {
+        "Name": "BigGenericBlocker-GeneralQuarters-Door02",
+        "Template": 1397203,
+        "Start": "",
+        "X": -146.176,
+        "Y": -4347.447,
+        "Z": 1.999963
+      },
+      {
+        "Name": "NV-WoodDoors-GeneralQuartersDoor01",
+        "Template": 1546346,
+        "Start": "Open",
+        "X": 1485.945,
+        "Y": -1350,
+        "Z": 1.999986
+      },
+      {
+        "Name": "NV-WoodDoors-GeneralQuartersDoor02",
+        "Template": 1546346,
+        "Start": "",
+        "X": -1498.592,
+        "Y": -1350,
+        "Z": 1.999985
+      },
+      {
+        "Name": "BigGenericBlocker-GeneralQuarters-Door03",
+        "Template": 1397203,
+        "Start": "",
+        "X": -2237.248,
+        "Y": -1692.287,
+        "Z": 241.0525
+      }
+    ]
+  },
+  "Novus/Interiors/NV_Z04_I02_GovernorsMansion": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -30.65552,
+        "Y": -257.5905,
+        "Z": 1.999908
+      },
+      {
+        "Name": "FromIrkPen",
+        "X": 3215.799,
+        "Y": -2243.296,
+        "Z": 1.999847
+      },
+      {
+        "Name": "From_Storeroom",
+        "X": 63.50793,
+        "Y": -2171.83,
+        "Z": 1.999908
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV-Standin-PhileasDogg instance",
+        "Template": 1546290,
+        "X": 783.2139,
+        "Y": -851.7759,
+        "Z": 1.999868
+      }
+    ],
+    "Circles": [],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z04_I03_GovernorsStoreroom": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -6.56958,
+        "Y": -152.9781,
+        "Z": 2.000061
+      }
+    ],
+    "StandIns": [],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": -156.5955,
+        "Y": -1212.035,
+        "Z": 2
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z04_I04_IrkPen": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": 71.07101,
+        "Y": -211.7352,
+        "Z": 2.000061
+      }
+    ],
+    "StandIns": [],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": 19.93616,
+        "Y": -1289.109,
+        "Z": 2
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z04_I06_Mine": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": 8363.756,
+        "Y": -1728.856,
+        "Z": -348.695
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV-Standin-Timothy instance",
+        "Template": 1546240,
+        "X": 8425.715,
+        "Y": -12854.02,
+        "Z": -886.4537
+      },
+      {
+        "Name": "NV-Standin-DogOfWar02 instance",
+        "Template": 1546253,
+        "X": 8184.282,
+        "Y": -8370.091,
+        "Z": -908.0396
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": 6877.128,
+        "Y": -3076.139,
+        "Z": -348.695
+      },
+      {
+        "Name": "Combat for 8 sigil (2)",
+        "X": 8175.152,
+        "Y": -8582.751,
+        "Z": -908.0396
+      }
+    ],
+    "Ways": [
+      {
+        "Name": "BigGenericBlocker_NV_Z04_Mine",
+        "Template": 1397203,
+        "Start": "",
+        "X": 8446.796,
+        "Y": -13727.78,
+        "Z": -888.9902
+      }
+    ]
+  },
+  "Novus/Interiors/NV_Z04_I07_Ship": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": 19501.07,
+        "Y": -6195.187,
+        "Z": -14
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV-Standin-DogOfWar instance",
+        "Template": 1546253,
+        "X": 18597.42,
+        "Y": -7027.804,
+        "Z": -13.9995
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": 18619.58,
+        "Y": -7222.433,
+        "Z": -14
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z04_I08_Gaol": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": 4.423273,
+        "Y": 1130.02,
+        "Z": 0.196106
+      },
+      {
+        "Name": "From_NewVicorgia",
+        "X": 4.423273,
+        "Y": 1130.02,
+        "Z": 0.196106
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV_StandIn_RoyalGuard_01",
+        "Template": 1575118,
+        "X": 371.9516,
+        "Y": -471.5604,
+        "Z": 4.000197
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": 19.93616,
+        "Y": -9.87854,
+        "Z": 2
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z04_InvadingFleet": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": 1926.499,
+        "Y": 34432.94,
+        "Z": 1193.057
+      },
+      {
+        "Name": "Ship03",
+        "X": -587.4778,
+        "Y": 1334.67,
+        "Z": -14
+      },
+      {
+        "Name": "Ship02",
+        "X": -4195.945,
+        "Y": 9997.158,
+        "Z": 526.1
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV_StandIn_ValencianGuard instance",
+        "Template": 1520558,
+        "X": 1441.704,
+        "Y": 32412.29,
+        "Z": 848.3054
+      },
+      {
+        "Name": "NV-Standin-DogOfWar instance",
+        "Template": 1562181,
+        "X": 170.2762,
+        "Y": -1097.351,
+        "Z": -14.0006
+      },
+      {
+        "Name": "NV_Standin_MonqLieutenant instance",
+        "Template": 1562277,
+        "X": -3411.228,
+        "Y": 7839.947,
+        "Z": 526.1
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": 13.21908,
+        "Y": 210.5215,
+        "Z": -14.00008
+      },
+      {
+        "Name": "Combat for 8 sigil (1)",
+        "X": 1085.763,
+        "Y": 32298.75,
+        "Z": 848.3054
+      },
+      {
+        "Name": "Combat for 8 sigil (2)",
+        "X": -3319.108,
+        "Y": 8785.969,
+        "Z": 526.1
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z04_SkyCave": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -164.9735,
+        "Y": 1139.304,
+        "Z": -124.5726
+      },
+      {
+        "Name": "From_Splinter",
+        "X": 5085.641,
+        "Y": 5855.085,
+        "Z": -886.5545
+      }
+    ],
+    "StandIns": [],
+    "Circles": [],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z04_Splinter": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": 135.4536,
+        "Y": -345.5826,
+        "Z": -8.001022
+      },
+      {
+        "Name": "Target location Island02",
+        "X": -1156.471,
+        "Y": 4659.846,
+        "Z": 171.7816
+      },
+      {
+        "Name": "Target location",
+        "X": 951.4304,
+        "Y": 7686.874,
+        "Z": 378.9815
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV-Standin-CatOfWarAberrant instance",
+        "Template": 1546410,
+        "X": 1424.165,
+        "Y": 8131.368,
+        "Z": 378.9817
+      },
+      {
+        "Name": "NV-Standin-DogOfWarAberrant instance",
+        "Template": 1546411,
+        "X": 1564.956,
+        "Y": 7914.326,
+        "Z": 378.9817
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": 3.603912,
+        "Y": 1157.609,
+        "Z": -8.000778
+      },
+      {
+        "Name": "Combat for 8 sigil (1)",
+        "X": -1290.315,
+        "Y": 5883.453,
+        "Z": 162.8067
+      },
+      {
+        "Name": "Combat for 8 sigil (2)",
+        "X": 1809.068,
+        "Y": 8189.333,
+        "Z": 378.9817
+      }
+    ],
+    "Ways": [
+      {
+        "Name": "NV-LeyLineDoor_Splinter01 instance",
+        "Template": 1546399,
+        "Start": "",
+        "X": -511.5017,
+        "Y": 2717.763,
+        "Z": 46.00706
+      },
+      {
+        "Name": "NV-LeyLineDoor_Splinter02 instance",
+        "Template": 1546400,
+        "Start": "",
+        "X": -1258.249,
+        "Y": 7378.687,
+        "Z": 163.1937
+      }
+    ]
+  },
+  "Novus/Interiors/NV_Z04_Tower01": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -22.19249,
+        "Y": 1016.76,
+        "Z": 2.000061
+      }
+    ],
+    "StandIns": [],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": 25.68971,
+        "Y": -122.1218,
+        "Z": 2
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z04_Tower02": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -27.94604,
+        "Y": 1129.003,
+        "Z": 2.000061
+      }
+    ],
+    "StandIns": [],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": 19.93616,
+        "Y": -9.87854,
+        "Z": 2
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z04_Tower03": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -27.94604,
+        "Y": 1073.031,
+        "Z": 2.000061
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV-Standin-RoyalGuard instance",
+        "Template": 1546300,
+        "X": 651.9142,
+        "Y": 652.6544,
+        "Z": 2.000118
+      },
+      {
+        "Name": "NV-Standin-PingouinRevolutionary instance",
+        "Template": 1546301,
+        "X": -24.55249,
+        "Y": 870.71,
+        "Z": 2.000122
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": 19.93616,
+        "Y": -65.85095,
+        "Z": 2
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z04_WateringHole": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -6.381291,
+        "Y": 1103.94,
+        "Z": 0.2920441
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV-Standin-PingouinRevolutionary instance",
+        "Template": 1546301,
+        "X": 224.4837,
+        "Y": -300.1147,
+        "Z": 0.2925399
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": 0.6334436,
+        "Y": 44.96619,
+        "Z": 0.2927766
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z05_BasseSteele": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": 284.7092,
+        "Y": 284.6836,
+        "Z": 1.795323
+      }
+    ],
+    "StandIns": [],
+    "Circles": [],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z05_CabalBase": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": 8595.877,
+        "Y": -1681.879,
+        "Z": -348.6951
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV_Standin_Fuzhi_01",
+        "Template": 1520454,
+        "X": 6843.42,
+        "Y": -3340.735,
+        "Z": -348.6951
+      },
+      {
+        "Name": "NV_Standin_Fuzhi instance4",
+        "Template": 1520454,
+        "X": 3425.788,
+        "Y": -14071.24,
+        "Z": -893.8453
+      },
+      {
+        "Name": "NV_Standin_PingouinGuard",
+        "Template": 1520468,
+        "X": 5594.666,
+        "Y": -14769.69,
+        "Z": -893.8453
+      },
+      {
+        "Name": "KM_StandIn_QuakeCharmer instance",
+        "Template": 1488316,
+        "X": 3871.346,
+        "Y": -15339.41,
+        "Z": -893.8452
+      },
+      {
+        "Name": "KM_StandIn_CopyQhat instance",
+        "Template": 1488275,
+        "X": 4144.555,
+        "Y": -15513.51,
+        "Z": -893.8453
+      },
+      {
+        "Name": "NV_Standin_ManticorePN_A instance",
+        "Template": 1562228,
+        "X": 8689.799,
+        "Y": -9071.901,
+        "Z": -893.8453
+      },
+      {
+        "Name": "NV_Standin_PingouinGuard-C",
+        "Template": 1575160,
+        "X": 5739.28,
+        "Y": -14894.47,
+        "Z": -893.8453
+      },
+      {
+        "Name": "NV_Standin_PingouinGuard-B",
+        "Template": 1520469,
+        "X": 5687.458,
+        "Y": -14604.25,
+        "Z": -893.8453
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil (1)",
+        "X": 6790.327,
+        "Y": -2822.389,
+        "Z": -348
+      },
+      {
+        "Name": "Combat for 8 sigil (2)",
+        "X": 8287.43,
+        "Y": -8769.789,
+        "Z": -887.2881
+      },
+      {
+        "Name": "Combat for 8 sigil (3)",
+        "X": 4266.99,
+        "Y": -15024.52,
+        "Z": -893.8453
+      }
+    ],
+    "Ways": [
+      {
+        "Name": "NV_Generic_StoneBlocker_01-Room1",
+        "Template": 1520569,
+        "Start": "",
+        "X": 6989.4,
+        "Y": -5113.623,
+        "Z": -458.0276
+      },
+      {
+        "Name": "NV_Generic_StoneBlocker_01-Room2",
+        "Template": 1520569,
+        "Start": "",
+        "X": 8805.113,
+        "Y": -11102.09,
+        "Z": -998.1885
+      },
+      {
+        "Name": "NV_Generic_StoneBlocker_01 instance",
+        "Template": 1520569,
+        "Start": "",
+        "X": 6207.337,
+        "Y": -9732.463,
+        "Z": -973.4366
+      },
+      {
+        "Name": "NV_Generic_StoneBlocker_01 instance",
+        "Template": 1520569,
+        "Start": "",
+        "X": 3454.994,
+        "Y": -12946.08,
+        "Z": -973.4365
+      }
+    ]
+  },
+  "Novus/Interiors/NV_Z05_CafeMelee": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -794.7888,
+        "Y": -930.2504,
+        "Z": 0.999878
+      },
+      {
+        "Name": "Target location-Cafe",
+        "X": -794.7888,
+        "Y": -897.152,
+        "Z": 0.999878
+      }
+    ],
+    "StandIns": [],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": -33.11185,
+        "Y": 147.3322,
+        "Z": 0.9999651
+      },
+      {
+        "Name": "Combat for 8 sigil (1)",
+        "X": -255.1049,
+        "Y": 3437.02,
+        "Z": -2.639743E-05
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z05_Gallery": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -0.1561012,
+        "Y": -1364.516,
+        "Z": 4.680176
+      }
+    ],
+    "StandIns": [],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": 8.361748,
+        "Y": -6.332492,
+        "Z": 4.680145
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z05_Hall": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -7.775644,
+        "Y": -1359.607,
+        "Z": 4.680178
+      },
+      {
+        "Name": "Target location-Room2",
+        "X": 15.58079,
+        "Y": 2053.229,
+        "Z": 4.68006
+      }
+    ],
+    "StandIns": [],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": -14.77466,
+        "Y": 22.62012,
+        "Z": 4.680191
+      },
+      {
+        "Name": "Combat for 8 sigil (1)",
+        "X": -1.30127,
+        "Y": 3501.101,
+        "Z": 4.680176
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z05_MatheusHouse": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": 13388.95,
+        "Y": -884.3592,
+        "Z": 4.993146
+      },
+      {
+        "Name": "Target location-Room2",
+        "X": 8556.363,
+        "Y": -1678.839,
+        "Z": -348.7001
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV_Standin_CabalSoldier-B instance",
+        "Template": 1520535,
+        "X": 7029.153,
+        "Y": -3217.654,
+        "Z": -348.6951
+      },
+      {
+        "Name": "NV_Standin_CabalSoldier-C instance",
+        "Template": 1520536,
+        "X": 6848.176,
+        "Y": -3250.25,
+        "Z": -348.6951
+      },
+      {
+        "Name": "NV_Standin_Basil instance",
+        "Template": 1562161,
+        "X": 8470.474,
+        "Y": -9145.738,
+        "Z": -893.8453
+      },
+      {
+        "Name": "NV_Standin_CabalSoldier instance",
+        "Template": 1520465,
+        "X": 3908.25,
+        "Y": -15341.41,
+        "Z": -893.8454
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": 13377.75,
+        "Y": 460.5135,
+        "Z": 4.993149
+      },
+      {
+        "Name": "Combat for 8 sigil (1)",
+        "X": 6864.038,
+        "Y": -2748.294,
+        "Z": -348.695
+      },
+      {
+        "Name": "Combat for 8 sigil (2)",
+        "X": 8051.929,
+        "Y": -8839.269,
+        "Z": -893.8453
+      },
+      {
+        "Name": "Combat for 8 sigil (3)",
+        "X": 4271.044,
+        "Y": -14964.62,
+        "Z": -893.8453
+      }
+    ],
+    "Ways": [
+      {
+        "Name": "NV_Blocker_Cave1",
+        "Template": 1520569,
+        "Start": "",
+        "X": 6952.479,
+        "Y": -5176.271,
+        "Z": -407.1392
+      },
+      {
+        "Name": "NV_Blocker_Cave instance",
+        "Template": 1520569,
+        "Start": "",
+        "X": 6169.673,
+        "Y": -9817.187,
+        "Z": -968.119
+      },
+      {
+        "Name": "NV_Blocker_Cave2",
+        "Template": 1520569,
+        "Start": "",
+        "X": 8630.049,
+        "Y": -11189.6,
+        "Z": -1045.676
+      },
+      {
+        "Name": "NV_Blocker_Cave instance",
+        "Template": 1520569,
+        "Start": "",
+        "X": 3399.787,
+        "Y": -13012.87,
+        "Z": -994.9191
+      }
+    ]
+  },
+  "Novus/Interiors/NV_Z05_MathildasHouse": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -14.48718,
+        "Y": -1403.395,
+        "Z": 4.680056
+      }
+    ],
+    "StandIns": [],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": 7.114258,
+        "Y": 18.7738,
+        "Z": 4.680054
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z05_MaxineOffice": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": 9.756961,
+        "Y": -1390.135,
+        "Z": 4.680176
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV_Standin_Maxine",
+        "Template": 1520556,
+        "X": 158.894,
+        "Y": -4.235443,
+        "Z": 4.680184
+      },
+      {
+        "Name": "NV_Standin_Dasein_Maxine_01",
+        "Template": 1575201,
+        "X": 1019.374,
+        "Y": 51.21261,
+        "Z": 4.680178
+      },
+      {
+        "Name": "NV_Standin_Dasein-AberrantManticore_01 instance",
+        "Template": 1575156,
+        "X": 489.0971,
+        "Y": 490.6626,
+        "Z": 9.360433
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": 23.98608,
+        "Y": 17.49243,
+        "Z": 4.680176
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z05_NegotiationChamber": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -101.2101,
+        "Y": -944.3879,
+        "Z": 10.33572
+      },
+      {
+        "Name": "Target_From_LaVilleRose",
+        "X": -97.87647,
+        "Y": -940.8218,
+        "Z": 10.3356
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV_Standin_PingouinNegotiator instance",
+        "Template": 1562169,
+        "X": -435.6621,
+        "Y": 658.6292,
+        "Z": 4.680169
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": -132.9149,
+        "Y": 508.5254,
+        "Z": 4.680176
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z05_SafeHouse": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": 2.257833,
+        "Y": -1234.646,
+        "Z": 4.680054
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "KM_StandIn_JudgeVeg instance",
+        "Template": 1513124,
+        "X": -136.1709,
+        "Y": -1195.454,
+        "Z": 4.680054
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": -3.068329,
+        "Y": 1.704269,
+        "Z": 4.680054
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z05_SournoisPas": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": 2.48097,
+        "Y": -1455.594,
+        "Z": 4.680054
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV_Standin_RevCaptain",
+        "Template": 1520518,
+        "X": 68.53143,
+        "Y": -1193.106,
+        "Z": 4.680054
+      },
+      {
+        "Name": "NV_Standin_CitizenPatrol instance",
+        "Template": 1520519,
+        "X": -97.42432,
+        "Y": -1263.686,
+        "Z": 4.680052
+      },
+      {
+        "Name": "NV_Standin_Rententen instance",
+        "Template": 1520548,
+        "X": -319.2032,
+        "Y": 383.0485,
+        "Z": 4.680058
+      },
+      {
+        "Name": "NV_Standin_Oiseau instance",
+        "Template": 1520547,
+        "X": 73.63432,
+        "Y": 480.7532,
+        "Z": 4.680058
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": -3.068329,
+        "Y": 1.704269,
+        "Z": 4.680054
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z05_Theater": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": 14.67747,
+        "Y": -1420.776,
+        "Z": 0.4156177
+      },
+      {
+        "Name": "From_Rm1",
+        "X": 477.686,
+        "Y": 2442.855,
+        "Z": 6.884604
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV_Standin_PersonOne instance",
+        "Template": 1520539,
+        "X": -383.7928,
+        "Y": 287.5098,
+        "Z": 5.680187
+      },
+      {
+        "Name": "NV_Standin_AvantGuard instance",
+        "Template": 1520538,
+        "X": 476.7546,
+        "Y": 2418.574,
+        "Z": 6.88461
+      },
+      {
+        "Name": "NV_Standin_PersonOne-B instance",
+        "Template": 1520540,
+        "X": 812.3133,
+        "Y": 2747.143,
+        "Z": 6.88459
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": -16.86719,
+        "Y": 1.209229,
+        "Z": 0.7231631
+      },
+      {
+        "Name": "Combat for 8 sigil (1)",
+        "X": 8.545898,
+        "Y": 3329.59,
+        "Z": 6.884598
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z06_ManticoresMadness": {
+    "Spots": [
+      {
+        "Name": "From_NucleusGallery",
+        "X": -27.94604,
+        "Y": 371.9977,
+        "Z": 2.000061
+      },
+      {
+        "Name": "Start",
+        "X": -27.94604,
+        "Y": 375.2663,
+        "Z": 2.000061
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV_Standin_Manticore_01",
+        "Template": 1575122,
+        "X": 1352.534,
+        "Y": -4208.554,
+        "Z": 1.999991
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": -7.288545,
+        "Y": -3320.522,
+        "Z": 2
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z06_ManticoresPlan": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -23.31444,
+        "Y": -1226.194,
+        "Z": 0.9998779
+      },
+      {
+        "Name": "From_NucleusGallery",
+        "X": -23.31444,
+        "Y": -1226.194,
+        "Z": 0.9998779
+      }
+    ],
+    "StandIns": [],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": -46.21511,
+        "Y": -2779.772,
+        "Z": 0.4153099
+      },
+      {
+        "Name": "Combat for 8 sigil (1)",
+        "X": -46.14723,
+        "Y": -7688.253,
+        "Z": 0.9997559
+      },
+      {
+        "Name": "Combat for 8 sigil (2)",
+        "X": -49.74311,
+        "Y": -12637.5,
+        "Z": 0.4723554
+      }
+    ],
+    "Ways": [
+      {
+        "Name": "NV_Gallery_Leaves_Blocker_01",
+        "Template": 1575186,
+        "Start": "Idle_Up",
+        "X": 7.50804,
+        "Y": -5126.647,
+        "Z": 4.650679
+      },
+      {
+        "Name": "NV_Gallery_Leaves_Blocker_02",
+        "Template": 1575188,
+        "Start": "Idle_Up",
+        "X": 106.8628,
+        "Y": -9439.057,
+        "Z": 0.4723535
+      },
+      {
+        "Name": "NV_Gallery_Leaves_Blocker_03",
+        "Template": 1575186,
+        "Start": "Idle_Up",
+        "X": 42.64289,
+        "Y": -14372.8,
+        "Z": 0.4723349
+      }
+    ]
+  },
+  "Novus/Interiors/NV_Z06_NucleusDuelingSpace": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -14.15871,
+        "Y": -14293.05,
+        "Z": 1.000886
+      },
+      {
+        "Name": "From_NucleusGallery",
+        "X": -9.687311,
+        "Y": -14294.44,
+        "Z": 1.000886
+      }
+    ],
+    "StandIns": [],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": -20.5929,
+        "Y": -12724.54,
+        "Z": 0.4723554
+      },
+      {
+        "Name": "Combat for 8 sigil (1)",
+        "X": -12.0352,
+        "Y": -7859.798,
+        "Z": 1.000201
+      },
+      {
+        "Name": "Combat for 8 sigil (2)",
+        "X": -22.9684,
+        "Y": -2782.02,
+        "Z": 0.4723554
+      }
+    ],
+    "Ways": [
+      {
+        "Name": "NV_Gallery_Leaves_Blocker_01",
+        "Template": 1575186,
+        "Start": "Idle_Up",
+        "X": 33.94398,
+        "Y": -10509.51,
+        "Z": 29.71017
+      },
+      {
+        "Name": "NV_Gallery_Leaves_Blocker_02",
+        "Template": 1575188,
+        "Start": "Idle_Up",
+        "X": 15.35967,
+        "Y": -5728.571,
+        "Z": -13.29252
+      },
+      {
+        "Name": "NV_Gallery_Leaves_Blocker_03",
+        "Template": 1575186,
+        "Start": "Idle_Up",
+        "X": -65.8157,
+        "Y": -1222.177,
+        "Z": -1.447576
+      }
+    ]
+  },
+  "Novus/Interiors/NV_Z07_I01_EngineeringWing": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": 22.75189,
+        "Y": 182.1235,
+        "Z": -18.80401
+      },
+      {
+        "Name": "Room 02",
+        "X": 8.162552,
+        "Y": -5828.604,
+        "Z": -5.667603
+      },
+      {
+        "Name": "Room 03",
+        "X": -15.34175,
+        "Y": -12668.6,
+        "Z": -0.1932321
+      },
+      {
+        "Name": "Back to 01",
+        "X": 28.24616,
+        "Y": -3043.344,
+        "Z": -18.8053
+      },
+      {
+        "Name": "Back to 02",
+        "X": -120.3968,
+        "Y": -9234.359,
+        "Z": -18.8053
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV-StandIn-DogTracy instance",
+        "Template": 1608276,
+        "X": -412.9387,
+        "Y": 158.8607,
+        "Z": -18.8053
+      },
+      {
+        "Name": "NV-StandIn-DogTracy-B instance",
+        "Template": 1608277,
+        "X": -540.937,
+        "Y": -12661.98,
+        "Z": -0.1922663
+      },
+      {
+        "Name": "NV-StandIn-Mandar instance",
+        "Template": 1608274,
+        "X": -251.6185,
+        "Y": 161.6555,
+        "Z": -18.8053
+      },
+      {
+        "Name": "NV-StandIn-Mandar-B instance",
+        "Template": 1608275,
+        "X": -419.6432,
+        "Y": -6350.268,
+        "Z": -0.1922663
+      },
+      {
+        "Name": "NV-StandIn-CitizenDoomsayer instance",
+        "Template": 1608442,
+        "X": 103.3,
+        "Y": -8765.375,
+        "Z": -18.8053
+      },
+      {
+        "Name": "NV-StandIn-CitizenDoomsayer-B instance",
+        "Template": 1608443,
+        "X": -35.09686,
+        "Y": -8804.954,
+        "Z": -18.80529
+      },
+      {
+        "Name": "NV-StandIn-Mandar-C instance",
+        "Template": 1608445,
+        "X": 113.2969,
+        "Y": -16116.51,
+        "Z": -18.80531
+      },
+      {
+        "Name": "NV-StandIn-DogTracy-C instance",
+        "Template": 1608444,
+        "X": -90.7985,
+        "Y": -16120.29,
+        "Z": -18.8053
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": 4.067263,
+        "Y": -1680.957,
+        "Z": -0.1921387
+      },
+      {
+        "Name": "Combat for 8 sigil (1)",
+        "X": -13.21208,
+        "Y": -7285.902,
+        "Z": -0.1921386
+      },
+      {
+        "Name": "Combat for 8 sigil (2)",
+        "X": -45.11648,
+        "Y": -14564.36,
+        "Z": -0.1933958
+      }
+    ],
+    "Ways": [
+      {
+        "Name": "BigGenericBlocker_Room_01",
+        "Template": 1397203,
+        "Start": "",
+        "X": -62.33392,
+        "Y": -4614.49,
+        "Z": 121.058
+      },
+      {
+        "Name": "BigGenericBlocker_Room_02",
+        "Template": 1397203,
+        "Start": "",
+        "X": -62.33392,
+        "Y": -10739.96,
+        "Z": 121.058
+      }
+    ]
+  },
+  "Novus/Interiors/NV_Z07_I01_EngineeringWing_Hard": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": 9.14086,
+        "Y": -12734.05,
+        "Z": -18.8053
+      }
+    ],
+    "StandIns": [],
+    "Circles": [],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z07_I02_WeaponsWing": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": 38.47045,
+        "Y": 217.5919,
+        "Z": 100.4032
+      },
+      {
+        "Name": "Room03",
+        "X": -7.147878,
+        "Y": -12400.69,
+        "Z": -5.667725
+      },
+      {
+        "Name": "Room 02",
+        "X": -18.43633,
+        "Y": -5797.061,
+        "Z": -4.489258
+      },
+      {
+        "Name": "Back to Room 01",
+        "X": 7.031199,
+        "Y": -3152.117,
+        "Z": -18.8053
+      },
+      {
+        "Name": "Back to 02",
+        "X": -30.08025,
+        "Y": -9361.833,
+        "Z": -5.66687
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV-StandIn-TheBantam instance",
+        "Template": 1608278,
+        "X": -168.9112,
+        "Y": 251.9623,
+        "Z": -18.80455
+      },
+      {
+        "Name": "NV-StandIn-TheBantam-B instance",
+        "Template": 1608279,
+        "X": -1008.663,
+        "Y": -6128.205,
+        "Z": -0.1920493
+      },
+      {
+        "Name": "NV-StandIn-SolomonCrane instance",
+        "Template": 1608280,
+        "X": -340.0447,
+        "Y": 157.6379,
+        "Z": -18.80454
+      },
+      {
+        "Name": "NV-StandIn-SolomonCrane-B instance",
+        "Template": 1608281,
+        "X": -1212.351,
+        "Y": -6179.083,
+        "Z": -18.80457
+      },
+      {
+        "Name": "NV-StandIn-TheBantam-C instance",
+        "Template": 1608457,
+        "X": -415.7442,
+        "Y": -12463.84,
+        "Z": -18.8053
+      },
+      {
+        "Name": "NV-StandIn-SolomonCrane-C instance",
+        "Template": 1608458,
+        "X": -585.3079,
+        "Y": -12488.15,
+        "Z": -18.8053
+      },
+      {
+        "Name": "NV-StandIn-MasterDuelist instance",
+        "Template": 1608456,
+        "X": -29.88949,
+        "Y": -2123.538,
+        "Z": -0.1921654
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": -23.7051,
+        "Y": -1661.498,
+        "Z": -0.192125
+      },
+      {
+        "Name": "Combat for 8 sigil (1)",
+        "X": -70.17673,
+        "Y": -7342.158,
+        "Z": -0.1920868
+      },
+      {
+        "Name": "Combat for 8 sigil (2)",
+        "X": 20.55472,
+        "Y": -14635.99,
+        "Z": -0.1921367
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z07_I03_DoomMoonBridge": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -1677.969,
+        "Y": 603.4915,
+        "Z": 5.378787
+      },
+      {
+        "Name": "From NovisSkies",
+        "X": 1451.271,
+        "Y": 548.693,
+        "Z": 5.3791
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV-StandIn-MagusMonquistador instance",
+        "Template": 1608459,
+        "X": 83.69037,
+        "Y": 44.07498,
+        "Z": 5.378754
+      },
+      {
+        "Name": "NV-StandIn-MagusMonquistador-B instance",
+        "Template": 1608460,
+        "X": 312.2825,
+        "Y": 210.1174,
+        "Z": 5.378779
+      },
+      {
+        "Name": "NV-StandIn-MagusMonquistador-C instance",
+        "Template": 1608461,
+        "X": 557.0806,
+        "Y": 163.5692,
+        "Z": 5.378717
+      },
+      {
+        "Name": "NV-StandIn-MagusMonquistador-D instance",
+        "Template": 1608462,
+        "X": 367.0049,
+        "Y": -46.82596,
+        "Z": 5.378757
+      }
+    ],
+    "Circles": [],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z07_I04_NovusSkies": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -27.80941,
+        "Y": -421.242,
+        "Z": 0.4156252
+      }
+    ],
+    "StandIns": [],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": -16.86719,
+        "Y": -1944.566,
+        "Z": 0.7231631
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z07_I04_NovusSkies_Hard": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -27.80941,
+        "Y": -421.242,
+        "Z": 0.4156252
+      }
+    ],
+    "StandIns": [],
+    "Circles": [],
+    "Ways": []
+  },
+  "Novus/Interiors/NV_Z08_OldOneMemories": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -15.48925,
+        "Y": -1117.928,
+        "Z": -18.80401
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV-StandIn-Dasein-01",
+        "Template": 1779202,
+        "X": -348.6243,
+        "Y": -1543.455,
+        "Z": 0.4723949
+      },
+      {
+        "Name": "NV-StandIn-Dasein-02",
+        "Template": 1779203,
+        "X": -350.4476,
+        "Y": -6638.462,
+        "Z": -0.1919653
+      },
+      {
+        "Name": "LM-StandIn-BrainFog_02",
+        "Template": 1717144,
+        "X": -65.75235,
+        "Y": -7689.852,
+        "Z": 50.30776
+      },
+      {
+        "Name": "NV-StandIn-Dasein-03",
+        "Template": 1779204,
+        "X": 105.7097,
+        "Y": -11500.21,
+        "Z": 0.4724261
+      },
+      {
+        "Name": "LM-AH-StandIn-SuppressedMemory_03",
+        "Template": 1717149,
+        "X": 63.78666,
+        "Y": -12569.92,
+        "Z": -0.192092
+      },
+      {
+        "Name": "LM-StandIn-BrainFog_03",
+        "Template": 1717144,
+        "X": 181.6393,
+        "Y": -12458.33,
+        "Z": 0.4723676
+      },
+      {
+        "Name": "LM-StandIn-BrainFog_01",
+        "Template": 1717144,
+        "X": 91.19498,
+        "Y": -2838.821,
+        "Z": 0.4723434
+      },
+      {
+        "Name": "LM-StandIn-BrainFog_04",
+        "Template": 1717144,
+        "X": -42.61996,
+        "Y": -12458.33,
+        "Z": 0.4723568
+      },
+      {
+        "Name": "LM-StandIn-BrainFog_05",
+        "Template": 1717144,
+        "X": 56.19534,
+        "Y": -7719.061,
+        "Z": 50.30776
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "CombatSigil_01",
+        "X": 91.19498,
+        "Y": -2838.821,
+        "Z": 0.4723511
+      },
+      {
+        "Name": "CombatSigil_02",
+        "X": -50.56169,
+        "Y": -7757.55,
+        "Z": 0.4723577
+      },
+      {
+        "Name": "CombatSigil_03",
+        "X": 52.99229,
+        "Y": -12563.24,
+        "Z": 0.4723584
+      }
+    ],
+    "Ways": [
+      {
+        "Name": "BigGenericBlocker_Room_01",
+        "Template": 1397203,
+        "Start": "",
+        "X": 24.79381,
+        "Y": -5772.354,
+        "Z": 34.41798
+      },
+      {
+        "Name": "BigGenericBlocker_Room_02",
+        "Template": 1397203,
+        "Start": "",
+        "X": -65.68709,
+        "Y": -10575.99,
+        "Z": 121.058
+      }
+    ]
+  },
+  "Novus/NV_Z01_Conatus": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -10056.86,
+        "Y": 2125.355,
+        "Z": 2557.883
+      },
+      {
+        "Name": "From_BoothsLair",
+        "X": -5295.33,
+        "Y": 3422.246,
+        "Z": 232.3813
+      },
+      {
+        "Name": "Home",
+        "X": -9167.774,
+        "Y": -3359.912,
+        "Z": 595.1704
+      },
+      {
+        "Name": "Home",
+        "X": -9123.964,
+        "Y": -4572.031,
+        "Z": 655.2476
+      },
+      {
+        "Name": "Home",
+        "X": -8578.111,
+        "Y": -5678.304,
+        "Z": 568.8872
+      },
+      {
+        "Name": "Home",
+        "X": -7632.375,
+        "Y": -1921.782,
+        "Z": 358.0288
+      },
+      {
+        "Name": "Home",
+        "X": -8823.024,
+        "Y": -1227.354,
+        "Z": 516.9341
+      },
+      {
+        "Name": "From_TentAntechamber",
+        "X": -1481.604,
+        "Y": -3618.583,
+        "Z": 154.3867
+      },
+      {
+        "Name": "From_DuelingTent",
+        "X": -570.8654,
+        "Y": -8288.249,
+        "Z": 104.1123
+      },
+      {
+        "Name": "From_NewVicorgia",
+        "X": -16496.82,
+        "Y": -1081.454,
+        "Z": 3514.209
+      },
+      {
+        "Name": "From_LaVilleRose",
+        "X": -16569.81,
+        "Y": 734.1624,
+        "Z": 3513.044
+      },
+      {
+        "Name": "From_StoneOfHeaven",
+        "X": -15376.04,
+        "Y": 2107.149,
+        "Z": 3259.494
+      },
+      {
+        "Name": "From_PuertoNuovo",
+        "X": -15586.39,
+        "Y": -2596.312,
+        "Z": 3319.528
+      },
+      {
+        "Name": "From_NucleusGallery",
+        "X": -9094.863,
+        "Y": -3113.325,
+        "Z": 586.4683
+      },
+      {
+        "Name": "From_TentOfTime",
+        "X": -5423.439,
+        "Y": -5986.269,
+        "Z": 478.1055
+      },
+      {
+        "Name": "From DoomMoon",
+        "X": -10666.24,
+        "Y": -7759.103,
+        "Z": 2516.28
+      },
+      {
+        "Name": "Target_From_DaseinEstate",
+        "X": -15971.18,
+        "Y": -7829.679,
+        "Z": 3471.993
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV_Standin_Fuzh_01",
+        "Template": 1520454,
+        "X": -13624.74,
+        "Y": 1013.617,
+        "Z": 2663.318
+      },
+      {
+        "Name": "NV_StandIn_AmbassadorRaoul_01",
+        "Template": 1575142,
+        "X": -3491.04,
+        "Y": -4215.927,
+        "Z": 155.2002
+      },
+      {
+        "Name": "NV_Standin_DogTracy instance",
+        "Template": 1608247,
+        "X": -7946.59,
+        "Y": -3694.063,
+        "Z": 543.7154
+      },
+      {
+        "Name": "NV_StandIn_ErasmusSnifflesworth instance",
+        "Template": 1608042,
+        "X": -10170.21,
+        "Y": 379.1262,
+        "Z": 2104.609
+      },
+      {
+        "Name": "NV_Standin_BuckGordon instance",
+        "Template": 1608249,
+        "X": -8601.537,
+        "Y": -3858.237,
+        "Z": 567.4956
+      },
+      {
+        "Name": "NV-StandIn-StallionQuartermane instance",
+        "Template": 1608250,
+        "X": -12866.42,
+        "Y": -3040.12,
+        "Z": 2250.196
+      },
+      {
+        "Name": "NV-StandIn-JudgeVeg-Dasein instance",
+        "Template": 1608272,
+        "X": -11423.7,
+        "Y": -443.6016,
+        "Z": 1995.391
+      },
+      {
+        "Name": "NV-Standin-DuckSavage instance",
+        "Template": 1608248,
+        "X": -8404.822,
+        "Y": -3891.125,
+        "Z": 571.5201
+      },
+      {
+        "Name": "NV-StandIn-Dasein_v3 instance",
+        "Template": 1624005,
+        "X": -14219.74,
+        "Y": -4526.559,
+        "Z": 2834.551
+      }
+    ],
+    "Circles": [],
+    "Ways": [
+      {
+        "Name": "NV-LeyLineDoor_To_Estate",
+        "Template": 1634009,
+        "Start": "",
+        "X": -16368.08,
+        "Y": -7990.391,
+        "Z": 3511.552
+      },
+      {
+        "Name": "NV-LeyLineDoor_to_SoH instance",
+        "Template": 1575154,
+        "Start": "",
+        "X": -15766.19,
+        "Y": 2338.013,
+        "Z": 3337.314
+      },
+      {
+        "Name": "NV-LeyLineDoor_To_PNVoP instance",
+        "Template": 1575152,
+        "Start": "",
+        "X": -15926.96,
+        "Y": -2592.207,
+        "Z": 3376.576
+      },
+      {
+        "Name": "NV-LeyLineDoor_To_NVic instance",
+        "Template": 1575151,
+        "Start": "",
+        "X": -16949.81,
+        "Y": -1029.232,
+        "Z": 3566.873
+      },
+      {
+        "Name": "NV-LeyLineDoor_To_LVR instance",
+        "Template": 1575153,
+        "Start": "",
+        "X": -16950.49,
+        "Y": 875.4656,
+        "Z": 3576.714
+      }
+    ]
+  },
+  "Novus/NV_Z02_StoneOfHeaven": {
+    "Spots": [
+      {
+        "Name": "Target_Floor_02_to_01",
+        "X": 4508.835,
+        "Y": -13396.24,
+        "Z": -287.0078
+      },
+      {
+        "Name": "Target_Floor_01_to_02",
+        "X": 6449.542,
+        "Y": -14010.04,
+        "Z": 3999.378
+      },
+      {
+        "Name": "Target_Floor_03_to_02",
+        "X": 9196.958,
+        "Y": -9168.194,
+        "Z": 3999.378
+      },
+      {
+        "Name": "Target_Floor_02_to_03",
+        "X": 8053.182,
+        "Y": -9790.021,
+        "Z": 8742.556
+      },
+      {
+        "Name": "TargetLocation_Tung-AkStronghold",
+        "X": 6976.173,
+        "Y": -11553.3,
+        "Z": 8737.316
+      },
+      {
+        "Name": "Start",
+        "X": 770.9807,
+        "Y": -2526.344,
+        "Z": 127.0327
+      },
+      {
+        "Name": "Target-Location-NV-GALL-MAIN-001",
+        "X": 7631.477,
+        "Y": -12892.79,
+        "Z": 8747.259
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV-Standin-Tung-Ak instance",
+        "Template": 1546321,
+        "X": 917.3151,
+        "Y": -3894.811,
+        "Z": 156.3064
+      },
+      {
+        "Name": "NV_Standin_FollicleFalcon04",
+        "Template": 1583000,
+        "X": 622.9189,
+        "Y": -4253.796,
+        "Z": 198.9368
+      },
+      {
+        "Name": "NV_Standin_FollicleFalcon03",
+        "Template": 1583000,
+        "X": 901.4763,
+        "Y": -4299.439,
+        "Z": 200.6856
+      },
+      {
+        "Name": "NV_Standin_FollicleFalcon02",
+        "Template": 1583000,
+        "X": 1166.104,
+        "Y": -4243.328,
+        "Z": 199.6769
+      },
+      {
+        "Name": "NV_Standin_FollicleFalcon01",
+        "Template": 1583000,
+        "X": 1387.082,
+        "Y": -4155.432,
+        "Z": 197.8367
+      },
+      {
+        "Name": "NV_StandIn_NigelScruffington",
+        "Template": 1575271,
+        "X": 3365.361,
+        "Y": -8516.905,
+        "Z": -287.0076
+      },
+      {
+        "Name": "NV-StandIn-STONE_MooBu_01 instance",
+        "Template": 1529179,
+        "X": 7683.548,
+        "Y": -12425.24,
+        "Z": 8734.687
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": 4109.744,
+        "Y": -8996.979,
+        "Z": -287.0075
+      },
+      {
+        "Name": "Combat for 8 sigil (1)",
+        "X": 6954.683,
+        "Y": -8142.505,
+        "Z": -287.0073
+      },
+      {
+        "Name": "Combat for 8 sigil (4)",
+        "X": 3624.395,
+        "Y": -11516.66,
+        "Z": -287.0075
+      },
+      {
+        "Name": "Combat for 8 sigil (2)",
+        "X": 6724.552,
+        "Y": -8842.214,
+        "Z": 3999.379
+      },
+      {
+        "Name": "Combat for 8 sigil (3)",
+        "X": 5010.938,
+        "Y": -12886.64,
+        "Z": 3999.378
+      },
+      {
+        "Name": "Combat for 8 sigil (5)",
+        "X": 5292.405,
+        "Y": -10410.72,
+        "Z": 3999.378
+      }
+    ],
+    "Ways": [
+      {
+        "Name": "NV-LeyLineDoor_SoH instance",
+        "Template": 1575173,
+        "Start": "",
+        "X": 317.4575,
+        "Y": -2216.967,
+        "Z": 161.3718
+      },
+      {
+        "Name": "NV_SoHBlocker instance",
+        "Template": 1529184,
+        "Start": "",
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      {
+        "Name": "BigGenericBlocker_SOH_Blocker_01 instance",
+        "Template": 1397203,
+        "Start": "",
+        "X": 884.1583,
+        "Y": -5470.573,
+        "Z": 136.5804
+      }
+    ]
+  },
+  "Novus/NV_Z03_PuertoNuovo_MQ": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -6217.182,
+        "Y": 2842.404,
+        "Z": -2890.689
+      },
+      {
+        "Name": "Target_From_VA_Side",
+        "X": -6217.182,
+        "Y": 2842.404,
+        "Z": -2890.689
+      },
+      {
+        "Name": "Target_From_FortressInt",
+        "X": -26228.14,
+        "Y": 15755.32,
+        "Z": -2046.76
+      },
+      {
+        "Name": "Target_From_VASide_02",
+        "X": -22604.54,
+        "Y": 16177.12,
+        "Z": -1804.539
+      },
+      {
+        "Name": "Target_From_LoggingHouse",
+        "X": -20903.81,
+        "Y": 5945.303,
+        "Z": -1683.679
+      },
+      {
+        "Name": "Target_From_Fort2",
+        "X": -24235.83,
+        "Y": 16701.49,
+        "Z": -1948.332
+      },
+      {
+        "Name": "Target_From_FlowerCave",
+        "X": -17925.96,
+        "Y": 11394.08,
+        "Z": -1675.79
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV_Standin_MonqSoldier_Lake",
+        "Template": 1562175,
+        "X": -11330.98,
+        "Y": 3011.251,
+        "Z": -2888.461
+      },
+      {
+        "Name": "NV_Standin_MonqSoldier_Spider",
+        "Template": 1575170,
+        "X": -15310.61,
+        "Y": 2825.929,
+        "Z": -2305.783
+      },
+      {
+        "Name": "NV_Standin_MonqSoldier_Fort",
+        "Template": 1520561,
+        "X": -25518.62,
+        "Y": 12486.42,
+        "Z": -2066.387
+      },
+      {
+        "Name": "NV_Standin_Fernanda instance",
+        "Template": 1562223,
+        "X": -16294.96,
+        "Y": 2716.779,
+        "Z": -2305.784
+      },
+      {
+        "Name": "NV_Standin_Mario_Arrest",
+        "Template": 1562280,
+        "X": -25881.25,
+        "Y": 13461.33,
+        "Z": -2066.369
+      },
+      {
+        "Name": "NV_Standin_DonManzana_Arrest",
+        "Template": 1562209,
+        "X": -26044.04,
+        "Y": 13317.52,
+        "Z": -2066.168
+      },
+      {
+        "Name": "NV_Standin_Monquistan_Guard_Fort2",
+        "Template": 1575170,
+        "X": -25503.72,
+        "Y": 12614.5,
+        "Z": -2066.385
+      },
+      {
+        "Name": "NV_StandIn_Monquistan_Guard_Arrest_01",
+        "Template": 1575171,
+        "X": -15301.04,
+        "Y": 3438.715,
+        "Z": -2305.784
+      },
+      {
+        "Name": "NV_StandIn_Monquistan_Guard_Arrest_02",
+        "Template": 1575170,
+        "X": -15602.47,
+        "Y": 3381.641,
+        "Z": -2305.784
+      },
+      {
+        "Name": "NV_Standin_Monquistan_Guard_02_FortArrest",
+        "Template": 1575179,
+        "X": -26053.78,
+        "Y": 13527.87,
+        "Z": -2066.37
+      },
+      {
+        "Name": "NV_Standin_Monquistan_Guard_03_FortArrest",
+        "Template": 1575180,
+        "X": -25816.91,
+        "Y": 13599.28,
+        "Z": -2066.365
+      },
+      {
+        "Name": "NV_Standin_MonqSoldier_ArrestFort_03",
+        "Template": 1575181,
+        "X": -25417.38,
+        "Y": 12728.49,
+        "Z": -2066.383
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 BananaSpider01",
+        "X": -15241.92,
+        "Y": 1514.91,
+        "Z": -2305.784
+      },
+      {
+        "Name": "Combat for BananaSpider02",
+        "X": -17491.26,
+        "Y": 1215.826,
+        "Z": -2305.784
+      },
+      {
+        "Name": "Combat for 8 Monquistian01",
+        "X": -26235.2,
+        "Y": 11390.62,
+        "Z": -2066.398
+      },
+      {
+        "Name": "Combat for 8 Monquistian02",
+        "X": -24308.32,
+        "Y": 13719.07,
+        "Z": -2066.363
+      },
+      {
+        "Name": "Combat for BananaSpider03",
+        "X": -21053.13,
+        "Y": 7395.075,
+        "Z": -1686.909
+      },
+      {
+        "Name": "Combat for BananaSpider04",
+        "X": -18570.32,
+        "Y": 8139.205,
+        "Z": -1686.42
+      }
+    ],
+    "Ways": [
+      {
+        "Name": "NV-TalkingVines-Blocker",
+        "Template": 1562303,
+        "Start": "",
+        "X": -16427.83,
+        "Y": -670.2844,
+        "Z": -2285.999
+      }
+    ]
+  },
+  "Novus/NV_Z03_PuertoNuovo_VA": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -2377.515,
+        "Y": 232.7713,
+        "Z": 6.976463
+      },
+      {
+        "Name": "Target_From_CrazyStairs",
+        "X": -5512.763,
+        "Y": 25998.62,
+        "Z": 680.0449
+      },
+      {
+        "Name": "Target_From_MQ_Side",
+        "X": -2891.968,
+        "Y": 2867.431,
+        "Z": 6.976471
+      },
+      {
+        "Name": "Target_From_MonqSide_02",
+        "X": -19141.35,
+        "Y": 19613.69,
+        "Z": -1873.714
+      },
+      {
+        "Name": "Target_From_SabotuerCave",
+        "X": -17238.45,
+        "Y": 26250.43,
+        "Z": -2061.94
+      },
+      {
+        "Name": "Target_From_CabalCave",
+        "X": 2825.948,
+        "Y": 18858.16,
+        "Z": 94.28584
+      },
+      {
+        "Name": "Target_From_UnicornTent",
+        "X": -7114.337,
+        "Y": 15850.1,
+        "Z": -320.9116
+      },
+      {
+        "Name": "Target_From_SoldiersHideout",
+        "X": -11431.06,
+        "Y": 23508.78,
+        "Z": -1655.203
+      },
+      {
+        "Name": "Target_From_Safehouse",
+        "X": -10930.68,
+        "Y": 20986.15,
+        "Z": -1656.44
+      },
+      {
+        "Name": "Target_From_ContestedShard",
+        "X": -12825.4,
+        "Y": 24481.64,
+        "Z": -1679.193
+      },
+      {
+        "Name": "Target_From_Gallery",
+        "X": 5414.455,
+        "Y": 18201.84,
+        "Z": 94.27901
+      },
+      {
+        "Name": "Target_From_NestingCave",
+        "X": -15135.58,
+        "Y": 15938.16,
+        "Z": -2062.318
+      },
+      {
+        "Name": "Target_From_AngryTent",
+        "X": -15897.84,
+        "Y": 16757.42,
+        "Z": -2050.649
+      },
+      {
+        "Name": "From_ChronomongersWorkshop",
+        "X": -12619.16,
+        "Y": 17583.85,
+        "Z": -1653.636
+      },
+      {
+        "Name": "From_FleetEnc",
+        "X": -13301.23,
+        "Y": 24215.16,
+        "Z": -1840.528
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV_Standin_Ponce_ArtValley",
+        "Template": 1562190,
+        "X": 2436.9,
+        "Y": 15986.58,
+        "Z": 94.29117
+      },
+      {
+        "Name": "NV_Standin_Ponce_EscherArea",
+        "Template": 1575161,
+        "X": -3504.892,
+        "Y": 20891.16,
+        "Z": 304.6168
+      },
+      {
+        "Name": "NV_Standin_Ponce_OutsideCrazyStairs",
+        "Template": 1575163,
+        "X": -5506.721,
+        "Y": 25213.96,
+        "Z": 481.06
+      },
+      {
+        "Name": "NV_Standin_Fernanda_CaveCarving",
+        "Template": 1562223,
+        "X": -16255.44,
+        "Y": 13729.58,
+        "Z": 2394.192
+      },
+      {
+        "Name": "NV_Standin_ManticorePN_A_NearCave",
+        "Template": 1575176,
+        "X": 3761.208,
+        "Y": 18490.72,
+        "Z": 94.26948
+      },
+      {
+        "Name": "NV_Standin_ManticorePN_B_NearCave",
+        "Template": 1575177,
+        "X": 3825.157,
+        "Y": 18592.14,
+        "Z": 94.27383
+      },
+      {
+        "Name": "NV_Standin_Spy instance",
+        "Template": 1562231,
+        "X": 4989.881,
+        "Y": 17471.77,
+        "Z": 94.29114
+      },
+      {
+        "Name": "NV_Standin_Mario_Escher",
+        "Template": 1562280,
+        "X": -3372.369,
+        "Y": 20864.29,
+        "Z": 304.6168
+      },
+      {
+        "Name": "NV_Standin_Spy_NearFrame",
+        "Template": 1562231,
+        "X": 6151.903,
+        "Y": 17062.68,
+        "Z": 129.9861
+      },
+      {
+        "Name": "NV_Standin_Ponce_EscherArea_2",
+        "Template": 1575162,
+        "X": -4611.832,
+        "Y": 22308.91,
+        "Z": 481.06
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil_Vale_01",
+        "X": 3766.462,
+        "Y": 15797.89,
+        "Z": 94.28603
+      },
+      {
+        "Name": "Combat for 8 sigil_Vale_02",
+        "X": 2407.898,
+        "Y": 17556.78,
+        "Z": 94.27285
+      },
+      {
+        "Name": "Combat for 8 sigil_Coliseum_01",
+        "X": -16069.35,
+        "Y": 22903.61,
+        "Z": -2053.857
+      },
+      {
+        "Name": "Combat for 8 sigil_Coliseum_02",
+        "X": -17631.71,
+        "Y": 21028.94,
+        "Z": -2053.857
+      },
+      {
+        "Name": "Combat for 8 sigil",
+        "X": -5861.885,
+        "Y": 24108.46,
+        "Z": 481.0602
+      },
+      {
+        "Name": "Combat for 8 sigil (1)",
+        "X": -4069.035,
+        "Y": 24563.29,
+        "Z": 481.0597
+      }
+    ],
+    "Ways": []
+  },
+  "Novus/NV_Z04_NewVicorgia": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": 17.55242,
+        "Y": -3194.646,
+        "Z": -270.7998
+      },
+      {
+        "Name": "From_GovMansion",
+        "X": -10865.58,
+        "Y": 4461.362,
+        "Z": -270.8002
+      },
+      {
+        "Name": "From_NV_NV_Z04_I06_Mine",
+        "X": 10076.45,
+        "Y": 4557.245,
+        "Z": -270.7985
+      },
+      {
+        "Name": "From_ChocolateShip",
+        "X": 15526.56,
+        "Y": -4553.077,
+        "Z": -233.6621
+      },
+      {
+        "Name": "From_GeneralsQuarters",
+        "X": 11078.53,
+        "Y": 7946.6,
+        "Z": -270.8017
+      },
+      {
+        "Name": "From_NV_Tower03",
+        "X": 8729.306,
+        "Y": 1314.713,
+        "Z": -270.8003
+      },
+      {
+        "Name": "From_NV_Tower01",
+        "X": -9423.824,
+        "Y": 1170.055,
+        "Z": -270.8001
+      },
+      {
+        "Name": "From_NV_Tower02",
+        "X": -16.50838,
+        "Y": 5946.042,
+        "Z": -270.8007
+      },
+      {
+        "Name": "From_SkyCave",
+        "X": -12739.85,
+        "Y": -144.1712,
+        "Z": -270.8002
+      },
+      {
+        "Name": "From_WateringHole",
+        "X": -8832.913,
+        "Y": 9305.344,
+        "Z": -270.8004
+      },
+      {
+        "Name": "From_Gaol",
+        "X": -2705.926,
+        "Y": 8125.119,
+        "Z": -270.8
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV-Standin-GeneralBooth instance",
+        "Template": 1546263,
+        "X": 9437.257,
+        "Y": 7363.158,
+        "Z": -270.7997
+      },
+      {
+        "Name": "NV-Standin-NavalOfficer instance",
+        "Template": 1546266,
+        "X": 8933.906,
+        "Y": 7028.634,
+        "Z": -270.7995
+      },
+      {
+        "Name": "NV-Standin-MooBu instance",
+        "Template": 1546251,
+        "X": 4850.762,
+        "Y": 6792.182,
+        "Z": -270.7995
+      },
+      {
+        "Name": "NV-Standin-NavalOfficer02 instance",
+        "Template": 1546303,
+        "X": 8507.104,
+        "Y": 3027.682,
+        "Z": -270.7999
+      },
+      {
+        "Name": "NV_StandIn_RoyalGuard_01",
+        "Template": 1575118,
+        "X": -2475.892,
+        "Y": 8003.51,
+        "Z": -270.7998
+      },
+      {
+        "Name": "NV-Standin-Irk01",
+        "Template": 1546389,
+        "X": -8406.416,
+        "Y": 4900.564,
+        "Z": -300.8
+      },
+      {
+        "Name": "NV-Standin-Irk02",
+        "Template": 1546389,
+        "X": -8864.695,
+        "Y": 4790.216,
+        "Z": -300.8001
+      },
+      {
+        "Name": "NV-Standin-Irk03",
+        "Template": 1546389,
+        "X": -8930.145,
+        "Y": 4371.396,
+        "Z": -300.8001
+      },
+      {
+        "Name": "NV-Standin-Irk04",
+        "Template": 1546389,
+        "X": -8050.984,
+        "Y": 4393.871,
+        "Z": -300.8001
+      },
+      {
+        "Name": "NV-Standin-IrkFetching instance",
+        "Template": 1583005,
+        "X": -907.9223,
+        "Y": 7229.728,
+        "Z": -193.7416
+      },
+      {
+        "Name": "NV-Standin-IrkFetching instance",
+        "Template": 1583005,
+        "X": -743.2701,
+        "Y": 6949.54,
+        "Z": -204.1077
+      },
+      {
+        "Name": "NV-Standin-IrkFetching instance",
+        "Template": 1583005,
+        "X": -515.3374,
+        "Y": 6839.581,
+        "Z": 44.43031
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil (3)",
+        "X": 2294.198,
+        "Y": 4666.018,
+        "Z": -300.7998
+      },
+      {
+        "Name": "Combat for 8 sigil (4)",
+        "X": 4370.903,
+        "Y": 5638.785,
+        "Z": -300.7998
+      },
+      {
+        "Name": "Combat for 8 sigil (5)",
+        "X": 6457.018,
+        "Y": 5190.393,
+        "Z": -300.7998
+      },
+      {
+        "Name": "Combat for 8 sigil (2)",
+        "X": -3187.306,
+        "Y": 5277.504,
+        "Z": -300.8
+      },
+      {
+        "Name": "Combat for 8 sigil (7)",
+        "X": -1506.486,
+        "Y": 4151.275,
+        "Z": -300.799
+      },
+      {
+        "Name": "Combat for 8 sigil",
+        "X": -4954.611,
+        "Y": 5681.674,
+        "Z": -300.7998
+      },
+      {
+        "Name": "Combat for 8 sigil (1)",
+        "X": -6855.417,
+        "Y": 5040.832,
+        "Z": -300.8
+      },
+      {
+        "Name": "Combat for 8 sigil (8)",
+        "X": 80.31909,
+        "Y": 3542.508,
+        "Z": -300.8
+      },
+      {
+        "Name": "Combat for 8 sigil (6)",
+        "X": 8280.191,
+        "Y": 4447.829,
+        "Z": -300.7998
+      }
+    ],
+    "Ways": [
+      {
+        "Name": "NV-LeyLineDoor_NewVic instance",
+        "Template": 1575172,
+        "Start": "",
+        "X": 10.5116,
+        "Y": -3841.982,
+        "Z": -249.302
+      }
+    ]
+  },
+  "Novus/NV_Z05_LaVilleRose": {
+    "Spots": [
+      {
+        "Name": "Target location-OutsideGallery",
+        "X": -4456.675,
+        "Y": 17836.83,
+        "Z": 288.2551
+      },
+      {
+        "Name": "Target location-OutsideBasstille",
+        "X": -10112.29,
+        "Y": 10639.09,
+        "Z": 253.396
+      },
+      {
+        "Name": "Target location-OutsideFirstEncounterHouse",
+        "X": 5668.042,
+        "Y": 12723.59,
+        "Z": 227.381
+      },
+      {
+        "Name": "Target location-Sournois",
+        "X": 388.4698,
+        "Y": 19273.9,
+        "Z": 288.2549
+      },
+      {
+        "Name": "Target location-Cafe",
+        "X": 422.5074,
+        "Y": 19263.82,
+        "Z": 288.2549
+      },
+      {
+        "Name": "Target location-2ndHouse",
+        "X": 6418.192,
+        "Y": 12536.22,
+        "Z": 227.381
+      },
+      {
+        "Name": "Target location-Island",
+        "X": 28931.46,
+        "Y": 76741,
+        "Z": -3346.997
+      },
+      {
+        "Name": "Target location-DingyBack",
+        "X": 4014.282,
+        "Y": 19035.39,
+        "Z": 256.1448
+      },
+      {
+        "Name": "Target location-OutsideBase",
+        "X": -3885.627,
+        "Y": 18273.83,
+        "Z": 288.2548
+      },
+      {
+        "Name": "Target location-OutsideTheater",
+        "X": -1623.361,
+        "Y": 17099.98,
+        "Z": 288.2548
+      },
+      {
+        "Name": "Target location-OutsideHall",
+        "X": -2487.193,
+        "Y": 16578.01,
+        "Z": 288.2545
+      },
+      {
+        "Name": "Target location-OutsideSournoisPas",
+        "X": 712.5435,
+        "Y": 18433.94,
+        "Z": 288.2546
+      },
+      {
+        "Name": "Target location-MaxineOffice",
+        "X": -1504.536,
+        "Y": 4549.782,
+        "Z": 250.5648
+      },
+      {
+        "Name": "Target location-NegotationChamber",
+        "X": -10076.32,
+        "Y": 9599.969,
+        "Z": 253.396
+      },
+      {
+        "Name": "From_NucleusGallery_FoM",
+        "X": 26778.17,
+        "Y": 78785.99,
+        "Z": -3199.006
+      },
+      {
+        "Name": "From SafeHouse",
+        "X": 3119.997,
+        "Y": 12000.5,
+        "Z": 227.381
+      },
+      {
+        "Name": "Start",
+        "X": 240.0924,
+        "Y": -3076.917,
+        "Z": 283.9623
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV_Standin_Megrim instance",
+        "Template": 1520452,
+        "X": -2415.494,
+        "Y": 3114.653,
+        "Z": 250.565
+      },
+      {
+        "Name": "NV_Standin_Fuzhi instance",
+        "Template": 1520454,
+        "X": 179.3083,
+        "Y": 18335.7,
+        "Z": 288.2547
+      },
+      {
+        "Name": "NV_StandIn_PingouinCitizen_01",
+        "Template": 1575124,
+        "X": -133.0952,
+        "Y": 5410.313,
+        "Z": 313.2102
+      },
+      {
+        "Name": "NV_Standin_Megrim_02",
+        "Template": 1575157,
+        "X": 407.0515,
+        "Y": 3890.764,
+        "Z": 250.5654
+      },
+      {
+        "Name": "NV_StandIn_TheManticore_Reveal",
+        "Template": 1575200,
+        "X": 27436.53,
+        "Y": 79197.44,
+        "Z": -3201.163
+      },
+      {
+        "Name": "NV_Standin_Dasein_QuakeCharmer_01 instance",
+        "Template": 1575047,
+        "X": -9923.041,
+        "Y": 11231.79,
+        "Z": 253.3961
+      },
+      {
+        "Name": "KM_StandIn_JudgeVeg instance",
+        "Template": 1608484,
+        "X": -8165.076,
+        "Y": 10550.05,
+        "Z": 253.3961
+      },
+      {
+        "Name": "MS-StandIn-StringCasterFuzhi-Dasein instance",
+        "Template": 1608246,
+        "X": 3464.554,
+        "Y": 11970.75,
+        "Z": 227.381
+      }
+    ],
+    "Circles": [
+      {
+        "Name": "Combat for 8 sigil",
+        "X": -4082.248,
+        "Y": 2674.251,
+        "Z": 250.5648
+      },
+      {
+        "Name": "Combat for 8 sigil (1)",
+        "X": -1139.428,
+        "Y": 3001.52,
+        "Z": 250.5643
+      },
+      {
+        "Name": "Combat for 8 sigil (2)",
+        "X": 1690.862,
+        "Y": 3790.526,
+        "Z": 250.5653
+      }
+    ],
+    "Ways": [
+      {
+        "Name": "NV-LeyLineDoor_LVR instance",
+        "Template": 1575149,
+        "Start": "",
+        "X": 404.1879,
+        "Y": -3761.848,
+        "Z": 315.1365
+      }
+    ]
+  },
+  "Novus/NV_Z06_NucleusGallery": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -50.77222,
+        "Y": -2189.857,
+        "Z": -65.65926
+      },
+      {
+        "Name": "From_LVR_FoM",
+        "X": 163.6477,
+        "Y": -1827.287,
+        "Z": -59.0026
+      },
+      {
+        "Name": "From_PN_FoM",
+        "X": -288.3826,
+        "Y": -2316.961,
+        "Z": -27.90278
+      },
+      {
+        "Name": "From_NV_FoM",
+        "X": 270.1487,
+        "Y": -3029.756,
+        "Z": -21.3098
+      },
+      {
+        "Name": "From_DuelingSpace",
+        "X": -176.2144,
+        "Y": -5549,
+        "Z": 20.71083
+      },
+      {
+        "Name": "From_LVR_FoM_02",
+        "X": 163.6477,
+        "Y": -1827.287,
+        "Z": -59.0026
+      },
+      {
+        "Name": "From_ManticoresPlan",
+        "X": 514.7087,
+        "Y": -5393.847,
+        "Z": 2.313888
+      },
+      {
+        "Name": "From_ManticoresMadness",
+        "X": -638.7378,
+        "Y": -5072.311,
+        "Z": -8.509135
+      },
+      {
+        "Name": "From_SoH_FoM",
+        "X": -319.2994,
+        "Y": -701.1858,
+        "Z": -53.72263
+      }
+    ],
+    "StandIns": [
+      {
+        "Name": "NV_Standin_Dasein_TungAk_01",
+        "Template": 1575039,
+        "X": -177.1822,
+        "Y": -4494.01,
+        "Z": -7.343591
+      },
+      {
+        "Name": "NV_Standin_Dasein_Maulwurf_01",
+        "Template": 1575044,
+        "X": 372.8247,
+        "Y": -3758.486,
+        "Z": 8.10925
+      },
+      {
+        "Name": "NV_Standin_Dasein_CopyQhat_01",
+        "Template": 1575045,
+        "X": -288.3626,
+        "Y": -3980.85,
+        "Z": -6.621705
+      },
+      {
+        "Name": "NV_Standin_Dasein_JudgeVeg_01",
+        "Template": 1575046,
+        "X": 560.1166,
+        "Y": -4943.812,
+        "Z": 21.47334
+      },
+      {
+        "Name": "NV_Standin_Dasein_QuakeCharmer_01",
+        "Template": 1575047,
+        "X": -1227.815,
+        "Y": -4294.356,
+        "Z": -23.61747
+      },
+      {
+        "Name": "NV_Standin_Dasein_Nana_01",
+        "Template": 1575048,
+        "X": 492.8607,
+        "Y": -5299.89,
+        "Z": -2.567961
+      },
+      {
+        "Name": "NV_Standin_Dasein_TungAk_01_A",
+        "Template": 1575039,
+        "X": -180.4234,
+        "Y": -806.3876,
+        "Z": -59.03065
+      },
+      {
+        "Name": "NV_Standin_Dasein_JudgeVeg_02",
+        "Template": 1575046,
+        "X": 964.9561,
+        "Y": -4591.666,
+        "Z": 15.72166
+      },
+      {
+        "Name": "NV_Standin_Dasein_CopyQhat_02",
+        "Template": 1575045,
+        "X": -838.5784,
+        "Y": -3806.87,
+        "Z": -24.50331
+      },
+      {
+        "Name": "NV_Standin_Dasein_Isobel_01",
+        "Template": 1575059,
+        "X": 944.5341,
+        "Y": -4153.703,
+        "Z": -11.3857
+      },
+      {
+        "Name": "NV_Standin_Dasein_Maxine_01",
+        "Template": 1575060,
+        "X": -766.4199,
+        "Y": -4114.972,
+        "Z": 4.460288
+      },
+      {
+        "Name": "NV_Standin_Dasein_Contessa_01",
+        "Template": 1575061,
+        "X": 1066.378,
+        "Y": -4546.45,
+        "Z": 15.02602
+      },
+      {
+        "Name": "NV_Standin_Dasein_Mario_01",
+        "Template": 1575062,
+        "X": -1376.714,
+        "Y": -4880.352,
+        "Z": -0.999845
+      },
+      {
+        "Name": "NV_Standin_Dasein_Manzana_01",
+        "Template": 1575063,
+        "X": 422.2054,
+        "Y": -4235.224,
+        "Z": 3.250978
+      },
+      {
+        "Name": "NV_Standin_Dasein_BabyPonce_01",
+        "Template": 1575064,
+        "X": -904.5605,
+        "Y": -5665.862,
+        "Z": 409.0402
+      },
+      {
+        "Name": "NV_Standin_Dasein_Nana_02",
+        "Template": 1575048,
+        "X": -33.86393,
+        "Y": -5488.117,
+        "Z": -2.005096
+      },
+      {
+        "Name": "NV_Standin_Dasein_Manzana_02",
+        "Template": 1575063,
+        "X": 243.5591,
+        "Y": -4248.149,
+        "Z": 2.386033
+      },
+      {
+        "Name": "NV_Standin_Dasein_CopyQhat_03",
+        "Template": 1575045,
+        "X": -130.8549,
+        "Y": -4453.249,
+        "Z": 5.747815
+      },
+      {
+        "Name": "NV_Standin_Dasein_Scion_01",
+        "Template": 1575076,
+        "X": -130.8549,
+        "Y": -4453.249,
+        "Z": 5.747815
+      },
+      {
+        "Name": "NV_Standin_Dasein_Rottingham_01",
+        "Template": 1575079,
+        "X": -261.4526,
+        "Y": -4167.203,
+        "Z": 0.2199736
+      },
+      {
+        "Name": "NV_Standin_Dasein_LemuriaFormB_01",
+        "Template": 1575080,
+        "X": -902.2252,
+        "Y": -5433.525,
+        "Z": -7.531491
+      }
+    ],
+    "Circles": [],
+    "Ways": []
+  },
+  "Novus/NV_Z07_DoomMoon": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": 11.21002,
+        "Y": -2115.614,
+        "Z": -3.027734
+      },
+      {
+        "Name": "From EngineeringWing",
+        "X": -1910.203,
+        "Y": 1250.578,
+        "Z": -14.97046
+      },
+      {
+        "Name": "From Bridge",
+        "X": -10.29387,
+        "Y": 159.9355,
+        "Z": -14.96541
+      },
+      {
+        "Name": "From WeaponsWing",
+        "X": 2088.908,
+        "Y": 932.7411,
+        "Z": -14.96632
+      }
+    ],
+    "StandIns": [],
+    "Circles": [],
+    "Ways": []
+  },
+  "Novus/NV_Z08_DaseinEstate": {
+    "Spots": [
+      {
+        "Name": "Start",
+        "X": -1454.709,
+        "Y": 490.1074,
+        "Z": 1146.806
+      },
+      {
+        "Name": "Target_From_Conatus",
+        "X": -1395.498,
+        "Y": 517.6779,
+        "Z": 1144.806
+      },
+      {
+        "Name": "Target location-FromMemories",
+        "X": -246.8565,
+        "Y": -5774.825,
+        "Z": 160.6769
+      }
+    ],
+    "StandIns": [],
+    "Circles": [],
+    "Ways": [
+      {
+        "Name": "NV-LeyLineDoor_Estate_2_Con instance",
+        "Template": 1634010,
+        "Start": "",
+        "X": -1816.568,
+        "Y": 322.1814,
+        "Z": 1149.902
+      }
+    ]
+  }
+}

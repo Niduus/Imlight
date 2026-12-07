@@ -40,7 +40,7 @@
                   "m_invisible": false,
                   "m_dialog": "WizQst17335E_00000012",
                   "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Moose_Manticore_A_NPC.dds",
-                  "m_soundFile": "|Sound_Dialogue|WorldData|Sound/Dialogue/The_Valet_NV-GALL_011.mp3",
+                  "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/The_Valet_NV-GALL_011.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
@@ -291,7 +291,7 @@
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
             "m_personaName": "",
-            "m_nameOverride": "Dasein G2 Tung Ak",
+            "m_nameOverride": "Tung-Ak",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
@@ -308,7 +308,7 @@
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
             "m_personaName": "",
-            "m_nameOverride": "Dasein G2 Isobel",
+            "m_nameOverride": "Isobel",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
@@ -325,7 +325,7 @@
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
             "m_personaName": "",
-            "m_nameOverride": "Dasein G2 Isobel",
+            "m_nameOverride": "Isobel",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
@@ -342,7 +342,7 @@
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
             "m_personaName": "",
-            "m_nameOverride": "Dasein G2 Maxine",
+            "m_nameOverride": "Dasein",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
@@ -359,7 +359,7 @@
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
             "m_personaName": "",
-            "m_nameOverride": "Dasein G2 Nana",
+            "m_nameOverride": "Nana",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
@@ -376,7 +376,7 @@
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
             "m_personaName": "",
-            "m_nameOverride": "Dasein G2 Judge Veg",
+            "m_nameOverride": "Judge Veg",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
@@ -393,7 +393,7 @@
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
             "m_personaName": "",
-            "m_nameOverride": "Dasein G2 Copy Qhat",
+            "m_nameOverride": "Copy Qhat",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
@@ -410,7 +410,7 @@
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
             "m_personaName": "",
-            "m_nameOverride": "Dasein G2 Copy Qhat",
+            "m_nameOverride": "Copy Qhat",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,

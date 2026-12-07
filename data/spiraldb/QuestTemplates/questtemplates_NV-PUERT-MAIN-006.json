@@ -40,7 +40,7 @@
                   "m_invisible": false,
                   "m_dialog": "WizQst17D611_00000003",
                   "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Monkey_Monquistador_A_MOB.dds",
-                  "m_soundFile": "|Sound_Dialogue|WorldData|Sound/Dialogue/Monquistan_Fortress_Guard_NV-PUERT_001.mp3",
+                  "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Monquistan_Fortress_Guard_NV-PUERT_001.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
@@ -107,7 +107,7 @@
                   "m_invisible": false,
                   "m_dialog": "WizQst17D611_00000004",
                   "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Monkey_Monquistador_A_NPC.dds",
-                  "m_soundFile": "|Sound_Dialogue|WorldData|Sound/Dialogue/Monquistan_Fortress_Guard_NV-PUERT_002.mp3",
+                  "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Monquistan_Fortress_Guard_NV-PUERT_002.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
@@ -163,7 +163,22 @@
                   "m_meetsRequirements": true,
                   "m_secondaryCameraInitalDelay": 0,
                   "m_displayButtonsOnTimedDialog": false
-                },
+                }
+              ]
+            }
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 1
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
+            "m_dialogPrefix": "",
+            "m_activePersona": "",
+            "m_registryEntry": "",
+            "m_dialog": {
+              "m_dialogTag": "Hyperlink",
+              "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                   "m_personaName": "",
@@ -174,7 +189,7 @@
                   "m_invisible": false,
                   "m_dialog": "WizQst17D611_00000005",
                   "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_PonceYoung_A_NPC.dds",
-                  "m_soundFile": "|Sound_Dialogue|WorldData|Sound/Dialogue/Ponce_de_Gibbon_NV-PUERT_042.mp3",
+                  "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Ponce_de_Gibbon_NV-PUERT_042.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
@@ -234,14 +249,14 @@
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                   "m_personaName": "",
-                  "m_nameOverride": "Monquistan Lieutenant",
+                  "m_nameOverride": "Lieutenant",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
                   "m_maxTimeSeconds": -1,
                   "m_invisible": false,
                   "m_dialog": "WizQst17D611_00000006",
                   "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Monkey_SoldierBoss_B_MOB.dds",
-                  "m_soundFile": "|Sound_Dialogue|WorldData|Sound/Dialogue/Monquistan_Lieutenant_NV-PUERT_001.mp3",
+                  "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Monquistan_Lieutenant_NV-PUERT_001.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
@@ -308,7 +323,7 @@
                   "m_invisible": false,
                   "m_dialog": "WizQst17D611_00000007",
                   "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_PonceYoung_A_NPC.dds",
-                  "m_soundFile": "|Sound_Dialogue|WorldData|Sound/Dialogue/Ponce_de_Gibbon_NV-PUERT_043.mp3",
+                  "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Ponce_de_Gibbon_NV-PUERT_043.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
@@ -368,14 +383,14 @@
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                   "m_personaName": "",
-                  "m_nameOverride": "Monquistan Lieutenant",
+                  "m_nameOverride": "Lieutenant",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
                   "m_maxTimeSeconds": -1,
                   "m_invisible": false,
                   "m_dialog": "WizQst17D611_00000008",
                   "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Monkey_SoldierBoss_B_MOB.dds",
-                  "m_soundFile": "|Sound_Dialogue|WorldData|Sound/Dialogue/Monquistan_Lieutenant_NV-PUERT_002.mp3",
+                  "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Monquistan_Lieutenant_NV-PUERT_002.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,

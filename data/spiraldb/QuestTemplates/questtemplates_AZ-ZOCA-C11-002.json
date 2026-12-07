@@ -2,13 +2,13 @@
   "$type": "Imcodec.ObjectProperty.TypeCache.QuestTemplate, Imcodec.ObjectProperty",
   "m_questName": "AZ-ZOCA-C11-002",
   "m_questNameID": 0,
-  "m_questTitle": "Hollow at the Core",
+  "m_questTitle": "QuestTitle_9D0E1",
   "m_questInfo": "",
   "m_questPrep": "",
   "m_questUnderway": "",
   "m_questComplete": "",
   "m_startGoals": [
-    "1_WizardQuestGoalsExplore"
+    "Goal"
   ],
   "m_goals": [
     {
@@ -17,8 +17,8 @@
       "m_zoneTag": "Azteca/Interiors/AZ_Z01_JuraPalace_Room01",
       "m_proximityTag": "Enter_Activator Volume AZ-ZOCA-C11-002 Goal 0",
       "m_zoneExit": false,
-      "m_goalName": "1_WizardQuestGoalsExplore",
-      "m_goalNameID": 2559431,
+      "m_goalName": "Goal",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Explore",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -62,7 +62,7 @@
                   "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -84,7 +84,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -115,18 +115,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Jura Palace",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst9D0E1_00000020",
         "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "Three Points",
+      "m_locationName": "ZoneLocName_643341",
       "m_displayImage1": "GUI/QuestButtons/Location_AZ_01_Jura_Palace.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_AZ_3Points_JuraPalace"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -142,15 +141,12 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "AZ-3POINTS-NPC14.AdjRef",
-        "AZ-PalaceGuard02.AdjRef",
-        "AZ-PalaceGuard03.AdjRef",
-        "AZ-PalaceGuard04.AdjRef"
+        "AZ-PalaceGuard01.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "2_WizardQuestGoals00000006",
-      "m_goalNameID": 572984775,
-      "m_goalTitle": "WizardQuestGoals_00000006",
+      "m_goalName": "Goal 1",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000084",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
@@ -193,22 +189,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Jura Palace Guard",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst9D0E1_00000003",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "Three Points",
+      "m_locationName": "ZoneLocName_643341",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Raptor_Warrior_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "AZ-3POINTS-NPC14",
-        "AZ-PalaceGuard02",
-        "AZ-PalaceGuard03",
-        "AZ-PalaceGuard04"
+        "AZ_JuraPalaceCage01",
+        "Ddl_AZ_3Points_JuraGuard"
       ],
       "m_genericEvents": [
         "AZ_JuraPalaceCage01"
@@ -227,15 +218,12 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "AZ-3POINTS-NPC14.AdjRef",
-        "AZ-PalaceGuard02.AdjRef",
-        "AZ-PalaceGuard03.AdjRef",
-        "AZ-PalaceGuard04.AdjRef"
+        "AZ-PalaceGuard02.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "3_WizardQuestGoals00000006",
-      "m_goalNameID": 572984771,
-      "m_goalTitle": "WizardQuestGoals_00000006",
+      "m_goalName": "Goal 10",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000372",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
@@ -278,22 +266,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Jura Palace Guard",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst9D0E1_00000003",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "Three Points",
+      "m_locationName": "ZoneLocName_643341",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Raptor_Warrior_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "AZ-3POINTS-NPC14",
-        "AZ-PalaceGuard02",
-        "AZ-PalaceGuard03",
-        "AZ-PalaceGuard04"
+        "AZ_JuraPalaceCage02",
+        "Ddl_AZ_3Points_JuraGuard"
       ],
       "m_genericEvents": [
         "AZ_JuraPalaceCage02"
@@ -312,15 +295,12 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "AZ-3POINTS-NPC14.AdjRef",
-        "AZ-PalaceGuard02.AdjRef",
-        "AZ-PalaceGuard03.AdjRef",
-        "AZ-PalaceGuard04.AdjRef"
+        "AZ-PalaceGuard03.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "4_WizardQuestGoals00000006",
-      "m_goalNameID": 841420231,
-      "m_goalTitle": "WizardQuestGoals_00000006",
+      "m_goalName": "Goal 9",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000372",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
@@ -363,22 +343,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Jura Palace Guard",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst9D0E1_00000003",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "Three Points",
+      "m_locationName": "ZoneLocName_643341",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Raptor_Warrior_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "AZ-3POINTS-NPC14",
-        "AZ-PalaceGuard02",
-        "AZ-PalaceGuard03",
-        "AZ-PalaceGuard04"
+        "AZ_JuraPalaceCage03",
+        "Ddl_AZ_3Points_JuraGuard"
       ],
       "m_genericEvents": [
         "AZ_JuraPalaceCage03"
@@ -397,15 +372,12 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "AZ-3POINTS-NPC14.AdjRef",
-        "AZ-PalaceGuard02.AdjRef",
-        "AZ-PalaceGuard03.AdjRef",
         "AZ-PalaceGuard04.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "5_WizardQuestGoals00000006",
-      "m_goalNameID": 807865799,
-      "m_goalTitle": "WizardQuestGoals_00000006",
+      "m_goalName": "Goal 8",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000084",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
@@ -448,22 +420,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Jura Palace Guard",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst9D0E1_00000003",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "Three Points",
+      "m_locationName": "ZoneLocName_643341",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Raptor_Warrior_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "AZ-3POINTS-NPC14",
-        "AZ-PalaceGuard02",
-        "AZ-PalaceGuard03",
-        "AZ-PalaceGuard04"
+        "AZ_JuraPalaceCage04",
+        "Ddl_AZ_3Points_JuraGuard"
       ],
       "m_genericEvents": [
         "AZ_JuraPalaceCage04"
@@ -483,28 +450,18 @@
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
       "m_personaName": "AZ-3POINTS-NPC14_Persona",
       "m_usePatron": false,
-      "m_goalName": "6_WizardQuestGoalsTalkNPC",
-      "m_goalNameID": 606539207,
+      "m_goalName": "Goal 2",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Three Points",
+      "m_locationName": "ZoneLocName_643341",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Raptor_Warrior_A_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_AZ_3Points_JuraGuard"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -513,22 +470,22 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                 "m_personaName": "AZ-3POINTS-NPC14_Persona",
-                "m_nameOverride": "Jura Palace Guard",
+                "m_nameOverride": "WizQst9D0E1_00000003",
                 "m_nameSTKey": "",
                 "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
+                "m_maxTimeSeconds": -1,
                 "m_invisible": false,
-                "m_dialog": "The King was taken into his Private Chamber by Yacate Farwalker and the Umbra Legion! We can\u0027t reach them until the fire is out!",
-                "m_picture": "GUI/NpcPortraits/Portrait_Raptor_Warrior_A_NPC.dds",
+                "m_dialog": "WizQst9D0E1_00000004",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/PalaceGuardCaptain_AZT_01.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 643298,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -540,7 +497,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -585,17 +542,17 @@
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                 "m_personaName": "AZ-3POINTS-NPC14_Persona",
-                "m_nameOverride": "Jura Palace Guard",
+                "m_nameOverride": "WizQst9D0E1_00000003",
                 "m_nameSTKey": "",
                 "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
+                "m_maxTimeSeconds": -1,
                 "m_invisible": false,
-                "m_dialog": "Turn on the fountains to douse the flames!",
-                "m_picture": "GUI/NpcPortraits/Portrait_Raptor_Warrior_A_NPC.dds",
+                "m_dialog": "WizQst9D0E1_00000005",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/PalaceGuardCaptain_AZT_02.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 643298,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -607,7 +564,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -670,15 +627,102 @@
       "m_itemAdjectives": [
         "AZ-FountainJuraPalace.AdjRef"
       ],
-      "m_itemTotal": 1,
-      "m_goalName": "7_WizardQuestGoalsUseItem",
-      "m_goalNameID": 640093639,
+      "m_itemTotal": 4,
+      "m_goalName": "Goal 3",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_UseItem",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
       "m_completeResults": {
         "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
+            "m_dialogPrefix": "",
+            "m_activePersona": "",
+            "m_registryEntry": "",
+            "m_dialog": {
+              "m_dialogTag": "Hyperlink",
+              "m_dialogEntries": [
+                {
+                  "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                  "m_personaName": "",
+                  "m_nameOverride": "WizQst9D0E1_00000007",
+                  "m_nameSTKey": "",
+                  "m_guiDisplay": "",
+                  "m_maxTimeSeconds": -1,
+                  "m_invisible": false,
+                  "m_dialog": "WizQst9D0E1_00000006",
+                  "m_picture": "GUI/NpcPortraits/Portrait_Raptor_Warrior_A_NPC.dds",
+                  "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/PalaceGuardCaptain_AZT_03.mp3",
+                  "m_action": "",
+                  "m_dialogEvent": "",
+                  "m_actorTemplateID": 0,
+                  "m_cameraName": "LOCATION",
+                  "m_interpolationDuration": 0,
+                  "m_cameraOffsetX": 1126.933,
+                  "m_cameraOffsetY": -2279.776,
+                  "m_cameraOffsetZ": 1290.584,
+                  "m_pitch": 0.4373036,
+                  "m_yaw": -0.6347422,
+                  "m_roll": -1.192093E-07,
+                  "m_cameraShakeType": "",
+                  "m_cameraShakeDuration": 0,
+                  "m_cameraShakeAmplitude": 0,
+                  "m_bypassCameraOnReview": true,
+                  "m_cameraZoneName": "",
+                  "m_duration": 0,
+                  "m_delay": 0,
+                  "m_cameraHidePlayers": 0,
+                  "m_walkAwayNpcTemplateID": 0,
+                  "m_walkAwayExitDirectionInDegrees": 0,
+                  "m_walkAwayFadeTime": 0,
+                  "m_walkAwayUseCurrentFacing": false,
+                  "m_standInPlayerTag": "",
+                  "m_fadeOutCamera": false,
+                  "m_snapCameraToPlayerAtExit": false,
+                  "m_secondaryCameraName": "",
+                  "m_secondaryInterpolationDuration": 0,
+                  "m_npcStandInList": [],
+                  "m_dialogAnimationList": [],
+                  "m_dialogTurningList": [],
+                  "m_npcYawOffsetInDegrees": 0,
+                  "m_allowPlayerToMove": false,
+                  "m_soundEffectFile": "",
+                  "m_musicFile": "",
+                  "m_nonStackableMusic": false,
+                  "m_nonRepeatableMusic": false,
+                  "m_playMusicAtSFXVolume": false,
+                  "m_soundEffectDelay": 0,
+                  "m_musicDelay": 0,
+                  "m_musicFadeTime": 0,
+                  "m_dontReleaseCameraAtExit": false,
+                  "m_disableBackButton": false,
+                  "m_enableExitButton": false,
+                  "m_cameraFadeType": "",
+                  "m_cameraFadeTime": 0,
+                  "m_idleAnimation": "",
+                  "m_spamTime": 0,
+                  "m_playSoundIfSpamming": false,
+                  "m_playMusicIfSpamming": false,
+                  "m_stopMusicFadeTime": 0,
+                  "m_restartMusicFadeTime": 0,
+                  "m_meetsRequirements": false,
+                  "m_secondaryCameraInitalDelay": 0,
+                  "m_displayButtonsOnTimedDialog": false
+                }
+              ],
+              "m_madlibs": [],
+              "m_dialogEvents": [],
+              "m_noAggroWhileDialogIsUp": false,
+              "m_noAggroNoDelay": false
+            },
+            "m_randomDialog": false,
+            "m_quest": "",
+            "m_broadcastToZone": false,
+            "m_displayInQuestList": false,
+            "m_oneShot": false
+          },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.ResAddDynaMod, Imcodec.ObjectProperty",
             "m_dynaModClientTag": "To AZ_Z00_JuraPalace_Room02",
@@ -833,110 +877,21 @@
             "m_zoneName": "Azteca/Interiors/AZ_Z01_JuraPalace_Room01",
             "m_bShowsObject": false,
             "m_persist": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
-            "m_dialogPrefix": "",
-            "m_activePersona": "",
-            "m_registryEntry": "",
-            "m_dialog": {
-              "m_dialogTag": "Hyperlink",
-              "m_dialogEntries": [
-                {
-                  "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "",
-                  "m_nameOverride": "WizQst9D0E1_00000007",
-                  "m_nameSTKey": "",
-                  "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
-                  "m_invisible": false,
-                  "m_dialog": "WizQst9D0E1_00000006",
-                  "m_picture": "GUI/NpcPortraits/Portrait_Raptor_Warrior_A_NPC.dds",
-                  "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/PalaceGuardCaptain_AZT_03.mp3",
-                  "m_action": "",
-                  "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
-                  "m_interpolationDuration": 0,
-                  "m_cameraOffsetX": 1126.933,
-                  "m_cameraOffsetY": -2279.776,
-                  "m_cameraOffsetZ": 1290.584,
-                  "m_pitch": 0.4373036,
-                  "m_yaw": -0.6347422,
-                  "m_roll": -1.192093E-07,
-                  "m_cameraShakeType": "",
-                  "m_cameraShakeDuration": 0,
-                  "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "",
-                  "m_duration": 0,
-                  "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
-                  "m_walkAwayNpcTemplateID": 0,
-                  "m_walkAwayExitDirectionInDegrees": 0,
-                  "m_walkAwayFadeTime": 0,
-                  "m_walkAwayUseCurrentFacing": false,
-                  "m_standInPlayerTag": "",
-                  "m_fadeOutCamera": false,
-                  "m_snapCameraToPlayerAtExit": false,
-                  "m_secondaryCameraName": "",
-                  "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [],
-                  "m_dialogAnimationList": [],
-                  "m_dialogTurningList": [],
-                  "m_npcYawOffsetInDegrees": 0,
-                  "m_allowPlayerToMove": false,
-                  "m_soundEffectFile": "",
-                  "m_musicFile": "",
-                  "m_nonStackableMusic": false,
-                  "m_nonRepeatableMusic": false,
-                  "m_playMusicAtSFXVolume": false,
-                  "m_soundEffectDelay": 0,
-                  "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
-                  "m_dontReleaseCameraAtExit": false,
-                  "m_disableBackButton": false,
-                  "m_enableExitButton": false,
-                  "m_cameraFadeType": "",
-                  "m_cameraFadeTime": 0,
-                  "m_idleAnimation": "",
-                  "m_spamTime": 0,
-                  "m_playSoundIfSpamming": false,
-                  "m_playMusicIfSpamming": false,
-                  "m_stopMusicFadeTime": 0,
-                  "m_restartMusicFadeTime": 0,
-                  "m_meetsRequirements": false,
-                  "m_secondaryCameraInitalDelay": 0,
-                  "m_displayButtonsOnTimedDialog": false
-                }
-              ],
-              "m_madlibs": [],
-              "m_dialogEvents": [],
-              "m_noAggroWhileDialogIsUp": false,
-              "m_noAggroNoDelay": false
-            },
-            "m_randomDialog": false,
-            "m_quest": "",
-            "m_broadcastToZone": false,
-            "m_displayInQuestList": false,
-            "m_oneShot": false
           }
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Fountain",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst9D0E1_00000021",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "Three Points",
+      "m_locationName": "ZoneLocName_643341",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_AZ_JuraFountains.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "AZ-FountainJuraPalace"
+        "AZ-FountainJuraPalace",
+        "Ddl_AZ_3Points_Jurafountain"
       ],
       "m_genericEvents": [
         "AZ-FountainJuraPalace"
@@ -958,9 +913,9 @@
       "m_zoneTag": "Azteca/Interiors/AZ_Z01_JuraPalace_Room02",
       "m_proximityTag": "Enter_Activator Volume AZ-ZOCA-C11-002 Goal 4",
       "m_zoneExit": false,
-      "m_goalName": "8_WizardQuestGoals00000022",
-      "m_goalNameID": 673648071,
-      "m_goalTitle": "WizardQuestGoals_00000022",
+      "m_goalName": "Goal 4",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000102",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
@@ -1003,7 +958,7 @@
                   "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -1025,7 +980,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -1070,7 +1025,7 @@
                   "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -1092,7 +1047,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -1137,7 +1092,7 @@
                   "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -1159,7 +1114,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -1204,7 +1159,7 @@
                   "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -1226,7 +1181,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -1271,7 +1226,7 @@
                   "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -1293,7 +1248,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -1324,18 +1279,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Yacate Farwalker",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst9D0E1_00000019",
         "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "Chamber of the King",
+      "m_locationName": "ZoneLocName_643351",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Raptor_King_A_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_AZ_3Points_Axaya"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -1355,18 +1309,14 @@
       ],
       "m_bountyTotal": 2,
       "m_bountyType": "BT_MOB_KILL",
-      "m_goalName": "9_WizardQuestGoalsKill",
-      "m_goalNameID": 707202503,
+      "m_goalName": "Goal 5",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
       "m_completeResults": {
         "m_results": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
-            "m_secondsToWait": 2
-          },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
             "m_dialogPrefix": "",
@@ -1404,7 +1354,7 @@
                   "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -1426,7 +1376,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -1459,16 +1409,15 @@
       "m_tallyCounter": {
         "m_percentChance": 100,
         "m_descriptor": "",
-        "m_descriptor2": "Goliath Lasher",
-        "m_count": 2,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_descriptor2": "WizardMobs_00001352",
+        "m_count": 1
       },
-      "m_locationName": "Chamber of the King",
+      "m_locationName": "ZoneLocName_643351",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Goliath_Crusher_E_MOB.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_AZ_3Points_GoliathLasher"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -1484,17 +1433,12 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "AZ_Cacoon_Cage.AdjRef",
-        "AZ_Cacoon_Cage2.AdjRef",
-        "AZ_Cacoon_Cage3.AdjRef",
-        "AZ_Cacoon_Cage4.AdjRef",
-        "AZ_Cacoon_Cage5.AdjRef",
         "AZ_JuraPalaceCage_forKing.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "10_WizardQuestGoals00000006",
-      "m_goalNameID": 1646726595,
-      "m_goalTitle": "WizardQuestGoals_00000006",
+      "m_goalName": "Goal 11",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000084",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
@@ -1507,26 +1451,6 @@
             "m_useQuestAsOriginator": false,
             "m_dynaModState": "",
             "m_zoneName": "Azteca/Interiors/AZ_Z01_JuraPalace_Room02",
-            "m_bShowsObject": false,
-            "m_persist": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResRemoveDynaMod, Imcodec.ObjectProperty",
-            "m_dynaModClientTag": "AZ-3POINTS-NPC03 instance",
-            "m_useQuestAsOriginator": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResRemoveDynaMod, Imcodec.ObjectProperty",
-            "m_dynaModClientTag": "AZ-QuestLight-KingsChamber",
-            "m_useQuestAsOriginator": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResAddDynaMod, Imcodec.ObjectProperty",
-            "m_dynaModClientTag": "AZ-QuestLight-KingsChamber",
-            "m_dynaModRemove": false,
-            "m_useQuestAsOriginator": false,
-            "m_dynaModState": "On",
-            "m_zoneName": "Azteca/Interiors/AZ_Z01_JuraPalace_Room01",
             "m_bShowsObject": false,
             "m_persist": false
           },
@@ -1552,22 +1476,22 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
-                  "m_interpolationDuration": 1,
-                  "m_cameraOffsetX": 289.3058,
-                  "m_cameraOffsetY": 902.2079,
-                  "m_cameraOffsetZ": 378.3035,
-                  "m_pitch": 0.5278816,
-                  "m_yaw": -1.163598,
+                  "m_cameraName": "",
+                  "m_interpolationDuration": 0,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Azteca/Interiors/AZ_Z01_JuraPalace_Room02",
+                  "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -1589,7 +1513,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -1634,11 +1558,11 @@
                   "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
-                  "m_walkAwayNpcTemplateID": 643262,
-                  "m_walkAwayExitDirectionInDegrees": 20,
+                  "m_cameraHidePlayers": 0,
+                  "m_walkAwayNpcTemplateID": 0,
+                  "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
-                  "m_walkAwayUseCurrentFacing": true,
+                  "m_walkAwayUseCurrentFacing": false,
                   "m_standInPlayerTag": "",
                   "m_fadeOutCamera": false,
                   "m_snapCameraToPlayerAtExit": false,
@@ -1656,7 +1580,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -1683,28 +1607,41 @@
             "m_broadcastToZone": false,
             "m_displayInQuestList": false,
             "m_oneShot": false
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResRemoveDynaMod, Imcodec.ObjectProperty",
+            "m_dynaModClientTag": "AZ-3POINTS-NPC03 instance",
+            "m_useQuestAsOriginator": false
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResRemoveDynaMod, Imcodec.ObjectProperty",
+            "m_dynaModClientTag": "AZ-QuestLight-KingsChamber",
+            "m_useQuestAsOriginator": false
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResAddDynaMod, Imcodec.ObjectProperty",
+            "m_dynaModClientTag": "AZ-QuestLight-KingsChamber",
+            "m_dynaModRemove": false,
+            "m_useQuestAsOriginator": false,
+            "m_dynaModState": "On",
+            "m_zoneName": "Azteca/Interiors/AZ_Z01_JuraPalace_Room01",
+            "m_bShowsObject": false,
+            "m_persist": false
           }
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Web Cocoon",
+        "m_percentChance": 100,
+        "m_descriptor": "WizardGameObjects_00000558",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "Chamber of the King",
+      "m_locationName": "ZoneLocName_643351",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_AZ_Spider_Web_Cage.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "AZ_Cacoon_Cage",
-        "AZ_Cacoon_Cage2",
-        "AZ_Cacoon_Cage3",
-        "AZ_Cacoon_Cage4",
-        "AZ_Cacoon_Cage5",
-        "AZ_JuraPalaceCage_forKing"
+        "AZ_JuraPalaceCageKing",
+        "Ddl_AZ_3Points_Axaya"
       ],
       "m_genericEvents": [
         "AZ_JuraPalaceCageKing"
@@ -1724,8 +1661,8 @@
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
       "m_personaName": "AZ-3POINTS-NPC03_Persona",
       "m_usePatron": false,
-      "m_goalName": "11_WizardQuestGoalsTalkNPC",
-      "m_goalNameID": 740756935,
+      "m_goalName": "Goal 6",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -1759,19 +1696,12 @@
           }
         ]
       },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Three Points",
+      "m_locationName": "ZoneLocName_643341",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Raptor_King_A_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_AZ_3Points_Axaya"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -1780,7 +1710,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1788,14 +1718,14 @@
                 "m_nameOverride": "",
                 "m_nameSTKey": "",
                 "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
+                "m_maxTimeSeconds": -1,
                 "m_invisible": false,
-                "m_dialog": "You have come. Good.",
-                "m_picture": "GUI/NpcPortraits/Portrait_Raptor_King_A_NPC.dds",
+                "m_dialog": "WizQst9D0E1_00000018",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/AxayaKnifemoon_AZT_27.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 643262,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -1807,7 +1737,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -2066,165 +1996,114 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ResDropTable, Imcodec.ObjectProperty",
         "m_tableName": "AZ-ZOCA-C11-002",
         "m_maxRolls": 0
-      },
-      {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ResItemLoot, Imcodec.ObjectProperty",
-        "m_itemTemplateID": 730335,
-        "m_ignoreBankLimit": false,
-        "m_zoneLevelMin": 0,
-        "m_zoneLevelMax": 0,
-        "m_sendLootMessage": false,
-        "m_sourceType": ""
       }
     ]
-  },
-  "m_requirements": {
-    "m_requirements": [
-      {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
-        "m_entryName": "Complete",
-        "m_displayName": "",
-        "m_isQuestRegistry": true,
-        "m_questName": "AZ-ZOCA-C11-001",
-        "m_applyNOT": false,
-        "m_operator": "ROP_AND"
-      }
-    ],
-    "m_applyNOT": false,
-    "m_operator": "ROP_AND"
   },
   "m_prepAlways": false,
   "m_clientTags": [],
   "m_goalLogic": [
     {
       "m_goalsAND": [
-        "1_WizardQuestGoalsExplore"
+        "Goal"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "2_WizardQuestGoals00000006"
+        "Goal 1",
+        "Goal 10",
+        "Goal 9",
+        "Goal 8"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "2_WizardQuestGoals00000006"
+        "Goal 8",
+        "Goal 9",
+        "Goal 10",
+        "Goal 1"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "3_WizardQuestGoals00000006"
+        "Goal 2"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "3_WizardQuestGoals00000006"
+        "Goal 2"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "4_WizardQuestGoals00000006"
+        "Goal 3"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "4_WizardQuestGoals00000006"
+        "Goal 3"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "5_WizardQuestGoals00000006"
+        "Goal 4"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "5_WizardQuestGoals00000006"
+        "Goal 4"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "6_WizardQuestGoalsTalkNPC"
+        "Goal 5"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "6_WizardQuestGoalsTalkNPC"
+        "Goal 5"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "7_WizardQuestGoalsUseItem"
+        "Goal 11"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "7_WizardQuestGoalsUseItem"
+        "Goal 11"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "8_WizardQuestGoals00000022"
+        "Goal 6"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "8_WizardQuestGoals00000022"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "9_WizardQuestGoalsKill"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "9_WizardQuestGoalsKill"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "10_WizardQuestGoals00000006"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "10_WizardQuestGoals00000006"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "11_WizardQuestGoalsTalkNPC"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "11_WizardQuestGoalsTalkNPC"
+        "Goal 6"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [],
       "m_completeQuest": true,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     }
   ],
-  "m_questLevel": 81,
-  "m_questRepeat": 0,
+  "m_questLevel": 1,
+  "m_questRepeat": 1,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
   "m_dialogList": {
     "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
     "m_dialogs": [
       {
-        "m_dialogTag": "Prep",
+        "m_dialogTag": "Underway",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2232,14 +2111,14 @@
             "m_nameOverride": "",
             "m_nameSTKey": "",
             "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
+            "m_maxTimeSeconds": -1,
             "m_invisible": false,
-            "m_dialog": "Quickly, fly to the Jura Palace and deal with Yacate Farwalker! Save King Axaya Knifemoon from the Shadow Queen\u0027s minion!",
+            "m_dialog": "WizQst9D0E1_00000000",
             "m_picture": "",
-            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/PacalRedmask_AZT_47.mp3",
+            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/PacalRedmask_AZT_48.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 643253,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -2251,7 +2130,7 @@
             "m_cameraShakeType": "",
             "m_cameraShakeDuration": 0,
             "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
+            "m_bypassCameraOnReview": true,
             "m_cameraZoneName": "",
             "m_duration": 0,
             "m_delay": 0,
@@ -2300,7 +2179,7 @@
         "m_noAggroNoDelay": false
       },
       {
-        "m_dialogTag": "Underway",
+        "m_dialogTag": "QuestInfo",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2308,14 +2187,14 @@
             "m_nameOverride": "",
             "m_nameSTKey": "",
             "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
+            "m_maxTimeSeconds": -1,
             "m_invisible": false,
-            "m_dialog": "Quickly, Magician, fly to the Jura Palace and save King Axaya Knifemoon from Yacate Farwalker!",
+            "m_dialog": "WizQst9D0E1_00000001",
             "m_picture": "",
-            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/PacalRedmask_AZT_48.mp3",
+            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/PacalRedmask_AZT_47.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 643253,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -2327,7 +2206,7 @@
             "m_cameraShakeType": "",
             "m_cameraShakeDuration": 0,
             "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
+            "m_bypassCameraOnReview": true,
             "m_cameraZoneName": "",
             "m_duration": 0,
             "m_delay": 0,

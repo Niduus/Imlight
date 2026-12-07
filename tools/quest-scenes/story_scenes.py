@@ -18,7 +18,7 @@ For each record with scene lines this:
   * gives voice paths the game's file prefix ("|Sound_Dialogue_DM|WorldData|"), the lines it adds and those the quest
     already had (Wizard404 records leave it out).
 
-Usage: python story_scenes.py <Server folder> <wizard404 raw folder> <out folder> [--only <regex>]
+Usage: python story_scenes.py <Server folder> <wizard404 raw folder> <out folder> [--only <regex>] [--keep-steps]
 Writes changed quest files to <out>\QuestTemplates and a report; never writes into the server.
 """
 import csv
@@ -156,7 +156,7 @@ def chain(goals):
 
 def scenes_of(dialog_list, step_of_gid):
     """The record's scene lines as scenes, each with the step index it must come after (-1: the start)."""
-    scenes, after, current, last_mobile, last_number = [], -1, None, None, 0
+    scenes, after, current, last_mobile, last_number, recent = [], -1, None, None, 0, []
     for line in dialog_list:
         stage = line.get("stage")
         if stage != "ambient":
@@ -168,13 +168,18 @@ def scenes_of(dialog_list, step_of_gid):
             continue  # an object's own prompt ("Show to Commander Ahk'To?"): no speaker, no voice
         # A new scene where the speaking object changes (or starts or stops being recorded), or where the line numbers
         # jump: the lines of one scene are written one after another.
+        # Also where someone speaks who has not in the last three lines: a run with no speaking object recorded can be
+        # several scenes (LM-HEAP-MAIN-011's door, the club inside and the Wellspring were one scene on its first step).
         mobile = line.get("mobile_id")
         number = int(line.get("dialog_key", "_0").rsplit("_", 1)[-1] or 0)
-        if current is None or mobile != last_mobile or abs(number - last_number) > 3:
+        who = line.get("persona_id") or line.get("persona_key") or line.get("persona") or ""
+        newcomer = current is not None and len(current["lines"]) >= 2 and who not in recent
+        if current is None or mobile != last_mobile or abs(number - last_number) > 3 or newcomer:
             current = {"after": after, "lines": []}
             scenes.append(current)
         current["lines"].append(line)
         last_mobile, last_number = mobile, number
+        recent = (recent + [who])[-3:]
     return scenes
 
 
@@ -226,6 +231,10 @@ def self_check():
     s = scenes_of([{"stage": "quest_info"}, line(1), line(2), line(3, 7), line(4, 7), line(21, 7),
                    {"stage": "ambient", "mobile_id": 3}, {"stage": "completion", "goal_gid": 9}, line(22, p=None) | {"persona": "b"}], {9: 2})
     assert [(x["after"], len(x["lines"])) for x in s] == [(-1, 2), (-1, 2), (-1, 1), (2, 1)], s
+    talk = lambda k, who: {"stage": "ambient", "persona": who, "mobile_id": None, "dialog_key": f"WizQst1_{k:08d}"}
+    club = scenes_of([talk(3, "Bouncer"), talk(4, "Shadoe"), talk(5, "Bouncer"), talk(6, "Eye"), talk(7, "Eye"),
+                      talk(14, "Dasein"), talk(15, "Dasein"), talk(16, "Eye"), talk(17, "Dasein")], {})
+    assert [[int(l["dialog_key"][-2:]) for l in c["lines"]] for c in club] == [[3, 4, 5], [6, 7], [14, 15, 16, 17]], club
     assert [c["m_completeQuest"] for c in chain([{"m_goalName": "a"}, {"m_goalName": "b"}])] == [False, True]
 
 
@@ -233,6 +242,8 @@ def main():
     self_check()
     server, raw, out = sys.argv[1:4]
     only = re.compile(sys.argv[sys.argv.index("--only") + 1]) if "--only" in sys.argv else None
+    # --keep-steps: scenes only, the quests' steps as they are (already rebuilt by rebuild_steps.py and reorder_steps.py).
+    keep_steps = "--keep-steps" in sys.argv
     qdir = os.path.join(server, "spiraldb-extra", "QuestTemplates")
     started = time.time()
 
@@ -270,7 +281,9 @@ def main():
         if not any(x.get("stage") == "ambient" for x in dialog):
             continue
         tid, code = str(pd.get("template_id")), pd.get("object_name") or ""
-        name = next((c for c in (f"{code.split('-')[0]}-W404-{tid}", code, by_hash.get(int(tid) if tid.isdigit() else -1))
+        # The game-named quest first: the server never offers a Wizard404 rebuild that has one (QuestOptions.IsWizard404Twin),
+        # and scenes put on the rebuild instead were never seen (Lion's Care kept all 19 lines on its first step).
+        name = next((c for c in (code, by_hash.get(int(tid) if tid.isdigit() else -1), f"{code.split('-')[0]}-W404-{tid}")
                      if c and os.path.exists(os.path.join(qdir, f"questtemplates_{c}.json"))), None)
         if name is None or (only and not only.search(name)):
             continue
@@ -301,7 +314,7 @@ def main():
                    for i, g in enumerate(goals)}
         steps = arrow_of.get(int(pd.get("quest_name_id") or 0)) or arrow_of.get(code_hash(code)) or arrow_of.get(int(tid) & 0xFFFFFFFF, [])
         rebuilt = 0
-        if len(steps) > len(goals):
+        if len(steps) > len(goals) and not keep_steps:
             by_hash = {h: g for g, h in ((g, hash_of[g["m_goalName"]]) for g in goals) if h}
             new_goals, placed = [], set()
             for i, step in enumerate(steps):
@@ -366,8 +379,13 @@ def main():
             nxt = anchors[a_i + 1] if a_i + 1 < len(anchors) else last_end + 1
             last = max(first, min(nxt - 1, last_end))
             group = groups[after]
+            # A scene ("ambient" in the record) is the room's own cutscene: it plays on arriving or after a fight, while a
+            # talk's lines are its own ("completion"). So the go-to and fight steps take the scenes when the range has any;
+            # Lion's Care played the Golden Lion's stand-off in his office right after the talk with Dog Tracy.
+            hosts = [k for k in range(first, last + 1) if goals[k].get("m_goalType") != "GOAL_TYPE_PERSONA"] \
+                or list(range(first, last + 1))
             for j, scene in enumerate(group):
-                step = first + j * (last - first + 1) // len(group)
+                step = hosts[j * len(hosts) // len(group)]
                 g = goals[step]
                 arrow = spot_of.get(g["m_goalName"])
                 prev = spot_of.get(goals[step - 1]["m_goalName"]) if step else None

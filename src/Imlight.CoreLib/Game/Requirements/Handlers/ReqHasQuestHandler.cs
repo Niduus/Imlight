@@ -41,6 +41,13 @@ internal sealed class ReqHasQuestHandler : BaseRequirementHandler<ReqHasQuest> {
             return false;
         }
 
+        // "Not having" a quest means not having it under way: Arcanum's way to the Musicology Office is open after
+        // AR-PreKARA-MAIN-001 except while AR-PreKARA-MAIN-002 runs. Counting the finished quest as had shut it for good
+        // for every wizard past the Karamelle prequests.
+        if (Requirement.m_applyNOT) {
+            return wizard.QuestBehavior.CurrentQuestInstances.Any(q => q.QuestName == questName);
+        }
+
         if (context is IZoneStateContext { InstanceQuestCompleted: { } instanceCompleted }
             && instanceCompleted(questName) is { } completed) {
             return completed || wizard.QuestBehavior.CurrentQuestInstances.Any(q => q.QuestName == questName);

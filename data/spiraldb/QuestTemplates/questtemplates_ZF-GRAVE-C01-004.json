@@ -2,25 +2,25 @@
   "$type": "Imcodec.ObjectProperty.TypeCache.QuestTemplate, Imcodec.ObjectProperty",
   "m_questName": "ZF-GRAVE-C01-004",
   "m_questNameID": 0,
-  "m_questTitle": "Pool Cleaning",
+  "m_questTitle": "QuestTitle_82A72",
   "m_questInfo": "",
   "m_questPrep": "",
   "m_questUnderway": "",
   "m_questComplete": "",
   "m_startGoals": [
-    "1_Purify"
+    "Goal 4",
+    "Goal 5"
   ],
   "m_goals": [
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "ZF_Elephant_Graveyard_Bath_House_Water2.AdjRef",
         "ZF_Elephant_Graveyard_Bath_House_Water.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "1_Purify",
-      "m_goalNameID": 673648071,
-      "m_goalTitle": "Purify",
+      "m_goalName": "Goal 4",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000043",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
@@ -39,20 +39,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Sacred Springs",
+        "m_percentChance": 100,
+        "m_descriptor": "WizItems_00001808",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Elephant Graveyard",
+      "m_locationName": "ZoneLocName_466175",
       "m_displayImage1": "GUI/QuestButtons/Location_ZF_Sacred_Spring.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "ZF_Elephant_Graveyard_Bath_House_Water2",
-        "ZF_Elephant_Graveyard_Bath_House_Water"
+        "ZF_SacredPoolClean1",
+        "Ddl_ZF_SacredSprings"
       ],
       "m_genericEvents": [
         "ZF_SacredPoolClean1"
@@ -60,10 +57,6 @@
       "m_autoQualify": true,
       "m_autoComplete": false,
       "m_destinationZone": "Zafaria/ZF_Z10_Elephant_Graveyard",
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": []
-      },
       "m_goalType": "GOAL_TYPE_USAGE",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
@@ -75,13 +68,12 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "ZF_Elephant_Graveyard_Bath_House_Water2.AdjRef",
-        "ZF_Elephant_Graveyard_Bath_House_Water.AdjRef"
+        "ZF_Elephant_Graveyard_Bath_House_Water2.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "2_Purify",
-      "m_goalNameID": 707202503,
-      "m_goalTitle": "Purify",
+      "m_goalName": "Goal 5",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000043",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
@@ -100,20 +92,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Sacred Springs",
+        "m_percentChance": 100,
+        "m_descriptor": "WizItems_00001808",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Elephant Graveyard",
+      "m_locationName": "ZoneLocName_466175",
       "m_displayImage1": "GUI/QuestButtons/Location_ZF_Sacred_Spring.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "ZF_Elephant_Graveyard_Bath_House_Water2",
-        "ZF_Elephant_Graveyard_Bath_House_Water"
+        "ZF_SacredPoolClean2",
+        "Ddl_ZF_SacredSprings"
       ],
       "m_genericEvents": [
         "ZF_SacredPoolClean2"
@@ -121,10 +110,6 @@
       "m_autoQualify": true,
       "m_autoComplete": false,
       "m_destinationZone": "Zafaria/ZF_Z10_Elephant_Graveyard",
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": []
-      },
       "m_goalType": "GOAL_TYPE_USAGE",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
@@ -136,24 +121,17 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
       "m_zoneEntry": false,
-      "m_zoneTag": "Zafaria/ZF_Z10_Elephant_Graveyard",
+      "m_zoneTag": "",
       "m_proximityTag": "Enter_AV_Cold_Pool",
       "m_zoneExit": false,
-      "m_goalName": "3_WizardQuestGoalsExplore",
-      "m_goalNameID": 606539207,
+      "m_goalName": "Goal 2",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Explore",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
       "m_completeResults": {
         "m_results": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
-            "m_spawnID": 4932923,
-            "m_activate": true,
-            "templateID": 0,
-            "nodes": []
-          },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
             "m_dialogPrefix": "",
@@ -168,7 +146,7 @@
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQst82A72_00000003",
                   "m_picture": "GUI/QuestButtons/Location_ZF_Sacred_Spring.dds",
@@ -187,11 +165,11 @@
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
+                  "m_bypassCameraOnReview": false,
                   "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -213,7 +191,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -247,36 +225,21 @@
             "m_activate": true,
             "templateID": 0,
             "nodes": []
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
-            "m_spawnID": 4932923,
-            "m_activate": true,
-            "templateID": 0,
-            "nodes": []
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
-            "m_spawnID": 4932923,
-            "m_activate": true,
-            "templateID": 0,
-            "nodes": []
           }
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Cold Pool",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst82A72_00000007",
         "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Elephant Graveyard",
+      "m_locationName": "ZoneLocName_466175",
       "m_displayImage1": "GUI/QuestButtons/Location_ZF_Sacred_Spring.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_ZF_SacredSprings"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -292,24 +255,17 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
       "m_zoneEntry": false,
-      "m_zoneTag": "Zafaria/ZF_Z10_Elephant_Graveyard",
+      "m_zoneTag": "",
       "m_proximityTag": "Enter_AV_Hot_Pool",
       "m_zoneExit": false,
-      "m_goalName": "4_WizardQuestGoalsExplore",
-      "m_goalNameID": 572984775,
+      "m_goalName": "Goal 1",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Explore",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
       "m_completeResults": {
         "m_results": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
-            "m_spawnID": 4932913,
-            "m_activate": true,
-            "templateID": 0,
-            "nodes": []
-          },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
             "m_dialogPrefix": "",
@@ -324,7 +280,7 @@
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQst82A72_00000002",
                   "m_picture": "GUI/QuestButtons/Location_ZF_Sacred_Spring.dds",
@@ -343,11 +299,11 @@
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
+                  "m_bypassCameraOnReview": false,
                   "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -369,7 +325,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -403,36 +359,21 @@
             "m_activate": true,
             "templateID": 0,
             "nodes": []
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
-            "m_spawnID": 4932913,
-            "m_activate": true,
-            "templateID": 0,
-            "nodes": []
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResSpawn, Imcodec.ObjectProperty",
-            "m_spawnID": 4932913,
-            "m_activate": true,
-            "templateID": 0,
-            "nodes": []
           }
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Hot Pool",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst82A72_00000006",
         "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Elephant Graveyard",
+      "m_locationName": "ZoneLocName_466175",
       "m_displayImage1": "GUI/QuestButtons/Location_ZF_Sacred_Spring.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_ZF_SacredSprings"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -449,25 +390,13 @@
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
       "m_personaName": "ZF-GRAVE-NPC01_Persona",
       "m_usePatron": false,
-      "m_goalName": "5_WizardQuestGoalsTalkNPC",
-      "m_goalNameID": 640093639,
+      "m_goalName": "Goal 3",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Elephant Graveyard",
+      "m_locationName": "ZoneLocName_466175",
       "m_displayImage1": "GUI/NpcPortraits/Art_Portrait_ZF_Queen_Elissa_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -479,7 +408,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -489,12 +418,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "You look much stronger and healthier.",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_ZF_Queen_Elissa_NPC.dds",
+                "m_dialog": "WizQst82A72_00000004",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/QueenElissa_ZFA_16.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 466210,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -565,9 +494,6 @@
       "m_behaviors": []
     }
   ],
-  "m_startResults": {
-    "m_results": []
-  },
   "m_endResults": {
     "m_results": [
       {
@@ -581,10 +507,10 @@
     "m_requirements": [
       {
         "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
-        "m_entryName": "Complete",
+        "m_entryName": "ZF-GRAVE-C01-003_Complete",
         "m_displayName": "",
-        "m_isQuestRegistry": true,
-        "m_questName": "ZF-GRAVE-C01-003",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
         "m_applyNOT": false,
         "m_operator": "ROP_AND"
       }
@@ -597,59 +523,50 @@
   "m_goalLogic": [
     {
       "m_goalsAND": [
-        "1_Purify"
+        "Goal 5",
+        "Goal 4"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "2_Purify"
+        "Goal 2"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "2_Purify"
+        "Goal 5",
+        "Goal 2"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "3_WizardQuestGoalsExplore"
+        "Goal 1"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "3_WizardQuestGoalsExplore"
+        "Goal 1"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "4_WizardQuestGoalsExplore"
+        "Goal 3"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "4_WizardQuestGoalsExplore"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "5_WizardQuestGoalsTalkNPC"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "5_WizardQuestGoalsTalkNPC"
+        "Goal 3"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [],
       "m_completeQuest": true,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     }
   ],
-  "m_questLevel": 67,
+  "m_questLevel": 0,
   "m_questRepeat": 0,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
@@ -657,7 +574,7 @@
     "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
     "m_dialogs": [
       {
-        "m_dialogTag": "Prep",
+        "m_dialogTag": "Underway",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -667,12 +584,12 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "Put the Enchanted Blossoms into the springs to purify them. Then swim in both the hot and cold pools, to cleanse yourself.",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_ZF_Queen_Elissa_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/QueenElissa_ZFA_14.mp3",
+            "m_dialog": "WizQst82A72_00000000",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/QueenElissa_ZFA_15.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 466210,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -733,7 +650,7 @@
         "m_noAggroNoDelay": false
       },
       {
-        "m_dialogTag": "Underway",
+        "m_dialogTag": "QuestInfo",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -743,12 +660,12 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "Clean the springs with the Enchanted Blossoms. Then take a dip in each pool for your own sense of self-worth.",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_ZF_Queen_Elissa_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/QueenElissa_ZFA_15.mp3",
+            "m_dialog": "WizQst82A72_00000001",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/QueenElissa_ZFA_14.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 466210,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,

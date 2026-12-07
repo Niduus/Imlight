@@ -147,33 +147,7 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": [
-          {
-            "m_dialogTag": "Completion",
-            "m_dialogEntries": [
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KT-SE-TOMBS-NPC12-C_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "Wizard, Quartermane and I were fighting the combined forces of Light and Shadow - one of us better than the other - when we saw... IT...",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Pig_Captain_A_NPC.dds",
-                "m_soundFile": "Sound/1.560_Dialogue/Pork_KT-TOMBS_021.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1656365,
-                "m_cameraName": ""
-              }
-            ]
-          }
-        ]
-      },
+      "m_dialogList": null,
       "m_noQuestHelper": false,
       "m_destinationZone": "Krokotopia/KT_Selenopolis/KT_Z06_Forgotten",
       "m_locationName": "KT_Z06_Forgotten",
@@ -245,7 +219,7 @@
       "m_requiredORCount": 1
     }
   ],
-  "m_questLevel": 166,
+  "m_questLevel": 1,
   "m_questRepeat": 0,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
@@ -266,7 +240,7 @@
             "m_requirements": null,
             "m_dialog": "When Khonsu changes us, our forgotten selves end up here, like ghosts; we lose all sense of who we were. Only what he made us remains.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Mander_CitizenF_D_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Dione_KT-TOMBS_006.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Dione_KT-TOMBS_006.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1656121,
@@ -283,7 +257,7 @@
             "m_requirements": null,
             "m_dialog": "So all six of these Urns are you?",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonDrake_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Drake_Lockley_KT-TOMBS_048.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Drake_Lockley_KT-TOMBS_048.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1656112,
@@ -300,7 +274,7 @@
             "m_requirements": null,
             "m_dialog": "I served Khonsu for lifetimes, until eventually he pushed me too far... I was twisted, mangled into one of those Soul Eaters. Then discarded.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Mander_CitizenF_D_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Dione_KT-TOMBS_007.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Dione_KT-TOMBS_007.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1656121,
@@ -317,7 +291,7 @@
             "m_requirements": null,
             "m_dialog": "But now, I can move on, and my Urns can serve one last purpose: to allow you to save your friend in the Field of Reeds.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Mander_CitizenF_D_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Dione_KT-TOMBS_008.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Dione_KT-TOMBS_008.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1656121,
@@ -334,7 +308,7 @@
             "m_requirements": null,
             "m_dialog": "Wizard, watch out, something is coming, something big, something trying to beat you to the Field of Reeds!",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Pig_Captain_A_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Pork_KT-TOMBS_018.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Pork_KT-TOMBS_018.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634414,
@@ -343,7 +317,7 @@
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
             "m_personaName": "",
-            "m_nameOverride": "Anubite B",
+            "m_nameOverride": "Anubite",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
@@ -351,7 +325,7 @@
             "m_requirements": null,
             "m_dialog": "What? Only the dead may enter the Field of Reeds! Let us accommodate you.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Jackal_Anubis_A_MOB.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Anubite_B_KT-TOMBS_001.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Anubite_B_KT-TOMBS_001.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 0,
@@ -368,7 +342,29 @@
             "m_requirements": null,
             "m_dialog": "Wait, what happened? Whoops.",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Pig_Captain_A_NPC.dds",
-            "m_soundFile": "Sound/1.560_Dialogue/Pork_KT-TOMBS_019.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Pork_KT-TOMBS_019.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 1634414,
+            "m_cameraName": ""
+          }
+        ]
+      },
+      {
+        "m_dialogTag": "Complete",
+        "m_dialogEntries": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "KT-StandIn-Pork_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": null,
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_requirements": null,
+            "m_dialog": "Wizard, Quartermane and I were fighting the combined forces of Light and Shadow - one of us better than the other - when we saw... IT...",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Pig_Captain_A_NPC.dds",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Pork_KT-TOMBS_021.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1634414,
