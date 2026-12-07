@@ -47,7 +47,9 @@ internal static class QuestObjectTravel {
             .OfType<InteractableBehaviorTemplate>()
             .SelectMany(b => b.m_interactOptions ?? [])
             .Where(o => o is not null)
-            .SelectMany(o => o.m_requirements?.m_requirements ?? [])
+            // Read by name: upstream Imcodec gives only the state options this field, the plain ones need a local Imcodec
+            // edit (the Stellarometer's option is plain). shortcut: reflection, drop it once Imcodec carries the field.
+            .SelectMany(o => (o.GetType().GetProperty("m_requirements")?.GetValue(o) as RequirementList)?.m_requirements ?? [])
             .Select(r => r switch {
                 ReqHasGoal g => (string) g.m_questName,
                 ReqHasQuest q => (string) q.m_questName,
