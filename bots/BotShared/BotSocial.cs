@@ -832,7 +832,7 @@ internal static class BotSocial {
             case NAME when Has(text ?? "", "why", "mean", "come from", "named you", "gave you"):
                 line = self.Name.Equals("Ultimus", StringComparison.OrdinalIgnoreCase)
                     ? Pick(self.Bot, "name-why", "Niduus named me! Ultimus is Latin for the last or the furthest, and I go as far as the story goes.",
-                        "Niduus picked it. In Latin, Ultimus means the furthest, so I plan to quest all the way to the end.")
+                        "In Latin, Ultimus means the furthest, so I plan to quest all the way to the end.")
                     : $"Niduus named me {self.Name}!";
                 why = $"{friend.Name} asked why I have my name, so I say who named me.";
                 break;

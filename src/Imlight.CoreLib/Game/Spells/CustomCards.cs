@@ -36,10 +36,10 @@ using Imlight.CoreLib.WizardData.Models.Player;
 namespace Imlight.CoreLib.Game.Spells;
 
 /// <summary>
-/// Cards made in Blood Moon. Each card lives in spiraldb-extra/Customs/CustomCards.json (read again when the file
-/// changes, no restart). The game can only draw cards it has in its own files, so a Blood Moon card is always shown as
+/// Cards made in the zone editor. Each card lives in spiraldb-extra/Customs/CustomCards.json (read again when the file
+/// changes, no restart). The game can only draw cards it has in its own files, so a custom card is always shown as
 /// one of the game's cards (its "Shown as" card: that card's picture, name and cast animation), while the server casts
-/// it with the card's own pips, accuracy, school and effects. A card reaches battle as an item card of a Blood Moon
+/// it with the card's own pips, accuracy, school and effects. A card reaches battle as an item card of a custom
 /// gear piece (Game/Equipment/CustomGear.cs); the server marks each copy in the hand so it knows which card it really
 /// is.
 /// </summary>
@@ -60,7 +60,7 @@ internal static class CustomCards {
     private static readonly ConcurrentDictionary<int, SpellTemplate> s_templates = new();
     private static readonly ConcurrentDictionary<kSpellEffects, SpellEffect> s_samples = new();
 
-    // Which hand or gear card is which Blood Moon card. Weak, so used-up cards are forgotten with their objects.
+    // Which hand or gear card is which custom card. Weak, so used-up cards are forgotten with their objects.
     private static readonly ConditionalWeakTable<Spell, object> s_marks = new();
     private static readonly ConditionalWeakTable<ProvideSpellEffect, object> s_provides = new();
 
@@ -84,10 +84,10 @@ internal static class CustomCards {
 
     // ------------------------------------------------------------------ marking cards
 
-    /// <summary>The Blood Moon card a spell is, or 0.</summary>
+    /// <summary>The custom card a spell is, or 0.</summary>
     internal static int IdOf(Spell spell) => spell is not null && s_marks.TryGetValue(spell, out var id) ? (int) id : 0;
 
-    /// <summary>Marks a spell as a Blood Moon card and gives it the card's pips, accuracy and school. Nothing for 0.</summary>
+    /// <summary>Marks a spell as a custom card and gives it the card's pips, accuracy and school. Nothing for 0.</summary>
     internal static void Mark(Spell spell, int id) {
         if (spell is null || id == 0) {
             return;
@@ -124,7 +124,7 @@ internal static class CustomCards {
         return provide;
     }
 
-    /// <summary>The cards an item card line gives: marked Blood Moon cards, or the game's own.</summary>
+    /// <summary>The cards an item card line gives: marked custom cards, or the game's own.</summary>
     internal static Spell[] CardsFor(ProvideSpellEffect provide) {
         if (!s_provides.TryGetValue(provide, out var id)) {
             return SpellFactory.CreateSpellsFromEffect(provide) ?? [];

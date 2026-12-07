@@ -27,8 +27,8 @@ using Imlight.CoreLib.Game.Spells;
 namespace Imlight.CoreLib.Game.Commands.Protocols;
 
 /// <summary>
-/// `.customgear` lists the gear made in Blood Moon, `.customgear &lt;number or name&gt;` gives you one;
-/// `.customcards` lists the cards made in Blood Moon (they come with the gear that holds them). See
+/// `.customgear` lists the gear made in the zone editor, `.customgear &lt;number or name&gt;` gives you one;
+/// `.customcards` lists the cards made in the zone editor (they come with the gear that holds them). See
 /// <see cref="CustomGear"/> and <see cref="CustomCards"/>.
 /// </summary>
 internal class CommandCustomGearProtocol : CommandProtocol {
@@ -41,11 +41,11 @@ internal class CommandCustomGearProtocol : CommandProtocol {
         if (string.IsNullOrWhiteSpace(what)) {
             var all = CustomGear.All;
             if (all.Count == 0) {
-                InformSenderClient("No Blood Moon gear yet. Make some in Blood Moon's Make window, Gear page.");
+                InformSenderClient("No custom gear yet. Make some in the zone editor's Make window, Gear page.");
                 return;
             }
 
-            var list = new StringBuilder().AppendLine("<center>Blood Moon gear</center>\n");
+            var list = new StringBuilder().AppendLine("<center>Custom gear</center>\n");
             foreach (var piece in all) {
                 list.AppendLine($"{piece.Id}  {piece.Name} ({CustomGear.SlotWord(piece.Slot)}, {piece.Stats.Count} stats, {piece.Cards.Count + piece.Spells.Count} cards)");
             }
@@ -58,7 +58,7 @@ internal class CommandCustomGearProtocol : CommandProtocol {
 
         var found = CustomGear.Find(what);
         if (found is null) {
-            InformSenderClient($"No Blood Moon gear called \"{what.Trim()}\". Type .customgear to see them all.");
+            InformSenderClient($"No custom gear called \"{what.Trim()}\". Type .customgear to see them all.");
             return;
         }
 
@@ -85,18 +85,18 @@ internal class CommandCustomGearProtocol : CommandProtocol {
     private void CustomCardsCommand() {
         var all = CustomCards.All;
         if (all.Count == 0) {
-            InformSenderClient("No Blood Moon cards yet. Make some in Blood Moon's Make window, Cards page.");
+            InformSenderClient("No custom cards yet. Make some in the zone editor's Make window, Cards page.");
             return;
         }
 
-        var list = new StringBuilder().AppendLine("<center>Blood Moon cards</center>\n");
+        var list = new StringBuilder().AppendLine("<center>Custom cards</center>\n");
         foreach (var card in all) {
             var holders = CustomGear.All.Where(g => g.Cards.Contains(card.Id)).Select(g => g.Name).ToList();
             list.AppendLine($"{card.Id}  {card.Name} ({(card.Pips < 0 ? "?" : card.Pips.ToString())} pips) "
                             + (holders.Count == 0 ? "- on no gear yet" : "- on " + string.Join(", ", holders)));
         }
 
-        list.AppendLine("\nA card comes into battle with the Blood Moon gear that holds it.");
+        list.AppendLine("\nA card comes into battle with the custom gear that holds it.");
         InformSenderClient(list.ToString(), true);
     }
 

@@ -33,7 +33,7 @@ namespace Imlight.CoreLib.Game.BotShared;
 /// IMLIGHT_AHZIAEL_TOKEN and answers on 127.0.0.1 ([Bots] AhziaelSignalPort, default 12395): the bots send a random challenge,
 /// and only the Ahziael that started this server can answer it right (HMAC-SHA256 of the challenge with the token). Phase 1
 /// (now): the bots only listen and say what they hear (server log and logs/bots/ahziael-signal.txt) every 5 minutes; nothing
-/// about how they play changes. Phase 2 (a later bot update, Niduus's go): no signal means no bots.
+/// about how they play changes. Phase 2 (a later bot update): no signal means no bots.
 /// </summary>
 internal static class BotAhziaelSignal {
 

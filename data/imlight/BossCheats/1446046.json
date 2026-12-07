@@ -1,8 +1,8 @@
 {
   // MacDeath (Rank 17, Shadow, 9,600 health), The Accursed Play Gauntlet. MacDeath: an aura that wears down as he is hit, understudies, and answers to feints, DoTs, globals and heals.
   // From Wizard404's data on the gauntlets (fetched 2026-10-24; its cheat notes are wiki-written, so they guide, not prove).
-  // Built first from blocks that were there, then from the new universal blocks each Notes names (Niduus,
-  // 2026-10-23: "ALL CHEATS are to be compatible for PLAYERS and CREATURES"). Lines are the game's own, by key.
+  // Built first from blocks that were there, then from the new universal blocks each Notes names.
+  // Lines are the game's own, by key.
   "TemplateID": 1446046,
   "Name": "MacDeath (Rank 17)",
   "ShadowPips": 3,

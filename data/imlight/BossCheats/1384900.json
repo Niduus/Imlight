@@ -1,8 +1,8 @@
 {
   // Chronomaster Devlin (Rank 15, Balance, 9,800 health), Mirage. Chronomaster Devlin: Mana Burn for a late wizard, two Power Plays, and Weakness and Black Mantle for a trap.
   // From Wizard404's data (fetched 2026-10-24; its cheat notes are wiki-written, so they guide, not prove; ones it marks as needing verification are made as if confirmed).
-  // Built first from blocks that were there, then from new universal blocks where a Notes names one (Niduus,
-  // 2026-10-23: "ALL CHEATS are to be compatible for PLAYERS and CREATURES"). Lines are the game's own, by key.
+  // Built first from blocks that were there, then from new universal blocks where a Notes names one.
+  // Lines are the game's own, by key.
   "TemplateID": 1384900,
   "Name": "Chronomaster Devlin (Rank 15)",
   "ShadowPips": 2,

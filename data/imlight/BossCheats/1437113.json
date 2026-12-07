@@ -1,8 +1,8 @@
 {
   // The Headmaster (Rank 999, Star, 9,040 health), Empyrea. The Headmaster: four polymorph lessons, then shields put back when damaged without Homework.
   // From Wizard404's data (fetched 2026-10-24; its cheat notes are wiki-written, so they guide, not prove; ones it marks as needing verification are made as if confirmed).
-  // Built first from blocks that were there, then from new universal blocks where a Notes names one (Niduus,
-  // 2026-10-23: "ALL CHEATS are to be compatible for PLAYERS and CREATURES"). Lines are the game's own, by key.
+  // Built first from blocks that were there, then from new universal blocks where a Notes names one.
+  // Lines are the game's own, by key.
   // Checked against its Wizard101 Central page (saved 2026-10-24): a wrong roll-call answer (an Attendance card for another number than the wizards) gets Crow.
   "TemplateID": 1437113,
   "Name": "The Headmaster (Rank 999)",

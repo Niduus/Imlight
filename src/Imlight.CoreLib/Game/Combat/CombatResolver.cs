@@ -376,7 +376,7 @@ public partial class CombatResolver(Duel duel, CombatDuelSubCircle[] actorSubCir
                 return;
             }
 
-            // A Blood Moon card casts as itself (its own numbers and effects) while the game shows the card it looks like.
+            // A custom card casts as itself (its own numbers and effects) while the game shows the card it looks like.
             if (CustomCards.TemplateFor(spell) is { } custom) {
                 spellTemplate = custom;
             }

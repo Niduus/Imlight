@@ -1917,7 +1917,7 @@ public partial class CombatDuelSubCircle {
                 }
             }
 
-            // A Blood Moon card keeps its own look and is never swapped by the randomizer.
+            // A custom card keeps its own look and is never swapped by the randomizer.
             var customCard = CustomCards.IdOf(tempSpell);
             // Randomizer mode may swap each gear card for another spell of the same type and pip cost.
             var itemCardId = customCard != 0 ? tempSpell.m_templateID : Randomization.Randomizer.RollItemCard(tempSpell.m_templateID);

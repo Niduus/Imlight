@@ -27,13 +27,13 @@ using System.Text.Json.Nodes;
 namespace Imlight.Setup;
 
 /// <summary>
-/// Ahziael's own kill switch for the bots. It is ahziael-killswitch.txt at the top of Niduus's private bots repo
-/// (Niduus/ahziael-bots), separate from the bots' own killswitch.txt. Every Bot Update round signs it into
+/// Ahziael's own off switch for the bots. It is ahziael-killswitch.txt at the top of the bots' private repository
+/// separate from the bots' own killswitch.txt. Every Bot Update round signs it into
 /// Server\bots\hive-mind.ahzhive (tools/hive-sign/sign.py), and Ahziael reads it from there, checked with Niduus's public key,
 /// each time it starts the server. When it says "on = true", Ahziael starts the server without any bots: it sends no Ahziael
 /// signal and tells the server (IMLIGHT_AHZIAEL_BOTS_OFF) not to load the bots at all. The game server itself runs for players
 /// as usual. When the file or the switch is missing, or the file is not signed by Niduus, this switch is simply not flicked
-/// (the bots' own kill switch and signed Hive Mind check still decide whether bots play).
+/// (the bots' own off switch and signed shared bot brain check still decide whether bots play).
 /// </summary>
 internal static class AhziaelKillSwitch {
 
@@ -42,7 +42,7 @@ internal static class AhziaelKillSwitch {
     private const string HIVE_FILE = "hive-mind.ahzhive";
     private const string FORMAT = "ahziael-hive-mind/1";
 
-    // Niduus's Hive Mind public key (the same one the bots hold in bots/BotShared/BotHive.cs).
+    // Niduus's public signing key (the same one the bots hold in bots/BotShared/BotHive.cs).
     private const string PUBLIC_KEY =
         "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEFhM3aqlBd1KF5GQkhDxGUQWmyX2dVn9T4bMgsDDVgDxtzGdWhM3/mer5eU1JmHa0iFEP9YSZmzu49BfXVG2Eww==";
 
