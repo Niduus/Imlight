@@ -39,10 +39,16 @@ internal static class QuestDialogSpeakers {
     public static IReadOnlyList<QuestTemplate> QuestsSpokenIn(ulong templateId)
         => templateId != 0 && Speakers().TryGetValue(templateId, out var quests) ? quests : [];
 
-    /// <summary>Every character with a line in the quest's dialogs.</summary>
-    public static HashSet<ulong> SpeakersOf(QuestTemplate quest) {
+    /// <summary>Every character with a line in the quest's own dialogs (offer, reminder, end).</summary>
+    public static HashSet<ulong> SpeakersOf(QuestTemplate quest) => SpeakersIn(quest?.m_dialogList);
+
+    /// <summary>Every character with a line in a step's dialogs: Don Manzana speaks only as the player walks into the
+    /// Governor's Mansion in Great Balls of Ire, and stayed hidden while the line played.</summary>
+    public static HashSet<ulong> SpeakersOf(GoalTemplate goal) => SpeakersIn(goal?.m_dialogList);
+
+    private static HashSet<ulong> SpeakersIn(ActorDialogListBase list) {
         var speakers = new HashSet<ulong>();
-        var entries = (quest?.m_dialogList as ActorDialogList)?.m_dialogs?.SelectMany(d => d?.m_dialogEntries ?? []) ?? [];
+        var entries = (list as ActorDialogList)?.m_dialogs?.SelectMany(d => d?.m_dialogEntries ?? []) ?? [];
         foreach (var entry in entries) {
             var templateId = entry switch {
                 null => 0UL,

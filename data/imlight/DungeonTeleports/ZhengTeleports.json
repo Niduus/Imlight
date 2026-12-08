@@ -1,0 +1,34 @@
+[
+  {
+    "ZoneName": "MooShu/MS_Catmandu",
+    "Teleports": [
+      {
+        "TriggerName": "MS-Teleport-Zheng",
+        "Teleport": {
+          "m_destinationLoc": "Start",
+          "m_destinationZone": "Novus/NV_Z02_StoneOfHeaven",
+          "m_exitTeleporter": 0,
+          "m_teleporterTag": 0,
+          "m_teleportType": "TELEPORT_STATIC",
+          "m_transitionID": 0
+        }
+      }
+    ]
+  },
+  {
+    "ZoneName": "Novus/NV_Z02_StoneOfHeaven",
+    "Teleports": [
+      {
+        "TriggerName": "NV-STONE-Teleport-Zheng",
+        "Teleport": {
+          "m_destinationLoc": "From_StoneOfHeaven",
+          "m_destinationZone": "MooShu/MS_Catmandu",
+          "m_exitTeleporter": 0,
+          "m_teleporterTag": 0,
+          "m_teleportType": "TELEPORT_STATIC",
+          "m_transitionID": 0
+        }
+      }
+    ]
+  }
+]

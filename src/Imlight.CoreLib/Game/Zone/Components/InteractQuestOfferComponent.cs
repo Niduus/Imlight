@@ -176,8 +176,16 @@ internal sealed class InteractQuestOfferComponent(ZoneEntity entity)
         var self = entity.ActiveGameObject.m_templateID;
         // A copy some quest ends with a talk to: the wizard stands there when the next quest is due. String Caster Fuzhi's
         // Conatus copy NV-CON-NPC02-F ends NV-GALL-MAIN-001, while Piece Conference names his Tent copy as its giver.
+        // Or a same-name copy standing in the zone where the quest ends that talk: Don Manzana's NV-PUERT-NPC06_b takes
+        // NV-PUERT-MAIN-006, which names his NV-PUERT-NPC06 (InteractPersonaGoalComponent lets the copy answer).
+        var selfName = EnglishName((entity.Template as GameObjectTemplate)?.m_displayName);
+        var zone = entity.Zone?.ZonePath;
         var endsAQuest = QuestTemplateCollection.GetAllQuests().Any(q => q?.m_goals?.LastOrDefault(g => g is not null) is PersonaGoalTemplate last
-            && QuestMadlibs.SpeakerTemplateOf(last.m_personaName, 0) == self);
+            && QuestMadlibs.SpeakerTemplateOf(last.m_personaName, 0) is var speaker && speaker != 0
+            && (speaker == self
+                || !string.IsNullOrEmpty(selfName) && string.Equals(last.m_destinationZone, zone, StringComparison.OrdinalIgnoreCase)
+                   && Imlight.CoreLib.Shared.Resources.CoreObjectFactory.GetCoreTemplate(speaker) is GameObjectTemplate form
+                   && string.Equals(EnglishName(form.m_displayName), selfName, StringComparison.OrdinalIgnoreCase)));
         foreach (var questTemplate in QuestTemplateCollection.GetAllQuests()) {
             if (questTemplate?.m_dialogList is not ActorDialogList && QuestOptions.GiverOf(questTemplate?.m_questName) == 0) {
                 continue;

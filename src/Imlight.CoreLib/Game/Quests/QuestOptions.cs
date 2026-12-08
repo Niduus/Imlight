@@ -120,12 +120,14 @@ internal static class QuestOptions {
         var twins = s_wizard404Twins;
         if (twins is null) {
             var gameTitles = new HashSet<string>(StringComparer.Ordinal);
+            var gameSteps = new HashSet<string>(StringComparer.Ordinal);
             var all = Imlight.CoreLib.WizardData.Collections.QuestTemplateCollection.GetAllQuests();
             foreach (var q in all) {
                 var name = (string) q?.m_questName;
                 var title = q?.m_questTitle.ToString();
-                if (name is not null && !string.IsNullOrEmpty(title) && name.IndexOf("-W404-", StringComparison.OrdinalIgnoreCase) < 0) {
-                    gameTitles.Add(title);
+                if (name is not null && name.IndexOf("-W404-", StringComparison.OrdinalIgnoreCase) < 0) {
+                    if (!string.IsNullOrEmpty(title)) gameTitles.Add(title);
+                    if (StepsOf(q) is { } steps) gameSteps.Add(steps);
                 }
             }
 
@@ -133,8 +135,10 @@ internal static class QuestOptions {
             foreach (var q in all) {
                 var name = (string) q?.m_questName;
                 var title = q?.m_questTitle.ToString();
+                // Or the same steps in the same rooms under another title key: Ponce de Gibbon (NV-W404-141822562) is the
+                // game's NV-PUERT-ENC-002 without its lines.
                 if (name is not null && name.IndexOf("-W404-", StringComparison.OrdinalIgnoreCase) >= 0
-                    && !string.IsNullOrEmpty(title) && gameTitles.Contains(title)) {
+                    && (!string.IsNullOrEmpty(title) && gameTitles.Contains(title) || StepsOf(q) is { } steps && gameSteps.Contains(steps))) {
                     twins.Add(name);
                 }
             }
@@ -150,6 +154,12 @@ internal static class QuestOptions {
     }
 
     private static HashSet<string> s_wizard404Twins;
+
+    /// <summary>A quest's step names and rooms in order, or null under two steps (too little to call two quests the same).</summary>
+    private static string StepsOf(QuestTemplate q) {
+        var goals = q?.m_goals?.Where(g => g is not null).ToList();
+        return goals is { Count: >= 2 } ? string.Join("|", goals.Select(g => $"{g.m_goalName}@{g.m_destinationZone}")) : null;
+    }
 
     /// <summary>Counts as done for everything that waits for it (ReqHasEntryHandler).</summary>
     internal static bool IsSkipped(string questName) => ChangeOf(questName)?.Skip == true;

@@ -893,7 +893,43 @@ internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(e
             || Entity.GetComponentOfType<InteractQuestOfferComponent>()?.GetServiceOptions(wizard).Any() == true
             // A quest step of the player's uses this object now.
             || Entity.GetComponentOfType<InteractQuestSelectComponent>()?.GetServiceOptions(wizard).Any() == true
-            || SpeaksInQuestTalkFor(wizard);
+            || SpeaksInQuestTalkFor(wizard)
+            || SpeaksAtStepFor(wizard);
+    }
+
+    /// <summary>
+    /// The character has a line in a step of a quest the player holds, while that step is under way or is the one just
+    /// done (its talk plays as it completes): Don Manzana in the Governor's Mansion. Only the copy the step's lines name
+    /// comes out, and only then: Dasein has a copy in the Nucleus Gallery for each of his quests' steps, and counting
+    /// every quest he speaks in put four of him there.
+    /// </summary>
+    private bool SpeaksAtStepFor(Wizard wizard) {
+        var self = (ulong) ((Entity.Template as GameObjectTemplate)?.m_templateID ?? 0);
+        if (self == 0) {
+            return false;
+        }
+
+        foreach (var quest in (wizard.QuestBehavior?.CurrentQuestInstances ?? []).ToList()) {
+            QuestTemplate template;
+            try { template = Imlight.CoreLib.WizardData.Collections.QuestTemplateCollection.GetQuestByName(quest.QuestName); }
+            catch { continue; }
+            var goals = template?.m_goals ?? [];
+            for (var i = 0; i < goals.Count; i++) {
+                var goal = goals[i];
+                if (goal is null) {
+                    continue;
+                }
+
+                var now = quest.IsGoalActive(goal.m_goalName)
+                    || (i + 1 < goals.Count && goals[i + 1] is { } next && quest.IsGoalActive(next.m_goalName)
+                        && quest.GoalProgress.Any(g => g.GoalName == goal.m_goalName && g.IsGoalCompleted()));
+                if (now && Imlight.CoreLib.Game.Quests.QuestDialogSpeakers.SpeakersOf(goal).Contains(self)) {
+                    return true;
+                }
+            }
+        }
+
+        return false;
     }
 
     private System.Tuple<int, List<QuestTemplate>> _talksHere;
