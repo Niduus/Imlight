@@ -50,7 +50,7 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "Ah, Wizard! Thank the stars you are here. The Demons have proven harder to drive away than we thought. But now there is something even worse!",
+                "m_dialog": "WizQst17D618_00000003",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Unicorn_Guard_A_NPC.dds",
                 "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Captain_Argento_NV-PUERT_016.mp3",
                 "m_action": "",
@@ -67,7 +67,7 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "These Winged Things! They look like... flaming mustachios. Most unsettling. They came from the holes in the sky and are ruining everything!",
+                "m_dialog": "WizQst17D618_00000004",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Unicorn_Guard_A_NPC.dds",
                 "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Captain_Argento_NV-PUERT_017.mp3",
                 "m_action": "",
@@ -84,7 +84,7 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "They are attacking our cargo ships! All the silver we've harvested here is at risk - the vile things are chewing up the sails!",
+                "m_dialog": "WizQst17D618_00000005",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Unicorn_Guard_A_NPC.dds",
                 "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Captain_Argento_NV-PUERT_018.mp3",
                 "m_action": "",
@@ -101,26 +101,9 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "As soon as they appeared the Mustache Birds began building nests, high up the cliff wall. I think that cave leads to them. Please, stop them!",
+                "m_dialog": "WizQst17D618_00000006",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Unicorn_Guard_A_NPC.dds",
                 "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Captain_Argento_NV-PUERT_019.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1562160,
-                "m_cameraName": ""
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "NV-PUERT-NPC13_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "You have saved us again, Wizard! Report to Principe Mario that the tide is turning.",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Unicorn_Guard_A_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Captain_Argento_NV-PUERT_020.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1562160,
@@ -267,7 +250,33 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "NV-PUERT-NPC13_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D618_00000007",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Unicorn_Guard_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Captain_Argento_NV-PUERT_020.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1562160,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Novus/NV_Z03_PuertoNuovo_VA",
       "m_locationName": "NV_Z03_PuertoNuovo_VA",
@@ -302,7 +311,33 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "NV-PUERT-NPC14_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D618_00000008",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Unicorn_Prince_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Principe_Mario_di_Mario_NV-PUERT_038.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1562164,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Novus/NV_Z03_PuertoNuovo_VA",
       "m_locationName": "NV_Z03_PuertoNuovo_VA",
@@ -437,7 +472,7 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "The LUMBER MARKET! I am so ANGRY, I can barely think! But no - I must deal with the Monquistans later. Something even worse is happening.",
+            "m_dialog": "WizQst17D618_00000000",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Unicorn_Prince_A_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Principe_Mario_di_Mario_NV-PUERT_035.mp3",
             "m_action": "",
@@ -454,7 +489,7 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "When you spoke to your Dasein friend the holes opened in the sky. That was a bit unsettling, but no big deal, right?",
+            "m_dialog": "WizQst17D618_00000001",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Unicorn_Prince_A_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Principe_Mario_di_Mario_NV-PUERT_036.mp3",
             "m_action": "",
@@ -471,7 +506,7 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "WRONG! Through these holes flew... Things! Things that are attacking our sky ships! You brought them, you will stop them! Go find Captain Argento - he will explain.",
+            "m_dialog": "WizQst17D618_00000002",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Unicorn_Prince_A_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Principe_Mario_di_Mario_NV-PUERT_037.mp3",
             "m_action": "",
@@ -482,7 +517,7 @@
         ]
       },
       {
-        "m_dialogTag": "Complete",
+        "m_dialogTag": "Underway",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -493,9 +528,9 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "Ah good, you are back.",
+            "m_dialog": "WizQst17D618_00000002",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Unicorn_Prince_A_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Principe_Mario_di_Mario_NV-PUERT_038.mp3",
+            "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Principe_Mario_di_Mario_NV-PUERT_037.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1562164,

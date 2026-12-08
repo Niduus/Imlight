@@ -21,88 +21,6 @@
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
             "m_secondsToWait": 1
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
-            "m_dialogPrefix": "",
-            "m_activePersona": "",
-            "m_registryEntry": "",
-            "m_dialog": {
-              "m_dialogTag": "Hyperlink",
-              "m_dialogEntries": [
-                {
-                  "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "KM-NIBB-NPC01_Persona",
-                  "m_nameOverride": "",
-                  "m_nameSTKey": "",
-                  "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
-                  "m_invisible": false,
-                  "m_dialog": "WizQst16FCCF_00000007",
-                  "m_picture": "",
-                  "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_97.mp3",
-                  "m_action": "",
-                  "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
-                  "m_interpolationDuration": 2,
-                  "m_cameraOffsetX": 313.613,
-                  "m_cameraOffsetY": -3002.003,
-                  "m_cameraOffsetZ": 160.0,
-                  "m_pitch": 0.15,
-                  "m_yaw": -2.470125,
-                  "m_roll": 0,
-                  "m_cameraShakeType": "",
-                  "m_cameraShakeDuration": 0,
-                  "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Karamelle/Interiors/KM_Z05_TreacleFoundry",
-                  "m_duration": 0,
-                  "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
-                  "m_walkAwayNpcTemplateID": 0,
-                  "m_walkAwayExitDirectionInDegrees": 0,
-                  "m_walkAwayFadeTime": 0,
-                  "m_walkAwayUseCurrentFacing": false,
-                  "m_standInPlayerTag": "",
-                  "m_fadeOutCamera": false,
-                  "m_snapCameraToPlayerAtExit": false,
-                  "m_secondaryCameraName": "",
-                  "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [
-                    "KM_Standin_Greta_Entry"
-                  ],
-                  "m_dialogAnimationList": [
-                    "0|KM_Standin_Greta_Entry|Gen_Dial_01|4"
-                  ],
-                  "m_dialogTurningList": [],
-                  "m_npcYawOffsetInDegrees": 0,
-                  "m_allowPlayerToMove": false,
-                  "m_soundEffectFile": "",
-                  "m_musicFile": "",
-                  "m_nonStackableMusic": false,
-                  "m_nonRepeatableMusic": false,
-                  "m_playMusicAtSFXVolume": false,
-                  "m_soundEffectDelay": 0,
-                  "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
-                  "m_dontReleaseCameraAtExit": false,
-                  "m_disableBackButton": false,
-                  "m_enableExitButton": false,
-                  "m_cameraFadeType": "",
-                  "m_cameraFadeTime": 0.5,
-                  "m_idleAnimation": "",
-                  "m_spamTime": 1,
-                  "m_playSoundIfSpamming": true,
-                  "m_playMusicIfSpamming": true,
-                  "m_stopMusicFadeTime": 0,
-                  "m_restartMusicFadeTime": 0,
-                  "m_meetsRequirements": true,
-                  "m_secondaryCameraInitalDelay": 0,
-                  "m_displayButtonsOnTimedDialog": false
-                }
-              ]
-            }
           }
         ]
       },
@@ -131,7 +49,7 @@
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                 "m_personaName": "KM-NIBB-NPC04_Persona",
-                "m_nameOverride": "WizardNPC_00000895",
+                "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
@@ -147,7 +65,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-NIBB-NPC01_Persona",
+                "m_personaName": "KM_Standin_Greta-02_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -159,13 +77,13 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_94.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1506486,
+                "m_actorTemplateID": 1513176,
                 "m_cameraName": ""
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                 "m_personaName": "KM-NIBB-NPC04_Persona",
-                "m_nameOverride": "WizardNPC_00000895",
+                "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
@@ -181,7 +99,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-NIBB-NPC01_Persona",
+                "m_personaName": "KM_Standin_Greta-02_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -193,13 +111,13 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_95.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1506486,
+                "m_actorTemplateID": 1513176,
                 "m_cameraName": ""
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                 "m_personaName": "KM-NIBB-NPC04_Persona",
-                "m_nameOverride": "WizardNPC_00000895",
+                "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
@@ -215,7 +133,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-NIBB-NPC01_Persona",
+                "m_personaName": "KM_Standin_Greta-02_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -227,7 +145,7 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_96.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1506486,
+                "m_actorTemplateID": 1513176,
                 "m_cameraName": ""
               }
             ]
@@ -254,88 +172,6 @@
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
             "m_secondsToWait": 1
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
-            "m_dialogPrefix": "",
-            "m_activePersona": "",
-            "m_registryEntry": "",
-            "m_dialog": {
-              "m_dialogTag": "Hyperlink",
-              "m_dialogEntries": [
-                {
-                  "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "KM-NIBB-NPC01_Persona",
-                  "m_nameOverride": "",
-                  "m_nameSTKey": "",
-                  "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
-                  "m_invisible": false,
-                  "m_dialog": "WizQst16FCCF_00000008",
-                  "m_picture": "",
-                  "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_98.mp3",
-                  "m_action": "",
-                  "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
-                  "m_interpolationDuration": 2,
-                  "m_cameraOffsetX": 744.642,
-                  "m_cameraOffsetY": -1830.841,
-                  "m_cameraOffsetZ": 206.581,
-                  "m_pitch": 0.15,
-                  "m_yaw": 3.05612,
-                  "m_roll": 0,
-                  "m_cameraShakeType": "",
-                  "m_cameraShakeDuration": 0,
-                  "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Karamelle/KM_Z06_Mines",
-                  "m_duration": 0,
-                  "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
-                  "m_walkAwayNpcTemplateID": 0,
-                  "m_walkAwayExitDirectionInDegrees": 0,
-                  "m_walkAwayFadeTime": 0,
-                  "m_walkAwayUseCurrentFacing": false,
-                  "m_standInPlayerTag": "",
-                  "m_fadeOutCamera": false,
-                  "m_snapCameraToPlayerAtExit": false,
-                  "m_secondaryCameraName": "",
-                  "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [
-                    "KM_Standin_Greta instance"
-                  ],
-                  "m_dialogAnimationList": [
-                    "0|KM_Standin_Greta instance|Gen_Dial_01|4"
-                  ],
-                  "m_dialogTurningList": [],
-                  "m_npcYawOffsetInDegrees": 0,
-                  "m_allowPlayerToMove": false,
-                  "m_soundEffectFile": "",
-                  "m_musicFile": "",
-                  "m_nonStackableMusic": false,
-                  "m_nonRepeatableMusic": false,
-                  "m_playMusicAtSFXVolume": false,
-                  "m_soundEffectDelay": 0,
-                  "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
-                  "m_dontReleaseCameraAtExit": false,
-                  "m_disableBackButton": false,
-                  "m_enableExitButton": false,
-                  "m_cameraFadeType": "",
-                  "m_cameraFadeTime": 0.5,
-                  "m_idleAnimation": "",
-                  "m_spamTime": 1,
-                  "m_playSoundIfSpamming": true,
-                  "m_playMusicIfSpamming": true,
-                  "m_stopMusicFadeTime": 0,
-                  "m_restartMusicFadeTime": 0,
-                  "m_meetsRequirements": true,
-                  "m_secondaryCameraInitalDelay": 0,
-                  "m_displayButtonsOnTimedDialog": false
-                }
-              ]
-            }
           }
         ]
       },
@@ -394,7 +230,50 @@
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "KM-NIBB-NPC01-E_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst16FCCF_00000007",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Mole_WorkerF_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_97.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1487232,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "KM-NIBB-NPC01-E_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst16FCCF_00000008",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Mole_WorkerF_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_98.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1487232,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Karamelle/KM_Z06_Mines",
       "m_locationName": "Nibbleheim Mines",
@@ -440,7 +319,7 @@
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                 "m_personaName": "KM-NIBB-NPC04_Persona",
-                "m_nameOverride": "WizardNPC_00000895",
+                "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
@@ -577,19 +456,19 @@
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KM-NIBB-NPC01_Persona",
-            "m_nameOverride": "WizardNPC_00000891",
+            "m_personaName": "KM-NIBB-NPC01-E_Persona",
+            "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
             "m_dialog": "WizQst16FCCF_00000000",
-            "m_picture": "",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Mole_WorkerF_A_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_93.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1506486,
+            "m_actorTemplateID": 1487232,
             "m_cameraName": ""
           }
         ]

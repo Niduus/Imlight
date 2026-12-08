@@ -116,7 +116,33 @@
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "",
+                "m_nameOverride": "Bale Shipman (A)",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1ABBD4_00000024",
+                "m_picture": "GUI/NpcPortraits/Portrait_Turtle_Nomad_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Bale_Shipman_A_AH-BALE_001.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 0,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Ahmarra/AH_Z00_BaleFlotilla",
       "m_locationName": "Bale Flotilla",
@@ -193,7 +219,33 @@
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "",
+                "m_nameOverride": "Bale Shipman (B)",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1ABBD4_00000025",
+                "m_picture": "GUI/NpcPortraits/Portrait_Turtle_Nomad_B_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Bale_Shipman_B_AH-BALE_001.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 0,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Ahmarra/AH_Z00_BaleFlotilla",
       "m_locationName": "Bale Flotilla",
@@ -270,7 +322,50 @@
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "",
+                "m_nameOverride": "Bale Shipman (C)",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1ABBD4_00000026",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Turtle_NomadF_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Bale_Shipman_C_AH-BALE_001.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 0,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "AH-BALE-NPC08_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1ABBD4_00000027",
+                "m_picture": "GUI/NpcPortraits/Portrait_Dwarf_Porfessor_A_NPC.dds",
+                "m_soundFile": "",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1727083,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Ahmarra/AH_Z00_BaleFlotilla",
       "m_locationName": "Bale Flotilla",
@@ -320,9 +415,9 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "So this is what fresh air smells like, eh? Been a while. It's kinda nice.",
+                "m_dialog": "WizQst1ABBD4_00000020",
                 "m_picture": "GUI/NpcPortraits/Portrait_Dwarf_Porfessor_A_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Ignus_Ferric_AH-BALE_005.mp3",
+                "m_soundFile": "",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1727083,
@@ -479,9 +574,9 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "The others? They'll be along soon. They're gathering equipment. I think they're a bit skittish. Not as used to being out and about as us.",
+            "m_dialog": "WizQst1ABBD4_00000011",
             "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-BALE_009.mp3",
+            "m_soundFile": "",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1727078,
@@ -496,9 +591,9 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "Now what's going on here? Shellions? Turtles? Never mind, this all sounds like nonsense. Let's just focus.",
+            "m_dialog": "WizQst1ABBD4_00000012",
             "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-BALE_010.mp3",
+            "m_soundFile": "",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1727078,
@@ -513,9 +608,9 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "You're right. We need to help the Turtles and put out the Fires. But if we catch Briar here, we end this right now.",
+            "m_dialog": "WizQst1ABBD4_00000013",
             "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-BALE_011.mp3",
+            "m_soundFile": "",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1727078,
@@ -530,9 +625,9 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "I'll use my Third Eye to find her. You put out the fires. Never mind where my Third Eye is! Just find a Bucket, fill it and douse the flames.",
+            "m_dialog": "WizQst1ABBD4_00000014",
             "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-BALE_012.mp3",
+            "m_soundFile": "",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1727078,
@@ -547,9 +642,31 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "'Fill it with what?' Really? Am I going to have to field demote you right now? What doesn't fire like? Now go!",
+            "m_dialog": "WizQst1ABBD4_00000015",
             "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-BALE_013.mp3",
+            "m_soundFile": "",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 1727078,
+            "m_cameraName": ""
+          }
+        ]
+      },
+      {
+        "m_dialogTag": "Underway",
+        "m_dialogEntries": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "AH-BALE-NPC05_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": null,
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_requirements": null,
+            "m_dialog": "WizQst1ABBD4_00000015",
+            "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
+            "m_soundFile": "",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1727078,

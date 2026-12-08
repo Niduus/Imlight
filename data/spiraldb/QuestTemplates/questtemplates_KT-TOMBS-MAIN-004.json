@@ -21,84 +21,6 @@
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
             "m_secondsToWait": 1
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
-            "m_dialogPrefix": "",
-            "m_activePersona": "",
-            "m_registryEntry": "",
-            "m_dialog": {
-              "m_dialogTag": "Hyperlink",
-              "m_dialogEntries": [
-                {
-                  "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "",
-                  "m_nameOverride": "WizardNPC_00001139",
-                  "m_nameSTKey": "",
-                  "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
-                  "m_invisible": false,
-                  "m_dialog": "WizQst19454F_00000005",
-                  "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonDrake_NPC.dds",
-                  "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Drake_Lockley_KT-TOMBS_023.mp3",
-                  "m_action": "",
-                  "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
-                  "m_cameraName": "",
-                  "m_interpolationDuration": 2,
-                  "m_cameraOffsetX": 0,
-                  "m_cameraOffsetY": 0,
-                  "m_cameraOffsetZ": 0,
-                  "m_pitch": 0,
-                  "m_yaw": 0,
-                  "m_roll": 0,
-                  "m_cameraShakeType": "",
-                  "m_cameraShakeDuration": 0,
-                  "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Krokotopia/KT_Selenopolis/KT_Z06_Forgotten",
-                  "m_duration": 0,
-                  "m_delay": 0,
-                  "m_cameraHidePlayers": 3,
-                  "m_walkAwayNpcTemplateID": 0,
-                  "m_walkAwayExitDirectionInDegrees": 0,
-                  "m_walkAwayFadeTime": 0,
-                  "m_walkAwayUseCurrentFacing": false,
-                  "m_standInPlayerTag": "",
-                  "m_fadeOutCamera": false,
-                  "m_snapCameraToPlayerAtExit": false,
-                  "m_secondaryCameraName": "",
-                  "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [],
-                  "m_dialogAnimationList": [],
-                  "m_dialogTurningList": [],
-                  "m_npcYawOffsetInDegrees": 0,
-                  "m_allowPlayerToMove": false,
-                  "m_soundEffectFile": "",
-                  "m_musicFile": "",
-                  "m_nonStackableMusic": false,
-                  "m_nonRepeatableMusic": false,
-                  "m_playMusicAtSFXVolume": false,
-                  "m_soundEffectDelay": 0,
-                  "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
-                  "m_dontReleaseCameraAtExit": false,
-                  "m_disableBackButton": false,
-                  "m_enableExitButton": false,
-                  "m_cameraFadeType": "",
-                  "m_cameraFadeTime": 0.5,
-                  "m_idleAnimation": "",
-                  "m_spamTime": 1,
-                  "m_playSoundIfSpamming": true,
-                  "m_playMusicIfSpamming": true,
-                  "m_stopMusicFadeTime": 0,
-                  "m_restartMusicFadeTime": 0,
-                  "m_meetsRequirements": true,
-                  "m_secondaryCameraInitalDelay": 0,
-                  "m_displayButtonsOnTimedDialog": false
-                }
-              ]
-            }
           }
         ]
       },
@@ -118,7 +40,33 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "",
+                "m_nameOverride": "Drake",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst19454F_00000005",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonDrake_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Drake_Lockley_KT-TOMBS_023.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 0,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Krokotopia/KT_Selenopolis/KT_Z06_Forgotten",
       "m_locationName": "Tomb of the Forgotten",
@@ -147,7 +95,33 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "",
+                "m_nameOverride": "Drake",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst19454F_00000006",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonDrake_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Drake_Lockley_KT-TOMBS_024.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 0,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Krokotopia/KT_Selenopolis/KT_Z06_Forgotten",
       "m_locationName": "KT_Z06_Forgotten",
@@ -231,19 +205,19 @@
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KT-SE-DrakeLockley_Persona",
-            "m_nameOverride": "",
+            "m_personaName": "",
+            "m_nameOverride": "Drake",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "What? Oh, I used my magic tunnely stuff to scout ahead. The Gateway needs six jars in total. So now we just need to-",
+            "m_dialog": "WizQst19454F_00000000",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonDrake_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Drake_Lockley_KT-TOMBS_020.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1656112,
+            "m_actorTemplateID": 0,
             "m_cameraName": ""
           },
           {
@@ -255,8 +229,8 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "Die. You must die, Wizard, for all you took from us. The Father of Shadow himself is gone, our purpose is gone, and you stole it.",
-            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Shadow_Healer_MOB.dds",
+            "m_dialog": "WizQst19454F_00000001",
+            "m_picture": "GUI/NpcPortraits/Shadow_Healer_MOB.dds",
             "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/The_Prophet_KT-TOMBS_001.mp3",
             "m_action": "",
             "m_dialogEvent": "",
@@ -265,19 +239,19 @@
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KT-SE-DrakeLockley_Persona",
-            "m_nameOverride": "",
+            "m_personaName": "",
+            "m_nameOverride": "Drake",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "You just make friends wherever you go, don'tcha kid? Well, still, if it's a punchin' this fella's wantin'...",
+            "m_dialog": "WizQst19454F_00000002",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonDrake_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Drake_Lockley_KT-TOMBS_021.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1656112,
+            "m_actorTemplateID": 0,
             "m_cameraName": ""
           },
           {
@@ -289,8 +263,8 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "I am not so foolish as to fight you... yet. I have foreseen that outcome. Instead, I'll leave you to the hungry mercies of these Soul Eaters.",
-            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Shadow_Healer_MOB.dds",
+            "m_dialog": "WizQst19454F_00000003",
+            "m_picture": "GUI/NpcPortraits/Shadow_Healer_MOB.dds",
             "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/The_Prophet_KT-TOMBS_002.mp3",
             "m_action": "",
             "m_dialogEvent": "",
@@ -299,41 +273,41 @@
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KT-SE-DrakeLockley_Persona",
-            "m_nameOverride": "",
+            "m_personaName": "",
+            "m_nameOverride": "Drake",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "Soul Eaters? Why, these things don't look so bad. Let's sate their appetites with a knuckle sandwich.",
+            "m_dialog": "WizQst19454F_00000004",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonDrake_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Drake_Lockley_KT-TOMBS_022.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1656112,
+            "m_actorTemplateID": 0,
             "m_cameraName": ""
           }
         ]
       },
       {
-        "m_dialogTag": "Complete",
+        "m_dialogTag": "Underway",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KT-SE-DrakeLockley_Persona",
-            "m_nameOverride": "",
+            "m_personaName": "",
+            "m_nameOverride": "Drake",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "Not the young Duckling I used to be. What are these beasties anyway? They look like a lot of things, but nothing specific.",
+            "m_dialog": "WizQst19454F_00000004",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_LoonDrake_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Drake_Lockley_KT-TOMBS_024.mp3",
+            "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Drake_Lockley_KT-TOMBS_022.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1656112,
+            "m_actorTemplateID": 0,
             "m_cameraName": ""
           }
         ]

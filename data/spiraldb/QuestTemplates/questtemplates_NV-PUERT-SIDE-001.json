@@ -26,7 +26,118 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "NV-PUERT-NPC32_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D621_00000002",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Unicorn_ServantF_B_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Waitress_NV-PUERT_001.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1562186,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "NV-PUERT-NPC32_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D621_00000003",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Unicorn_ServantF_B_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Waitress_NV-PUERT_002.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1562186,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "NV-PUERT-NPC32_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D621_00000004",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Unicorn_ServantF_B_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Waitress_NV-PUERT_003.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1562186,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "NV-PUERT-NPC32_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D621_00000005",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Unicorn_ServantF_B_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Waitress_NV-PUERT_004.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1562186,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "NV-PUERT-NPC32_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D621_00000006",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Unicorn_ServantF_B_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Waitress_NV-PUERT_005.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1562186,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "NV-PUERT-NPC32_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D621_00000007",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Unicorn_ServantF_B_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Waitress_NV-PUERT_006.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1562186,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Novus/NV_Z03_PuertoNuovo_VA",
       "m_locationName": "NV_Z03_PuertoNuovo_VA",
@@ -61,7 +172,84 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "NV_Standin_Ramsey_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D621_00000008",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Penguin_Cook_A_Mob.dds",
+                "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Gourmand_Ramsey_NV-PUERT_001.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1562187,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "NV_Standin_Ramsey_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D621_00000009",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Penguin_Cook_A_Mob.dds",
+                "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Gourmand_Ramsey_NV-PUERT_002.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1562187,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "NV_Standin_Ramsey_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D621_00000010",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Penguin_Cook_A_Mob.dds",
+                "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Gourmand_Ramsey_NV-PUERT_003.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1562187,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "NV_Standin_Ramsey_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D621_00000011",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Penguin_Cook_A_Mob.dds",
+                "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Gourmand_Ramsey_NV-PUERT_004.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1562187,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Novus/Interiors/NV_Z03_AngryTent",
       "m_locationName": "NV_Z03_AngryTent",
@@ -107,7 +295,50 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "NV_Standin_Ramsey_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D621_00000012",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Penguin_Cook_A_Mob.dds",
+                "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Gourmand_Ramsey_NV-PUERT_005.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1562187,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "NV_Standin_Ramsey_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D621_00000013",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Penguin_Cook_A_Mob.dds",
+                "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Gourmand_Ramsey_NV-PUERT_006.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1562187,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Novus/Interiors/NV_Z03_AngryTent",
       "m_locationName": "Puerto Nuovo",
@@ -136,7 +367,101 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "NV-PUERT-NPC32_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D621_00000014",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Unicorn_ServantF_B_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Waitress_NV-PUERT_007.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1562186,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "NV-PUERT-NPC32_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D621_00000015",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Unicorn_ServantF_B_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Waitress_NV-PUERT_008.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1562186,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "NV-PUERT-NPC32_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D621_00000016",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Unicorn_ServantF_B_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Waitress_NV-PUERT_009.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1562186,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "NV-PUERT-NPC32_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D621_00000017",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Unicorn_ServantF_B_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Waitress_NV-PUERT_010.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1562186,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "NV-PUERT-NPC32_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D621_00000018",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Unicorn_ServantF_B_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Waitress_NV-PUERT_011.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1562186,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Novus/NV_Z03_PuertoNuovo_VA",
       "m_locationName": "NV_Z03_PuertoNuovo_VA",
@@ -171,7 +496,33 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "NV-ROSE-NPC20_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D621_00000019",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Penguin_TownieF_E_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Citizen_Patrol_NV-PUERT_004.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1520517,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Novus/NV_Z05_LaVilleRose",
       "m_locationName": "NV_Z05_LaVilleRose",
@@ -208,7 +559,33 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "NV-ROSE-NPC20_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D621_00000020",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Penguin_TownieF_E_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Citizen_Patrol_NV-PUERT_005.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1520517,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Novus/NV_Z05_LaVilleRose",
       "m_locationName": "NV_Z05_LaVilleRose",
@@ -314,7 +691,72 @@
   "m_questRepeat": 0,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
-  "m_dialogList": null,
+  "m_dialogList": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+    "m_dialogs": [
+      {
+        "m_dialogTag": "Prep",
+        "m_dialogEntries": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "NV-PUERT-NPC31_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": null,
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_requirements": null,
+            "m_dialog": "WizQst17D621_00000000",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Monkey_Noble_C_NPC.dds",
+            "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Monquistan_Butler_NV-PUERT_002.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 1562185,
+            "m_cameraName": ""
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "NV-PUERT-NPC31_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": null,
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_requirements": null,
+            "m_dialog": "WizQst17D621_00000001",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Monkey_Noble_C_NPC.dds",
+            "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Monquistan_Butler_NV-PUERT_003.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 1562185,
+            "m_cameraName": ""
+          }
+        ]
+      },
+      {
+        "m_dialogTag": "Underway",
+        "m_dialogEntries": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "NV-PUERT-NPC31_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": null,
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_requirements": null,
+            "m_dialog": "WizQst17D621_00000001",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Monkey_Noble_C_NPC.dds",
+            "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Monquistan_Butler_NV-PUERT_003.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 1562185,
+            "m_cameraName": ""
+          }
+        ]
+      }
+    ]
+  },
   "m_missionDoors": [],
   "m_dynaMods": [],
   "m_isHidden": false,

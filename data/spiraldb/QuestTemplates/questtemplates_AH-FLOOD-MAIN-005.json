@@ -50,12 +50,12 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "There was another mural here, I think. I already hooked up this Regeneratrix thing to it. But we're missing pieces.",
+                "m_dialog": "WizQst1ABBE5_00000028",
                 "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-FLOOD_059.mp3",
+                "m_soundFile": "",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1752125,
+                "m_actorTemplateID": 1752103,
                 "m_cameraName": ""
               },
               {
@@ -67,12 +67,12 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "That door... it had two squids on it... two Eldritch as it seems they were called. Their hands were open, as if they wanted something...",
+                "m_dialog": "WizQst1ABBE5_00000029",
                 "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-FLOOD_060.mp3",
+                "m_soundFile": "",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1752125,
+                "m_actorTemplateID": 1752103,
                 "m_cameraName": ""
               },
               {
@@ -84,12 +84,12 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "...Or were offering it. Only way to find out what is to find out more about them... so let's finish this mural.",
+                "m_dialog": "WizQst1ABBE5_00000030",
                 "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-FLOOD_061.mp3",
+                "m_soundFile": "",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1752125,
+                "m_actorTemplateID": 1752103,
                 "m_cameraName": ""
               },
               {
@@ -101,12 +101,12 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "You can use that Calescent Tracker of yours on the Regeneratrix to find the missing pieces. Search carefully; they can be anywhere.",
+                "m_dialog": "WizQst1ABBE5_00000031",
                 "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-FLOOD_062.mp3",
+                "m_soundFile": "",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1752125,
+                "m_actorTemplateID": 1752103,
                 "m_cameraName": ""
               }
             ]
@@ -149,7 +149,33 @@
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "AH-FLOOD-NPC05_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1ABBE5_00000033",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Art_Portrait_CL_Storm_Titan_Avatar_NPC.dds",
+                "m_soundFile": "",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1752104,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Ahmarra/AH_Z02_FloodedCity",
       "m_locationName": "Flooded City",
@@ -186,7 +212,33 @@
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "AH-FLOOD-NPC05_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1ABBE5_00000034",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Art_Portrait_CL_Storm_Titan_Avatar_NPC.dds",
+                "m_soundFile": "",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1752104,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Ahmarra/AH_Z02_FloodedCity",
       "m_locationName": "Flooded City",
@@ -223,7 +275,186 @@
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "AH-FLOOD-NPC05_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1ABBE5_00000035",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Art_Portrait_CL_Storm_Titan_Avatar.dds",
+                "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Sybil_WL-DREAM_025.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1752104,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "AH-FLOOD-NPC06_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1ABBE5_00000036",
+                "m_picture": "GUI/NpcPortraits/Portrait_Khrulhu_Scientist_A_NPC.dds",
+                "m_soundFile": "",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1752105,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "AH-FLOOD-NPC05_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1ABBE5_00000037",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Art_Portrait_CL_Storm_Titan_Avatar.dds",
+                "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Dasein_Ned_WL-OUT_003.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1752104,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "AH-FLOOD-NPC06_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1ABBE5_00000038",
+                "m_picture": "GUI/NpcPortraits/Portrait_Khrulhu_Scientist_A_NPC.dds",
+                "m_soundFile": "",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1752105,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "AH-FLOOD-NPC05_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1ABBE5_00000037",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Art_Portrait_CL_Storm_Titan_Avatar.dds",
+                "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Dasein_Ned_WL-OUT_003.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1752104,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "AH-FLOOD-NPC06_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1ABBE5_00000040",
+                "m_picture": "GUI/NpcPortraits/Portrait_Khrulhu_Scientist_A_NPC.dds",
+                "m_soundFile": "",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1752105,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "AH-FLOOD-NPC05_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1ABBE5_00000037",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Art_Portrait_CL_Storm_Titan_Avatar.dds",
+                "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Dasein_Ned_WL-OUT_003.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1752104,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "AH-FLOOD-NPC06_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1ABBE5_00000041",
+                "m_picture": "GUI/NpcPortraits/Portrait_Khrulhu_Scientist_A_NPC.dds",
+                "m_soundFile": "",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1752105,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "AH-FLOOD-NPC05_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1ABBE5_00000042",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Art_Portrait_CL_Storm_Titan_Avatar.dds",
+                "m_soundFile": "",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1752104,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "AH-FLOOD-NPC06_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1ABBE5_00000043",
+                "m_picture": "GUI/NpcPortraits/Portrait_Khrulhu_Scientist_A_NPC.dds",
+                "m_soundFile": "",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1752105,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Ahmarra/AH_Z02_FloodedCity",
       "m_locationName": "Flooded City",
@@ -332,7 +563,33 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "AH-FLOOD-NPC06_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "So we gave our blood, our strength, our SERVITUDE. It was not enough.",
+                "m_picture": "GUI/NpcPortraits/Portrait_Khrulhu_Scientist_A_NPC.dds",
+                "m_soundFile": "",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1752105,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Ahmarra/Interiors/AH_Z02I03_CollapsedBuilding",
       "m_locationName": "Flooded City",
@@ -424,12 +681,12 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "What's wrong? You walked into the past? No, you didn't. Uh-huh. Uh-huh. Uh... huh. I knew it! I knew this place smelled funny.",
+                "m_dialog": "WizQst1ABBE5_00000045",
                 "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-FLOOD_064.mp3",
+                "m_soundFile": "",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1752125,
+                "m_actorTemplateID": 1752103,
                 "m_cameraName": ""
               },
               {
@@ -441,12 +698,12 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "Oh, there's something here, Wizard, something big, something unique. Something of Myth Magic... a lot of it, a giant repository of energized lore...",
+                "m_dialog": "WizQst1ABBE5_00000046",
                 "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-FLOOD_065.mp3",
+                "m_soundFile": "",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1752125,
+                "m_actorTemplateID": 1752103,
                 "m_cameraName": ""
               },
               {
@@ -458,12 +715,12 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "And... from what you describe, it's leaking, pushing out memories and history and stories into reality. Oh, I need to see that.",
+                "m_dialog": "WizQst1ABBE5_00000047",
                 "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-FLOOD_066.mp3",
+                "m_soundFile": "",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1752125,
+                "m_actorTemplateID": 1752103,
                 "m_cameraName": ""
               },
               {
@@ -475,12 +732,12 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "What? Mural? Yes! Load the pieces into the Regeneratrix and reassemble it.",
+                "m_dialog": "WizQst1ABBE5_00000048",
                 "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-FLOOD_067.mp3",
+                "m_soundFile": "",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1752125,
+                "m_actorTemplateID": 1752103,
                 "m_cameraName": ""
               }
             ]
@@ -523,7 +780,84 @@
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "AH-FLOOD-NPC02-C_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1ABBE5_00000049",
+                "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
+                "m_soundFile": "",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1752103,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "AH-FLOOD-NPC02-C_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1ABBE5_00000050",
+                "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
+                "m_soundFile": "",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1752103,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "AH-FLOOD-NPC05_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1ABBE5_00000051",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Art_Portrait_Unknown.dds",
+                "m_soundFile": "",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1752104,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "AH-FLOOD-NPC02-C_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1ABBE5_00000052",
+                "m_picture": "GUI/NpcPortraits/Portrait_Human_WitchF_A_NPC.dds",
+                "m_soundFile": "",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1752103,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Ahmarra/AH_Z02_FloodedCity",
       "m_locationName": "Flooded City",
@@ -568,16 +902,16 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "AH-FLOOD-NPC01-B_Persona",
+                "m_personaName": "AH-FLOOD-NPC01_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "I hope you and Baba Yaga found some clue to this door.",
+                "m_dialog": "WizQst1ABBE5_00000053",
                 "m_picture": "GUI/NpcPortraits/Portrait_Cat_Professor_A_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Qismah_Shasa_AH-FLOOD_038.mp3",
+                "m_soundFile": "",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1752090,
@@ -760,16 +1094,16 @@
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "AH-FLOOD-NPC01-B_Persona",
+            "m_personaName": "AH-FLOOD-NPC01_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "Baba Yaga went to a small islet in the north. Seek her out there.",
+            "m_dialog": "WizQst1ABBE5_00000027",
             "m_picture": "GUI/NpcPortraits/Portrait_Cat_Professor_A_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Qismah_Shasa_AH-FLOOD_037.mp3",
+            "m_soundFile": "",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1752090,

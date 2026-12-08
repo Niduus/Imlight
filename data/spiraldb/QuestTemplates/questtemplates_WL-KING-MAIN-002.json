@@ -21,88 +21,6 @@
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
             "m_secondsToWait": 1
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
-            "m_dialogPrefix": "",
-            "m_activePersona": "",
-            "m_registryEntry": "",
-            "m_dialog": {
-              "m_dialogTag": "Hyperlink",
-              "m_dialogEntries": [
-                {
-                  "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "",
-                  "m_nameOverride": "Kangaroo Bushwhacker",
-                  "m_nameSTKey": "",
-                  "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
-                  "m_invisible": false,
-                  "m_dialog": "WizQst1889DD_00000001",
-                  "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Kangaroos_Drover_D_NPC.dds",
-                  "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Kangaroo_Bushwhacker_B_WL-KING_003.mp3",
-                  "m_action": "",
-                  "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
-                  "m_interpolationDuration": 2,
-                  "m_cameraOffsetX": -4441.667,
-                  "m_cameraOffsetY": 1829.526,
-                  "m_cameraOffsetZ": 160.0,
-                  "m_pitch": 0.15,
-                  "m_yaw": 0.685071,
-                  "m_roll": 0,
-                  "m_cameraShakeType": "",
-                  "m_cameraShakeDuration": 0,
-                  "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Wallaru/WL_Z03_Kingsland",
-                  "m_duration": 0,
-                  "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
-                  "m_walkAwayNpcTemplateID": 0,
-                  "m_walkAwayExitDirectionInDegrees": 0,
-                  "m_walkAwayFadeTime": 0,
-                  "m_walkAwayUseCurrentFacing": false,
-                  "m_standInPlayerTag": "",
-                  "m_fadeOutCamera": false,
-                  "m_snapCameraToPlayerAtExit": false,
-                  "m_secondaryCameraName": "",
-                  "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [
-                    "WL-StandIn-KangarooBushwhacker instance"
-                  ],
-                  "m_dialogAnimationList": [
-                    "0|WL-StandIn-KangarooBushwhacker instance|Gen_Dial_01|4"
-                  ],
-                  "m_dialogTurningList": [],
-                  "m_npcYawOffsetInDegrees": 0,
-                  "m_allowPlayerToMove": false,
-                  "m_soundEffectFile": "",
-                  "m_musicFile": "",
-                  "m_nonStackableMusic": false,
-                  "m_nonRepeatableMusic": false,
-                  "m_playMusicAtSFXVolume": false,
-                  "m_soundEffectDelay": 0,
-                  "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
-                  "m_dontReleaseCameraAtExit": false,
-                  "m_disableBackButton": false,
-                  "m_enableExitButton": false,
-                  "m_cameraFadeType": "",
-                  "m_cameraFadeTime": 0.5,
-                  "m_idleAnimation": "",
-                  "m_spamTime": 1,
-                  "m_playSoundIfSpamming": true,
-                  "m_playMusicIfSpamming": true,
-                  "m_stopMusicFadeTime": 0,
-                  "m_restartMusicFadeTime": 0,
-                  "m_meetsRequirements": true,
-                  "m_secondaryCameraInitalDelay": 0,
-                  "m_displayButtonsOnTimedDialog": false
-                }
-              ]
-            }
           }
         ]
       },
@@ -122,7 +40,33 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "",
+                "m_nameOverride": "Kangaroo Bushwacker (B)",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1889DD_00000001",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Kangaroos_Drover_D_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Kangaroo_Bushwhacker_B_WL-KING_003.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 0,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Wallaru/WL_Z03_Kingsland",
       "m_locationName": "Kingsland",
@@ -166,7 +110,7 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "My heart is lightened by the return of these sacred Divining Rods, vital tools I need to commune with the spirit energies of the ethos.",
+                "m_dialog": "WizQst1889DD_00000010",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_ShamanF_A_NPC.dds",
                 "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Kanga-guru_WL-KING_007.mp3",
                 "m_action": "",
@@ -268,7 +212,7 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "The Spiders made threats that'll haunt me forever! I felt very unsafe! It's not what I signed up for when I, uh, answered my spiritual calling.",
+            "m_dialog": "WizQst1889DD_00000005",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_ShamanF_A_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Kanga-guru_WL-KING_004.mp3",
             "m_action": "",
@@ -285,7 +229,7 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "Yes, well it's in the past now and we are in the present. Let's get to the reason we've sought you out, oh wise one. My friend seeks the Dreaming.",
+            "m_dialog": "WizQst1889DD_00000006",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Gator_Hunter_A_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Krokodile_Dundara_WL-KING_037.mp3",
             "m_action": "",
@@ -302,7 +246,7 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "Right! Of course. Many seek the Dreaming. It clarifies your goals and brings your hopes into being. It is profound inspiration in the purest form.",
+            "m_dialog": "WizQst1889DD_00000007",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_ShamanF_A_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Kanga-guru_WL-KING_005.mp3",
             "m_action": "",
@@ -319,7 +263,7 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "The Dream Waters are difficult to find. My sacred Divining Rods could lead the way, but they were stolen by the Bushwhackers that roam these lands.",
+            "m_dialog": "WizQst1889DD_00000008",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_ShamanF_A_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Kanga-guru_WL-KING_006.mp3",
             "m_action": "",
@@ -336,7 +280,29 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "Now that sounds like an adventure, eh, mate? I know you can do it. The hero always gets the adventure they're ready for. Go find those Divining Rods!",
+            "m_dialog": "WizQst1889DD_00000009",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Gator_Hunter_A_NPC.dds",
+            "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Krokodile_Dundara_WL-KING_038.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 1608154,
+            "m_cameraName": ""
+          }
+        ]
+      },
+      {
+        "m_dialogTag": "Underway",
+        "m_dialogEntries": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "WL-KING-NPC02_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": null,
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_requirements": null,
+            "m_dialog": "WizQst1889DD_00000009",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Gator_Hunter_A_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Krokodile_Dundara_WL-KING_038.mp3",
             "m_action": "",

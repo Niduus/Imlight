@@ -279,6 +279,85 @@ internal static class Program {
             return 0;
         }
 
+        // "worlddump <wad name part> <out.json>": for each matching zone, its path, name key, objects (tag, template, the
+        // quest steps their spawning waits on), spawners (creature templates), volumes, and triggers that wait on a quest
+        // step: what tools/wizard404-quests/rebuild_quests.py places a quest's steps with.
+        if (args.Length == 3 && args[0] == "worlddump") {
+            static List<object> Steps(RequirementList list) {
+                var found = new List<object>();
+                void Walk(RequirementList l) {
+                    foreach (var r in l?.m_requirements ?? []) {
+                        if (r is ReqHasGoal g) found.Add(new { Quest = g.m_questName.ToString(), Goal = g.m_goalName.ToString(), Status = g.m_requiredStatus.ToString(), Not = g.m_applyNOT });
+                        else if (r is ReqHasQuest q) found.Add(new { Quest = q.m_questName.ToString(), Goal = "", Status = "has", Not = q.m_applyNOT });
+                        else if (r is RequirementList sub) Walk(sub);
+                    }
+                }
+                Walk(list);
+                return found;
+            }
+            var dumped = new List<object>();
+            foreach (var wad in Directory.GetFiles(DEFAULT_GAME, "*.wad").Where(w => Path.GetFileName(w).Contains(args[1], StringComparison.OrdinalIgnoreCase))) {
+                Dictionary<string, byte[]> parts;
+                try { parts = WadEntries(wad, n => n is "triggers.xml" or "gamedata.bin" or "volumes.xml" or "spawnData.xml").ToDictionary(e => e.Name, e => e.Data); }
+                catch { continue; }
+                try {
+                    var z = parts.TryGetValue("gamedata.bin", out var gd) ? Read<WizZoneData>(gd) : null;
+                    var spawners = parts.TryGetValue("spawnData.xml", out var sx) ? Read<SpawnManager>(sx)?.m_spawners?.Where(x => x is not null).ToList() : null;
+                    var triggers = parts.TryGetValue("triggers.xml", out var tx) ? Read<WizZoneTriggers>(tx)?.m_triggers?.Where(x => x is not null).ToList() : null;
+                    var volumes = parts.TryGetValue("volumes.xml", out var vx) ? Read<WizZoneVolumes>(vx)?.m_volumes?.Where(x => x is not null).ToList() : null;
+                    dumped.Add(new {
+                        Wad = Path.GetFileNameWithoutExtension(wad),
+                        Zone = z?.m_zoneName.ToString() ?? "",
+                        NameKey = z?.m_zoneDisplayName.ToString() ?? "",
+                        Objects = (z?.m_objectList ?? []).Where(o => o is not null).Select(o => new { Tag = o.m_zoneTag.ToString(), Template = o.m_templateID.Full, Needs = Steps(o.m_spawnRequirements), At = new[] { o.m_location.X, o.m_location.Y, o.m_location.Z } }),
+                        Spawners = (spawners ?? []).Select(s => new { Name = s.m_name.ToString(), Active = s.m_active, Creatures = s.m_spawnList?.Select(i => i?.m_objectInfo?.m_templateID.Full ?? 0).Where(i => i != 0) ?? [] }),
+                        Volumes = (volumes ?? []).Select(v => v.m_volumeName.ToString()),
+                        SpotAt = (z?.m_locationList ?? []).Where(l => l is not null).GroupBy(l => l.m_locName.ToString()).ToDictionary(g => g.Key, g => new[] { g.First().m_location.X, g.First().m_location.Y, g.First().m_location.Z }),
+                        VolumeAt = (volumes ?? []).GroupBy(v => v.m_volumeName.ToString()).ToDictionary(g => g.Key, g => new[] { g.First().m_locationX, g.First().m_locationY, g.First().m_locationZ }),
+                        Triggers = (triggers ?? []).Select(t => new {
+                            Name = t.m_triggerName.ToString(),
+                            Events = (t.m_activateEvents ?? []).Concat(t.m_fireEvents ?? []).Select(e => e.ToString()),
+                            Needs = Steps(t.m_requirements),
+                            Results = (t.m_results?.m_results ?? []).Select(r => r?.GetType().Name ?? "?"),
+                        }).Where(t => t.Needs.Count > 0 || t.Events.Any(e => e.Contains("Goal", StringComparison.OrdinalIgnoreCase))),
+                    });
+                }
+                catch (Exception e) { Console.WriteLine($"  {Path.GetFileName(wad)}: {e.Message}"); }
+            }
+            File.WriteAllText(args[2], JsonSerializer.Serialize(dumped, new JsonSerializerOptions { WriteIndented = false }));
+            Console.WriteLine($"{dumped.Count} zones");
+            return 0;
+        }
+
+        // "questzone <quest code> <wad name part> <out.json>": every trigger, volume, zone object and spawner in the
+        // matching zone files that mentions the quest, in full: what a quest's steps hang on in its zones.
+        if (args.Length == 4 && args[0] == "questzone") {
+            var opts = new JsonSerializerOptions(Imlight.CoreLib.WizardData.SpiralJsonOptions.Options) { WriteIndented = true };
+            var hits = new List<JsonElement>();
+            void Keep(string wad, string kind, object item) {
+                string text;
+                try { text = JsonSerializer.Serialize(item, item.GetType(), opts); } catch (Exception e) { text = $"{{\"error\":\"{e.Message}\"}}"; }
+                if (!text.Contains(args[1], StringComparison.OrdinalIgnoreCase)) return;
+                hits.Add(JsonSerializer.SerializeToElement(new { Wad = wad, Kind = kind, Item = JsonDocument.Parse(text).RootElement }));
+            }
+            foreach (var wad in Directory.GetFiles(DEFAULT_GAME, "*.wad").Where(w => Path.GetFileName(w).Contains(args[2], StringComparison.OrdinalIgnoreCase))) {
+                var name = Path.GetFileNameWithoutExtension(wad);
+                Dictionary<string, byte[]> parts;
+                try { parts = WadEntries(wad, n => n is "triggers.xml" or "gamedata.bin" or "volumes.xml" or "spawnData.xml").ToDictionary(e => e.Name, e => e.Data); }
+                catch { continue; }
+                try {
+                    if (parts.TryGetValue("triggers.xml", out var tx)) foreach (var t in Read<WizZoneTriggers>(tx)?.m_triggers?.Where(x => x is not null) ?? []) Keep(name, "trigger", t);
+                    if (parts.TryGetValue("volumes.xml", out var vx)) foreach (var v in Read<WizZoneVolumes>(vx)?.m_volumes?.Where(x => x is not null) ?? []) Keep(name, "volume", v);
+                    if (parts.TryGetValue("gamedata.bin", out var gd)) foreach (var o in Read<WizZoneData>(gd)?.m_objectList?.Where(x => x is not null) ?? []) Keep(name, "object", o);
+                    if (parts.TryGetValue("spawnData.xml", out var sx)) foreach (var s in Read<SpawnManager>(sx)?.m_spawners?.Where(x => x is not null) ?? []) Keep(name, "spawner", s);
+                }
+                catch (Exception e) { Console.WriteLine($"  {name}: {e.Message}"); }
+            }
+            File.WriteAllText(args[3], JsonSerializer.Serialize(hits, new JsonSerializerOptions { WriteIndented = true }));
+            Console.WriteLine($"{hits.Count} zone items mention {args[1]}");
+            return 0;
+        }
+
         if (args.Length == 2 && args[0] == "zonedata") {
             foreach (var wad in Directory.GetFiles(DEFAULT_GAME, "*.wad")
                          .Where(w => Path.GetFileName(w).Contains(args[1], StringComparison.OrdinalIgnoreCase))) {
@@ -298,7 +377,12 @@ internal static class Program {
             foreach (var wad in Directory.GetFiles(args.Length == 3 ? args[2] : DEFAULT_GAME, "*.wad")
                          .Where(w => Path.GetFileName(w).Contains(args[1], StringComparison.OrdinalIgnoreCase))) {
                 Console.WriteLine($"==== {Path.GetFileName(wad)}");
-                var parts = WadEntries(wad, n => n is "triggers.xml" or "gamedata.bin" or "gamedata.xml" or "volumes.xml").ToDictionary(e => e.Name, e => e.Data);
+                var parts = WadEntries(wad, n => n is "triggers.xml" or "gamedata.bin" or "gamedata.xml" or "volumes.xml" or "spawnData.xml").ToDictionary(e => e.Name, e => e.Data);
+                if (parts.TryGetValue("spawnData.xml", out var sx)) {
+                    foreach (var sp in Read<SpawnManager>(sx)?.m_spawners?.Where(x => x is not null) ?? []) {
+                        Console.WriteLine($"spawner '{sp.m_name}' id={sp.m_id.Full} active={sp.m_active} creatures=[{string.Join(",", sp.m_spawnList?.Select(i => i?.m_objectInfo?.m_templateID.Full ?? 0) ?? [])}]");
+                    }
+                }
                 if (parts.TryGetValue("volumes.xml", out var vx)) {
                     foreach (var v in Read<WizZoneVolumes>(vx)?.m_volumes?.Where(x => x is not null) ?? []) {
                         Console.WriteLine("volume " + string.Join(" ", v.GetType().GetProperties().Where(pr => pr.Name.StartsWith("m_"))

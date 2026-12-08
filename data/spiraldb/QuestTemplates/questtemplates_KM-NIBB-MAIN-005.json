@@ -43,8 +43,8 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-NIBB-NPC13_Persona",
-                "m_nameOverride": "WizardNPC_00000905",
+                "m_personaName": "",
+                "m_nameOverride": "Treaclizer (A)",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
@@ -55,7 +55,7 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Treaclizer1_003_01.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1506498,
+                "m_actorTemplateID": 0,
                 "m_cameraName": ""
               }
             ]
@@ -104,8 +104,8 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-NIBB-NPC14_Persona",
-                "m_nameOverride": "WizardNPC_00000906",
+                "m_personaName": "",
+                "m_nameOverride": "Treaclizer (B)",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
@@ -116,7 +116,7 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Treaclizer2_003_01.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1506499,
+                "m_actorTemplateID": 0,
                 "m_cameraName": ""
               }
             ]
@@ -165,36 +165,36 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-NIBB-NPC15_Persona",
-                "m_nameOverride": "",
+                "m_personaName": "",
+                "m_nameOverride": "Treaclizer (C)",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "What? I am awake! I'm working! Oh, sorry, Customer, sometimes the Treacle fumes make me sleepy. But you brought me chocolate?",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Mole_Foundry_C_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Treaclizer3_003_02.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1506500,
-                "m_cameraName": ""
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-NIBB-NPC15_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "Danke! Danke! Now I can go home and sleep. Please tell Mr. Orson I am departing, yah?",
+                "m_dialog": "WizQst16FCCA_00000006",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Mole_Foundry_C_NPC.dds",
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Treaclizer3_003_01.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1506500,
+                "m_actorTemplateID": 0,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "",
+                "m_nameOverride": "Treaclizer (C)",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst16FCCA_00000007",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Mole_Foundry_C_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Treaclizer3_003_02.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 0,
                 "m_cameraName": ""
               }
             ]
@@ -250,7 +250,7 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "Oooooh! You are supposed to be finding my Treacle Recipe, not culling my Great Treaclizers! Our paradigms, they are not synergizing here, my friend.",
+                "m_dialog": "WizQst16FCCA_00000008",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Hamster_Manager_A_NPC.dds",
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Orson_003_11.mp3",
                 "m_action": "",
@@ -377,14 +377,14 @@
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
             "m_personaName": "KM-NIBB-NPC08_Persona",
-            "m_nameOverride": "WizardNPC_00000900",
+            "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
             "m_dialog": "WizQst16FCCA_00000000",
-            "m_picture": "",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Mole_Miner_B_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Gunter_003_23.mp3",
             "m_action": "",
             "m_dialogEvent": "",
@@ -394,14 +394,14 @@
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
             "m_personaName": "KM-NIBB-NPC08_Persona",
-            "m_nameOverride": "WizardNPC_00000900",
+            "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
             "m_dialog": "WizQst16FCCA_00000001",
-            "m_picture": "",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Mole_Miner_B_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Gunter_003_24.mp3",
             "m_action": "",
             "m_dialogEvent": "",
@@ -411,14 +411,14 @@
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
             "m_personaName": "KM-NIBB-NPC08_Persona",
-            "m_nameOverride": "WizardNPC_00000900",
+            "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
             "m_dialog": "WizQst16FCCA_00000002",
-            "m_picture": "",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Mole_Miner_B_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Gunter_003_25.mp3",
             "m_action": "",
             "m_dialogEvent": "",
@@ -428,14 +428,36 @@
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
             "m_personaName": "KM-NIBB-NPC08_Persona",
-            "m_nameOverride": "WizardNPC_00000900",
+            "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
             "m_dialog": "WizQst16FCCA_00000003",
-            "m_picture": "",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Mole_Miner_B_NPC.dds",
+            "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Gunter_003_26.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 1506493,
+            "m_cameraName": ""
+          }
+        ]
+      },
+      {
+        "m_dialogTag": "Underway",
+        "m_dialogEntries": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "KM-NIBB-NPC08_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": null,
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_requirements": null,
+            "m_dialog": "WizQst16FCCA_00000003",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Mole_Miner_B_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Gunter_003_26.mp3",
             "m_action": "",
             "m_dialogEvent": "",

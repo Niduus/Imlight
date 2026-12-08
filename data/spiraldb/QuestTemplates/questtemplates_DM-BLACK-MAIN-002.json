@@ -21,88 +21,6 @@
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
             "m_secondsToWait": 1
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
-            "m_dialogPrefix": "",
-            "m_activePersona": "",
-            "m_registryEntry": "",
-            "m_dialog": {
-              "m_dialogTag": "Hyperlink",
-              "m_dialogEntries": [
-                {
-                  "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "",
-                  "m_nameOverride": "NPCs_01748506",
-                  "m_nameSTKey": "",
-                  "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
-                  "m_invisible": false,
-                  "m_dialog": "WizQst19F0A9_00000005",
-                  "m_picture": "GUI/NpcPortraits/Portrait_VampireHunterF_A_NPC.dds",
-                  "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Velma_von_Venkman_DM-BLACK_100.mp3",
-                  "m_action": "",
-                  "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
-                  "m_interpolationDuration": 2,
-                  "m_cameraOffsetX": -4387.46,
-                  "m_cameraOffsetY": 6475.328,
-                  "m_cameraOffsetZ": 611.215,
-                  "m_pitch": 0.15,
-                  "m_yaw": 2.313576,
-                  "m_roll": 0,
-                  "m_cameraShakeType": "",
-                  "m_cameraShakeDuration": 0,
-                  "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Darkmoor/DM_Z04_BlackLagoon",
-                  "m_duration": 0,
-                  "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
-                  "m_walkAwayNpcTemplateID": 0,
-                  "m_walkAwayExitDirectionInDegrees": 0,
-                  "m_walkAwayFadeTime": 0,
-                  "m_walkAwayUseCurrentFacing": false,
-                  "m_standInPlayerTag": "",
-                  "m_fadeOutCamera": false,
-                  "m_snapCameraToPlayerAtExit": false,
-                  "m_secondaryCameraName": "",
-                  "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [
-                    "DM-StandIn-Velma instance"
-                  ],
-                  "m_dialogAnimationList": [
-                    "0|DM-StandIn-Velma instance|Gen_Dial_01|4"
-                  ],
-                  "m_dialogTurningList": [],
-                  "m_npcYawOffsetInDegrees": 0,
-                  "m_allowPlayerToMove": false,
-                  "m_soundEffectFile": "",
-                  "m_musicFile": "",
-                  "m_nonStackableMusic": false,
-                  "m_nonRepeatableMusic": false,
-                  "m_playMusicAtSFXVolume": false,
-                  "m_soundEffectDelay": 0,
-                  "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
-                  "m_dontReleaseCameraAtExit": false,
-                  "m_disableBackButton": false,
-                  "m_enableExitButton": false,
-                  "m_cameraFadeType": "",
-                  "m_cameraFadeTime": 0.5,
-                  "m_idleAnimation": "",
-                  "m_spamTime": 1,
-                  "m_playSoundIfSpamming": true,
-                  "m_playMusicIfSpamming": true,
-                  "m_stopMusicFadeTime": 0,
-                  "m_restartMusicFadeTime": 0,
-                  "m_meetsRequirements": true,
-                  "m_secondaryCameraInitalDelay": 0,
-                  "m_displayButtonsOnTimedDialog": false
-                }
-              ]
-            }
           }
         ]
       },
@@ -122,7 +40,33 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "DM-BLACK-NPC-001-B_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst19F0A9_00000005",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_VampireHunterF_A_NPC_(Updated).dds",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Velma_von_Venkman_DM-BLACK_100.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1700102,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Darkmoor/DM_Z04_BlackLagoon",
       "m_locationName": "Black Lagoon",
@@ -158,19 +102,19 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "DM-BLACK-NPC-001_Persona",
+                "m_personaName": "DM-BLACK-NPC-001-B_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "Let's see them try to swarm us both!",
-                "m_picture": "GUI/NpcPortraits/Portrait_VampireHunterF_A_NPC.dds",
+                "m_dialog": "WizQst19F0A9_00000007",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_VampireHunterF_A_NPC_(Updated).dds",
                 "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Velma_von_Venkman_DM-BLACK_101.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1700033,
+                "m_actorTemplateID": 1700102,
                 "m_cameraName": ""
               },
               {
@@ -182,7 +126,7 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "Apprentice Darkflame, don't fight us, embrace us, become us!",
+                "m_dialog": "WizQst19F0A9_00000008",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Scholomari_PriestessF_A_NPC.dds",
                 "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/The_Hierophant_DM-BLACK_013.mp3",
                 "m_action": "",
@@ -192,19 +136,19 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "DM-BLACK-NPC-001_Persona",
+                "m_personaName": "DM-BLACK-NPC-001-B_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "That is not my name! You don't get to tell me my name!",
-                "m_picture": "GUI/NpcPortraits/Portrait_VampireHunterF_A_NPC.dds",
+                "m_dialog": "WizQst19F0A9_00000009",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_VampireHunterF_A_NPC_(Updated).dds",
                 "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Velma_von_Venkman_DM-BLACK_102.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1700033,
+                "m_actorTemplateID": 1700102,
                 "m_cameraName": ""
               },
               {
@@ -216,7 +160,7 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "Such will. If only it weren't so dampened by frailty, by humanity. But we will fix that!",
+                "m_dialog": "WizQst19F0A9_00000010",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Scholomari_PriestessF_A_NPC.dds",
                 "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/The_Hierophant_DM-BLACK_014.mp3",
                 "m_action": "",
@@ -233,7 +177,7 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "Enough, Hierophant. Stop this now and we will give you something more.",
+                "m_dialog": "WizQst19F0A9_00000011",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Scholomari_FortuneF_A_NPC.dds",
                 "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Keziah_DM-BLACK_049.mp3",
                 "m_action": "",
@@ -250,26 +194,9 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "Sister Grim-Omen? This is a blessed night, isn't it? Very well. Mortal, let us discuss terms.",
+                "m_dialog": "WizQst19F0A9_00000012",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Scholomari_PriestessF_A_NPC.dds",
                 "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/The_Hierophant_DM-BLACK_015.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1700034,
-                "m_cameraName": ""
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "DM-BLACK-NPC-002_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "You are clearly the leader of this little band, so let us discuss how you will bring me to the Scholomance?",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Scholomari_PriestessF_A_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/The_Hierophant_DM-BLACK_016.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1700034,
@@ -296,6 +223,67 @@
           "m_results": []
         }
       }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 1544204517,
+      "m_goalUnderway": null,
+      "m_hyperlink": null,
+      "m_completeText": null,
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_goalRequirements": null,
+      "m_tallyCounter": {
+        "m_percentChance": 1.0,
+        "m_descriptor": "",
+        "m_descriptor2": "",
+        "m_count": 0,
+        "m_tallyResults": {
+          "m_results": []
+        }
+      },
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Scholomari_PriestessF_A_NPC.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "DM-BLACK-NPC-002_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst19F0A9_00000013",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Scholomari_PriestessF_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/The_Hierophant_DM-BLACK_016.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1700034,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Darkmoor/DM_Z04_BlackLagoon",
+      "m_locationName": "Black Lagoon",
+      "m_goalName": "W3_TalkTo",
+      "m_goalTitle": "WizardQuestGoals_00000007",
+      "m_goalType": "GOAL_TYPE_PERSONA",
+      "m_personaName": "DM-BLACK-NPC-002_Persona",
+      "m_usePatron": false
     }
   ],
   "m_startResults": {
@@ -345,6 +333,17 @@
         "Goal 2"
       ],
       "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "W3_TalkTo"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 1
+    },
+    {
+      "m_goalsAND": [
+        "W3_TalkTo"
+      ],
+      "m_goalsOR": [],
       "m_goalsToAdd": [],
       "m_completeQuest": true,
       "m_requiredORCount": 1
@@ -369,7 +368,7 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "Our children want to be here. They want to learn the lost ways of the Scholomance, the sweet virtue of malice so lost on the worlds beyond.",
+            "m_dialog": "WizQst19F0A9_00000000",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Scholomari_PriestessF_A_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/The_Hierophant_DM-BLACK_010.mp3",
             "m_action": "",
@@ -386,7 +385,7 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "Oh, yes, sometimes they wander, they wonder, and they lose sight of their goals. But they always find their way back to us...",
+            "m_dialog": "WizQst19F0A9_00000001",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Scholomari_PriestessF_A_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/The_Hierophant_DM-BLACK_011.mp3",
             "m_action": "",
@@ -403,8 +402,8 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "Don't you even think of dunking me, you rotted old crones.",
-            "m_picture": "GUI/NpcPortraits/Portrait_VampireHunterF_A_NPC.dds",
+            "m_dialog": "WizQst19F0A9_00000003",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_VampireHunterF_A_NPC_(Updated).dds",
             "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Velma_von_Venkman_DM-BLACK_099.mp3",
             "m_action": "",
             "m_dialogEvent": "",
@@ -420,7 +419,29 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "I really must thank you for returning our lost soul. Once she has joined us, I will give you the honor of being her first victim.",
+            "m_dialog": "WizQst19F0A9_00000004",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Scholomari_PriestessF_A_NPC.dds",
+            "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/The_Hierophant_DM-BLACK_012.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 1700034,
+            "m_cameraName": ""
+          }
+        ]
+      },
+      {
+        "m_dialogTag": "Underway",
+        "m_dialogEntries": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "DM-BLACK-NPC-002_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": null,
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_requirements": null,
+            "m_dialog": "WizQst19F0A9_00000004",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Scholomari_PriestessF_A_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/The_Hierophant_DM-BLACK_012.mp3",
             "m_action": "",
