@@ -56,7 +56,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1594082,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 2667.767,
+                "m_cameraOffsetY": -7455.383,
+                "m_cameraOffsetZ": -353.371,
+                "m_pitch": 0.15,
+                "m_yaw": -2.213348,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/WL_Z06_CollieRanch",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -73,7 +88,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1594082,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 2667.767,
+                "m_cameraOffsetY": -7455.383,
+                "m_cameraOffsetZ": -353.371,
+                "m_pitch": 0.15,
+                "m_yaw": -2.213348,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/WL_Z06_CollieRanch",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
@@ -134,7 +164,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1594053,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 342.929,
+                "m_cameraOffsetY": -3097.719,
+                "m_cameraOffsetZ": -353.371,
+                "m_pitch": 0.15,
+                "m_yaw": -3.109371,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/WL_Z06_CollieRanch",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -151,7 +196,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1594053,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 342.929,
+                "m_cameraOffsetY": -3097.719,
+                "m_cameraOffsetZ": -353.371,
+                "m_pitch": 0.15,
+                "m_yaw": -3.109371,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/WL_Z06_CollieRanch",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -168,7 +228,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1594053,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 342.929,
+                "m_cameraOffsetY": -3097.719,
+                "m_cameraOffsetZ": -353.371,
+                "m_pitch": 0.15,
+                "m_yaw": -3.109371,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/WL_Z06_CollieRanch",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -185,7 +260,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1594053,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 342.929,
+                "m_cameraOffsetY": -3097.719,
+                "m_cameraOffsetZ": -353.371,
+                "m_pitch": 0.15,
+                "m_yaw": -3.109371,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/WL_Z06_CollieRanch",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
@@ -246,7 +336,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1594056,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -191.209,
+                "m_cameraOffsetY": -3568.572,
+                "m_cameraOffsetZ": -353.37,
+                "m_pitch": 0.15,
+                "m_yaw": -1.529249,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/WL_Z06_CollieRanch",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -263,7 +368,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1594056,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -191.209,
+                "m_cameraOffsetY": -3568.572,
+                "m_cameraOffsetZ": -353.37,
+                "m_pitch": 0.15,
+                "m_yaw": -1.529249,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/WL_Z06_CollieRanch",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
@@ -315,7 +435,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1594052,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 217.04,
+                "m_cameraOffsetY": -2820.463,
+                "m_cameraOffsetZ": -353.37,
+                "m_pitch": 0.15,
+                "m_yaw": 0.993602,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/WL_Z06_CollieRanch",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -332,7 +467,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1594052,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 217.04,
+                "m_cameraOffsetY": -2820.463,
+                "m_cameraOffsetZ": -353.37,
+                "m_pitch": 0.15,
+                "m_yaw": 0.993602,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/WL_Z06_CollieRanch",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
@@ -393,7 +543,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1594048,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 140.324,
+                "m_cameraOffsetY": -8544.556,
+                "m_cameraOffsetZ": 355.763,
+                "m_pitch": 0.15,
+                "m_yaw": -0.0,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/WL_Z05_Wobbegong_JT",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }

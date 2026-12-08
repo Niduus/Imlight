@@ -94,7 +94,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1529180,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 392.698,
+                "m_cameraOffsetY": 16891.433,
+                "m_cameraOffsetZ": 9511.968,
+                "m_pitch": 0.15,
+                "m_yaw": 1.813315,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Novus/Interiors/NV_Z02_LowerPassage",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -111,7 +126,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1529170,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 601.815,
+                "m_cameraOffsetY": 16041.59,
+                "m_cameraOffsetZ": 9511.968,
+                "m_pitch": 0.15,
+                "m_yaw": 2.782176,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Novus/Interiors/NV_Z02_LowerPassage",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -128,7 +158,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1529170,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 601.815,
+                "m_cameraOffsetY": 16041.59,
+                "m_cameraOffsetZ": 9511.968,
+                "m_pitch": 0.15,
+                "m_yaw": 2.782176,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Novus/Interiors/NV_Z02_LowerPassage",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
@@ -182,7 +227,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1529159,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 5197.7,
+                "m_cameraOffsetY": -12589.142,
+                "m_cameraOffsetZ": -127.007,
+                "m_pitch": 0.15,
+                "m_yaw": 2.405087,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Novus/NV_Z02_StoneOfHeaven",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -199,7 +259,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1529159,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 5197.7,
+                "m_cameraOffsetY": -12589.142,
+                "m_cameraOffsetZ": -127.007,
+                "m_pitch": 0.15,
+                "m_yaw": 2.405087,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Novus/NV_Z02_StoneOfHeaven",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }

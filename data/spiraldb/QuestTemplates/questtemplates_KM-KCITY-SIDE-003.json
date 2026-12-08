@@ -35,10 +35,7 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": []
-      },
+      "m_dialogList": null,
       "m_noQuestHelper": false,
       "m_destinationZone": "Karamelle/Interiors/KM_Z00_RatingsBoard",
       "m_locationName": "Karamelle City",
@@ -96,7 +93,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1510041,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 121.768,
+                "m_cameraOffsetY": 4414.862,
+                "m_cameraOffsetZ": 160.007,
+                "m_pitch": 0.15,
+                "m_yaw": 0.10679,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_RatingsBoard",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -113,7 +125,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1510041,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 121.768,
+                "m_cameraOffsetY": 4414.862,
+                "m_cameraOffsetZ": 160.007,
+                "m_pitch": 0.15,
+                "m_yaw": 0.10679,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_RatingsBoard",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -130,7 +157,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1513191,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -491.542,
+                "m_cameraOffsetY": 9348.234,
+                "m_cameraOffsetZ": 159.713,
+                "m_pitch": 0.15,
+                "m_yaw": -0.682128,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_RatingsBoard",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
@@ -199,7 +241,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1513191,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -491.542,
+                "m_cameraOffsetY": 9348.234,
+                "m_cameraOffsetZ": 159.713,
+                "m_pitch": 0.15,
+                "m_yaw": -0.682128,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_RatingsBoard",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -216,7 +273,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1513191,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -491.542,
+                "m_cameraOffsetY": 9348.234,
+                "m_cameraOffsetZ": 159.713,
+                "m_pitch": 0.15,
+                "m_yaw": -0.682128,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_RatingsBoard",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -233,7 +305,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1513191,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -491.542,
+                "m_cameraOffsetY": 9348.234,
+                "m_cameraOffsetZ": 159.713,
+                "m_pitch": 0.15,
+                "m_yaw": -0.682128,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_RatingsBoard",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
@@ -299,7 +386,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1510044,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 3875.689,
+                "m_cameraOffsetY": -1317.206,
+                "m_cameraOffsetZ": 169.847,
+                "m_pitch": 0.15,
+                "m_yaw": 0.696705,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Karamelle/KM_Z00_HUB",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -316,7 +418,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1510044,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 3875.689,
+                "m_cameraOffsetY": -1317.206,
+                "m_cameraOffsetZ": 169.847,
+                "m_pitch": 0.15,
+                "m_yaw": 0.696705,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Karamelle/KM_Z00_HUB",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -333,7 +450,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1510044,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 3875.689,
+                "m_cameraOffsetY": -1317.206,
+                "m_cameraOffsetZ": 169.847,
+                "m_pitch": 0.15,
+                "m_yaw": 0.696705,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Karamelle/KM_Z00_HUB",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }

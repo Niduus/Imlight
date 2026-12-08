@@ -61,7 +61,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1594324,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 10.217,
+                "m_cameraOffsetY": 1737.37,
+                "m_cameraOffsetZ": 189.816,
+                "m_pitch": 0.15,
+                "m_yaw": -0.0,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I01_Bank",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
@@ -130,7 +145,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1594313,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 10.217,
+                "m_cameraOffsetY": 1737.37,
+                "m_cameraOffsetZ": 189.816,
+                "m_pitch": 0.15,
+                "m_yaw": -0.0,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I01_Bank",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -147,7 +177,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1594313,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 10.217,
+                "m_cameraOffsetY": 1737.37,
+                "m_cameraOffsetZ": 189.816,
+                "m_pitch": 0.15,
+                "m_yaw": -0.0,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I01_Bank",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -164,7 +209,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1594053,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -48.334,
+                "m_cameraOffsetY": 5052.782,
+                "m_cameraOffsetZ": 212.479,
+                "m_pitch": 0.15,
+                "m_yaw": -0.0,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I01_Bank",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -181,7 +241,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1594313,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 10.217,
+                "m_cameraOffsetY": 1737.37,
+                "m_cameraOffsetZ": 189.816,
+                "m_pitch": 0.15,
+                "m_yaw": -0.0,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I01_Bank",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -198,7 +273,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1594053,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -48.334,
+                "m_cameraOffsetY": 5052.782,
+                "m_cameraOffsetZ": 212.479,
+                "m_pitch": 0.15,
+                "m_yaw": -0.0,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I01_Bank",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -215,7 +305,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1594056,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -158.586,
+                "m_cameraOffsetY": 4821.733,
+                "m_cameraOffsetZ": 212.479,
+                "m_pitch": 0.15,
+                "m_yaw": -0.0,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I01_Bank",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
@@ -283,7 +388,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1594056,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -158.586,
+                "m_cameraOffsetY": 4821.733,
+                "m_cameraOffsetZ": 212.479,
+                "m_pitch": 0.15,
+                "m_yaw": -0.0,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I01_Bank",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -300,7 +420,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1594053,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -48.334,
+                "m_cameraOffsetY": 5052.782,
+                "m_cameraOffsetZ": 212.479,
+                "m_pitch": 0.15,
+                "m_yaw": -0.0,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I01_Bank",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -317,7 +452,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1594055,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 32.919,
+                "m_cameraOffsetY": 4683.694,
+                "m_cameraOffsetZ": 212.479,
+                "m_pitch": 0.15,
+                "m_yaw": -0.0,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I01_Bank",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
@@ -359,10 +509,7 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": []
-      },
+      "m_dialogList": null,
       "m_noQuestHelper": false,
       "m_destinationZone": "Wallaru/Interiors/WL_Z01_I01_Bank",
       "m_locationName": "Hope Springs",
@@ -456,10 +603,7 @@
   "m_questRepeat": 0,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
-  "m_dialogList": {
-    "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-    "m_dialogs": []
-  },
+  "m_dialogList": null,
   "m_missionDoors": [],
   "m_dynaMods": [],
   "m_isHidden": false,

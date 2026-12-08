@@ -322,7 +322,7 @@ internal sealed class InteractQuestSelectComponent(ZoneEntity entity)
                                   List<(QuestInstance Quest, GoalTemplate Goal, GoalInstance GoalProgress)> activeGoals) {
         var name = (Entity.Template as GameObjectTemplate)?.m_objectName.ToString() ?? "";
         var here = Entity.Zone?.ZonePath;
-        if (string.IsNullOrEmpty(here) || Entity.GetComponentOfType<InteractDoorTeleportComponent>() is not null
+        if (string.IsNullOrEmpty(here) || InteractDoorTeleportComponent.IsDoor(Entity)
             || Entity.GetComponentOfType<InteractObjectStateComponent>() is not null) {
             return;
         }
@@ -442,7 +442,7 @@ internal sealed class InteractQuestSelectComponent(ZoneEntity entity)
     // uses of Survey Camp's teleport stone, the only one there: the first use took the stone away for the wizard, so the
     // step stopped at 1 of 3 for good (Zoom's log, 2026-11-25 16:40-17:15).
     private bool IsTravel => Entity.GetComponentOfType<StreetTeleporterComponent>() is not null
-                             || Entity.GetComponentOfType<InteractDoorTeleportComponent>() is not null
+                             || InteractDoorTeleportComponent.IsDoor(Entity)
                              || Entity.GetComponentOfType<WorldTeleportDoorComponent>() is not null
                              || Entity.GetComponentOfType<CustomTeleporterComponent>() is not null;
 
@@ -621,8 +621,13 @@ internal sealed class InteractQuestSelectComponent(ZoneEntity entity)
 
                     var index = _all.Count;
                     _all.Add((quest.m_questName, goal));
+                    // A step that names the placed object ("NV_FrameTeleport_LVR_To_NucGallery instance") names its kind too:
+                    // the object is found by kind, and Mad Maxine's frame never counted its step (MoMi, 2026-12-08).
                     foreach (var tag in goal.m_clientTags ?? []) {
                         Add(_byTag, tag, index);
+                        if (((string) tag)?.EndsWith(" instance", StringComparison.OrdinalIgnoreCase) == true) {
+                            Add(_byTag, ((string) tag)[..^" instance".Length], index);
+                        }
                     }
 
                     Add(_byGoal, (quest.m_questName, goal.m_goalName), index);

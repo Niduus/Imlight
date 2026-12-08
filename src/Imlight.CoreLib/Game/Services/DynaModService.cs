@@ -65,6 +65,12 @@ internal sealed record DeferPersonaDynamodHide(string Zone, string Tag, bool Def
     public byte ServiceID { get; } = 105;
 }
 
+/// <summary>A quest step started: the session's DynaModService sends the mods again if the room's NPC copies to hide changed.</summary>
+internal sealed record RecheckNpcCopies : IServerMessage {
+    public byte MessageOrder { get; } = 9;
+    public byte ServiceID { get; } = 105;
+}
+
 /// <summary>Timer message: an object's animation on the way to a quest's state has played (States/StateTransitions).</summary>
 internal sealed class DynaModPassDone {
     public string ZoneName { get; init; }
@@ -312,6 +318,26 @@ internal class DynaModService(SessionActor sessionActor) : MessageService(sessio
         });
     }
 
+    // The copies hidden by the last whole list (NpcCopies).
+    private HashSet<string> _copyHides = new(StringComparer.OrdinalIgnoreCase);
+
+    /// <summary>
+    /// The copy hides were only worked out as the wizard came into a zone, so a talk step that started in the room left
+    /// every copy standing: Mad Maxine's "Talk to Dasein" names NV-NUCLEUS-NPC01-D, and NPC01, -B and -C stayed beside him
+    /// in the Nucleus Gallery (MoMi, 2026-12-08). The list goes again when the hides change.
+    /// </summary>
+    [InternalMessageHandler(typeof(RecheckNpcCopies))]
+    private void ReceiveRecheckNpcCopies(RecheckNpcCopies message) {
+        var wizard = GetActiveWizard();
+        if (wizard is null || !string.Equals(_sentZone, wizard.Zone, StringComparison.OrdinalIgnoreCase)) {
+            return;
+        }
+
+        if (!_copyHides.SetEquals(Imlight.CoreLib.Game.Quests.NpcCopies.HiddenFor(wizard, wizard.Zone))) {
+            SendCurrentMods(wizard);
+        }
+    }
+
     // The quest safety guards took a used look off: the client gets the wizard's mods again and the object its first look.
     [InternalMessageHandler(typeof(RestoreQuestObjectLooks))]
     private void ReceiveRestoreQuestObjectLooks(RestoreQuestObjectLooks message) {
@@ -439,7 +465,9 @@ internal class DynaModService(SessionActor sessionActor) : MessageService(sessio
         }
 
         // The room's other copy of an NPC a current step names (NpcCopies); a mod of the wizard's own for it wins.
-        foreach (var tag in Imlight.CoreLib.Game.Quests.NpcCopies.HiddenFor(wizard, wizard.Zone)) {
+        var copyHides = Imlight.CoreLib.Game.Quests.NpcCopies.HiddenFor(wizard, wizard.Zone);
+        _copyHides = new HashSet<string>(copyHides, StringComparer.OrdinalIgnoreCase);
+        foreach (var tag in copyHides) {
             var own = mods.FirstOrDefault(m => string.Equals(m.ClientTag, tag, StringComparison.OrdinalIgnoreCase));
             if (own is null) {
                 mods.Insert(0, new Dynamod { ZoneName = wizard.Zone, ClientTag = tag, ModState = "" });

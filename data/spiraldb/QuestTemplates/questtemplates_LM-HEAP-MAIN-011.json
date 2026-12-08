@@ -77,7 +77,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1524846,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 14317.183,
+                "m_cameraOffsetY": -4727.116,
+                "m_cameraOffsetZ": -1891.618,
+                "m_pitch": 0.15,
+                "m_yaw": 2.614418,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -94,7 +109,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1487559,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 14097.512,
+                "m_cameraOffsetY": -4470.497,
+                "m_cameraOffsetZ": -1891.577,
+                "m_pitch": 0.15,
+                "m_yaw": -0.552037,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -111,7 +141,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1524846,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 14317.183,
+                "m_cameraOffsetY": -4727.116,
+                "m_cameraOffsetZ": -1891.618,
+                "m_pitch": 0.15,
+                "m_yaw": 2.614418,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -128,7 +173,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1524874,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 13735.488,
+                "m_cameraOffsetY": -4309.659,
+                "m_cameraOffsetZ": -1891.59,
+                "m_pitch": 0.15,
+                "m_yaw": -1.112842,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
@@ -191,7 +251,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1524925,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -372.562,
+                "m_cameraOffsetY": -832.014,
+                "m_cameraOffsetZ": 161.0,
+                "m_pitch": 0.15,
+                "m_yaw": -0.638254,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_TamarinHouse",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -208,7 +283,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1524925,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -372.562,
+                "m_cameraOffsetY": -832.014,
+                "m_cameraOffsetZ": 161.0,
+                "m_pitch": 0.15,
+                "m_yaw": -0.638254,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_TamarinHouse",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -225,7 +315,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1524925,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -372.562,
+                "m_cameraOffsetY": -832.014,
+                "m_cameraOffsetZ": 161.0,
+                "m_pitch": 0.15,
+                "m_yaw": -0.638254,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_TamarinHouse",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -242,7 +347,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1524925,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -372.562,
+                "m_cameraOffsetY": -832.014,
+                "m_cameraOffsetZ": 161.0,
+                "m_pitch": 0.15,
+                "m_yaw": -0.638254,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_TamarinHouse",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -259,7 +379,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1524925,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -372.562,
+                "m_cameraOffsetY": -832.014,
+                "m_cameraOffsetZ": 161.0,
+                "m_pitch": 0.15,
+                "m_yaw": -0.638254,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_TamarinHouse",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -276,7 +411,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -372.562,
+                "m_cameraOffsetY": -832.014,
+                "m_cameraOffsetZ": 161.0,
+                "m_pitch": 0.15,
+                "m_yaw": -0.638254,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_TamarinHouse",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -293,7 +443,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -372.562,
+                "m_cameraOffsetY": -832.014,
+                "m_cameraOffsetZ": 161.0,
+                "m_pitch": 0.15,
+                "m_yaw": -0.638254,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_TamarinHouse",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -310,7 +475,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -372.562,
+                "m_cameraOffsetY": -832.014,
+                "m_cameraOffsetZ": 161.0,
+                "m_pitch": 0.15,
+                "m_yaw": -0.638254,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_TamarinHouse",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -327,7 +507,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -372.562,
+                "m_cameraOffsetY": -832.014,
+                "m_cameraOffsetZ": 161.0,
+                "m_pitch": 0.15,
+                "m_yaw": -0.638254,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_TamarinHouse",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -344,7 +539,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -372.562,
+                "m_cameraOffsetY": -832.014,
+                "m_cameraOffsetZ": 161.0,
+                "m_pitch": 0.15,
+                "m_yaw": -0.638254,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_TamarinHouse",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -361,7 +571,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -372.562,
+                "m_cameraOffsetY": -832.014,
+                "m_cameraOffsetZ": 161.0,
+                "m_pitch": 0.15,
+                "m_yaw": -0.638254,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_TamarinHouse",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
@@ -424,7 +649,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1524925,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -372.562,
+                "m_cameraOffsetY": -832.014,
+                "m_cameraOffsetZ": 161.0,
+                "m_pitch": 0.15,
+                "m_yaw": -0.638254,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_TamarinHouse",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -441,7 +681,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1524925,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -372.562,
+                "m_cameraOffsetY": -832.014,
+                "m_cameraOffsetZ": 161.0,
+                "m_pitch": 0.15,
+                "m_yaw": -0.638254,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_TamarinHouse",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -458,7 +713,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1524741,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -372.562,
+                "m_cameraOffsetY": -832.014,
+                "m_cameraOffsetZ": 161.0,
+                "m_pitch": 0.15,
+                "m_yaw": -0.638254,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_TamarinHouse",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -475,7 +745,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1524741,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -372.562,
+                "m_cameraOffsetY": -832.014,
+                "m_cameraOffsetZ": 161.0,
+                "m_pitch": 0.15,
+                "m_yaw": -0.638254,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_TamarinHouse",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -492,7 +777,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1524925,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -372.562,
+                "m_cameraOffsetY": -832.014,
+                "m_cameraOffsetZ": 161.0,
+                "m_pitch": 0.15,
+                "m_yaw": -0.638254,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_TamarinHouse",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
@@ -534,10 +834,7 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": []
-      },
+      "m_dialogList": null,
       "m_noQuestHelper": false,
       "m_destinationZone": "Lemuria/Interiors/LM_Z07_Wellspring",
       "m_locationName": "Heap",
@@ -586,7 +883,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1487464,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -2575.832,
+                "m_cameraOffsetY": 216.556,
+                "m_cameraOffsetZ": 162.0,
+                "m_pitch": 0.15,
+                "m_yaw": 2.957056,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Wellspring",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
@@ -659,7 +971,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1487464,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -2202.989,
+                "m_cameraOffsetY": 259.618,
+                "m_cameraOffsetZ": 162.0,
+                "m_pitch": 0.15,
+                "m_yaw": 0.688224,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z06_MonitoringStation",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
@@ -851,7 +1178,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1487465,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -407.797,
+                "m_cameraOffsetY": -894.02,
+                "m_cameraOffsetZ": 162.0,
+                "m_pitch": 0.15,
+                "m_yaw": -0.351537,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z06_MonitoringStation",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -868,7 +1210,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1487465,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -407.797,
+                "m_cameraOffsetY": -894.02,
+                "m_cameraOffsetZ": 162.0,
+                "m_pitch": 0.15,
+                "m_yaw": -0.351537,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z06_MonitoringStation",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
@@ -916,7 +1273,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM-HEAP-NPC13_Persona",
+                "m_personaName": "LM-HEAP-NPC13c_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -928,7 +1285,7 @@
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Golden_Lion_LM-HEAP_001.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1524760,
+                "m_actorTemplateID": 1524928,
                 "m_cameraName": ""
               }
             ]
@@ -979,7 +1336,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM-HEAP-NPC13_Persona",
+                "m_personaName": "LM-HEAP-NPC13c_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -991,20 +1348,35 @@
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Golden_Lion_LM-HEAP_002.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1524760,
-                "m_cameraName": ""
+                "m_actorTemplateID": 1524928,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -8.766,
+                "m_cameraOffsetY": -237.134,
+                "m_cameraOffsetZ": 310.128,
+                "m_pitch": 0.15,
+                "m_yaw": -3.139807,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_LionsOffice",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
         ]
       },
       "m_noQuestHelper": false,
-      "m_destinationZone": "Lemuria/Interiors/LM_Z07_TamarinCellar",
+      "m_destinationZone": "Lemuria/Interiors/LM_Z07_LionsOffice",
       "m_locationName": "Heap",
       "m_goalName": "W10_TalkTo",
       "m_goalTitle": "WizardQuestGoals_00000007",
       "m_goalType": "GOAL_TYPE_PERSONA",
-      "m_personaName": "LM-HEAP-NPC13_Persona",
+      "m_personaName": "LM-HEAP-NPC13c_Persona",
       "m_usePatron": false
     }
   ],
@@ -1160,7 +1532,7 @@
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM_Standin_DogTracy_04_Persona",
+            "m_personaName": "LM_Standin_DogTracy_02_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -1172,7 +1544,7 @@
             "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Dog_Tracy_LM-HEAP_028.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1487545,
+            "m_actorTemplateID": 1487543,
             "m_cameraName": ""
           },
           {
@@ -1194,7 +1566,7 @@
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM_Standin_DogTracy_04_Persona",
+            "m_personaName": "LM_Standin_DogTracy_02_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -1206,7 +1578,7 @@
             "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Dog_Tracy_LM-HEAP_029.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1487545,
+            "m_actorTemplateID": 1487543,
             "m_cameraName": ""
           }
         ]
@@ -1216,7 +1588,7 @@
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM_Standin_DogTracy_04_Persona",
+            "m_personaName": "LM_Standin_DogTracy_02_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -1228,7 +1600,7 @@
             "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Dog_Tracy_LM-HEAP_029.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1487545,
+            "m_actorTemplateID": 1487543,
             "m_cameraName": ""
           }
         ]

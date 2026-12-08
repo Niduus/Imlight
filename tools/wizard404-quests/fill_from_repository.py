@@ -31,6 +31,7 @@ import collections
 import csv
 import glob
 import json
+import math
 import os
 import re
 import shutil
@@ -376,6 +377,75 @@ class World:
                     changed += 1
         return changed
 
+    # A shot like the game's recorded ones (Wizard404's "LOCATION" shots: median 287 out, 160 up, pitch 0.15).
+    SHOT_OUT, SHOT_UP, SHOT_PITCH = 290.0, 160.0, 0.15
+
+    def aim(self, entries, zone, spot=None, goal=None):
+        """Gives each line a camera shot like the game's recorded ones (Wizard404's "LOCATION" shots). The fill had none,
+        so Judge Hopner spoke at the Hope Springs gate with the camera on the wizard (Gatekeepers Galore). Of 5749
+        recorded shots, a speaker placed in the room is filmed from in front (the way the zone file faces them); for one
+        that is not there (a boss, a creature, someone heard from afar) the shot goes to the scene: the object a "use"
+        step is about, the fight's sigil on a fight step or by the step's spot (538 shots), else another speaker of the
+        talk who is in the room. Objects are filmed from the step's spot, where the wizard stands. Returns how many
+        lines got a shot."""
+        objects = [o for o in self.zone_objects.get(zone, []) if o.get("At")]
+        by_tid = collections.defaultdict(list)
+        for o in objects:
+            by_tid[o["Template"]].append(o)
+        d2 = lambda o, p: (o["At"][0] - p[0]) ** 2 + (o["At"][1] - p[1]) ** 2
+        nearest = lambda objs: min(objs, key=lambda o: d2(o, spot)) if spot and objs else (objs[0] if objs else None)
+        # A speaker the room has only as the game's stand-in for its scene: Edie in the Supply Store is WL-StandIn-Edie.
+        stand_ins = collections.defaultdict(list)
+        for o in objects:
+            m = re.search(r"stand-?in-(.+?)(?:-?\d+)?(?: instance)?$", o["Tag"], re.I)
+            if m:
+                stand_ins[norm(m.group(1))].append(o)
+        def own(e):
+            if by_tid.get(e.get("m_actorTemplateID") or 0):
+                return by_tid[e["m_actorTemplateID"]]
+            obj = re.sub(r"_Persona$", "", e.get("m_personaName") or "")
+            return stand_ins.get(norm(self.npc_name.get(obj) or self.npc_name.get(obj.replace("_", "-")) or "-"), [])
+        placed_speakers = [x for e in entries for x in own(e)]
+
+        scene = None  # (object, filmed from the spot)
+        tags = {norm(t.replace(" instance", "")) for t in (goal or {}).get("m_clientTags") or []}
+        if tags:
+            scene = nearest([o for o in objects if norm(o["Tag"].replace(" instance", "")) in tags])
+        if scene is None:
+            sigils = [o for o in objects if re.search(r"sigil|combat", o["Tag"], re.I)
+                      and ((goal or {}).get("m_goalType", "").startswith("GOAL_TYPE_BOUNTY") or (spot and d2(o, spot) < 1500 ** 2))]
+            scene = nearest(sigils)
+
+        aimed = 0
+        for e in entries:
+            o = nearest(own(e))
+            person = o is not None
+            if o is None:
+                o = scene or nearest(placed_speakers)
+                person = scene is None
+            if o is None:
+                continue
+            x, y, z = o["At"]
+            if person and o.get("Facing") is not None:
+                out = facing_angle(o["Facing"])
+            elif spot and (spot[0] - x) ** 2 + (spot[1] - y) ** 2 > 1:
+                out = math.atan2(spot[1] - y, spot[0] - x)
+            elif o.get("Facing") is not None:
+                out = facing_angle(o["Facing"])
+            else:
+                continue
+            cx, cy = x + math.cos(out) * self.SHOT_OUT, y + math.sin(out) * self.SHOT_OUT
+            e.update({"m_cameraName": "LOCATION", "m_interpolationDuration": 2, "m_cameraOffsetX": round(cx, 3),
+                      "m_cameraOffsetY": round(cy, 3), "m_cameraOffsetZ": round(z + self.SHOT_UP, 3), "m_pitch": self.SHOT_PITCH,
+                      # The game's yaw: the bearing from the camera to what it looks at, from +Y towards +X.
+                      "m_yaw": round(math.atan2(x - cx, y - cy), 6), "m_roll": 0, "m_cameraShakeType": "",
+                      "m_cameraShakeDuration": 0, "m_cameraShakeAmplitude": 0, "m_bypassCameraOnReview": True,
+                      "m_cameraZoneName": zone, "m_duration": 0, "m_delay": 0,
+                      # 2, as every named cinematic camera of the game has: 1 left the wizard standing in the shot.
+                      "m_cameraHidePlayers": 2})
+            aimed += 1
+        return aimed
+
     VOICE = re.compile(r"^(.*)_([A-Z]{2,3}-[A-Za-z0-9]+)_(\d+)$")  # Phileas_Dogg_NV-NEWV_025
 
     def infer_voices(self, pages, strings, hide=0.0):
@@ -488,9 +558,11 @@ def our_targets(goal, world, strings):
 
 
 def similar(a_kind, a_target, b_kind, b_targets):
-    if a_kind != b_kind and {a_kind, b_kind} != {"BOUNTY", "BOUNTYCOLLECT"}:
-        return 0
     n = norm(a_target)
+    if a_kind != b_kind and {a_kind, b_kind} != {"BOUNTY", "BOUNTYCOLLECT"}:
+        # The same place under another kind is still the same step: the wiki's "Use Leyline Door to New Vicorgia" is our
+        # go-to "Leyline Door to New Vicorgia" (This War of Mind). Scored 0, "the World Door" took its place by one word.
+        return 3 if n and any(norm(t) == n for t in b_targets) else 0
     best = 1
     for t in b_targets:
         m = norm(t)
@@ -660,6 +732,12 @@ def places_in(ctx):
     return re.findall(r"(?: in | at | inside | near | next to | outside )(?:the )?([A-Z][\w' ]+?)(?:,|$| in | at )", " " + (ctx or ""))
 
 
+def facing_angle(facing):
+    """The ground angle (from +X towards +Y) an object placed with this orientation faces. shortcut: worked out from the
+    recorded shots (Wizard404's, against the zone files' facing); check it if shots come out behind people."""
+    return -math.pi / 2 - facing[2]  # 1128 of 1464 recorded shots stand this way from their speaker
+
+
 def line_entry(line, quest, world, strings, table, places=(), near=()):
     persona = world.npc(line["speaker"], quest["m_questName"], places, near)[0] if line["speaker"] else ""
     key = strings.quest_key(table, line["text"]) if table else ""
@@ -719,7 +797,8 @@ def place_dialogue(sections, steps, kinds):
                 speaker = norm(lines[0]["speaker"])
                 target = next((i for i in range(cursor, len(steps)) if kinds[i] == "PERSONA" and speaker and
                                (speaker in norm(steps[i]["target"]) or norm(steps[i]["target"]) in speaker)), None)
-        else:
+        # "After returning to the Spiral Leaders" names a place, not a person: the step that says it (This War of Mind).
+        if target is None and (not talk or talk.group(0).lower().startswith("returning")):
             cw = stems(ctx)
             # The step it says most about, from the last one placed on: "After going to the First Tower" and "After
             # entering the First Tower" are both the wiki's one "Go To First Tower", not the Second Tower after it.
@@ -867,7 +946,11 @@ def fill(quest, page, world, strings):
     keyed = total = 0
     # Lines the wiki places are taken out of wherever the old data had them (Wizard404's guessed spots).
     said = set()
-    for lines in placed.values():
+    for where, lines in placed.items():
+        # Only lines that get a step of ours: a section with none is not written, and taking Wizard404's copy out lost
+        # This War of Mind's "THE NOTHING REJECTS THE EVERYTHING!" and the Spiral Leaders' talk.
+        if isinstance(where, int) and where not in step_goal and not any(k < where for k in step_goal):
+            continue
         for l in lines:
             said.add(norm(l["text"]))
             k = strings.quest_key(table, l["text"]) if table else ""
@@ -943,6 +1026,9 @@ def fill(quest, page, world, strings):
             moved = world.room_copies(entries, zone, spot)
             if moved:
                 changes.append(f"dialog at '{holder['m_goalName']}': {moved} lines spoken by the copies standing there")
+            aimed = world.aim(entries, zone, spot, holder)
+            if aimed:
+                changes.append(f"dialog at '{holder['m_goalName']}': {aimed} lines get a camera shot on their speaker")
         set_dialog(holder, where if holder is quest else "Completion", entries)
     if total:
         changes.append(f"dialog: {total} lines placed ({keyed} with the game's own string key)")
@@ -974,6 +1060,8 @@ def main():
     ap.add_argument("--install", action="store_true")
     ap.add_argument("--game", default=r"D:\Wizard101\Data\GameData")
     ap.add_argument("--server", default=convert.DEFAULT_SERVER)
+    # The quests to start from (the ones before an earlier fill), else the server's own.
+    ap.add_argument("--from", dest="source", default="")
     args = ap.parse_args()
     t0 = time.time()
 
@@ -1000,7 +1088,7 @@ def main():
     report, written = [], []
     for n, page in enumerate(pages, 1):
         code = page["code"]
-        src = os.path.join(server_dir, f"questtemplates_{code}.json")
+        src = os.path.join(args.source or server_dir, f"questtemplates_{code}.json")
         if not os.path.exists(src):
             src = os.path.join(MERGE_QUESTS, f"questtemplates_{code}.json")
         if not os.path.exists(src):

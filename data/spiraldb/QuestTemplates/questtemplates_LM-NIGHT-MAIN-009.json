@@ -56,7 +56,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1520138,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -1380.266,
+                "m_cameraOffsetY": 4952.535,
+                "m_cameraOffsetZ": 133.74,
+                "m_pitch": 0.15,
+                "m_yaw": 1.817256,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -73,7 +88,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1520237,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -1226.284,
+                "m_cameraOffsetY": 4844.549,
+                "m_cameraOffsetZ": 133.596,
+                "m_pitch": 0.15,
+                "m_yaw": -1.598468,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -90,7 +120,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1520237,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -1226.284,
+                "m_cameraOffsetY": 4844.549,
+                "m_cameraOffsetZ": 133.596,
+                "m_pitch": 0.15,
+                "m_yaw": -1.598468,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -107,7 +152,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1520237,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -1226.284,
+                "m_cameraOffsetY": 4844.549,
+                "m_cameraOffsetZ": 133.596,
+                "m_pitch": 0.15,
+                "m_yaw": -1.598468,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -124,7 +184,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1520237,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -1226.284,
+                "m_cameraOffsetY": 4844.549,
+                "m_cameraOffsetZ": 133.596,
+                "m_pitch": 0.15,
+                "m_yaw": -1.598468,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -141,7 +216,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1520237,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -1226.284,
+                "m_cameraOffsetY": 4844.549,
+                "m_cameraOffsetZ": 133.596,
+                "m_pitch": 0.15,
+                "m_yaw": -1.598468,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -158,7 +248,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1520237,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -1226.284,
+                "m_cameraOffsetY": 4844.549,
+                "m_cameraOffsetZ": 133.596,
+                "m_pitch": 0.15,
+                "m_yaw": -1.598468,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -175,7 +280,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1520237,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -1226.284,
+                "m_cameraOffsetY": 4844.549,
+                "m_cameraOffsetZ": 133.596,
+                "m_pitch": 0.15,
+                "m_yaw": -1.598468,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
@@ -236,7 +356,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1524810,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -220.81,
+                "m_cameraOffsetY": 530.79,
+                "m_cameraOffsetZ": 161.0,
+                "m_pitch": 0.15,
+                "m_yaw": -2.815459,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z03_Cellar",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
@@ -304,7 +439,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1487459,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 717.035,
+                "m_cameraOffsetY": -348.21,
+                "m_cameraOffsetZ": 161.0,
+                "m_pitch": 0.15,
+                "m_yaw": 1.786973,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z03_Cellar",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -321,7 +471,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1487408,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 22.444,
+                "m_cameraOffsetY": -268.399,
+                "m_cameraOffsetZ": 161.0,
+                "m_pitch": 0.15,
+                "m_yaw": 3.125946,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z03_Cellar",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -338,7 +503,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1487408,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 22.444,
+                "m_cameraOffsetY": -268.399,
+                "m_cameraOffsetZ": 161.0,
+                "m_pitch": 0.15,
+                "m_yaw": 3.125946,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z03_Cellar",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
@@ -365,8 +545,8 @@
       }
     },
     {
-      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 707202503,
+      "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 1529887119,
       "m_goalUnderway": null,
       "m_hyperlink": null,
       "m_completeText": null,
@@ -374,33 +554,30 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
-      "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": false,
-      "m_autoComplete": false,
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": []
-      },
-      "m_noQuestHelper": false,
-      "m_destinationZone": "Lemuria/Interiors/LM_Z03_Cellar",
-      "m_locationName": "LM_Z03_Cellar",
-      "m_goalName": "Goal 5",
-      "m_goalTitle": "WizardQuestGoals_TalkNPC",
-      "m_goalType": "GOAL_TYPE_PERSONA",
-      "m_personaName": "LM-NIGHT-NPC08_Persona",
-      "m_usePatron": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "The Malughast",
+        "m_descriptor": "To Next Room",
         "m_descriptor2": "",
-        "m_count": 0,
+        "m_count": 1,
         "m_tallyResults": {
           "m_results": []
         }
-      }
+      },
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/LM-NF-CellarDoors.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": true,
+      "m_autoComplete": false,
+      "m_dialogList": null,
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Lemuria/Interiors/LM_Z03_Cellar",
+      "m_locationName": "Night Forest",
+      "m_goalName": "W4_Proceed",
+      "m_goalTitle": "WizardQuestGoals_00000624",
+      "m_goalType": "GOAL_TYPE_USAGE",
+      "m_itemAdjectives": [],
+      "m_itemTotal": 1
     },
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
@@ -448,7 +625,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1520236,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -902.433,
+                "m_cameraOffsetY": -6603.28,
+                "m_cameraOffsetZ": 1006.1,
+                "m_pitch": 0.15,
+                "m_yaw": -2.901642,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z03_Cellar",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -465,7 +657,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1487429,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -397.321,
+                "m_cameraOffsetY": -5660.779,
+                "m_cameraOffsetZ": 161.0,
+                "m_pitch": 0.15,
+                "m_yaw": 0.416358,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z03_Cellar",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
@@ -481,8 +688,8 @@
       "m_itemTotal": 1
     },
     {
-      "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 1718431633,
+      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 707202503,
       "m_goalUnderway": null,
       "m_hyperlink": null,
       "m_completeText": null,
@@ -490,20 +697,11 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_tallyCounter": {
-        "m_percentChance": 1.0,
-        "m_descriptor": "the Malughast",
-        "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Button_Camera_View.dds",
+      "m_displayImage1": "",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
-      "m_autoQualify": true,
+      "m_autoQualify": false,
       "m_autoComplete": false,
       "m_dialogList": {
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
@@ -526,7 +724,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1520236,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -902.433,
+                "m_cameraOffsetY": -6603.28,
+                "m_cameraOffsetZ": 1006.1,
+                "m_pitch": 0.15,
+                "m_yaw": -2.901642,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z03_Cellar",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -543,7 +756,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1520267,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -902.433,
+                "m_cameraOffsetY": -6603.28,
+                "m_cameraOffsetZ": 1006.1,
+                "m_pitch": 0.15,
+                "m_yaw": -2.901642,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z03_Cellar",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -560,7 +788,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1487429,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -397.321,
+                "m_cameraOffsetY": -5660.779,
+                "m_cameraOffsetZ": 161.0,
+                "m_pitch": 0.15,
+                "m_yaw": 0.416358,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z03_Cellar",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
@@ -568,12 +811,21 @@
       },
       "m_noQuestHelper": false,
       "m_destinationZone": "Lemuria/Interiors/LM_Z03_Cellar",
-      "m_locationName": "Night Forest",
-      "m_goalName": "W6_PressZToPhotomance",
-      "m_goalTitle": "WizardQuestGoals_00000672",
-      "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
-      "m_itemTotal": 1
+      "m_locationName": "LM_Z03_Cellar",
+      "m_goalName": "Goal 5",
+      "m_goalTitle": "WizardQuestGoals_TalkNPC",
+      "m_goalType": "GOAL_TYPE_PERSONA",
+      "m_personaName": "LM-NIGHT-NPC08_Persona",
+      "m_usePatron": false,
+      "m_tallyCounter": {
+        "m_percentChance": 1.0,
+        "m_descriptor": "The Malughast",
+        "m_descriptor2": "",
+        "m_count": 0,
+        "m_tallyResults": {
+          "m_results": []
+        }
+      }
     },
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
@@ -612,7 +864,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1520186,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 1881.54,
+                "m_cameraOffsetY": -3918.833,
+                "m_cameraOffsetZ": -127.916,
+                "m_pitch": 0.15,
+                "m_yaw": -0.34384,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
@@ -696,14 +963,14 @@
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "Goal 5"
+        "W4_Proceed"
       ],
       "m_completeQuest": false,
       "m_requiredORCount": 1
     },
     {
       "m_goalsAND": [
-        "Goal 5"
+        "W4_Proceed"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
@@ -718,14 +985,14 @@
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "W6_PressZToPhotomance"
+        "Goal 5"
       ],
       "m_completeQuest": false,
       "m_requiredORCount": 1
     },
     {
       "m_goalsAND": [
-        "W6_PressZToPhotomance"
+        "Goal 5"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [

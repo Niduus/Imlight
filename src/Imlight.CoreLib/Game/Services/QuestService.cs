@@ -2244,6 +2244,10 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
             Targets = ZoneBroadcastTarget.Objects,
         });
 
+        // A talk step that names one copy of an NPC hides the room's other copies now (and the next step shows them again),
+        // not only on the next zone.
+        SessionActor.ActorRef.Tell(new RecheckNpcCopies());
+
         // Play goal start dialogue if it exists.
         var goalId = questInstance.GoalProgress.First(g => g.GoalName == goalTemplate.m_goalName).ID;
         ShowGoalStartDialogue(goalTemplate, questInstance.ID, goalId);
@@ -2689,6 +2693,8 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
         }
 
         Logger.Information("Quest complete: {0} quest '{1}'.", Logger.Args(wizard.CharId, questInstance.QuestName));
+        // Its talk step's own copy of an NPC goes back to the room's usual one (NpcCopies).
+        SessionActor.ActorRef.Tell(new RecheckNpcCopies());
         // The NPC's follow-on offer puts the quest that needs this one first (InteractQuestOfferComponent).
         Imlight.CoreLib.Game.Zone.Components.InteractQuestOfferComponent.NoteCompleted(wizard.CharId, questInstance.QuestName);
 

@@ -56,7 +56,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1520452,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -2125.755,
+                "m_cameraOffsetY": 3102.362,
+                "m_cameraOffsetZ": 410.565,
+                "m_pitch": 0.15,
+                "m_yaw": -1.5284,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Novus/NV_Z05_LaVilleRose",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
@@ -111,7 +126,22 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1520450,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -640.028,
+                "m_cameraOffsetY": -35.553,
+                "m_cameraOffsetZ": 594.001,
+                "m_pitch": 0.15,
+                "m_yaw": -0.515535,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Novus/NV_Z05_LaVilleRose",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
@@ -154,7 +184,7 @@
         "m_entryName": "Complete",
         "m_displayName": null,
         "m_isQuestRegistry": true,
-        "m_questName": "NV-CONA-MAIN-004",
+        "m_questName": "NV-PUERT-MAIN-021",
         "m_applyNOT": false,
         "m_operator": "ROP_AND"
       }

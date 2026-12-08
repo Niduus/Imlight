@@ -49,7 +49,7 @@ internal static class Program {
                          n => n.StartsWith("ObjectData/") && (byId || n.Contains(args[1], StringComparison.OrdinalIgnoreCase)))) {
                 var t = Read<GameObjectTemplate>(d);
                 if (byId && (ulong) (t?.m_templateID ?? 0) != wantedId) continue;
-                Console.WriteLine($"== {n} id {t?.m_templateID} name {t?.m_objectName}");
+                Console.WriteLine($"== {n} id {t?.m_templateID} name {t?.m_objectName} display {t?.m_displayName}");
                 foreach (var b in t?.m_behaviors ?? []) {
                     Console.WriteLine($"  behavior {b?.GetType().Name} '{b?.m_behaviorName}'");
                     if (b is ObjectStateBehaviorTemplate osb) {
@@ -309,7 +309,7 @@ internal static class Program {
                         Wad = Path.GetFileNameWithoutExtension(wad),
                         Zone = z?.m_zoneName.ToString() ?? "",
                         NameKey = z?.m_zoneDisplayName.ToString() ?? "",
-                        Objects = (z?.m_objectList ?? []).Where(o => o is not null).Select(o => new { Tag = o.m_zoneTag.ToString(), Template = o.m_templateID.Full, Needs = Steps(o.m_spawnRequirements), At = new[] { o.m_location.X, o.m_location.Y, o.m_location.Z } }),
+                        Objects = (z?.m_objectList ?? []).Where(o => o is not null).Select(o => new { Tag = o.m_zoneTag.ToString(), Template = o.m_templateID.Full, Needs = Steps(o.m_spawnRequirements), At = new[] { o.m_location.X, o.m_location.Y, o.m_location.Z }, Facing = new[] { o.m_orientation.X, o.m_orientation.Y, o.m_orientation.Z } }),
                         Spawners = (spawners ?? []).Select(s => new { Name = s.m_name.ToString(), Active = s.m_active, Creatures = s.m_spawnList?.Select(i => i?.m_objectInfo?.m_templateID.Full ?? 0).Where(i => i != 0) ?? [] }),
                         Volumes = (volumes ?? []).Select(v => v.m_volumeName.ToString()),
                         SpotAt = (z?.m_locationList ?? []).Where(l => l is not null).GroupBy(l => l.m_locName.ToString()).ToDictionary(g => g.Key, g => new[] { g.First().m_location.X, g.First().m_location.Y, g.First().m_location.Z }),

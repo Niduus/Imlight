@@ -225,6 +225,9 @@ public static class SpiralDB {
             // Talk steps whose lines the game files keep only as "Hyperlink" say them when you talk.
             QuestTalkDialog.ApplyAll(questTemplates);
 
+            // Talk steps naming an NPC their zone lacks talk to the copy there that says their lines.
+            Imlight.CoreLib.Game.Quests.TalkStepCopies.ApplyAll(questTemplates);
+
             // Zone signals the real game's server sends when a quest step starts or ends (a boss spawning, a door opening).
             QuestGoalEvents.ApplyAll(questTemplates, extraPath);
 

@@ -175,6 +175,11 @@ internal sealed class InteractPersonaGoalComponent(ZoneEntity entity)
             // And only when this very object is the one the talk step names, in its zone: a talk step of another quest
             // moved the Vine Barrier (EM-Vine_Blocker, EM-AERI-J-ENC-002) away from where it stands (2026-11-28).
             if (!IsActiveTargetInZone(entity, wizard)) return null;
+            // Nor a copy of the NPC the step does not name: NV-NUCLEUS-NPC01 and -C went onto -D's own spot, where the
+            // step talks to -D, and three Daseins stood together (MoMi, 2026-12-08).
+            if (entity.Info?.m_zoneTag is { } copyTag
+                && Imlight.CoreLib.Game.Quests.NpcCopies.HiddenFor(wizard, entity.Zone?.ZonePath)
+                    .Contains((string) copyTag, StringComparer.OrdinalIgnoreCase)) return null;
             var questName = wizard.QuestBehavior.CurrentQuestInstances
                 .FirstOrDefault(q => q.ID == state.ActiveQuestId)?.QuestName;
             var quest = questName is null ? null : QuestTemplateCollection.GetQuestByName(questName);

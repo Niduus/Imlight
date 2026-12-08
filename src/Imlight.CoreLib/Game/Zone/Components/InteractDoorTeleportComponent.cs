@@ -109,11 +109,63 @@ internal sealed class InteractDoorTeleportComponent(ZoneEntity entity)
         }
 
         return go.m_behaviors?.Any(behavior =>
-            HasTransportName(behavior?.m_behaviorName)
-            || HasTransportName(behavior?.GetType().Name)) == true;
+                   HasTransportName(behavior?.m_behaviorName)
+                   || HasTransportName(behavior?.GetType().Name)) == true
+               || InteractQuestSelectComponent.IsRideName(name);
+    }
+
+    /// <summary>A door or teleporter of its own, not a boat attached only for its "...Back" twin.</summary>
+    internal static bool IsDoor(ZoneEntity entity) => entity?.GetComponentOfType<InteractDoorTeleportComponent>() is { RideOnly: false };
+
+    // Attached only for its ride name: it does nothing but the "...Back" pair trip (TryBackPairSpot).
+    internal bool RideOnly => Entity.Template is GameObjectTemplate go && !go.m_objectName.IsEmpty
+        && !ZoneObjects.IsExitDoor(go.m_templateID) && !GetTeleportNames().Contains(go.m_objectName.ToString())
+        && !HasTransportName(go.m_objectName.ToString()) && !IsBareTeleporter(go) && !IsBareDoor(go) && QuestsGating(go).Count == 0
+        && go.m_behaviors?.Any(b => HasTransportName(b?.m_behaviorName) || HasTransportName(b?.GetType().Name)) != true;
+
+    /// <summary>
+    /// A boat placed with a "...Back" twin in its zone rows to the twin's end: the zone spot nearest the twin. La Ville
+    /// Rose's NV-ROSE-Dingy goes to "Target location-Island" by NV-ROSE-DingyBack, and that one to "Target
+    /// location-DingyBack" by the dock; neither did anything once Mad Maxine's step was done (MoMi, 2026-12-08).
+    /// </summary>
+    private bool TryBackPairSpot(out string spot, out string spotName) {
+        spot = spotName = null;
+        var self = PlacedName?.Replace(" instance", "", StringComparison.OrdinalIgnoreCase).Trim();
+        if (string.IsNullOrEmpty(self) || Entity.Zone?.ZoneData is not { } zone) {
+            return false;
+        }
+
+        var twinName = self.EndsWith("Back", StringComparison.OrdinalIgnoreCase) ? self[..^4] : self + "Back";
+        var twin = (zone.m_objectList ?? []).FirstOrDefault(o => o is not null && string.Equals(
+            ((string) o.m_zoneTag ?? "").Replace(" instance", "", StringComparison.OrdinalIgnoreCase).Trim(), twinName,
+            StringComparison.OrdinalIgnoreCase));
+        if (twin is null) {
+            return false;
+        }
+
+        // shortcut: nearest spot within 3000 of the twin, the landing; upgrade if a pair's landing lies farther.
+        var landing = (zone.m_locationList ?? []).Where(l => l is not null)
+            .Select(l => (Spot: l, Distance: MathF.Sqrt(MathF.Pow(l.m_location.X - twin.m_location.X, 2) + MathF.Pow(l.m_location.Y - twin.m_location.Y, 2))))
+            .Where(l => l.Distance < 3000f)
+            .OrderBy(l => l.Distance)
+            .Select(l => l.Spot)
+            .FirstOrDefault();
+        if (landing is null) {
+            return false;
+        }
+
+        spotName = landing.m_locName;
+        spot = string.Join(",", new[] { landing.m_location.X, landing.m_location.Y, landing.m_location.Z, landing.m_direction }
+            .Select(v => v.ToString(System.Globalization.CultureInfo.InvariantCulture)));
+
+        return true;
     }
 
     public IEnumerable<ServiceOptionBase> GetServiceOptions(Wizard playerCharacter) {
+        if (RideOnly) {
+            return TryBackPairSpot(out _, out _) ? [new InteractableOption { m_serviceName = ServiceName }] : [];
+        }
+
         // A ladder's own option can be shut by an object-state check the zone never sets. The
         // trigger volume is the gate. Once the player is in it, Press-X has to be offered.
         if (!string.IsNullOrEmpty(_boundTrigger)) {
@@ -133,6 +185,17 @@ internal sealed class InteractDoorTeleportComponent(ZoneEntity entity)
     }
 
     public void OnServiceInteraction(IActorRef playerActor, Wizard playerCharacter, CoreObject playerObject, uint serviceOptionIndex) {
+        if (RideOnly) {
+            if (TryBackPairSpot(out var landing, out var landingName)) {
+                Logger.Information("Transport interaction: {0} in {1} rows to {2}, by its twin.",
+                    Logger.Args(PlacedName, Entity.Zone?.ZonePath, landingName));
+                playerActor.Tell(new CHARACTER_103_PROTOCOL.MSG_DOTELEPORTEFFECTS(), ActorRefs.NoSender);
+                playerActor.Tell(new CHARACTER_103_PROTOCOL.MSG_MOVEINZONE { Location = landing }, ActorRefs.NoSender);
+            }
+
+            return;
+        }
+
         // The door's own "enter" option names what opens it (the Tree of Life's spirit portal: only once the tree turned
         // it On). A door that is still shut takes nobody anywhere.
         if (string.IsNullOrEmpty(_boundTrigger) && !OwnOptionAllows(playerCharacter)) {

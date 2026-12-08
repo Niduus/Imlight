@@ -234,7 +234,7 @@ internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(e
                      || d.ZoneName.Equals(Entity.Zone.ZoneData.m_zoneName, System.StringComparison.OrdinalIgnoreCase))
             .ToList() ?? [];
         // The room's other copy of an NPC the wizard's current step names (NpcCopies) is not sent, unless a mod says otherwise.
-        if (relevantDynaMods.Count == 0 && IsHiddenCopyFor(wizard)) {
+        if (relevantDynaMods.Count == 0 && (IsHiddenCopyFor(wizard) || IdleStepCopy(wizard))) {
             // Looked at again as the player moves (ShowIfQuestCallsFor): the next step can name this copy.
             _hiddenUntilQuest[suspect] = wizard;
             _questCheckedAt[suspect] = System.DateTime.UtcNow;
@@ -387,7 +387,7 @@ internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(e
             return;
         }
 
-        if (IsQuestOnly && playerWizard is not null) {
+        if (playerWizard is not null) {
             StepBackForAnotherForm(playerActor, playerWizard);
         }
 
@@ -871,7 +871,7 @@ internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(e
         }
 
         // One character stands once: another form or copy of it here is the one the player's step talks to now.
-        if (AnotherFormIsCalled(wizard) || IsHiddenCopyFor(wizard)) {
+        if (AnotherFormIsCalled(wizard) || IsHiddenCopyFor(wizard) || IdleStepCopy(wizard)) {
             return false;
         }
 
@@ -1018,7 +1018,7 @@ internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(e
         _questCheckedAt[player] = now;
         wizard ??= _hiddenUntilQuest[player];
         // A copy hidden for another copy (not quest-only) comes back once no step names the other.
-        if (IsQuestOnly ? QuestCallsFor(wizard) : !IsHiddenCopyFor(wizard)) {
+        if (IsQuestOnly ? QuestCallsFor(wizard) : !IsHiddenCopyFor(wizard) && !IdleStepCopy(wizard)) {
             Reveal(player, wizard);
         }
     }
@@ -1063,6 +1063,16 @@ internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(e
            && System.Text.RegularExpressions.Regex.IsMatch((string) copyTag, @"\d-?[A-Za-z]?( instance)?$")
            && NpcCopies.HiddenFor(wizard, Entity.Zone?.ZonePath).Contains((string) copyTag, System.StringComparer.OrdinalIgnoreCase);
 
+    /// <summary>
+    /// A copy of an NPC that is there for one quest step (NpcCopies.IsStepCopy) with nothing for this wizard now: no talk
+    /// step, no quest to offer, no line in their step. The NPC's own one stands instead. Dasein's -B, -C and -D all came back
+    /// beside him in the Nucleus Gallery once Mad Maxine was done (MoMi, 2026-12-08).
+    /// </summary>
+    private bool IdleStepCopy(Wizard wizard)
+        => wizard is not null && Entity.Info?.m_zoneTag is { } copyTag
+           && NpcCopies.IsStepCopy((string) copyTag, Entity.Zone?.ZonePath)
+           && !CharacterOfferedByQuest(wizard) && !SpeaksAtStepFor(wizard) && !SpeaksInQuestTalkFor(wizard);
+
     private bool AnotherFormIsCalled(Wizard wizard) {
         if (Entity.Template is not GameObjectTemplate self || string.IsNullOrEmpty((string) self.m_displayName)
             || !self.m_behaviors.Any(b => b is NPCBehaviorTemplate) || InteractPersonaGoalComponent.HasPendingGoalFor(Entity, wizard)) {
@@ -1103,12 +1113,17 @@ internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(e
         }
 
         _formCheckedAt[player] = now;
-        if (!_playersWithRequirementsMet.ContainsKey(wizard) || !AnotherFormIsCalled(wizard)) {
+        var idleCopy = IdleStepCopy(wizard);
+        if (!_playersWithRequirementsMet.ContainsKey(wizard) || !(IsQuestOnly && AnotherFormIsCalled(wizard) || idleCopy)) {
             return;
         }
 
         Logger.Information("Object {0} in {1}: steps back for {2}; their step talks to another form of the same character here.",
             Logger.Args(Entity.Info?.m_zoneTag, Entity.Zone?.ZonePath, wizard.CharId));
+        if (idleCopy) {
+            Logger.Information("NPC copies: {0} in {1} steps back for {2}: no step, offer or line of theirs needs this copy.",
+                Logger.Args(Entity.Info?.m_zoneTag, Entity.Zone?.ZonePath, wizard.CharId));
+        }
         _playersWithRequirementsMet.Remove(wizard);
         _playersInRange.Remove(player);
         DespawnObjectForPlayer(player);
