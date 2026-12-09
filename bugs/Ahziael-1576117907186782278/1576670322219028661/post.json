@@ -1,0 +1,142 @@
+{
+  "id": "1576670322219028661",
+  "title": "Qest and npc bug",
+  "anonymized": 2,
+  "url": "https://discord.com/channels/1576117907186782278/1576670322219028661",
+  "guildId": "1576117907186782278",
+  "guildName": "Ahziael",
+  "forumId": "1576119414838001694",
+  "forumName": "🐞┃bugs",
+  "authorName": "ANON1",
+  "createdAt": "2026-11-29T18:44:57.935Z",
+  "tags": [
+    "NPC",
+    "Not Fixed",
+    "Quests"
+  ],
+  "collected": true,
+  "issue": {
+    "repo": "Niduus/Imlight",
+    "number": 1786,
+    "url": "https://github.com/Niduus/Imlight/issues/1786",
+    "state": "open"
+  },
+  "archived": false,
+  "locked": false,
+  "syncedAt": "2026-12-09T01:02:18.314Z",
+  "messages": [
+    {
+      "id": "1576670322219028661",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-11-29T18:44:57.935Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "The quest for Lady Oriel here doesn't trigger when you enter through the door; instead, it unlocks when you move behind the NPC—the coordinates are misaligned.\nThe NPC named Mellori is in the wrong location. \nAlso, I believe the cards are free and are obtained outside of the school",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1576670322902437929",
+          "name": "attachment 1.jpg",
+          "contentType": "image/jpeg",
+          "size": 927708,
+          "isImage": true,
+          "file": "1576670322219028661-1.jpg",
+          "pushed": false
+        },
+        {
+          "id": "1576670323489898696",
+          "name": "attachment 2.jpg",
+          "contentType": "image/jpeg",
+          "size": 1213048,
+          "isImage": true,
+          "file": "1576670322219028661-2.jpg",
+          "pushed": false
+        },
+        {
+          "id": "1576670323875512451",
+          "name": "attachment 3.jpg",
+          "contentType": "image/jpeg",
+          "size": 1223425,
+          "isImage": true,
+          "file": "1576670322219028661-3.jpg",
+          "pushed": false
+        },
+        {
+          "id": "1576670324504924160",
+          "name": "attachment 4.jpg",
+          "contentType": "image/jpeg",
+          "size": 1217717,
+          "isImage": true,
+          "file": "1576670322219028661-4.jpg",
+          "pushed": false
+        },
+        {
+          "id": "1576670325037473923",
+          "name": "attachment 5.jpg",
+          "contentType": "image/jpeg",
+          "size": 1220173,
+          "isImage": true,
+          "file": "1576670322219028661-5.jpg",
+          "pushed": false
+        },
+        {
+          "id": "1576670325599379476",
+          "name": "attachment 6.jpg",
+          "contentType": "image/jpeg",
+          "size": 1221465,
+          "isImage": true,
+          "file": "1576670322219028661-6.jpg",
+          "pushed": false
+        },
+        {
+          "id": "1576670326010683614",
+          "name": "attachment 7.jpg",
+          "contentType": "image/jpeg",
+          "size": 1242210,
+          "isImage": true,
+          "file": "1576670322219028661-7.jpg",
+          "pushed": false
+        },
+        {
+          "id": "1576670326526312689",
+          "name": "attachment 8.jpg",
+          "contentType": "image/jpeg",
+          "size": 1231398,
+          "isImage": true,
+          "file": "1576670322219028661-8.jpg",
+          "pushed": false
+        },
+        {
+          "id": "1576670327038152855",
+          "name": "attachment 9.jpg",
+          "contentType": "image/jpeg",
+          "size": 1049625,
+          "isImage": true,
+          "file": "1576670322219028661-9.jpg",
+          "pushed": false
+        },
+        {
+          "id": "1576670327465975899",
+          "name": "attachment 10.jpg",
+          "contentType": "image/jpeg",
+          "size": 1109723,
+          "isImage": true,
+          "file": "1576670322219028661-10.jpg",
+          "pushed": false
+        }
+      ]
+    },
+    {
+      "id": "1578703192831557766",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-05T09:22:52.058Z",
+      "editedAt": "",
+      "replyTo": "1576670322219028661",
+      "content": "Misplaced quest",
+      "embeds": [],
+      "attachments": []
+    }
+  ]
+}
