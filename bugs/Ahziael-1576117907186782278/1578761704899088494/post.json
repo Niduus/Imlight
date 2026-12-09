@@ -1,0 +1,60 @@
+{
+  "id": "1578761704899088494",
+  "title": "level potion",
+  "anonymized": 2,
+  "url": "https://discord.com/channels/1576117907186782278/1578761704899088494",
+  "guildId": "1576117907186782278",
+  "guildName": "Ahziael",
+  "forumId": "1576119414838001694",
+  "forumName": "🐞┃bugs",
+  "authorName": "ANON1",
+  "createdAt": "2026-12-05T13:15:22.422Z",
+  "tags": [
+    "Items",
+    "Not Fixed"
+  ],
+  "collected": true,
+  "issue": {
+    "repo": "Niduus/Imlight",
+    "number": 1775,
+    "url": "https://github.com/Niduus/Imlight/issues/1775",
+    "state": "open"
+  },
+  "archived": false,
+  "locked": false,
+  "syncedAt": "2026-12-09T01:01:11.720Z",
+  "messages": [
+    {
+      "id": "1578761704899088494",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-05T13:15:22.422Z",
+      "editedAt": "2026-12-05T13:19:52.461Z",
+      "replyTo": "",
+      "content": "It would be great if you could remove the level 170 potion and replace it with a level 50 potion. The issue is that the level 170 potion doesn't work when used as a level 50 potion, and the level 50 potions themselves don't work at all.",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1578761705247211680",
+          "name": "attachment 1.webp",
+          "contentType": "image/webp",
+          "size": 1267536,
+          "isImage": true,
+          "file": "1578761704899088494-1.webp",
+          "pushed": false
+        }
+      ]
+    },
+    {
+      "id": "1578763100151357555",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-05T13:20:55.076Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "level potion",
+      "embeds": [],
+      "attachments": []
+    }
+  ]
+}
