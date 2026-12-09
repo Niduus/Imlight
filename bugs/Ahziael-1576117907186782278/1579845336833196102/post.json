@@ -1,0 +1,85 @@
+{
+  "id": "1579845336833196102",
+  "title": "No dialogues?",
+  "anonymized": 2,
+  "url": "https://discord.com/channels/1576117907186782278/1579845336833196102",
+  "guildId": "1576117907186782278",
+  "guildName": "Ahziael",
+  "forumId": "1576119414838001694",
+  "forumName": "🐞┃bugs",
+  "authorName": "ANON1",
+  "createdAt": "2026-12-08T13:01:20.408Z",
+  "tags": [
+    "NPC",
+    "Dialogue",
+    "Not Fixed",
+    "Quests"
+  ],
+  "collected": true,
+  "issue": {
+    "repo": "Niduus/Imlight",
+    "number": 1770,
+    "url": "https://github.com/Niduus/Imlight/issues/1770",
+    "state": "open"
+  },
+  "archived": false,
+  "locked": false,
+  "syncedAt": "2026-12-09T01:00:42.361Z",
+  "messages": [
+    {
+      "id": "1579845336833196102",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-08T13:01:20.408Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "Whilst questing in Azteca dialogues seems to be completely skipped whenever I go for a talk with one of the characters. They just grant the rewards and the next quest. Nothing else.",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1579941844400480267",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-08T19:24:49.605Z",
+      "editedAt": "",
+      "replyTo": "1579845336833196102",
+      "content": "Should be fixed i think",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1579941872586203147",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-08T19:24:56.325Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "Try again",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1579941935076868111",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-08T19:25:11.224Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "Probably i forgot to push that",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1579941976680431638",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-08T19:25:21.143Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "Try it abd tell me if its fixed",
+      "embeds": [],
+      "attachments": []
+    }
+  ]
+}
