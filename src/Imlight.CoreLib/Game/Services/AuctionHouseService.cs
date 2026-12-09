@@ -91,7 +91,10 @@ internal class AuctionHouseService(SessionActor sessionActor) : MessageService(s
     [MessageHandler(typeof(WIZARD_12_PROTOCOL.MSG_AUCTIONHOUSEREQUEST))]
     private void ReceiveAuctionHouseRequest(WIZARD_12_PROTOCOL.MSG_AUCTIONHOUSEREQUEST message) {
         // Turned off, still starting, or closed: tell the player and leave the stock alone.
-        if (BazaarLink.Visit() is var state and not BazaarState.Open) {
+        // Selling only pays gold, so it goes on while the Bazaar bot is still waking up (the server's own stock book
+        // answers meanwhile). Refused, the price question went unanswered and the game kept Sell grey.
+        if (BazaarLink.Visit() is var state and not BazaarState.Open
+            && !(state == BazaarState.Opening && IsSelling(message.Command) && BazaarBook.Mode != BazaarMode.Actual)) {
             RefuseBazaar(state, message);
 
             return;
@@ -170,9 +173,25 @@ internal class AuctionHouseService(SessionActor sessionActor) : MessageService(s
                 }
 
                 break;
+            case 2:
+                // The sell price question: the game keeps Sell grey until it is answered, so it gets a "no".
+                SendToSocket(new WIZARD_12_PROTOCOL.MSG_AUCTIONRESPONSE {
+                    Command = 2,
+                    ItemTemplateID = message.itemTemplateID,
+                    Cost = 0,
+                    ReturnCode = 1,
+                });
+                break;
+            case 4:
+                SendToSocket(new WIZARD_12_PROTOCOL.MSG_SHOPSELLCONFIRM { ClientRequestID = 0, GlobalID = 0, Failure = 1 });
+                if (RefusalText(state) is { Length: > 0 } soldText) {
+                    InformGameClient(soldText);
+                }
+
+                break;
             case 1:
             case 6:
-                // The price lock and the stock request: nothing to say twice.
+                // The buy price lock and the stock request: nothing to say twice.
                 break;
             default:
                 // Selling or Buy More: nothing changes hands.
@@ -183,6 +202,9 @@ internal class AuctionHouseService(SessionActor sessionActor) : MessageService(s
                 break;
         }
     }
+
+    // The price question (2), the Yes of a sale (4) and Sell More (8).
+    private static bool IsSelling(sbyte command) => command is 2 or 4 or 8;
 
     private void SendAuctionHouseContents(ulong npcId, uint category, uint key) {
         Logger.Information("Bazaar: category {0} requested.", Logger.Args(category));

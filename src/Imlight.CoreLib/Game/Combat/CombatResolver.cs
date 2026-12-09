@@ -953,6 +953,15 @@ public partial class CombatResolver(Duel duel, CombatDuelSubCircle[] actorSubCir
     ];
 
     /// <summary>
+    /// Whether a spell is aimed at enemies. Empty placeholder steps (kInvalidSpellEffect) do nothing and do not count: the
+    /// game's "Pet - Defibrillate" (the Healing Current May Cast) carries one aimed at a single enemy beside its heals, so
+    /// the pet's heal went to an enemy.
+    /// </summary>
+    private static bool AimsAtEnemies(SpellTemplate template)
+        => (template.m_effects ?? []).Any(effect => effect is not null && effect.m_effectType != kSpellEffects.kInvalidSpellEffect
+                                                    && s_enemyTargets.Contains(effect.m_effectTarget));
+
+    /// <summary>
     /// The circle a free cast's pN (circle N of the caster's side) or eN (circle N of the other side) names, in the
     /// order the game numbers each side's circles (slot order: the creature side's symbols 1-4, the other side's
     /// 13-16), occupied or not. Null for any other code.
@@ -987,7 +996,7 @@ public partial class CombatResolver(Duel duel, CombatDuelSubCircle[] actorSubCir
             return circle.Occupied ? circle : null;
         }
 
-        if (!(template.m_effects ?? []).Any(effect => effect is not null && s_enemyTargets.Contains(effect.m_effectTarget))) {
+        if (!AimsAtEnemies(template)) {
             return caster;
         }
 
@@ -1146,7 +1155,7 @@ public partial class CombatResolver(Duel duel, CombatDuelSubCircle[] actorSubCir
     /// a single-friend spell, else one cast as usual (the spell already hits everyone it can).
     /// </summary>
     private List<CombatDuelSubCircle> AllFreeTargets(CombatDuelSubCircle caster, SpellTemplate template) {
-        var effects = (template.m_effects ?? []).Where(effect => effect is not null).ToList();
+        var effects = (template.m_effects ?? []).Where(effect => effect is not null && effect.m_effectType != kSpellEffects.kInvalidSpellEffect).ToList();
         // A revive (Guardian Spirit) or a heal goes on fallen teammates too.
         var revive = CanGoOnFallen(template);
         var standing = caster._duelActor.ActiveSubCircles
