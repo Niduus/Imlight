@@ -1,0 +1,78 @@
+{
+  "id": "1576616372664795176",
+  "title": "Gauntlet Bug",
+  "anonymized": 2,
+  "url": "https://discord.com/channels/1576117907186782278/1576616372664795176",
+  "guildId": "1576117907186782278",
+  "guildName": "Ahziael",
+  "forumId": "1576119414838001694",
+  "forumName": "🐞┃bugs",
+  "authorName": "ANON1",
+  "createdAt": "2026-11-29T15:10:35.359Z",
+  "tags": [
+    "Not Fixed",
+    "Interactable"
+  ],
+  "collected": true,
+  "issue": {
+    "repo": "Niduus/Imlight",
+    "number": 1787,
+    "url": "https://github.com/Niduus/Imlight/issues/1787",
+    "state": "open"
+  },
+  "archived": false,
+  "locked": false,
+  "syncedAt": "2026-12-09T01:02:31.036Z",
+  "messages": [
+    {
+      "id": "1576616372664795176",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-11-29T15:10:35.359Z",
+      "editedAt": "2026-11-29T15:12:20.015Z",
+      "replyTo": "",
+      "content": "These aren't working, the teleportation points are broken, and the quests inside the dungeons are incomplete. \nCould you organize these sometime?",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1576616372975313048",
+          "name": "attachment 1.jpg",
+          "contentType": "image/jpeg",
+          "size": 1089434,
+          "isImage": true,
+          "file": "1576616372664795176-1.jpg",
+          "pushed": false
+        },
+        {
+          "id": "1576616373386481719",
+          "name": "attachment 2.jpg",
+          "contentType": "image/jpeg",
+          "size": 935703,
+          "isImage": true,
+          "file": "1576616372664795176-2.jpg",
+          "pushed": false
+        },
+        {
+          "id": "1576616373747195964",
+          "name": "attachment 3.jpg",
+          "contentType": "image/jpeg",
+          "size": 1083335,
+          "isImage": true,
+          "file": "1576616372664795176-3.jpg",
+          "pushed": false
+        }
+      ]
+    },
+    {
+      "id": "1576632658874736841",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-11-29T16:15:18.294Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "this unfortunately how gauntlets are handled in editor and the sigil placements have to be changed manually. Been a wip for a while,. I just hadn't cared enough to travel back to it",
+      "embeds": [],
+      "attachments": []
+    }
+  ]
+}
