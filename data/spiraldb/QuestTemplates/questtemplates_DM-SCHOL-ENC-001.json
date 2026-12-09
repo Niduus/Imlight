@@ -572,11 +572,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 958.065,
-                "m_cameraOffsetY": 5660.582,
-                "m_cameraOffsetZ": -257.435,
+                "m_cameraOffsetX": 6438.915,
+                "m_cameraOffsetY": 9887.101,
+                "m_cameraOffsetZ": 814.529,
                 "m_pitch": 0.15,
-                "m_yaw": 0.707495,
+                "m_yaw": -0.099745,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -585,7 +585,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I10_LiarsGrove",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-BartleC_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -604,11 +607,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 958.065,
-                "m_cameraOffsetY": 5660.582,
-                "m_cameraOffsetZ": -257.435,
+                "m_cameraOffsetX": 6438.915,
+                "m_cameraOffsetY": 9887.101,
+                "m_cameraOffsetZ": 814.529,
                 "m_pitch": 0.15,
-                "m_yaw": 0.707495,
+                "m_yaw": -0.099745,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -617,7 +620,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I10_LiarsGrove",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-BartleC_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -636,11 +642,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 958.065,
-                "m_cameraOffsetY": 5660.582,
-                "m_cameraOffsetZ": -257.435,
+                "m_cameraOffsetX": 6438.915,
+                "m_cameraOffsetY": 9887.101,
+                "m_cameraOffsetZ": 814.529,
                 "m_pitch": 0.15,
-                "m_yaw": 0.707495,
+                "m_yaw": -0.099745,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -649,7 +655,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I10_LiarsGrove",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-BartleC_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -668,11 +677,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 958.065,
-                "m_cameraOffsetY": 5660.582,
-                "m_cameraOffsetZ": -257.435,
+                "m_cameraOffsetX": 6438.915,
+                "m_cameraOffsetY": 9887.101,
+                "m_cameraOffsetZ": 814.529,
                 "m_pitch": 0.15,
-                "m_yaw": 0.707495,
+                "m_yaw": -0.099745,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -681,7 +690,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I10_LiarsGrove",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-BartleC_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -713,7 +725,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I10_LiarsGrove",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-BartleC_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -745,7 +760,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I10_LiarsGrove",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-BartleC_01 instance"
+                ]
               }
             ]
           }
@@ -810,11 +828,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 221.028,
-                "m_cameraOffsetY": 4858.697,
-                "m_cameraOffsetZ": -257.435,
+                "m_cameraOffsetX": 6438.915,
+                "m_cameraOffsetY": 9887.101,
+                "m_cameraOffsetZ": 814.529,
                 "m_pitch": 0.15,
-                "m_yaw": 0.388495,
+                "m_yaw": -0.099745,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -823,7 +841,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I10_LiarsGrove",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-BartleC_01 instance"
+                ]
               }
             ]
           }
@@ -874,7 +895,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "DM-BLACK-NPC-022-F_Persona",
+                "m_personaName": "DM-BLACK-NPC-022-D_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -886,14 +907,14 @@
                 "m_soundFile": "",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1704680,
+                "m_actorTemplateID": 1700219,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 958.065,
-                "m_cameraOffsetY": 5660.582,
-                "m_cameraOffsetZ": -257.435,
+                "m_cameraOffsetX": 13728.546,
+                "m_cameraOffsetY": 5212.307,
+                "m_cameraOffsetZ": 182.241,
                 "m_pitch": 0.15,
-                "m_yaw": 0.707495,
+                "m_yaw": 1.557477,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -902,11 +923,14 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I10_LiarsGrove",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-BartleD_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "DM-BLACK-NPC-022-F_Persona",
+                "m_personaName": "DM-BLACK-NPC-022-D_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -918,14 +942,14 @@
                 "m_soundFile": "",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1704680,
+                "m_actorTemplateID": 1700219,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 958.065,
-                "m_cameraOffsetY": 5660.582,
-                "m_cameraOffsetZ": -257.435,
+                "m_cameraOffsetX": 13728.546,
+                "m_cameraOffsetY": 5212.307,
+                "m_cameraOffsetZ": 182.241,
                 "m_pitch": 0.15,
-                "m_yaw": 0.707495,
+                "m_yaw": 1.557477,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -934,11 +958,14 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I10_LiarsGrove",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-BartleD_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "DM-BLACK-NPC-022-F_Persona",
+                "m_personaName": "DM-BLACK-NPC-022-D_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -950,14 +977,14 @@
                 "m_soundFile": "",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1704680,
+                "m_actorTemplateID": 1700219,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 958.065,
-                "m_cameraOffsetY": 5660.582,
-                "m_cameraOffsetZ": -257.435,
+                "m_cameraOffsetX": 13728.546,
+                "m_cameraOffsetY": 5212.307,
+                "m_cameraOffsetZ": 182.241,
                 "m_pitch": 0.15,
-                "m_yaw": 0.707495,
+                "m_yaw": 1.557477,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -966,11 +993,14 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I10_LiarsGrove",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-BartleD_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "DM-BLACK-NPC-022-F_Persona",
+                "m_personaName": "DM-BLACK-NPC-022-D_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -982,14 +1012,14 @@
                 "m_soundFile": "",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1704680,
+                "m_actorTemplateID": 1700219,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 958.065,
-                "m_cameraOffsetY": 5660.582,
-                "m_cameraOffsetZ": -257.435,
+                "m_cameraOffsetX": 13728.546,
+                "m_cameraOffsetY": 5212.307,
+                "m_cameraOffsetZ": 182.241,
                 "m_pitch": 0.15,
-                "m_yaw": 0.707495,
+                "m_yaw": 1.557477,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -998,7 +1028,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I10_LiarsGrove",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-BartleD_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1017,11 +1050,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 958.065,
-                "m_cameraOffsetY": 5660.582,
-                "m_cameraOffsetZ": -257.435,
+                "m_cameraOffsetX": 12749.928,
+                "m_cameraOffsetY": 5225.954,
+                "m_cameraOffsetZ": 182.241,
                 "m_pitch": 0.15,
-                "m_yaw": 0.707495,
+                "m_yaw": 1.79715,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1030,7 +1063,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I10_LiarsGrove",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-BartleD_01 instance"
+                ]
               }
             ]
           }

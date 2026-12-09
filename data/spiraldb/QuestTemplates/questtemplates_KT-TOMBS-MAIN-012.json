@@ -78,7 +78,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/KT_Z06_Forgotten",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE-TOMBS-Standin-Anubis_01 instance",
+                  "KT-SE-TOMBS-Standin-DrakeLockley_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -110,7 +114,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/KT_Z06_Forgotten",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE-TOMBS-Standin-Anubis_01 instance",
+                  "KT-SE-TOMBS-Standin-DrakeLockley_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -142,7 +150,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/KT_Z06_Forgotten",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE-TOMBS-Standin-Anubis_01 instance",
+                  "KT-SE-TOMBS-Standin-DrakeLockley_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -174,7 +186,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/KT_Z06_Forgotten",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE-TOMBS-Standin-Anubis_01 instance",
+                  "KT-SE-TOMBS-Standin-DrakeLockley_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -193,11 +209,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -38136.43,
-                "m_cameraOffsetY": 41171.16,
-                "m_cameraOffsetZ": 160.0,
+                "m_cameraOffsetX": -24240.622,
+                "m_cameraOffsetY": 39700.207,
+                "m_cameraOffsetZ": 161.0,
                 "m_pitch": 0.15,
-                "m_yaw": 0.0,
+                "m_yaw": -0.440365,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -206,7 +222,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/KT_Z06_Forgotten",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE-TOMBS-Standin-Anubis_01 instance",
+                  "KT-SE-TOMBS-Standin-DrakeLockley_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -238,7 +258,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/KT_Z06_Forgotten",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE-TOMBS-Standin-Anubis_01 instance",
+                  "KT-SE-TOMBS-Standin-DrakeLockley_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -270,7 +294,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/KT_Z06_Forgotten",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE-TOMBS-Standin-Anubis_01 instance",
+                  "KT-SE-TOMBS-Standin-DrakeLockley_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -289,11 +317,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -38136.43,
-                "m_cameraOffsetY": 41171.16,
-                "m_cameraOffsetZ": 160.0,
+                "m_cameraOffsetX": -24240.622,
+                "m_cameraOffsetY": 39700.207,
+                "m_cameraOffsetZ": 161.0,
                 "m_pitch": 0.15,
-                "m_yaw": 0.0,
+                "m_yaw": -0.440365,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -302,7 +330,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/KT_Z06_Forgotten",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE-TOMBS-Standin-Anubis_01 instance",
+                  "KT-SE-TOMBS-Standin-DrakeLockley_01 instance"
+                ]
               }
             ]
           }
@@ -361,11 +393,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 51.612,
-                "m_cameraOffsetY": 7045.529,
-                "m_cameraOffsetZ": 886.899,
+                "m_cameraOffsetX": 238.874,
+                "m_cameraOffsetY": 315.071,
+                "m_cameraOffsetZ": 174.278,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 2.7777,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -374,7 +406,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I04_FieldReeds_Int",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE-TOMBS-Standin-DrakeLockley_01 instance",
+                  "KT-SE-TOMBS-Standin-LuminousProphet instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -406,7 +442,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I04_FieldReeds_Int",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE-TOMBS-Standin-DrakeLockley_01 instance",
+                  "KT-SE-TOMBS-Standin-LuminousProphet instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -425,11 +465,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 51.612,
-                "m_cameraOffsetY": 7045.529,
-                "m_cameraOffsetZ": 886.899,
+                "m_cameraOffsetX": 238.874,
+                "m_cameraOffsetY": 315.071,
+                "m_cameraOffsetZ": 174.278,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 2.7777,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -438,7 +478,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I04_FieldReeds_Int",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE-TOMBS-Standin-DrakeLockley_01 instance",
+                  "KT-SE-TOMBS-Standin-LuminousProphet instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -470,7 +514,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I04_FieldReeds_Int",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE-TOMBS-Standin-DrakeLockley_01 instance",
+                  "KT-SE-TOMBS-Standin-LuminousProphet instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -489,11 +537,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 51.612,
-                "m_cameraOffsetY": 7045.529,
-                "m_cameraOffsetZ": 886.899,
+                "m_cameraOffsetX": 238.874,
+                "m_cameraOffsetY": 315.071,
+                "m_cameraOffsetZ": 174.278,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 2.7777,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -502,7 +550,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I04_FieldReeds_Int",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE-TOMBS-Standin-DrakeLockley_01 instance",
+                  "KT-SE-TOMBS-Standin-LuminousProphet instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -534,7 +586,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I04_FieldReeds_Int",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE-TOMBS-Standin-DrakeLockley_01 instance",
+                  "KT-SE-TOMBS-Standin-LuminousProphet instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -566,7 +622,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I04_FieldReeds_Int",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE-TOMBS-Standin-DrakeLockley_01 instance",
+                  "KT-SE-TOMBS-Standin-LuminousProphet instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -598,7 +658,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I04_FieldReeds_Int",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE-TOMBS-Standin-DrakeLockley_01 instance",
+                  "KT-SE-TOMBS-Standin-LuminousProphet instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -630,7 +694,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I04_FieldReeds_Int",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE-TOMBS-Standin-DrakeLockley_01 instance",
+                  "KT-SE-TOMBS-Standin-LuminousProphet instance"
+                ]
               }
             ]
           }
@@ -713,7 +781,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I04_FieldReeds_Int",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE-TOMBS-Standin-DrakeLockley_01 instance",
+                  "KT-SE-TOMBS-Standin-LuminousProphet instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -732,11 +804,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 39.495,
-                "m_cameraOffsetY": 7046.425,
-                "m_cameraOffsetZ": 836.399,
+                "m_cameraOffsetX": 238.874,
+                "m_cameraOffsetY": 315.071,
+                "m_cameraOffsetZ": 174.278,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 2.7777,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -745,7 +817,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I04_FieldReeds_Int",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE-TOMBS-Standin-DrakeLockley_01 instance",
+                  "KT-SE-TOMBS-Standin-LuminousProphet instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -777,7 +853,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I04_FieldReeds_Int",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE-TOMBS-Standin-DrakeLockley_01 instance",
+                  "KT-SE-TOMBS-Standin-LuminousProphet instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -796,11 +876,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 39.495,
-                "m_cameraOffsetY": 7046.425,
-                "m_cameraOffsetZ": 836.399,
+                "m_cameraOffsetX": 238.874,
+                "m_cameraOffsetY": 315.071,
+                "m_cameraOffsetZ": 174.278,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 2.7777,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -809,7 +889,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I04_FieldReeds_Int",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE-TOMBS-Standin-DrakeLockley_01 instance",
+                  "KT-SE-TOMBS-Standin-LuminousProphet instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -841,7 +925,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I04_FieldReeds_Int",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE-TOMBS-Standin-DrakeLockley_01 instance",
+                  "KT-SE-TOMBS-Standin-LuminousProphet instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -860,11 +948,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 39.495,
-                "m_cameraOffsetY": 7046.425,
-                "m_cameraOffsetZ": 836.399,
+                "m_cameraOffsetX": 238.874,
+                "m_cameraOffsetY": 315.071,
+                "m_cameraOffsetZ": 174.278,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 2.7777,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -873,7 +961,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I04_FieldReeds_Int",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE-TOMBS-Standin-DrakeLockley_01 instance",
+                  "KT-SE-TOMBS-Standin-LuminousProphet instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -905,7 +997,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I04_FieldReeds_Int",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE-TOMBS-Standin-DrakeLockley_01 instance",
+                  "KT-SE-TOMBS-Standin-LuminousProphet instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -937,7 +1033,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I04_FieldReeds_Int",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE-TOMBS-Standin-DrakeLockley_01 instance",
+                  "KT-SE-TOMBS-Standin-LuminousProphet instance"
+                ]
               }
             ]
           }

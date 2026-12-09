@@ -43,39 +43,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM-NIGHT-NPC07_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst173226_00000000",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Crane_CitizenF_B_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Doctor_Witch_LM-NIGHT_012.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1520138,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1380.266,
-                "m_cameraOffsetY": 4952.535,
-                "m_cameraOffsetZ": 133.74,
-                "m_pitch": 0.15,
-                "m_yaw": 1.817256,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM-NIGHT-NPC05-K_Persona",
+                "m_personaName": "LM-NIGHT-NPC05-B_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -87,14 +55,14 @@
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Solomon_Crane_LM-NIGHT_066.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1520237,
+                "m_actorTemplateID": 1520186,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1226.284,
-                "m_cameraOffsetY": 4844.549,
-                "m_cameraOffsetZ": 133.596,
+                "m_cameraOffsetX": 1881.54,
+                "m_cameraOffsetY": -3918.833,
+                "m_cameraOffsetZ": -127.916,
                 "m_pitch": 0.15,
-                "m_yaw": -1.598468,
+                "m_yaw": -0.34384,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -107,7 +75,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM-NIGHT-NPC05-K_Persona",
+                "m_personaName": "LM-NIGHT-NPC05-B_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -119,14 +87,14 @@
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Solomon_Crane_LM-NIGHT_067.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1520237,
+                "m_actorTemplateID": 1520186,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1226.284,
-                "m_cameraOffsetY": 4844.549,
-                "m_cameraOffsetZ": 133.596,
+                "m_cameraOffsetX": 1881.54,
+                "m_cameraOffsetY": -3918.833,
+                "m_cameraOffsetZ": -127.916,
                 "m_pitch": 0.15,
-                "m_yaw": -1.598468,
+                "m_yaw": -0.34384,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -139,7 +107,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM-NIGHT-NPC05-K_Persona",
+                "m_personaName": "LM-NIGHT-NPC05-B_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -151,14 +119,14 @@
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Solomon_Crane_LM-NIGHT_067_B.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1520237,
+                "m_actorTemplateID": 1520186,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1226.284,
-                "m_cameraOffsetY": 4844.549,
-                "m_cameraOffsetZ": 133.596,
+                "m_cameraOffsetX": 1881.54,
+                "m_cameraOffsetY": -3918.833,
+                "m_cameraOffsetZ": -127.916,
                 "m_pitch": 0.15,
-                "m_yaw": -1.598468,
+                "m_yaw": -0.34384,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -171,7 +139,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM-NIGHT-NPC05-K_Persona",
+                "m_personaName": "LM-NIGHT-NPC05-B_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -183,14 +151,14 @@
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Solomon_Crane_LM-NIGHT_068.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1520237,
+                "m_actorTemplateID": 1520186,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1226.284,
-                "m_cameraOffsetY": 4844.549,
-                "m_cameraOffsetZ": 133.596,
+                "m_cameraOffsetX": 1881.54,
+                "m_cameraOffsetY": -3918.833,
+                "m_cameraOffsetZ": -127.916,
                 "m_pitch": 0.15,
-                "m_yaw": -1.598468,
+                "m_yaw": -0.34384,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -203,7 +171,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM-NIGHT-NPC05-K_Persona",
+                "m_personaName": "LM-NIGHT-NPC05-B_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -215,14 +183,14 @@
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Solomon_Crane_LM-NIGHT_069.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1520237,
+                "m_actorTemplateID": 1520186,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1226.284,
-                "m_cameraOffsetY": 4844.549,
-                "m_cameraOffsetZ": 133.596,
+                "m_cameraOffsetX": 1881.54,
+                "m_cameraOffsetY": -3918.833,
+                "m_cameraOffsetZ": -127.916,
                 "m_pitch": 0.15,
-                "m_yaw": -1.598468,
+                "m_yaw": -0.34384,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -235,7 +203,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM-NIGHT-NPC05-K_Persona",
+                "m_personaName": "LM-NIGHT-NPC05-B_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -247,14 +215,14 @@
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Solomon_Crane_LM-NIGHT_070.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1520237,
+                "m_actorTemplateID": 1520186,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1226.284,
-                "m_cameraOffsetY": 4844.549,
-                "m_cameraOffsetZ": 133.596,
+                "m_cameraOffsetX": 1881.54,
+                "m_cameraOffsetY": -3918.833,
+                "m_cameraOffsetZ": -127.916,
                 "m_pitch": 0.15,
-                "m_yaw": -1.598468,
+                "m_yaw": -0.34384,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -267,7 +235,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM-NIGHT-NPC05-K_Persona",
+                "m_personaName": "LM-NIGHT-NPC05-B_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -279,14 +247,14 @@
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Solomon_Crane_LM-NIGHT_071.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1520237,
+                "m_actorTemplateID": 1520186,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1226.284,
-                "m_cameraOffsetY": 4844.549,
-                "m_cameraOffsetZ": 133.596,
+                "m_cameraOffsetX": 1881.54,
+                "m_cameraOffsetY": -3918.833,
+                "m_cameraOffsetZ": -127.916,
                 "m_pitch": 0.15,
-                "m_yaw": -1.598468,
+                "m_yaw": -0.34384,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -371,7 +339,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z03_Cellar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_01"
+                ]
               }
             ]
           }
@@ -454,7 +425,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z03_Cellar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_01",
+                  "LM_Standin_Lemur_Ghost_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -473,11 +448,11 @@
                 "m_actorTemplateID": 1487408,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 22.444,
-                "m_cameraOffsetY": -268.399,
+                "m_cameraOffsetX": -220.81,
+                "m_cameraOffsetY": 530.79,
                 "m_cameraOffsetZ": 161.0,
                 "m_pitch": 0.15,
-                "m_yaw": 3.125946,
+                "m_yaw": -2.815459,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -486,7 +461,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z03_Cellar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_01",
+                  "LM_Standin_Lemur_Ghost_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -505,11 +484,11 @@
                 "m_actorTemplateID": 1487408,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 22.444,
-                "m_cameraOffsetY": -268.399,
+                "m_cameraOffsetX": -220.81,
+                "m_cameraOffsetY": 530.79,
                 "m_cameraOffsetZ": 161.0,
                 "m_pitch": 0.15,
-                "m_yaw": 3.125946,
+                "m_yaw": -2.815459,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -518,7 +497,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z03_Cellar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_01",
+                  "LM_Standin_Lemur_Ghost_01"
+                ]
               }
             ]
           }
@@ -640,7 +623,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z03_Cellar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_03"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -672,7 +658,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z03_Cellar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_03"
+                ]
               }
             ]
           }
@@ -739,7 +728,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z03_Cellar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_03"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -771,7 +763,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z03_Cellar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_03"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -803,7 +798,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z03_Cellar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_03"
+                ]
               }
             ]
           }

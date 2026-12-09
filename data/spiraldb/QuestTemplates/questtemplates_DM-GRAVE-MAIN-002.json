@@ -498,11 +498,11 @@
                 "m_actorTemplateID": 1704017,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -2.905,
-                "m_cameraOffsetY": 1057.909,
+                "m_cameraOffsetX": -10.512,
+                "m_cameraOffsetY": 1186.231,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.020194,
+                "m_yaw": 2.285862,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -511,7 +511,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z01I02_InnRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-GruffusHuman_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -530,11 +533,11 @@
                 "m_actorTemplateID": 1704017,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -2.905,
-                "m_cameraOffsetY": 1057.909,
+                "m_cameraOffsetX": -10.512,
+                "m_cameraOffsetY": 1186.231,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.020194,
+                "m_yaw": 2.285862,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -543,7 +546,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z01I02_InnRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-GruffusHuman_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -562,11 +568,11 @@
                 "m_actorTemplateID": 1704017,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -2.905,
-                "m_cameraOffsetY": 1057.909,
+                "m_cameraOffsetX": -10.512,
+                "m_cameraOffsetY": 1186.231,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.020194,
+                "m_yaw": 2.285862,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -575,7 +581,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z01I02_InnRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-GruffusHuman_01 instance"
+                ]
               }
             ]
           }
@@ -688,7 +697,11 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z01I02_InnRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-GruffusHuman_01 instance",
+                  "DM-StandIn-WolfMan_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -707,11 +720,11 @@
                 "m_actorTemplateID": 1704017,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -63.804,
-                "m_cameraOffsetY": 1632.578,
+                "m_cameraOffsetX": -10.512,
+                "m_cameraOffsetY": 1186.231,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": 2.95063,
+                "m_yaw": 2.285862,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -720,7 +733,11 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z01I02_InnRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-GruffusHuman_01 instance",
+                  "DM-StandIn-WolfMan_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -739,11 +756,11 @@
                 "m_actorTemplateID": 1704017,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -63.804,
-                "m_cameraOffsetY": 1632.578,
+                "m_cameraOffsetX": -10.512,
+                "m_cameraOffsetY": 1186.231,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": 2.95063,
+                "m_yaw": 2.285862,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -752,7 +769,11 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z01I02_InnRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-GruffusHuman_01 instance",
+                  "DM-StandIn-WolfMan_01 instance"
+                ]
               }
             ]
           }

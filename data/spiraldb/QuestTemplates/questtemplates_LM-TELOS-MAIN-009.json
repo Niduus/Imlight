@@ -82,7 +82,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z00_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_B_03_LastStone"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -114,7 +117,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z00_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_B_03_LastStone"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -146,7 +152,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z00_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_B_03_LastStone"
+                ]
               }
             ]
           }
@@ -222,7 +231,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I09_OldOnesComplex",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-StallionQuartermane instance",
+                  "LM_Standin_Dasein_B_01_Entrance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -254,7 +267,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I09_OldOnesComplex",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-StallionQuartermane instance",
+                  "LM_Standin_Dasein_B_01_Entrance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -286,7 +303,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I09_OldOnesComplex",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-StallionQuartermane instance",
+                  "LM_Standin_Dasein_B_01_Entrance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -318,7 +339,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I09_OldOnesComplex",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-StallionQuartermane instance",
+                  "LM_Standin_Dasein_B_01_Entrance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -350,7 +375,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I09_OldOnesComplex",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-StallionQuartermane instance",
+                  "LM_Standin_Dasein_B_01_Entrance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -382,7 +411,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I09_OldOnesComplex",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-StallionQuartermane instance",
+                  "LM_Standin_Dasein_B_01_Entrance"
+                ]
               }
             ]
           }
@@ -465,7 +498,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I09_OldOnesComplex",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-StallionQuartermane instance"
+                ]
               }
             ]
           }
@@ -544,7 +580,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I09_OldOnesComplex",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-StallionQuartermane instance",
+                  "LM_Standin_DogTracy instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -576,7 +616,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I09_OldOnesComplex",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-StallionQuartermane instance",
+                  "LM_Standin_DogTracy instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -608,7 +652,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I09_OldOnesComplex",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-StallionQuartermane instance",
+                  "LM_Standin_DogTracy instance"
+                ]
               }
             ]
           }
@@ -684,7 +732,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I09_OldOnesComplex",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_DogTracy instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -716,7 +767,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I09_OldOnesComplex",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_DogTracy instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -748,7 +802,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I09_OldOnesComplex",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_DogTracy instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -780,7 +837,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I09_OldOnesComplex",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_DogTracy instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -812,7 +872,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I09_OldOnesComplex",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_DogTracy instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -844,7 +907,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I09_OldOnesComplex",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_DogTracy instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -876,7 +942,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I09_OldOnesComplex",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_DogTracy instance"
+                ]
               }
             ]
           }
@@ -952,7 +1021,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I09_OldOnesComplex",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-StallionQuartermane instance"
+                ]
               }
             ]
           }
@@ -995,7 +1067,7 @@
         "m_entryName": "Complete",
         "m_displayName": null,
         "m_isQuestRegistry": true,
-        "m_questName": "LM-TELOS-MAIN-008",
+        "m_questName": "LM-HEAP-MAIN-013",
         "m_applyNOT": false,
         "m_operator": "ROP_AND"
       }

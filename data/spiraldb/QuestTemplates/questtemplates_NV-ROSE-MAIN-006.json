@@ -76,7 +76,10 @@
                 "m_cameraZoneName": "Novus/NV_Z05_LaVilleRose",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Megrim instance"
+                ]
               }
             ]
           }
@@ -468,7 +471,10 @@
                 "m_cameraZoneName": "Novus/NV_Z05_LaVilleRose",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Dasein_QuakeCharmer_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -500,7 +506,10 @@
                 "m_cameraZoneName": "Novus/NV_Z05_LaVilleRose",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Dasein_QuakeCharmer_01 instance"
+                ]
               }
             ]
           }

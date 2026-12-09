@@ -109,7 +109,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z04_I02_JudgeVegDream",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MemoryofJudgeVeg_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -128,11 +131,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -402.36,
-                "m_cameraOffsetY": -3391.981,
-                "m_cameraOffsetZ": 150.592,
+                "m_cameraOffsetX": -207.957,
+                "m_cameraOffsetY": -4096.609,
+                "m_cameraOffsetZ": 150.591,
                 "m_pitch": 0.15,
-                "m_yaw": -0.09584,
+                "m_yaw": 3.121792,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -141,7 +144,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z04_I02_JudgeVegDream",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MemoryofJudgeVeg_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -173,7 +179,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z04_I02_JudgeVegDream",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MemoryofJudgeVeg_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -205,7 +214,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z04_I02_JudgeVegDream",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MemoryofJudgeVeg_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -224,11 +236,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -402.36,
-                "m_cameraOffsetY": -3391.981,
-                "m_cameraOffsetZ": 150.592,
+                "m_cameraOffsetX": -207.957,
+                "m_cameraOffsetY": -4096.609,
+                "m_cameraOffsetZ": 150.591,
                 "m_pitch": 0.15,
-                "m_yaw": -0.09584,
+                "m_yaw": 3.121792,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -237,7 +249,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z04_I02_JudgeVegDream",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MemoryofJudgeVeg_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -269,7 +284,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z04_I02_JudgeVegDream",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MemoryofJudgeVeg_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -301,7 +319,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z04_I02_JudgeVegDream",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MemoryofJudgeVeg_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -333,7 +354,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z04_I02_JudgeVegDream",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MemoryofJudgeVeg_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -352,11 +376,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -402.36,
-                "m_cameraOffsetY": -3391.981,
-                "m_cameraOffsetZ": 150.592,
+                "m_cameraOffsetX": -207.957,
+                "m_cameraOffsetY": -4096.609,
+                "m_cameraOffsetZ": 150.591,
                 "m_pitch": 0.15,
-                "m_yaw": -0.09584,
+                "m_yaw": 3.121792,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -365,7 +389,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z04_I02_JudgeVegDream",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MemoryofJudgeVeg_01 instance"
+                ]
               }
             ]
           }
@@ -435,11 +462,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -245.31,
-                "m_cameraOffsetY": -4099.772,
+                "m_cameraOffsetX": -207.957,
+                "m_cameraOffsetY": -4096.609,
                 "m_cameraOffsetZ": 150.591,
                 "m_pitch": 0.15,
-                "m_yaw": 2.992438,
+                "m_yaw": 3.121792,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -448,7 +475,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z04_I02_JudgeVegDream",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MemoryofJudgeVeg_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -467,11 +497,11 @@
                 "m_actorTemplateID": 1560457,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -402.36,
-                "m_cameraOffsetY": -3391.981,
-                "m_cameraOffsetZ": 150.592,
+                "m_cameraOffsetX": -207.957,
+                "m_cameraOffsetY": -4096.609,
+                "m_cameraOffsetZ": 150.591,
                 "m_pitch": 0.15,
-                "m_yaw": -0.09584,
+                "m_yaw": 3.121792,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -480,7 +510,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z04_I02_JudgeVegDream",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MemoryofJudgeVeg_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -499,11 +532,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -245.31,
-                "m_cameraOffsetY": -4099.772,
+                "m_cameraOffsetX": -207.957,
+                "m_cameraOffsetY": -4096.609,
                 "m_cameraOffsetZ": 150.591,
                 "m_pitch": 0.15,
-                "m_yaw": 2.992438,
+                "m_yaw": 3.121792,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -512,7 +545,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z04_I02_JudgeVegDream",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MemoryofJudgeVeg_01 instance"
+                ]
               }
             ]
           }

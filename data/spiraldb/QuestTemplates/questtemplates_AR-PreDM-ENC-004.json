@@ -107,11 +107,11 @@
                 "m_actorTemplateID": 1779245,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 12.16,
-                "m_cameraOffsetY": -1094.863,
+                "m_cameraOffsetX": 8.531,
+                "m_cameraOffsetY": -1094.886,
                 "m_cameraOffsetZ": 157.4,
                 "m_pitch": 0.15,
-                "m_yaw": 3.141592,
+                "m_yaw": 3.129079,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -120,7 +120,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_CursedRepository",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-MetaMimic_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -139,11 +142,11 @@
                 "m_actorTemplateID": 1779245,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 12.16,
-                "m_cameraOffsetY": -1094.863,
+                "m_cameraOffsetX": 8.531,
+                "m_cameraOffsetY": -1094.886,
                 "m_cameraOffsetZ": 157.4,
                 "m_pitch": 0.15,
-                "m_yaw": 3.141592,
+                "m_yaw": 3.129079,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -152,7 +155,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_CursedRepository",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-MetaMimic_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -184,7 +190,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_CursedRepository",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-MetaMimic_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -203,11 +212,11 @@
                 "m_actorTemplateID": 1779245,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 12.16,
-                "m_cameraOffsetY": -1094.863,
+                "m_cameraOffsetX": 8.531,
+                "m_cameraOffsetY": -1094.886,
                 "m_cameraOffsetZ": 157.4,
                 "m_pitch": 0.15,
-                "m_yaw": 3.141592,
+                "m_yaw": 3.129079,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -216,7 +225,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_CursedRepository",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-MetaMimic_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -235,11 +247,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 12.16,
-                "m_cameraOffsetY": -1094.863,
+                "m_cameraOffsetX": 8.531,
+                "m_cameraOffsetY": -1094.886,
                 "m_cameraOffsetZ": 157.4,
                 "m_pitch": 0.15,
-                "m_yaw": 3.141592,
+                "m_yaw": 3.129079,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -248,7 +260,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_CursedRepository",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-MetaMimic_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -280,7 +295,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_CursedRepository",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-MetaMimic_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -299,11 +317,11 @@
                 "m_actorTemplateID": 1779245,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 12.16,
-                "m_cameraOffsetY": -1094.863,
+                "m_cameraOffsetX": 8.531,
+                "m_cameraOffsetY": -1094.886,
                 "m_cameraOffsetZ": 157.4,
                 "m_pitch": 0.15,
-                "m_yaw": 3.141592,
+                "m_yaw": 3.129079,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -312,7 +330,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_CursedRepository",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-MetaMimic_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -331,11 +352,11 @@
                 "m_actorTemplateID": 1779245,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 12.16,
-                "m_cameraOffsetY": -1094.863,
+                "m_cameraOffsetX": 8.531,
+                "m_cameraOffsetY": -1094.886,
                 "m_cameraOffsetZ": 157.4,
                 "m_pitch": 0.15,
-                "m_yaw": 3.141592,
+                "m_yaw": 3.129079,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -344,7 +365,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_CursedRepository",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-MetaMimic_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -376,7 +400,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_CursedRepository",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-MetaMimic_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -408,7 +435,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_CursedRepository",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-MetaMimic_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -440,7 +470,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_CursedRepository",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-MetaMimic_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -472,7 +505,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_CursedRepository",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-MetaMimic_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -504,7 +540,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_CursedRepository",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-MetaMimic_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -536,7 +575,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_CursedRepository",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-MetaMimic_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -568,7 +610,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_CursedRepository",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-MetaMimic_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -600,7 +645,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_CursedRepository",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-MetaMimic_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -632,7 +680,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_CursedRepository",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-MetaMimic_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -664,7 +715,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_CursedRepository",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-MetaMimic_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -696,7 +750,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_CursedRepository",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-MetaMimic_01 instance"
+                ]
               }
             ]
           }
@@ -917,11 +974,11 @@
                 "m_actorTemplateID": 1779245,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 12.16,
-                "m_cameraOffsetY": -1094.863,
+                "m_cameraOffsetX": 8.531,
+                "m_cameraOffsetY": -1094.886,
                 "m_cameraOffsetZ": 157.4,
                 "m_pitch": 0.15,
-                "m_yaw": 3.141592,
+                "m_yaw": 3.129079,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -949,11 +1006,11 @@
                 "m_actorTemplateID": 1779245,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 12.16,
-                "m_cameraOffsetY": -1094.863,
+                "m_cameraOffsetX": 8.531,
+                "m_cameraOffsetY": -1094.886,
                 "m_cameraOffsetZ": 157.4,
                 "m_pitch": 0.15,
-                "m_yaw": 3.141592,
+                "m_yaw": 3.129079,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -981,11 +1038,11 @@
                 "m_actorTemplateID": 1779245,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 12.16,
-                "m_cameraOffsetY": -1094.863,
+                "m_cameraOffsetX": 8.531,
+                "m_cameraOffsetY": -1094.886,
                 "m_cameraOffsetZ": 157.4,
                 "m_pitch": 0.15,
-                "m_yaw": 3.141592,
+                "m_yaw": 3.129079,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1013,11 +1070,11 @@
                 "m_actorTemplateID": 1779245,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 12.16,
-                "m_cameraOffsetY": -1094.863,
+                "m_cameraOffsetX": 8.531,
+                "m_cameraOffsetY": -1094.886,
                 "m_cameraOffsetZ": 157.4,
                 "m_pitch": 0.15,
-                "m_yaw": 3.141592,
+                "m_yaw": 3.129079,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1045,11 +1102,11 @@
                 "m_actorTemplateID": 1779245,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 12.16,
-                "m_cameraOffsetY": -1094.863,
+                "m_cameraOffsetX": 8.531,
+                "m_cameraOffsetY": -1094.886,
                 "m_cameraOffsetZ": 157.4,
                 "m_pitch": 0.15,
-                "m_yaw": 3.141592,
+                "m_yaw": 3.129079,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1077,11 +1134,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 12.16,
-                "m_cameraOffsetY": -1094.863,
+                "m_cameraOffsetX": 8.531,
+                "m_cameraOffsetY": -1094.886,
                 "m_cameraOffsetZ": 157.4,
                 "m_pitch": 0.15,
-                "m_yaw": 3.141592,
+                "m_yaw": 3.129079,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1373,112 +1430,7 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": [
-          {
-            "m_dialogTag": "Completion",
-            "m_dialogEntries": [
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "AR-ARC-NPC48-A_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "By sun's light, I am as stone:",
-                "m_picture": "",
-                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Mr_Stone_AR-PreDM_007.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1675636,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -36.869,
-                "m_cameraOffsetY": -9446.774,
-                "m_cameraOffsetZ": 157.4,
-                "m_pitch": 0.15,
-                "m_yaw": -2.890442,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_CursedRepository",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "AR-ARC-NPC48-A_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "*Low Unhappy Growl*",
-                "m_picture": "",
-                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Mr_Stone_AR-PreDM_008.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1675636,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -36.869,
-                "m_cameraOffsetY": -9446.774,
-                "m_cameraOffsetZ": 157.4,
-                "m_pitch": 0.15,
-                "m_yaw": -2.890442,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_CursedRepository",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "AR-ARC-NPC48-A_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "You sat idle like stones, so stones you shall become!",
-                "m_picture": "",
-                "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Mr_Stone_AR-PreDM_009.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1675636,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -36.869,
-                "m_cameraOffsetY": -9446.774,
-                "m_cameraOffsetZ": 157.4,
-                "m_pitch": 0.15,
-                "m_yaw": -2.890442,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_CursedRepository",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              }
-            ]
-          }
-        ]
-      },
+      "m_dialogList": null,
       "m_noQuestHelper": false,
       "m_destinationZone": "Arcanum/Interiors/AR_Z01_CursedRepository",
       "m_locationName": "ZoneLocName_00000380",

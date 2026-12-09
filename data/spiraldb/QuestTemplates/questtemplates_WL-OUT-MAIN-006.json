@@ -156,38 +156,6 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "",
-                "m_nameOverride": "Rage",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "AAAAAAAHHHHHHHH!!!!",
-                "m_picture": "",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 0,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -4.843,
-                "m_cameraOffsetY": -2532.454,
-                "m_cameraOffsetZ": 160.989,
-                "m_pitch": 0.15,
-                "m_yaw": 3.081214,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Wallaru/Interiors/WL_Z02_I08_DreamscapeRage",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                 "m_personaName": "WL-OUT-NPC07_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
@@ -523,7 +491,11 @@
                 "m_cameraZoneName": "Wallaru/WL_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeHopner instance",
+                  "WL-StandIn-KrokHunter_NearHopner"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -542,11 +514,11 @@
                 "m_actorTemplateID": 1608053,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1415.629,
-                "m_cameraOffsetY": 15861.574,
+                "m_cameraOffsetX": 483.626,
+                "m_cameraOffsetY": 11206.95,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.647307,
+                "m_yaw": 2.664149,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -555,7 +527,11 @@
                 "m_cameraZoneName": "Wallaru/WL_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeHopner instance",
+                  "WL-StandIn-KrokHunter_NearHopner"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -587,7 +563,11 @@
                 "m_cameraZoneName": "Wallaru/WL_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeHopner instance",
+                  "WL-StandIn-KrokHunter_NearHopner"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -606,11 +586,11 @@
                 "m_actorTemplateID": 1608053,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1415.629,
-                "m_cameraOffsetY": 15861.574,
+                "m_cameraOffsetX": 483.626,
+                "m_cameraOffsetY": 11206.95,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.647307,
+                "m_yaw": 2.664149,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -619,7 +599,11 @@
                 "m_cameraZoneName": "Wallaru/WL_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeHopner instance",
+                  "WL-StandIn-KrokHunter_NearHopner"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -651,7 +635,11 @@
                 "m_cameraZoneName": "Wallaru/WL_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeHopner instance",
+                  "WL-StandIn-KrokHunter_NearHopner"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -670,11 +658,11 @@
                 "m_actorTemplateID": 1608053,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1415.629,
-                "m_cameraOffsetY": 15861.574,
+                "m_cameraOffsetX": 483.626,
+                "m_cameraOffsetY": 11206.95,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.647307,
+                "m_yaw": 2.664149,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -683,7 +671,11 @@
                 "m_cameraZoneName": "Wallaru/WL_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeHopner instance",
+                  "WL-StandIn-KrokHunter_NearHopner"
+                ]
               }
             ]
           }

@@ -63,11 +63,11 @@
                 "m_actorTemplateID": 1524749,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 2101.88,
-                "m_cameraOffsetY": -981.458,
+                "m_cameraOffsetX": 480.824,
+                "m_cameraOffsetY": -1160.347,
                 "m_cameraOffsetZ": 264.333,
                 "m_pitch": 0.15,
-                "m_yaw": 0.519983,
+                "m_yaw": 1.806917,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -76,7 +76,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Precinct",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_TessaTruehart_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -108,7 +111,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Precinct",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_TessaTruehart_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -127,11 +133,11 @@
                 "m_actorTemplateID": 1524749,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 2101.88,
-                "m_cameraOffsetY": -981.458,
+                "m_cameraOffsetX": 480.824,
+                "m_cameraOffsetY": -1160.347,
                 "m_cameraOffsetZ": 264.333,
                 "m_pitch": 0.15,
-                "m_yaw": 0.519983,
+                "m_yaw": 1.806917,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -140,7 +146,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Precinct",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_TessaTruehart_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -159,11 +168,11 @@
                 "m_actorTemplateID": 1524749,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 2101.88,
-                "m_cameraOffsetY": -981.458,
+                "m_cameraOffsetX": 480.824,
+                "m_cameraOffsetY": -1160.347,
                 "m_cameraOffsetZ": 264.333,
                 "m_pitch": 0.15,
-                "m_yaw": 0.519983,
+                "m_yaw": 1.806917,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -172,7 +181,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Precinct",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_TessaTruehart_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -191,11 +203,11 @@
                 "m_actorTemplateID": 1524749,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 2101.88,
-                "m_cameraOffsetY": -981.458,
+                "m_cameraOffsetX": 480.824,
+                "m_cameraOffsetY": -1160.347,
                 "m_cameraOffsetZ": 264.333,
                 "m_pitch": 0.15,
-                "m_yaw": 0.519983,
+                "m_yaw": 1.806917,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -204,7 +216,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Precinct",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_TessaTruehart_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -223,11 +238,11 @@
                 "m_actorTemplateID": 1524749,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 2101.88,
-                "m_cameraOffsetY": -981.458,
+                "m_cameraOffsetX": 480.824,
+                "m_cameraOffsetY": -1160.347,
                 "m_cameraOffsetZ": 264.333,
                 "m_pitch": 0.15,
-                "m_yaw": 0.519983,
+                "m_yaw": 1.806917,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -236,7 +251,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Precinct",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_TessaTruehart_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -268,7 +286,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Precinct",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_TessaTruehart_01"
+                ]
               }
             ]
           }
@@ -337,7 +358,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Precinct",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_Entrance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -369,7 +393,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Precinct",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_Entrance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -401,7 +428,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Precinct",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_Entrance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -433,7 +463,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Precinct",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_Entrance"
+                ]
               }
             ]
           }
@@ -523,7 +556,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM_Standin_Dasein_B_01_Persona",
+                "m_personaName": "LM_Standin_Dasein_B_02_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -535,14 +568,14 @@
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Dasein_LM-HEAP_166.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487464,
+                "m_actorTemplateID": 1487465,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -310.648,
-                "m_cameraOffsetY": -2253.102,
-                "m_cameraOffsetZ": -1075.103,
+                "m_cameraOffsetX": 1102.624,
+                "m_cameraOffsetY": -974.97,
+                "m_cameraOffsetZ": -1075.104,
                 "m_pitch": 0.15,
-                "m_yaw": -0.477427,
+                "m_yaw": 1.951805,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -551,11 +584,14 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_BumblesMind",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_1memory"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM_Standin_Dasein_B_01_Persona",
+                "m_personaName": "LM_Standin_Dasein_B_02_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -567,14 +603,14 @@
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Dasein_LM-HEAP_167.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487464,
+                "m_actorTemplateID": 1487465,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -310.648,
-                "m_cameraOffsetY": -2253.102,
-                "m_cameraOffsetZ": -1075.103,
+                "m_cameraOffsetX": 1102.624,
+                "m_cameraOffsetY": -974.97,
+                "m_cameraOffsetZ": -1075.104,
                 "m_pitch": 0.15,
-                "m_yaw": -0.477427,
+                "m_yaw": 1.951805,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -583,11 +619,14 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_BumblesMind",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_1memory"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM_Standin_Dasein_B_01_Persona",
+                "m_personaName": "LM_Standin_Dasein_B_02_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -599,14 +638,14 @@
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Dasein_LM-HEAP_168.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487464,
+                "m_actorTemplateID": 1487465,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -310.648,
-                "m_cameraOffsetY": -2253.102,
-                "m_cameraOffsetZ": -1075.103,
+                "m_cameraOffsetX": 1102.624,
+                "m_cameraOffsetY": -974.97,
+                "m_cameraOffsetZ": -1075.104,
                 "m_pitch": 0.15,
-                "m_yaw": -0.477427,
+                "m_yaw": 1.951805,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -615,7 +654,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_BumblesMind",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_1memory"
+                ]
               }
             ]
           }
@@ -696,7 +738,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_BumblesMind",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_01 instance"
+                ]
               }
             ]
           }
@@ -779,7 +824,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_BumblesMind",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_01 instance"
+                ]
               }
             ]
           }
@@ -857,7 +905,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_BumblesMind",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_01 instance"
+                ]
               }
             ]
           }
@@ -933,7 +984,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Precinct",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_TessaTruehart_01"
+                ]
               }
             ]
           }
@@ -1011,7 +1065,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Precinct",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_TessaTruehart_01"
+                ]
               }
             ]
           }

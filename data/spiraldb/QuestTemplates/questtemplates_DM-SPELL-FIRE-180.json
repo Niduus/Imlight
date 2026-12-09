@@ -1260,7 +1260,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 549.151,
+                "m_cameraOffsetY": -87.369,
+                "m_cameraOffsetZ": 160.4,
+                "m_pitch": 0.15,
+                "m_yaw": -1.570796,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "DragonSpire/DS_A3_Kings/Interiors/DS_Spell_Fire_180",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-IndolentGhost_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1277,7 +1295,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 549.151,
+                "m_cameraOffsetY": -87.369,
+                "m_cameraOffsetZ": 160.4,
+                "m_pitch": 0.15,
+                "m_yaw": -1.570796,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "DragonSpire/DS_A3_Kings/Interiors/DS_Spell_Fire_180",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-IndolentGhost_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1294,7 +1330,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 549.151,
+                "m_cameraOffsetY": -87.369,
+                "m_cameraOffsetZ": 160.4,
+                "m_pitch": 0.15,
+                "m_yaw": -1.570796,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "DragonSpire/DS_A3_Kings/Interiors/DS_Spell_Fire_180",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-IndolentGhost_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1311,7 +1365,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 549.151,
+                "m_cameraOffsetY": -87.369,
+                "m_cameraOffsetZ": 160.4,
+                "m_pitch": 0.15,
+                "m_yaw": -1.570796,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "DragonSpire/DS_A3_Kings/Interiors/DS_Spell_Fire_180",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-IndolentGhost_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1328,7 +1400,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 549.151,
+                "m_cameraOffsetY": -87.369,
+                "m_cameraOffsetZ": 160.4,
+                "m_pitch": 0.15,
+                "m_yaw": -1.570796,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "DragonSpire/DS_A3_Kings/Interiors/DS_Spell_Fire_180",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-IndolentGhost_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1345,7 +1435,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 549.151,
+                "m_cameraOffsetY": -87.369,
+                "m_cameraOffsetZ": 160.4,
+                "m_pitch": 0.15,
+                "m_yaw": -1.570796,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "DragonSpire/DS_A3_Kings/Interiors/DS_Spell_Fire_180",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-IndolentGhost_01 instance"
+                ]
               }
             ]
           }
@@ -1410,11 +1518,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 294.329,
-                "m_cameraOffsetY": 13.613,
-                "m_cameraOffsetZ": 160.2,
+                "m_cameraOffsetX": 549.151,
+                "m_cameraOffsetY": -87.369,
+                "m_cameraOffsetZ": 160.4,
                 "m_pitch": 0.15,
-                "m_yaw": -1.570126,
+                "m_yaw": -1.570796,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1423,7 +1531,10 @@
                 "m_cameraZoneName": "DragonSpire/DS_A3_Kings/Interiors/DS_Spell_Fire_180",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-IndolentGhost_01 instance"
+                ]
               }
             ]
           }

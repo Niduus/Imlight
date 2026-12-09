@@ -49,23 +49,6 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "WC-HUB-NPC10_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst16B48E_00000000",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Dog_FormanF_A_NPC.dds",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1444025,
-                "m_cameraName": ""
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                 "m_personaName": "WC_StandIn_BugBoss_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,

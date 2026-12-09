@@ -527,7 +527,11 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_WhisperingSepulcher",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-PrinceViggor-01",
+                  "WC-StandIn-Treeminder-02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -546,11 +550,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -234.278,
-                "m_cameraOffsetY": 3525.158,
-                "m_cameraOffsetZ": 209.15,
+                "m_cameraOffsetX": -182.572,
+                "m_cameraOffsetY": 3512.949,
+                "m_cameraOffsetZ": 209.076,
                 "m_pitch": 0.15,
-                "m_yaw": -2.858816,
+                "m_yaw": 0.265992,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -559,7 +563,11 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_WhisperingSepulcher",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-PrinceViggor-01",
+                  "WC-StandIn-Treeminder-02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -591,7 +599,11 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_WhisperingSepulcher",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-PrinceViggor-01",
+                  "WC-StandIn-Treeminder-02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -610,11 +622,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -234.278,
-                "m_cameraOffsetY": 3525.158,
-                "m_cameraOffsetZ": 209.15,
+                "m_cameraOffsetX": -182.572,
+                "m_cameraOffsetY": 3512.949,
+                "m_cameraOffsetZ": 209.076,
                 "m_pitch": 0.15,
-                "m_yaw": -2.858816,
+                "m_yaw": 0.265992,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -623,7 +635,11 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_WhisperingSepulcher",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-PrinceViggor-01",
+                  "WC-StandIn-Treeminder-02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -655,7 +671,11 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_WhisperingSepulcher",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-PrinceViggor-01",
+                  "WC-StandIn-Treeminder-02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -674,11 +694,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -234.278,
-                "m_cameraOffsetY": 3525.158,
-                "m_cameraOffsetZ": 209.15,
+                "m_cameraOffsetX": -182.572,
+                "m_cameraOffsetY": 3512.949,
+                "m_cameraOffsetZ": 209.076,
                 "m_pitch": 0.15,
-                "m_yaw": -2.858816,
+                "m_yaw": 0.265992,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -687,7 +707,11 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_WhisperingSepulcher",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-PrinceViggor-01",
+                  "WC-StandIn-Treeminder-02 instance"
+                ]
               }
             ]
           }
@@ -759,11 +783,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -51.935,
-                "m_cameraOffsetY": 3419.927,
-                "m_cameraOffsetZ": 209.069,
+                "m_cameraOffsetX": -182.572,
+                "m_cameraOffsetY": 3512.949,
+                "m_cameraOffsetZ": 209.076,
                 "m_pitch": 0.15,
-                "m_yaw": 0.007665,
+                "m_yaw": 0.265992,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -772,7 +796,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_WhisperingSepulcher",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-Treeminder-02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -791,11 +818,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -51.935,
-                "m_cameraOffsetY": 3419.927,
-                "m_cameraOffsetZ": 209.069,
+                "m_cameraOffsetX": -182.572,
+                "m_cameraOffsetY": 3512.949,
+                "m_cameraOffsetZ": 209.076,
                 "m_pitch": 0.15,
-                "m_yaw": 0.007665,
+                "m_yaw": 0.265992,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -804,7 +831,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_WhisperingSepulcher",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-Treeminder-02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -823,11 +853,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -51.935,
-                "m_cameraOffsetY": 3419.927,
-                "m_cameraOffsetZ": 209.069,
+                "m_cameraOffsetX": -182.572,
+                "m_cameraOffsetY": 3512.949,
+                "m_cameraOffsetZ": 209.076,
                 "m_pitch": 0.15,
-                "m_yaw": 0.007665,
+                "m_yaw": 0.265992,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -836,7 +866,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_WhisperingSepulcher",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-Treeminder-02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -855,11 +888,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -51.935,
-                "m_cameraOffsetY": 3419.927,
-                "m_cameraOffsetZ": 209.069,
+                "m_cameraOffsetX": -182.572,
+                "m_cameraOffsetY": 3512.949,
+                "m_cameraOffsetZ": 209.076,
                 "m_pitch": 0.15,
-                "m_yaw": 0.007665,
+                "m_yaw": 0.265992,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -868,7 +901,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_WhisperingSepulcher",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-Treeminder-02 instance"
+                ]
               }
             ]
           }
@@ -932,7 +968,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -182.572,
+                "m_cameraOffsetY": 3512.949,
+                "m_cameraOffsetZ": 209.076,
+                "m_pitch": 0.15,
+                "m_yaw": 0.265992,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_WhisperingSepulcher",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-Treeminder-02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -949,7 +1003,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -182.572,
+                "m_cameraOffsetY": 3512.949,
+                "m_cameraOffsetZ": 209.076,
+                "m_pitch": 0.15,
+                "m_yaw": 0.265992,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_WhisperingSepulcher",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-Treeminder-02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -966,7 +1038,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -182.572,
+                "m_cameraOffsetY": 3512.949,
+                "m_cameraOffsetZ": 209.076,
+                "m_pitch": 0.15,
+                "m_yaw": 0.265992,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_WhisperingSepulcher",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-Treeminder-02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -983,7 +1073,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -182.572,
+                "m_cameraOffsetY": 3512.949,
+                "m_cameraOffsetZ": 209.076,
+                "m_pitch": 0.15,
+                "m_yaw": 0.265992,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_WhisperingSepulcher",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-Treeminder-02 instance"
+                ]
               }
             ]
           }
@@ -1026,7 +1134,227 @@
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
       "m_requiresMagicWeavingSchool": "",
-      "m_behaviors": []
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "WC-StandIn-PrinceViggor-02_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst16B09B_00000013",
+                "m_picture": "GUI/NpcPortraits/Portrait_Human_DSWarPrince_A_NPC.dds",
+                "m_soundFile": "",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1487035,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -234.278,
+                "m_cameraOffsetY": 3525.158,
+                "m_cameraOffsetZ": 209.15,
+                "m_pitch": 0.15,
+                "m_yaw": -2.858816,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_WhisperingSepulcher",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-PrinceViggor-01"
+                ]
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "WC-CATA-NPC01-C_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst16B09B_00000014",
+                "m_picture": "GUI/NpcPortraits/Portrait_Bear_Hargrove_A_NPC.dds",
+                "m_soundFile": "",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1487034,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -4833.357,
+                "m_cameraOffsetY": 8084.359,
+                "m_cameraOffsetZ": -65.847,
+                "m_pitch": 0.15,
+                "m_yaw": 1.721821,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_WhisperingSepulcher",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-PrinceViggor-01"
+                ]
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "WC-CATA-NPC01-C_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst16B09B_00000015",
+                "m_picture": "GUI/NpcPortraits/Portrait_Bear_Hargrove_A_NPC.dds",
+                "m_soundFile": "",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1487034,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -4833.357,
+                "m_cameraOffsetY": 8084.359,
+                "m_cameraOffsetZ": -65.847,
+                "m_pitch": 0.15,
+                "m_yaw": 1.721821,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_WhisperingSepulcher",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-PrinceViggor-01"
+                ]
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "WC-StandIn-PrinceViggor-02_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst16B09B_00000016",
+                "m_picture": "GUI/NpcPortraits/Portrait_Human_DSWarPrince_A_NPC.dds",
+                "m_soundFile": "",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1487035,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -234.278,
+                "m_cameraOffsetY": 3525.158,
+                "m_cameraOffsetZ": 209.15,
+                "m_pitch": 0.15,
+                "m_yaw": -2.858816,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_WhisperingSepulcher",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-PrinceViggor-01"
+                ]
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "WC-StandIn-PrinceViggor-02_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst16B09B_00000017",
+                "m_picture": "GUI/NpcPortraits/Portrait_Human_DSWarPrince_A_NPC.dds",
+                "m_soundFile": "",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1487035,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -234.278,
+                "m_cameraOffsetY": 3525.158,
+                "m_cameraOffsetZ": 209.15,
+                "m_pitch": 0.15,
+                "m_yaw": -2.858816,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_WhisperingSepulcher",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-PrinceViggor-01"
+                ]
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "",
+                "m_nameOverride": "Viggor's Drake",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst16B09B_00000018",
+                "m_picture": "GUI/NpcPortraits/Portrait_Wyrm_CatacombsMemory.dds",
+                "m_soundFile": "",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 0,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 3728.219,
+                "m_cameraOffsetY": 12139.217,
+                "m_cameraOffsetZ": 485.292,
+                "m_pitch": 0.15,
+                "m_yaw": 0.033894,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_WhisperingSepulcher",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-PrinceViggor-01"
+                ]
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
@@ -1512,209 +1840,7 @@
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
       "m_requiresMagicWeavingSchool": "",
-      "m_behaviors": [],
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": [
-          {
-            "m_dialogTag": "Completion",
-            "m_dialogEntries": [
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "WC-StandIn-PrinceViggor-02_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst16B09B_00000013",
-                "m_picture": "GUI/NpcPortraits/Portrait_Human_DSWarPrince_A_NPC.dds",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1487035,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -4910.192,
-                "m_cameraOffsetY": 8062.887,
-                "m_cameraOffsetZ": -65.648,
-                "m_pitch": 0.15,
-                "m_yaw": -1.588103,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_WhisperingSepulcher",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "WC-CATA-NPC01-C_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst16B09B_00000014",
-                "m_picture": "GUI/NpcPortraits/Portrait_Bear_Hargrove_A_NPC.dds",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1487034,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -4833.357,
-                "m_cameraOffsetY": 8084.359,
-                "m_cameraOffsetZ": -65.847,
-                "m_pitch": 0.15,
-                "m_yaw": 1.721821,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_WhisperingSepulcher",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "WC-CATA-NPC01-C_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst16B09B_00000015",
-                "m_picture": "GUI/NpcPortraits/Portrait_Bear_Hargrove_A_NPC.dds",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1487034,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -4833.357,
-                "m_cameraOffsetY": 8084.359,
-                "m_cameraOffsetZ": -65.847,
-                "m_pitch": 0.15,
-                "m_yaw": 1.721821,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_WhisperingSepulcher",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "WC-StandIn-PrinceViggor-02_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst16B09B_00000016",
-                "m_picture": "GUI/NpcPortraits/Portrait_Human_DSWarPrince_A_NPC.dds",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1487035,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -4910.192,
-                "m_cameraOffsetY": 8062.887,
-                "m_cameraOffsetZ": -65.648,
-                "m_pitch": 0.15,
-                "m_yaw": -1.588103,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_WhisperingSepulcher",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "WC-StandIn-PrinceViggor-02_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst16B09B_00000017",
-                "m_picture": "GUI/NpcPortraits/Portrait_Human_DSWarPrince_A_NPC.dds",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1487035,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -4910.192,
-                "m_cameraOffsetY": 8062.887,
-                "m_cameraOffsetZ": -65.648,
-                "m_pitch": 0.15,
-                "m_yaw": -1.588103,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_WhisperingSepulcher",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "",
-                "m_nameOverride": "Viggor's Drake",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst16B09B_00000018",
-                "m_picture": "GUI/NpcPortraits/Portrait_Wyrm_CatacombsMemory.dds",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 0,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -4910.192,
-                "m_cameraOffsetY": 8062.887,
-                "m_cameraOffsetZ": -65.648,
-                "m_pitch": 0.15,
-                "m_yaw": -1.588103,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_WhisperingSepulcher",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              }
-            ]
-          }
-        ]
-      }
+      "m_behaviors": []
     },
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",

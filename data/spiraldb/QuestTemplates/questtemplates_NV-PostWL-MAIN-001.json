@@ -239,7 +239,10 @@
                 "m_cameraZoneName": "Novus/NV_Z05_LaVilleRose",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MS-StandIn-StringCasterFuzhi-Dasein instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -271,7 +274,10 @@
                 "m_cameraZoneName": "Novus/NV_Z05_LaVilleRose",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MS-StandIn-StringCasterFuzhi-Dasein instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -303,7 +309,10 @@
                 "m_cameraZoneName": "Novus/NV_Z05_LaVilleRose",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MS-StandIn-StringCasterFuzhi-Dasein instance"
+                ]
               }
             ]
           }
@@ -941,7 +950,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z05_SafeHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_JudgeVeg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -973,7 +985,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z05_SafeHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_JudgeVeg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1005,7 +1020,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z05_SafeHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_JudgeVeg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1037,7 +1055,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z05_SafeHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_JudgeVeg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1069,7 +1090,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z05_SafeHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_JudgeVeg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1101,7 +1125,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z05_SafeHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_JudgeVeg instance"
+                ]
               }
             ]
           }
@@ -1185,7 +1212,10 @@
                 "m_cameraZoneName": "Novus/NV_Z05_LaVilleRose",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MS-StandIn-StringCasterFuzhi-Dasein instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1217,7 +1247,10 @@
                 "m_cameraZoneName": "Novus/NV_Z05_LaVilleRose",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MS-StandIn-StringCasterFuzhi-Dasein instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1249,7 +1282,10 @@
                 "m_cameraZoneName": "Novus/NV_Z05_LaVilleRose",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MS-StandIn-StringCasterFuzhi-Dasein instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1281,7 +1317,10 @@
                 "m_cameraZoneName": "Novus/NV_Z05_LaVilleRose",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MS-StandIn-StringCasterFuzhi-Dasein instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1313,7 +1352,10 @@
                 "m_cameraZoneName": "Novus/NV_Z05_LaVilleRose",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MS-StandIn-StringCasterFuzhi-Dasein instance"
+                ]
               }
             ]
           }

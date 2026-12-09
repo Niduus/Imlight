@@ -263,11 +263,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 32.138,
-                "m_cameraOffsetY": 1197.926,
+                "m_cameraOffsetX": -259.702,
+                "m_cameraOffsetY": 1615.85,
                 "m_cameraOffsetZ": 162.2,
                 "m_pitch": 0.15,
-                "m_yaw": 0.034777,
+                "m_yaw": -0.68505,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -276,7 +276,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z10_Store",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_CinnamonTroll_01",
+                  "KM_StandIn_RedVelvetTroll_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -295,11 +299,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 32.138,
-                "m_cameraOffsetY": 1197.926,
+                "m_cameraOffsetX": -66.656,
+                "m_cameraOffsetY": 1778.666,
                 "m_cameraOffsetZ": 162.2,
                 "m_pitch": 0.15,
-                "m_yaw": 0.034777,
+                "m_yaw": -0.267068,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -308,7 +312,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z10_Store",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_CinnamonTroll_01",
+                  "KM_StandIn_RedVelvetTroll_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -327,11 +335,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 32.138,
-                "m_cameraOffsetY": 1197.926,
+                "m_cameraOffsetX": -259.702,
+                "m_cameraOffsetY": 1615.85,
                 "m_cameraOffsetZ": 162.2,
                 "m_pitch": 0.15,
-                "m_yaw": 0.034777,
+                "m_yaw": -0.68505,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -340,7 +348,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z10_Store",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_CinnamonTroll_01",
+                  "KM_StandIn_RedVelvetTroll_01"
+                ]
               }
             ]
           }
@@ -410,11 +422,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 42.222,
-                "m_cameraOffsetY": 1197.751,
+                "m_cameraOffsetX": -259.702,
+                "m_cameraOffsetY": 1615.85,
                 "m_cameraOffsetZ": 162.2,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": -0.68505,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -423,7 +435,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z10_Store",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_CinnamonTroll_01",
+                  "KM_StandIn_RedVelvetTroll_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -442,11 +458,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 42.222,
-                "m_cameraOffsetY": 1197.751,
+                "m_cameraOffsetX": -66.656,
+                "m_cameraOffsetY": 1778.666,
                 "m_cameraOffsetZ": 162.2,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": -0.267068,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -455,7 +471,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z10_Store",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_CinnamonTroll_01",
+                  "KM_StandIn_RedVelvetTroll_01"
+                ]
               }
             ]
           }

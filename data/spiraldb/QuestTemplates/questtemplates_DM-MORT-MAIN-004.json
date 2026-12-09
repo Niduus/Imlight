@@ -103,11 +103,11 @@
                 "m_actorTemplateID": 1675684,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -4411.46,
-                "m_cameraOffsetY": 1728.099,
-                "m_cameraOffsetZ": 94.714,
+                "m_cameraOffsetX": -3847.997,
+                "m_cameraOffsetY": -1433.223,
+                "m_cameraOffsetZ": 92.046,
                 "m_pitch": 0.15,
-                "m_yaw": -0.175383,
+                "m_yaw": -0.216165,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -116,7 +116,10 @@
                 "m_cameraZoneName": "Darkmoor/DM_Z02_MortalPlain",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-MirandaBriar_04 instance"
+                ]
               }
             ]
           }
@@ -181,11 +184,11 @@
                 "m_actorTemplateID": 1675684,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -4411.46,
-                "m_cameraOffsetY": 1728.099,
-                "m_cameraOffsetZ": 94.714,
+                "m_cameraOffsetX": -3847.997,
+                "m_cameraOffsetY": -1433.223,
+                "m_cameraOffsetZ": 92.046,
                 "m_pitch": 0.15,
-                "m_yaw": -0.175383,
+                "m_yaw": -0.216165,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -194,7 +197,10 @@
                 "m_cameraZoneName": "Darkmoor/DM_Z02_MortalPlain",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-MirandaBriar_04 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -213,11 +219,11 @@
                 "m_actorTemplateID": 1675684,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -4411.46,
-                "m_cameraOffsetY": 1728.099,
-                "m_cameraOffsetZ": 94.714,
+                "m_cameraOffsetX": -3847.997,
+                "m_cameraOffsetY": -1433.223,
+                "m_cameraOffsetZ": 92.046,
                 "m_pitch": 0.15,
-                "m_yaw": -0.175383,
+                "m_yaw": -0.216165,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -226,7 +232,10 @@
                 "m_cameraZoneName": "Darkmoor/DM_Z02_MortalPlain",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-MirandaBriar_04 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -245,11 +254,11 @@
                 "m_actorTemplateID": 1675684,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -4411.46,
-                "m_cameraOffsetY": 1728.099,
-                "m_cameraOffsetZ": 94.714,
+                "m_cameraOffsetX": -3847.997,
+                "m_cameraOffsetY": -1433.223,
+                "m_cameraOffsetZ": 92.046,
                 "m_pitch": 0.15,
-                "m_yaw": -0.175383,
+                "m_yaw": -0.216165,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -258,7 +267,10 @@
                 "m_cameraZoneName": "Darkmoor/DM_Z02_MortalPlain",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-MirandaBriar_04 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -277,11 +289,11 @@
                 "m_actorTemplateID": 1675684,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -4411.46,
-                "m_cameraOffsetY": 1728.099,
-                "m_cameraOffsetZ": 94.714,
+                "m_cameraOffsetX": -3847.997,
+                "m_cameraOffsetY": -1433.223,
+                "m_cameraOffsetZ": 92.046,
                 "m_pitch": 0.15,
-                "m_yaw": -0.175383,
+                "m_yaw": -0.216165,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -290,7 +302,10 @@
                 "m_cameraZoneName": "Darkmoor/DM_Z02_MortalPlain",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-MirandaBriar_04 instance"
+                ]
               }
             ]
           }

@@ -54,7 +54,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "AH-FLOOD-NPC03-C_Persona",
+                "m_personaName": "AH-FLOOD-NPC03-F_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -66,14 +66,14 @@
                 "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Jaki_Whisperwind_AH-FLOOD_073.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1752106,
+                "m_actorTemplateID": 1752111,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 3280.424,
-                "m_cameraOffsetY": -8998.975,
+                "m_cameraOffsetX": -6804.434,
+                "m_cameraOffsetY": -1014.922,
                 "m_cameraOffsetZ": 765.344,
                 "m_pitch": 0.15,
-                "m_yaw": -2.451874,
+                "m_yaw": 2.540727,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -154,11 +154,11 @@
                 "m_actorTemplateID": 1752111,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -6804.434,
-                "m_cameraOffsetY": -1014.922,
+                "m_cameraOffsetX": 2677.138,
+                "m_cameraOffsetY": -3143.759,
                 "m_cameraOffsetZ": 765.344,
                 "m_pitch": 0.15,
-                "m_yaw": 2.540727,
+                "m_yaw": 2.798988,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -167,7 +167,12 @@
                 "m_cameraZoneName": "Ahmarra/AH_Z02_FloodedCity",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH-StandIn-JakiWhisperwind_01 instance",
+                  "AH-StandIn-QismahShasa_01 instance",
+                  "AH-StandIn-Shellion-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -199,7 +204,12 @@
                 "m_cameraZoneName": "Ahmarra/AH_Z02_FloodedCity",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH-StandIn-JakiWhisperwind_01 instance",
+                  "AH-StandIn-QismahShasa_01 instance",
+                  "AH-StandIn-Shellion-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -218,11 +228,11 @@
                 "m_actorTemplateID": 1752111,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -6804.434,
-                "m_cameraOffsetY": -1014.922,
+                "m_cameraOffsetX": 2677.138,
+                "m_cameraOffsetY": -3143.759,
                 "m_cameraOffsetZ": 765.344,
                 "m_pitch": 0.15,
-                "m_yaw": 2.540727,
+                "m_yaw": 2.798988,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -231,7 +241,12 @@
                 "m_cameraZoneName": "Ahmarra/AH_Z02_FloodedCity",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH-StandIn-JakiWhisperwind_01 instance",
+                  "AH-StandIn-QismahShasa_01 instance",
+                  "AH-StandIn-Shellion-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -263,7 +278,12 @@
                 "m_cameraZoneName": "Ahmarra/AH_Z02_FloodedCity",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH-StandIn-JakiWhisperwind_01 instance",
+                  "AH-StandIn-QismahShasa_01 instance",
+                  "AH-StandIn-Shellion-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -295,7 +315,12 @@
                 "m_cameraZoneName": "Ahmarra/AH_Z02_FloodedCity",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH-StandIn-JakiWhisperwind_01 instance",
+                  "AH-StandIn-QismahShasa_01 instance",
+                  "AH-StandIn-Shellion-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -314,11 +339,11 @@
                 "m_actorTemplateID": 1752113,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -6658.649,
-                "m_cameraOffsetY": -914.998,
+                "m_cameraOffsetX": 2794.139,
+                "m_cameraOffsetY": -3046.386,
                 "m_cameraOffsetZ": 765.344,
                 "m_pitch": 0.15,
-                "m_yaw": 2.540727,
+                "m_yaw": 1.480623,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -327,7 +352,12 @@
                 "m_cameraZoneName": "Ahmarra/AH_Z02_FloodedCity",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH-StandIn-JakiWhisperwind_01 instance",
+                  "AH-StandIn-QismahShasa_01 instance",
+                  "AH-StandIn-Shellion-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -359,7 +389,12 @@
                 "m_cameraZoneName": "Ahmarra/AH_Z02_FloodedCity",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH-StandIn-JakiWhisperwind_01 instance",
+                  "AH-StandIn-QismahShasa_01 instance",
+                  "AH-StandIn-Shellion-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -391,7 +426,12 @@
                 "m_cameraZoneName": "Ahmarra/AH_Z02_FloodedCity",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH-StandIn-JakiWhisperwind_01 instance",
+                  "AH-StandIn-QismahShasa_01 instance",
+                  "AH-StandIn-Shellion-01 instance"
+                ]
               }
             ]
           }
@@ -474,7 +514,10 @@
                 "m_cameraZoneName": "Ahmarra/AH_Z02_FloodedCity",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH-StandIn-Shellion-01 instance"
+                ]
               }
             ]
           }
@@ -638,7 +681,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "AH-FLOOD-NPC03-A_Persona",
+                "m_personaName": "AH-FLOOD-NPC03-H_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -650,14 +693,14 @@
                 "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Jaki_Whisperwind_AH-FLOOD_076.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1752099,
+                "m_actorTemplateID": 1752124,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 7470.84,
-                "m_cameraOffsetY": -1975.439,
-                "m_cameraOffsetZ": 765.344,
+                "m_cameraOffsetX": -2136.973,
+                "m_cameraOffsetY": 4062.379,
+                "m_cameraOffsetZ": 747.307,
                 "m_pitch": 0.15,
-                "m_yaw": 2.230236,
+                "m_yaw": -1.170243,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -670,7 +713,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "AH-FLOOD-NPC02-A_Persona",
+                "m_personaName": "AH-FLOOD-NPC02-H_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -682,14 +725,14 @@
                 "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Baba_Yaga_AH-FLOOD_080.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1752098,
+                "m_actorTemplateID": 1752122,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 7536.17,
-                "m_cameraOffsetY": -1963.195,
-                "m_cameraOffsetZ": 765.344,
+                "m_cameraOffsetX": -2102.684,
+                "m_cameraOffsetY": 4248.89,
+                "m_cameraOffsetZ": 747.307,
                 "m_pitch": 0.15,
-                "m_yaw": -3.136145,
+                "m_yaw": -1.170243,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,

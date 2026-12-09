@@ -48,38 +48,6 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM-Mandoria-NPC03_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst17011B_00000000",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Mander_Warrior_E_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Amra_LM-MAND_007.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1507627,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -2921.374,
-                "m_cameraOffsetY": 3930.282,
-                "m_cameraOffsetZ": -1321.341,
-                "m_pitch": 0.15,
-                "m_yaw": -1.976569,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Lemuria/LM_Z05_Mandoria",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                 "m_personaName": "LM-Mandoria-NPC04_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
@@ -177,7 +145,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z05_Mandoria",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-03_PalaceExt",
+                  "LM_Standin_Dasein_B_02_PalaceExt"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -209,7 +181,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z05_Mandoria",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-03_PalaceExt",
+                  "LM_Standin_Dasein_B_02_PalaceExt"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -241,7 +217,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z05_Mandoria",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-03_PalaceExt",
+                  "LM_Standin_Dasein_B_02_PalaceExt"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -273,7 +253,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z05_Mandoria",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-03_PalaceExt",
+                  "LM_Standin_Dasein_B_02_PalaceExt"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -305,7 +289,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z05_Mandoria",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-03_PalaceExt",
+                  "LM_Standin_Dasein_B_02_PalaceExt"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -337,7 +325,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z05_Mandoria",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-03_PalaceExt",
+                  "LM_Standin_Dasein_B_02_PalaceExt"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -369,7 +361,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z05_Mandoria",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-03_PalaceExt",
+                  "LM_Standin_Dasein_B_02_PalaceExt"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -401,7 +397,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z05_Mandoria",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-03_PalaceExt",
+                  "LM_Standin_Dasein_B_02_PalaceExt"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -433,7 +433,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z05_Mandoria",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-03_PalaceExt",
+                  "LM_Standin_Dasein_B_02_PalaceExt"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -465,7 +469,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z05_Mandoria",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-03_PalaceExt",
+                  "LM_Standin_Dasein_B_02_PalaceExt"
+                ]
               }
             ]
           }
@@ -578,7 +586,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I01_Dungeon",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -610,7 +621,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I01_Dungeon",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-01"
+                ]
               }
             ]
           }
@@ -696,7 +710,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I01_Dungeon",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-01"
+                ]
               }
             ]
           }
@@ -759,11 +776,11 @@
                 "m_actorTemplateID": 1487499,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -655.213,
-                "m_cameraOffsetY": -604.02,
+                "m_cameraOffsetX": 35.981,
+                "m_cameraOffsetY": 1072.016,
                 "m_cameraOffsetZ": 160.0,
                 "m_pitch": 0.15,
-                "m_yaw": 1.757502,
+                "m_yaw": 0.144788,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -772,7 +789,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I10_CellRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -804,7 +824,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I10_CellRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-01"
+                ]
               }
             ]
           }
@@ -882,7 +905,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I10_CellRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-02",
+                  "LM_Standin_Dasein_B_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -914,7 +941,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I10_CellRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-02",
+                  "LM_Standin_Dasein_B_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -946,7 +977,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I10_CellRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-02",
+                  "LM_Standin_Dasein_B_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -978,7 +1013,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I10_CellRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-02",
+                  "LM_Standin_Dasein_B_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1010,7 +1049,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I10_CellRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-02",
+                  "LM_Standin_Dasein_B_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1042,7 +1085,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I10_CellRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-02",
+                  "LM_Standin_Dasein_B_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1074,7 +1121,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I10_CellRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-02",
+                  "LM_Standin_Dasein_B_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1106,7 +1157,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I10_CellRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-02",
+                  "LM_Standin_Dasein_B_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1138,7 +1193,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I10_CellRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-02",
+                  "LM_Standin_Dasein_B_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1170,7 +1229,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I10_CellRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-02",
+                  "LM_Standin_Dasein_B_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1202,7 +1265,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I10_CellRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-02",
+                  "LM_Standin_Dasein_B_01"
+                ]
               }
             ]
           }
@@ -1325,7 +1392,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I09_JailorEncounter",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-01"
+                ]
               }
             ]
           }
@@ -1546,7 +1616,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z05_Mandoria",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-04_RefugeExit",
+                  "Standin_Dasein_B_01_Entry"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1578,7 +1652,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z05_Mandoria",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-04_RefugeExit",
+                  "Standin_Dasein_B_01_Entry"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1610,7 +1688,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z05_Mandoria",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-04_RefugeExit",
+                  "Standin_Dasein_B_01_Entry"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1642,7 +1724,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z05_Mandoria",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-04_RefugeExit",
+                  "Standin_Dasein_B_01_Entry"
+                ]
               }
             ]
           }

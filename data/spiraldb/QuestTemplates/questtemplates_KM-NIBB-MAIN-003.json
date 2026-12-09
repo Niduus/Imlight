@@ -56,39 +56,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-NIBB-NPC04_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst16FCB4_00000000",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Hamster_Manager_A_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Orson_003_06.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1506489,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 1941.801,
-                "m_cameraOffsetY": -5454.248,
-                "m_cameraOffsetZ": 176.504,
-                "m_pitch": 0.15,
-                "m_yaw": -1.695177,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Karamelle/KM_Z05_Nibbleheim",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-NIBB-NPC01_Persona",
+                "m_personaName": "KM_Standin_Greta_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -100,14 +68,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_48.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1506486,
+                "m_actorTemplateID": 1488249,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 1941.801,
-                "m_cameraOffsetY": -5454.248,
-                "m_cameraOffsetZ": 176.504,
+                "m_cameraOffsetX": -3905.313,
+                "m_cameraOffsetY": 2491.959,
+                "m_cameraOffsetZ": 161.504,
                 "m_pitch": 0.15,
-                "m_yaw": -1.695177,
+                "m_yaw": 1.976552,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -116,7 +84,10 @@
                 "m_cameraZoneName": "Karamelle/KM_Z05_Nibbleheim",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta_Foundry"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -135,11 +106,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 1941.801,
-                "m_cameraOffsetY": -5454.248,
-                "m_cameraOffsetZ": 176.504,
+                "m_cameraOffsetX": -3905.313,
+                "m_cameraOffsetY": 2491.959,
+                "m_cameraOffsetZ": 161.504,
                 "m_pitch": 0.15,
-                "m_yaw": -1.695177,
+                "m_yaw": 1.976552,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -148,11 +119,14 @@
                 "m_cameraZoneName": "Karamelle/KM_Z05_Nibbleheim",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta_Foundry"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-NIBB-NPC01_Persona",
+                "m_personaName": "KM_Standin_Greta_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -164,14 +138,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_49.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1506486,
+                "m_actorTemplateID": 1488249,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 1941.801,
-                "m_cameraOffsetY": -5454.248,
-                "m_cameraOffsetZ": 176.504,
+                "m_cameraOffsetX": -3905.313,
+                "m_cameraOffsetY": 2491.959,
+                "m_cameraOffsetZ": 161.504,
                 "m_pitch": 0.15,
-                "m_yaw": -1.695177,
+                "m_yaw": 1.976552,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -180,7 +154,10 @@
                 "m_cameraZoneName": "Karamelle/KM_Z05_Nibbleheim",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta_Foundry"
+                ]
               }
             ]
           }
@@ -426,7 +403,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z05_ToffeeHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -458,7 +438,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z05_ToffeeHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -490,7 +473,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z05_ToffeeHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance"
+                ]
               }
             ]
           }
@@ -569,7 +555,10 @@
                 "m_cameraZoneName": "Karamelle/KM_Z05_Nibbleheim",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Maulwurf_Foundry"
+                ]
               }
             ]
           }

@@ -63,11 +63,11 @@
                 "m_actorTemplateID": 1575002,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -13468.769,
-                "m_cameraOffsetY": -959.896,
-                "m_cameraOffsetZ": 2843.449,
+                "m_cameraOffsetX": -10152.357,
+                "m_cameraOffsetY": 668.576,
+                "m_cameraOffsetZ": 2264.609,
                 "m_pitch": 0.15,
-                "m_yaw": -1.3691,
+                "m_yaw": -3.079991,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -76,7 +76,10 @@
                 "m_cameraZoneName": "Novus/NV_Z01_Conatus",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_StandIn_ErasmusSnifflesworth instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -95,11 +98,11 @@
                 "m_actorTemplateID": 1575002,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -13468.769,
-                "m_cameraOffsetY": -959.896,
-                "m_cameraOffsetZ": 2843.449,
+                "m_cameraOffsetX": -10152.357,
+                "m_cameraOffsetY": 668.576,
+                "m_cameraOffsetZ": 2264.609,
                 "m_pitch": 0.15,
-                "m_yaw": -1.3691,
+                "m_yaw": -3.079991,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -108,7 +111,10 @@
                 "m_cameraZoneName": "Novus/NV_Z01_Conatus",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_StandIn_ErasmusSnifflesworth instance"
+                ]
               }
             ]
           }

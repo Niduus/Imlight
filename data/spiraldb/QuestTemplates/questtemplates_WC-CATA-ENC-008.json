@@ -149,7 +149,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 4.832,
+                "m_cameraOffsetY": 5165.594,
+                "m_cameraOffsetZ": 208.915,
+                "m_pitch": 0.15,
+                "m_yaw": -0.0,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_DragonCave",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-Silas instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -166,7 +184,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 4.832,
+                "m_cameraOffsetY": 5165.594,
+                "m_cameraOffsetZ": 208.915,
+                "m_pitch": 0.15,
+                "m_yaw": -0.0,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_DragonCave",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-Silas instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -183,7 +219,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 4.832,
+                "m_cameraOffsetY": 5165.594,
+                "m_cameraOffsetZ": 208.915,
+                "m_pitch": 0.15,
+                "m_yaw": -0.0,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_DragonCave",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-Silas instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -200,7 +254,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 4.832,
+                "m_cameraOffsetY": 5165.594,
+                "m_cameraOffsetZ": 208.915,
+                "m_pitch": 0.15,
+                "m_yaw": -0.0,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_DragonCave",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-Silas instance"
+                ]
               }
             ]
           }
@@ -272,11 +344,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -50.663,
-                "m_cameraOffsetY": 3585.86,
-                "m_cameraOffsetZ": 209.069,
+                "m_cameraOffsetX": 4.832,
+                "m_cameraOffsetY": 5165.594,
+                "m_cameraOffsetZ": 208.915,
                 "m_pitch": 0.15,
-                "m_yaw": 0.007665,
+                "m_yaw": -0.0,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -285,7 +357,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_DragonCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-Silas instance"
+                ]
               }
             ]
           }
@@ -349,7 +424,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 4.832,
+                "m_cameraOffsetY": 5165.594,
+                "m_cameraOffsetZ": 208.915,
+                "m_pitch": 0.15,
+                "m_yaw": -0.0,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_DragonCave",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-Silas instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -366,7 +459,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 4.832,
+                "m_cameraOffsetY": 5165.594,
+                "m_cameraOffsetZ": 208.915,
+                "m_pitch": 0.15,
+                "m_yaw": -0.0,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_DragonCave",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-Silas instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -383,7 +494,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 4.832,
+                "m_cameraOffsetY": 5165.594,
+                "m_cameraOffsetZ": 208.915,
+                "m_pitch": 0.15,
+                "m_yaw": -0.0,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_DragonCave",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-Silas instance"
+                ]
               }
             ]
           }
@@ -455,11 +584,11 @@
                 "m_actorTemplateID": 1451884,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -50.663,
-                "m_cameraOffsetY": 3585.86,
-                "m_cameraOffsetZ": 209.069,
+                "m_cameraOffsetX": 4.832,
+                "m_cameraOffsetY": 5165.594,
+                "m_cameraOffsetZ": 208.915,
                 "m_pitch": 0.15,
-                "m_yaw": 0.007665,
+                "m_yaw": -0.0,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -468,7 +597,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_DragonCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-Silas instance"
+                ]
               }
             ]
           }
@@ -649,11 +781,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1167.881,
-                "m_cameraOffsetY": 16858.742,
-                "m_cameraOffsetZ": 481.873,
+                "m_cameraOffsetX": 4.832,
+                "m_cameraOffsetY": 5165.594,
+                "m_cameraOffsetZ": 208.915,
                 "m_pitch": 0.15,
-                "m_yaw": -1.667472,
+                "m_yaw": -0.0,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -662,7 +794,11 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_DragonCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-Silas instance",
+                  "WC-StandIn-Treeminder-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -681,11 +817,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1167.881,
-                "m_cameraOffsetY": 16858.742,
-                "m_cameraOffsetZ": 481.873,
+                "m_cameraOffsetX": -1705.274,
+                "m_cameraOffsetY": 16650.917,
+                "m_cameraOffsetZ": 481.46,
                 "m_pitch": 0.15,
-                "m_yaw": -1.667472,
+                "m_yaw": 3.050467,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -694,7 +830,11 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_DragonCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-Silas instance",
+                  "WC-StandIn-Treeminder-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -713,11 +853,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1167.881,
-                "m_cameraOffsetY": 16858.742,
-                "m_cameraOffsetZ": 481.873,
+                "m_cameraOffsetX": 4.832,
+                "m_cameraOffsetY": 5165.594,
+                "m_cameraOffsetZ": 208.915,
                 "m_pitch": 0.15,
-                "m_yaw": -1.667472,
+                "m_yaw": -0.0,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -726,7 +866,11 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_DragonCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-Silas instance",
+                  "WC-StandIn-Treeminder-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -745,11 +889,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1167.881,
-                "m_cameraOffsetY": 16858.742,
-                "m_cameraOffsetZ": 481.873,
+                "m_cameraOffsetX": -1705.274,
+                "m_cameraOffsetY": 16650.917,
+                "m_cameraOffsetZ": 481.46,
                 "m_pitch": 0.15,
-                "m_yaw": -1.667472,
+                "m_yaw": 3.050467,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -758,7 +902,11 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_DragonCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-Silas instance",
+                  "WC-StandIn-Treeminder-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -777,11 +925,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1167.881,
-                "m_cameraOffsetY": 16858.742,
-                "m_cameraOffsetZ": 481.873,
+                "m_cameraOffsetX": 4.832,
+                "m_cameraOffsetY": 5165.594,
+                "m_cameraOffsetZ": 208.915,
                 "m_pitch": 0.15,
-                "m_yaw": -1.667472,
+                "m_yaw": -0.0,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -790,7 +938,11 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_DragonCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-Silas instance",
+                  "WC-StandIn-Treeminder-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -809,11 +961,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1167.881,
-                "m_cameraOffsetY": 16858.742,
-                "m_cameraOffsetZ": 481.873,
+                "m_cameraOffsetX": -1705.274,
+                "m_cameraOffsetY": 16650.917,
+                "m_cameraOffsetZ": 481.46,
                 "m_pitch": 0.15,
-                "m_yaw": -1.667472,
+                "m_yaw": 3.050467,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -822,7 +974,11 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_DragonCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-Silas instance",
+                  "WC-StandIn-Treeminder-01 instance"
+                ]
               }
             ]
           }

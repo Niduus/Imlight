@@ -80,7 +80,10 @@
                 "m_cameraZoneName": "Novus/NV_Z01_Conatus",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-StandIn-JudgeVeg-Dasein instance"
+                ]
               }
             ]
           }

@@ -105,11 +105,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 8533.824,
-                "m_cameraOffsetY": -8796.083,
+                "m_cameraOffsetX": 8536.368,
+                "m_cameraOffsetY": -8826.755,
                 "m_cameraOffsetZ": -746.079,
                 "m_pitch": 0.15,
-                "m_yaw": -1.706629,
+                "m_yaw": -1.60045,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -137,11 +137,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 8533.824,
-                "m_cameraOffsetY": -8796.083,
+                "m_cameraOffsetX": 8536.368,
+                "m_cameraOffsetY": -8826.755,
                 "m_cameraOffsetZ": -746.079,
                 "m_pitch": 0.15,
-                "m_yaw": -1.706629,
+                "m_yaw": -1.60045,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -169,11 +169,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 8533.824,
-                "m_cameraOffsetY": -8796.083,
+                "m_cameraOffsetX": 8536.368,
+                "m_cameraOffsetY": -8826.755,
                 "m_cameraOffsetZ": -746.079,
                 "m_pitch": 0.15,
-                "m_yaw": -1.706629,
+                "m_yaw": -1.60045,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -201,11 +201,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 8533.824,
-                "m_cameraOffsetY": -8796.083,
+                "m_cameraOffsetX": 8536.368,
+                "m_cameraOffsetY": -8826.755,
                 "m_cameraOffsetZ": -746.079,
                 "m_pitch": 0.15,
-                "m_yaw": -1.706629,
+                "m_yaw": -1.60045,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -233,11 +233,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 8533.824,
-                "m_cameraOffsetY": -8796.083,
+                "m_cameraOffsetX": 8536.368,
+                "m_cameraOffsetY": -8826.755,
                 "m_cameraOffsetZ": -746.079,
                 "m_pitch": 0.15,
-                "m_yaw": -1.706629,
+                "m_yaw": -1.60045,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -372,7 +372,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z01_BoothsLair",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-MooBu_01"
+                ]
               }
             ]
           }
@@ -456,7 +459,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z01_BoothsLair",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-MooBu_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -488,7 +494,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z01_BoothsLair",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-MooBu_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -520,7 +529,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z01_BoothsLair",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-MooBu_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -552,7 +564,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z01_BoothsLair",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-MooBu_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -584,7 +599,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z01_BoothsLair",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-MooBu_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -616,7 +634,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z01_BoothsLair",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-MooBu_01"
+                ]
               }
             ]
           }
@@ -694,7 +715,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z01_BoothsLair",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-GeneralBooth",
+                  "NV-Standin-MooBu_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -726,7 +751,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z01_BoothsLair",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-GeneralBooth",
+                  "NV-Standin-MooBu_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -745,11 +774,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 8533.824,
-                "m_cameraOffsetY": -8796.083,
-                "m_cameraOffsetZ": -746.079,
+                "m_cameraOffsetX": 1331.054,
+                "m_cameraOffsetY": -4381.116,
+                "m_cameraOffsetZ": -325.321,
                 "m_pitch": 0.15,
-                "m_yaw": -1.706629,
+                "m_yaw": -2.827326,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -758,7 +787,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z01_BoothsLair",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-GeneralBooth",
+                  "NV-Standin-MooBu_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -777,11 +810,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 8533.824,
-                "m_cameraOffsetY": -8796.083,
-                "m_cameraOffsetZ": -746.079,
+                "m_cameraOffsetX": 1331.054,
+                "m_cameraOffsetY": -4381.116,
+                "m_cameraOffsetZ": -325.321,
                 "m_pitch": 0.15,
-                "m_yaw": -1.706629,
+                "m_yaw": -2.827326,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -790,7 +823,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z01_BoothsLair",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-GeneralBooth",
+                  "NV-Standin-MooBu_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -809,11 +846,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 8533.824,
-                "m_cameraOffsetY": -8796.083,
-                "m_cameraOffsetZ": -746.079,
+                "m_cameraOffsetX": 1331.054,
+                "m_cameraOffsetY": -4381.116,
+                "m_cameraOffsetZ": -325.321,
                 "m_pitch": 0.15,
-                "m_yaw": -1.706629,
+                "m_yaw": -2.827326,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -822,7 +859,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z01_BoothsLair",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-GeneralBooth",
+                  "NV-Standin-MooBu_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -854,7 +895,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z01_BoothsLair",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-GeneralBooth",
+                  "NV-Standin-MooBu_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -873,11 +918,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 8533.824,
-                "m_cameraOffsetY": -8796.083,
-                "m_cameraOffsetZ": -746.079,
+                "m_cameraOffsetX": 1331.054,
+                "m_cameraOffsetY": -4381.116,
+                "m_cameraOffsetZ": -325.321,
                 "m_pitch": 0.15,
-                "m_yaw": -1.706629,
+                "m_yaw": -2.827326,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -886,7 +931,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z01_BoothsLair",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-GeneralBooth",
+                  "NV-Standin-MooBu_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -918,7 +967,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z01_BoothsLair",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-GeneralBooth",
+                  "NV-Standin-MooBu_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -937,11 +990,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 8533.824,
-                "m_cameraOffsetY": -8796.083,
-                "m_cameraOffsetZ": -746.079,
+                "m_cameraOffsetX": 1331.054,
+                "m_cameraOffsetY": -4381.116,
+                "m_cameraOffsetZ": -325.321,
                 "m_pitch": 0.15,
-                "m_yaw": -1.706629,
+                "m_yaw": -2.827326,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -950,7 +1003,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z01_BoothsLair",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-GeneralBooth",
+                  "NV-Standin-MooBu_01"
+                ]
               }
             ]
           }

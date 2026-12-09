@@ -378,6 +378,7 @@ ultimus-ai-keys.json
 # Pages saved by hand from Wizard101 Central (kept on this PC only), downloads and tool output.
 tools/wizard404-quests/central/
 tools/wizard404-quests/out/
+tools/dungeon-teleports/out/
 tools/wizard404-quests/raw/
 tools/wizard404-quests/raw_zones/
 tools/quest-rebuild/cache/

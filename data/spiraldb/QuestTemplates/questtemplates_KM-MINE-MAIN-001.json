@@ -228,7 +228,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_B",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Gunter_02",
+                  "StandIn_CabalSoldier_PostCombat"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -247,11 +251,11 @@
                 "m_actorTemplateID": 1487237,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 4056.121,
-                "m_cameraOffsetY": -663.087,
+                "m_cameraOffsetX": -90.832,
+                "m_cameraOffsetY": -5949.536,
                 "m_cameraOffsetZ": 159.991,
                 "m_pitch": 0.15,
-                "m_yaw": 1.348655,
+                "m_yaw": -0.339457,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -260,7 +264,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_B",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Gunter_02",
+                  "StandIn_CabalSoldier_PostCombat"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -279,11 +287,11 @@
                 "m_actorTemplateID": 1487237,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 4056.121,
-                "m_cameraOffsetY": -663.087,
+                "m_cameraOffsetX": -90.832,
+                "m_cameraOffsetY": -5949.536,
                 "m_cameraOffsetZ": 159.991,
                 "m_pitch": 0.15,
-                "m_yaw": 1.348655,
+                "m_yaw": -0.339457,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -292,7 +300,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_B",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Gunter_02",
+                  "StandIn_CabalSoldier_PostCombat"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -311,11 +323,11 @@
                 "m_actorTemplateID": 1487237,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 4056.121,
-                "m_cameraOffsetY": -663.087,
+                "m_cameraOffsetX": -90.832,
+                "m_cameraOffsetY": -5949.536,
                 "m_cameraOffsetZ": 159.991,
                 "m_pitch": 0.15,
-                "m_yaw": 1.348655,
+                "m_yaw": -0.339457,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -324,7 +336,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_B",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Gunter_02",
+                  "StandIn_CabalSoldier_PostCombat"
+                ]
               }
             ]
           }

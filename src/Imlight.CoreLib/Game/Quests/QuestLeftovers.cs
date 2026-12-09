@@ -202,6 +202,77 @@ internal static class QuestLeftovers {
     private static Tuple<int, HashSet<string>> s_questTouched;
 
     /// <summary>
+    /// The gates of a zone on its way to another zone: a placed blocker (a gate, barrier, wall ... by name) with no spawn
+    /// needs, no quest naming it, standing by the zone's "From &lt;place&gt;" spot for that zone. A step there opens it.
+    /// Kingsland's WL-Gate-Kingsland stood shut by "From Outback" while WL-KING-MAIN-003 said "Talk To Sandiago in
+    /// Outback": the rebuilt quest has no results, and on live a quest result took the gate away (MoMi, 2026-12-09).
+    /// </summary>
+    public static List<string> WaysTo(string zonePath, string toZone) {
+        var result = new List<string>();
+        if (s_off || string.IsNullOrEmpty(zonePath) || string.IsNullOrEmpty(toZone)
+            || string.Equals(zonePath, toZone, StringComparison.OrdinalIgnoreCase)
+            || !ResourceManager.TryLoadArchive(zonePath, out var wad)) return result;
+        var data = ResourceManager.OpenZoneData(wad)?.ToArray();
+        if (data is null || !new BindSerializer().Deserialize<WizZoneData>(data, 1u, out var zone) || zone?.m_objectList is null) return result;
+
+        var target = Regex.Replace(toZone.Split('/')[^1], "[^a-z0-9]", "", RegexOptions.IgnoreCase).ToLowerInvariant();
+        var doors = (zone.m_locationList ?? []).Where(l => l?.m_locName is { } n
+                && Regex.Match((string)n, @"^\W*(?:target\W*)?from\W*(.+)$", RegexOptions.IgnoreCase) is { Success: true } m
+                && Regex.Replace(m.Groups[1].Value, "[^a-z0-9]", "", RegexOptions.IgnoreCase).ToLowerInvariant() is { Length: >= 4 } place
+                && (target == place || target.EndsWith(place)))
+            .Select(l => l.m_location).ToList();
+        if (doors.Count == 0) return result;
+
+        var touched = QuestTouchedTags();
+        foreach (var o in zone.m_objectList) {
+            var tag = (string?)o?.m_zoneTag;
+            if (string.IsNullOrEmpty(tag) || o.m_spawnRequirements?.m_requirements is { Count: > 0 }
+                || touched.Contains(Norm(tag)) || !LooksLikeBlocker(tag)
+                || !doors.Any(d => DistanceSquared(d, o.m_location) <= WAY_REACH * WAY_REACH)) continue;
+            result.Add(tag);
+        }
+        return result;
+    }
+
+    /// <summary>
+    /// The spot of <paramref name="toZone"/> named for arriving from <paramref name="fromZone"/> ("Target_From_Outback" in
+    /// the Dreamscape), when <paramref name="fromZone"/> has no way into it by name (no object, spot or trigger named for
+    /// it: a sigil, a door, a teleport volume). Then the way in is something used there, as the Outback's campfire into
+    /// the Dreamscape (WL-OUT-MAIN-006, MoMi 2026-12-09), and the rebuilt quest lost the teleport it ran.
+    /// </summary>
+    public static string LandingOnlyByUse(string fromZone, string toZone) {
+        if (s_off || string.IsNullOrEmpty(fromZone) || string.IsNullOrEmpty(toZone)
+            || string.Equals(fromZone, toZone, StringComparison.OrdinalIgnoreCase)
+            || !toZone.Contains("/Interiors/", StringComparison.OrdinalIgnoreCase)
+            || !ResourceManager.TryLoadArchive(toZone, out var toWad)
+            || ResourceManager.OpenZoneData(toWad)?.ToArray() is not { } toData
+            || !new BindSerializer().Deserialize<WizZoneData>(toData, 1u, out var to)) return null;
+
+        static string Flat(string s) => Regex.Replace(s ?? "", "[^a-z0-9]", "", RegexOptions.IgnoreCase).ToLowerInvariant();
+        static string Place(string zone) => Flat(Regex.Replace(zone.Split('/')[^1], @"^[A-Za-z]+_Z\d+_?(I\d+_)?", ""));
+        var fromStem = Flat(fromZone.Split('/')[^1]);
+        var fromPlace = Place(fromZone);
+        var landing = (to?.m_locationList ?? []).Select(l => (string)l?.m_locName).FirstOrDefault(n => n is not null
+            && Regex.Match(n, @"from\W*(.+)$", RegexOptions.IgnoreCase) is { Success: true } m
+            && Flat(m.Groups[1].Value) is { Length: >= 4 } p
+            && (p == fromStem || p == fromPlace || fromStem.EndsWith(p)));
+        if (landing is null) return null;
+
+        var toPlace = Place(toZone);
+        if (toPlace.Length < 4 || !ResourceManager.TryLoadArchive(fromZone, out var wad)) return null;
+        var names = new List<string>();
+        if (ResourceManager.OpenZoneData(wad)?.ToArray() is { } data && new BindSerializer().Deserialize<WizZoneData>(data, 1u, out var from)) {
+            names.AddRange((from?.m_objectList ?? []).Select(o => (string)o?.m_zoneTag));
+            names.AddRange((from?.m_locationList ?? []).Select(l => (string)l?.m_locName));
+        }
+        if (wad.OpenFile("triggers.xml")?.ToArray() is { } bytes
+            && new BindSerializer().Deserialize<WizZoneTriggers>(bytes, 1, out var triggers) && triggers?.m_triggers is not null) {
+            names.AddRange(triggers.m_triggers.Select(t => (string)t?.m_triggerName));
+        }
+        return names.Any(n => Flat(n).Contains(toPlace)) ? null : landing;
+    }
+
+    /// <summary>
     /// The way a finished step opens where it was finished: a gate or door near the spot (an object whose state set has
     /// one way out of its start state, ending in an "open" state it never leaves) that has a wall right by it (a blocker
     /// by name, or a bare collision). The gate goes to its open state and the wall goes, for this wizard. The Basstille's

@@ -76,7 +76,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I01_Bank",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Furryosa instance"
+                ]
               }
             ]
           }
@@ -139,38 +142,6 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "AAAAHHHHHH!",
-                "m_picture": "",
-                "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Furryosa_WL-HOPE_010.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1594313,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 10.217,
-                "m_cameraOffsetY": 1737.37,
-                "m_cameraOffsetZ": 189.816,
-                "m_pitch": 0.15,
-                "m_yaw": -0.0,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I01_Bank",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "WL-HOPE-NPC46_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
                 "m_dialog": "WizQst1889A6_00000001",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_KoalaRider_BaseF_B_NPC.dds",
                 "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Furryosa_WL-HOPE_008.mp3",
@@ -192,7 +163,12 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I01_Bank",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Furryosa instance",
+                  "WL-StandIn-LiamCollie instance",
+                  "WL-StandIn-LukeCollie instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -224,7 +200,12 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I01_Bank",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Furryosa instance",
+                  "WL-StandIn-LiamCollie instance",
+                  "WL-StandIn-LukeCollie instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -256,7 +237,12 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I01_Bank",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Furryosa instance",
+                  "WL-StandIn-LiamCollie instance",
+                  "WL-StandIn-LukeCollie instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -288,7 +274,12 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I01_Bank",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Furryosa instance",
+                  "WL-StandIn-LiamCollie instance",
+                  "WL-StandIn-LukeCollie instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -320,7 +311,12 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I01_Bank",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Furryosa instance",
+                  "WL-StandIn-LiamCollie instance",
+                  "WL-StandIn-LukeCollie instance"
+                ]
               }
             ]
           }
@@ -403,7 +399,12 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I01_Bank",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-ChrisCollie instance",
+                  "WL-StandIn-LiamCollie instance",
+                  "WL-StandIn-LukeCollie instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -435,7 +436,12 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I01_Bank",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-ChrisCollie instance",
+                  "WL-StandIn-LiamCollie instance",
+                  "WL-StandIn-LukeCollie instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -467,7 +473,12 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I01_Bank",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-ChrisCollie instance",
+                  "WL-StandIn-LiamCollie instance",
+                  "WL-StandIn-LukeCollie instance"
+                ]
               }
             ]
           }

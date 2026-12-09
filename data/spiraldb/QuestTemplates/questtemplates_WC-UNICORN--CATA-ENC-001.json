@@ -69,7 +69,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -44.947,
+                "m_cameraOffsetY": -2019.763,
+                "m_cameraOffsetZ": 160.317,
+                "m_pitch": 0.15,
+                "m_yaw": 3.07318,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "WizardCity/WC_Streets/WC_Drains/WC_Drains_DeadsLair",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC_StandIn_MrDead instance"
+                ]
               }
             ]
           }
@@ -141,11 +159,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -2.428,
-                "m_cameraOffsetY": -2228.376,
+                "m_cameraOffsetX": -44.947,
+                "m_cameraOffsetY": -2019.763,
                 "m_cameraOffsetZ": 160.317,
                 "m_pitch": 0.15,
-                "m_yaw": 3.141592,
+                "m_yaw": 3.07318,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -154,7 +172,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/WC_Drains/WC_Drains_DeadsLair",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC_StandIn_MrDead instance"
+                ]
               }
             ]
           }
@@ -218,7 +239,26 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1451852,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -44.947,
+                "m_cameraOffsetY": -2019.763,
+                "m_cameraOffsetZ": 160.317,
+                "m_pitch": 0.15,
+                "m_yaw": 3.07318,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "WizardCity/WC_Streets/WC_Drains/WC_Drains_DeadsLair",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC_StandIn_EarlTheEater instance",
+                  "WC_StandIn_MrDead instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -235,7 +275,26 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1451851,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -44.947,
+                "m_cameraOffsetY": -2019.763,
+                "m_cameraOffsetZ": 160.317,
+                "m_pitch": 0.15,
+                "m_yaw": 3.07318,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "WizardCity/WC_Streets/WC_Drains/WC_Drains_DeadsLair",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC_StandIn_EarlTheEater instance",
+                  "WC_StandIn_MrDead instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -252,7 +311,26 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -110.38,
+                "m_cameraOffsetY": -17997.627,
+                "m_cameraOffsetZ": -218.192,
+                "m_pitch": 0.15,
+                "m_yaw": 2.223739,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "WizardCity/WC_Streets/WC_Drains/WC_Drains_DeadsLair",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC_StandIn_EarlTheEater instance",
+                  "WC_StandIn_MrDead instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -269,7 +347,26 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -44.947,
+                "m_cameraOffsetY": -2019.763,
+                "m_cameraOffsetZ": 160.317,
+                "m_pitch": 0.15,
+                "m_yaw": 3.07318,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "WizardCity/WC_Streets/WC_Drains/WC_Drains_DeadsLair",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC_StandIn_EarlTheEater instance",
+                  "WC_StandIn_MrDead instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -286,7 +383,26 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -44.947,
+                "m_cameraOffsetY": -2019.763,
+                "m_cameraOffsetZ": 160.317,
+                "m_pitch": 0.15,
+                "m_yaw": 3.07318,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "WizardCity/WC_Streets/WC_Drains/WC_Drains_DeadsLair",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC_StandIn_EarlTheEater instance",
+                  "WC_StandIn_MrDead instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -303,7 +419,26 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -44.947,
+                "m_cameraOffsetY": -2019.763,
+                "m_cameraOffsetZ": 160.317,
+                "m_pitch": 0.15,
+                "m_yaw": 3.07318,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "WizardCity/WC_Streets/WC_Drains/WC_Drains_DeadsLair",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC_StandIn_EarlTheEater instance",
+                  "WC_StandIn_MrDead instance"
+                ]
               }
             ]
           }

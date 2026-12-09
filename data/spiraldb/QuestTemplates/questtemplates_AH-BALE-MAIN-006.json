@@ -150,7 +150,10 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z00I04_BirdNest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH_StandIn_Albatross"
+                ]
               }
             ]
           }
@@ -265,7 +268,10 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z00I04_BirdNest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH_StandIn_Albatross"
+                ]
               }
             ]
           }

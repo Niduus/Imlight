@@ -56,39 +56,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-KCITY-NPC02-B_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst16B11C_00000004",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Hamster_Mayor_A_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Burgomaster_003_06.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1510012,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 1205.644,
-                "m_cameraOffsetY": -34.994,
-                "m_cameraOffsetZ": 169.847,
-                "m_pitch": 0.15,
-                "m_yaw": -3.090723,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Karamelle/KM_Z00_HUB",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-KCITY-NPC01-C_Persona",
+                "m_personaName": "KM-KCITY-NPC01-B_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -100,14 +68,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/MaulwurfvonTrap_003_38.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1510046,
+                "m_actorTemplateID": 1510011,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 1248.326,
-                "m_cameraOffsetY": -110.486,
-                "m_cameraOffsetZ": 169.847,
+                "m_cameraOffsetX": 70.9,
+                "m_cameraOffsetY": -657.566,
+                "m_cameraOffsetZ": 153.433,
                 "m_pitch": 0.15,
-                "m_yaw": -1.84793,
+                "m_yaw": 0.535315,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -120,7 +88,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-KCITY-NPC01-C_Persona",
+                "m_personaName": "KM-KCITY-NPC01-B_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -132,14 +100,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/MaulwurfvonTrap_003_39.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1510046,
+                "m_actorTemplateID": 1510011,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 1248.326,
-                "m_cameraOffsetY": -110.486,
-                "m_cameraOffsetZ": 169.847,
+                "m_cameraOffsetX": 70.9,
+                "m_cameraOffsetY": -657.566,
+                "m_cameraOffsetZ": 153.433,
                 "m_pitch": 0.15,
-                "m_yaw": -1.84793,
+                "m_yaw": 0.535315,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -152,7 +120,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-KCITY-NPC01-C_Persona",
+                "m_personaName": "KM-KCITY-NPC01-B_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -164,14 +132,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/MaulwurfvonTrap_003_40.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1510046,
+                "m_actorTemplateID": 1510011,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 1248.326,
-                "m_cameraOffsetY": -110.486,
-                "m_cameraOffsetZ": 169.847,
+                "m_cameraOffsetX": 70.9,
+                "m_cameraOffsetY": -657.566,
+                "m_cameraOffsetZ": 153.433,
                 "m_pitch": 0.15,
-                "m_yaw": -1.84793,
+                "m_yaw": 0.535315,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -875,7 +843,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z01_VonTrapLodge",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Maulwurf_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -907,7 +878,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z01_VonTrapLodge",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Maulwurf_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -939,7 +913,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z01_VonTrapLodge",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Maulwurf_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -971,7 +948,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z01_VonTrapLodge",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Maulwurf_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1003,7 +983,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z01_VonTrapLodge",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Maulwurf_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1035,7 +1018,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z01_VonTrapLodge",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Maulwurf_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1067,7 +1053,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z01_VonTrapLodge",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Maulwurf_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1099,7 +1088,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z01_VonTrapLodge",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Maulwurf_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1131,7 +1123,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z01_VonTrapLodge",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Maulwurf_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1163,7 +1158,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z01_VonTrapLodge",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Maulwurf_01 instance"
+                ]
               }
             ]
           }

@@ -236,7 +236,7 @@
     },
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 1577950942,
+      "m_goalNameID": 127413258,
       "m_goalUnderway": null,
       "m_hyperlink": null,
       "m_completeText": null,
@@ -432,7 +432,7 @@
       "m_noQuestHelper": false,
       "m_destinationZone": "Darkmoor/Interiors/DM_Z04I11_Shack",
       "m_locationName": "Black Lagoon",
-      "m_goalName": "Goal 3 Cast Cantrip",
+      "m_goalName": "W3_CastMagicTouchTo",
       "m_goalTitle": "WizardQuestGoals_UseItem",
       "m_goalType": "GOAL_TYPE_USAGE",
       "m_itemAdjectives": [],
@@ -598,14 +598,14 @@
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "Goal 3 Cast Cantrip"
+        "W3_CastMagicTouchTo"
       ],
       "m_completeQuest": false,
       "m_requiredORCount": 1
     },
     {
       "m_goalsAND": [
-        "Goal 3 Cast Cantrip"
+        "W3_CastMagicTouchTo"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [

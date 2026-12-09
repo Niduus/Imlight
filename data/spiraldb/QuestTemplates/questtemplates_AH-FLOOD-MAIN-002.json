@@ -58,11 +58,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 19.387,
-                "m_cameraOffsetY": -345.765,
+                "m_cameraOffsetX": -210.301,
+                "m_cameraOffsetY": -485.216,
                 "m_cameraOffsetZ": 160.0,
                 "m_pitch": 0.15,
-                "m_yaw": 0.020176,
+                "m_yaw": -0.0,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -71,7 +71,10 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z02I01_UnknownTear",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH-StandIn-Mysterious_Girl_D_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -90,11 +93,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 19.387,
-                "m_cameraOffsetY": -345.765,
+                "m_cameraOffsetX": -210.301,
+                "m_cameraOffsetY": -485.216,
                 "m_cameraOffsetZ": 160.0,
                 "m_pitch": 0.15,
-                "m_yaw": 0.020176,
+                "m_yaw": -0.0,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -103,7 +106,10 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z02I01_UnknownTear",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH-StandIn-Mysterious_Girl_D_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -122,11 +128,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 19.387,
-                "m_cameraOffsetY": -345.765,
+                "m_cameraOffsetX": -210.301,
+                "m_cameraOffsetY": -485.216,
                 "m_cameraOffsetZ": 160.0,
                 "m_pitch": 0.15,
-                "m_yaw": 0.020176,
+                "m_yaw": -0.0,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -135,7 +141,10 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z02I01_UnknownTear",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH-StandIn-Mysterious_Girl_D_01 instance"
+                ]
               }
             ]
           }
@@ -200,8 +209,8 @@
                 "m_actorTemplateID": 1752096,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 25.238,
-                "m_cameraOffsetY": -345.824,
+                "m_cameraOffsetX": -210.301,
+                "m_cameraOffsetY": -485.216,
                 "m_cameraOffsetZ": 160.0,
                 "m_pitch": 0.15,
                 "m_yaw": -0.0,
@@ -213,7 +222,10 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z02I01_UnknownTear",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH-StandIn-Mysterious_Girl_D_01 instance"
+                ]
               }
             ]
           }

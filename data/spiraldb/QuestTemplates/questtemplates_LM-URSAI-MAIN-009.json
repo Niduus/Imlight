@@ -92,7 +92,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z02_UrsaiVillage",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam_02",
+                  "LM_Standin_Dasein_03_NotRight"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -124,7 +128,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z02_UrsaiVillage",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam_02",
+                  "LM_Standin_Dasein_03_NotRight"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -156,7 +164,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z02_UrsaiVillage",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam_02",
+                  "LM_Standin_Dasein_03_NotRight"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -188,7 +200,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z02_UrsaiVillage",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam_02",
+                  "LM_Standin_Dasein_03_NotRight"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -220,7 +236,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z02_UrsaiVillage",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam_02",
+                  "LM_Standin_Dasein_03_NotRight"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -252,7 +272,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z02_UrsaiVillage",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam_02",
+                  "LM_Standin_Dasein_03_NotRight"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -284,7 +308,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z02_UrsaiVillage",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam_02",
+                  "LM_Standin_Dasein_03_NotRight"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -316,7 +344,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z02_UrsaiVillage",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam_02",
+                  "LM_Standin_Dasein_03_NotRight"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -348,7 +380,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z02_UrsaiVillage",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam_02",
+                  "LM_Standin_Dasein_03_NotRight"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -380,7 +416,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z02_UrsaiVillage",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam_02",
+                  "LM_Standin_Dasein_03_NotRight"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -412,7 +452,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z02_UrsaiVillage",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam_02",
+                  "LM_Standin_Dasein_03_NotRight"
+                ]
               }
             ]
           }
@@ -481,7 +525,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z00_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam_HarmonicGate"
+                ]
               }
             ]
           }

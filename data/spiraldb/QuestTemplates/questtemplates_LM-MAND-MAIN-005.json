@@ -114,7 +114,51 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "LM-Standin-MandorianHunter-01_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17011F_00000007",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Mander_Warrior_C_MOB.dds",
+                "m_soundFile": "",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1487510,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 3074.662,
+                "m_cameraOffsetY": 6570.008,
+                "m_cameraOffsetZ": -489.24,
+                "m_pitch": 0.15,
+                "m_yaw": 1.594964,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/LM_Z05_Mandoria",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-MandorianHunter-01"
+                ]
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Lemuria/LM_Z05_Mandoria",
       "m_locationName": "Mandoria",
@@ -158,7 +202,7 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "WizQst17011F_00000000",
+                "m_dialog": "WizQst17011F_00000008",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_HeroineF_B_NPC.dds",
                 "m_soundFile": "",
                 "m_action": "",
@@ -309,7 +353,7 @@
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-Mandoria-NPC05-03_Persona",
+            "m_personaName": "LM-Mandoria-NPC05-01_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -321,7 +365,7 @@
             "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Mandar_LM-MAND_024.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1487516,
+            "m_actorTemplateID": 1507629,
             "m_cameraName": ""
           },
           {
@@ -360,7 +404,7 @@
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-Mandoria-NPC05-03_Persona",
+            "m_personaName": "LM-Mandoria-NPC05-01_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -372,7 +416,7 @@
             "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Mandar_LM-MAND_025.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1487516,
+            "m_actorTemplateID": 1507629,
             "m_cameraName": ""
           },
           {
@@ -387,45 +431,6 @@
             "m_dialog": "WizQst17011F_00000006",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_HeroineF_B_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Velma_von_Venkman_DM-BLACK_193.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 1507624,
-            "m_cameraName": ""
-          }
-        ]
-      },
-      {
-        "m_dialogTag": "Complete",
-        "m_dialogEntries": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-Standin-MandorianHunter-01_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": null,
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_requirements": null,
-            "m_dialog": "WizQst17011F_00000007",
-            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Mander_Warrior_C_MOB.dds",
-            "m_soundFile": "",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 1487510,
-            "m_cameraName": ""
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-Mandoria-NPC01_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": null,
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_requirements": null,
-            "m_dialog": "WizQst17011F_00000008",
-            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_HeroineF_B_NPC.dds",
-            "m_soundFile": "",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1507624,

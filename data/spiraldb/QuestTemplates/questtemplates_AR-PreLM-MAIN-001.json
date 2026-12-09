@@ -613,7 +613,10 @@
                 "m_cameraZoneName": "Mirage/Interiors/MR_Z00_SnakeCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MR-StandIn-OldOne instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -645,7 +648,10 @@
                 "m_cameraZoneName": "Mirage/Interiors/MR_Z00_SnakeCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MR-StandIn-OldOne instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -677,7 +683,10 @@
                 "m_cameraZoneName": "Mirage/Interiors/MR_Z00_SnakeCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MR-StandIn-OldOne instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -709,7 +718,10 @@
                 "m_cameraZoneName": "Mirage/Interiors/MR_Z00_SnakeCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MR-StandIn-OldOne instance"
+                ]
               }
             ]
           }
@@ -1226,11 +1238,11 @@
                 "m_actorTemplateID": 1521070,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -191.443,
-                "m_cameraOffsetY": 246.975,
+                "m_cameraOffsetX": 131.669,
+                "m_cameraOffsetY": 348.115,
                 "m_cameraOffsetZ": 144.707,
                 "m_pitch": 0.15,
-                "m_yaw": 0.319972,
+                "m_yaw": -0.926692,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1258,11 +1270,11 @@
                 "m_actorTemplateID": 1521069,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -191.443,
-                "m_cameraOffsetY": 246.975,
+                "m_cameraOffsetX": 131.669,
+                "m_cameraOffsetY": 348.115,
                 "m_cameraOffsetZ": 144.707,
                 "m_pitch": 0.15,
-                "m_yaw": 0.319972,
+                "m_yaw": -0.926692,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1354,11 +1366,11 @@
                 "m_actorTemplateID": 1521065,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -191.443,
-                "m_cameraOffsetY": 246.975,
+                "m_cameraOffsetX": 131.669,
+                "m_cameraOffsetY": 348.115,
                 "m_cameraOffsetZ": 144.707,
                 "m_pitch": 0.15,
-                "m_yaw": 0.319972,
+                "m_yaw": -0.926692,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1386,11 +1398,11 @@
                 "m_actorTemplateID": 1521065,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -191.443,
-                "m_cameraOffsetY": 246.975,
+                "m_cameraOffsetX": 131.669,
+                "m_cameraOffsetY": 348.115,
                 "m_cameraOffsetZ": 144.707,
                 "m_pitch": 0.15,
-                "m_yaw": 0.319972,
+                "m_yaw": -0.926692,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1450,11 +1462,11 @@
                 "m_actorTemplateID": 1521065,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -191.443,
-                "m_cameraOffsetY": 246.975,
+                "m_cameraOffsetX": 131.669,
+                "m_cameraOffsetY": 348.115,
                 "m_cameraOffsetZ": 144.707,
                 "m_pitch": 0.15,
-                "m_yaw": 0.319972,
+                "m_yaw": -0.926692,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1482,11 +1494,11 @@
                 "m_actorTemplateID": 1521065,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -191.443,
-                "m_cameraOffsetY": 246.975,
+                "m_cameraOffsetX": 131.669,
+                "m_cameraOffsetY": 348.115,
                 "m_cameraOffsetZ": 144.707,
                 "m_pitch": 0.15,
-                "m_yaw": 0.319972,
+                "m_yaw": -0.926692,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -2492,7 +2504,11 @@
                 "m_cameraZoneName": "Mirage/Interiors/MR_Z07_SerpentSocialClub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MR-StandIn-DiamondBack instance",
+                  "MR-StandIn-MrsViper instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2524,7 +2540,11 @@
                 "m_cameraZoneName": "Mirage/Interiors/MR_Z07_SerpentSocialClub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MR-StandIn-DiamondBack instance",
+                  "MR-StandIn-MrsViper instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2556,7 +2576,11 @@
                 "m_cameraZoneName": "Mirage/Interiors/MR_Z07_SerpentSocialClub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MR-StandIn-DiamondBack instance",
+                  "MR-StandIn-MrsViper instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2588,7 +2612,11 @@
                 "m_cameraZoneName": "Mirage/Interiors/MR_Z07_SerpentSocialClub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MR-StandIn-DiamondBack instance",
+                  "MR-StandIn-MrsViper instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2607,11 +2635,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -958.765,
-                "m_cameraOffsetY": 14.354,
-                "m_cameraOffsetZ": 162.0,
+                "m_cameraOffsetX": -133.329,
+                "m_cameraOffsetY": -296.653,
+                "m_cameraOffsetZ": 213.459,
                 "m_pitch": 0.15,
-                "m_yaw": -1.532457,
+                "m_yaw": -0.441449,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -2620,7 +2648,11 @@
                 "m_cameraZoneName": "Mirage/Interiors/MR_Z07_SerpentSocialClub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MR-StandIn-DiamondBack instance",
+                  "MR-StandIn-MrsViper instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2652,7 +2684,11 @@
                 "m_cameraZoneName": "Mirage/Interiors/MR_Z07_SerpentSocialClub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MR-StandIn-DiamondBack instance",
+                  "MR-StandIn-MrsViper instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2684,7 +2720,11 @@
                 "m_cameraZoneName": "Mirage/Interiors/MR_Z07_SerpentSocialClub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MR-StandIn-DiamondBack instance",
+                  "MR-StandIn-MrsViper instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2703,11 +2743,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -958.765,
-                "m_cameraOffsetY": 14.354,
-                "m_cameraOffsetZ": 162.0,
+                "m_cameraOffsetX": -133.329,
+                "m_cameraOffsetY": -296.653,
+                "m_cameraOffsetZ": 213.459,
                 "m_pitch": 0.15,
-                "m_yaw": -1.532457,
+                "m_yaw": -0.441449,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -2716,7 +2756,11 @@
                 "m_cameraZoneName": "Mirage/Interiors/MR_Z07_SerpentSocialClub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MR-StandIn-DiamondBack instance",
+                  "MR-StandIn-MrsViper instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2748,7 +2792,11 @@
                 "m_cameraZoneName": "Mirage/Interiors/MR_Z07_SerpentSocialClub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MR-StandIn-DiamondBack instance",
+                  "MR-StandIn-MrsViper instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2767,11 +2815,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -958.765,
-                "m_cameraOffsetY": 14.354,
-                "m_cameraOffsetZ": 162.0,
+                "m_cameraOffsetX": -133.329,
+                "m_cameraOffsetY": -296.653,
+                "m_cameraOffsetZ": 213.459,
                 "m_pitch": 0.15,
-                "m_yaw": -1.532457,
+                "m_yaw": -0.441449,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -2780,7 +2828,11 @@
                 "m_cameraZoneName": "Mirage/Interiors/MR_Z07_SerpentSocialClub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MR-StandIn-DiamondBack instance",
+                  "MR-StandIn-MrsViper instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2799,11 +2851,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -958.765,
-                "m_cameraOffsetY": 14.354,
-                "m_cameraOffsetZ": 162.0,
+                "m_cameraOffsetX": -133.329,
+                "m_cameraOffsetY": -296.653,
+                "m_cameraOffsetZ": 213.459,
                 "m_pitch": 0.15,
-                "m_yaw": -1.532457,
+                "m_yaw": -0.441449,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -2812,7 +2864,11 @@
                 "m_cameraZoneName": "Mirage/Interiors/MR_Z07_SerpentSocialClub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MR-StandIn-DiamondBack instance",
+                  "MR-StandIn-MrsViper instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2831,11 +2887,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -958.765,
-                "m_cameraOffsetY": 14.354,
-                "m_cameraOffsetZ": 162.0,
+                "m_cameraOffsetX": -133.329,
+                "m_cameraOffsetY": -296.653,
+                "m_cameraOffsetZ": 213.459,
                 "m_pitch": 0.15,
-                "m_yaw": -1.532457,
+                "m_yaw": -0.441449,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -2844,7 +2900,11 @@
                 "m_cameraZoneName": "Mirage/Interiors/MR_Z07_SerpentSocialClub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MR-StandIn-DiamondBack instance",
+                  "MR-StandIn-MrsViper instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2876,7 +2936,11 @@
                 "m_cameraZoneName": "Mirage/Interiors/MR_Z07_SerpentSocialClub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MR-StandIn-DiamondBack instance",
+                  "MR-StandIn-MrsViper instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2895,11 +2959,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -958.765,
-                "m_cameraOffsetY": 14.354,
-                "m_cameraOffsetZ": 162.0,
+                "m_cameraOffsetX": -133.329,
+                "m_cameraOffsetY": -296.653,
+                "m_cameraOffsetZ": 213.459,
                 "m_pitch": 0.15,
-                "m_yaw": -1.532457,
+                "m_yaw": -0.441449,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -2908,7 +2972,11 @@
                 "m_cameraZoneName": "Mirage/Interiors/MR_Z07_SerpentSocialClub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MR-StandIn-DiamondBack instance",
+                  "MR-StandIn-MrsViper instance"
+                ]
               }
             ]
           }

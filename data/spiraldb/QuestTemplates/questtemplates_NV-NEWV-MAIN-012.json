@@ -76,7 +76,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_I02_GovernorsMansion",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-PhileasDogg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -108,7 +111,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_I02_GovernorsMansion",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-PhileasDogg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -140,7 +146,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_I02_GovernorsMansion",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-PhileasDogg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -172,7 +181,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_I02_GovernorsMansion",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-PhileasDogg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -204,7 +216,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_I02_GovernorsMansion",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-PhileasDogg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -236,7 +251,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_I02_GovernorsMansion",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-PhileasDogg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -268,7 +286,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_I02_GovernorsMansion",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-PhileasDogg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -287,11 +308,11 @@
                 "m_actorTemplateID": 1546207,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 3352.084,
-                "m_cameraOffsetY": -1366.062,
+                "m_cameraOffsetX": 971.725,
+                "m_cameraOffsetY": -1072.147,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": 1.564103,
+                "m_yaw": -0.707634,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -300,7 +321,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_I02_GovernorsMansion",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-PhileasDogg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -332,7 +356,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_I02_GovernorsMansion",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-PhileasDogg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -351,11 +378,11 @@
                 "m_actorTemplateID": 1546207,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 3352.084,
-                "m_cameraOffsetY": -1366.062,
+                "m_cameraOffsetX": 971.725,
+                "m_cameraOffsetY": -1072.147,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": 1.564103,
+                "m_yaw": -0.707634,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -364,7 +391,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_I02_GovernorsMansion",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-PhileasDogg instance"
+                ]
               }
             ]
           }
@@ -809,11 +839,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 3.604,
-                "m_cameraOffsetY": 867.609,
+                "m_cameraOffsetX": 28.943,
+                "m_cameraOffsetY": 868.718,
                 "m_cameraOffsetZ": 151.999,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": -0.087489,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -841,11 +871,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 3.604,
-                "m_cameraOffsetY": 867.609,
+                "m_cameraOffsetX": 28.943,
+                "m_cameraOffsetY": 868.718,
                 "m_cameraOffsetZ": 151.999,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": -0.087489,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -873,11 +903,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 3.604,
-                "m_cameraOffsetY": 867.609,
+                "m_cameraOffsetX": 28.943,
+                "m_cameraOffsetY": 868.718,
                 "m_cameraOffsetZ": 151.999,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": -0.087489,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,

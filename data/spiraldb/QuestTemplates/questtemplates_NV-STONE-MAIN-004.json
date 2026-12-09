@@ -91,11 +91,11 @@
                 "m_actorTemplateID": 1529183,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 400.105,
-                "m_cameraOffsetY": 16304.69,
-                "m_cameraOffsetZ": 9511.968,
+                "m_cameraOffsetX": 674.025,
+                "m_cameraOffsetY": -88.245,
+                "m_cameraOffsetZ": 293.874,
                 "m_pitch": 0.15,
-                "m_yaw": 0.0,
+                "m_yaw": -0.395979,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -104,7 +104,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z02_UpperPassage",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-StandIn-STONE_GoldenTung_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -136,7 +139,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z02_UpperPassage",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-StandIn-STONE_GoldenTung_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -155,11 +161,11 @@
                 "m_actorTemplateID": 1529183,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 400.105,
-                "m_cameraOffsetY": 16304.69,
-                "m_cameraOffsetZ": 9511.968,
+                "m_cameraOffsetX": 674.025,
+                "m_cameraOffsetY": -88.245,
+                "m_cameraOffsetZ": 293.874,
                 "m_pitch": 0.15,
-                "m_yaw": 0.0,
+                "m_yaw": -0.395979,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -168,7 +174,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z02_UpperPassage",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-StandIn-STONE_GoldenTung_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -200,7 +209,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z02_UpperPassage",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-StandIn-STONE_GoldenTung_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -219,11 +231,11 @@
                 "m_actorTemplateID": 1529183,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 400.105,
-                "m_cameraOffsetY": 16304.69,
-                "m_cameraOffsetZ": 9511.968,
+                "m_cameraOffsetX": 674.025,
+                "m_cameraOffsetY": -88.245,
+                "m_cameraOffsetZ": 293.874,
                 "m_pitch": 0.15,
-                "m_yaw": 0.0,
+                "m_yaw": -0.395979,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -232,7 +244,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z02_UpperPassage",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-StandIn-STONE_GoldenTung_01 instance"
+                ]
               }
             ]
           }

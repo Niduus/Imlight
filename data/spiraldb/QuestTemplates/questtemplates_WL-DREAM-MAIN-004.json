@@ -275,11 +275,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -426.968,
-                "m_cameraOffsetY": -3991.405,
+                "m_cameraOffsetX": -252.191,
+                "m_cameraOffsetY": -3952.981,
                 "m_cameraOffsetZ": 154.03,
                 "m_pitch": 0.15,
-                "m_yaw": 2.611538,
+                "m_yaw": -3.04434,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -288,7 +288,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z04_I04_FurryosasDream",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-FreddieKroaker_B_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -307,11 +310,11 @@
                 "m_actorTemplateID": 1562790,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -426.968,
-                "m_cameraOffsetY": -3991.405,
-                "m_cameraOffsetZ": 154.03,
+                "m_cameraOffsetX": -145.589,
+                "m_cameraOffsetY": -2990.802,
+                "m_cameraOffsetZ": 150.591,
                 "m_pitch": 0.15,
-                "m_yaw": 2.611538,
+                "m_yaw": 2.791297,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -320,7 +323,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z04_I04_FurryosasDream",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-FreddieKroaker_B_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -339,11 +345,11 @@
                 "m_actorTemplateID": 1562790,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -426.968,
-                "m_cameraOffsetY": -3991.405,
-                "m_cameraOffsetZ": 154.03,
+                "m_cameraOffsetX": -145.589,
+                "m_cameraOffsetY": -2990.802,
+                "m_cameraOffsetZ": 150.591,
                 "m_pitch": 0.15,
-                "m_yaw": 2.611538,
+                "m_yaw": 2.791297,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -352,7 +358,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z04_I04_FurryosasDream",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-FreddieKroaker_B_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -384,7 +393,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z04_I04_FurryosasDream",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-FreddieKroaker_B_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -403,11 +415,11 @@
                 "m_actorTemplateID": 1562790,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -426.968,
-                "m_cameraOffsetY": -3991.405,
-                "m_cameraOffsetZ": 154.03,
+                "m_cameraOffsetX": -145.589,
+                "m_cameraOffsetY": -2990.802,
+                "m_cameraOffsetZ": 150.591,
                 "m_pitch": 0.15,
-                "m_yaw": 2.611538,
+                "m_yaw": 2.791297,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -416,7 +428,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z04_I04_FurryosasDream",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-FreddieKroaker_B_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -435,11 +450,11 @@
                 "m_actorTemplateID": 1562790,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -426.968,
-                "m_cameraOffsetY": -3991.405,
-                "m_cameraOffsetZ": 154.03,
+                "m_cameraOffsetX": -145.589,
+                "m_cameraOffsetY": -2990.802,
+                "m_cameraOffsetZ": 150.591,
                 "m_pitch": 0.15,
-                "m_yaw": 2.611538,
+                "m_yaw": 2.791297,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -448,7 +463,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z04_I04_FurryosasDream",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-FreddieKroaker_B_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -480,7 +498,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z04_I04_FurryosasDream",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-FreddieKroaker_B_01 instance"
+                ]
               }
             ]
           }

@@ -150,7 +150,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_SoldiersHideout",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_StandIn_Dasein_AberrantUnicorn_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -182,7 +185,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_SoldiersHideout",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_StandIn_Dasein_AberrantUnicorn_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -214,7 +220,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_SoldiersHideout",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_StandIn_Dasein_AberrantUnicorn_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -246,7 +255,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_SoldiersHideout",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_StandIn_Dasein_AberrantUnicorn_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -278,7 +290,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_SoldiersHideout",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_StandIn_Dasein_AberrantUnicorn_01 instance"
+                ]
               }
             ]
           }

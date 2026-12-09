@@ -140,7 +140,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_ChattyCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_CrimeMime_01",
+                  "LM_Standin_Shadoe instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -172,7 +176,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_ChattyCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_CrimeMime_01",
+                  "LM_Standin_Shadoe instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -191,11 +199,11 @@
                 "m_actorTemplateID": 1487556,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 62.483,
-                "m_cameraOffsetY": 1002.678,
-                "m_cameraOffsetZ": 162.2,
+                "m_cameraOffsetX": 135.476,
+                "m_cameraOffsetY": 490.571,
+                "m_cameraOffsetZ": 161.062,
                 "m_pitch": 0.15,
-                "m_yaw": 1.675142,
+                "m_yaw": 2.907847,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -204,7 +212,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_ChattyCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_CrimeMime_01",
+                  "LM_Standin_Shadoe instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -223,11 +235,11 @@
                 "m_actorTemplateID": 1487556,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 62.483,
-                "m_cameraOffsetY": 1002.678,
-                "m_cameraOffsetZ": 162.2,
+                "m_cameraOffsetX": 135.476,
+                "m_cameraOffsetY": 490.571,
+                "m_cameraOffsetZ": 161.062,
                 "m_pitch": 0.15,
-                "m_yaw": 1.675142,
+                "m_yaw": 2.907847,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -236,7 +248,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_ChattyCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_CrimeMime_01",
+                  "LM_Standin_Shadoe instance"
+                ]
               }
             ]
           }
@@ -314,7 +330,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_ChattyCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_CrimeMime_01",
+                  "LM_Standin_Shadoe instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -346,7 +366,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_ChattyCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_CrimeMime_01",
+                  "LM_Standin_Shadoe instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -378,7 +402,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_ChattyCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_CrimeMime_01",
+                  "LM_Standin_Shadoe instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -397,11 +425,11 @@
                 "m_actorTemplateID": 1487556,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 62.483,
-                "m_cameraOffsetY": 1002.678,
-                "m_cameraOffsetZ": 162.2,
+                "m_cameraOffsetX": 135.476,
+                "m_cameraOffsetY": 490.571,
+                "m_cameraOffsetZ": 161.062,
                 "m_pitch": 0.15,
-                "m_yaw": 1.675142,
+                "m_yaw": 2.907847,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -410,7 +438,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_ChattyCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_CrimeMime_01",
+                  "LM_Standin_Shadoe instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -442,7 +474,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_ChattyCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_CrimeMime_01",
+                  "LM_Standin_Shadoe instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -461,11 +497,11 @@
                 "m_actorTemplateID": 1487556,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 62.483,
-                "m_cameraOffsetY": 1002.678,
-                "m_cameraOffsetZ": 162.2,
+                "m_cameraOffsetX": 135.476,
+                "m_cameraOffsetY": 490.571,
+                "m_cameraOffsetZ": 161.062,
                 "m_pitch": 0.15,
-                "m_yaw": 1.675142,
+                "m_yaw": 2.907847,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -474,7 +510,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_ChattyCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_CrimeMime_01",
+                  "LM_Standin_Shadoe instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -506,7 +546,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_ChattyCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_CrimeMime_01",
+                  "LM_Standin_Shadoe instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -525,11 +569,11 @@
                 "m_actorTemplateID": 1487556,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 62.483,
-                "m_cameraOffsetY": 1002.678,
-                "m_cameraOffsetZ": 162.2,
+                "m_cameraOffsetX": 135.476,
+                "m_cameraOffsetY": 490.571,
+                "m_cameraOffsetZ": 161.062,
                 "m_pitch": 0.15,
-                "m_yaw": 1.675142,
+                "m_yaw": 2.907847,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -538,7 +582,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_ChattyCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_CrimeMime_01",
+                  "LM_Standin_Shadoe instance"
+                ]
               }
             ]
           }

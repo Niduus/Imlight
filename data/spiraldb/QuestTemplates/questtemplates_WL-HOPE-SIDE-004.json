@@ -297,11 +297,11 @@
                 "m_actorTemplateID": 1608376,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 823.714,
-                "m_cameraOffsetY": 1933.359,
+                "m_cameraOffsetX": 483.952,
+                "m_cameraOffsetY": 2030.078,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": 1.407295,
+                "m_yaw": 1.792068,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -310,7 +310,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I13_WitnessAlley",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-TamTim instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -342,7 +345,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I13_WitnessAlley",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-TamTim instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -361,11 +367,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 823.714,
-                "m_cameraOffsetY": 1933.359,
+                "m_cameraOffsetX": 483.952,
+                "m_cameraOffsetY": 2030.078,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": 1.407295,
+                "m_yaw": 1.792068,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -374,7 +380,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I13_WitnessAlley",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-TamTim instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -406,7 +415,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I13_WitnessAlley",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-TamTim instance"
+                ]
               }
             ]
           }
@@ -480,11 +492,11 @@
                 "m_actorTemplateID": 1608376,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 46.132,
-                "m_cameraOffsetY": 2263.032,
-                "m_cameraOffsetZ": 160.0,
+                "m_cameraOffsetX": 483.952,
+                "m_cameraOffsetY": 2030.078,
+                "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -3.13345,
+                "m_yaw": 1.792068,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -493,7 +505,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I13_WitnessAlley",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-TamTim instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -525,7 +540,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I13_WitnessAlley",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-TamTim instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -544,11 +562,11 @@
                 "m_actorTemplateID": 1608376,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 46.132,
-                "m_cameraOffsetY": 2263.032,
-                "m_cameraOffsetZ": 160.0,
+                "m_cameraOffsetX": 483.952,
+                "m_cameraOffsetY": 2030.078,
+                "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -3.13345,
+                "m_yaw": 1.792068,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -557,7 +575,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I13_WitnessAlley",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-TamTim instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -589,7 +610,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I13_WitnessAlley",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-TamTim instance"
+                ]
               }
             ]
           }
@@ -735,7 +759,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I02_Courthouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MsBrowder instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -767,7 +794,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I02_Courthouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MsBrowder instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -799,7 +829,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I02_Courthouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MsBrowder instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -831,7 +864,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I02_Courthouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MsBrowder instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -850,11 +886,11 @@
                 "m_actorTemplateID": 1608141,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 532.786,
-                "m_cameraOffsetY": 2276.197,
-                "m_cameraOffsetZ": 230.751,
+                "m_cameraOffsetX": 16.329,
+                "m_cameraOffsetY": 1715.311,
+                "m_cameraOffsetZ": 161.246,
                 "m_pitch": 0.15,
-                "m_yaw": 1.445964,
+                "m_yaw": -0.0,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -863,7 +899,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I02_Courthouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MsBrowder instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -895,7 +934,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I02_Courthouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MsBrowder instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -927,7 +969,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I02_Courthouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MsBrowder instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -959,7 +1004,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I02_Courthouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MsBrowder instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -991,7 +1039,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I02_Courthouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MsBrowder instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1010,11 +1061,11 @@
                 "m_actorTemplateID": 1608141,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 532.786,
-                "m_cameraOffsetY": 2276.197,
-                "m_cameraOffsetZ": 230.751,
+                "m_cameraOffsetX": 16.329,
+                "m_cameraOffsetY": 1715.311,
+                "m_cameraOffsetZ": 161.246,
                 "m_pitch": 0.15,
-                "m_yaw": 1.445964,
+                "m_yaw": -0.0,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1023,7 +1074,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I02_Courthouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MsBrowder instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1055,7 +1109,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I02_Courthouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MsBrowder instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1087,7 +1144,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I02_Courthouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MsBrowder instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1106,11 +1166,11 @@
                 "m_actorTemplateID": 1608141,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 532.786,
-                "m_cameraOffsetY": 2276.197,
-                "m_cameraOffsetZ": 230.751,
+                "m_cameraOffsetX": 16.329,
+                "m_cameraOffsetY": 1715.311,
+                "m_cameraOffsetZ": 161.246,
                 "m_pitch": 0.15,
-                "m_yaw": 1.445964,
+                "m_yaw": -0.0,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1119,7 +1179,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I02_Courthouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MsBrowder instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1151,7 +1214,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I02_Courthouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MsBrowder instance"
+                ]
               }
             ]
           }

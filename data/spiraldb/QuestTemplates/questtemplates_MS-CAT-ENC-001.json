@@ -63,11 +63,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 10.769,
-                "m_cameraOffsetY": 284.468,
-                "m_cameraOffsetZ": 157.295,
+                "m_cameraOffsetX": -204.865,
+                "m_cameraOffsetY": 812.976,
+                "m_cameraOffsetZ": 207.9,
                 "m_pitch": 0.15,
-                "m_yaw": 3.100528,
+                "m_yaw": 2.878374,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -76,7 +76,10 @@
                 "m_cameraZoneName": "MooShu/Interiors/MS_CAT_SacredYarnTemple",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MS-StandIn_GoldenHordeSoldier instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -108,7 +111,10 @@
                 "m_cameraZoneName": "MooShu/Interiors/MS_CAT_SacredYarnTemple",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MS-StandIn_GoldenHordeSoldier instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -127,11 +133,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 10.769,
-                "m_cameraOffsetY": 284.468,
-                "m_cameraOffsetZ": 157.295,
+                "m_cameraOffsetX": -204.865,
+                "m_cameraOffsetY": 812.976,
+                "m_cameraOffsetZ": 207.9,
                 "m_pitch": 0.15,
-                "m_yaw": 3.100528,
+                "m_yaw": 2.878374,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -140,7 +146,10 @@
                 "m_cameraZoneName": "MooShu/Interiors/MS_CAT_SacredYarnTemple",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MS-StandIn_GoldenHordeSoldier instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -172,7 +181,10 @@
                 "m_cameraZoneName": "MooShu/Interiors/MS_CAT_SacredYarnTemple",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MS-StandIn_GoldenHordeSoldier instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -191,11 +203,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 10.769,
-                "m_cameraOffsetY": 284.468,
-                "m_cameraOffsetZ": 157.295,
+                "m_cameraOffsetX": -204.865,
+                "m_cameraOffsetY": 812.976,
+                "m_cameraOffsetZ": 207.9,
                 "m_pitch": 0.15,
-                "m_yaw": 3.100528,
+                "m_yaw": 2.878374,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -204,7 +216,10 @@
                 "m_cameraZoneName": "MooShu/Interiors/MS_CAT_SacredYarnTemple",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MS-StandIn_GoldenHordeSoldier instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -236,7 +251,10 @@
                 "m_cameraZoneName": "MooShu/Interiors/MS_CAT_SacredYarnTemple",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MS-StandIn_GoldenHordeSoldier instance"
+                ]
               }
             ]
           }
@@ -383,11 +401,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 10.769,
-                "m_cameraOffsetY": 284.468,
-                "m_cameraOffsetZ": 157.295,
+                "m_cameraOffsetX": 139.472,
+                "m_cameraOffsetY": -8173.195,
+                "m_cameraOffsetZ": 157.277,
                 "m_pitch": 0.15,
-                "m_yaw": 3.100528,
+                "m_yaw": -1.699389,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -396,11 +414,14 @@
                 "m_cameraZoneName": "MooShu/Interiors/MS_CAT_SacredYarnTemple",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MS-StandIn_GoldenHordeSoldier02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "MS-CAT-NPC01-B_Persona",
+                "m_personaName": "MS-CAT-NPC01-D_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -412,11 +433,11 @@
                 "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Runa_DM-SCHOL_092.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1546161,
+                "m_actorTemplateID": 1546173,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -391.646,
-                "m_cameraOffsetY": 901.825,
+                "m_cameraOffsetX": -325.269,
+                "m_cameraOffsetY": -16383.53,
                 "m_cameraOffsetZ": 157.4,
                 "m_pitch": 0.15,
                 "m_yaw": 0.0,
@@ -428,7 +449,10 @@
                 "m_cameraZoneName": "MooShu/Interiors/MS_CAT_SacredYarnTemple",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MS-StandIn_GoldenHordeSoldier02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -447,11 +471,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 10.769,
-                "m_cameraOffsetY": 284.468,
-                "m_cameraOffsetZ": 157.295,
+                "m_cameraOffsetX": 139.472,
+                "m_cameraOffsetY": -8173.195,
+                "m_cameraOffsetZ": 157.277,
                 "m_pitch": 0.15,
-                "m_yaw": 3.100528,
+                "m_yaw": -1.699389,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -460,11 +484,14 @@
                 "m_cameraZoneName": "MooShu/Interiors/MS_CAT_SacredYarnTemple",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MS-StandIn_GoldenHordeSoldier02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "MS-CAT-NPC01-B_Persona",
+                "m_personaName": "MS-CAT-NPC01-D_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -476,11 +503,11 @@
                 "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Moo_Bu_NV-STONE_111.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1546161,
+                "m_actorTemplateID": 1546173,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -391.646,
-                "m_cameraOffsetY": 901.825,
+                "m_cameraOffsetX": -325.269,
+                "m_cameraOffsetY": -16383.53,
                 "m_cameraOffsetZ": 157.4,
                 "m_pitch": 0.15,
                 "m_yaw": 0.0,
@@ -492,7 +519,10 @@
                 "m_cameraZoneName": "MooShu/Interiors/MS_CAT_SacredYarnTemple",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MS-StandIn_GoldenHordeSoldier02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -511,11 +541,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 10.769,
-                "m_cameraOffsetY": 284.468,
-                "m_cameraOffsetZ": 157.295,
+                "m_cameraOffsetX": 139.472,
+                "m_cameraOffsetY": -8173.195,
+                "m_cameraOffsetZ": 157.277,
                 "m_pitch": 0.15,
-                "m_yaw": 3.100528,
+                "m_yaw": -1.699389,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -524,11 +554,14 @@
                 "m_cameraZoneName": "MooShu/Interiors/MS_CAT_SacredYarnTemple",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MS-StandIn_GoldenHordeSoldier02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "MS-CAT-NPC01-B_Persona",
+                "m_personaName": "MS-CAT-NPC01-D_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -540,11 +573,11 @@
                 "m_soundFile": "",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1546161,
+                "m_actorTemplateID": 1546173,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -391.646,
-                "m_cameraOffsetY": 901.825,
+                "m_cameraOffsetX": -325.269,
+                "m_cameraOffsetY": -16383.53,
                 "m_cameraOffsetZ": 157.4,
                 "m_pitch": 0.15,
                 "m_yaw": 0.0,
@@ -556,7 +589,10 @@
                 "m_cameraZoneName": "MooShu/Interiors/MS_CAT_SacredYarnTemple",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MS-StandIn_GoldenHordeSoldier02 instance"
+                ]
               }
             ]
           }
@@ -629,11 +665,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -391.646,
-                "m_cameraOffsetY": 901.825,
-                "m_cameraOffsetZ": 157.4,
+                "m_cameraOffsetX": -204.865,
+                "m_cameraOffsetY": 812.976,
+                "m_cameraOffsetZ": 207.9,
                 "m_pitch": 0.15,
-                "m_yaw": 0.0,
+                "m_yaw": 2.878374,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -642,7 +678,10 @@
                 "m_cameraZoneName": "MooShu/Interiors/MS_CAT_SacredYarnTemple",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MS-StandIn_GoldenHordeSoldier instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -674,7 +713,10 @@
                 "m_cameraZoneName": "MooShu/Interiors/MS_CAT_SacredYarnTemple",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MS-StandIn_GoldenHordeSoldier instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -693,11 +735,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -391.646,
-                "m_cameraOffsetY": 901.825,
-                "m_cameraOffsetZ": 157.4,
+                "m_cameraOffsetX": -204.865,
+                "m_cameraOffsetY": 812.976,
+                "m_cameraOffsetZ": 207.9,
                 "m_pitch": 0.15,
-                "m_yaw": 0.0,
+                "m_yaw": 2.878374,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -706,7 +748,10 @@
                 "m_cameraZoneName": "MooShu/Interiors/MS_CAT_SacredYarnTemple",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MS-StandIn_GoldenHordeSoldier instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -738,7 +783,10 @@
                 "m_cameraZoneName": "MooShu/Interiors/MS_CAT_SacredYarnTemple",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MS-StandIn_GoldenHordeSoldier instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -770,7 +818,10 @@
                 "m_cameraZoneName": "MooShu/Interiors/MS_CAT_SacredYarnTemple",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MS-StandIn_GoldenHordeSoldier instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -789,11 +840,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -391.646,
-                "m_cameraOffsetY": 901.825,
-                "m_cameraOffsetZ": 157.4,
+                "m_cameraOffsetX": -204.865,
+                "m_cameraOffsetY": 812.976,
+                "m_cameraOffsetZ": 207.9,
                 "m_pitch": 0.15,
-                "m_yaw": 0.0,
+                "m_yaw": 2.878374,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -802,7 +853,10 @@
                 "m_cameraZoneName": "MooShu/Interiors/MS_CAT_SacredYarnTemple",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MS-StandIn_GoldenHordeSoldier instance"
+                ]
               }
             ]
           }

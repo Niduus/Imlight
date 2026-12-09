@@ -40,6 +40,39 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
+      "m_dialogList": null,
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Wallaru/Interiors/WL_Z03_I02_WallabyCave",
+      "m_locationName": "Kingsland",
+      "m_goalName": "1_WizardQuestGoalsExplore",
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_zoneEntry": true,
+      "m_zoneTag": "Wallaru/Interiors/WL_Z03_I02_WallabyCave",
+      "m_proximityTag": "",
+      "m_zoneExit": false
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 572984775,
+      "m_goalUnderway": null,
+      "m_hyperlink": null,
+      "m_completeText": null,
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 1
+          }
+        ]
+      },
+      "m_goalRequirements": null,
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Koala_Drover_B_MOB.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
       "m_dialogList": {
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
@@ -76,7 +109,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z03_I02_WallabyCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-KrokodileHunter instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -108,45 +144,15 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z03_I02_WallabyCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-KrokodileHunter instance"
+                ]
               }
             ]
           }
         ]
       },
-      "m_noQuestHelper": false,
-      "m_destinationZone": "Wallaru/Interiors/WL_Z03_I02_WallabyCave",
-      "m_locationName": "Kingsland",
-      "m_goalName": "1_WizardQuestGoalsExplore",
-      "m_goalTitle": "WizardQuestGoals_Explore",
-      "m_goalType": "GOAL_TYPE_WAYPOINT",
-      "m_zoneEntry": true,
-      "m_zoneTag": "Wallaru/Interiors/WL_Z03_I02_WallabyCave",
-      "m_proximityTag": "",
-      "m_zoneExit": false
-    },
-    {
-      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 572984775,
-      "m_goalUnderway": null,
-      "m_hyperlink": null,
-      "m_completeText": null,
-      "m_completeResults": {
-        "m_results": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
-            "m_secondsToWait": 1
-          }
-        ]
-      },
-      "m_goalRequirements": null,
-      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Koala_Drover_B_MOB.dds",
-      "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": false,
-      "m_autoComplete": false,
-      "m_dialogList": null,
       "m_noQuestHelper": false,
       "m_destinationZone": "Wallaru/Interiors/WL_Z03_I02_WallabyCave",
       "m_locationName": "WL_Z03_I02_WallabyCave",

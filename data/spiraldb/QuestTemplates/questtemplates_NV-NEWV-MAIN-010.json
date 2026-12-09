@@ -743,11 +743,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 7.754,
-                "m_cameraOffsetY": 223.893,
+                "m_cameraOffsetX": 463.979,
+                "m_cameraOffsetY": 431.792,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": 3.099574,
+                "m_yaw": 0.705025,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -756,7 +756,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_Tower03",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-PingouinRevolutionary instance",
+                  "NV-Standin-RoyalGuard instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -788,7 +792,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_Tower03",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-PingouinRevolutionary instance",
+                  "NV-Standin-RoyalGuard instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -820,7 +828,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_Tower03",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-PingouinRevolutionary instance",
+                  "NV-Standin-RoyalGuard instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -852,7 +864,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_Tower03",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-PingouinRevolutionary instance",
+                  "NV-Standin-RoyalGuard instance"
+                ]
               }
             ]
           }
@@ -930,7 +946,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_Tower03",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-PingouinRevolutionary instance",
+                  "NV-Standin-RoyalGuard instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -949,11 +969,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 19.936,
-                "m_cameraOffsetY": -355.851,
+                "m_cameraOffsetX": 463.979,
+                "m_cameraOffsetY": 431.792,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 0.705025,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -962,7 +982,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_Tower03",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-PingouinRevolutionary instance",
+                  "NV-Standin-RoyalGuard instance"
+                ]
               }
             ]
           }

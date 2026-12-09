@@ -35,7 +35,33 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "",
+                "m_nameOverride": "Cinnamon Troll (B)",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst16FCD4_00000006",
+                "m_picture": "GUI/NpcPortraits/Portrait_Troll_Sweets_A_MOB.dds",
+                "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/CinnamonTroll_003_01.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 0,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Karamelle/Interiors/KM_Z05_PipeJunction",
       "m_locationName": "Pipe Junction",
@@ -110,48 +136,7 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": [
-          {
-            "m_dialogTag": "Completion",
-            "m_dialogEntries": [
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-NIBB-NPC10_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst16FCD4_00000000",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Hamster_Mayor_A_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Burgomaster_003_33.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1506495,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -2836.309,
-                "m_cameraOffsetY": 1849.264,
-                "m_cameraOffsetZ": 1040.522,
-                "m_pitch": 0.15,
-                "m_yaw": -0.829668,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Karamelle/Interiors/KM_Z05_TreacleFoundry",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              }
-            ]
-          }
-        ]
-      },
+      "m_dialogList": null,
       "m_noQuestHelper": false,
       "m_destinationZone": "Karamelle/Interiors/KM_Z05_TreacleFoundry",
       "m_locationName": "Nibbleheim",
@@ -443,23 +428,6 @@
       {
         "m_dialogTag": "Complete",
         "m_dialogEntries": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "",
-            "m_nameOverride": "Cinnamon Troll (B)",
-            "m_nameSTKey": null,
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_requirements": null,
-            "m_dialog": "WizQst16FCD4_00000006",
-            "m_picture": "GUI/NpcPortraits/Portrait_Troll_Sweets_A_MOB.dds",
-            "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/CinnamonTroll_003_01.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 0,
-            "m_cameraName": ""
-          },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
             "m_personaName": "KM-NIBB-NPC12_Persona",

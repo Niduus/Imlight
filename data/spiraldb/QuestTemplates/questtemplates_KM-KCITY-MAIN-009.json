@@ -71,7 +71,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_NanasHQ",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Maulwurf instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -103,7 +106,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_NanasHQ",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Maulwurf instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -135,7 +141,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_NanasHQ",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Maulwurf instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -167,7 +176,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_NanasHQ",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Maulwurf instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -199,7 +211,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_NanasHQ",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Maulwurf instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -231,7 +246,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_NanasHQ",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Maulwurf instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -263,7 +281,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_NanasHQ",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Maulwurf instance"
+                ]
               }
             ]
           }
@@ -328,11 +349,11 @@
                 "m_actorTemplateID": 1513061,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 1744.954,
-                "m_cameraOffsetY": -3954.352,
-                "m_cameraOffsetZ": 163.431,
+                "m_cameraOffsetX": 83.146,
+                "m_cameraOffsetY": -1558.74,
+                "m_cameraOffsetZ": 163.432,
                 "m_pitch": 0.15,
-                "m_yaw": -0.956014,
+                "m_yaw": 0.089343,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -341,7 +362,14 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_NanasHQ",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_CopyQhat instance",
+                  "KM_StandIn_GrandNana-B instance",
+                  "KM_StandIn_JudgeVeg-B instance",
+                  "KM_StandIn_Maulwurf instance",
+                  "KM_StandIn_QuakeCharmer instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -373,7 +401,14 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_NanasHQ",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_CopyQhat instance",
+                  "KM_StandIn_GrandNana-B instance",
+                  "KM_StandIn_JudgeVeg-B instance",
+                  "KM_StandIn_Maulwurf instance",
+                  "KM_StandIn_QuakeCharmer instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -392,11 +427,11 @@
                 "m_actorTemplateID": 1513061,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 1744.954,
-                "m_cameraOffsetY": -3954.352,
-                "m_cameraOffsetZ": 163.431,
+                "m_cameraOffsetX": 83.146,
+                "m_cameraOffsetY": -1558.74,
+                "m_cameraOffsetZ": 163.432,
                 "m_pitch": 0.15,
-                "m_yaw": -0.956014,
+                "m_yaw": 0.089343,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -405,7 +440,14 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_NanasHQ",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_CopyQhat instance",
+                  "KM_StandIn_GrandNana-B instance",
+                  "KM_StandIn_JudgeVeg-B instance",
+                  "KM_StandIn_Maulwurf instance",
+                  "KM_StandIn_QuakeCharmer instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -437,7 +479,14 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_NanasHQ",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_CopyQhat instance",
+                  "KM_StandIn_GrandNana-B instance",
+                  "KM_StandIn_JudgeVeg-B instance",
+                  "KM_StandIn_Maulwurf instance",
+                  "KM_StandIn_QuakeCharmer instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -469,7 +518,14 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_NanasHQ",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_CopyQhat instance",
+                  "KM_StandIn_GrandNana-B instance",
+                  "KM_StandIn_JudgeVeg-B instance",
+                  "KM_StandIn_Maulwurf instance",
+                  "KM_StandIn_QuakeCharmer instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -501,7 +557,14 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_NanasHQ",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_CopyQhat instance",
+                  "KM_StandIn_GrandNana-B instance",
+                  "KM_StandIn_JudgeVeg-B instance",
+                  "KM_StandIn_Maulwurf instance",
+                  "KM_StandIn_QuakeCharmer instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -533,7 +596,14 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_NanasHQ",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_CopyQhat instance",
+                  "KM_StandIn_GrandNana-B instance",
+                  "KM_StandIn_JudgeVeg-B instance",
+                  "KM_StandIn_Maulwurf instance",
+                  "KM_StandIn_QuakeCharmer instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -565,7 +635,14 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_NanasHQ",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_CopyQhat instance",
+                  "KM_StandIn_GrandNana-B instance",
+                  "KM_StandIn_JudgeVeg-B instance",
+                  "KM_StandIn_Maulwurf instance",
+                  "KM_StandIn_QuakeCharmer instance"
+                ]
               }
             ]
           }
@@ -785,7 +862,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_NanasHQ",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Maulwurf instance"
+                ]
               }
             ]
           }

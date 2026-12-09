@@ -99,7 +99,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z06_I02_WestPasture",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MatildaCollie instance",
+                  "WL-StandIn-NedCollie instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -131,7 +135,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z06_I02_WestPasture",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MatildaCollie instance",
+                  "WL-StandIn-NedCollie instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -163,7 +171,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z06_I02_WestPasture",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MatildaCollie instance",
+                  "WL-StandIn-NedCollie instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -195,7 +207,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z06_I02_WestPasture",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MatildaCollie instance",
+                  "WL-StandIn-NedCollie instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -227,7 +243,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z06_I02_WestPasture",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-MatildaCollie instance",
+                  "WL-StandIn-NedCollie instance"
+                ]
               }
             ]
           }

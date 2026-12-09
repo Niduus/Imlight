@@ -42,111 +42,6 @@
       "m_autoComplete": false,
       "m_dialogList": {
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": []
-      },
-      "m_noQuestHelper": false,
-      "m_destinationZone": "Lemuria/Interiors/LM_Z07_Precinct",
-      "m_locationName": "Heap",
-      "m_goalName": "1_WizardQuestGoalsTalkNPC",
-      "m_goalTitle": "WizardQuestGoals_TalkNPC",
-      "m_goalType": "GOAL_TYPE_PERSONA",
-      "m_personaName": "LM-HEAP-NPC04_Persona",
-      "m_usePatron": false
-    },
-    {
-      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 606539207,
-      "m_goalUnderway": null,
-      "m_hyperlink": null,
-      "m_completeText": null,
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_goalRequirements": null,
-      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Dog_Hero_A_NPC.dds",
-      "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": false,
-      "m_autoComplete": false,
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": [
-          {
-            "m_dialogTag": "Completion",
-            "m_dialogEntries": [
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM-HEAP-NPC03_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst174428_00000000",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Dog_Hero_A_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Dog_Tracy_LM-HEAP_005.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1524747,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -461.731,
-                "m_cameraOffsetY": -776.578,
-                "m_cameraOffsetZ": 162.09,
-                "m_pitch": 0.15,
-                "m_yaw": -2.121012,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Precinct",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              }
-            ]
-          }
-        ]
-      },
-      "m_noQuestHelper": false,
-      "m_destinationZone": "Lemuria/Interiors/LM_Z07_Precinct",
-      "m_locationName": "LM_Z07_Precinct",
-      "m_goalName": "Goal 2",
-      "m_goalTitle": "WizardQuestGoals_TalkNPC",
-      "m_goalType": "GOAL_TYPE_PERSONA",
-      "m_personaName": "LM-HEAP-NPC03_Persona",
-      "m_usePatron": false,
-      "m_tallyCounter": {
-        "m_percentChance": 1.0,
-        "m_descriptor": "Dog Tracy",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      }
-    },
-    {
-      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 640093639,
-      "m_goalUnderway": null,
-      "m_hyperlink": null,
-      "m_completeText": null,
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_goalRequirements": null,
-      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Deer_Scientist_A_NPC.dds",
-      "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": false,
-      "m_autoComplete": false,
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
             "m_dialogTag": "Completion",
@@ -181,7 +76,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Precinct",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_Lab"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -213,7 +111,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Precinct",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_Lab"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -245,7 +146,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Precinct",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_Lab"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -277,7 +181,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Precinct",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_Lab"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -309,7 +216,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Precinct",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_Lab"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -341,7 +251,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Precinct",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_Lab"
+                ]
               }
             ]
           }
@@ -349,25 +262,16 @@
       },
       "m_noQuestHelper": false,
       "m_destinationZone": "Lemuria/Interiors/LM_Z07_Precinct",
-      "m_locationName": "LM_Z07_Precinct",
-      "m_goalName": "Goal 3",
+      "m_locationName": "Heap",
+      "m_goalName": "1_WizardQuestGoalsTalkNPC",
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalType": "GOAL_TYPE_PERSONA",
       "m_personaName": "LM-HEAP-NPC04_Persona",
-      "m_usePatron": false,
-      "m_tallyCounter": {
-        "m_percentChance": 1.0,
-        "m_descriptor": "Tessa Truehart",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      }
+      "m_usePatron": false
     },
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 673648071,
+      "m_goalNameID": 606539207,
       "m_goalUnderway": null,
       "m_hyperlink": null,
       "m_completeText": null,
@@ -450,10 +354,54 @@
                 "m_duration": 0,
                 "m_delay": 0,
                 "m_cameraHidePlayers": 2
-              },
+              }
+            ]
+          }
+        ]
+      },
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Lemuria/Interiors/LM_Z07_Precinct",
+      "m_locationName": "LM_Z07_Precinct",
+      "m_goalName": "Goal 2",
+      "m_goalTitle": "WizardQuestGoals_TalkNPC",
+      "m_goalType": "GOAL_TYPE_PERSONA",
+      "m_personaName": "LM-HEAP-NPC03_Persona",
+      "m_usePatron": false,
+      "m_tallyCounter": {
+        "m_percentChance": 1.0,
+        "m_descriptor": "Dog Tracy",
+        "m_descriptor2": "",
+        "m_count": 0,
+        "m_tallyResults": {
+          "m_results": []
+        }
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 640093639,
+      "m_goalUnderway": null,
+      "m_hyperlink": null,
+      "m_completeText": null,
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_goalRequirements": null,
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Deer_Scientist_A_NPC.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM_Standin_TessaTruehart_01_Persona",
+                "m_personaName": "LM-HEAP-NPC04_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -465,14 +413,14 @@
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Tessa_Truehart_LM-HEAP_005.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487547,
+                "m_actorTemplateID": 1524749,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 480.824,
-                "m_cameraOffsetY": -1160.347,
+                "m_cameraOffsetX": 2101.88,
+                "m_cameraOffsetY": -981.458,
                 "m_cameraOffsetZ": 264.333,
                 "m_pitch": 0.15,
-                "m_yaw": 1.806917,
+                "m_yaw": 0.519983,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -481,11 +429,14 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Precinct",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_Lab"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM_Standin_Dasein_B_02_Persona",
+                "m_personaName": "LM_Standin_Dasein_B_01_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -497,14 +448,14 @@
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Dasein_LM-HEAP_145.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487465,
+                "m_actorTemplateID": 1487464,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -494.852,
-                "m_cameraOffsetY": -842.423,
-                "m_cameraOffsetZ": 160.269,
+                "m_cameraOffsetX": 2156.012,
+                "m_cameraOffsetY": -976.944,
+                "m_cameraOffsetZ": 264.333,
                 "m_pitch": 0.15,
-                "m_yaw": 1.249145,
+                "m_yaw": -1.653243,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -513,11 +464,14 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Precinct",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_Lab"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM_Standin_TessaTruehart_01_Persona",
+                "m_personaName": "LM-HEAP-NPC04_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -529,14 +483,14 @@
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Tessa_Truehart_LM-HEAP_006.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487547,
+                "m_actorTemplateID": 1524749,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 480.824,
-                "m_cameraOffsetY": -1160.347,
+                "m_cameraOffsetX": 2101.88,
+                "m_cameraOffsetY": -981.458,
                 "m_cameraOffsetZ": 264.333,
                 "m_pitch": 0.15,
-                "m_yaw": 1.806917,
+                "m_yaw": 0.519983,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -545,11 +499,14 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Precinct",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_Lab"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM_Standin_TessaTruehart_01_Persona",
+                "m_personaName": "LM-HEAP-NPC04_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -561,14 +518,14 @@
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Tessa_Truehart_LM-HEAP_007.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487547,
+                "m_actorTemplateID": 1524749,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 480.824,
-                "m_cameraOffsetY": -1160.347,
+                "m_cameraOffsetX": 2101.88,
+                "m_cameraOffsetY": -981.458,
                 "m_cameraOffsetZ": 264.333,
                 "m_pitch": 0.15,
-                "m_yaw": 1.806917,
+                "m_yaw": 0.519983,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -577,11 +534,14 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Precinct",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_Lab"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM_Standin_Dasein_B_02_Persona",
+                "m_personaName": "LM_Standin_Dasein_B_01_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -593,14 +553,14 @@
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Dasein_LM-HEAP_146.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487465,
+                "m_actorTemplateID": 1487464,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -494.852,
-                "m_cameraOffsetY": -842.423,
-                "m_cameraOffsetZ": 160.269,
+                "m_cameraOffsetX": 2156.012,
+                "m_cameraOffsetY": -976.944,
+                "m_cameraOffsetZ": 264.333,
                 "m_pitch": 0.15,
-                "m_yaw": 1.249145,
+                "m_yaw": -1.653243,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -609,8 +569,55 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Precinct",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_Lab"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Lemuria/Interiors/LM_Z07_Precinct",
+      "m_locationName": "LM_Z07_Precinct",
+      "m_goalName": "Goal 3",
+      "m_goalTitle": "WizardQuestGoals_TalkNPC",
+      "m_goalType": "GOAL_TYPE_PERSONA",
+      "m_personaName": "LM-HEAP-NPC04_Persona",
+      "m_usePatron": false,
+      "m_tallyCounter": {
+        "m_percentChance": 1.0,
+        "m_descriptor": "Tessa Truehart",
+        "m_descriptor2": "",
+        "m_count": 0,
+        "m_tallyResults": {
+          "m_results": []
+        }
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 673648071,
+      "m_goalUnderway": null,
+      "m_hyperlink": null,
+      "m_completeText": null,
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_goalRequirements": null,
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Dog_Hero_A_NPC.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                 "m_personaName": "LM-HEAP-NPC03_Persona",
@@ -850,7 +857,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_MooCrew",
+                  "LM_Standin_GRStoolie"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -882,7 +893,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_MooCrew",
+                  "LM_Standin_GRStoolie"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -914,7 +929,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_MooCrew",
+                  "LM_Standin_GRStoolie"
+                ]
               }
             ]
           }
@@ -997,7 +1016,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_GRStoolie"
+                ]
               }
             ]
           }
@@ -1076,7 +1098,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_GRStoolie"
+                ]
               }
             ]
           }

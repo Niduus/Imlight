@@ -65,11 +65,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 825.691,
-                "m_cameraOffsetY": -22490.061,
-                "m_cameraOffsetZ": 227.875,
+                "m_cameraOffsetX": 1320.712,
+                "m_cameraOffsetY": -25553.818,
+                "m_cameraOffsetZ": 237.303,
                 "m_pitch": 0.15,
-                "m_yaw": -2.997129,
+                "m_yaw": -2.200624,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -78,7 +78,10 @@
                 "m_cameraZoneName": "Wallaru/WL_Z02_Outback",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-AirRider_RidgeCave"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -110,7 +113,10 @@
                 "m_cameraZoneName": "Wallaru/WL_Z02_Outback",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-AirRider_RidgeCave"
+                ]
               }
             ]
           }
@@ -169,7 +175,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 675.481,
+                "m_cameraOffsetY": -55178.295,
+                "m_cameraOffsetZ": 3408.978,
+                "m_pitch": 0.15,
+                "m_yaw": 2.305261,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/Interiors/WL_Z02_I03_CannonLedge",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-PunkWallaby instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -186,7 +210,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 675.481,
+                "m_cameraOffsetY": -55178.295,
+                "m_cameraOffsetZ": 3408.978,
+                "m_pitch": 0.15,
+                "m_yaw": 2.305261,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/Interiors/WL_Z02_I03_CannonLedge",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-PunkWallaby instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -203,7 +245,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 675.481,
+                "m_cameraOffsetY": -55178.295,
+                "m_cameraOffsetZ": 3408.978,
+                "m_pitch": 0.15,
+                "m_yaw": 2.305261,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/Interiors/WL_Z02_I03_CannonLedge",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-PunkWallaby instance"
+                ]
               }
             ]
           }
@@ -273,11 +333,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 535.431,
-                "m_cameraOffsetY": -55617.75,
-                "m_cameraOffsetZ": 3414.137,
+                "m_cameraOffsetX": 675.481,
+                "m_cameraOffsetY": -55178.295,
+                "m_cameraOffsetZ": 3408.978,
                 "m_pitch": 0.15,
-                "m_yaw": 1.968135,
+                "m_yaw": 2.305261,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -286,7 +346,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z02_I03_CannonLedge",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-PunkWallaby instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -305,11 +368,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 535.431,
-                "m_cameraOffsetY": -55617.75,
-                "m_cameraOffsetZ": 3414.137,
+                "m_cameraOffsetX": 675.481,
+                "m_cameraOffsetY": -55178.295,
+                "m_cameraOffsetZ": 3408.978,
                 "m_pitch": 0.15,
-                "m_yaw": 1.968135,
+                "m_yaw": 2.305261,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -318,7 +381,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z02_I03_CannonLedge",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-PunkWallaby instance"
+                ]
               }
             ]
           }
@@ -571,7 +637,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z02_I04_DistressCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Cadd instance",
+                  "WL-StandIn-Phett instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -603,7 +673,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z02_I04_DistressCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Cadd instance",
+                  "WL-StandIn-Phett instance"
+                ]
               }
             ]
           }
@@ -681,7 +755,12 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z02_I04_DistressCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Cadd instance",
+                  "WL-StandIn-JudgeHopner instance",
+                  "WL-StandIn-Phett instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -713,7 +792,12 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z02_I04_DistressCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Cadd instance",
+                  "WL-StandIn-JudgeHopner instance",
+                  "WL-StandIn-Phett instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -745,7 +829,12 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z02_I04_DistressCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Cadd instance",
+                  "WL-StandIn-JudgeHopner instance",
+                  "WL-StandIn-Phett instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -777,7 +866,12 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z02_I04_DistressCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Cadd instance",
+                  "WL-StandIn-JudgeHopner instance",
+                  "WL-StandIn-Phett instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -809,7 +903,12 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z02_I04_DistressCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Cadd instance",
+                  "WL-StandIn-JudgeHopner instance",
+                  "WL-StandIn-Phett instance"
+                ]
               }
             ]
           }

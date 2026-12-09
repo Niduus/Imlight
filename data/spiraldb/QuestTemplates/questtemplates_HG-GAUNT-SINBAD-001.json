@@ -1637,7 +1637,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "HG_StandIn_Sinbad_01_Persona",
+                "m_personaName": "HG-SINBAD-NPC02_B_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -1649,14 +1649,14 @@
                 "m_soundFile": "",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1452177,
+                "m_actorTemplateID": 1452206,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 3262.967,
-                "m_cameraOffsetY": 758.521,
-                "m_cameraOffsetZ": -4368.479,
+                "m_cameraOffsetX": -3281.131,
+                "m_cameraOffsetY": 1.807,
+                "m_cameraOffsetZ": -4287.122,
                 "m_pitch": 0.15,
-                "m_yaw": -1.973209,
+                "m_yaw": -2.098018,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1748,7 +1748,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_Sinbad_01"
+                ]
               }
             ]
           }
@@ -1884,7 +1887,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "HG_StandIn_Sinbad_01_Persona",
+                "m_personaName": "HG-SINBAD-NPC02_B_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -1896,14 +1899,14 @@
                 "m_soundFile": "",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1452177,
+                "m_actorTemplateID": 1452206,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 3262.967,
-                "m_cameraOffsetY": 758.521,
-                "m_cameraOffsetZ": -4368.479,
+                "m_cameraOffsetX": -3281.131,
+                "m_cameraOffsetY": 1.807,
+                "m_cameraOffsetZ": -4287.122,
                 "m_pitch": 0.15,
-                "m_yaw": -1.973209,
+                "m_yaw": -2.098018,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -2616,11 +2619,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -780.014,
-                "m_cameraOffsetY": 1375.37,
-                "m_cameraOffsetZ": -4175.799,
+                "m_cameraOffsetX": -5330.743,
+                "m_cameraOffsetY": -3179.019,
+                "m_cameraOffsetZ": -1601.918,
                 "m_pitch": 0.15,
-                "m_yaw": 2.463042,
+                "m_yaw": -2.569202,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -2648,11 +2651,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -780.014,
-                "m_cameraOffsetY": 1375.37,
-                "m_cameraOffsetZ": -4175.799,
+                "m_cameraOffsetX": -5330.743,
+                "m_cameraOffsetY": -3179.019,
+                "m_cameraOffsetZ": -1601.918,
                 "m_pitch": 0.15,
-                "m_yaw": 2.463042,
+                "m_yaw": -2.569202,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -2665,7 +2668,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "HG_StandIn_Sinbad_01_Persona",
+                "m_personaName": "HG-SINBAD-NPC02_B_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -2677,14 +2680,14 @@
                 "m_soundFile": "",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1452177,
+                "m_actorTemplateID": 1452206,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 3262.967,
-                "m_cameraOffsetY": 758.521,
-                "m_cameraOffsetZ": -4368.479,
+                "m_cameraOffsetX": -3281.131,
+                "m_cameraOffsetY": 1.807,
+                "m_cameraOffsetZ": -4287.122,
                 "m_pitch": 0.15,
-                "m_yaw": -1.973209,
+                "m_yaw": -2.098018,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -2712,11 +2715,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -780.014,
-                "m_cameraOffsetY": 1375.37,
-                "m_cameraOffsetZ": -4175.799,
+                "m_cameraOffsetX": -5330.743,
+                "m_cameraOffsetY": -3179.019,
+                "m_cameraOffsetZ": -1601.918,
                 "m_pitch": 0.15,
-                "m_yaw": 2.463042,
+                "m_yaw": -2.569202,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -2729,7 +2732,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "HG_StandIn_Sinbad_01_Persona",
+                "m_personaName": "HG-SINBAD-NPC02_B_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -2741,14 +2744,14 @@
                 "m_soundFile": "",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1452177,
+                "m_actorTemplateID": 1452206,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 3262.967,
-                "m_cameraOffsetY": 758.521,
-                "m_cameraOffsetZ": -4368.479,
+                "m_cameraOffsetX": -3281.131,
+                "m_cameraOffsetY": 1.807,
+                "m_cameraOffsetZ": -4287.122,
                 "m_pitch": 0.15,
-                "m_yaw": -1.973209,
+                "m_yaw": -2.098018,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -2840,7 +2843,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_Sinbad_01"
+                ]
               }
             ]
           }
@@ -2919,7 +2925,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int03",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_IronSultan_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2951,7 +2960,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int03",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_IronSultan_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2983,7 +2995,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int03",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_IronSultan_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3015,7 +3030,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int03",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_IronSultan_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3047,7 +3065,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int03",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_IronSultan_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3079,7 +3100,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int03",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_IronSultan_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3111,7 +3135,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int03",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_IronSultan_01 instance"
+                ]
               }
             ]
           }
@@ -3690,198 +3717,6 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "You are late!",
-                "m_picture": "",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1452179,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -5919.44,
-                "m_cameraOffsetY": -9822.787,
-                "m_cameraOffsetZ": -926.284,
-                "m_pitch": 0.15,
-                "m_yaw": 2.646901,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int03",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "HG_StandIn_IronSultan_01_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "Clever, but that is why I have a Golden Dragon!",
-                "m_picture": "",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1452179,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -5919.44,
-                "m_cameraOffsetY": -9822.787,
-                "m_cameraOffsetZ": -926.284,
-                "m_pitch": 0.15,
-                "m_yaw": 2.646901,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int03",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "HG_StandIn_IronSultan_01_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "Time to strike while the Iron Sultan is hot!",
-                "m_picture": "",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1452179,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -5919.44,
-                "m_cameraOffsetY": -9822.787,
-                "m_cameraOffsetZ": -926.284,
-                "m_pitch": 0.15,
-                "m_yaw": 2.646901,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int03",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "HG_StandIn_IronSultan_01_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "I am METAL!",
-                "m_picture": "",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1452179,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -5919.44,
-                "m_cameraOffsetY": -9822.787,
-                "m_cameraOffsetZ": -926.284,
-                "m_pitch": 0.15,
-                "m_yaw": 2.646901,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int03",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "HG_StandIn_IronSultan_01_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "This one goes up to eleven!",
-                "m_picture": "",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1452179,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -5919.44,
-                "m_cameraOffsetY": -9822.787,
-                "m_cameraOffsetZ": -926.284,
-                "m_pitch": 0.15,
-                "m_yaw": 2.646901,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int03",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "HG_StandIn_IronSultan_01_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "Heavy fists of lead, fill my victims full of dread!",
-                "m_picture": "",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1452179,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -5919.44,
-                "m_cameraOffsetY": -9822.787,
-                "m_cameraOffsetZ": -926.284,
-                "m_pitch": 0.15,
-                "m_yaw": 2.646901,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int03",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "HG_StandIn_IronSultan_01_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
                 "m_dialog": "WizQst164B67_00000041",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Golem_IronSultan_A_MOB.dds",
                 "m_soundFile": "",
@@ -3903,7 +3738,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int03",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_IronSultan_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3935,7 +3773,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int03",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_IronSultan_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3967,7 +3808,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int03",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_IronSultan_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3999,7 +3843,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int03",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_IronSultan_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -4031,7 +3878,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int03",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_IronSultan_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -4063,7 +3913,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int03",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_IronSultan_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -4095,7 +3948,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int03",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_IronSultan_01 instance"
+                ]
               }
             ]
           }

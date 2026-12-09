@@ -332,11 +332,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 2135.675,
-                "m_cameraOffsetY": 7786.072,
-                "m_cameraOffsetZ": 187.165,
+                "m_cameraOffsetX": -1836.466,
+                "m_cameraOffsetY": 14709.108,
+                "m_cameraOffsetZ": 325.668,
                 "m_pitch": 0.15,
-                "m_yaw": -0.517824,
+                "m_yaw": 2.801066,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -345,7 +345,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I02_LagoonPipeline",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Freddie_Tiddalik instance",
+                  "WL-StandIn-JudgeRozzer instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -364,11 +368,11 @@
                 "m_actorTemplateID": 1608304,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1141.913,
-                "m_cameraOffsetY": 15231.864,
-                "m_cameraOffsetZ": 325.669,
+                "m_cameraOffsetX": 832.563,
+                "m_cameraOffsetY": 1944.142,
+                "m_cameraOffsetZ": 168.108,
                 "m_pitch": 0.15,
-                "m_yaw": 2.581332,
+                "m_yaw": -2.494321,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -377,7 +381,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I02_LagoonPipeline",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Freddie_Tiddalik instance",
+                  "WL-StandIn-JudgeRozzer instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -396,11 +404,11 @@
                 "m_actorTemplateID": 1608304,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1141.913,
-                "m_cameraOffsetY": 15231.864,
-                "m_cameraOffsetZ": 325.669,
+                "m_cameraOffsetX": 832.563,
+                "m_cameraOffsetY": 1944.142,
+                "m_cameraOffsetZ": 168.108,
                 "m_pitch": 0.15,
-                "m_yaw": 2.581332,
+                "m_yaw": -2.494321,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -409,7 +417,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I02_LagoonPipeline",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Freddie_Tiddalik instance",
+                  "WL-StandIn-JudgeRozzer instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -428,11 +440,11 @@
                 "m_actorTemplateID": 1608304,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1141.913,
-                "m_cameraOffsetY": 15231.864,
-                "m_cameraOffsetZ": 325.669,
+                "m_cameraOffsetX": 832.563,
+                "m_cameraOffsetY": 1944.142,
+                "m_cameraOffsetZ": 168.108,
                 "m_pitch": 0.15,
-                "m_yaw": 2.581332,
+                "m_yaw": -2.494321,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -441,7 +453,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I02_LagoonPipeline",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Freddie_Tiddalik instance",
+                  "WL-StandIn-JudgeRozzer instance"
+                ]
               }
             ]
           }

@@ -71,7 +71,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_OldOnesOffice02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-BabaYaga"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -103,7 +106,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_OldOnesOffice02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-BabaYaga"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -135,7 +141,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_OldOnesOffice02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-BabaYaga"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -167,7 +176,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_OldOnesOffice02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-BabaYaga"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -199,7 +211,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_OldOnesOffice02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-BabaYaga"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -231,7 +246,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_OldOnesOffice02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-BabaYaga"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -263,7 +281,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_OldOnesOffice02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-BabaYaga"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -295,7 +316,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_OldOnesOffice02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-BabaYaga"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -327,7 +351,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_OldOnesOffice02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-BabaYaga"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -359,7 +386,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_OldOnesOffice02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-BabaYaga"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -391,7 +421,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_OldOnesOffice02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-BabaYaga"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -423,7 +456,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_OldOnesOffice02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-BabaYaga"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -455,7 +491,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_OldOnesOffice02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-BabaYaga"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -487,7 +526,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_OldOnesOffice02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-BabaYaga"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -519,7 +561,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_OldOnesOffice02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-BabaYaga"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -551,7 +596,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_OldOnesOffice02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-BabaYaga"
+                ]
               }
             ]
           }
@@ -1405,7 +1453,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z04_Pyramid",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-TheSelene_Room3"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1437,7 +1488,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z04_Pyramid",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-TheSelene_Room3"
+                ]
               }
             ]
           }

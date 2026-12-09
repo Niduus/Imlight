@@ -234,11 +234,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 12115.85,
-                "m_cameraOffsetY": 12735.62,
+                "m_cameraOffsetX": -108.045,
+                "m_cameraOffsetY": 861.111,
                 "m_cameraOffsetZ": 160.0,
                 "m_pitch": 0.15,
-                "m_yaw": 0.0,
+                "m_yaw": -0.113002,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -344,7 +344,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/WC_DarkCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC_StandIn_RosieIronHeart instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -376,7 +379,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/WC_DarkCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC_StandIn_RosieIronHeart instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -408,7 +414,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/WC_DarkCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC_StandIn_RosieIronHeart instance"
+                ]
               }
             ]
           }
@@ -506,7 +515,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/WC_DarkCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC_StandIn_GarrickGoldenHawk instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -538,7 +550,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/WC_DarkCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC_StandIn_GarrickGoldenHawk instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -570,7 +585,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/WC_DarkCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC_StandIn_GarrickGoldenHawk instance"
+                ]
               }
             ]
           }

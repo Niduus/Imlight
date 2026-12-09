@@ -287,7 +287,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_WitchsTreehouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta-02"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -319,7 +322,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_WitchsTreehouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta-02"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -351,7 +357,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_WitchsTreehouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta-02"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -383,7 +392,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_WitchsTreehouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta-02"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -415,7 +427,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_WitchsTreehouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta-02"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -447,7 +462,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_WitchsTreehouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta-02"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -479,7 +497,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_WitchsTreehouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta-02"
+                ]
               }
             ]
           }

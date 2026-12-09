@@ -310,9 +310,9 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "WizQst171684_00000000",
+                "m_dialog": "WizQst171684_00000003",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Fairy_FarmerF_A_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/FarmerEsther_003_09.mp3",
+                "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/FarmerEsther_003_10.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1513080,
@@ -489,28 +489,6 @@
             "m_dialog": "WizQst171684_00000002",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Fairy_FarmerF_A_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/FarmerEsther_003_08.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 1513080,
-            "m_cameraName": ""
-          }
-        ]
-      },
-      {
-        "m_dialogTag": "Complete",
-        "m_dialogEntries": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KM-FARM-NPC02_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": null,
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_requirements": null,
-            "m_dialog": "WizQst171684_00000003",
-            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Fairy_FarmerF_A_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/FarmerEsther_003_10.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1513080,

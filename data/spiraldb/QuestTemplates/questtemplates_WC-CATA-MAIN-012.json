@@ -90,38 +90,6 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "WizQst16272F_00000000",
-                "m_picture": "GUI/NpcPortraits/Druid_GhostF_A_NPC.dds",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1451817,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1938.988,
-                "m_cameraOffsetY": -15015.104,
-                "m_cameraOffsetZ": -1188.513,
-                "m_pitch": 0.15,
-                "m_yaw": 1.492598,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "WizardCity/WC_Streets/WC_Catacombs_B",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "WC-CATA-NPC011_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
                 "m_dialog": "WizQst16272F_00000007",
                 "m_picture": "GUI/NpcPortraits/Druid_GhostF_A_NPC.dds",
                 "m_soundFile": "",
@@ -277,7 +245,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_Avalon",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR_StandIn_CrannocDorcha01 instance"
+                ]
               }
             ]
           }
@@ -371,7 +342,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_Valencia_B",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC_StandIn_Satharilith instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -403,7 +377,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_Valencia_B",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC_StandIn_Satharilith instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -435,7 +412,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_Valencia_B",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC_StandIn_Satharilith instance"
+                ]
               }
             ]
           }
@@ -481,7 +461,81 @@
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
       "m_requiresMagicWeavingSchool": "",
-      "m_behaviors": []
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "WC-CATA-NPC011_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst16272F_00000008",
+                "m_picture": "GUI/NpcPortraits/Druid_GhostF_A_NPC.dds",
+                "m_soundFile": "",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1451817,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 9.975,
+                "m_cameraOffsetY": 500.303,
+                "m_cameraOffsetZ": 153.661,
+                "m_pitch": 0.15,
+                "m_yaw": 3.000826,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_RealityEdge",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "WC-CATA-NPC011_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst16272F_00000009",
+                "m_picture": "GUI/NpcPortraits/Druid_GhostF_A_NPC.dds",
+                "m_soundFile": "",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1451817,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 9.975,
+                "m_cameraOffsetY": 500.303,
+                "m_cameraOffsetZ": 153.661,
+                "m_pitch": 0.15,
+                "m_yaw": 3.000826,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_RealityEdge",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
@@ -532,81 +586,7 @@
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
       "m_requiresMagicWeavingSchool": "",
-      "m_behaviors": [],
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": [
-          {
-            "m_dialogTag": "Completion",
-            "m_dialogEntries": [
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "WC-CATA-NPC011_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst16272F_00000008",
-                "m_picture": "GUI/NpcPortraits/Druid_GhostF_A_NPC.dds",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1451817,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1938.988,
-                "m_cameraOffsetY": -15015.104,
-                "m_cameraOffsetZ": -1188.513,
-                "m_pitch": 0.15,
-                "m_yaw": 1.492598,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "WizardCity/WC_Streets/WC_Catacombs_B",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "WC-CATA-NPC011_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst16272F_00000009",
-                "m_picture": "GUI/NpcPortraits/Druid_GhostF_A_NPC.dds",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1451817,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1938.988,
-                "m_cameraOffsetY": -15015.104,
-                "m_cameraOffsetZ": -1188.513,
-                "m_pitch": 0.15,
-                "m_yaw": 1.492598,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "WizardCity/WC_Streets/WC_Catacombs_B",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              }
-            ]
-          }
-        ]
-      }
+      "m_behaviors": []
     },
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",

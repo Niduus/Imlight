@@ -40,144 +40,7 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": [
-          {
-            "m_dialogTag": "Completion",
-            "m_dialogEntries": [
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "",
-                "m_nameOverride": "Suppressed Memory",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst1ABBCF_00000040",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Squid_Whiplash_B_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Suppressed_Memory_NV-PreAH_001.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 0,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -224.06,
-                "m_cameraOffsetY": -1805.34,
-                "m_cameraOffsetZ": 160.472,
-                "m_pitch": 0.15,
-                "m_yaw": -0.443974,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Novus/Interiors/NV_Z08_OldOneMemories",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "",
-                "m_nameOverride": "Brain Fog",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst1ABBCF_00000041",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Brain_Fog_A_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Brain_Fog_A_NV-PreAH_001.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 0,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -224.06,
-                "m_cameraOffsetY": -1805.34,
-                "m_cameraOffsetZ": 160.472,
-                "m_pitch": 0.15,
-                "m_yaw": -0.443974,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Novus/Interiors/NV_Z08_OldOneMemories",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "",
-                "m_nameOverride": "Brain Fog",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst1ABBCF_00000042",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Brain_Fog_A_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Brain_Fog_B_NV-PreAH_001.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 0,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -224.06,
-                "m_cameraOffsetY": -1805.34,
-                "m_cameraOffsetZ": 160.472,
-                "m_pitch": 0.15,
-                "m_yaw": -0.443974,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Novus/Interiors/NV_Z08_OldOneMemories",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "NV-DEstate-NPC26_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst1ABBCF_00000043",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Khrulhu_Dasein_C_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Dasein_NV-PreAH_007.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1634002,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -224.06,
-                "m_cameraOffsetY": -1805.34,
-                "m_cameraOffsetZ": 160.472,
-                "m_pitch": 0.15,
-                "m_yaw": -0.443974,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Novus/Interiors/NV_Z08_OldOneMemories",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              }
-            ]
-          }
-        ]
-      },
+      "m_dialogList": null,
       "m_noQuestHelper": false,
       "m_destinationZone": "Novus/Interiors/NV_Z08_OldOneMemories",
       "m_locationName": "Dasein Estate",
@@ -219,7 +82,164 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "",
+                "m_nameOverride": "Suppressed Memory",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1ABBCF_00000040",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Squid_Whiplash_B_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Suppressed_Memory_NV-PreAH_001.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 0,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 63.787,
+                "m_cameraOffsetY": -12279.92,
+                "m_cameraOffsetZ": 159.808,
+                "m_pitch": 0.15,
+                "m_yaw": 3.141592,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Novus/Interiors/NV_Z08_OldOneMemories",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-AH-StandIn-SuppressedMemory_03",
+                  "LM-StandIn-BrainFog_01",
+                  "NV-StandIn-Dasein-01"
+                ]
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "",
+                "m_nameOverride": "Brain Fog",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1ABBCF_00000041",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Brain_Fog_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Brain_Fog_A_NV-PreAH_001.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 0,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 253.793,
+                "m_cameraOffsetY": -2598.692,
+                "m_cameraOffsetZ": 160.472,
+                "m_pitch": 0.15,
+                "m_yaw": -2.546384,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Novus/Interiors/NV_Z08_OldOneMemories",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-AH-StandIn-SuppressedMemory_03",
+                  "LM-StandIn-BrainFog_01",
+                  "NV-StandIn-Dasein-01"
+                ]
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "",
+                "m_nameOverride": "Brain Fog",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1ABBCF_00000042",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Brain_Fog_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Brain_Fog_B_NV-PreAH_001.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 0,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 253.793,
+                "m_cameraOffsetY": -2598.692,
+                "m_cameraOffsetZ": 160.472,
+                "m_pitch": 0.15,
+                "m_yaw": -2.546384,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Novus/Interiors/NV_Z08_OldOneMemories",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-AH-StandIn-SuppressedMemory_03",
+                  "LM-StandIn-BrainFog_01",
+                  "NV-StandIn-Dasein-01"
+                ]
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "NV-DEstate-NPC26_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1ABBCF_00000043",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Khrulhu_Dasein_C_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Dasein_NV-PreAH_007.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1634002,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -224.06,
+                "m_cameraOffsetY": -1805.34,
+                "m_cameraOffsetZ": 160.472,
+                "m_pitch": 0.15,
+                "m_yaw": -0.443974,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Novus/Interiors/NV_Z08_OldOneMemories",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-AH-StandIn-SuppressedMemory_03",
+                  "LM-StandIn-BrainFog_01",
+                  "NV-StandIn-Dasein-01"
+                ]
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Novus/Interiors/NV_Z08_OldOneMemories",
       "m_locationName": "Old Ones Memories",
@@ -1425,7 +1445,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_Magicks_Hall",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-IoneVirga-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1457,7 +1480,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_Magicks_Hall",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-IoneVirga-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1489,7 +1515,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_Magicks_Hall",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-IoneVirga-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1508,11 +1537,11 @@
                 "m_actorTemplateID": 1717143,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 27.083,
-                "m_cameraOffsetY": -558.313,
-                "m_cameraOffsetZ": 185.752,
+                "m_cameraOffsetX": 98.637,
+                "m_cameraOffsetY": 70.663,
+                "m_cameraOffsetZ": 173.643,
                 "m_pitch": 0.15,
-                "m_yaw": 2.981243,
+                "m_yaw": 2.996579,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1521,7 +1550,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_Magicks_Hall",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-IoneVirga-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1540,11 +1572,11 @@
                 "m_actorTemplateID": 1717143,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 27.083,
-                "m_cameraOffsetY": -558.313,
-                "m_cameraOffsetZ": 185.752,
+                "m_cameraOffsetX": 98.637,
+                "m_cameraOffsetY": 70.663,
+                "m_cameraOffsetZ": 173.643,
                 "m_pitch": 0.15,
-                "m_yaw": 2.981243,
+                "m_yaw": 2.996579,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1553,7 +1585,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_Magicks_Hall",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-IoneVirga-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1585,7 +1620,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_Magicks_Hall",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-IoneVirga-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1617,7 +1655,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_Magicks_Hall",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-IoneVirga-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1649,7 +1690,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_Magicks_Hall",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-IoneVirga-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1668,11 +1712,11 @@
                 "m_actorTemplateID": 1717143,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 27.083,
-                "m_cameraOffsetY": -558.313,
-                "m_cameraOffsetZ": 185.752,
+                "m_cameraOffsetX": 98.637,
+                "m_cameraOffsetY": 70.663,
+                "m_cameraOffsetZ": 173.643,
                 "m_pitch": 0.15,
-                "m_yaw": 2.981243,
+                "m_yaw": 2.996579,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1681,7 +1725,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_Magicks_Hall",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-IoneVirga-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1713,7 +1760,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_Magicks_Hall",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-IoneVirga-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1745,7 +1795,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_Magicks_Hall",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-IoneVirga-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1777,7 +1830,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_Magicks_Hall",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-IoneVirga-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1796,11 +1852,11 @@
                 "m_actorTemplateID": 1717143,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 27.083,
-                "m_cameraOffsetY": -558.313,
-                "m_cameraOffsetZ": 185.752,
+                "m_cameraOffsetX": 98.637,
+                "m_cameraOffsetY": 70.663,
+                "m_cameraOffsetZ": 173.643,
                 "m_pitch": 0.15,
-                "m_yaw": 2.981243,
+                "m_yaw": 2.996579,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1809,7 +1865,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_Magicks_Hall",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-IoneVirga-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1828,11 +1887,11 @@
                 "m_actorTemplateID": 1717143,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 27.083,
-                "m_cameraOffsetY": -558.313,
-                "m_cameraOffsetZ": 185.752,
+                "m_cameraOffsetX": 98.637,
+                "m_cameraOffsetY": 70.663,
+                "m_cameraOffsetZ": 173.643,
                 "m_pitch": 0.15,
-                "m_yaw": 2.981243,
+                "m_yaw": 2.996579,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1841,7 +1900,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_Magicks_Hall",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-IoneVirga-01"
+                ]
               }
             ]
           }

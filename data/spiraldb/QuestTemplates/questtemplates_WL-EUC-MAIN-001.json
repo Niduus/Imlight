@@ -71,7 +71,10 @@
                 "m_cameraZoneName": "Wallaru/WL_Z07_EucalyptusForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-DropBear instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -90,11 +93,11 @@
                 "m_actorTemplateID": 1594218,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 7640.967,
-                "m_cameraOffsetY": -2344.917,
-                "m_cameraOffsetZ": 1042.979,
+                "m_cameraOffsetX": -173.232,
+                "m_cameraOffsetY": -1919.934,
+                "m_cameraOffsetZ": 864.178,
                 "m_pitch": 0.15,
-                "m_yaw": 0.0,
+                "m_yaw": -2.25146,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -103,7 +106,10 @@
                 "m_cameraZoneName": "Wallaru/WL_Z07_EucalyptusForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-DropBear instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -135,7 +141,10 @@
                 "m_cameraZoneName": "Wallaru/WL_Z07_EucalyptusForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-DropBear instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -167,7 +176,10 @@
                 "m_cameraZoneName": "Wallaru/WL_Z07_EucalyptusForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-DropBear instance"
+                ]
               }
             ]
           }

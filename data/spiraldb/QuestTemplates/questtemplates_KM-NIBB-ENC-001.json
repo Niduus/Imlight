@@ -76,7 +76,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z05_PumpRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_HazmattHamster_Room1_1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -108,7 +111,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z05_PumpRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_HazmattHamster_Room1_1"
+                ]
               }
             ]
           }
@@ -191,7 +197,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z05_PumpRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_HazmattHamster_Room1_1"
+                ]
               }
             ]
           }
@@ -315,7 +324,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z05_PumpRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_HazmattHamster_Room1_1"
+                ]
               }
             ]
           }

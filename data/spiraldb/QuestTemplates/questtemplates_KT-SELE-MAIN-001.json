@@ -352,7 +352,10 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z02I06_RuinedBuilding",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-Mellori instance"
+                ]
               }
             ]
           }

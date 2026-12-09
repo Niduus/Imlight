@@ -71,7 +71,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05_Cloud_K9",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-DischargeSoldier",
+                  "KT-StandIn-KnightErrant"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -103,7 +107,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05_Cloud_K9",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-DischargeSoldier",
+                  "KT-StandIn-KnightErrant"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -135,7 +143,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05_Cloud_K9",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-DischargeSoldier",
+                  "KT-StandIn-KnightErrant"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -167,7 +179,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05_Cloud_K9",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-DischargeSoldier",
+                  "KT-StandIn-KnightErrant"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -199,7 +215,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05_Cloud_K9",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-DischargeSoldier",
+                  "KT-StandIn-KnightErrant"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -231,7 +251,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05_Cloud_K9",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-DischargeSoldier",
+                  "KT-StandIn-KnightErrant"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -263,7 +287,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05_Cloud_K9",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-DischargeSoldier",
+                  "KT-StandIn-KnightErrant"
+                ]
               }
             ]
           }
@@ -341,7 +369,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05_Cloud_K9",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-DischargeSoldier",
+                  "KT-StandIn-KnightErrant"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -373,7 +405,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05_Cloud_K9",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-DischargeSoldier",
+                  "KT-StandIn-KnightErrant"
+                ]
               }
             ]
           }
@@ -452,7 +488,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z07_PitOfGorn",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-GornHitsWSticks",
+                  "KT-StandIn-Pork"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -484,7 +524,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z07_PitOfGorn",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-GornHitsWSticks",
+                  "KT-StandIn-Pork"
+                ]
               }
             ]
           }
@@ -541,230 +585,6 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "Sticks and stones won't break these bones.",
-                "m_picture": "",
-                "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Gorn_Hits-With-Sticks_KT-SELE_002.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1634415,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -432.359,
-                "m_cameraOffsetY": -43.573,
-                "m_cameraOffsetZ": -62.0,
-                "m_pitch": 0.15,
-                "m_yaw": -0.114186,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z07_PitOfGorn",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KT-SE-Pork_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "But I can... with some preparation.",
-                "m_picture": "",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1656132,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -0.569,
-                "m_cameraOffsetY": -1130.429,
-                "m_cameraOffsetZ": -62.017,
-                "m_pitch": 0.15,
-                "m_yaw": 3.039375,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z07_PitOfGorn",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KT-SE-Pork_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "Hold your ground, Wizard, I'll think of something.",
-                "m_picture": "",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1656132,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -0.569,
-                "m_cameraOffsetY": -1130.429,
-                "m_cameraOffsetZ": -62.017,
-                "m_pitch": 0.15,
-                "m_yaw": 3.039375,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z07_PitOfGorn",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KT-SE-Pork_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "Wizard, I need a Life Pip, quick!",
-                "m_picture": "",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1656132,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -0.569,
-                "m_cameraOffsetY": -1130.429,
-                "m_cameraOffsetZ": -62.017,
-                "m_pitch": 0.15,
-                "m_yaw": 3.039375,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z07_PitOfGorn",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KT-SE-Pork_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "Fire Pip incoming... right?",
-                "m_picture": "",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1656132,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -0.569,
-                "m_cameraOffsetY": -1130.429,
-                "m_cameraOffsetZ": -62.017,
-                "m_pitch": 0.15,
-                "m_yaw": 3.039375,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z07_PitOfGorn",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KT-SE-Pork_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "Just a little Ice Pip to top this off.",
-                "m_picture": "",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1656132,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -0.569,
-                "m_cameraOffsetY": -1130.429,
-                "m_cameraOffsetZ": -62.017,
-                "m_pitch": 0.15,
-                "m_yaw": 3.039375,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z07_PitOfGorn",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KT-SE-Pork_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "And now... try these sticks and stones, Gorn!",
-                "m_picture": "",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1656132,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -0.569,
-                "m_cameraOffsetY": -1130.429,
-                "m_cameraOffsetZ": -62.017,
-                "m_pitch": 0.15,
-                "m_yaw": 3.039375,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z07_PitOfGorn",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KT-StandIn-GornHitsWSticks_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
                 "m_dialog": "WizQst18F06B_00000019",
                 "m_picture": "GUI/NpcPortraits/Portrait_Tritops_Warrior_I_MOB.dds",
                 "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Gorn_Hits-With-Sticks_KT-SELE_003.mp3",
@@ -786,7 +606,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z07_PitOfGorn",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-GornHitsWSticks"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -818,7 +641,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z07_PitOfGorn",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-GornHitsWSticks"
+                ]
               }
             ]
           }

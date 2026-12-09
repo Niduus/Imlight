@@ -139,7 +139,10 @@
                 "m_cameraZoneName": "Khrysalis/Interiors/KM_ShrimpHideout_01",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KR_StandIn_DyvimWhiteHart instance"
+                ]
               }
             ]
           }
@@ -229,7 +232,11 @@
                 "m_cameraZoneName": "Khrysalis/Interiors/KM_ShrimpHideout_02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KR_StandIn_DyvimWhiteHart instance",
+                  "KR_StandIn_ScarletShrimpernel instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -261,7 +268,11 @@
                 "m_cameraZoneName": "Khrysalis/Interiors/KM_ShrimpHideout_02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KR_StandIn_DyvimWhiteHart instance",
+                  "KR_StandIn_ScarletShrimpernel instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -293,7 +304,11 @@
                 "m_cameraZoneName": "Khrysalis/Interiors/KM_ShrimpHideout_02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KR_StandIn_DyvimWhiteHart instance",
+                  "KR_StandIn_ScarletShrimpernel instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -325,7 +340,11 @@
                 "m_cameraZoneName": "Khrysalis/Interiors/KM_ShrimpHideout_02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KR_StandIn_DyvimWhiteHart instance",
+                  "KR_StandIn_ScarletShrimpernel instance"
+                ]
               }
             ]
           }

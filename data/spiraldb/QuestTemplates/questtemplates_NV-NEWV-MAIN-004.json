@@ -96,11 +96,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 7089.085,
-                "m_cameraOffsetY": -2878.214,
-                "m_cameraOffsetZ": -188.695,
+                "m_cameraOffsetX": 7998.849,
+                "m_cameraOffsetY": -8147.123,
+                "m_cameraOffsetZ": -748.04,
                 "m_pitch": 0.15,
-                "m_yaw": -2.321975,
+                "m_yaw": 2.447843,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -109,7 +109,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_I06_Mine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-DogOfWar02 instance"
+                ]
               }
             ]
           }
@@ -190,7 +193,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_I06_Mine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-Timothy instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -222,7 +228,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_I06_Mine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-Timothy instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -254,7 +263,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_I06_Mine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-Timothy instance"
+                ]
               }
             ]
           }

@@ -29,9 +29,12 @@ internal sealed partial class ZoneTriggerSupervisor {
     // Spawners that start switched off and that no trigger of this room switches on (read once when the room loads).
     private readonly List<SpawnObject> _sleepingSpawners = [];
     private readonly HashSet<ulong> _sleepingSpawnersWoken = [];
+    // Creatures a spawner of this room already brings out from the start, or when a trigger switches it on.
+    private readonly HashSet<ulong> _awakeCreatures = [];
 
     private void NoteSleepingSpawners(IEnumerable<SpawnObject> spawners, IEnumerable<Trigger> triggers) {
         _sleepingSpawners.Clear();
+        _awakeCreatures.Clear();
         try {
             var switchedOnByTriggers = new HashSet<ulong>();
             var switchedOffByTriggers = new HashSet<ulong>();
@@ -59,6 +62,9 @@ internal sealed partial class ZoneTriggerSupervisor {
             foreach (var spawner in spawners ?? []) {
                 if (spawner is { m_active: false, m_spawnList.Count: > 0 } && !spawnedByTriggers.Contains(spawner.m_id.Full)) {
                     _sleepingSpawners.Add(spawner);
+                }
+                else if (spawner?.m_spawnList is { } list && (spawner.m_active || switchedOnByTriggers.Contains(spawner.m_id.Full))) {
+                    _awakeCreatures.UnionWith(list.Select(i => i?.m_objectInfo?.m_templateID.Full ?? 0).Where(t => t != 0));
                 }
             }
         }
@@ -96,7 +102,9 @@ internal sealed partial class ZoneTriggerSupervisor {
 
                 var templates = spawner.m_spawnList.Select(i => i?.m_objectInfo?.m_templateID.Full ?? 0).Where(t => t != 0).ToList();
                 var step = steps.FirstOrDefault(s => templates.Any(t => CreatureCounts(s.Goal, t)));
-                if (step.Goal is null || CopyOfWokenSpawner(spawner, templates)) {
+                // The room brings this creature out already: Dundara's Tunnel's Boss and Minion spawners do its Kangaroo
+                // Bushwhackers, and its switched-off "Pop" spawners woken too stood six in one room (MoMi, 2026-12-09).
+                if (step.Goal is null || CopyOfWokenSpawner(spawner, templates) || templates.All(_awakeCreatures.Contains)) {
                     continue;
                 }
 

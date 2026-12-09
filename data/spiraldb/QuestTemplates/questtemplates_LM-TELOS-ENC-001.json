@@ -105,11 +105,11 @@
                 "m_actorTemplateID": 1524833,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 10475.986,
-                "m_cameraOffsetY": -67.681,
+                "m_cameraOffsetX": -2285.393,
+                "m_cameraOffsetY": 180.97,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -1.238287,
+                "m_yaw": 0.961348,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -118,7 +118,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I10_BassChamber",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam instance",
+                  "LM_Standin_BuckGordon_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -150,7 +154,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I10_BassChamber",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam instance",
+                  "LM_Standin_BuckGordon_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -169,11 +177,11 @@
                 "m_actorTemplateID": 1524833,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 10475.986,
-                "m_cameraOffsetY": -67.681,
+                "m_cameraOffsetX": -2285.393,
+                "m_cameraOffsetY": 180.97,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -1.238287,
+                "m_yaw": 0.961348,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -182,7 +190,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I10_BassChamber",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam instance",
+                  "LM_Standin_BuckGordon_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -201,11 +213,11 @@
                 "m_actorTemplateID": 1524833,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 10475.986,
-                "m_cameraOffsetY": -67.681,
+                "m_cameraOffsetX": -2285.393,
+                "m_cameraOffsetY": 180.97,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -1.238287,
+                "m_yaw": 0.961348,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -214,7 +226,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I10_BassChamber",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam instance",
+                  "LM_Standin_BuckGordon_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -246,7 +262,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I10_BassChamber",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam instance",
+                  "LM_Standin_BuckGordon_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -265,11 +285,11 @@
                 "m_actorTemplateID": 1524833,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 10475.986,
-                "m_cameraOffsetY": -67.681,
+                "m_cameraOffsetX": -2285.393,
+                "m_cameraOffsetY": 180.97,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -1.238287,
+                "m_yaw": 0.961348,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -278,7 +298,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I10_BassChamber",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam instance",
+                  "LM_Standin_BuckGordon_01"
+                ]
               }
             ]
           }
@@ -362,7 +386,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I10_BassChamber",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -394,7 +421,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I10_BassChamber",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -426,7 +456,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I10_BassChamber",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -458,7 +491,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I10_BassChamber",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -490,7 +526,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I10_BassChamber",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam instance"
+                ]
               }
             ]
           }
@@ -573,7 +612,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I10_BassChamber",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -605,7 +647,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I10_BassChamber",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -637,7 +682,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I10_BassChamber",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam instance"
+                ]
               }
             ]
           }

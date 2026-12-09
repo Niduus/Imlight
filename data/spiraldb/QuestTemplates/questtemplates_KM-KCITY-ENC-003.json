@@ -63,11 +63,11 @@
                 "m_actorTemplateID": 1513171,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -281.646,
-                "m_cameraOffsetY": -3.991,
-                "m_cameraOffsetZ": 160.007,
+                "m_cameraOffsetX": 400.763,
+                "m_cameraOffsetY": 6.659,
+                "m_cameraOffsetZ": 159.712,
                 "m_pitch": 0.15,
-                "m_yaw": 1.560092,
+                "m_yaw": 1.150935,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -76,7 +76,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_GingerbreadRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Taskmaster instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -108,7 +111,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_GingerbreadRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Taskmaster instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -127,11 +133,11 @@
                 "m_actorTemplateID": 1513171,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -281.646,
-                "m_cameraOffsetY": -3.991,
-                "m_cameraOffsetZ": 160.007,
+                "m_cameraOffsetX": 400.763,
+                "m_cameraOffsetY": 6.659,
+                "m_cameraOffsetZ": 159.712,
                 "m_pitch": 0.15,
-                "m_yaw": 1.560092,
+                "m_yaw": 1.150935,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -140,7 +146,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_GingerbreadRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Taskmaster instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -172,7 +181,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_GingerbreadRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Taskmaster instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -191,11 +203,11 @@
                 "m_actorTemplateID": 1513171,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -281.646,
-                "m_cameraOffsetY": -3.991,
-                "m_cameraOffsetZ": 160.007,
+                "m_cameraOffsetX": 400.763,
+                "m_cameraOffsetY": 6.659,
+                "m_cameraOffsetZ": 159.712,
                 "m_pitch": 0.15,
-                "m_yaw": 1.560092,
+                "m_yaw": 1.150935,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -204,7 +216,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_GingerbreadRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Taskmaster instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -236,7 +251,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_GingerbreadRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Taskmaster instance"
+                ]
               }
             ]
           }
@@ -291,7 +309,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM_StandIn_Samantha_02_Persona",
+                "m_personaName": "KM_StandIn_Samantha_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -303,14 +321,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Samantha_003_22.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1513167,
+                "m_actorTemplateID": 1513165,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -184.003,
-                "m_cameraOffsetY": -2411.829,
-                "m_cameraOffsetZ": 159.712,
+                "m_cameraOffsetX": 760.851,
+                "m_cameraOffsetY": 289.75,
+                "m_cameraOffsetZ": 160.014,
                 "m_pitch": 0.15,
-                "m_yaw": -0.328677,
+                "m_yaw": 1.541557,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -319,11 +337,14 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_GingerbreadRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Samantha instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM_StandIn_Samantha_02_Persona",
+                "m_personaName": "KM_StandIn_Samantha_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -335,14 +356,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Samantha_003_23.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1513167,
+                "m_actorTemplateID": 1513165,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -184.003,
-                "m_cameraOffsetY": -2411.829,
-                "m_cameraOffsetZ": 159.712,
+                "m_cameraOffsetX": 760.851,
+                "m_cameraOffsetY": 289.75,
+                "m_cameraOffsetZ": 160.014,
                 "m_pitch": 0.15,
-                "m_yaw": -0.328677,
+                "m_yaw": 1.541557,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -351,11 +372,14 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_GingerbreadRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Samantha instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM_StandIn_Samantha_02_Persona",
+                "m_personaName": "KM_StandIn_Samantha_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -367,14 +391,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Samantha_003_24.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1513167,
+                "m_actorTemplateID": 1513165,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -184.003,
-                "m_cameraOffsetY": -2411.829,
-                "m_cameraOffsetZ": 159.712,
+                "m_cameraOffsetX": 760.851,
+                "m_cameraOffsetY": 289.75,
+                "m_cameraOffsetZ": 160.014,
                 "m_pitch": 0.15,
-                "m_yaw": -0.328677,
+                "m_yaw": 1.541557,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -383,11 +407,14 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_GingerbreadRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Samantha instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM_StandIn_Samantha_02_Persona",
+                "m_personaName": "KM_StandIn_Samantha_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -399,14 +426,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Samantha_003_25.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1513167,
+                "m_actorTemplateID": 1513165,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -184.003,
-                "m_cameraOffsetY": -2411.829,
-                "m_cameraOffsetZ": 159.712,
+                "m_cameraOffsetX": 760.851,
+                "m_cameraOffsetY": 289.75,
+                "m_cameraOffsetZ": 160.014,
                 "m_pitch": 0.15,
-                "m_yaw": -0.328677,
+                "m_yaw": 1.541557,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -415,7 +442,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_GingerbreadRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Samantha instance"
+                ]
               }
             ]
           }
@@ -486,11 +516,11 @@
                 "m_actorTemplateID": 1513171,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -281.646,
-                "m_cameraOffsetY": -3.991,
-                "m_cameraOffsetZ": 160.007,
+                "m_cameraOffsetX": 400.763,
+                "m_cameraOffsetY": 6.659,
+                "m_cameraOffsetZ": 159.712,
                 "m_pitch": 0.15,
-                "m_yaw": 1.560092,
+                "m_yaw": 1.150935,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -499,7 +529,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_GingerbreadRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Samantha instance",
+                  "KM_StandIn_Taskmaster instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -518,11 +552,11 @@
                 "m_actorTemplateID": 1513171,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -281.646,
-                "m_cameraOffsetY": -3.991,
-                "m_cameraOffsetZ": 160.007,
+                "m_cameraOffsetX": 400.763,
+                "m_cameraOffsetY": 6.659,
+                "m_cameraOffsetZ": 159.712,
                 "m_pitch": 0.15,
-                "m_yaw": 1.560092,
+                "m_yaw": 1.150935,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -531,7 +565,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_GingerbreadRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Samantha instance",
+                  "KM_StandIn_Taskmaster instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -563,7 +601,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_GingerbreadRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Samantha instance",
+                  "KM_StandIn_Taskmaster instance"
+                ]
               }
             ]
           }
@@ -629,7 +671,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM_StandIn_Samantha_02_Persona",
+                "m_personaName": "KM_StandIn_Samantha_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -641,14 +683,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Samantha_003_27.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1513167,
+                "m_actorTemplateID": 1513165,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -184.003,
-                "m_cameraOffsetY": -2411.829,
-                "m_cameraOffsetZ": 159.712,
+                "m_cameraOffsetX": 760.851,
+                "m_cameraOffsetY": 289.75,
+                "m_cameraOffsetZ": 160.014,
                 "m_pitch": 0.15,
-                "m_yaw": -0.328677,
+                "m_yaw": 1.541557,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -657,11 +699,14 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_GingerbreadRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Samantha instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM_StandIn_Samantha_02_Persona",
+                "m_personaName": "KM_StandIn_Samantha_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -673,14 +718,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Samantha_003_28.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1513167,
+                "m_actorTemplateID": 1513165,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -184.003,
-                "m_cameraOffsetY": -2411.829,
-                "m_cameraOffsetZ": 159.712,
+                "m_cameraOffsetX": 760.851,
+                "m_cameraOffsetY": 289.75,
+                "m_cameraOffsetZ": 160.014,
                 "m_pitch": 0.15,
-                "m_yaw": -0.328677,
+                "m_yaw": 1.541557,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -689,7 +734,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_GingerbreadRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Samantha instance"
+                ]
               }
             ]
           }
@@ -760,11 +808,11 @@
                 "m_actorTemplateID": 1513171,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -281.646,
-                "m_cameraOffsetY": -3.991,
-                "m_cameraOffsetZ": 160.007,
+                "m_cameraOffsetX": 400.763,
+                "m_cameraOffsetY": 6.659,
+                "m_cameraOffsetZ": 159.712,
                 "m_pitch": 0.15,
-                "m_yaw": 1.560092,
+                "m_yaw": 1.150935,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -773,7 +821,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_GingerbreadRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Samantha instance",
+                  "KM_StandIn_Taskmaster instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -805,7 +857,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_GingerbreadRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Samantha instance",
+                  "KM_StandIn_Taskmaster instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -824,11 +880,11 @@
                 "m_actorTemplateID": 1513171,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -281.646,
-                "m_cameraOffsetY": -3.991,
-                "m_cameraOffsetZ": 160.007,
+                "m_cameraOffsetX": 400.763,
+                "m_cameraOffsetY": 6.659,
+                "m_cameraOffsetZ": 159.712,
                 "m_pitch": 0.15,
-                "m_yaw": 1.560092,
+                "m_yaw": 1.150935,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -837,7 +893,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_GingerbreadRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Samantha instance",
+                  "KM_StandIn_Taskmaster instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -856,11 +916,11 @@
                 "m_actorTemplateID": 1513171,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -281.646,
-                "m_cameraOffsetY": -3.991,
-                "m_cameraOffsetZ": 160.007,
+                "m_cameraOffsetX": 400.763,
+                "m_cameraOffsetY": 6.659,
+                "m_cameraOffsetZ": 159.712,
                 "m_pitch": 0.15,
-                "m_yaw": 1.560092,
+                "m_yaw": 1.150935,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -869,7 +929,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_GingerbreadRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Samantha instance",
+                  "KM_StandIn_Taskmaster instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -888,11 +952,11 @@
                 "m_actorTemplateID": 1513171,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -281.646,
-                "m_cameraOffsetY": -3.991,
-                "m_cameraOffsetZ": 160.007,
+                "m_cameraOffsetX": 400.763,
+                "m_cameraOffsetY": 6.659,
+                "m_cameraOffsetZ": 159.712,
                 "m_pitch": 0.15,
-                "m_yaw": 1.560092,
+                "m_yaw": 1.150935,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -901,7 +965,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_GingerbreadRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Samantha instance",
+                  "KM_StandIn_Taskmaster instance"
+                ]
               }
             ]
           }

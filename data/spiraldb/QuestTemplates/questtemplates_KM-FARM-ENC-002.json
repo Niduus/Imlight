@@ -288,7 +288,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_HotHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -320,7 +323,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_HotHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance"
+                ]
               }
             ]
           }
@@ -403,7 +409,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_HotHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance"
+                ]
               }
             ]
           }
@@ -924,7 +933,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_HotHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance",
+                  "KM_Standin_HazmattHamster instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -943,11 +956,11 @@
                 "m_actorTemplateID": 1513178,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 5523.282,
-                "m_cameraOffsetY": -819.728,
+                "m_cameraOffsetX": -373.368,
+                "m_cameraOffsetY": -1370.122,
                 "m_cameraOffsetZ": 162.242,
                 "m_pitch": 0.15,
-                "m_yaw": 2.77418,
+                "m_yaw": -3.091607,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -956,7 +969,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_HotHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance",
+                  "KM_Standin_HazmattHamster instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -988,7 +1005,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_HotHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance",
+                  "KM_Standin_HazmattHamster instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1020,7 +1041,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_HotHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance",
+                  "KM_Standin_HazmattHamster instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1039,11 +1064,11 @@
                 "m_actorTemplateID": 1513178,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 5523.282,
-                "m_cameraOffsetY": -819.728,
+                "m_cameraOffsetX": -373.368,
+                "m_cameraOffsetY": -1370.122,
                 "m_cameraOffsetZ": 162.242,
                 "m_pitch": 0.15,
-                "m_yaw": 2.77418,
+                "m_yaw": -3.091607,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1052,7 +1077,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_HotHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance",
+                  "KM_Standin_HazmattHamster instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1084,7 +1113,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_HotHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance",
+                  "KM_Standin_HazmattHamster instance"
+                ]
               }
             ]
           }
@@ -1372,7 +1405,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_HotHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance"
+                ]
               }
             ]
           }
@@ -1442,11 +1478,11 @@
                 "m_actorTemplateID": 1487264,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 9754.222,
-                "m_cameraOffsetY": 469.79,
+                "m_cameraOffsetX": -373.368,
+                "m_cameraOffsetY": -1370.122,
                 "m_cameraOffsetZ": 162.242,
                 "m_pitch": 0.15,
-                "m_yaw": -0.026309,
+                "m_yaw": -3.091607,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1455,7 +1491,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_HotHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Gobbler_Agustus",
+                  "KM_Standin_Greta instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1487,7 +1527,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_HotHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Gobbler_Agustus",
+                  "KM_Standin_Greta instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1506,11 +1550,11 @@
                 "m_actorTemplateID": 1487264,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 9754.222,
-                "m_cameraOffsetY": 469.79,
+                "m_cameraOffsetX": -373.368,
+                "m_cameraOffsetY": -1370.122,
                 "m_cameraOffsetZ": 162.242,
                 "m_pitch": 0.15,
-                "m_yaw": -0.026309,
+                "m_yaw": -3.091607,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1519,7 +1563,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_HotHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Gobbler_Agustus",
+                  "KM_Standin_Greta instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1538,11 +1586,11 @@
                 "m_actorTemplateID": 1487264,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 9754.222,
-                "m_cameraOffsetY": 469.79,
+                "m_cameraOffsetX": -373.368,
+                "m_cameraOffsetY": -1370.122,
                 "m_cameraOffsetZ": 162.242,
                 "m_pitch": 0.15,
-                "m_yaw": -0.026309,
+                "m_yaw": -3.091607,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1551,7 +1599,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_HotHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Gobbler_Agustus",
+                  "KM_Standin_Greta instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1570,11 +1622,11 @@
                 "m_actorTemplateID": 1487264,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 9754.222,
-                "m_cameraOffsetY": 469.79,
+                "m_cameraOffsetX": -373.368,
+                "m_cameraOffsetY": -1370.122,
                 "m_cameraOffsetZ": 162.242,
                 "m_pitch": 0.15,
-                "m_yaw": -0.026309,
+                "m_yaw": -3.091607,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1583,7 +1635,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_HotHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Gobbler_Agustus",
+                  "KM_Standin_Greta instance"
+                ]
               }
             ]
           }
@@ -1666,7 +1722,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_HotHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Gobbler_Agustus",
+                  "KM_Standin_Greta-07 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1698,7 +1758,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_HotHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Gobbler_Agustus",
+                  "KM_Standin_Greta-07 instance"
+                ]
               }
             ]
           }
@@ -1753,7 +1817,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM_Standin_Greta_Persona",
+                "m_personaName": "KM_Standin_Greta-05_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -1765,14 +1829,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_181.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1488249,
+                "m_actorTemplateID": 1513181,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -373.368,
-                "m_cameraOffsetY": -1370.122,
+                "m_cameraOffsetX": 10794.415,
+                "m_cameraOffsetY": -879.646,
                 "m_cameraOffsetZ": 162.242,
                 "m_pitch": 0.15,
-                "m_yaw": -3.091607,
+                "m_yaw": 2.164365,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1781,7 +1845,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_HotHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta-05 instance"
+                ]
               }
             ]
           }
@@ -1851,11 +1918,11 @@
                 "m_actorTemplateID": 1487264,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 9754.222,
-                "m_cameraOffsetY": 469.79,
+                "m_cameraOffsetX": -373.368,
+                "m_cameraOffsetY": -1370.122,
                 "m_cameraOffsetZ": 162.242,
                 "m_pitch": 0.15,
-                "m_yaw": -0.026309,
+                "m_yaw": -3.091607,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1864,7 +1931,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_HotHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Gobbler_Agustus",
+                  "KM_Standin_Greta instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1896,7 +1967,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_HotHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Gobbler_Agustus",
+                  "KM_Standin_Greta instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1915,11 +1990,11 @@
                 "m_actorTemplateID": 1487264,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 9754.222,
-                "m_cameraOffsetY": 469.79,
+                "m_cameraOffsetX": -373.368,
+                "m_cameraOffsetY": -1370.122,
                 "m_cameraOffsetZ": 162.242,
                 "m_pitch": 0.15,
-                "m_yaw": -0.026309,
+                "m_yaw": -3.091607,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1928,7 +2003,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_HotHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Gobbler_Agustus",
+                  "KM_Standin_Greta instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1960,7 +2039,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_HotHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Gobbler_Agustus",
+                  "KM_Standin_Greta instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1979,11 +2062,11 @@
                 "m_actorTemplateID": 1487264,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 9754.222,
-                "m_cameraOffsetY": 469.79,
+                "m_cameraOffsetX": -373.368,
+                "m_cameraOffsetY": -1370.122,
                 "m_cameraOffsetZ": 162.242,
                 "m_pitch": 0.15,
-                "m_yaw": -0.026309,
+                "m_yaw": -3.091607,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1992,7 +2075,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_HotHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Gobbler_Agustus",
+                  "KM_Standin_Greta instance"
+                ]
               }
             ]
           }

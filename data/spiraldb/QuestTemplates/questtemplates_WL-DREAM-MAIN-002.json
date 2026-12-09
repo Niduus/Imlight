@@ -96,11 +96,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 160.375,
-                "m_cameraOffsetY": -3665.188,
-                "m_cameraOffsetZ": 150.591,
+                "m_cameraOffsetX": -326.486,
+                "m_cameraOffsetY": -4130.049,
+                "m_cameraOffsetZ": 154.026,
                 "m_pitch": 0.15,
-                "m_yaw": 1.132229,
+                "m_yaw": -0.478109,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -109,7 +109,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z04_I02_SandiagosDream",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-SandiagoMemory_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -141,7 +144,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z04_I02_SandiagosDream",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-SandiagoMemory_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -160,11 +166,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 160.375,
-                "m_cameraOffsetY": -3665.188,
-                "m_cameraOffsetZ": 150.591,
+                "m_cameraOffsetX": -326.486,
+                "m_cameraOffsetY": -4130.049,
+                "m_cameraOffsetZ": 154.026,
                 "m_pitch": 0.15,
-                "m_yaw": 1.132229,
+                "m_yaw": -0.478109,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -173,7 +179,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z04_I02_SandiagosDream",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-SandiagoMemory_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -205,7 +214,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z04_I02_SandiagosDream",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-SandiagoMemory_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -237,7 +249,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z04_I02_SandiagosDream",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-SandiagoMemory_01 instance"
+                ]
               }
             ]
           }

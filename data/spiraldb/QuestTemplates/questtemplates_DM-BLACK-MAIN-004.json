@@ -363,7 +363,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I12_FirstBog",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-ShadowTrickster_01 instance"
+                ]
               }
             ]
           }

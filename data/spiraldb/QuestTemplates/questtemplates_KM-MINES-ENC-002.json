@@ -76,7 +76,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_B",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIng-Gunter_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -108,7 +111,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_B",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIng-Gunter_01"
+                ]
               }
             ]
           }
@@ -178,11 +184,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -537.651,
-                "m_cameraOffsetY": -5895.764,
-                "m_cameraOffsetZ": 159.991,
+                "m_cameraOffsetX": -1229.171,
+                "m_cameraOffsetY": -4983.979,
+                "m_cameraOffsetZ": 164.444,
                 "m_pitch": 0.15,
-                "m_yaw": 0.0,
+                "m_yaw": -0.415174,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -191,7 +197,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_B",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIng-Gunter_01",
+                  "KM_StandIn_RedVelvetTroll instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -223,7 +233,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_B",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIng-Gunter_01",
+                  "KM_StandIn_RedVelvetTroll instance"
+                ]
               }
             ]
           }
@@ -307,7 +321,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_B",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_KaiserTroll instance"
+                ]
               }
             ]
           }
@@ -390,7 +407,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_B",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Gunter_02",
+                  "KM_StandIn_KaiserTroll instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -409,11 +430,11 @@
                 "m_actorTemplateID": 1487236,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 551.581,
-                "m_cameraOffsetY": -1556.548,
+                "m_cameraOffsetX": -90.832,
+                "m_cameraOffsetY": -5949.536,
                 "m_cameraOffsetZ": 159.991,
                 "m_pitch": 0.15,
-                "m_yaw": 0.71868,
+                "m_yaw": -0.339457,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -422,7 +443,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_B",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Gunter_02",
+                  "KM_StandIn_KaiserTroll instance"
+                ]
               }
             ]
           }

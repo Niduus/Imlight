@@ -108,7 +108,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I12_FourthLark",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-AvantGuard instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -140,7 +143,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I12_FourthLark",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-AvantGuard instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -172,7 +178,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I12_FourthLark",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-AvantGuard instance"
+                ]
               }
             ]
           }

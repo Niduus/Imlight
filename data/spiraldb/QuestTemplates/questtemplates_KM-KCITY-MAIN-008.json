@@ -121,11 +121,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 32.923,
-                "m_cameraOffsetY": 4436.226,
-                "m_cameraOffsetZ": 160.007,
+                "m_cameraOffsetX": 208.106,
+                "m_cameraOffsetY": 11885.642,
+                "m_cameraOffsetZ": 159.952,
                 "m_pitch": 0.15,
-                "m_yaw": 0.047474,
+                "m_yaw": 0.285911,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -134,11 +134,15 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_CountingCrypt",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance",
+                  "KM_Standin_SpiritGobbler instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM_Standin_Greta-03_Persona",
+                "m_personaName": "KM_Standin_Greta_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -150,14 +154,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_253.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1513178,
+                "m_actorTemplateID": 1488249,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -265.815,
-                "m_cameraOffsetY": 4196.931,
+                "m_cameraOffsetX": -304.137,
+                "m_cameraOffsetY": 122.814,
                 "m_cameraOffsetZ": 159.712,
                 "m_pitch": 0.15,
-                "m_yaw": -2.788175,
+                "m_yaw": -2.485221,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -166,7 +170,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_CountingCrypt",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance",
+                  "KM_Standin_SpiritGobbler instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -185,11 +193,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 32.923,
-                "m_cameraOffsetY": 4436.226,
-                "m_cameraOffsetZ": 160.007,
+                "m_cameraOffsetX": 208.106,
+                "m_cameraOffsetY": 11885.642,
+                "m_cameraOffsetZ": 159.952,
                 "m_pitch": 0.15,
-                "m_yaw": 0.047474,
+                "m_yaw": 0.285911,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -198,11 +206,15 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_CountingCrypt",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance",
+                  "KM_Standin_SpiritGobbler instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM_Standin_Greta-03_Persona",
+                "m_personaName": "KM_Standin_Greta_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -214,14 +226,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_254.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1513178,
+                "m_actorTemplateID": 1488249,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -265.815,
-                "m_cameraOffsetY": 4196.931,
+                "m_cameraOffsetX": -304.137,
+                "m_cameraOffsetY": 122.814,
                 "m_cameraOffsetZ": 159.712,
                 "m_pitch": 0.15,
-                "m_yaw": -2.788175,
+                "m_yaw": -2.485221,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -230,11 +242,15 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_CountingCrypt",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance",
+                  "KM_Standin_SpiritGobbler instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM_Standin_Greta-03_Persona",
+                "m_personaName": "KM_Standin_Greta_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -246,14 +262,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_255.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1513178,
+                "m_actorTemplateID": 1488249,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -265.815,
-                "m_cameraOffsetY": 4196.931,
+                "m_cameraOffsetX": -304.137,
+                "m_cameraOffsetY": 122.814,
                 "m_cameraOffsetZ": 159.712,
                 "m_pitch": 0.15,
-                "m_yaw": -2.788175,
+                "m_yaw": -2.485221,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -262,11 +278,15 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_CountingCrypt",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance",
+                  "KM_Standin_SpiritGobbler instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM_Standin_Greta-03_Persona",
+                "m_personaName": "KM_Standin_Greta_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -278,14 +298,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_256.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1513178,
+                "m_actorTemplateID": 1488249,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -265.815,
-                "m_cameraOffsetY": 4196.931,
+                "m_cameraOffsetX": -304.137,
+                "m_cameraOffsetY": 122.814,
                 "m_cameraOffsetZ": 159.712,
                 "m_pitch": 0.15,
-                "m_yaw": -2.788175,
+                "m_yaw": -2.485221,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -294,7 +314,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_CountingCrypt",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance",
+                  "KM_Standin_SpiritGobbler instance"
+                ]
               }
             ]
           }

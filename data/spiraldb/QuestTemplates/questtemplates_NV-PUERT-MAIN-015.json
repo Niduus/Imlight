@@ -963,7 +963,10 @@
                 "m_cameraZoneName": "Novus/NV_Z03_PuertoNuovo_MQ",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_MonqSoldier_Lake"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -982,11 +985,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -14952.283,
-                "m_cameraOffsetY": 1500.412,
+                "m_cameraOffsetX": -14955.007,
+                "m_cameraOffsetY": 1557.113,
                 "m_cameraOffsetZ": -2145.784,
                 "m_pitch": 0.15,
-                "m_yaw": -1.520781,
+                "m_yaw": -1.716844,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -995,7 +998,10 @@
                 "m_cameraZoneName": "Novus/NV_Z03_PuertoNuovo_MQ",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_MonqSoldier_Lake"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1027,7 +1033,10 @@
                 "m_cameraZoneName": "Novus/NV_Z03_PuertoNuovo_MQ",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_MonqSoldier_Lake"
+                ]
               }
             ]
           }

@@ -52,7 +52,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-GOBB-NPC01_Persona",
+                "m_personaName": "KM_StandIn_Rosina_02_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -64,14 +64,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Rosina_003_46.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487149,
+                "m_actorTemplateID": 1487166,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -225.244,
-                "m_cameraOffsetY": -8498.952,
-                "m_cameraOffsetZ": 228.981,
+                "m_cameraOffsetX": -5268.923,
+                "m_cameraOffsetY": -2932.448,
+                "m_cameraOffsetZ": 428.301,
                 "m_pitch": 0.15,
-                "m_yaw": 0.07501,
+                "m_yaw": 2.421486,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -80,7 +80,10 @@
                 "m_cameraZoneName": "Karamelle/KM_Z10_Gobblerton",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Rosina_02"
+                ]
               }
             ]
           }
@@ -414,7 +417,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z10_Gym",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Rosina_01"
+                ]
               }
             ]
           }

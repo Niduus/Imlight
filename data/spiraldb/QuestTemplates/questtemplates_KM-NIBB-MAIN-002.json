@@ -71,11 +71,11 @@
                 "m_actorTemplateID": 1506480,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -37.784,
-                "m_cameraOffsetY": 1157.825,
+                "m_cameraOffsetX": -43.834,
+                "m_cameraOffsetY": 1157.675,
                 "m_cameraOffsetZ": 162.001,
                 "m_pitch": 0.15,
-                "m_yaw": -0.035376,
+                "m_yaw": -0.014508,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -135,11 +135,11 @@
                 "m_actorTemplateID": 1506480,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -37.784,
-                "m_cameraOffsetY": 1157.825,
+                "m_cameraOffsetX": -43.834,
+                "m_cameraOffsetY": 1157.675,
                 "m_cameraOffsetZ": 162.001,
                 "m_pitch": 0.15,
-                "m_yaw": -0.035376,
+                "m_yaw": -0.014508,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -678,7 +678,10 @@
                 "m_cameraZoneName": "Karamelle/KM_Z05_Nibbleheim",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta_Mines"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -710,7 +713,10 @@
                 "m_cameraZoneName": "Karamelle/KM_Z05_Nibbleheim",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta_Mines"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -742,7 +748,10 @@
                 "m_cameraZoneName": "Karamelle/KM_Z05_Nibbleheim",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta_Mines"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -774,7 +783,10 @@
                 "m_cameraZoneName": "Karamelle/KM_Z05_Nibbleheim",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta_Mines"
+                ]
               }
             ]
           }
@@ -833,7 +845,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM_Standin_Greta-02_Persona",
+                "m_personaName": "KM_Standin_Greta_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -845,14 +857,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_44.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1513176,
+                "m_actorTemplateID": 1488249,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -47.42,
-                "m_cameraOffsetY": 413.862,
-                "m_cameraOffsetZ": 1040.535,
+                "m_cameraOffsetX": 95.12,
+                "m_cameraOffsetY": -2934.621,
+                "m_cameraOffsetZ": 160.0,
                 "m_pitch": 0.15,
-                "m_yaw": 2.355778,
+                "m_yaw": 2.988254,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -861,11 +873,14 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z05_TreacleFoundry",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta_Entry"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM_Standin_Greta-02_Persona",
+                "m_personaName": "KM_Standin_Greta_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -877,14 +892,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_45.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1513176,
+                "m_actorTemplateID": 1488249,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -47.42,
-                "m_cameraOffsetY": 413.862,
-                "m_cameraOffsetZ": 1040.535,
+                "m_cameraOffsetX": 95.12,
+                "m_cameraOffsetY": -2934.621,
+                "m_cameraOffsetZ": 160.0,
                 "m_pitch": 0.15,
-                "m_yaw": 2.355778,
+                "m_yaw": 2.988254,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -893,7 +908,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z05_TreacleFoundry",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta_Entry"
+                ]
               }
             ]
           }

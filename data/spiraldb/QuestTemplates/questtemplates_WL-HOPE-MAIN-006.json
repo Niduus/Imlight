@@ -58,11 +58,11 @@
                 "m_actorTemplateID": 1608053,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1415.629,
-                "m_cameraOffsetY": 15861.574,
+                "m_cameraOffsetX": 483.626,
+                "m_cameraOffsetY": 11206.95,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.647307,
+                "m_yaw": 2.664149,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -71,7 +71,10 @@
                 "m_cameraZoneName": "Wallaru/WL_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeHopner instance"
+                ]
               }
             ]
           }
@@ -127,11 +130,11 @@
                 "m_actorTemplateID": 1594324,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -3981.076,
-                "m_cameraOffsetY": 16412.24,
-                "m_cameraOffsetZ": 195.822,
+                "m_cameraOffsetX": 210.149,
+                "m_cameraOffsetY": 14530.144,
+                "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.394006,
+                "m_yaw": 3.047019,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -140,7 +143,10 @@
                 "m_cameraZoneName": "Wallaru/WL_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Furryosa instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -159,11 +165,11 @@
                 "m_actorTemplateID": 1594324,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -3981.076,
-                "m_cameraOffsetY": 16412.24,
-                "m_cameraOffsetZ": 195.822,
+                "m_cameraOffsetX": 210.149,
+                "m_cameraOffsetY": 14530.144,
+                "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.394006,
+                "m_yaw": 3.047019,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -172,7 +178,10 @@
                 "m_cameraZoneName": "Wallaru/WL_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Furryosa instance"
+                ]
               }
             ]
           }
@@ -287,7 +296,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I01_Bank",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-ChrisCollie instance"
+                ]
               }
             ]
           }
@@ -353,11 +365,11 @@
                 "m_actorTemplateID": 1594324,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -3981.076,
-                "m_cameraOffsetY": 16412.24,
-                "m_cameraOffsetZ": 195.822,
+                "m_cameraOffsetX": 210.149,
+                "m_cameraOffsetY": 14530.144,
+                "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.394006,
+                "m_yaw": 3.047019,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -366,7 +378,11 @@
                 "m_cameraZoneName": "Wallaru/WL_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Furryosa instance",
+                  "WL-StandIn-JudgeHopner instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -385,11 +401,11 @@
                 "m_actorTemplateID": 1594324,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -3981.076,
-                "m_cameraOffsetY": 16412.24,
-                "m_cameraOffsetZ": 195.822,
+                "m_cameraOffsetX": 210.149,
+                "m_cameraOffsetY": 14530.144,
+                "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.394006,
+                "m_yaw": 3.047019,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -398,7 +414,11 @@
                 "m_cameraZoneName": "Wallaru/WL_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Furryosa instance",
+                  "WL-StandIn-JudgeHopner instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -417,11 +437,11 @@
                 "m_actorTemplateID": 1608053,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1415.629,
-                "m_cameraOffsetY": 15861.574,
+                "m_cameraOffsetX": 483.626,
+                "m_cameraOffsetY": 11206.95,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.647307,
+                "m_yaw": 2.664149,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -430,7 +450,11 @@
                 "m_cameraZoneName": "Wallaru/WL_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Furryosa instance",
+                  "WL-StandIn-JudgeHopner instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -449,11 +473,11 @@
                 "m_actorTemplateID": 1608053,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1415.629,
-                "m_cameraOffsetY": 15861.574,
+                "m_cameraOffsetX": 483.626,
+                "m_cameraOffsetY": 11206.95,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.647307,
+                "m_yaw": 2.664149,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -462,7 +486,11 @@
                 "m_cameraZoneName": "Wallaru/WL_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Furryosa instance",
+                  "WL-StandIn-JudgeHopner instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -481,11 +509,11 @@
                 "m_actorTemplateID": 1608053,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1415.629,
-                "m_cameraOffsetY": 15861.574,
+                "m_cameraOffsetX": 483.626,
+                "m_cameraOffsetY": 11206.95,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.647307,
+                "m_yaw": 2.664149,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -494,7 +522,11 @@
                 "m_cameraZoneName": "Wallaru/WL_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Furryosa instance",
+                  "WL-StandIn-JudgeHopner instance"
+                ]
               }
             ]
           }
@@ -947,7 +979,7 @@
         "m_entryName": "Complete",
         "m_displayName": null,
         "m_isQuestRegistry": true,
-        "m_questName": "WL-HOPE-MAIN-005",
+        "m_questName": "WL-OUT-MAIN-006",
         "m_applyNOT": false,
         "m_operator": "ROP_AND"
       }

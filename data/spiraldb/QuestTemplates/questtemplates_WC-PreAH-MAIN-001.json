@@ -489,7 +489,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_Magicks_Hall",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-IoneVirga-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -508,11 +511,11 @@
                 "m_actorTemplateID": 1717143,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 27.083,
-                "m_cameraOffsetY": -558.313,
-                "m_cameraOffsetZ": 185.752,
+                "m_cameraOffsetX": 98.637,
+                "m_cameraOffsetY": 70.663,
+                "m_cameraOffsetZ": 173.643,
                 "m_pitch": 0.15,
-                "m_yaw": 2.981243,
+                "m_yaw": 2.996579,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -521,7 +524,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_Magicks_Hall",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-IoneVirga-01"
+                ]
               }
             ]
           }
@@ -586,11 +592,11 @@
                 "m_actorTemplateID": 1717143,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 27.083,
-                "m_cameraOffsetY": -558.313,
-                "m_cameraOffsetZ": 185.752,
+                "m_cameraOffsetX": 98.637,
+                "m_cameraOffsetY": 70.663,
+                "m_cameraOffsetZ": 173.643,
                 "m_pitch": 0.15,
-                "m_yaw": 2.981243,
+                "m_yaw": 2.996579,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -599,7 +605,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_Magicks_Hall",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-IoneVirga-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -631,7 +640,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_Magicks_Hall",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-IoneVirga-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -663,7 +675,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_Magicks_Hall",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-IoneVirga-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -695,7 +710,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_Magicks_Hall",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-IoneVirga-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -727,7 +745,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_Magicks_Hall",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-IoneVirga-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -759,7 +780,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_Magicks_Hall",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-IoneVirga-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -791,7 +815,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_Magicks_Hall",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-IoneVirga-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -823,7 +850,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_Magicks_Hall",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-IoneVirga-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -855,7 +885,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_Magicks_Hall",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-IoneVirga-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -887,7 +920,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_Magicks_Hall",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-IoneVirga-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -919,7 +955,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z01_Magicks_Hall",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-IoneVirga-01"
+                ]
               }
             ]
           }

@@ -71,7 +71,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z02_PowerCore",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-Bauk_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -103,7 +106,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z02_PowerCore",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-Bauk_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -135,7 +141,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z02_PowerCore",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-Bauk_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -167,7 +176,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z02_PowerCore",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-Bauk_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -199,7 +211,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z02_PowerCore",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-Bauk_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -231,7 +246,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z02_PowerCore",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-Bauk_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -263,7 +281,10 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z02_PowerCore",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-Bauk_01 instance"
+                ]
               }
             ]
           }
@@ -428,11 +449,11 @@
                 "m_actorTemplateID": 1704030,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 5058.419,
-                "m_cameraOffsetY": -3267.022,
+                "m_cameraOffsetX": 4992.175,
+                "m_cameraOffsetY": -3223.494,
                 "m_cameraOffsetZ": 160.001,
                 "m_pitch": 0.15,
-                "m_yaw": 0.444247,
+                "m_yaw": 0.718434,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -460,11 +481,11 @@
                 "m_actorTemplateID": 1704030,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 5058.419,
-                "m_cameraOffsetY": -3267.022,
+                "m_cameraOffsetX": 4992.175,
+                "m_cameraOffsetY": -3223.494,
                 "m_cameraOffsetZ": 160.001,
                 "m_pitch": 0.15,
-                "m_yaw": 0.444247,
+                "m_yaw": 0.718434,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -704,11 +725,11 @@
                 "m_actorTemplateID": 1704030,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 5058.419,
-                "m_cameraOffsetY": -3267.022,
+                "m_cameraOffsetX": 4992.175,
+                "m_cameraOffsetY": -3223.494,
                 "m_cameraOffsetZ": 160.001,
                 "m_pitch": 0.15,
-                "m_yaw": 0.444247,
+                "m_yaw": 0.718434,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -736,11 +757,11 @@
                 "m_actorTemplateID": 1704030,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 5058.419,
-                "m_cameraOffsetY": -3267.022,
+                "m_cameraOffsetX": 4992.175,
+                "m_cameraOffsetY": -3223.494,
                 "m_cameraOffsetZ": 160.001,
                 "m_pitch": 0.15,
-                "m_yaw": 0.444247,
+                "m_yaw": 0.718434,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -768,11 +789,11 @@
                 "m_actorTemplateID": 1704030,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 5058.419,
-                "m_cameraOffsetY": -3267.022,
+                "m_cameraOffsetX": 4992.175,
+                "m_cameraOffsetY": -3223.494,
                 "m_cameraOffsetZ": 160.001,
                 "m_pitch": 0.15,
-                "m_yaw": 0.444247,
+                "m_yaw": 0.718434,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -800,11 +821,11 @@
                 "m_actorTemplateID": 1704030,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 5058.419,
-                "m_cameraOffsetY": -3267.022,
+                "m_cameraOffsetX": 4992.175,
+                "m_cameraOffsetY": -3223.494,
                 "m_cameraOffsetZ": 160.001,
                 "m_pitch": 0.15,
-                "m_yaw": 0.444247,
+                "m_yaw": 0.718434,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,

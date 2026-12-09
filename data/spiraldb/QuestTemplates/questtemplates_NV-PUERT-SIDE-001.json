@@ -298,7 +298,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_AngryTent",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Ramsey instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -330,7 +333,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_AngryTent",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Ramsey instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -362,7 +368,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_AngryTent",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Ramsey instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -394,7 +403,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_AngryTent",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Ramsey instance"
+                ]
               }
             ]
           }
@@ -481,7 +493,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_AngryTent",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Ramsey instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -513,7 +528,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_AngryTent",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Ramsey instance"
+                ]
               }
             ]
           }

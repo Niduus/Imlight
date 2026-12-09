@@ -578,7 +578,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z05_NegotiationChamber",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_PingouinNegotiator instance"
+                ]
               }
             ]
           }
@@ -700,7 +703,7 @@
         "m_entryName": "Complete",
         "m_displayName": null,
         "m_isQuestRegistry": true,
-        "m_questName": "NV-PUERT-MAIN-010",
+        "m_questName": "NV-GALL-MAIN-003",
         "m_applyNOT": false,
         "m_operator": "ROP_AND"
       }

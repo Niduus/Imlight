@@ -555,11 +555,11 @@
                 "m_actorTemplateID": 1700103,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -48.65,
-                "m_cameraOffsetY": 436.136,
+                "m_cameraOffsetX": 2.297,
+                "m_cameraOffsetY": -728.374,
                 "m_cameraOffsetZ": 160.1,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 3.141592,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -568,7 +568,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04101_Shrine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Hierophant instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -587,11 +590,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -48.65,
-                "m_cameraOffsetY": 436.136,
+                "m_cameraOffsetX": 2.297,
+                "m_cameraOffsetY": -728.374,
                 "m_cameraOffsetZ": 160.1,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 3.141592,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -600,7 +603,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04101_Shrine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Hierophant instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -619,11 +625,11 @@
                 "m_actorTemplateID": 1700103,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -48.65,
-                "m_cameraOffsetY": 436.136,
+                "m_cameraOffsetX": 2.297,
+                "m_cameraOffsetY": -728.374,
                 "m_cameraOffsetZ": 160.1,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 3.141592,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -632,7 +638,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04101_Shrine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Hierophant instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -651,11 +660,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -48.65,
-                "m_cameraOffsetY": 436.136,
+                "m_cameraOffsetX": 2.297,
+                "m_cameraOffsetY": -728.374,
                 "m_cameraOffsetZ": 160.1,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 3.141592,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -664,7 +673,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04101_Shrine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Hierophant instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -683,11 +695,11 @@
                 "m_actorTemplateID": 1700103,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -48.65,
-                "m_cameraOffsetY": 436.136,
+                "m_cameraOffsetX": 2.297,
+                "m_cameraOffsetY": -728.374,
                 "m_cameraOffsetZ": 160.1,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 3.141592,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -696,7 +708,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04101_Shrine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Hierophant instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -715,11 +730,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -48.65,
-                "m_cameraOffsetY": 436.136,
+                "m_cameraOffsetX": 2.297,
+                "m_cameraOffsetY": -728.374,
                 "m_cameraOffsetZ": 160.1,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 3.141592,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -728,7 +743,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04101_Shrine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Hierophant instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -747,11 +765,11 @@
                 "m_actorTemplateID": 1700103,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -48.65,
-                "m_cameraOffsetY": 436.136,
+                "m_cameraOffsetX": 2.297,
+                "m_cameraOffsetY": -728.374,
                 "m_cameraOffsetZ": 160.1,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 3.141592,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -760,7 +778,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04101_Shrine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Hierophant instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -779,11 +800,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -48.65,
-                "m_cameraOffsetY": 436.136,
+                "m_cameraOffsetX": 2.297,
+                "m_cameraOffsetY": -728.374,
                 "m_cameraOffsetZ": 160.1,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 3.141592,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -792,7 +813,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04101_Shrine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Hierophant instance"
+                ]
               }
             ]
           }
@@ -857,11 +881,11 @@
                 "m_actorTemplateID": 1700103,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -48.65,
-                "m_cameraOffsetY": 436.136,
+                "m_cameraOffsetX": 2.297,
+                "m_cameraOffsetY": -728.374,
                 "m_cameraOffsetZ": 160.1,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 3.141592,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -870,7 +894,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04101_Shrine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Hierophant instance"
+                ]
               }
             ]
           }

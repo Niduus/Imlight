@@ -105,11 +105,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -65.722,
-                "m_cameraOffsetY": 1812.93,
+                "m_cameraOffsetX": 41.889,
+                "m_cameraOffsetY": 877.062,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": 0.301564,
+                "m_yaw": 0.018651,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -118,7 +118,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I02_TheaterOfWar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Ultraviolent_Ray_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -137,11 +140,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -65.722,
-                "m_cameraOffsetY": 1812.93,
+                "m_cameraOffsetX": 41.889,
+                "m_cameraOffsetY": 877.062,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": 0.301564,
+                "m_yaw": 0.018651,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -150,7 +153,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I02_TheaterOfWar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Ultraviolent_Ray_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -169,11 +175,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -65.722,
-                "m_cameraOffsetY": 1812.93,
+                "m_cameraOffsetX": 41.889,
+                "m_cameraOffsetY": 877.062,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": 0.301564,
+                "m_yaw": 0.018651,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -182,7 +188,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I02_TheaterOfWar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Ultraviolent_Ray_01 instance"
+                ]
               }
             ]
           }
@@ -296,11 +305,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -65.722,
-                "m_cameraOffsetY": 1812.93,
+                "m_cameraOffsetX": 41.889,
+                "m_cameraOffsetY": 877.062,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": 0.301564,
+                "m_yaw": 0.018651,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -309,7 +318,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I02_TheaterOfWar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Khonsu_the_Savior_01 instance",
+                  "KT-StandIn-Ultraviolent_Ray_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -328,11 +341,11 @@
                 "m_actorTemplateID": 1560943,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 1465.37,
-                "m_cameraOffsetY": 9685.19,
+                "m_cameraOffsetX": -821.031,
+                "m_cameraOffsetY": 4993.596,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": 1.422937,
+                "m_yaw": -1.426135,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -341,7 +354,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I02_TheaterOfWar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Khonsu_the_Savior_01 instance",
+                  "KT-StandIn-Ultraviolent_Ray_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -360,11 +377,11 @@
                 "m_actorTemplateID": 1560943,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 1465.37,
-                "m_cameraOffsetY": 9685.19,
+                "m_cameraOffsetX": -821.031,
+                "m_cameraOffsetY": 4993.596,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": 1.422937,
+                "m_yaw": -1.426135,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -373,7 +390,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I02_TheaterOfWar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Khonsu_the_Savior_01 instance",
+                  "KT-StandIn-Ultraviolent_Ray_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -392,11 +413,11 @@
                 "m_actorTemplateID": 1560943,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 1465.37,
-                "m_cameraOffsetY": 9685.19,
+                "m_cameraOffsetX": -821.031,
+                "m_cameraOffsetY": 4993.596,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": 1.422937,
+                "m_yaw": -1.426135,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -405,7 +426,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I02_TheaterOfWar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Khonsu_the_Savior_01 instance",
+                  "KT-StandIn-Ultraviolent_Ray_01 instance"
+                ]
               }
             ]
           }
@@ -514,11 +539,11 @@
                 "m_actorTemplateID": 1560943,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 1465.37,
-                "m_cameraOffsetY": 9685.19,
+                "m_cameraOffsetX": -821.031,
+                "m_cameraOffsetY": 4993.596,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": 1.422937,
+                "m_yaw": -1.426135,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -527,7 +552,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I02_TheaterOfWar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Khonsu_the_Savior_01 instance",
+                  "KT-StandIn-Ultraviolent_Ray_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -546,11 +575,11 @@
                 "m_actorTemplateID": 1560943,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 1465.37,
-                "m_cameraOffsetY": 9685.19,
+                "m_cameraOffsetX": -821.031,
+                "m_cameraOffsetY": 4993.596,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": 1.422937,
+                "m_yaw": -1.426135,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -559,7 +588,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I02_TheaterOfWar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Khonsu_the_Savior_01 instance",
+                  "KT-StandIn-Ultraviolent_Ray_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -578,11 +611,11 @@
                 "m_actorTemplateID": 1560943,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 1465.37,
-                "m_cameraOffsetY": 9685.19,
+                "m_cameraOffsetX": -821.031,
+                "m_cameraOffsetY": 4993.596,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": 1.422937,
+                "m_yaw": -1.426135,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -591,7 +624,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I02_TheaterOfWar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Khonsu_the_Savior_01 instance",
+                  "KT-StandIn-Ultraviolent_Ray_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -610,11 +647,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -65.722,
-                "m_cameraOffsetY": 1812.93,
+                "m_cameraOffsetX": 41.889,
+                "m_cameraOffsetY": 877.062,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": 0.301564,
+                "m_yaw": 0.018651,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -623,7 +660,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I02_TheaterOfWar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Khonsu_the_Savior_01 instance",
+                  "KT-StandIn-Ultraviolent_Ray_01 instance"
+                ]
               }
             ]
           }

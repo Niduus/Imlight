@@ -109,7 +109,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I06_SupplyStore",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-DingoBandit instance",
+                  "WL-StandIn-Edie instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -128,11 +132,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 280.598,
-                "m_cameraOffsetY": -7.929,
+                "m_cameraOffsetX": 691.307,
+                "m_cameraOffsetY": 441.733,
                 "m_cameraOffsetZ": 160.0,
                 "m_pitch": 0.15,
-                "m_yaw": -1.621362,
+                "m_yaw": 0.98769,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -141,7 +145,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I06_SupplyStore",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-DingoBandit instance",
+                  "WL-StandIn-Edie instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -160,11 +168,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 280.598,
-                "m_cameraOffsetY": -7.929,
+                "m_cameraOffsetX": 691.307,
+                "m_cameraOffsetY": 441.733,
                 "m_cameraOffsetZ": 160.0,
                 "m_pitch": 0.15,
-                "m_yaw": -1.621362,
+                "m_yaw": 0.98769,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -173,7 +181,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I06_SupplyStore",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-DingoBandit instance",
+                  "WL-StandIn-Edie instance"
+                ]
               }
             ]
           }
@@ -243,11 +255,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -298.937,
-                "m_cameraOffsetY": -30.0,
+                "m_cameraOffsetX": 691.307,
+                "m_cameraOffsetY": 441.733,
                 "m_cameraOffsetZ": 160.0,
                 "m_pitch": 0.15,
-                "m_yaw": 1.545231,
+                "m_yaw": 0.98769,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -256,7 +268,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I06_SupplyStore",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-DingoBandit instance",
+                  "WL-StandIn-Edie instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -275,11 +291,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -298.937,
-                "m_cameraOffsetY": -30.0,
+                "m_cameraOffsetX": 691.307,
+                "m_cameraOffsetY": 441.733,
                 "m_cameraOffsetZ": 160.0,
                 "m_pitch": 0.15,
-                "m_yaw": 1.545231,
+                "m_yaw": 0.98769,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -288,7 +304,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I06_SupplyStore",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-DingoBandit instance",
+                  "WL-StandIn-Edie instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -320,7 +340,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I06_SupplyStore",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-DingoBandit instance",
+                  "WL-StandIn-Edie instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -352,7 +376,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I06_SupplyStore",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-DingoBandit instance",
+                  "WL-StandIn-Edie instance"
+                ]
               }
             ]
           }
@@ -501,11 +529,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -162.805,
-                "m_cameraOffsetY": 68.6,
+                "m_cameraOffsetX": 830.243,
+                "m_cameraOffsetY": 27.82,
                 "m_cameraOffsetZ": 160.0,
                 "m_pitch": 0.15,
-                "m_yaw": 1.490211,
+                "m_yaw": 1.58812,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -514,7 +542,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I07_GroceryStore",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-DingoBandit instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -546,7 +577,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I07_GroceryStore",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-DingoBandit instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -578,7 +612,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I07_GroceryStore",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-DingoBandit instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -610,7 +647,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I07_GroceryStore",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-DingoBandit instance"
+                ]
               }
             ]
           }
@@ -694,7 +734,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I08_BoomerangDepot",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-DingoBandit instance",
+                  "WL-StandIn-MatildaCollie instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -713,11 +757,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 332.395,
-                "m_cameraOffsetY": 56.809,
-                "m_cameraOffsetZ": 161.097,
+                "m_cameraOffsetX": 766.693,
+                "m_cameraOffsetY": 46.433,
+                "m_cameraOffsetZ": 160.0,
                 "m_pitch": 0.15,
-                "m_yaw": -1.519985,
+                "m_yaw": 1.504244,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -726,7 +770,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I08_BoomerangDepot",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-DingoBandit instance",
+                  "WL-StandIn-MatildaCollie instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -758,7 +806,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I08_BoomerangDepot",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-DingoBandit instance",
+                  "WL-StandIn-MatildaCollie instance"
+                ]
               }
             ]
           }
@@ -808,38 +860,6 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "WL-HOPE-NPC47_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "Money does buy healthiness!",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Dingo_BaseF_C_MOB.dds",
-                "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/WL_Dungeon/Matilda_Collie_WL-HOPE_004.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1594315,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 760.408,
-                "m_cameraOffsetY": -87.711,
-                "m_cameraOffsetZ": 160.0,
-                "m_pitch": 0.15,
-                "m_yaw": 1.473879,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I08_BoomerangDepot",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                 "m_personaName": "",
                 "m_nameOverride": "Dingo Bandit (D)",
                 "m_nameSTKey": null,
@@ -855,11 +875,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -247.2,
-                "m_cameraOffsetY": 67.284,
-                "m_cameraOffsetZ": 161.097,
+                "m_cameraOffsetX": 766.693,
+                "m_cameraOffsetY": 46.433,
+                "m_cameraOffsetZ": 160.0,
                 "m_pitch": 0.15,
-                "m_yaw": 1.556126,
+                "m_yaw": 1.504244,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -868,7 +888,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I08_BoomerangDepot",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-DingoBandit instance",
+                  "WL-StandIn-MatildaCollie instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -900,7 +924,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I08_BoomerangDepot",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-DingoBandit instance",
+                  "WL-StandIn-MatildaCollie instance"
+                ]
               }
             ]
           }

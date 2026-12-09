@@ -100,11 +100,11 @@
                 "m_actorTemplateID": 1675663,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -7154.811,
-                "m_cameraOffsetY": 1969.398,
-                "m_cameraOffsetZ": 1012.875,
+                "m_cameraOffsetX": -6352.687,
+                "m_cameraOffsetY": 1927.036,
+                "m_cameraOffsetZ": 1012.0,
                 "m_pitch": 0.15,
-                "m_yaw": 1.755319,
+                "m_yaw": -2.596642,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -113,7 +113,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z01I06_EastonHouseDayEncounter",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Broken_Branch_High_Priestess_02 instance"
+                ]
               }
             ]
           }

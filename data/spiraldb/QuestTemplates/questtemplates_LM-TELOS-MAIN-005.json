@@ -78,7 +78,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z00_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_HarmonicGate_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -110,7 +113,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z00_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_HarmonicGate_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -142,7 +148,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z00_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_HarmonicGate_01"
+                ]
               }
             ]
           }
@@ -597,7 +606,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z04_Badlands",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-02_FixingGyro"
+                ]
               }
             ]
           }

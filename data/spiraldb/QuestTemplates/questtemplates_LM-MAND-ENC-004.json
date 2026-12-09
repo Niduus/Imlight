@@ -76,7 +76,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I04_Tomb",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Mandar_01"
+                ]
               }
             ]
           }
@@ -159,7 +162,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I04_Tomb",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Mandar_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -191,7 +197,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I04_Tomb",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Mandar_01"
+                ]
               }
             ]
           }
@@ -275,7 +284,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I04_Tomb",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Mandar_01"
+                ]
               }
             ]
           }
@@ -358,7 +370,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I04_Tomb",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Mandar_01"
+                ]
               }
             ]
           }
@@ -442,7 +457,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I04_Tomb",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Mandar_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -474,7 +492,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I04_Tomb",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Mandar_01"
+                ]
               }
             ]
           }

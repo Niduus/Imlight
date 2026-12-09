@@ -104,7 +104,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_LockUp",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_Room3",
+                  "LM_Standin_PipsMooless_Room3"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -136,7 +140,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_LockUp",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_Room3",
+                  "LM_Standin_PipsMooless_Room3"
+                ]
               }
             ]
           }

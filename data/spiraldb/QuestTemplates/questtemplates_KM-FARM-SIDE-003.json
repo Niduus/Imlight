@@ -95,11 +95,11 @@
                 "m_actorTemplateID": 1513207,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -97.194,
-                "m_cameraOffsetY": 641.85,
-                "m_cameraOffsetZ": 160.512,
+                "m_cameraOffsetX": 7.585,
+                "m_cameraOffsetY": 795.92,
+                "m_cameraOffsetZ": 161.025,
                 "m_pitch": 0.15,
-                "m_yaw": 2.88075,
+                "m_yaw": -0.0,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -108,7 +108,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_ChocolateMooitaurCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Tullah instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -140,7 +143,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_ChocolateMooitaurCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Tullah instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -159,11 +165,11 @@
                 "m_actorTemplateID": 1513207,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -97.194,
-                "m_cameraOffsetY": 641.85,
-                "m_cameraOffsetZ": 160.512,
+                "m_cameraOffsetX": 7.585,
+                "m_cameraOffsetY": 795.92,
+                "m_cameraOffsetZ": 161.025,
                 "m_pitch": 0.15,
-                "m_yaw": 2.88075,
+                "m_yaw": -0.0,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -172,7 +178,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_ChocolateMooitaurCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Tullah instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -191,11 +200,11 @@
                 "m_actorTemplateID": 1513207,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -97.194,
-                "m_cameraOffsetY": 641.85,
-                "m_cameraOffsetZ": 160.512,
+                "m_cameraOffsetX": 7.585,
+                "m_cameraOffsetY": 795.92,
+                "m_cameraOffsetZ": 161.025,
                 "m_pitch": 0.15,
-                "m_yaw": 2.88075,
+                "m_yaw": -0.0,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -204,7 +213,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_ChocolateMooitaurCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Tullah instance"
+                ]
               }
             ]
           }
@@ -269,11 +281,11 @@
                 "m_actorTemplateID": 1513207,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -44.245,
-                "m_cameraOffsetY": 72.484,
-                "m_cameraOffsetZ": 160.512,
+                "m_cameraOffsetX": 7.585,
+                "m_cameraOffsetY": 795.92,
+                "m_cameraOffsetZ": 161.025,
                 "m_pitch": 0.15,
-                "m_yaw": 0.075384,
+                "m_yaw": -0.0,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -282,7 +294,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_ChocolateMooitaurCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Tullah instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -301,11 +316,11 @@
                 "m_actorTemplateID": 1513207,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -44.245,
-                "m_cameraOffsetY": 72.484,
-                "m_cameraOffsetZ": 160.512,
+                "m_cameraOffsetX": 7.585,
+                "m_cameraOffsetY": 795.92,
+                "m_cameraOffsetZ": 161.025,
                 "m_pitch": 0.15,
-                "m_yaw": 0.075384,
+                "m_yaw": -0.0,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -314,7 +329,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_ChocolateMooitaurCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Tullah instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -333,11 +351,11 @@
                 "m_actorTemplateID": 1513207,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -44.245,
-                "m_cameraOffsetY": 72.484,
-                "m_cameraOffsetZ": 160.512,
+                "m_cameraOffsetX": 7.585,
+                "m_cameraOffsetY": 795.92,
+                "m_cameraOffsetZ": 161.025,
                 "m_pitch": 0.15,
-                "m_yaw": 0.075384,
+                "m_yaw": -0.0,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -346,7 +364,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_ChocolateMooitaurCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Tullah instance"
+                ]
               }
             ]
           }

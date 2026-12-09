@@ -118,7 +118,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Wellspring",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_Room1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -150,7 +153,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Wellspring",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_Room1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -182,7 +188,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Wellspring",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_Room1"
+                ]
               }
             ]
           }
@@ -303,7 +312,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Wellspring",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_Room1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -335,7 +347,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Wellspring",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_Room1"
+                ]
               }
             ]
           }

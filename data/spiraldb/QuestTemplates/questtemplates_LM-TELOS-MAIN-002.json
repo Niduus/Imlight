@@ -52,23 +52,6 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM-TELOS-NPC03_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst1736B0_00000000",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Lemur_Hierarchs_C_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Supreme_Hierarch_LM-TELOS_011.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1521323,
-                "m_cameraName": ""
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                 "m_personaName": "",
                 "m_nameOverride": "Koolakamba Raider (A)",
                 "m_nameSTKey": null,
@@ -177,7 +160,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I04_SanctumofMana",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-StandIn-HierarchOfMana instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -209,7 +195,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I04_SanctumofMana",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-StandIn-HierarchOfMana instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -241,7 +230,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I04_SanctumofMana",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-StandIn-HierarchOfMana instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -273,7 +265,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I04_SanctumofMana",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-StandIn-HierarchOfMana instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -305,7 +300,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I04_SanctumofMana",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-StandIn-HierarchOfMana instance"
+                ]
               }
             ]
           }
@@ -953,7 +951,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I04_SanctumOfPurpose",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_StandIn_Nothing instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -985,7 +986,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I04_SanctumOfPurpose",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_StandIn_Nothing instance"
+                ]
               }
             ]
           }
@@ -1071,7 +1075,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I04_SanctumOfPurpose",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_StandIn_Nothing instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1103,7 +1110,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I04_SanctumOfPurpose",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_StandIn_Nothing instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1135,7 +1145,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I04_SanctumOfPurpose",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_StandIn_Nothing instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1167,7 +1180,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I04_SanctumOfPurpose",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_StandIn_Nothing instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1199,7 +1215,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I04_SanctumOfPurpose",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_StandIn_Nothing instance"
+                ]
               }
             ]
           }

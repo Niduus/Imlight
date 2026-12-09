@@ -161,7 +161,10 @@
                 "m_cameraZoneName": "Ahmarra/AH_Z02_FloodedCity",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH-StandIn-Skullusk instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -193,7 +196,10 @@
                 "m_cameraZoneName": "Ahmarra/AH_Z02_FloodedCity",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH-StandIn-Skullusk instance"
+                ]
               }
             ]
           }
@@ -276,7 +282,10 @@
                 "m_cameraZoneName": "Ahmarra/AH_Z02_FloodedCity",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH-StandIn-Skullusk instance"
+                ]
               }
             ]
           }

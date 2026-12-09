@@ -827,11 +827,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 52.203,
-                "m_cameraOffsetY": -309.722,
+                "m_cameraOffsetX": -31.841,
+                "m_cameraOffsetY": -566.785,
                 "m_cameraOffsetZ": 160.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.107511,
+                "m_yaw": 3.011266,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -840,7 +840,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I05_MonquistanEmbassy",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Huntsman instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -859,11 +862,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 52.203,
-                "m_cameraOffsetY": -309.722,
+                "m_cameraOffsetX": -31.841,
+                "m_cameraOffsetY": -566.785,
                 "m_cameraOffsetZ": 160.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.107511,
+                "m_yaw": 3.011266,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -872,7 +875,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I05_MonquistanEmbassy",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Huntsman instance"
+                ]
               }
             ]
           }
@@ -937,11 +943,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 47.746,
-                "m_cameraOffsetY": 267.376,
+                "m_cameraOffsetX": -31.841,
+                "m_cameraOffsetY": -566.785,
                 "m_cameraOffsetZ": 160.0,
                 "m_pitch": 0.15,
-                "m_yaw": -3.049526,
+                "m_yaw": 3.011266,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -950,7 +956,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I05_MonquistanEmbassy",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-EmbassyClerk instance",
+                  "WL-StandIn-Huntsman instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -969,11 +979,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 47.746,
-                "m_cameraOffsetY": 267.376,
-                "m_cameraOffsetZ": 160.0,
+                "m_cameraOffsetX": 801.24,
+                "m_cameraOffsetY": -1101.702,
+                "m_cameraOffsetZ": 405.721,
                 "m_pitch": 0.15,
-                "m_yaw": -3.049526,
+                "m_yaw": 1.985246,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -982,7 +992,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I05_MonquistanEmbassy",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-EmbassyClerk instance",
+                  "WL-StandIn-Huntsman instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1001,11 +1015,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 47.746,
-                "m_cameraOffsetY": 267.376,
-                "m_cameraOffsetZ": 160.0,
+                "m_cameraOffsetX": 801.24,
+                "m_cameraOffsetY": -1101.702,
+                "m_cameraOffsetZ": 405.721,
                 "m_pitch": 0.15,
-                "m_yaw": -3.049526,
+                "m_yaw": 1.985246,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1014,7 +1028,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z01_I05_MonquistanEmbassy",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-EmbassyClerk instance",
+                  "WL-StandIn-Huntsman instance"
+                ]
               }
             ]
           }

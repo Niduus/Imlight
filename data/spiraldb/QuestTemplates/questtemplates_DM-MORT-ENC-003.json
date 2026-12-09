@@ -105,11 +105,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -9.208,
+                "m_cameraOffsetX": -9.245,
                 "m_cameraOffsetY": 5397.122,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": 3.141592,
+                "m_yaw": 3.141463,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -118,7 +118,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_AscensionChapel",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-RedDeath_02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -137,11 +140,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -9.208,
+                "m_cameraOffsetX": -9.245,
                 "m_cameraOffsetY": 5397.122,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": 3.141592,
+                "m_yaw": 3.141463,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -150,7 +153,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_AscensionChapel",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-RedDeath_02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -182,7 +188,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_AscensionChapel",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-RedDeath_02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -214,7 +223,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_AscensionChapel",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-RedDeath_02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -246,7 +258,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_AscensionChapel",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-RedDeath_02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -278,7 +293,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_AscensionChapel",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-RedDeath_02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -310,7 +328,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_AscensionChapel",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-RedDeath_02 instance"
+                ]
               }
             ]
           }
@@ -520,7 +541,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_AscensionChapel",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-RedDeath_02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -552,7 +576,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_AscensionChapel",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-RedDeath_02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -584,7 +611,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_AscensionChapel",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-RedDeath_02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -616,7 +646,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_AscensionChapel",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-RedDeath_02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -648,7 +681,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_AscensionChapel",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-RedDeath_02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -680,7 +716,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_AscensionChapel",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-RedDeath_02 instance"
+                ]
               }
             ]
           }
@@ -764,7 +803,11 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_AscensionChapel",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-ClericElezar_01 instance",
+                  "DM-StandIn-RedDeath_03 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -796,7 +839,11 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_AscensionChapel",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-ClericElezar_01 instance",
+                  "DM-StandIn-RedDeath_03 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -815,11 +862,11 @@
                 "m_actorTemplateID": 1687178,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -121.758,
-                "m_cameraOffsetY": 1545.554,
+                "m_cameraOffsetX": -405.931,
+                "m_cameraOffsetY": -64.268,
                 "m_cameraOffsetZ": 160.0,
                 "m_pitch": 0.15,
-                "m_yaw": 0.810639,
+                "m_yaw": -0.607125,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -828,7 +875,11 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_AscensionChapel",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-ClericElezar_01 instance",
+                  "DM-StandIn-RedDeath_03 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -860,7 +911,11 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_AscensionChapel",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-ClericElezar_01 instance",
+                  "DM-StandIn-RedDeath_03 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -892,7 +947,11 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_AscensionChapel",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-ClericElezar_01 instance",
+                  "DM-StandIn-RedDeath_03 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -924,7 +983,11 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_AscensionChapel",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-ClericElezar_01 instance",
+                  "DM-StandIn-RedDeath_03 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -956,7 +1019,11 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_AscensionChapel",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-ClericElezar_01 instance",
+                  "DM-StandIn-RedDeath_03 instance"
+                ]
               }
             ]
           }

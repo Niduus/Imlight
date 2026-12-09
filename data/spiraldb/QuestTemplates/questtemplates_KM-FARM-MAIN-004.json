@@ -442,7 +442,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM_Standin_Greta-03_Persona",
+                "m_personaName": "KM_Standin_Greta_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -454,14 +454,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_194.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1513178,
+                "m_actorTemplateID": 1488249,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -129.071,
-                "m_cameraOffsetY": 4206.262,
-                "m_cameraOffsetZ": 161.436,
+                "m_cameraOffsetX": 606.18,
+                "m_cameraOffsetY": 129.807,
+                "m_cameraOffsetZ": 161.435,
                 "m_pitch": 0.15,
-                "m_yaw": -2.801236,
+                "m_yaw": 2.209872,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -470,11 +470,14 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_Barn",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM_Standin_Greta-03_Persona",
+                "m_personaName": "KM_Standin_Greta_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -486,14 +489,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Greta_003_195.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1513178,
+                "m_actorTemplateID": 1488249,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -129.071,
-                "m_cameraOffsetY": 4206.262,
-                "m_cameraOffsetZ": 161.436,
+                "m_cameraOffsetX": 606.18,
+                "m_cameraOffsetY": 129.807,
+                "m_cameraOffsetZ": 161.435,
                 "m_pitch": 0.15,
-                "m_yaw": -2.801236,
+                "m_yaw": 2.209872,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -502,7 +505,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_Barn",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance"
+                ]
               }
             ]
           }
@@ -593,7 +599,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_Barn",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta-03 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -625,7 +634,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_Barn",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta-03 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -657,7 +669,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_Barn",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta-03 instance"
+                ]
               }
             ]
           }

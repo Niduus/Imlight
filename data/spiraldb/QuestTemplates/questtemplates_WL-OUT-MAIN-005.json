@@ -104,11 +104,14 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z02_I02_RebelMine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-LordVeryTall instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "WL-StandIn-KrokHunter_Persona",
+                "m_personaName": "WL-OUT-NPC06-B_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -120,14 +123,14 @@
                 "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Krokodile_Hunter_WL-OUT_008.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1562806,
+                "m_actorTemplateID": 1562807,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -4769.468,
-                "m_cameraOffsetY": -1910.318,
-                "m_cameraOffsetZ": -337.044,
+                "m_cameraOffsetX": -4769.352,
+                "m_cameraOffsetY": -1919.209,
+                "m_cameraOffsetZ": -335.345,
                 "m_pitch": 0.15,
-                "m_yaw": -2.665491,
+                "m_yaw": -2.605315,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -136,11 +139,14 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z02_I02_RebelMine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-LordVeryTall instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "WL-StandIn-KrokHunter_Persona",
+                "m_personaName": "WL-OUT-NPC06-B_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -152,14 +158,14 @@
                 "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Krokodile_Hunter_WL-OUT_009.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1562806,
+                "m_actorTemplateID": 1562807,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -4769.468,
-                "m_cameraOffsetY": -1910.318,
-                "m_cameraOffsetZ": -337.044,
+                "m_cameraOffsetX": -4769.352,
+                "m_cameraOffsetY": -1919.209,
+                "m_cameraOffsetZ": -335.345,
                 "m_pitch": 0.15,
-                "m_yaw": -2.665491,
+                "m_yaw": -2.605315,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -168,11 +174,14 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z02_I02_RebelMine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-LordVeryTall instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "WL-StandIn-KrokHunter_Persona",
+                "m_personaName": "WL-OUT-NPC06-B_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -184,14 +193,14 @@
                 "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Krokodile_Hunter_WL-OUT_010.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1562806,
+                "m_actorTemplateID": 1562807,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -4769.468,
-                "m_cameraOffsetY": -1910.318,
-                "m_cameraOffsetZ": -337.044,
+                "m_cameraOffsetX": -4769.352,
+                "m_cameraOffsetY": -1919.209,
+                "m_cameraOffsetZ": -335.345,
                 "m_pitch": 0.15,
-                "m_yaw": -2.665491,
+                "m_yaw": -2.605315,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -200,7 +209,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z02_I02_RebelMine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-LordVeryTall instance"
+                ]
               }
             ]
           }

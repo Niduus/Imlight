@@ -103,7 +103,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 60.04,
+                "m_cameraOffsetY": 1156.438,
+                "m_cameraOffsetZ": -54.908,
+                "m_pitch": 0.15,
+                "m_yaw": 0.105529,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I04_LieBrary",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Thoth_02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -120,7 +138,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 60.04,
+                "m_cameraOffsetY": 1156.438,
+                "m_cameraOffsetZ": -54.908,
+                "m_pitch": 0.15,
+                "m_yaw": 0.105529,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I04_LieBrary",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Thoth_02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -137,7 +173,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 60.04,
+                "m_cameraOffsetY": 1156.438,
+                "m_cameraOffsetZ": -54.908,
+                "m_pitch": 0.15,
+                "m_yaw": 0.105529,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I04_LieBrary",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Thoth_02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -154,7 +208,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 60.04,
+                "m_cameraOffsetY": 1156.438,
+                "m_cameraOffsetZ": -54.908,
+                "m_pitch": 0.15,
+                "m_yaw": 0.105529,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I04_LieBrary",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Thoth_02 instance"
+                ]
               }
             ]
           }
@@ -237,7 +309,12 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I04_LieBrary",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Antusket_Loyalist_01 instance",
+                  "KT-StandIn-Banished_Krok_01 instance",
+                  "KT-StandIn-Ex-Nana_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -256,11 +333,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -9153.065,
-                "m_cameraOffsetY": -3054.433,
+                "m_cameraOffsetX": -9116.951,
+                "m_cameraOffsetY": -2902.309,
                 "m_cameraOffsetZ": 162.2,
                 "m_pitch": 0.15,
-                "m_yaw": -1.916953,
+                "m_yaw": -0.745706,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -269,7 +346,12 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I04_LieBrary",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Antusket_Loyalist_01 instance",
+                  "KT-StandIn-Banished_Krok_01 instance",
+                  "KT-StandIn-Ex-Nana_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -288,11 +370,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -9153.065,
-                "m_cameraOffsetY": -3054.433,
+                "m_cameraOffsetX": -9166.396,
+                "m_cameraOffsetY": -2965.912,
                 "m_cameraOffsetZ": 162.2,
                 "m_pitch": 0.15,
-                "m_yaw": -1.916953,
+                "m_yaw": -1.489703,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -301,7 +383,12 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I04_LieBrary",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Antusket_Loyalist_01 instance",
+                  "KT-StandIn-Banished_Krok_01 instance",
+                  "KT-StandIn-Ex-Nana_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -333,7 +420,12 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I04_LieBrary",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Antusket_Loyalist_01 instance",
+                  "KT-StandIn-Banished_Krok_01 instance",
+                  "KT-StandIn-Ex-Nana_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -352,11 +444,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -9153.065,
-                "m_cameraOffsetY": -3054.433,
+                "m_cameraOffsetX": -9166.396,
+                "m_cameraOffsetY": -2965.912,
                 "m_cameraOffsetZ": 162.2,
                 "m_pitch": 0.15,
-                "m_yaw": -1.916953,
+                "m_yaw": -1.489703,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -365,7 +457,12 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I04_LieBrary",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Antusket_Loyalist_01 instance",
+                  "KT-StandIn-Banished_Krok_01 instance",
+                  "KT-StandIn-Ex-Nana_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -384,11 +481,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -9153.065,
-                "m_cameraOffsetY": -3054.433,
+                "m_cameraOffsetX": -9116.951,
+                "m_cameraOffsetY": -2902.309,
                 "m_cameraOffsetZ": 162.2,
                 "m_pitch": 0.15,
-                "m_yaw": -1.916953,
+                "m_yaw": -0.745706,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -397,7 +494,12 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I04_LieBrary",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Antusket_Loyalist_01 instance",
+                  "KT-StandIn-Banished_Krok_01 instance",
+                  "KT-StandIn-Ex-Nana_01 instance"
+                ]
               }
             ]
           }
@@ -465,7 +567,26 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -9408.668,
+                "m_cameraOffsetY": 2467.532,
+                "m_cameraOffsetZ": 167.103,
+                "m_pitch": 0.15,
+                "m_yaw": -1.961327,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I04_LieBrary",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Fugitive_Cat_01 instance",
+                  "KT-StandIn-Toppled_Warlord_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -482,7 +603,26 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -9408.668,
+                "m_cameraOffsetY": 2467.532,
+                "m_cameraOffsetZ": 167.103,
+                "m_pitch": 0.15,
+                "m_yaw": -1.961327,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I04_LieBrary",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Fugitive_Cat_01 instance",
+                  "KT-StandIn-Toppled_Warlord_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -499,7 +639,26 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -9418.19,
+                "m_cameraOffsetY": 2536.572,
+                "m_cameraOffsetZ": 167.103,
+                "m_pitch": 0.15,
+                "m_yaw": -1.371276,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I04_LieBrary",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Fugitive_Cat_01 instance",
+                  "KT-StandIn-Toppled_Warlord_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -516,7 +675,26 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -9408.668,
+                "m_cameraOffsetY": 2467.532,
+                "m_cameraOffsetZ": 167.103,
+                "m_pitch": 0.15,
+                "m_yaw": -1.961327,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I04_LieBrary",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Fugitive_Cat_01 instance",
+                  "KT-StandIn-Toppled_Warlord_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -533,7 +711,26 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -9418.19,
+                "m_cameraOffsetY": 2536.572,
+                "m_cameraOffsetZ": 167.103,
+                "m_pitch": 0.15,
+                "m_yaw": -1.371276,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I04_LieBrary",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Fugitive_Cat_01 instance",
+                  "KT-StandIn-Toppled_Warlord_01 instance"
+                ]
               }
             ]
           }
@@ -603,11 +800,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -8378.834,
-                "m_cameraOffsetY": 2345.243,
+                "m_cameraOffsetX": -9408.668,
+                "m_cameraOffsetY": 2467.532,
                 "m_cameraOffsetZ": 167.103,
                 "m_pitch": 0.15,
-                "m_yaw": -1.034292,
+                "m_yaw": -1.961327,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -616,7 +813,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I04_LieBrary",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Fugitive_Cat_01 instance",
+                  "KT-StandIn-Toppled_Warlord_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -635,11 +836,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -8378.834,
-                "m_cameraOffsetY": 2345.243,
+                "m_cameraOffsetX": -9418.19,
+                "m_cameraOffsetY": 2536.572,
                 "m_cameraOffsetZ": 167.103,
                 "m_pitch": 0.15,
-                "m_yaw": -1.034292,
+                "m_yaw": -1.371276,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -648,7 +849,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I04_LieBrary",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Fugitive_Cat_01 instance",
+                  "KT-StandIn-Toppled_Warlord_01 instance"
+                ]
               }
             ]
           }
@@ -803,7 +1008,26 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 9661.788,
+                "m_cameraOffsetY": 2927.196,
+                "m_cameraOffsetZ": 167.103,
+                "m_pitch": 0.15,
+                "m_yaw": 1.249169,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I04_LieBrary",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Arachna_Outcast_01 instance",
+                  "KT-StandIn-Lost_Weaver_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -820,7 +1044,26 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 9665.333,
+                "m_cameraOffsetY": 2818.939,
+                "m_cameraOffsetZ": 167.103,
+                "m_pitch": 0.15,
+                "m_yaw": 1.904012,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I04_LieBrary",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Arachna_Outcast_01 instance",
+                  "KT-StandIn-Lost_Weaver_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -837,7 +1080,26 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 9665.333,
+                "m_cameraOffsetY": 2818.939,
+                "m_cameraOffsetZ": 167.103,
+                "m_pitch": 0.15,
+                "m_yaw": 1.904012,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I04_LieBrary",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Arachna_Outcast_01 instance",
+                  "KT-StandIn-Lost_Weaver_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -854,7 +1116,26 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 9661.788,
+                "m_cameraOffsetY": 2927.196,
+                "m_cameraOffsetZ": 167.103,
+                "m_pitch": 0.15,
+                "m_yaw": 1.249169,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I04_LieBrary",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Arachna_Outcast_01 instance",
+                  "KT-StandIn-Lost_Weaver_01 instance"
+                ]
               }
             ]
           }
@@ -1173,11 +1454,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -8378.834,
-                "m_cameraOffsetY": 2345.243,
+                "m_cameraOffsetX": 9661.788,
+                "m_cameraOffsetY": 2927.196,
                 "m_cameraOffsetZ": 167.103,
                 "m_pitch": 0.15,
-                "m_yaw": -1.034292,
+                "m_yaw": 1.249169,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1186,7 +1467,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I04_LieBrary",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Arachna_Outcast_01 instance",
+                  "KT-StandIn-Lost_Weaver_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1205,11 +1490,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -8378.834,
-                "m_cameraOffsetY": 2345.243,
+                "m_cameraOffsetX": 9665.333,
+                "m_cameraOffsetY": 2818.939,
                 "m_cameraOffsetZ": 167.103,
                 "m_pitch": 0.15,
-                "m_yaw": -1.034292,
+                "m_yaw": 1.904012,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1218,7 +1503,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I04_LieBrary",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Arachna_Outcast_01 instance",
+                  "KT-StandIn-Lost_Weaver_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1237,11 +1526,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -8378.834,
-                "m_cameraOffsetY": 2345.243,
+                "m_cameraOffsetX": 9661.788,
+                "m_cameraOffsetY": 2927.196,
                 "m_cameraOffsetZ": 167.103,
                 "m_pitch": 0.15,
-                "m_yaw": -1.034292,
+                "m_yaw": 1.249169,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1250,7 +1539,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I04_LieBrary",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Arachna_Outcast_01 instance",
+                  "KT-StandIn-Lost_Weaver_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1269,11 +1562,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -8378.834,
-                "m_cameraOffsetY": 2345.243,
+                "m_cameraOffsetX": 9665.333,
+                "m_cameraOffsetY": 2818.939,
                 "m_cameraOffsetZ": 167.103,
                 "m_pitch": 0.15,
-                "m_yaw": -1.034292,
+                "m_yaw": 1.904012,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1282,7 +1575,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I04_LieBrary",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Arachna_Outcast_01 instance",
+                  "KT-StandIn-Lost_Weaver_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1301,11 +1598,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -8378.834,
-                "m_cameraOffsetY": 2345.243,
+                "m_cameraOffsetX": 9661.788,
+                "m_cameraOffsetY": 2927.196,
                 "m_cameraOffsetZ": 167.103,
                 "m_pitch": 0.15,
-                "m_yaw": -1.034292,
+                "m_yaw": 1.249169,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1314,7 +1611,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I04_LieBrary",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-Arachna_Outcast_01 instance",
+                  "KT-StandIn-Lost_Weaver_01 instance"
+                ]
               }
             ]
           }

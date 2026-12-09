@@ -63,11 +63,11 @@
                 "m_actorTemplateID": 1521502,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -171.399,
-                "m_cameraOffsetY": -1594.629,
-                "m_cameraOffsetZ": 273.305,
+                "m_cameraOffsetX": -276.285,
+                "m_cameraOffsetY": 137.916,
+                "m_cameraOffsetZ": 172.4,
                 "m_pitch": 0.15,
-                "m_yaw": -2.381959,
+                "m_yaw": -1.968453,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -76,7 +76,12 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I08_HallofHeroesInner",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Mandar-B-01",
+                  "LM_Standin_BuckGordon",
+                  "LM_Standin_Dasein"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -95,11 +100,11 @@
                 "m_actorTemplateID": 1521501,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -160.636,
-                "m_cameraOffsetY": -1727.286,
-                "m_cameraOffsetZ": 273.305,
+                "m_cameraOffsetX": 108.055,
+                "m_cameraOffsetY": 117.997,
+                "m_cameraOffsetZ": 166.2,
                 "m_pitch": 0.15,
-                "m_yaw": 0.729145,
+                "m_yaw": 1.889637,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -108,7 +113,12 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I08_HallofHeroesInner",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Mandar-B-01",
+                  "LM_Standin_BuckGordon",
+                  "LM_Standin_Dasein"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -140,7 +150,12 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I08_HallofHeroesInner",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Mandar-B-01",
+                  "LM_Standin_BuckGordon",
+                  "LM_Standin_Dasein"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -172,7 +187,12 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I08_HallofHeroesInner",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Mandar-B-01",
+                  "LM_Standin_BuckGordon",
+                  "LM_Standin_Dasein"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -204,7 +224,12 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I08_HallofHeroesInner",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Mandar-B-01",
+                  "LM_Standin_BuckGordon",
+                  "LM_Standin_Dasein"
+                ]
               }
             ]
           }

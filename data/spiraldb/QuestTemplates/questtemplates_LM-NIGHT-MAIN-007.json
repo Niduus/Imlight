@@ -169,7 +169,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein-NightForest instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -201,7 +204,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein-NightForest instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -233,7 +239,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein-NightForest instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -265,7 +274,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein-NightForest instance"
+                ]
               }
             ]
           }
@@ -568,7 +580,7 @@
         "m_entryName": "Complete",
         "m_displayName": null,
         "m_isQuestRegistry": true,
-        "m_questName": "LM-NIGHT-MAIN-006",
+        "m_questName": "LM-WILD-MAIN-005",
         "m_applyNOT": false,
         "m_operator": "ROP_AND"
       }

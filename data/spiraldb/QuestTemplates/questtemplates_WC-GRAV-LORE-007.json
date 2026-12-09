@@ -378,7 +378,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 90.528,
+                "m_cameraOffsetY": 600.728,
+                "m_cameraOffsetZ": -564.993,
+                "m_pitch": 0.15,
+                "m_yaw": 1.081976,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Marleybone/Interiors/MB_GravulumLab",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MB_Standin_SpecialBranchTreant_A instance"
+                ]
               }
             ]
           }
@@ -682,11 +700,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -262.605,
-                "m_cameraOffsetY": 212.525,
+                "m_cameraOffsetX": 90.528,
+                "m_cameraOffsetY": 600.728,
                 "m_cameraOffsetZ": -564.993,
                 "m_pitch": 0.15,
-                "m_yaw": 1.501317,
+                "m_yaw": 1.081976,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -695,7 +713,10 @@
                 "m_cameraZoneName": "Marleybone/Interiors/MB_GravulumLab",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MB_Standin_SpecialBranchTreant_A instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -714,11 +735,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -262.605,
-                "m_cameraOffsetY": 212.525,
+                "m_cameraOffsetX": 90.528,
+                "m_cameraOffsetY": 600.728,
                 "m_cameraOffsetZ": -564.993,
                 "m_pitch": 0.15,
-                "m_yaw": 1.501317,
+                "m_yaw": 1.081976,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -727,7 +748,10 @@
                 "m_cameraZoneName": "Marleybone/Interiors/MB_GravulumLab",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MB_Standin_SpecialBranchTreant_A instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -746,11 +770,11 @@
                 "m_actorTemplateID": 1378050,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -262.605,
-                "m_cameraOffsetY": 212.525,
+                "m_cameraOffsetX": 24.147,
+                "m_cameraOffsetY": -57.331,
                 "m_cameraOffsetZ": -564.993,
                 "m_pitch": 0.15,
-                "m_yaw": 1.501317,
+                "m_yaw": 0.008787,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -759,7 +783,10 @@
                 "m_cameraZoneName": "Marleybone/Interiors/MB_GravulumLab",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MB_Standin_SpecialBranchTreant_A instance"
+                ]
               }
             ]
           }

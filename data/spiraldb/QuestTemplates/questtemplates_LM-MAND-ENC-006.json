@@ -76,7 +76,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I06_Cavern",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-01"
+                ]
               }
             ]
           }
@@ -159,7 +162,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I06_Cavern",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-01"
+                ]
               }
             ]
           }
@@ -230,11 +236,11 @@
                 "m_actorTemplateID": 1487499,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 4345.356,
-                "m_cameraOffsetY": -244.868,
-                "m_cameraOffsetZ": 223.729,
+                "m_cameraOffsetX": 1763.863,
+                "m_cameraOffsetY": -5282.235,
+                "m_cameraOffsetZ": 326.082,
                 "m_pitch": 0.15,
-                "m_yaw": 0.311711,
+                "m_yaw": -2.149783,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -243,7 +249,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I06_Cavern",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-01",
+                  "LM-Standin-Mandar-B-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -262,11 +272,11 @@
                 "m_actorTemplateID": 1487499,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 4345.356,
-                "m_cameraOffsetY": -244.868,
-                "m_cameraOffsetZ": 223.729,
+                "m_cameraOffsetX": 1763.863,
+                "m_cameraOffsetY": -5282.235,
+                "m_cameraOffsetZ": 326.082,
                 "m_pitch": 0.15,
-                "m_yaw": 0.311711,
+                "m_yaw": -2.149783,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -275,7 +285,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I06_Cavern",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-01",
+                  "LM-Standin-Mandar-B-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -294,11 +308,11 @@
                 "m_actorTemplateID": 1507628,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 4255.961,
-                "m_cameraOffsetY": -215.243,
-                "m_cameraOffsetZ": 223.73,
+                "m_cameraOffsetX": 1763.863,
+                "m_cameraOffsetY": -5282.235,
+                "m_cameraOffsetZ": 326.082,
                 "m_pitch": 0.15,
-                "m_yaw": -0.084445,
+                "m_yaw": -2.149783,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -307,7 +321,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I06_Cavern",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-01",
+                  "LM-Standin-Mandar-B-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -326,11 +344,11 @@
                 "m_actorTemplateID": 1507628,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 4255.961,
-                "m_cameraOffsetY": -215.243,
-                "m_cameraOffsetZ": 223.73,
+                "m_cameraOffsetX": 1763.863,
+                "m_cameraOffsetY": -5282.235,
+                "m_cameraOffsetZ": 326.082,
                 "m_pitch": 0.15,
-                "m_yaw": -0.084445,
+                "m_yaw": -2.149783,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -339,7 +357,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I06_Cavern",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-01",
+                  "LM-Standin-Mandar-B-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -358,11 +380,11 @@
                 "m_actorTemplateID": 1487539,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 4255.961,
-                "m_cameraOffsetY": -215.243,
-                "m_cameraOffsetZ": 223.73,
+                "m_cameraOffsetX": 2917.005,
+                "m_cameraOffsetY": -1759.056,
+                "m_cameraOffsetZ": 325.978,
                 "m_pitch": 0.15,
-                "m_yaw": -0.084445,
+                "m_yaw": -1.828336,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -371,7 +393,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I06_Cavern",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-01",
+                  "LM-Standin-Mandar-B-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -390,11 +416,11 @@
                 "m_actorTemplateID": 1487539,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 4255.961,
-                "m_cameraOffsetY": -215.243,
-                "m_cameraOffsetZ": 223.73,
+                "m_cameraOffsetX": 2917.005,
+                "m_cameraOffsetY": -1759.056,
+                "m_cameraOffsetZ": 325.978,
                 "m_pitch": 0.15,
-                "m_yaw": -0.084445,
+                "m_yaw": -1.828336,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -403,7 +429,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I06_Cavern",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-01",
+                  "LM-Standin-Mandar-B-01"
+                ]
               }
             ]
           }

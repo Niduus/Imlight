@@ -79,11 +79,11 @@
                 "m_actorTemplateID": 1513176,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 178.555,
-                "m_cameraOffsetY": 262.316,
-                "m_cameraOffsetZ": 159.803,
+                "m_cameraOffsetX": -680.469,
+                "m_cameraOffsetY": 218.748,
+                "m_cameraOffsetZ": 158.0,
                 "m_pitch": 0.15,
-                "m_yaw": -1.796717,
+                "m_yaw": -1.23919,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -92,7 +92,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_FarmersHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance",
+                  "KM_Standin_Wonky instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -124,7 +128,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_FarmersHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance",
+                  "KM_Standin_Wonky instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -143,11 +151,11 @@
                 "m_actorTemplateID": 1513176,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 178.555,
-                "m_cameraOffsetY": 262.316,
-                "m_cameraOffsetZ": 159.803,
+                "m_cameraOffsetX": -680.469,
+                "m_cameraOffsetY": 218.748,
+                "m_cameraOffsetZ": 158.0,
                 "m_pitch": 0.15,
-                "m_yaw": -1.796717,
+                "m_yaw": -1.23919,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -156,7 +164,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_FarmersHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance",
+                  "KM_Standin_Wonky instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -175,11 +187,11 @@
                 "m_actorTemplateID": 1513176,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 178.555,
-                "m_cameraOffsetY": 262.316,
-                "m_cameraOffsetZ": 159.803,
+                "m_cameraOffsetX": -680.469,
+                "m_cameraOffsetY": 218.748,
+                "m_cameraOffsetZ": 158.0,
                 "m_pitch": 0.15,
-                "m_yaw": -1.796717,
+                "m_yaw": -1.23919,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -188,7 +200,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_FarmersHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance",
+                  "KM_Standin_Wonky instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -220,7 +236,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_FarmersHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance",
+                  "KM_Standin_Wonky instance"
+                ]
               }
             ]
           }
@@ -315,7 +335,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_FarmersHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance",
+                  "KM_Standin_Wonky instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -334,11 +358,11 @@
                 "m_actorTemplateID": 1513176,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 178.555,
-                "m_cameraOffsetY": 262.316,
-                "m_cameraOffsetZ": 159.803,
+                "m_cameraOffsetX": -680.469,
+                "m_cameraOffsetY": 218.748,
+                "m_cameraOffsetZ": 158.0,
                 "m_pitch": 0.15,
-                "m_yaw": -1.796717,
+                "m_yaw": -1.23919,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -347,7 +371,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_FarmersHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance",
+                  "KM_Standin_Wonky instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -379,7 +407,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_FarmersHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance",
+                  "KM_Standin_Wonky instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -398,11 +430,11 @@
                 "m_actorTemplateID": 1513176,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 178.555,
-                "m_cameraOffsetY": 262.316,
-                "m_cameraOffsetZ": 159.803,
+                "m_cameraOffsetX": -680.469,
+                "m_cameraOffsetY": 218.748,
+                "m_cameraOffsetZ": 158.0,
                 "m_pitch": 0.15,
-                "m_yaw": -1.796717,
+                "m_yaw": -1.23919,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -411,7 +443,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_FarmersHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance",
+                  "KM_Standin_Wonky instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -443,7 +479,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_FarmersHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance",
+                  "KM_Standin_Wonky instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -462,11 +502,11 @@
                 "m_actorTemplateID": 1513176,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 178.555,
-                "m_cameraOffsetY": 262.316,
-                "m_cameraOffsetZ": 159.803,
+                "m_cameraOffsetX": -680.469,
+                "m_cameraOffsetY": 218.748,
+                "m_cameraOffsetZ": 158.0,
                 "m_pitch": 0.15,
-                "m_yaw": -1.796717,
+                "m_yaw": -1.23919,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -475,7 +515,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_FarmersHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance",
+                  "KM_Standin_Wonky instance"
+                ]
               }
             ]
           }
@@ -573,7 +617,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_FarmersHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta-02 instance",
+                  "KM_Standin_Wonky instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -605,7 +653,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z09_FarmersHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta-02 instance",
+                  "KM_Standin_Wonky instance"
+                ]
               }
             ]
           }

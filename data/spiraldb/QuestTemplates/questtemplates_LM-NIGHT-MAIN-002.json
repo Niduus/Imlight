@@ -48,38 +48,6 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM-NIGHT-NPC02_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst17321D_00000000",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Crane_CitizenF_A_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Mary-Crane_Watson_LM-NIGHT_008.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1520133,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 2766.726,
-                "m_cameraOffsetY": -4689.565,
-                "m_cameraOffsetZ": -133.343,
-                "m_pitch": 0.15,
-                "m_yaw": 0.458936,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                 "m_personaName": "LM-NIGHT-NPC01_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
@@ -108,7 +76,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Dasein_Lucien2"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -140,7 +111,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Dasein_Lucien2"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -172,11 +146,14 @@
                 "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Dasein_Lucien2"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM_Standin_Dasein_02_Persona",
+                "m_personaName": "LM-Standin-Dasein_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -188,14 +165,14 @@
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Dasein_LM-NIGHT_067.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487408,
+                "m_actorTemplateID": 1521360,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 2821.832,
-                "m_cameraOffsetY": -4591.613,
+                "m_cameraOffsetX": 1261.124,
+                "m_cameraOffsetY": -6466.926,
                 "m_cameraOffsetZ": -133.343,
                 "m_pitch": 0.15,
-                "m_yaw": -2.67997,
+                "m_yaw": -1.143214,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -204,7 +181,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Dasein_Lucien2"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -236,7 +216,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Dasein_Lucien2"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -268,7 +251,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Dasein_Lucien2"
+                ]
               }
             ]
           }
@@ -382,7 +368,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z03_WendigoNest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein-NightForest instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -401,11 +390,11 @@
                 "m_actorTemplateID": 1520267,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -148.645,
-                "m_cameraOffsetY": 1419.107,
+                "m_cameraOffsetX": 390.388,
+                "m_cameraOffsetY": 1225.751,
                 "m_cameraOffsetZ": 89.134,
                 "m_pitch": 0.15,
-                "m_yaw": -0.466127,
+                "m_yaw": -0.574637,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -414,7 +403,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z03_WendigoNest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein-NightForest instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -446,7 +438,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z03_WendigoNest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein-NightForest instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -478,7 +473,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z03_WendigoNest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein-NightForest instance"
+                ]
               }
             ]
           }

@@ -86,11 +86,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -4.752,
-                "m_cameraOffsetY": 884.561,
+                "m_cameraOffsetX": 5.368,
+                "m_cameraOffsetY": 917.828,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": 0.036916,
+                "m_yaw": -0.49778,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -99,7 +99,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z06_I05_BarnPrison",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeLogan instance",
+                  "WL-StandIn-JudgeSteel instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -118,11 +122,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -4.752,
-                "m_cameraOffsetY": 884.561,
+                "m_cameraOffsetX": 221.54,
+                "m_cameraOffsetY": 864.143,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": 0.036916,
+                "m_yaw": 0.329161,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -131,7 +135,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z06_I05_BarnPrison",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeLogan instance",
+                  "WL-StandIn-JudgeSteel instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -150,11 +158,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -4.752,
-                "m_cameraOffsetY": 884.561,
+                "m_cameraOffsetX": 5.368,
+                "m_cameraOffsetY": 917.828,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": 0.036916,
+                "m_yaw": -0.49778,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -163,7 +171,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z06_I05_BarnPrison",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeLogan instance",
+                  "WL-StandIn-JudgeSteel instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -195,7 +207,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z06_I05_BarnPrison",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeLogan instance",
+                  "WL-StandIn-JudgeSteel instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -227,7 +243,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z06_I05_BarnPrison",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeLogan instance",
+                  "WL-StandIn-JudgeSteel instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -259,7 +279,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z06_I05_BarnPrison",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeLogan instance",
+                  "WL-StandIn-JudgeSteel instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -291,7 +315,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z06_I05_BarnPrison",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeLogan instance",
+                  "WL-StandIn-JudgeSteel instance"
+                ]
               }
             ]
           }

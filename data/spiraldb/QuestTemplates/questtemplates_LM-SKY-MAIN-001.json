@@ -80,7 +80,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z06_SkyCity",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_B_01_LandingPad"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -112,7 +115,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z06_SkyCity",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_B_01_LandingPad"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -144,7 +150,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z06_SkyCity",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_B_01_LandingPad"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -176,7 +185,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z06_SkyCity",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_B_01_LandingPad"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -208,7 +220,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z06_SkyCity",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_B_01_LandingPad"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -240,7 +255,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z06_SkyCity",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_B_01_LandingPad"
+                ]
               }
             ]
           }
@@ -286,7 +304,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM-SKY-NPC04_Persona",
+                "m_personaName": "LM-SKY-NPC04f_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -298,14 +316,14 @@
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Zogi_Mogi_LM-SKY_001.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1524724,
+                "m_actorTemplateID": 1524729,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1532.357,
-                "m_cameraOffsetY": -1449.033,
-                "m_cameraOffsetZ": 55.077,
+                "m_cameraOffsetX": 2466.327,
+                "m_cameraOffsetY": 1016.126,
+                "m_cameraOffsetZ": 55.072,
                 "m_pitch": 0.15,
-                "m_yaw": -0.596773,
+                "m_yaw": 0.686003,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,

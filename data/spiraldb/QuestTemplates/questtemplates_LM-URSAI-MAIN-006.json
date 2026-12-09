@@ -48,39 +48,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM-URSAI-NPC02_C_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst173215_00000000",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Lemur_Hierarchs_E_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Juju_LM-URSAI_037.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1487425,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -6708.885,
-                "m_cameraOffsetY": -3415.986,
-                "m_cameraOffsetZ": 537.972,
-                "m_pitch": 0.15,
-                "m_yaw": 0.760596,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Lemuria/LM_Z02_UrsaiVillage",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM-URSAI-NPC01-H_Persona",
+                "m_personaName": "LM-URSAI-NPC01_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -92,14 +60,14 @@
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Tosh_LM-URSAI_019.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1520310,
+                "m_actorTemplateID": 1520122,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -6513.739,
-                "m_cameraOffsetY": -2557.79,
-                "m_cameraOffsetZ": 531.257,
+                "m_cameraOffsetX": 28.697,
+                "m_cameraOffsetY": -446.441,
+                "m_cameraOffsetZ": 256.252,
                 "m_pitch": 0.15,
-                "m_yaw": -3.046106,
+                "m_yaw": 1.523295,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -112,7 +80,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM-URSAI-NPC01-H_Persona",
+                "m_personaName": "LM-URSAI-NPC01_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -124,14 +92,14 @@
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Tosh_LM-URSAI_020.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1520310,
+                "m_actorTemplateID": 1520122,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -6513.739,
-                "m_cameraOffsetY": -2557.79,
-                "m_cameraOffsetZ": 531.257,
+                "m_cameraOffsetX": 28.697,
+                "m_cameraOffsetY": -446.441,
+                "m_cameraOffsetZ": 256.252,
                 "m_pitch": 0.15,
-                "m_yaw": -3.046106,
+                "m_yaw": 1.523295,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -214,7 +182,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z02_UrsaiVillage",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_02_EstablishingShots"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -246,7 +217,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z02_UrsaiVillage",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_02_EstablishingShots"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -278,7 +252,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z02_UrsaiVillage",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_02_EstablishingShots"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -310,7 +287,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z02_UrsaiVillage",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_02_EstablishingShots"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -342,7 +322,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z02_UrsaiVillage",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_02_EstablishingShots"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -374,7 +357,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z02_UrsaiVillage",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_02_EstablishingShots"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -406,7 +392,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z02_UrsaiVillage",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_02_EstablishingShots"
+                ]
               }
             ]
           }
@@ -889,7 +878,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM-URSAI-NPC02_C_Persona",
+                "m_personaName": "LM-URSAI-NPC02B_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -901,7 +890,7 @@
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Juju_LM-URSAI_041.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487425,
+                "m_actorTemplateID": 1520173,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
                 "m_cameraOffsetX": -5689.446,
@@ -917,7 +906,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z02_VolcanoClimb",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_PreCombat_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -949,7 +941,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z02_VolcanoClimb",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_PreCombat_01"
+                ]
               }
             ]
           }
@@ -1019,11 +1014,11 @@
                 "m_actorTemplateID": 1524810,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -8603.081,
-                "m_cameraOffsetY": 4190.614,
-                "m_cameraOffsetZ": 186.084,
+                "m_cameraOffsetX": -5692.184,
+                "m_cameraOffsetY": 5146.883,
+                "m_cameraOffsetZ": 177.58,
                 "m_pitch": 0.15,
-                "m_yaw": -1.977135,
+                "m_yaw": -1.427483,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1032,7 +1027,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z02_VolcanoClimb",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_PreCombat_01"
+                ]
               }
             ]
           }
@@ -1445,7 +1443,7 @@
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-URSAI-NPC02_C_Persona",
+            "m_personaName": "LM-URSAI-NPC02B_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -1457,7 +1455,7 @@
             "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Juju_LM-URSAI_035.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1487425,
+            "m_actorTemplateID": 1520173,
             "m_cameraName": ""
           },
           {
@@ -1479,7 +1477,7 @@
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-URSAI-NPC02_C_Persona",
+            "m_personaName": "LM-URSAI-NPC02B_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -1491,7 +1489,7 @@
             "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Juju_LM-URSAI_036.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1487425,
+            "m_actorTemplateID": 1520173,
             "m_cameraName": ""
           },
           {

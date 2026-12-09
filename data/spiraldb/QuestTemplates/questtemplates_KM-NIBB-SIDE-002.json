@@ -35,7 +35,50 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "KM-NIBB-NPC19_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst16FCD5_00000002",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Mole_Miner_B_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Jurgen_003_01.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1506513,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "KM-NIBB-NPC19_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst16FCD5_00000003",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Mole_Miner_B_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Jurgen_003_02.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1506513,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Karamelle/KM_Z06_Mines",
       "m_locationName": "Nibbleheim Mines",
@@ -118,19 +161,19 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-NIBB-NPC12_Persona",
+                "m_personaName": "KM-NIBB-NPC19_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "WizQst16FCD5_00000000",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Mole_Foundry_A_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Fritz_003_04.mp3",
+                "m_dialog": "WizQst16FCD5_00000004",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Mole_Miner_B_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Jurgen_003_03.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1506497,
+                "m_actorTemplateID": 1506513,
                 "m_cameraName": ""
               }
             ]
@@ -218,6 +261,28 @@
     "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
     "m_dialogs": [
       {
+        "m_dialogTag": "Underway",
+        "m_dialogEntries": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "KM-NIBB-NPC12_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": null,
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_requirements": null,
+            "m_dialog": "You better get to the Mines if you want to find that Hamster from Karamelle City.",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Fritz_003_04.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 1506497,
+            "m_cameraName": ""
+          }
+        ]
+      },
+      {
         "m_dialogTag": "Prep",
         "m_dialogEntries": [
           {
@@ -235,62 +300,6 @@
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1506497,
-            "m_cameraName": ""
-          }
-        ]
-      },
-      {
-        "m_dialogTag": "Complete",
-        "m_dialogEntries": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KM-NIBB-NPC19_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": null,
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_requirements": null,
-            "m_dialog": "WizQst16FCD5_00000002",
-            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Mole_Miner_B_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Jurgen_003_01.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 1506513,
-            "m_cameraName": ""
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KM-NIBB-NPC19_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": null,
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_requirements": null,
-            "m_dialog": "WizQst16FCD5_00000003",
-            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Mole_Miner_B_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Jurgen_003_02.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 1506513,
-            "m_cameraName": ""
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KM-NIBB-NPC19_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": null,
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_requirements": null,
-            "m_dialog": "WizQst16FCD5_00000004",
-            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Mole_Miner_B_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Jurgen_003_03.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 1506513,
             "m_cameraName": ""
           }
         ]

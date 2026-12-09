@@ -118,7 +118,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Diner",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_DoctorPrune_Room3",
+                  "LM_Standin_DogTracy_Entrance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -137,11 +141,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 70.86,
-                "m_cameraOffsetY": 4616.359,
+                "m_cameraOffsetX": -249.604,
+                "m_cameraOffsetY": 7983.685,
                 "m_cameraOffsetZ": 162.2,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": -0.502193,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -150,7 +154,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Diner",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_DoctorPrune_Room3",
+                  "LM_Standin_DogTracy_Entrance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -182,7 +190,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Diner",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_DoctorPrune_Room3",
+                  "LM_Standin_DogTracy_Entrance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -214,7 +226,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Diner",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_DoctorPrune_Room3",
+                  "LM_Standin_DogTracy_Entrance"
+                ]
               }
             ]
           }
@@ -298,7 +314,12 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Diner",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Bumbles_Room3",
+                  "LM_Standin_DoctorPrune_Room3",
+                  "LM_Standin_DogTracy_02"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -330,7 +351,12 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Diner",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Bumbles_Room3",
+                  "LM_Standin_DoctorPrune_Room3",
+                  "LM_Standin_DogTracy_02"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -362,7 +388,12 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Diner",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Bumbles_Room3",
+                  "LM_Standin_DoctorPrune_Room3",
+                  "LM_Standin_DogTracy_02"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -381,11 +412,11 @@
                 "m_actorTemplateID": 1487545,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 142.585,
-                "m_cameraOffsetY": 7297.447,
-                "m_cameraOffsetZ": 162.2,
+                "m_cameraOffsetX": 463.289,
+                "m_cameraOffsetY": 4412.379,
+                "m_cameraOffsetZ": 170.367,
                 "m_pitch": 0.15,
-                "m_yaw": 2.170783,
+                "m_yaw": 2.502132,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -394,7 +425,12 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Diner",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Bumbles_Room3",
+                  "LM_Standin_DoctorPrune_Room3",
+                  "LM_Standin_DogTracy_02"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -426,7 +462,12 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Diner",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Bumbles_Room3",
+                  "LM_Standin_DoctorPrune_Room3",
+                  "LM_Standin_DogTracy_02"
+                ]
               }
             ]
           }

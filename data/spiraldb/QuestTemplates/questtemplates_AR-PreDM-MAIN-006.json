@@ -1342,7 +1342,10 @@
                 "m_cameraZoneName": "Arcanum/AR_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-Velma_von_Venkman_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1361,11 +1364,11 @@
                 "m_actorTemplateID": 1624163,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -314.208,
-                "m_cameraOffsetY": 1139.892,
-                "m_cameraOffsetZ": 138.538,
+                "m_cameraOffsetX": -1362.517,
+                "m_cameraOffsetY": -1000.714,
+                "m_cameraOffsetZ": 54.775,
                 "m_pitch": 0.15,
-                "m_yaw": 0.018029,
+                "m_yaw": 0.81076,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1374,7 +1377,10 @@
                 "m_cameraZoneName": "Arcanum/AR_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-Velma_von_Venkman_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1406,7 +1412,10 @@
                 "m_cameraZoneName": "Arcanum/AR_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-Velma_von_Venkman_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1438,7 +1447,10 @@
                 "m_cameraZoneName": "Arcanum/AR_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-Velma_von_Venkman_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1470,7 +1482,10 @@
                 "m_cameraZoneName": "Arcanum/AR_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-Velma_von_Venkman_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1489,11 +1504,11 @@
                 "m_actorTemplateID": 1624163,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -314.208,
-                "m_cameraOffsetY": 1139.892,
-                "m_cameraOffsetZ": 138.538,
+                "m_cameraOffsetX": -1362.517,
+                "m_cameraOffsetY": -1000.714,
+                "m_cameraOffsetZ": 54.775,
                 "m_pitch": 0.15,
-                "m_yaw": 0.018029,
+                "m_yaw": 0.81076,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1502,7 +1517,10 @@
                 "m_cameraZoneName": "Arcanum/AR_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-Velma_von_Venkman_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1534,7 +1552,10 @@
                 "m_cameraZoneName": "Arcanum/AR_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-Velma_von_Venkman_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1553,11 +1574,11 @@
                 "m_actorTemplateID": 1624163,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -314.208,
-                "m_cameraOffsetY": 1139.892,
-                "m_cameraOffsetZ": 138.538,
+                "m_cameraOffsetX": -1362.517,
+                "m_cameraOffsetY": -1000.714,
+                "m_cameraOffsetZ": 54.775,
                 "m_pitch": 0.15,
-                "m_yaw": 0.018029,
+                "m_yaw": 0.81076,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1566,7 +1587,10 @@
                 "m_cameraZoneName": "Arcanum/AR_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-Velma_von_Venkman_01 instance"
+                ]
               }
             ]
           }

@@ -43,38 +43,6 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM_StandIn_Maulwurf_01_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "Use the password Fructose to enter the Candy Bar and see if there are any Witches here.",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Mole_Scholar_A_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/MaulwurfvonTrap_003_81.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1487140,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 1665.858,
-                "m_cameraOffsetY": 1530.803,
-                "m_cameraOffsetZ": 162.78,
-                "m_pitch": 0.15,
-                "m_yaw": -0.905655,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Karamelle/KM_Z07_Gutenstadt",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                 "m_personaName": "KM-GUTEN-NPC04_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
@@ -88,22 +56,7 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1488243,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 1665.858,
-                "m_cameraOffsetY": 1530.803,
-                "m_cameraOffsetZ": 162.78,
-                "m_pitch": 0.15,
-                "m_yaw": -0.905655,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Karamelle/KM_Z07_Gutenstadt",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraName": ""
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -120,22 +73,7 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1488243,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 1665.858,
-                "m_cameraOffsetY": 1530.803,
-                "m_cameraOffsetZ": 162.78,
-                "m_pitch": 0.15,
-                "m_yaw": -0.905655,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Karamelle/KM_Z07_Gutenstadt",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraName": ""
               }
             ]
           }
@@ -213,7 +151,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z07_CandyBar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Gerhart instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -245,7 +186,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z07_CandyBar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Gerhart instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -277,7 +221,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z07_CandyBar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Gerhart instance"
+                ]
               }
             ]
           }
@@ -355,7 +302,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z07_CandyBar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Gerhart instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -387,7 +337,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z07_CandyBar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Gerhart instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -419,7 +372,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z07_CandyBar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Gerhart instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -451,7 +407,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z07_CandyBar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Gerhart instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -483,7 +442,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z07_CandyBar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Gerhart instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -515,7 +477,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z07_CandyBar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Gerhart instance"
+                ]
               }
             ]
           }
@@ -593,7 +558,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z07_CandyBar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_ChiefManfred instance",
+                  "KM_StandIn_Gerhart instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -625,7 +594,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z07_CandyBar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_ChiefManfred instance",
+                  "KM_StandIn_Gerhart instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -657,7 +630,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z07_CandyBar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_ChiefManfred instance",
+                  "KM_StandIn_Gerhart instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -689,7 +666,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z07_CandyBar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_ChiefManfred instance",
+                  "KM_StandIn_Gerhart instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -721,7 +702,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z07_CandyBar",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_ChiefManfred instance",
+                  "KM_StandIn_Gerhart instance"
+                ]
               }
             ]
           }
@@ -800,7 +785,10 @@
                 "m_cameraZoneName": "Karamelle/KM_Z07_Gutenstadt",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance"
+                ]
               }
             ]
           }

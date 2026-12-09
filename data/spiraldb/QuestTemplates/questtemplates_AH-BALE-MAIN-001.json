@@ -593,7 +593,11 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z00I02_HijackedShip",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH_StandIn_CaptainPowe",
+                  "AH_StandIn_Shellion_A"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -625,7 +629,11 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z00I02_HijackedShip",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH_StandIn_CaptainPowe",
+                  "AH_StandIn_Shellion_A"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -657,7 +665,11 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z00I02_HijackedShip",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH_StandIn_CaptainPowe",
+                  "AH_StandIn_Shellion_A"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -689,7 +701,11 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z00I02_HijackedShip",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH_StandIn_CaptainPowe",
+                  "AH_StandIn_Shellion_A"
+                ]
               }
             ]
           }
@@ -767,7 +783,11 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z00I02_HijackedShip",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH_StandIn_CaptainPowe",
+                  "AH_StandIn_Shellion_A"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -799,7 +819,11 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z00I02_HijackedShip",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH_StandIn_CaptainPowe",
+                  "AH_StandIn_Shellion_A"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -831,7 +855,11 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z00I02_HijackedShip",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH_StandIn_CaptainPowe",
+                  "AH_StandIn_Shellion_A"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -863,7 +891,11 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z00I02_HijackedShip",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH_StandIn_CaptainPowe",
+                  "AH_StandIn_Shellion_A"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -895,7 +927,11 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z00I02_HijackedShip",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH_StandIn_CaptainPowe",
+                  "AH_StandIn_Shellion_A"
+                ]
               }
             ]
           }

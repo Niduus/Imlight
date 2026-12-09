@@ -536,11 +536,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -15.42,
-                "m_cameraOffsetY": 300.984,
+                "m_cameraOffsetX": -18.157,
+                "m_cameraOffsetY": 301.029,
                 "m_cameraOffsetZ": 160.0,
                 "m_pitch": 0.15,
-                "m_yaw": -3.120466,
+                "m_yaw": -3.129905,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -549,7 +549,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_UnicornTent",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Argento instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -581,7 +584,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_UnicornTent",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Argento instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -613,7 +619,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_UnicornTent",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Argento instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -632,11 +641,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -15.42,
-                "m_cameraOffsetY": 300.984,
+                "m_cameraOffsetX": -18.157,
+                "m_cameraOffsetY": 301.029,
                 "m_cameraOffsetZ": 160.0,
                 "m_pitch": 0.15,
-                "m_yaw": -3.120466,
+                "m_yaw": -3.129905,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -645,7 +654,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_UnicornTent",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Argento instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -677,7 +689,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_UnicornTent",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Argento instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -709,7 +724,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_UnicornTent",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Argento instance"
+                ]
               }
             ]
           }

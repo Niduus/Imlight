@@ -152,6 +152,20 @@ internal sealed class ResTeleportHandler : BaseResultHandler<ResTeleport> {
             // A way whose zone has its landing spot under the same name ("Teleport_Up_5thFloor (1)" lands on the Beacon of
             // Hope's "Target_Up_5thFloor") goes to that spot in this zone. The stored teleports pair most such ways, but not
             // one with a copy number, which then went to the zone its name seemed to name.
+            // A dungeon's way out goes where Wizard404's zone records say it does (DungeonExits.json), before any guess from
+            // names. Not a way on (named for one, or turned on partway through: the onward-step rule below handles those).
+            if (string.IsNullOrEmpty(destinationZone)
+                && context is GenericResultContext { TriggerName: { Length: > 0 } outTrigger }
+                && string.IsNullOrEmpty(Result.m_destinationLoc)
+                && Imlight.CoreLib.Game.World.DungeonExits.Of(context.GetZonePath()) is { } dungeonExit
+                && (outTrigger.Contains("Exit", StringComparison.OrdinalIgnoreCase) || !IsForwardDungeonTrigger(outTrigger))
+                && !TurnedOnLater(context.GetZonePath(), outTrigger)) {
+                destinationZone = dungeonExit.ExitZone;
+                destinationLocation = dungeonExit.Spot ?? "";
+                Logger.Information("Teleport: way out {0} of {1} names no destination; Wizard404 says it leads to {2} ({3}).",
+                    Logger.Args(outTrigger, context.GetZonePath(), destinationZone, destinationLocation.Length > 0 ? destinationLocation : "its start"));
+            }
+
             if (string.IsNullOrEmpty(destinationZone)
                 && context is GenericResultContext { TriggerName: { Length: > 0 } spotTrigger }
                 && LandingSpotNamedFor(context.GetZonePath(), spotTrigger) is { } landing) {

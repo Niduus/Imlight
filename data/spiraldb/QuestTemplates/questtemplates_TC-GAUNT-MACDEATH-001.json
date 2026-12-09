@@ -2277,7 +2277,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Theater/Gauntlet_01/TheaterGauntlet_G01_Int03",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_LeadStagehand instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2309,7 +2312,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Theater/Gauntlet_01/TheaterGauntlet_G01_Int03",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_LeadStagehand instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2341,7 +2347,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Theater/Gauntlet_01/TheaterGauntlet_G01_Int03",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_LeadStagehand instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2373,7 +2382,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Theater/Gauntlet_01/TheaterGauntlet_G01_Int03",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_LeadStagehand instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2405,7 +2417,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Theater/Gauntlet_01/TheaterGauntlet_G01_Int03",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_LeadStagehand instance"
+                ]
               }
             ]
           }
@@ -2641,7 +2656,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Theater/Gauntlet_01/TheaterGauntlet_G01_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_LordMacdeath instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2673,7 +2691,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Theater/Gauntlet_01/TheaterGauntlet_G01_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_LordMacdeath instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2705,7 +2726,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Theater/Gauntlet_01/TheaterGauntlet_G01_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_LordMacdeath instance"
+                ]
               }
             ]
           }
@@ -3095,7 +3119,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Theater/Gauntlet_01/TheaterGauntlet_G01_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_LordMacdeath instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3127,7 +3154,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Theater/Gauntlet_01/TheaterGauntlet_G01_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_LordMacdeath instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3159,7 +3189,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Theater/Gauntlet_01/TheaterGauntlet_G01_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_LordMacdeath instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3191,7 +3224,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Theater/Gauntlet_01/TheaterGauntlet_G01_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_LordMacdeath instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3223,7 +3259,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Theater/Gauntlet_01/TheaterGauntlet_G01_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_LordMacdeath instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3255,7 +3294,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Theater/Gauntlet_01/TheaterGauntlet_G01_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_LordMacdeath instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3287,7 +3329,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Theater/Gauntlet_01/TheaterGauntlet_G01_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_LordMacdeath instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3319,7 +3364,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Theater/Gauntlet_01/TheaterGauntlet_G01_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_LordMacdeath instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3351,7 +3399,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Theater/Gauntlet_01/TheaterGauntlet_G01_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_LordMacdeath instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3383,7 +3434,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Theater/Gauntlet_01/TheaterGauntlet_G01_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_LordMacdeath instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3415,7 +3469,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Theater/Gauntlet_01/TheaterGauntlet_G01_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_LordMacdeath instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3447,7 +3504,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Theater/Gauntlet_01/TheaterGauntlet_G01_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG_StandIn_LordMacdeath instance"
+                ]
               }
             ]
           }

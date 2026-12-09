@@ -248,11 +248,11 @@
                 "m_actorTemplateID": 1487112,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -3803.751,
-                "m_cameraOffsetY": 5528.202,
-                "m_cameraOffsetZ": 160.711,
+                "m_cameraOffsetX": 63.303,
+                "m_cameraOffsetY": 693.059,
+                "m_cameraOffsetZ": 188.444,
                 "m_pitch": 0.15,
-                "m_yaw": 2.729199,
+                "m_yaw": 0.401785,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -261,7 +261,11 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG-PROFESSOR-StandIn-Professor-01 instance",
+                  "HG-PROFESSOR-StandIn-Setesh-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -293,7 +297,11 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG-PROFESSOR-StandIn-Professor-01 instance",
+                  "HG-PROFESSOR-StandIn-Setesh-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -312,11 +320,11 @@
                 "m_actorTemplateID": 1487112,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -3803.751,
-                "m_cameraOffsetY": 5528.202,
-                "m_cameraOffsetZ": 160.711,
+                "m_cameraOffsetX": 63.303,
+                "m_cameraOffsetY": 693.059,
+                "m_cameraOffsetZ": 188.444,
                 "m_pitch": 0.15,
-                "m_yaw": 2.729199,
+                "m_yaw": 0.401785,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -325,7 +333,11 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG-PROFESSOR-StandIn-Professor-01 instance",
+                  "HG-PROFESSOR-StandIn-Setesh-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -344,11 +356,11 @@
                 "m_actorTemplateID": 1487112,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -3803.751,
-                "m_cameraOffsetY": 5528.202,
-                "m_cameraOffsetZ": 160.711,
+                "m_cameraOffsetX": 63.303,
+                "m_cameraOffsetY": 693.059,
+                "m_cameraOffsetZ": 188.444,
                 "m_pitch": 0.15,
-                "m_yaw": 2.729199,
+                "m_yaw": 0.401785,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -357,7 +369,11 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG-PROFESSOR-StandIn-Professor-01 instance",
+                  "HG-PROFESSOR-StandIn-Setesh-01 instance"
+                ]
               }
             ]
           }
@@ -444,7 +460,11 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG-PROFESSOR-StandIn-Professor-01 instance",
+                  "HG-PROFESSOR-StandIn-Setesh-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -463,11 +483,11 @@
                 "m_actorTemplateID": 1487112,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -3803.751,
-                "m_cameraOffsetY": 5528.202,
-                "m_cameraOffsetZ": 160.711,
+                "m_cameraOffsetX": 63.303,
+                "m_cameraOffsetY": 693.059,
+                "m_cameraOffsetZ": 188.444,
                 "m_pitch": 0.15,
-                "m_yaw": 2.729199,
+                "m_yaw": 0.401785,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -476,7 +496,11 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG-PROFESSOR-StandIn-Professor-01 instance",
+                  "HG-PROFESSOR-StandIn-Setesh-01 instance"
+                ]
               }
             ]
           }
@@ -1133,7 +1157,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG-PROFESSOR-StandIn-Professor-02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1165,7 +1192,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG-PROFESSOR-StandIn-Professor-02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1197,7 +1227,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG-PROFESSOR-StandIn-Professor-02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1229,7 +1262,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG-PROFESSOR-StandIn-Professor-02 instance"
+                ]
               }
             ]
           }
@@ -1384,11 +1420,11 @@
                 "m_actorTemplateID": 1487112,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -3803.751,
-                "m_cameraOffsetY": 5528.202,
-                "m_cameraOffsetZ": 160.711,
+                "m_cameraOffsetX": 63.303,
+                "m_cameraOffsetY": 693.059,
+                "m_cameraOffsetZ": 188.444,
                 "m_pitch": 0.15,
-                "m_yaw": 2.729199,
+                "m_yaw": 0.401785,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1397,7 +1433,11 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG-PROFESSOR-StandIn-Professor-01 instance",
+                  "HG-PROFESSOR-StandIn-Setesh-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1429,7 +1469,11 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG-PROFESSOR-StandIn-Professor-01 instance",
+                  "HG-PROFESSOR-StandIn-Setesh-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1448,11 +1492,11 @@
                 "m_actorTemplateID": 1487112,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -3803.751,
-                "m_cameraOffsetY": 5528.202,
-                "m_cameraOffsetZ": 160.711,
+                "m_cameraOffsetX": 63.303,
+                "m_cameraOffsetY": 693.059,
+                "m_cameraOffsetZ": 188.444,
                 "m_pitch": 0.15,
-                "m_yaw": 2.729199,
+                "m_yaw": 0.401785,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1461,7 +1505,11 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG-PROFESSOR-StandIn-Professor-01 instance",
+                  "HG-PROFESSOR-StandIn-Setesh-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1493,7 +1541,11 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG-PROFESSOR-StandIn-Professor-01 instance",
+                  "HG-PROFESSOR-StandIn-Setesh-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1512,11 +1564,11 @@
                 "m_actorTemplateID": 1487112,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -3803.751,
-                "m_cameraOffsetY": 5528.202,
-                "m_cameraOffsetZ": 160.711,
+                "m_cameraOffsetX": 63.303,
+                "m_cameraOffsetY": 693.059,
+                "m_cameraOffsetZ": 188.444,
                 "m_pitch": 0.15,
-                "m_yaw": 2.729199,
+                "m_yaw": 0.401785,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1525,7 +1577,11 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int02",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG-PROFESSOR-StandIn-Professor-01 instance",
+                  "HG-PROFESSOR-StandIn-Setesh-01 instance"
+                ]
               }
             ]
           }
@@ -1862,7 +1918,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int03",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "StandIn-Professor-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1894,7 +1953,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int03",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "StandIn-Professor-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1926,7 +1988,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int03",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "StandIn-Professor-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1958,7 +2023,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int03",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "StandIn-Professor-01"
+                ]
               }
             ]
           }
@@ -2045,7 +2113,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int03",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "StandIn-Professor-01"
+                ]
               }
             ]
           }
@@ -2220,7 +2291,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "StandIn-Professor-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2252,7 +2326,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "StandIn-Professor-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2284,7 +2361,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "StandIn-Professor-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2316,7 +2396,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "StandIn-Professor-01"
+                ]
               }
             ]
           }
@@ -2406,7 +2489,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "StandIn-Professor-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2438,7 +2524,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "StandIn-Professor-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2470,7 +2559,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "StandIn-Professor-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2502,7 +2594,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "StandIn-Professor-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2521,11 +2616,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -3.071,
+                "m_cameraOffsetX": -3.175,
                 "m_cameraOffsetY": 2657.738,
                 "m_cameraOffsetZ": 160.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 0.000361,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -2534,7 +2629,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "StandIn-Professor-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2566,7 +2664,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "StandIn-Professor-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2598,7 +2699,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "StandIn-Professor-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2630,7 +2734,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "StandIn-Professor-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2662,7 +2769,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "StandIn-Professor-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2694,7 +2804,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "StandIn-Professor-01"
+                ]
               }
             ]
           }
@@ -2782,7 +2895,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "StandIn-Professor-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2814,7 +2930,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "StandIn-Professor-01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2846,7 +2965,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int04",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "StandIn-Professor-01"
+                ]
               }
             ]
           }

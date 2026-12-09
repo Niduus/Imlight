@@ -117,7 +117,11 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I05_BogOfSwords",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Keziah instance",
+                  "DM-StandIn-KnightOfSwords instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -149,7 +153,11 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I05_BogOfSwords",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Keziah instance",
+                  "DM-StandIn-KnightOfSwords instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -181,7 +189,11 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I05_BogOfSwords",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Keziah instance",
+                  "DM-StandIn-KnightOfSwords instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -213,7 +225,11 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I05_BogOfSwords",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Keziah instance",
+                  "DM-StandIn-KnightOfSwords instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -245,7 +261,11 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I05_BogOfSwords",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Keziah instance",
+                  "DM-StandIn-KnightOfSwords instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -277,7 +297,11 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I05_BogOfSwords",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Keziah instance",
+                  "DM-StandIn-KnightOfSwords instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -309,7 +333,11 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I05_BogOfSwords",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Keziah instance",
+                  "DM-StandIn-KnightOfSwords instance"
+                ]
               }
             ]
           }

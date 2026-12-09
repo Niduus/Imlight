@@ -272,7 +272,7 @@ def main():
 
     log("Reading pages ...")
     quests, bad = [], []
-    files = [page_file(t) for t in wanted if os.path.exists(page_file(t)) or log(f"  {t}: not on the wiki")]         if args.only else glob.glob(os.path.join(PAGES, "*.json"))
+    files = [page_file(t) for t in wanted if os.path.exists(page_file(t)) or log(f"  {t}: not on the wiki")]         if args.only else [os.path.join(PAGES, f) for f in os.listdir(PAGES) if f.endswith(".json")]  # glob skips "...Is Hard to Find.json"
     for path in files:
         try:
             page = json.load(open(path, encoding="utf-8"))

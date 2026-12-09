@@ -104,7 +104,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z07_I02_WeaponsWing",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-StandIn-SolomonCrane instance",
+                  "NV-StandIn-TheBantam instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -136,7 +140,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z07_I02_WeaponsWing",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-StandIn-SolomonCrane instance",
+                  "NV-StandIn-TheBantam instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -168,7 +176,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z07_I02_WeaponsWing",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-StandIn-SolomonCrane instance",
+                  "NV-StandIn-TheBantam instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -200,7 +212,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z07_I02_WeaponsWing",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-StandIn-SolomonCrane instance",
+                  "NV-StandIn-TheBantam instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -232,7 +248,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z07_I02_WeaponsWing",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-StandIn-SolomonCrane instance",
+                  "NV-StandIn-TheBantam instance"
+                ]
               }
             ]
           }

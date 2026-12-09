@@ -71,7 +71,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I05_ChamberTethys_Int",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE-TOMBS-Standin-MummyMander-01 instance"
+                ]
               }
             ]
           }

@@ -364,11 +364,11 @@
                 "m_actorTemplateID": 1487166,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 39.162,
-                "m_cameraOffsetY": 1499.977,
+                "m_cameraOffsetX": 4208.196,
+                "m_cameraOffsetY": 190.129,
                 "m_cameraOffsetZ": 162.039,
                 "m_pitch": 0.15,
-                "m_yaw": 2.650427,
+                "m_yaw": 1.47693,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -377,7 +377,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z10_ThroneRoom_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Rosina_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -396,11 +399,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 39.162,
-                "m_cameraOffsetY": 1499.977,
+                "m_cameraOffsetX": 4208.196,
+                "m_cameraOffsetY": 190.129,
                 "m_cameraOffsetZ": 162.039,
                 "m_pitch": 0.15,
-                "m_yaw": 2.650427,
+                "m_yaw": 1.47693,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -409,7 +412,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z10_ThroneRoom_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Rosina_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -428,11 +434,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 39.162,
-                "m_cameraOffsetY": 1499.977,
+                "m_cameraOffsetX": 4208.196,
+                "m_cameraOffsetY": 190.129,
                 "m_cameraOffsetZ": 162.039,
                 "m_pitch": 0.15,
-                "m_yaw": 2.650427,
+                "m_yaw": 1.47693,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -441,7 +447,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z10_ThroneRoom_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Rosina_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -460,11 +469,11 @@
                 "m_actorTemplateID": 1487166,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 39.162,
-                "m_cameraOffsetY": 1499.977,
+                "m_cameraOffsetX": 4208.196,
+                "m_cameraOffsetY": 190.129,
                 "m_cameraOffsetZ": 162.039,
                 "m_pitch": 0.15,
-                "m_yaw": 2.650427,
+                "m_yaw": 1.47693,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -473,7 +482,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z10_ThroneRoom_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Rosina_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -492,11 +504,11 @@
                 "m_actorTemplateID": 1487166,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 39.162,
-                "m_cameraOffsetY": 1499.977,
+                "m_cameraOffsetX": 4208.196,
+                "m_cameraOffsetY": 190.129,
                 "m_cameraOffsetZ": 162.039,
                 "m_pitch": 0.15,
-                "m_yaw": 2.650427,
+                "m_yaw": 1.47693,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -505,7 +517,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z10_ThroneRoom_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Rosina_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -537,7 +552,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z10_ThroneRoom_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Rosina_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -569,7 +587,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z10_ThroneRoom_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Rosina_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -588,11 +609,11 @@
                 "m_actorTemplateID": 1487166,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 39.162,
-                "m_cameraOffsetY": 1499.977,
+                "m_cameraOffsetX": 4208.196,
+                "m_cameraOffsetY": 190.129,
                 "m_cameraOffsetZ": 162.039,
                 "m_pitch": 0.15,
-                "m_yaw": 2.650427,
+                "m_yaw": 1.47693,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -601,7 +622,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z10_ThroneRoom_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Rosina_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -633,7 +657,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z10_ThroneRoom_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Rosina_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -665,7 +692,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z10_ThroneRoom_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Rosina_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -684,11 +714,11 @@
                 "m_actorTemplateID": 1487166,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 39.162,
-                "m_cameraOffsetY": 1499.977,
+                "m_cameraOffsetX": 4208.196,
+                "m_cameraOffsetY": 190.129,
                 "m_cameraOffsetZ": 162.039,
                 "m_pitch": 0.15,
-                "m_yaw": 2.650427,
+                "m_yaw": 1.47693,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -697,7 +727,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z10_ThroneRoom_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Rosina_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -729,7 +762,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z10_ThroneRoom_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Rosina_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -748,11 +784,11 @@
                 "m_actorTemplateID": 1487166,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 39.162,
-                "m_cameraOffsetY": 1499.977,
+                "m_cameraOffsetX": 4208.196,
+                "m_cameraOffsetY": 190.129,
                 "m_cameraOffsetZ": 162.039,
                 "m_pitch": 0.15,
-                "m_yaw": 2.650427,
+                "m_yaw": 1.47693,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -761,7 +797,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z10_ThroneRoom_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Rosina_01"
+                ]
               }
             ]
           }

@@ -288,7 +288,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z07_Dreamscape",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-FreddieKroaker instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -320,7 +323,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z07_Dreamscape",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-FreddieKroaker instance"
+                ]
               }
             ]
           }
@@ -926,7 +932,7 @@
         "m_entryName": "Complete",
         "m_displayName": null,
         "m_isQuestRegistry": true,
-        "m_questName": "WL-EUC-MAIN-005",
+        "m_questName": "WL-WOBB-MAIN-009",
         "m_applyNOT": false,
         "m_operator": "ROP_AND"
       }

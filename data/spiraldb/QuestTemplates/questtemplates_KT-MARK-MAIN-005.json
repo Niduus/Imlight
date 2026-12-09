@@ -373,11 +373,11 @@
                 "m_actorTemplateID": 1560964,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -7659.178,
-                "m_cameraOffsetY": -3078.566,
+                "m_cameraOffsetX": -6742.717,
+                "m_cameraOffsetY": -8263.053,
                 "m_cameraOffsetZ": -305.059,
                 "m_pitch": 0.15,
-                "m_yaw": -1.343346,
+                "m_yaw": -1.398571,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -386,7 +386,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I08_Storage_A_Int",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-BrotherFlare_01 instance"
+                ]
               }
             ]
           }
@@ -451,11 +454,11 @@
                 "m_actorTemplateID": 1560964,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -7659.178,
-                "m_cameraOffsetY": -3078.566,
+                "m_cameraOffsetX": -6742.717,
+                "m_cameraOffsetY": -8263.053,
                 "m_cameraOffsetZ": -305.059,
                 "m_pitch": 0.15,
-                "m_yaw": -1.343346,
+                "m_yaw": -1.398571,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -464,7 +467,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I08_Storage_A_Int",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-BrotherFlare_01 instance"
+                ]
               }
             ]
           }
@@ -530,11 +536,11 @@
                 "m_actorTemplateID": 1560964,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -7659.178,
-                "m_cameraOffsetY": -3078.566,
+                "m_cameraOffsetX": -6742.717,
+                "m_cameraOffsetY": -8263.053,
                 "m_cameraOffsetZ": -305.059,
                 "m_pitch": 0.15,
-                "m_yaw": -1.343346,
+                "m_yaw": -1.398571,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -543,7 +549,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I08_Storage_A_Int",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-StandIn-BrotherFlare_01 instance"
+                ]
               }
             ]
           }

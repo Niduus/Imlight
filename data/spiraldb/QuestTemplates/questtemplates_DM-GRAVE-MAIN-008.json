@@ -1208,11 +1208,11 @@
                 "m_actorTemplateID": 1675631,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 227.396,
-                "m_cameraOffsetY": 238.628,
+                "m_cameraOffsetX": 142.792,
+                "m_cameraOffsetY": 288.165,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -2.442042,
+                "m_yaw": -2.78174,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1221,7 +1221,11 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z01I10_SafehouseCourtyardNight",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Commander_AhkTo_01 instance",
+                  "DM-StandIn-LordArthurEaston_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1240,11 +1244,11 @@
                 "m_actorTemplateID": 1675632,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 227.396,
-                "m_cameraOffsetY": 238.628,
+                "m_cameraOffsetX": 142.792,
+                "m_cameraOffsetY": 288.165,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -2.442042,
+                "m_yaw": -2.78174,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1253,7 +1257,11 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z01I10_SafehouseCourtyardNight",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Commander_AhkTo_01 instance",
+                  "DM-StandIn-LordArthurEaston_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1285,7 +1293,11 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z01I10_SafehouseCourtyardNight",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Commander_AhkTo_01 instance",
+                  "DM-StandIn-LordArthurEaston_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1317,7 +1329,11 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z01I10_SafehouseCourtyardNight",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Commander_AhkTo_01 instance",
+                  "DM-StandIn-LordArthurEaston_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1349,7 +1365,11 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z01I10_SafehouseCourtyardNight",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Commander_AhkTo_01 instance",
+                  "DM-StandIn-LordArthurEaston_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1381,7 +1401,11 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z01I10_SafehouseCourtyardNight",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Commander_AhkTo_01 instance",
+                  "DM-StandIn-LordArthurEaston_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1413,7 +1437,11 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z01I10_SafehouseCourtyardNight",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Commander_AhkTo_01 instance",
+                  "DM-StandIn-LordArthurEaston_01 instance"
+                ]
               }
             ]
           }

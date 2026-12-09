@@ -162,9 +162,9 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "WizQst170115_00000000",
+                "m_dialog": "WizQst170115_00000010",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_HeroineF_A_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Duck_Savage_LM-BAD_010.mp3",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Duck_Savage_LM-BAD_011.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1507624,
@@ -423,28 +423,6 @@
             "m_dialog": "WizQst170115_00000008",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_HeroineF_A_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Duck_Savage_LM-BAD_009.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 1507624,
-            "m_cameraName": ""
-          }
-        ]
-      },
-      {
-        "m_dialogTag": "Complete",
-        "m_dialogEntries": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-Mandoria-NPC01_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": null,
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_requirements": null,
-            "m_dialog": "WizQst170115_00000010",
-            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_HeroineF_A_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Duck_Savage_LM-BAD_011.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1507624,

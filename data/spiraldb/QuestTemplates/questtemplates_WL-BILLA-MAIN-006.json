@@ -80,7 +80,12 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I03_HotelRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JoanLocke instance",
+                  "WL-StandIn-JudgeNelson instance",
+                  "WL-StandIn-MrCane instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -112,7 +117,12 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I03_HotelRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JoanLocke instance",
+                  "WL-StandIn-JudgeNelson instance",
+                  "WL-StandIn-MrCane instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -144,7 +154,12 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I03_HotelRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JoanLocke instance",
+                  "WL-StandIn-JudgeNelson instance",
+                  "WL-StandIn-MrCane instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -176,7 +191,12 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I03_HotelRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JoanLocke instance",
+                  "WL-StandIn-JudgeNelson instance",
+                  "WL-StandIn-MrCane instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -208,7 +228,12 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I03_HotelRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JoanLocke instance",
+                  "WL-StandIn-JudgeNelson instance",
+                  "WL-StandIn-MrCane instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -240,7 +265,12 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I03_HotelRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JoanLocke instance",
+                  "WL-StandIn-JudgeNelson instance",
+                  "WL-StandIn-MrCane instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -272,7 +302,12 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I03_HotelRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JoanLocke instance",
+                  "WL-StandIn-JudgeNelson instance",
+                  "WL-StandIn-MrCane instance"
+                ]
               }
             ]
           }
@@ -325,102 +360,6 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "Careful now. Mind the Hostages.",
-                "m_picture": "",
-                "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Mr_Cane_WL-BILLA_016.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1608172,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -41.23,
-                "m_cameraOffsetY": -1133.515,
-                "m_cameraOffsetZ": 160.3,
-                "m_pitch": 0.15,
-                "m_yaw": -0.015733,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I03_HotelRoom",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "WL-BILLA-NPC03_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "Worthless hostages can't even stay captured!",
-                "m_picture": "",
-                "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Mr_Cane_WL-BILLA_017.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1608172,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -41.23,
-                "m_cameraOffsetY": -1133.515,
-                "m_cameraOffsetZ": 160.3,
-                "m_pitch": 0.15,
-                "m_yaw": -0.015733,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I03_HotelRoom",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "WL-BILLA-NPC03_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "I'll show you corruption!",
-                "m_picture": "",
-                "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Mr_Cane_WL-BILLA_018.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1608172,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -41.23,
-                "m_cameraOffsetY": -1133.515,
-                "m_cameraOffsetZ": 160.3,
-                "m_pitch": 0.15,
-                "m_yaw": -0.015733,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I03_HotelRoom",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "WL-BILLA-NPC03_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
                 "m_dialog": "WizQst1889FE_00000016",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Frog_Owner_A_NPC.dds",
                 "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Mr_Cane_WL-BILLA_015.mp3",
@@ -442,7 +381,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I03_HotelRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeNelson instance",
+                  "WL-StandIn-MrCane instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -461,11 +404,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 133.961,
-                "m_cameraOffsetY": -1127.822,
+                "m_cameraOffsetX": -83.545,
+                "m_cameraOffsetY": -1060.256,
                 "m_cameraOffsetZ": 160.3,
                 "m_pitch": 0.15,
-                "m_yaw": -2.436852,
+                "m_yaw": 3.03923,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -474,7 +417,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I03_HotelRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeNelson instance",
+                  "WL-StandIn-MrCane instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -506,7 +453,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I03_HotelRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeNelson instance",
+                  "WL-StandIn-MrCane instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -538,7 +489,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I03_HotelRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeNelson instance",
+                  "WL-StandIn-MrCane instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -570,7 +525,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I03_HotelRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeNelson instance",
+                  "WL-StandIn-MrCane instance"
+                ]
               }
             ]
           }
@@ -960,7 +919,7 @@
         "m_entryName": "Complete",
         "m_displayName": null,
         "m_isQuestRegistry": true,
-        "m_questName": "WL-BILLA-MAIN-005",
+        "m_questName": "WL-EUC-MAIN-005",
         "m_applyNOT": false,
         "m_operator": "ROP_AND"
       }

@@ -964,11 +964,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 864.373,
-                "m_cameraOffsetY": 6417.207,
-                "m_cameraOffsetZ": 692.356,
+                "m_cameraOffsetX": 903.777,
+                "m_cameraOffsetY": 6743.374,
+                "m_cameraOffsetZ": 697.442,
                 "m_pitch": 0.15,
-                "m_yaw": 0.744103,
+                "m_yaw": -1.37559,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -977,7 +977,10 @@
                 "m_cameraZoneName": "Darkmoor/DM_Z04_BlackLagoon",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Hierophant instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -996,11 +999,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 864.373,
-                "m_cameraOffsetY": 6417.207,
-                "m_cameraOffsetZ": 692.356,
+                "m_cameraOffsetX": 903.777,
+                "m_cameraOffsetY": 6743.374,
+                "m_cameraOffsetZ": 697.442,
                 "m_pitch": 0.15,
-                "m_yaw": 0.744103,
+                "m_yaw": -1.37559,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1009,7 +1012,10 @@
                 "m_cameraZoneName": "Darkmoor/DM_Z04_BlackLagoon",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Hierophant instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1041,7 +1047,10 @@
                 "m_cameraZoneName": "Darkmoor/DM_Z04_BlackLagoon",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Hierophant instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1060,11 +1069,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 864.373,
-                "m_cameraOffsetY": 6417.207,
-                "m_cameraOffsetZ": 692.356,
+                "m_cameraOffsetX": 903.777,
+                "m_cameraOffsetY": 6743.374,
+                "m_cameraOffsetZ": 697.442,
                 "m_pitch": 0.15,
-                "m_yaw": 0.744103,
+                "m_yaw": -1.37559,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1073,7 +1082,10 @@
                 "m_cameraZoneName": "Darkmoor/DM_Z04_BlackLagoon",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Hierophant instance"
+                ]
               }
             ]
           }
@@ -1199,11 +1211,11 @@
                 "m_actorTemplateID": 1700034,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -219.883,
-                "m_cameraOffsetY": 2837.328,
-                "m_cameraOffsetZ": 531.009,
+                "m_cameraOffsetX": -455.651,
+                "m_cameraOffsetY": 2181.978,
+                "m_cameraOffsetZ": 553.625,
                 "m_pitch": 0.15,
-                "m_yaw": -0.378593,
+                "m_yaw": 2.440832,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1212,7 +1224,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I08_BogOfVengeance",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Hierophant_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1244,7 +1259,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I08_BogOfVengeance",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Hierophant_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1276,7 +1294,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I08_BogOfVengeance",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Hierophant_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1308,7 +1329,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I08_BogOfVengeance",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Hierophant_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1340,7 +1364,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I08_BogOfVengeance",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Hierophant_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1372,7 +1399,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I08_BogOfVengeance",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Hierophant_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1404,7 +1434,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I08_BogOfVengeance",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Hierophant_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1423,11 +1456,11 @@
                 "m_actorTemplateID": 1700034,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -219.883,
-                "m_cameraOffsetY": 2837.328,
-                "m_cameraOffsetZ": 531.009,
+                "m_cameraOffsetX": -455.651,
+                "m_cameraOffsetY": 2181.978,
+                "m_cameraOffsetZ": 553.625,
                 "m_pitch": 0.15,
-                "m_yaw": -0.378593,
+                "m_yaw": 2.440832,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1436,7 +1469,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I08_BogOfVengeance",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Hierophant_01 instance"
+                ]
               }
             ]
           }
@@ -1501,11 +1537,11 @@
                 "m_actorTemplateID": 1700034,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -246.235,
-                "m_cameraOffsetY": 1915.557,
-                "m_cameraOffsetZ": 531.009,
+                "m_cameraOffsetX": -455.651,
+                "m_cameraOffsetY": 2181.978,
+                "m_cameraOffsetZ": 553.625,
                 "m_pitch": 0.15,
-                "m_yaw": 2.456361,
+                "m_yaw": 2.440832,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1514,7 +1550,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I08_BogOfVengeance",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Hierophant_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1546,7 +1585,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I08_BogOfVengeance",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Hierophant_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1565,11 +1607,11 @@
                 "m_actorTemplateID": 1700034,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -246.235,
-                "m_cameraOffsetY": 1915.557,
-                "m_cameraOffsetZ": 531.009,
+                "m_cameraOffsetX": -455.651,
+                "m_cameraOffsetY": 2181.978,
+                "m_cameraOffsetZ": 553.625,
                 "m_pitch": 0.15,
-                "m_yaw": 2.456361,
+                "m_yaw": 2.440832,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1578,7 +1620,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z04I08_BogOfVengeance",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Hierophant_01 instance"
+                ]
               }
             ]
           }

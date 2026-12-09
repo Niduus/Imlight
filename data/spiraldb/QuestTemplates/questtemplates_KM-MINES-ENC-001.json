@@ -76,7 +76,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta_PostBundozer"
+                ]
               }
             ]
           }
@@ -159,7 +162,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans_Sour",
+                  "KM_Standin_Greta_PostHans"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -191,7 +198,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans_Sour",
+                  "KM_Standin_Greta_PostHans"
+                ]
               }
             ]
           }
@@ -499,7 +510,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans_Sour",
+                  "KM_Standin_Greta_PostHans"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -531,7 +546,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans_Sour",
+                  "KM_Standin_Greta_PostHans"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -563,7 +582,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans_Sour",
+                  "KM_Standin_Greta_PostHans"
+                ]
               }
             ]
           }
@@ -646,7 +669,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans_Sour",
+                  "KM_Standin_Greta_PostHans"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -678,7 +705,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans_Sour",
+                  "KM_Standin_Greta_PostHans"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -710,7 +741,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans_Sour",
+                  "KM_Standin_Greta_PostHans"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -742,7 +777,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans_Sour",
+                  "KM_Standin_Greta_PostHans"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -774,7 +813,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans_Sour",
+                  "KM_Standin_Greta_PostHans"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -806,7 +849,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans_Sour",
+                  "KM_Standin_Greta_PostHans"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -838,7 +885,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans_Sour",
+                  "KM_Standin_Greta_PostHans"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -870,7 +921,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans_Sour",
+                  "KM_Standin_Greta_PostHans"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -902,7 +957,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans_Sour",
+                  "KM_Standin_Greta_PostHans"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -934,7 +993,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans_Sour",
+                  "KM_Standin_Greta_PostHans"
+                ]
               }
             ]
           }
@@ -1018,7 +1081,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans_Sour",
+                  "KM_Standin_Greta_PostHans"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1050,7 +1117,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans_Sour",
+                  "KM_Standin_Greta_PostHans"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1082,7 +1153,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans_Sour",
+                  "KM_Standin_Greta_PostHans"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1114,7 +1189,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans_Sour",
+                  "KM_Standin_Greta_PostHans"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1146,7 +1225,11 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_MiningTunnel_A",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans_Sour",
+                  "KM_Standin_Greta_PostHans"
+                ]
               }
             ]
           }

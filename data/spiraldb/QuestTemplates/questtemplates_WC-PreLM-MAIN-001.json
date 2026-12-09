@@ -52,38 +52,6 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "WC-RAV-NPC07_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst173603_00000000",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_Bartleby.dds",
-                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/PreLM/Bartleby_PreLM2_09.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 38230,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 3.418,
-                "m_cameraOffsetY": -1842.254,
-                "m_cameraOffsetZ": 100.488,
-                "m_pitch": 0.15,
-                "m_yaw": -0.0,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "WizardCity/WC_Ravenwood_Teleporter",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                 "m_personaName": "WC-RAV-NPC18_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
@@ -548,84 +516,7 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": [
-          {
-            "m_dialogTag": "Completion",
-            "m_dialogEntries": [
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "WC-RAV-NPC18_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst173603_00000019",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Khrulhu_Lincoln_A_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/PreLM/TheNothing_PreLM2_06.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1521157,
-                "m_cameraName": ""
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "WC-RAV-NPC18_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst173603_00000020",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Khrulhu_Lincoln_A_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/PreLM/TheNothing_PreLM2_07.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1521157,
-                "m_cameraName": ""
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "WC-RAV-NPC18_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst173603_00000021",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Khrulhu_Lincoln_A_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/PreLM/TheNothing_PreLM2_08.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1521157,
-                "m_cameraName": ""
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "WC-RAV-NPC18_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst173603_00000022",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Khrulhu_Lincoln_A_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/PreLM/TheNothing_PreLM2_09.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1521157,
-                "m_cameraName": ""
-              }
-            ]
-          }
-        ]
-      },
+      "m_dialogList": null,
       "m_noQuestHelper": false,
       "m_destinationZone": "Marleybone/Interiors/MB_MuseumStorage_A",
       "m_locationName": "ZoneLocName_1521145",
@@ -671,7 +562,156 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "MB-StandIn-OldOne_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst173603_00000019",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Khrulhu_Lincoln_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/PreLM/TheNothing_PreLM2_06.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1521170,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -878.761,
+                "m_cameraOffsetY": -164.737,
+                "m_cameraOffsetZ": -562.043,
+                "m_pitch": 0.15,
+                "m_yaw": -0.749334,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Marleybone/Interiors/MB_MuseumStorage_B",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MB-StandIn-OldOne instance"
+                ]
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "MB-StandIn-OldOne_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst173603_00000020",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Khrulhu_Lincoln_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/PreLM/TheNothing_PreLM2_07.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1521170,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -878.761,
+                "m_cameraOffsetY": -164.737,
+                "m_cameraOffsetZ": -562.043,
+                "m_pitch": 0.15,
+                "m_yaw": -0.749334,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Marleybone/Interiors/MB_MuseumStorage_B",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MB-StandIn-OldOne instance"
+                ]
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "MB-StandIn-OldOne_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst173603_00000021",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Khrulhu_Lincoln_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/PreLM/TheNothing_PreLM2_08.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1521170,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -878.761,
+                "m_cameraOffsetY": -164.737,
+                "m_cameraOffsetZ": -562.043,
+                "m_pitch": 0.15,
+                "m_yaw": -0.749334,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Marleybone/Interiors/MB_MuseumStorage_B",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MB-StandIn-OldOne instance"
+                ]
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "MB-StandIn-OldOne_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst173603_00000022",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Khrulhu_Lincoln_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/PreLM/TheNothing_PreLM2_09.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1521170,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -878.761,
+                "m_cameraOffsetY": -164.737,
+                "m_cameraOffsetZ": -562.043,
+                "m_pitch": 0.15,
+                "m_yaw": -0.749334,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Marleybone/Interiors/MB_MuseumStorage_B",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MB-StandIn-OldOne instance"
+                ]
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Marleybone/Interiors/MB_MuseumStorage_B",
       "m_locationName": "Marleybone",
@@ -754,7 +794,10 @@
                 "m_cameraZoneName": "Marleybone/MB_BigBen/MB_Museum",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MB-StandIn-OldOne instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -786,7 +829,10 @@
                 "m_cameraZoneName": "Marleybone/MB_BigBen/MB_Museum",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MB-StandIn-OldOne instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -818,7 +864,10 @@
                 "m_cameraZoneName": "Marleybone/MB_BigBen/MB_Museum",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MB-StandIn-OldOne instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -850,7 +899,10 @@
                 "m_cameraZoneName": "Marleybone/MB_BigBen/MB_Museum",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MB-StandIn-OldOne instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -882,7 +934,10 @@
                 "m_cameraZoneName": "Marleybone/MB_BigBen/MB_Museum",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MB-StandIn-OldOne instance"
+                ]
               }
             ]
           }
@@ -1572,11 +1627,11 @@
                 "m_actorTemplateID": 1521157,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -2078.91,
-                "m_cameraOffsetY": -2116.445,
+                "m_cameraOffsetX": -1853.491,
+                "m_cameraOffsetY": -1644.0,
                 "m_cameraOffsetZ": 287.957,
                 "m_pitch": 0.15,
-                "m_yaw": 0.0,
+                "m_yaw": -2.251217,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1604,11 +1659,11 @@
                 "m_actorTemplateID": 1521157,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -2078.91,
-                "m_cameraOffsetY": -2116.445,
+                "m_cameraOffsetX": -1853.491,
+                "m_cameraOffsetY": -1644.0,
                 "m_cameraOffsetZ": 287.957,
                 "m_pitch": 0.15,
-                "m_yaw": 0.0,
+                "m_yaw": -2.251217,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1636,11 +1691,11 @@
                 "m_actorTemplateID": 1521157,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -2078.91,
-                "m_cameraOffsetY": -2116.445,
+                "m_cameraOffsetX": -1853.491,
+                "m_cameraOffsetY": -1644.0,
                 "m_cameraOffsetZ": 287.957,
                 "m_pitch": 0.15,
-                "m_yaw": 0.0,
+                "m_yaw": -2.251217,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1668,11 +1723,11 @@
                 "m_actorTemplateID": 1521157,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -2078.91,
-                "m_cameraOffsetY": -2116.445,
+                "m_cameraOffsetX": -1853.491,
+                "m_cameraOffsetY": -1644.0,
                 "m_cameraOffsetZ": 287.957,
                 "m_pitch": 0.15,
-                "m_yaw": 0.0,
+                "m_yaw": -2.251217,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1845,7 +1900,10 @@
                 "m_cameraZoneName": "Polaris/Interiors/PL_Z02_OldOnesLab",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "PL-StandIn-OldOne instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1877,7 +1935,10 @@
                 "m_cameraZoneName": "Polaris/Interiors/PL_Z02_OldOnesLab",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "PL-StandIn-OldOne instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1909,7 +1970,10 @@
                 "m_cameraZoneName": "Polaris/Interiors/PL_Z02_OldOnesLab",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "PL-StandIn-OldOne instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1941,7 +2005,10 @@
                 "m_cameraZoneName": "Polaris/Interiors/PL_Z02_OldOnesLab",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "PL-StandIn-OldOne instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1973,7 +2040,10 @@
                 "m_cameraZoneName": "Polaris/Interiors/PL_Z02_OldOnesLab",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "PL-StandIn-OldOne instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2005,7 +2075,10 @@
                 "m_cameraZoneName": "Polaris/Interiors/PL_Z02_OldOnesLab",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "PL-StandIn-OldOne instance"
+                ]
               }
             ]
           }
@@ -2526,7 +2599,10 @@
                 "m_cameraZoneName": "Marleybone/MB_BigBen/MB_Museum",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MB-StandIn-StallionQuartermane instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2558,7 +2634,10 @@
                 "m_cameraZoneName": "Marleybone/MB_BigBen/MB_Museum",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MB-StandIn-StallionQuartermane instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2590,7 +2669,10 @@
                 "m_cameraZoneName": "Marleybone/MB_BigBen/MB_Museum",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MB-StandIn-StallionQuartermane instance"
+                ]
               }
             ]
           }
@@ -2794,7 +2876,11 @@
                 "m_cameraZoneName": "Marleybone/Interiors/MB_QuatermaneTower",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MB-StandIn-RogueEngineer instance",
+                  "MB-StandIn-StallionQuartermane instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2826,7 +2912,11 @@
                 "m_cameraZoneName": "Marleybone/Interiors/MB_QuatermaneTower",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MB-StandIn-RogueEngineer instance",
+                  "MB-StandIn-StallionQuartermane instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2858,7 +2948,11 @@
                 "m_cameraZoneName": "Marleybone/Interiors/MB_QuatermaneTower",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MB-StandIn-RogueEngineer instance",
+                  "MB-StandIn-StallionQuartermane instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2890,7 +2984,11 @@
                 "m_cameraZoneName": "Marleybone/Interiors/MB_QuatermaneTower",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MB-StandIn-RogueEngineer instance",
+                  "MB-StandIn-StallionQuartermane instance"
+                ]
               }
             ]
           }
@@ -2956,102 +3054,6 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "Hands up! Hand's down!",
-                "m_picture": "",
-                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/PreLM/RogueEngineer_PreLM2_05.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1521188,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 177.467,
-                "m_cameraOffsetY": -729.5,
-                "m_cameraOffsetZ": 169.832,
-                "m_pitch": 0.15,
-                "m_yaw": -2.621516,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Marleybone/Interiors/MB_QuatermaneTower",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "MB-StandIn-RogueEngineer_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "Raise the shields!",
-                "m_picture": "",
-                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/PreLM/RogueEngineer_PreLM2_07.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1521188,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 177.467,
-                "m_cameraOffsetY": -729.5,
-                "m_cameraOffsetZ": 169.832,
-                "m_pitch": 0.15,
-                "m_yaw": -2.621516,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Marleybone/Interiors/MB_QuatermaneTower",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "MB-StandIn-RogueEngineer_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "For the Minimalism!",
-                "m_picture": "",
-                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/PreLM/RogueEngineer_PreLM2_06.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1521188,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 177.467,
-                "m_cameraOffsetY": -729.5,
-                "m_cameraOffsetZ": 169.832,
-                "m_pitch": 0.15,
-                "m_yaw": -2.621516,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Marleybone/Interiors/MB_QuatermaneTower",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "MB-StandIn-RogueEngineer_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
                 "m_dialog": "WizQst173603_00000074",
                 "m_picture": "GUI/NpcPortraits/Dog_FormanF_B_NPC.dds",
                 "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/PreLM/RogueEngineer_PreLM2_08.mp3",
@@ -3073,7 +3075,11 @@
                 "m_cameraZoneName": "Marleybone/Interiors/MB_QuatermaneTower",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MB-StandIn-RogueEngineer instance",
+                  "MB-StandIn-StallionQuartermane instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3105,7 +3111,11 @@
                 "m_cameraZoneName": "Marleybone/Interiors/MB_QuatermaneTower",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MB-StandIn-RogueEngineer instance",
+                  "MB-StandIn-StallionQuartermane instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3137,7 +3147,11 @@
                 "m_cameraZoneName": "Marleybone/Interiors/MB_QuatermaneTower",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MB-StandIn-RogueEngineer instance",
+                  "MB-StandIn-StallionQuartermane instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3169,7 +3183,11 @@
                 "m_cameraZoneName": "Marleybone/Interiors/MB_QuatermaneTower",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MB-StandIn-RogueEngineer instance",
+                  "MB-StandIn-StallionQuartermane instance"
+                ]
               }
             ]
           }
@@ -3402,7 +3420,10 @@
                 "m_cameraZoneName": "Arcanum/AR_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-StallionQuartermane instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3434,7 +3455,10 @@
                 "m_cameraZoneName": "Arcanum/AR_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-StallionQuartermane instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3466,7 +3490,10 @@
                 "m_cameraZoneName": "Arcanum/AR_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-StallionQuartermane instance"
+                ]
               }
             ]
           }
@@ -3544,7 +3571,10 @@
                 "m_cameraZoneName": "Arcanum/AR_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-OldOne instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3576,7 +3606,10 @@
                 "m_cameraZoneName": "Arcanum/AR_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-OldOne instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3608,7 +3641,10 @@
                 "m_cameraZoneName": "Arcanum/AR_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-OldOne instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3640,7 +3676,10 @@
                 "m_cameraZoneName": "Arcanum/AR_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-OldOne instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3672,7 +3711,10 @@
                 "m_cameraZoneName": "Arcanum/AR_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-OldOne instance"
+                ]
               }
             ]
           }

@@ -108,7 +108,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_WhisperingWoods",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-MayorMcCreary_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -127,11 +130,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -212.374,
-                "m_cameraOffsetY": 2111.287,
+                "m_cameraOffsetX": -198.714,
+                "m_cameraOffsetY": 2112.514,
                 "m_cameraOffsetZ": 513.438,
                 "m_pitch": 0.15,
-                "m_yaw": -0.065918,
+                "m_yaw": -0.113214,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -140,7 +143,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_WhisperingWoods",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-MayorMcCreary_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -172,7 +178,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_WhisperingWoods",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-MayorMcCreary_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -191,11 +200,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -212.374,
-                "m_cameraOffsetY": 2111.287,
+                "m_cameraOffsetX": -198.714,
+                "m_cameraOffsetY": 2112.514,
                 "m_cameraOffsetZ": 513.438,
                 "m_pitch": 0.15,
-                "m_yaw": -0.065918,
+                "m_yaw": -0.113214,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -204,7 +213,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_WhisperingWoods",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-MayorMcCreary_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -223,11 +235,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -212.374,
-                "m_cameraOffsetY": 2111.287,
+                "m_cameraOffsetX": -198.714,
+                "m_cameraOffsetY": 2112.514,
                 "m_cameraOffsetZ": 513.438,
                 "m_pitch": 0.15,
-                "m_yaw": -0.065918,
+                "m_yaw": -0.113214,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -236,7 +248,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_WhisperingWoods",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-MayorMcCreary_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -268,7 +283,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_WhisperingWoods",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-MayorMcCreary_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -287,11 +305,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -212.374,
-                "m_cameraOffsetY": 2111.287,
+                "m_cameraOffsetX": -198.714,
+                "m_cameraOffsetY": 2112.514,
                 "m_cameraOffsetZ": 513.438,
                 "m_pitch": 0.15,
-                "m_yaw": -0.065918,
+                "m_yaw": -0.113214,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -300,7 +318,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_WhisperingWoods",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-MayorMcCreary_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -332,7 +353,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_WhisperingWoods",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-MayorMcCreary_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -351,11 +375,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -212.374,
-                "m_cameraOffsetY": 2111.287,
+                "m_cameraOffsetX": -198.714,
+                "m_cameraOffsetY": 2112.514,
                 "m_cameraOffsetZ": 513.438,
                 "m_pitch": 0.15,
-                "m_yaw": -0.065918,
+                "m_yaw": -0.113214,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -364,7 +388,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_WhisperingWoods",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-MayorMcCreary_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -383,11 +410,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -212.374,
-                "m_cameraOffsetY": 2111.287,
+                "m_cameraOffsetX": -198.714,
+                "m_cameraOffsetY": 2112.514,
                 "m_cameraOffsetZ": 513.438,
                 "m_pitch": 0.15,
-                "m_yaw": -0.065918,
+                "m_yaw": -0.113214,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -396,7 +423,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_WhisperingWoods",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-MayorMcCreary_01"
+                ]
               }
             ]
           }
@@ -462,11 +492,11 @@
                 "m_actorTemplateID": 1687151,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -412.545,
-                "m_cameraOffsetY": 2441.23,
+                "m_cameraOffsetX": 1654.203,
+                "m_cameraOffsetY": 8758.464,
                 "m_cameraOffsetZ": 513.438,
                 "m_pitch": 0.15,
-                "m_yaw": 1.679555,
+                "m_yaw": 0.315959,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -475,7 +505,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_WhisperingWoods",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-MayorMcCreary_02"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -494,11 +527,11 @@
                 "m_actorTemplateID": 1687151,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -412.545,
-                "m_cameraOffsetY": 2441.23,
+                "m_cameraOffsetX": 1654.203,
+                "m_cameraOffsetY": 8758.464,
                 "m_cameraOffsetZ": 513.438,
                 "m_pitch": 0.15,
-                "m_yaw": 1.679555,
+                "m_yaw": 0.315959,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -507,7 +540,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_WhisperingWoods",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-MayorMcCreary_02"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -526,11 +562,11 @@
                 "m_actorTemplateID": 1687151,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -412.545,
-                "m_cameraOffsetY": 2441.23,
+                "m_cameraOffsetX": 1654.203,
+                "m_cameraOffsetY": 8758.464,
                 "m_cameraOffsetZ": 513.438,
                 "m_pitch": 0.15,
-                "m_yaw": 1.679555,
+                "m_yaw": 0.315959,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -539,7 +575,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_WhisperingWoods",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-MayorMcCreary_02"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -558,11 +597,11 @@
                 "m_actorTemplateID": 1687151,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -412.545,
-                "m_cameraOffsetY": 2441.23,
+                "m_cameraOffsetX": 1654.203,
+                "m_cameraOffsetY": 8758.464,
                 "m_cameraOffsetZ": 513.438,
                 "m_pitch": 0.15,
-                "m_yaw": 1.679555,
+                "m_yaw": 0.315959,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -571,7 +610,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_WhisperingWoods",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-MayorMcCreary_02"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -590,11 +632,11 @@
                 "m_actorTemplateID": 1687151,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -412.545,
-                "m_cameraOffsetY": 2441.23,
+                "m_cameraOffsetX": 1654.203,
+                "m_cameraOffsetY": 8758.464,
                 "m_cameraOffsetZ": 513.438,
                 "m_pitch": 0.15,
-                "m_yaw": 1.679555,
+                "m_yaw": 0.315959,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -603,7 +645,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_WhisperingWoods",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-MayorMcCreary_02"
+                ]
               }
             ]
           }
@@ -668,11 +713,11 @@
                 "m_actorTemplateID": 1687151,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -412.545,
-                "m_cameraOffsetY": 2441.23,
+                "m_cameraOffsetX": 1654.203,
+                "m_cameraOffsetY": 8758.464,
                 "m_cameraOffsetZ": 513.438,
                 "m_pitch": 0.15,
-                "m_yaw": 1.679555,
+                "m_yaw": 0.315959,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -681,7 +726,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_WhisperingWoods",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-MayorMcCreary_02"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -700,11 +748,11 @@
                 "m_actorTemplateID": 1687151,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -412.545,
-                "m_cameraOffsetY": 2441.23,
+                "m_cameraOffsetX": 1654.203,
+                "m_cameraOffsetY": 8758.464,
                 "m_cameraOffsetZ": 513.438,
                 "m_pitch": 0.15,
-                "m_yaw": 1.679555,
+                "m_yaw": 0.315959,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -713,7 +761,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z02_WhisperingWoods",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-MayorMcCreary_02"
+                ]
               }
             ]
           }

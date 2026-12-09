@@ -943,7 +943,10 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z02I06_RuinedBuilding",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-Mellori instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -975,7 +978,10 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z02I06_RuinedBuilding",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-Mellori instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1007,7 +1013,10 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z02I06_RuinedBuilding",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-Mellori instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1039,7 +1048,10 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z02I06_RuinedBuilding",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-Mellori instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1071,7 +1083,10 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z02I06_RuinedBuilding",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-Mellori instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1103,7 +1118,10 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z02I06_RuinedBuilding",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-Mellori instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1135,7 +1153,10 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z02I06_RuinedBuilding",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-Mellori instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1167,7 +1188,10 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z02I06_RuinedBuilding",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-Mellori instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1199,7 +1223,10 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z02I06_RuinedBuilding",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-Mellori instance"
+                ]
               }
             ]
           }
@@ -1251,7 +1278,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "AH-FLOOD-NPC03-C_Persona",
+                "m_personaName": "AH-FLOOD-NPC03-G_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -1263,14 +1290,14 @@
                 "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Jaki_Whisperwind_AH-FLOOD_078.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1752106,
+                "m_actorTemplateID": 1752114,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 3280.424,
-                "m_cameraOffsetY": -8998.975,
-                "m_cameraOffsetZ": 765.344,
+                "m_cameraOffsetX": -6829.278,
+                "m_cameraOffsetY": 4609.478,
+                "m_cameraOffsetZ": 765.345,
                 "m_pitch": 0.15,
-                "m_yaw": -2.451874,
+                "m_yaw": -0.067814,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,

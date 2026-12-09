@@ -48,33 +48,7 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": [
-          {
-            "m_dialogTag": "Completion",
-            "m_dialogEntries": [
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-GUTEN-NPC01_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst16B562_00000005",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Gnome_Factory_B_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Dieter_003_05.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1488240,
-                "m_cameraName": ""
-              }
-            ]
-          }
-        ]
-      },
+      "m_dialogList": null,
       "m_noQuestHelper": false,
       "m_destinationZone": "Karamelle/Interiors/KM_Z07_CupcakeFactory",
       "m_locationName": "ZoneLocName_1488224",
@@ -160,7 +134,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z07_CupcakeFactory",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn_CopyQhat instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -179,11 +156,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 13.618,
-                "m_cameraOffsetY": -1273.938,
+                "m_cameraOffsetX": 10.308,
+                "m_cameraOffsetY": -1273.919,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 0.011414,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -192,7 +169,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z07_CupcakeFactory",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn_CopyQhat instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -211,11 +191,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 13.618,
-                "m_cameraOffsetY": -1273.938,
+                "m_cameraOffsetX": 10.308,
+                "m_cameraOffsetY": -1273.919,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 0.011414,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -224,7 +204,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z07_CupcakeFactory",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn_CopyQhat instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -243,11 +226,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 13.618,
-                "m_cameraOffsetY": -1273.938,
+                "m_cameraOffsetX": 10.308,
+                "m_cameraOffsetY": -1273.919,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 0.011414,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -256,7 +239,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z07_CupcakeFactory",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn_CopyQhat instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -275,11 +261,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 13.618,
-                "m_cameraOffsetY": -1273.938,
+                "m_cameraOffsetX": 10.308,
+                "m_cameraOffsetY": -1273.919,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 0.011414,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -288,7 +274,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z07_CupcakeFactory",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn_CopyQhat instance"
+                ]
               }
             ]
           }
@@ -380,7 +369,10 @@
                 "m_cameraZoneName": "Karamelle/KM_Z07_Gutenstadt",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_ChiefManfred instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -412,7 +404,10 @@
                 "m_cameraZoneName": "Karamelle/KM_Z07_Gutenstadt",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_ChiefManfred instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -444,7 +439,10 @@
                 "m_cameraZoneName": "Karamelle/KM_Z07_Gutenstadt",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_ChiefManfred instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -476,7 +474,10 @@
                 "m_cameraZoneName": "Karamelle/KM_Z07_Gutenstadt",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_ChiefManfred instance"
+                ]
               }
             ]
           }

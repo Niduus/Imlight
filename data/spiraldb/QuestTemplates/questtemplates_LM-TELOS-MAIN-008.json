@@ -78,7 +78,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z00_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_HarmonicGate_01"
+                ]
               }
             ]
           }
@@ -571,7 +574,7 @@
         "m_entryName": "Complete",
         "m_displayName": null,
         "m_isQuestRegistry": true,
-        "m_questName": "LM-TELOS-MAIN-007",
+        "m_questName": "LM-SKY-MAIN-006",
         "m_applyNOT": false,
         "m_operator": "ROP_AND"
       }

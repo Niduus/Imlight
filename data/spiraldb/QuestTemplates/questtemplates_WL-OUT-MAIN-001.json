@@ -63,11 +63,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 5672.909,
-                "m_cameraOffsetY": -12890.39,
-                "m_cameraOffsetZ": 450.485,
+                "m_cameraOffsetX": 7804.172,
+                "m_cameraOffsetY": -8384.065,
+                "m_cameraOffsetZ": 387.012,
                 "m_pitch": 0.15,
-                "m_yaw": 0.0,
+                "m_yaw": -2.556262,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -76,7 +76,10 @@
                 "m_cameraZoneName": "Wallaru/WL_Z02_Outback",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-EmuRider_01"
+                ]
               }
             ]
           }

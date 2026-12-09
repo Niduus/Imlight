@@ -63,11 +63,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -160.156,
-                "m_cameraOffsetY": 1237.28,
-                "m_cameraOffsetZ": 162.025,
+                "m_cameraOffsetX": 99.853,
+                "m_cameraOffsetY": -26.213,
+                "m_cameraOffsetZ": 61.998,
                 "m_pitch": 0.15,
-                "m_yaw": -1.070251,
+                "m_yaw": 3.041939,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -76,7 +76,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z01_TempleofAnswers",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_StandIn_Koolakamba_Believer_01",
+                  "LM_Standin_Dasein_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -108,7 +112,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z01_TempleofAnswers",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_StandIn_Koolakamba_Believer_01",
+                  "LM_Standin_Dasein_01"
+                ]
               }
             ]
           }
@@ -178,11 +186,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -15.738,
-                "m_cameraOffsetY": 299.233,
+                "m_cameraOffsetX": 99.853,
+                "m_cameraOffsetY": -26.213,
                 "m_cameraOffsetZ": 61.998,
                 "m_pitch": 0.15,
-                "m_yaw": -3.140457,
+                "m_yaw": 3.041939,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -191,7 +199,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z01_TempleofAnswers",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_StandIn_Koolakamba_Believer_01",
+                  "LM_Standin_Dasein_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -223,7 +235,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z01_TempleofAnswers",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_StandIn_Koolakamba_Believer_01",
+                  "LM_Standin_Dasein_01"
+                ]
               }
             ]
           }
@@ -292,7 +308,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 99.853,
+                "m_cameraOffsetY": -26.213,
+                "m_cameraOffsetZ": 61.998,
+                "m_pitch": 0.15,
+                "m_yaw": 3.041939,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z01_TempleofAnswers",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_StandIn_Koolakamba_Believer_01"
+                ]
               }
             ]
           }
@@ -362,11 +396,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -15.738,
-                "m_cameraOffsetY": 299.233,
+                "m_cameraOffsetX": 99.853,
+                "m_cameraOffsetY": -26.213,
                 "m_cameraOffsetZ": 61.998,
                 "m_pitch": 0.15,
-                "m_yaw": -3.140457,
+                "m_yaw": 3.041939,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -375,7 +409,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z01_TempleofAnswers",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_StandIn_Koolakamba_Believer_01",
+                  "LM_Standin_Dasein_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -394,11 +432,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -15.738,
-                "m_cameraOffsetY": 299.233,
+                "m_cameraOffsetX": -11.936,
+                "m_cameraOffsetY": 299.204,
                 "m_cameraOffsetZ": 61.998,
                 "m_pitch": 0.15,
-                "m_yaw": -3.140457,
+                "m_yaw": -3.127346,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -407,7 +445,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z01_TempleofAnswers",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_StandIn_Koolakamba_Believer_01",
+                  "LM_Standin_Dasein_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -439,7 +481,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z01_TempleofAnswers",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_StandIn_Koolakamba_Believer_01",
+                  "LM_Standin_Dasein_01"
+                ]
               }
             ]
           }

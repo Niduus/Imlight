@@ -210,11 +210,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 3600.597,
-                "m_cameraOffsetY": -295.927,
+                "m_cameraOffsetX": 3559.29,
+                "m_cameraOffsetY": -134.688,
                 "m_cameraOffsetZ": -326.163,
                 "m_pitch": 0.15,
-                "m_yaw": 1.028935,
+                "m_yaw": 1.611074,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -242,11 +242,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 3600.597,
-                "m_cameraOffsetY": -295.927,
+                "m_cameraOffsetX": 3559.29,
+                "m_cameraOffsetY": -134.688,
                 "m_cameraOffsetZ": -326.163,
                 "m_pitch": 0.15,
-                "m_yaw": 1.028935,
+                "m_yaw": 1.611074,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -274,11 +274,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 3600.597,
-                "m_cameraOffsetY": -295.927,
+                "m_cameraOffsetX": 3559.29,
+                "m_cameraOffsetY": -134.688,
                 "m_cameraOffsetZ": -326.163,
                 "m_pitch": 0.15,
-                "m_yaw": 1.028935,
+                "m_yaw": 1.611074,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -475,11 +475,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 3600.597,
-                "m_cameraOffsetY": -295.927,
-                "m_cameraOffsetZ": -326.163,
+                "m_cameraOffsetX": 11575.168,
+                "m_cameraOffsetY": 3436.573,
+                "m_cameraOffsetZ": -747.007,
                 "m_pitch": 0.15,
-                "m_yaw": 1.028935,
+                "m_yaw": 1.722431,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -488,7 +488,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z03_I02_WallabyCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-KrokodileDundara instance03"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -507,11 +510,11 @@
                 "m_actorTemplateID": 1608333,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 1676.923,
-                "m_cameraOffsetY": 334.896,
-                "m_cameraOffsetZ": -325.951,
+                "m_cameraOffsetX": 9508.353,
+                "m_cameraOffsetY": 3779.178,
+                "m_cameraOffsetZ": -613.876,
                 "m_pitch": 0.15,
-                "m_yaw": -1.588274,
+                "m_yaw": -1.333209,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -520,7 +523,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z03_I02_WallabyCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-KrokodileDundara instance03"
+                ]
               }
             ]
           }
@@ -604,7 +610,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z03_I02_WallabyCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-KrokodileHunter instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -636,7 +645,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z03_I02_WallabyCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-KrokodileHunter instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -668,7 +680,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z03_I02_WallabyCave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-KrokodileHunter instance"
+                ]
               }
             ]
           }
@@ -710,112 +725,7 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": [
-          {
-            "m_dialogTag": "Completion",
-            "m_dialogEntries": [
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "WL-KING-NPC04_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "Let the show begin!",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Koala_Drover_B_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Krokodile_Hunter_WL-KING_005.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1608293,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 10441.178,
-                "m_cameraOffsetY": 3590.239,
-                "m_cameraOffsetZ": -744.267,
-                "m_pitch": 0.15,
-                "m_yaw": -1.364784,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Wallaru/Interiors/WL_Z03_I02_WallabyCave",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "WL-KING-NPC04_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "That's right- showed you!",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Koala_Drover_B_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Krokodile_Hunter_WL-KING_006.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1608293,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 10441.178,
-                "m_cameraOffsetY": 3590.239,
-                "m_cameraOffsetZ": -744.267,
-                "m_pitch": 0.15,
-                "m_yaw": -1.364784,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Wallaru/Interiors/WL_Z03_I02_WallabyCave",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "WL-KING-NPC04_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "You're caught in the jaws of the Krok mate!",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Koala_Drover_B_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Krokodile_Hunter_WL-KING_007.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1608293,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 10441.178,
-                "m_cameraOffsetY": 3590.239,
-                "m_cameraOffsetZ": -744.267,
-                "m_pitch": 0.15,
-                "m_yaw": -1.364784,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Wallaru/Interiors/WL_Z03_I02_WallabyCave",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              }
-            ]
-          }
-        ]
-      },
+      "m_dialogList": null,
       "m_noQuestHelper": false,
       "m_destinationZone": "Wallaru/Interiors/WL_Z03_I02_WallabyCave",
       "m_locationName": "Kingsland",

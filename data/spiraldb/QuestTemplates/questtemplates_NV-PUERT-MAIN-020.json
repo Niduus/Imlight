@@ -71,7 +71,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_Safehouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_DonManzana instance",
+                  "NV_Standin_Pesca"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -90,11 +94,11 @@
                 "m_actorTemplateID": 1562291,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -720.314,
-                "m_cameraOffsetY": -2431.772,
-                "m_cameraOffsetZ": 74.511,
+                "m_cameraOffsetX": -343.197,
+                "m_cameraOffsetY": -3363.493,
+                "m_cameraOffsetZ": 73.895,
                 "m_pitch": 0.15,
-                "m_yaw": -1.475753,
+                "m_yaw": -2.936558,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -103,7 +107,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_Safehouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_DonManzana instance",
+                  "NV_Standin_Pesca"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -135,7 +143,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_Safehouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_DonManzana instance",
+                  "NV_Standin_Pesca"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -167,7 +179,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_Safehouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_DonManzana instance",
+                  "NV_Standin_Pesca"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -199,7 +215,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_Safehouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_DonManzana instance",
+                  "NV_Standin_Pesca"
+                ]
               }
             ]
           }
@@ -268,7 +288,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_Safehouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_DonManzana instance",
+                  "NV_Standin_Pesca"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -287,11 +311,11 @@
                 "m_actorTemplateID": 1562291,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -720.314,
-                "m_cameraOffsetY": -2431.772,
-                "m_cameraOffsetZ": 74.511,
+                "m_cameraOffsetX": -343.197,
+                "m_cameraOffsetY": -3363.493,
+                "m_cameraOffsetZ": 73.895,
                 "m_pitch": 0.15,
-                "m_yaw": -1.475753,
+                "m_yaw": -2.936558,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -300,7 +324,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_Safehouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_DonManzana instance",
+                  "NV_Standin_Pesca"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -319,11 +347,11 @@
                 "m_actorTemplateID": 1562291,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -720.314,
-                "m_cameraOffsetY": -2431.772,
-                "m_cameraOffsetZ": 74.511,
+                "m_cameraOffsetX": -343.197,
+                "m_cameraOffsetY": -3363.493,
+                "m_cameraOffsetZ": 73.895,
                 "m_pitch": 0.15,
-                "m_yaw": -1.475753,
+                "m_yaw": -2.936558,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -332,7 +360,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_Safehouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_DonManzana instance",
+                  "NV_Standin_Pesca"
+                ]
               }
             ]
           }

@@ -43,38 +43,6 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-MINES-NPC03_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "WizQst16FFBC_00000004",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Mole_Miner_B_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/Jurgen_003_07.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1506596,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 6915.135,
-                "m_cameraOffsetY": -4266.877,
-                "m_cameraOffsetZ": 160.007,
-                "m_pitch": 0.15,
-                "m_yaw": -3.083509,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_CrumblingMineshaft",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                 "m_personaName": "KM-StandIn-Burgomaster_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
@@ -103,7 +71,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_CrumblingMineshaft",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Burgomaster instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -135,7 +106,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_CrumblingMineshaft",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Burgomaster instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -167,7 +141,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_CrumblingMineshaft",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Burgomaster instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -199,7 +176,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_CrumblingMineshaft",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Burgomaster instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -231,7 +211,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_CrumblingMineshaft",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Burgomaster instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -263,7 +246,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_CrumblingMineshaft",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Burgomaster instance"
+                ]
               }
             ]
           }
@@ -341,7 +327,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_CrumblingMineshaft",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Burgomaster instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -373,7 +362,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z06_CrumblingMineshaft",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Burgomaster instance"
+                ]
               }
             ]
           }

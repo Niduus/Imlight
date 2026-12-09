@@ -544,11 +544,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 6770.7,
-                "m_cameraOffsetY": -2533.054,
-                "m_cameraOffsetZ": -188.0,
+                "m_cameraOffsetX": 6829.637,
+                "m_cameraOffsetY": -3051.063,
+                "m_cameraOffsetZ": -188.695,
                 "m_pitch": 0.15,
-                "m_yaw": 3.07386,
+                "m_yaw": 3.094047,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -557,7 +557,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z05_CabalBase",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Fuzhi_01",
+                  "NV_Standin_ManticorePN_A instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -576,11 +580,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 6770.7,
-                "m_cameraOffsetY": -2533.054,
-                "m_cameraOffsetZ": -188.0,
+                "m_cameraOffsetX": 6829.637,
+                "m_cameraOffsetY": -3051.063,
+                "m_cameraOffsetZ": -188.695,
                 "m_pitch": 0.15,
-                "m_yaw": 3.07386,
+                "m_yaw": 3.094047,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -589,7 +593,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z05_CabalBase",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Fuzhi_01",
+                  "NV_Standin_ManticorePN_A instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -608,11 +616,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 6770.7,
-                "m_cameraOffsetY": -2533.054,
-                "m_cameraOffsetZ": -188.0,
+                "m_cameraOffsetX": 6829.637,
+                "m_cameraOffsetY": -3051.063,
+                "m_cameraOffsetZ": -188.695,
                 "m_pitch": 0.15,
-                "m_yaw": 3.07386,
+                "m_yaw": 3.094047,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -621,7 +629,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z05_CabalBase",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Fuzhi_01",
+                  "NV_Standin_ManticorePN_A instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -640,11 +652,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 6770.7,
-                "m_cameraOffsetY": -2533.054,
-                "m_cameraOffsetZ": -188.0,
+                "m_cameraOffsetX": 6829.637,
+                "m_cameraOffsetY": -3051.063,
+                "m_cameraOffsetZ": -188.695,
                 "m_pitch": 0.15,
-                "m_yaw": 3.07386,
+                "m_yaw": 3.094047,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -653,7 +665,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z05_CabalBase",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Fuzhi_01",
+                  "NV_Standin_ManticorePN_A instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -685,7 +701,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z05_CabalBase",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Fuzhi_01",
+                  "NV_Standin_ManticorePN_A instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -717,7 +737,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z05_CabalBase",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Fuzhi_01",
+                  "NV_Standin_ManticorePN_A instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -749,7 +773,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z05_CabalBase",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Fuzhi_01",
+                  "NV_Standin_ManticorePN_A instance"
+                ]
               }
             ]
           }

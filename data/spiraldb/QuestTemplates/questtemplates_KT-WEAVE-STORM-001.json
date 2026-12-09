@@ -561,7 +561,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_RottenRobHideout",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-STORMWEAVE-Standin-RottenRob_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -593,7 +596,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_RottenRobHideout",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-STORMWEAVE-Standin-RottenRob_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -625,7 +631,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_RottenRobHideout",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-STORMWEAVE-Standin-RottenRob_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -657,7 +666,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_RottenRobHideout",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-STORMWEAVE-Standin-RottenRob_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -689,7 +701,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_RottenRobHideout",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-STORMWEAVE-Standin-RottenRob_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -721,7 +736,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_RottenRobHideout",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-STORMWEAVE-Standin-RottenRob_01 instance"
+                ]
               }
             ]
           }
@@ -771,102 +789,6 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "WC-TRITON-NPC06-B_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "Oh, he's doing that Fire School thing. I think Storms can counter it!",
-                "m_picture": "",
-                "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Daisy_Willowmancer_KT-WEAVE_018.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1656261,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -438.918,
-                "m_cameraOffsetY": 142.334,
-                "m_cameraOffsetZ": 164.5,
-                "m_pitch": 0.15,
-                "m_yaw": -1.252541,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_RottenRobHideout",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "WC-TRITON-NPC06-B_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "Hang on! Try this on him!",
-                "m_picture": "",
-                "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Daisy_Willowmancer_KT-WEAVE_020.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1656261,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -438.918,
-                "m_cameraOffsetY": 142.334,
-                "m_cameraOffsetZ": 164.5,
-                "m_pitch": 0.15,
-                "m_yaw": -1.252541,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_RottenRobHideout",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "WC-TRITON-NPC06-B_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "Wowzer, Storm douses Fire, huh?",
-                "m_picture": "",
-                "m_soundFile": "|Sound_Dialogue_KT_SL_and_SpellWeaving|WorldData|Sound/1.560_Dialogue/Daisy_Willowmancer_KT-WEAVE_021.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1656261,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -438.918,
-                "m_cameraOffsetY": 142.334,
-                "m_cameraOffsetZ": 164.5,
-                "m_pitch": 0.15,
-                "m_yaw": -1.252541,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_RottenRobHideout",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                 "m_personaName": "WC-STORMWEAVE-NPC01_A_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
@@ -895,7 +817,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_RottenRobHideout",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-STORMWEAVE-Standin-RottenRob_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -927,7 +852,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_RottenRobHideout",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-STORMWEAVE-Standin-RottenRob_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -959,7 +887,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_RottenRobHideout",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-STORMWEAVE-Standin-RottenRob_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -991,7 +922,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_RottenRobHideout",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-STORMWEAVE-Standin-RottenRob_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1023,7 +957,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_RottenRobHideout",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-STORMWEAVE-Standin-RottenRob_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1055,7 +992,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_RottenRobHideout",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-STORMWEAVE-Standin-RottenRob_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1087,7 +1027,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_RottenRobHideout",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-STORMWEAVE-Standin-RottenRob_01 instance"
+                ]
               }
             ]
           }

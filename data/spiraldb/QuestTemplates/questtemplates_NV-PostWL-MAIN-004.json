@@ -494,11 +494,11 @@
                 "m_actorTemplateID": 1608210,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -45.759,
-                "m_cameraOffsetY": -1656.009,
+                "m_cameraOffsetX": -18.95,
+                "m_cameraOffsetY": -1654.573,
                 "m_cameraOffsetZ": 160.723,
                 "m_pitch": 0.15,
-                "m_yaw": 3.041801,
+                "m_yaw": 3.13441,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1372,7 +1372,10 @@
                 "m_cameraZoneName": "Novus/NV_Z01_Conatus",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-StandIn-JudgeVeg-Dasein instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1404,7 +1407,10 @@
                 "m_cameraZoneName": "Novus/NV_Z01_Conatus",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-StandIn-JudgeVeg-Dasein instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1436,7 +1442,10 @@
                 "m_cameraZoneName": "Novus/NV_Z01_Conatus",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-StandIn-JudgeVeg-Dasein instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1468,7 +1477,10 @@
                 "m_cameraZoneName": "Novus/NV_Z01_Conatus",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-StandIn-JudgeVeg-Dasein instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1500,7 +1512,10 @@
                 "m_cameraZoneName": "Novus/NV_Z01_Conatus",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-StandIn-JudgeVeg-Dasein instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1532,7 +1547,10 @@
                 "m_cameraZoneName": "Novus/NV_Z01_Conatus",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-StandIn-JudgeVeg-Dasein instance"
+                ]
               }
             ]
           }

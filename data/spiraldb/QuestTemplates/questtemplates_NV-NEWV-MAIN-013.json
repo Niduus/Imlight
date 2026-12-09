@@ -76,7 +76,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_WateringHole",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-PingouinRevolutionary instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -108,7 +111,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_WateringHole",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-PingouinRevolutionary instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -140,7 +146,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_WateringHole",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-PingouinRevolutionary instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -172,7 +181,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_WateringHole",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-PingouinRevolutionary instance"
+                ]
               }
             ]
           }
@@ -246,7 +258,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_WateringHole",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-PingouinRevolutionary instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -265,11 +280,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -87.533,
-                "m_cameraOffsetY": 321.239,
+                "m_cameraOffsetX": -1.287,
+                "m_cameraOffsetY": 334.96,
                 "m_cameraOffsetZ": 160.293,
                 "m_pitch": 0.15,
-                "m_yaw": 2.832682,
+                "m_yaw": 3.134969,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -278,7 +293,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_WateringHole",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-PingouinRevolutionary instance"
+                ]
               }
             ]
           }
@@ -432,7 +450,7 @@
         "m_entryName": "Complete",
         "m_displayName": null,
         "m_isQuestRegistry": true,
-        "m_questName": "NV-NEWV-MAIN-012",
+        "m_questName": "NV-GALL-MAIN-005",
         "m_applyNOT": false,
         "m_operator": "ROP_AND"
       }

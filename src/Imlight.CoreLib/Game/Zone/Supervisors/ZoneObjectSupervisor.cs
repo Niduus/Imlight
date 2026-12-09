@@ -167,7 +167,7 @@ internal sealed class ZoneObjectSupervisor(Core.Zone zone) : ZoneEntitySuperviso
      * KR-Standin-Spider_Giant_A. A stand-in a quest talks to stays (Lemuria's Standin-Bantam_02, Krokotopia's
      * StandIn-DrakeLockley and StandIn-Pork).
      */
-    private static bool IsUnusedEditorStandIn(GameObjectTemplate template) {
+    internal static bool IsUnusedEditorStandIn(GameObjectTemplate template) {
         var adjectives = template.m_adjectiveList;
         if (adjectives is null || !adjectives.Any(a => string.Equals(a, "EditorOnly", StringComparison.OrdinalIgnoreCase))) {
             return false;

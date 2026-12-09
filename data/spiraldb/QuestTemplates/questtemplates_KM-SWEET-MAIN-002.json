@@ -52,38 +52,6 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-SWEET-NPC01_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "Sad? Bah! If you see a sad face, they probably know about Witches.",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Gnome_Foreman_A_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/ForemanHeinrich_003_20.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1488209,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -3440.728,
-                "m_cameraOffsetY": 1851.762,
-                "m_cameraOffsetZ": 177.615,
-                "m_pitch": 0.15,
-                "m_yaw": 1.2105,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Karamelle/KM_Z04_Sweetzburg",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                 "m_personaName": "",
                 "m_nameOverride": "Gnome Citizen (A)",
                 "m_nameSTKey": null,
@@ -97,22 +65,7 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -3440.728,
-                "m_cameraOffsetY": 1851.762,
-                "m_cameraOffsetZ": 177.615,
-                "m_pitch": 0.15,
-                "m_yaw": 1.2105,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Karamelle/KM_Z04_Sweetzburg",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraName": ""
               }
             ]
           }
@@ -380,7 +333,12 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z04_IceCreamParlor",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Andora_01",
+                  "KM_StandIn_Samantha_01",
+                  "KM_StandIn_Tabitha_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -412,7 +370,12 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z04_IceCreamParlor",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Andora_01",
+                  "KM_StandIn_Samantha_01",
+                  "KM_StandIn_Tabitha_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -444,7 +407,12 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z04_IceCreamParlor",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Andora_01",
+                  "KM_StandIn_Samantha_01",
+                  "KM_StandIn_Tabitha_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -476,7 +444,12 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z04_IceCreamParlor",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Andora_01",
+                  "KM_StandIn_Samantha_01",
+                  "KM_StandIn_Tabitha_01"
+                ]
               }
             ]
           }
@@ -563,7 +536,12 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z04_IceCreamParlor",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Andora_01",
+                  "KM_StandIn_Samantha_01",
+                  "KM_StandIn_Tabitha_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -595,7 +573,12 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z04_IceCreamParlor",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Andora_01",
+                  "KM_StandIn_Samantha_01",
+                  "KM_StandIn_Tabitha_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -627,7 +610,12 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z04_IceCreamParlor",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Andora_01",
+                  "KM_StandIn_Samantha_01",
+                  "KM_StandIn_Tabitha_01"
+                ]
               }
             ]
           }

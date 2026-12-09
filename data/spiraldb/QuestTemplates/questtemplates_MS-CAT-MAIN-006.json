@@ -96,11 +96,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 8555.99,
-                "m_cameraOffsetY": -9031.812,
-                "m_cameraOffsetZ": -746.079,
+                "m_cameraOffsetX": 2295.624,
+                "m_cameraOffsetY": -3941.972,
+                "m_cameraOffsetZ": -274.859,
                 "m_pitch": 0.15,
-                "m_yaw": -0.848028,
+                "m_yaw": -1.99991,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -109,7 +109,10 @@
                 "m_cameraZoneName": "MooShu/Interiors/MS_CAT_CaveOfTerror",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MS-Standin-Zheng instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -141,7 +144,10 @@
                 "m_cameraZoneName": "MooShu/Interiors/MS_CAT_CaveOfTerror",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "MS-Standin-Zheng instance"
+                ]
               }
             ]
           }
@@ -335,7 +341,10 @@
                 "m_cameraZoneName": "Novus/NV_Z02_StoneOfHeaven",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-Tung-Ak instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -367,7 +376,10 @@
                 "m_cameraZoneName": "Novus/NV_Z02_StoneOfHeaven",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-Tung-Ak instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -399,7 +411,10 @@
                 "m_cameraZoneName": "Novus/NV_Z02_StoneOfHeaven",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-Tung-Ak instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -431,7 +446,10 @@
                 "m_cameraZoneName": "Novus/NV_Z02_StoneOfHeaven",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-Tung-Ak instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -463,7 +481,10 @@
                 "m_cameraZoneName": "Novus/NV_Z02_StoneOfHeaven",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-Tung-Ak instance"
+                ]
               }
             ]
           }
@@ -546,7 +567,10 @@
                 "m_cameraZoneName": "Novus/NV_Z01_Conatus",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Fuzh_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -578,7 +602,10 @@
                 "m_cameraZoneName": "Novus/NV_Z01_Conatus",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Fuzh_01"
+                ]
               }
             ]
           }
@@ -665,7 +692,10 @@
                 "m_cameraZoneName": "Novus/NV_Z04_NewVicorgia",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-MooBu instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -697,7 +727,10 @@
                 "m_cameraZoneName": "Novus/NV_Z04_NewVicorgia",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-MooBu instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -729,7 +762,10 @@
                 "m_cameraZoneName": "Novus/NV_Z04_NewVicorgia",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-MooBu instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -761,7 +797,10 @@
                 "m_cameraZoneName": "Novus/NV_Z04_NewVicorgia",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-MooBu instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -793,7 +832,10 @@
                 "m_cameraZoneName": "Novus/NV_Z04_NewVicorgia",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-MooBu instance"
+                ]
               }
             ]
           }

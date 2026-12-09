@@ -318,7 +318,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_Glockenspiel_01",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Maulwurf instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -350,7 +353,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_Glockenspiel_01",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Maulwurf instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -382,7 +388,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_Glockenspiel_01",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Maulwurf instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -414,7 +423,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_Glockenspiel_01",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Maulwurf instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -446,7 +458,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_Glockenspiel_01",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Maulwurf instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -478,7 +493,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_Glockenspiel_01",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Maulwurf instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -510,7 +528,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_Glockenspiel_01",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Maulwurf instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -542,7 +563,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_Glockenspiel_01",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Maulwurf instance"
+                ]
               }
             ]
           }
@@ -612,11 +636,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 4647.971,
-                "m_cameraOffsetY": 186.094,
+                "m_cameraOffsetX": 4429.771,
+                "m_cameraOffsetY": -265.468,
                 "m_cameraOffsetZ": 162.092,
                 "m_pitch": 0.15,
-                "m_yaw": -2.165192,
+                "m_yaw": -0.076147,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -625,7 +649,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_Glockenspiel_01",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Maulwurf instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -657,7 +684,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_Glockenspiel_01",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Maulwurf instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -689,7 +719,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_Glockenspiel_01",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Maulwurf instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -721,7 +754,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_Glockenspiel_01",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Maulwurf instance"
+                ]
               }
             ]
           }

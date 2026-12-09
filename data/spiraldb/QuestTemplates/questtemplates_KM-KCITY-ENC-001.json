@@ -161,7 +161,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_Glockenspiel_01",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Maulwurf instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -193,7 +196,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_Glockenspiel_01",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Maulwurf instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -225,7 +231,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_Glockenspiel_01",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Maulwurf instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -257,7 +266,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_Glockenspiel_01",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Maulwurf instance"
+                ]
               }
             ]
           }
@@ -340,7 +352,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_Glockenspiel_01",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Maulwurf instance"
+                ]
               }
             ]
           }
@@ -424,7 +439,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_Glockenspiel_01",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Maulwurf instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -456,7 +474,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_Glockenspiel_01",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Maulwurf instance"
+                ]
               }
             ]
           }
@@ -534,7 +555,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_Glockenspiel_01",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Maulwurf instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -566,7 +590,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_Glockenspiel_01",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM-StandIn-Maulwurf instance"
+                ]
               }
             ]
           }

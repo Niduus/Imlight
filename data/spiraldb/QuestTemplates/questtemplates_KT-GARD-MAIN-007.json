@@ -61,7 +61,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 0,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -9349.6,
+                "m_cameraOffsetY": -5.681,
+                "m_cameraOffsetZ": 160.021,
+                "m_pitch": 0.15,
+                "m_yaw": -1.570796,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z07I04_MoonShrine",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE_StandIn_MoonbeamBully instance"
+                ]
               }
             ]
           }
@@ -164,11 +182,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -10021.182,
-                "m_cameraOffsetY": 4.63,
-                "m_cameraOffsetZ": 160.02,
+                "m_cameraOffsetX": -9349.6,
+                "m_cameraOffsetY": -5.681,
+                "m_cameraOffsetZ": 160.021,
                 "m_pitch": 0.15,
-                "m_yaw": 1.570796,
+                "m_yaw": -1.570796,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -177,7 +195,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z07I04_MoonShrine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE_StandIn_Istar instance",
+                  "KT-SE_StandIn_MoonbeamBully instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -196,11 +218,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -10021.182,
-                "m_cameraOffsetY": 4.63,
-                "m_cameraOffsetZ": 160.02,
+                "m_cameraOffsetX": -9349.6,
+                "m_cameraOffsetY": -5.681,
+                "m_cameraOffsetZ": 160.021,
                 "m_pitch": 0.15,
-                "m_yaw": 1.570796,
+                "m_yaw": -1.570796,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -209,7 +231,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z07I04_MoonShrine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE_StandIn_Istar instance",
+                  "KT-SE_StandIn_MoonbeamBully instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -228,11 +254,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -10021.182,
-                "m_cameraOffsetY": 4.63,
-                "m_cameraOffsetZ": 160.02,
+                "m_cameraOffsetX": -9349.6,
+                "m_cameraOffsetY": -5.681,
+                "m_cameraOffsetZ": 160.021,
                 "m_pitch": 0.15,
-                "m_yaw": 1.570796,
+                "m_yaw": -1.570796,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -241,7 +267,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z07I04_MoonShrine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE_StandIn_Istar instance",
+                  "KT-SE_StandIn_MoonbeamBully instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -260,11 +290,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -10021.182,
-                "m_cameraOffsetY": 4.63,
-                "m_cameraOffsetZ": 160.02,
+                "m_cameraOffsetX": -9349.6,
+                "m_cameraOffsetY": -5.681,
+                "m_cameraOffsetZ": 160.021,
                 "m_pitch": 0.15,
-                "m_yaw": 1.570796,
+                "m_yaw": -1.570796,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -273,7 +303,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z07I04_MoonShrine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE_StandIn_Istar instance",
+                  "KT-SE_StandIn_MoonbeamBully instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -292,11 +326,11 @@
                 "m_actorTemplateID": 1594441,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -10021.182,
-                "m_cameraOffsetY": 4.63,
-                "m_cameraOffsetZ": 160.02,
+                "m_cameraOffsetX": -9754.134,
+                "m_cameraOffsetY": 124.486,
+                "m_cameraOffsetZ": 160.021,
                 "m_pitch": 0.15,
-                "m_yaw": 1.570796,
+                "m_yaw": 0.853699,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -305,7 +339,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z07I04_MoonShrine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE_StandIn_Istar instance",
+                  "KT-SE_StandIn_MoonbeamBully instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -324,11 +362,11 @@
                 "m_actorTemplateID": 1594441,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -10021.182,
-                "m_cameraOffsetY": 4.63,
-                "m_cameraOffsetZ": 160.02,
+                "m_cameraOffsetX": -9754.134,
+                "m_cameraOffsetY": 124.486,
+                "m_cameraOffsetZ": 160.021,
                 "m_pitch": 0.15,
-                "m_yaw": 1.570796,
+                "m_yaw": 0.853699,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -337,7 +375,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z07I04_MoonShrine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE_StandIn_Istar instance",
+                  "KT-SE_StandIn_MoonbeamBully instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -369,7 +411,11 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z07I04_MoonShrine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE_StandIn_Istar instance",
+                  "KT-SE_StandIn_MoonbeamBully instance"
+                ]
               }
             ]
           }

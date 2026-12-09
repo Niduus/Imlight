@@ -118,7 +118,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_ContestedShard",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_PingouinRevolutionary instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -150,7 +153,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_ContestedShard",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_PingouinRevolutionary instance"
+                ]
               }
             ]
           }
@@ -236,7 +242,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_ContestedShard",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Mario instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -268,7 +277,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_ContestedShard",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Mario instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -300,7 +312,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_ContestedShard",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Mario instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -332,7 +347,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_ContestedShard",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Mario instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -364,7 +382,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_ContestedShard",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Mario instance"
+                ]
               }
             ]
           }
@@ -489,7 +510,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_ContestedShard",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Mario instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -521,7 +545,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_ContestedShard",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Mario instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -553,7 +580,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_ContestedShard",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Mario instance"
+                ]
               }
             ]
           }
@@ -739,11 +769,11 @@
                 "m_actorTemplateID": 1562152,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -14694.838,
-                "m_cameraOffsetY": -3361.269,
+                "m_cameraOffsetX": -14589.259,
+                "m_cameraOffsetY": -3340.599,
                 "m_cameraOffsetZ": 1309.971,
                 "m_pitch": 0.15,
-                "m_yaw": -0.006766,
+                "m_yaw": -0.379905,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -823,11 +853,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -14589.259,
-                "m_cameraOffsetY": -3340.599,
-                "m_cameraOffsetZ": 1309.971,
+                "m_cameraOffsetX": -443.965,
+                "m_cameraOffsetY": -7698.579,
+                "m_cameraOffsetZ": 1047.973,
                 "m_pitch": 0.15,
-                "m_yaw": -0.379905,
+                "m_yaw": -2.796121,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -836,7 +866,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_ContestedShard",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Weiler instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -855,11 +888,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -14589.259,
-                "m_cameraOffsetY": -3340.599,
-                "m_cameraOffsetZ": 1309.971,
+                "m_cameraOffsetX": -443.965,
+                "m_cameraOffsetY": -7698.579,
+                "m_cameraOffsetZ": 1047.973,
                 "m_pitch": 0.15,
-                "m_yaw": -0.379905,
+                "m_yaw": -2.796121,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -868,7 +901,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_ContestedShard",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Weiler instance"
+                ]
               }
             ]
           }

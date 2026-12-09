@@ -71,11 +71,11 @@
                 "m_actorTemplateID": 1752091,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 5.533,
-                "m_cameraOffsetY": 3627.174,
-                "m_cameraOffsetZ": 162.2,
+                "m_cameraOffsetX": 202.794,
+                "m_cameraOffsetY": 3305.298,
+                "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": 0.002426,
+                "m_yaw": 2.921859,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -84,7 +84,10 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z02I08_UnstableAkasha",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH_StandIn_BabaYaga_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -116,7 +119,10 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z02I08_UnstableAkasha",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH_StandIn_BabaYaga_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -135,11 +141,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 5.533,
-                "m_cameraOffsetY": 3627.174,
+                "m_cameraOffsetX": 123.426,
+                "m_cameraOffsetY": 3651.906,
                 "m_cameraOffsetZ": 162.2,
                 "m_pitch": 0.15,
-                "m_yaw": 0.002426,
+                "m_yaw": -0.415999,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -148,7 +154,10 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z02I08_UnstableAkasha",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH_StandIn_BabaYaga_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -180,7 +189,10 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z02I08_UnstableAkasha",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH_StandIn_BabaYaga_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -199,11 +211,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 5.533,
-                "m_cameraOffsetY": 3627.174,
+                "m_cameraOffsetX": 123.426,
+                "m_cameraOffsetY": 3651.906,
                 "m_cameraOffsetZ": 162.2,
                 "m_pitch": 0.15,
-                "m_yaw": 0.002426,
+                "m_yaw": -0.415999,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -212,7 +224,10 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z02I08_UnstableAkasha",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH_StandIn_BabaYaga_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -244,7 +259,10 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z02I08_UnstableAkasha",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH_StandIn_BabaYaga_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -263,11 +281,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 5.533,
-                "m_cameraOffsetY": 3627.174,
+                "m_cameraOffsetX": 123.426,
+                "m_cameraOffsetY": 3651.906,
                 "m_cameraOffsetZ": 162.2,
                 "m_pitch": 0.15,
-                "m_yaw": 0.002426,
+                "m_yaw": -0.415999,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -276,7 +294,10 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z02I08_UnstableAkasha",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH_StandIn_BabaYaga_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -308,7 +329,10 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z02I08_UnstableAkasha",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH_StandIn_BabaYaga_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -327,11 +351,11 @@
                 "m_actorTemplateID": 1752091,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 5.533,
-                "m_cameraOffsetY": 3627.174,
-                "m_cameraOffsetZ": 162.2,
+                "m_cameraOffsetX": 202.794,
+                "m_cameraOffsetY": 3305.298,
+                "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": 0.002426,
+                "m_yaw": 2.921859,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -340,7 +364,10 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z02I08_UnstableAkasha",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH_StandIn_BabaYaga_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -359,11 +386,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 5.533,
-                "m_cameraOffsetY": 3627.174,
+                "m_cameraOffsetX": 123.426,
+                "m_cameraOffsetY": 3651.906,
                 "m_cameraOffsetZ": 162.2,
                 "m_pitch": 0.15,
-                "m_yaw": 0.002426,
+                "m_yaw": -0.415999,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -372,7 +399,10 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z02I08_UnstableAkasha",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH_StandIn_BabaYaga_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -391,11 +421,11 @@
                 "m_actorTemplateID": 1752091,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 5.533,
-                "m_cameraOffsetY": 3627.174,
-                "m_cameraOffsetZ": 162.2,
+                "m_cameraOffsetX": 202.794,
+                "m_cameraOffsetY": 3305.298,
+                "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": 0.002426,
+                "m_yaw": 2.921859,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -404,7 +434,10 @@
                 "m_cameraZoneName": "Ahmarra/Interiors/AH_Z02I08_UnstableAkasha",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH_StandIn_BabaYaga_01 instance"
+                ]
               }
             ]
           }

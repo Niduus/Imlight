@@ -106,7 +106,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-BLACK-NPC18_Persona",
+                "m_personaName": "KM_StandIn_JudgeVeg_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -118,14 +118,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/JudgeVeg_003_04.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487326,
+                "m_actorTemplateID": 1513124,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 9.11,
-                "m_cameraOffsetY": -2842.088,
+                "m_cameraOffsetX": 6.024,
+                "m_cameraOffsetY": -2842.104,
                 "m_cameraOffsetZ": 700.651,
                 "m_pitch": 0.15,
-                "m_yaw": -0.010436,
+                "m_yaw": -0.0,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -134,11 +134,14 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_JudgeVeg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-BLACK-NPC18_Persona",
+                "m_personaName": "KM_StandIn_JudgeVeg_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -150,14 +153,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/JudgeVeg_003_05.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487326,
+                "m_actorTemplateID": 1513124,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 9.11,
-                "m_cameraOffsetY": -2842.088,
+                "m_cameraOffsetX": 6.024,
+                "m_cameraOffsetY": -2842.104,
                 "m_cameraOffsetZ": 700.651,
                 "m_pitch": 0.15,
-                "m_yaw": -0.010436,
+                "m_yaw": -0.0,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -166,7 +169,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_JudgeVeg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -198,7 +204,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_JudgeVeg instance"
+                ]
               }
             ]
           }
@@ -546,11 +555,11 @@
                 "m_actorTemplateID": 1513132,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -9865.006,
-                "m_cameraOffsetY": 15557.291,
-                "m_cameraOffsetZ": -731.739,
+                "m_cameraOffsetX": -1071.176,
+                "m_cameraOffsetY": 1599.231,
+                "m_cameraOffsetZ": 69.012,
                 "m_pitch": 0.15,
-                "m_yaw": -2.997658,
+                "m_yaw": -0.459873,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -559,7 +568,10 @@
                 "m_cameraZoneName": "Karamelle/KM_Z08_LicoriceForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -578,11 +590,11 @@
                 "m_actorTemplateID": 1513132,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -9865.006,
-                "m_cameraOffsetY": 15557.291,
-                "m_cameraOffsetZ": -731.739,
+                "m_cameraOffsetX": -1071.176,
+                "m_cameraOffsetY": 1599.231,
+                "m_cameraOffsetZ": 69.012,
                 "m_pitch": 0.15,
-                "m_yaw": -2.997658,
+                "m_yaw": -0.459873,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -591,7 +603,10 @@
                 "m_cameraZoneName": "Karamelle/KM_Z08_LicoriceForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -623,7 +638,10 @@
                 "m_cameraZoneName": "Karamelle/KM_Z08_LicoriceForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -655,7 +673,10 @@
                 "m_cameraZoneName": "Karamelle/KM_Z08_LicoriceForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_Standin_Greta instance"
+                ]
               }
             ]
           }

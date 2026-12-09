@@ -208,11 +208,11 @@
                 "m_actorTemplateID": 1524928,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1130.182,
-                "m_cameraOffsetY": 6830.118,
-                "m_cameraOffsetZ": 176.059,
+                "m_cameraOffsetX": -132.902,
+                "m_cameraOffsetY": -2266.231,
+                "m_cameraOffsetZ": -1068.166,
                 "m_pitch": 0.15,
-                "m_yaw": 1.774684,
+                "m_yaw": -2.004441,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -221,7 +221,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_LionsMind",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_DogTracy_Room1",
+                  "LM_Standin_Shadoe_Room1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -240,11 +244,11 @@
                 "m_actorTemplateID": 1487544,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1130.182,
-                "m_cameraOffsetY": 6830.118,
-                "m_cameraOffsetZ": 176.059,
+                "m_cameraOffsetX": -264.432,
+                "m_cameraOffsetY": -2213.095,
+                "m_cameraOffsetZ": -1074.188,
                 "m_pitch": 0.15,
-                "m_yaw": 1.774684,
+                "m_yaw": 2.052999,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -253,7 +257,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_LionsMind",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_DogTracy_Room1",
+                  "LM_Standin_Shadoe_Room1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -272,11 +280,11 @@
                 "m_actorTemplateID": 1487567,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -742.861,
-                "m_cameraOffsetY": 6795.36,
-                "m_cameraOffsetZ": 176.059,
+                "m_cameraOffsetX": -132.902,
+                "m_cameraOffsetY": -2266.231,
+                "m_cameraOffsetZ": -1068.166,
                 "m_pitch": 0.15,
-                "m_yaw": -1.510487,
+                "m_yaw": -2.004441,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -285,7 +293,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_LionsMind",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_DogTracy_Room1",
+                  "LM_Standin_Shadoe_Room1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -304,11 +316,11 @@
                 "m_actorTemplateID": 1487544,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1130.182,
-                "m_cameraOffsetY": 6830.118,
-                "m_cameraOffsetZ": 176.059,
+                "m_cameraOffsetX": -264.432,
+                "m_cameraOffsetY": -2213.095,
+                "m_cameraOffsetZ": -1074.188,
                 "m_pitch": 0.15,
-                "m_yaw": 1.774684,
+                "m_yaw": 2.052999,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -317,7 +329,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_LionsMind",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_DogTracy_Room1",
+                  "LM_Standin_Shadoe_Room1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -336,11 +352,11 @@
                 "m_actorTemplateID": 1487567,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -742.861,
-                "m_cameraOffsetY": 6795.36,
-                "m_cameraOffsetZ": 176.059,
+                "m_cameraOffsetX": -132.902,
+                "m_cameraOffsetY": -2266.231,
+                "m_cameraOffsetZ": -1068.166,
                 "m_pitch": 0.15,
-                "m_yaw": -1.510487,
+                "m_yaw": -2.004441,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -349,7 +365,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_LionsMind",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_DogTracy_Room1",
+                  "LM_Standin_Shadoe_Room1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -368,11 +388,11 @@
                 "m_actorTemplateID": 1524928,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1130.182,
-                "m_cameraOffsetY": 6830.118,
-                "m_cameraOffsetZ": 176.059,
+                "m_cameraOffsetX": -132.902,
+                "m_cameraOffsetY": -2266.231,
+                "m_cameraOffsetZ": -1068.166,
                 "m_pitch": 0.15,
-                "m_yaw": 1.774684,
+                "m_yaw": -2.004441,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -381,7 +401,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_LionsMind",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_DogTracy_Room1",
+                  "LM_Standin_Shadoe_Room1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -400,11 +424,11 @@
                 "m_actorTemplateID": 1487567,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -742.861,
-                "m_cameraOffsetY": 6795.36,
-                "m_cameraOffsetZ": 176.059,
+                "m_cameraOffsetX": -132.902,
+                "m_cameraOffsetY": -2266.231,
+                "m_cameraOffsetZ": -1068.166,
                 "m_pitch": 0.15,
-                "m_yaw": -1.510487,
+                "m_yaw": -2.004441,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -413,7 +437,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_LionsMind",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_DogTracy_Room1",
+                  "LM_Standin_Shadoe_Room1"
+                ]
               }
             ]
           }
@@ -500,7 +528,13 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_LionsMind",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_CrueltyDemon_Final",
+                  "LM_Standin_DogTracy_Room1",
+                  "LM_Standin_Selfishness_Final",
+                  "LM_Standin_Shadoe_Room1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -532,7 +566,13 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_LionsMind",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_CrueltyDemon_Final",
+                  "LM_Standin_DogTracy_Room1",
+                  "LM_Standin_Selfishness_Final",
+                  "LM_Standin_Shadoe_Room1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -551,11 +591,11 @@
                 "m_actorTemplateID": 1487567,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -742.861,
-                "m_cameraOffsetY": 6795.36,
-                "m_cameraOffsetZ": 176.059,
+                "m_cameraOffsetX": -132.902,
+                "m_cameraOffsetY": -2266.231,
+                "m_cameraOffsetZ": -1068.166,
                 "m_pitch": 0.15,
-                "m_yaw": -1.510487,
+                "m_yaw": -2.004441,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -564,7 +604,13 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_LionsMind",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_CrueltyDemon_Final",
+                  "LM_Standin_DogTracy_Room1",
+                  "LM_Standin_Selfishness_Final",
+                  "LM_Standin_Shadoe_Room1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -583,11 +629,11 @@
                 "m_actorTemplateID": 1487544,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1130.182,
-                "m_cameraOffsetY": 6830.118,
-                "m_cameraOffsetZ": 176.059,
+                "m_cameraOffsetX": -264.432,
+                "m_cameraOffsetY": -2213.095,
+                "m_cameraOffsetZ": -1074.188,
                 "m_pitch": 0.15,
-                "m_yaw": 1.774684,
+                "m_yaw": 2.052999,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -596,7 +642,13 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_LionsMind",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_CrueltyDemon_Final",
+                  "LM_Standin_DogTracy_Room1",
+                  "LM_Standin_Selfishness_Final",
+                  "LM_Standin_Shadoe_Room1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -615,11 +667,11 @@
                 "m_actorTemplateID": 1487567,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -742.861,
-                "m_cameraOffsetY": 6795.36,
-                "m_cameraOffsetZ": 176.059,
+                "m_cameraOffsetX": -132.902,
+                "m_cameraOffsetY": -2266.231,
+                "m_cameraOffsetZ": -1068.166,
                 "m_pitch": 0.15,
-                "m_yaw": -1.510487,
+                "m_yaw": -2.004441,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -628,7 +680,13 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_LionsMind",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_CrueltyDemon_Final",
+                  "LM_Standin_DogTracy_Room1",
+                  "LM_Standin_Selfishness_Final",
+                  "LM_Standin_Shadoe_Room1"
+                ]
               }
             ]
           }
@@ -712,7 +770,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_LionsOffice",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Shadoe_04_PostMind"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -744,7 +805,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_LionsOffice",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Shadoe_04_PostMind"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -776,7 +840,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_LionsOffice",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Shadoe_04_PostMind"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -808,7 +875,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_LionsOffice",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Shadoe_04_PostMind"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -840,7 +910,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_LionsOffice",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Shadoe_04_PostMind"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -872,7 +945,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_LionsOffice",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Shadoe_04_PostMind"
+                ]
               }
             ]
           }

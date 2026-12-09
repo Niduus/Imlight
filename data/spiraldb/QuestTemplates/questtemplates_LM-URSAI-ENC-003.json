@@ -63,11 +63,11 @@
                 "m_actorTemplateID": 1487436,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1284.854,
-                "m_cameraOffsetY": -328.954,
-                "m_cameraOffsetZ": 187.985,
+                "m_cameraOffsetX": -464.365,
+                "m_cameraOffsetY": -57.221,
+                "m_cameraOffsetZ": 191.6,
                 "m_pitch": 0.15,
-                "m_yaw": -2.097121,
+                "m_yaw": -2.482221,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -76,7 +76,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z02_Volcano",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam_06",
+                  "LM_Standin_Dasein_05"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -95,11 +99,11 @@
                 "m_actorTemplateID": 1487430,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1368.715,
-                "m_cameraOffsetY": -466.542,
-                "m_cameraOffsetZ": 184.396,
+                "m_cameraOffsetX": 984.893,
+                "m_cameraOffsetY": 547.62,
+                "m_cameraOffsetZ": 191.6,
                 "m_pitch": 0.15,
-                "m_yaw": -2.33804,
+                "m_yaw": 1.593469,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -108,7 +112,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z02_Volcano",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam_06",
+                  "LM_Standin_Dasein_05"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -127,11 +135,11 @@
                 "m_actorTemplateID": 1487436,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1284.854,
-                "m_cameraOffsetY": -328.954,
-                "m_cameraOffsetZ": 187.985,
+                "m_cameraOffsetX": -464.365,
+                "m_cameraOffsetY": -57.221,
+                "m_cameraOffsetZ": 191.6,
                 "m_pitch": 0.15,
-                "m_yaw": -2.097121,
+                "m_yaw": -2.482221,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -140,7 +148,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z02_Volcano",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam_06",
+                  "LM_Standin_Dasein_05"
+                ]
               }
             ]
           }
@@ -210,11 +222,11 @@
                 "m_actorTemplateID": 1487436,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1284.854,
-                "m_cameraOffsetY": -328.954,
-                "m_cameraOffsetZ": 187.985,
+                "m_cameraOffsetX": -464.365,
+                "m_cameraOffsetY": -57.221,
+                "m_cameraOffsetZ": 191.6,
                 "m_pitch": 0.15,
-                "m_yaw": -2.097121,
+                "m_yaw": -2.482221,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -223,7 +235,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z02_Volcano",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam_06",
+                  "LM_Standin_Dasein_05"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -242,11 +258,11 @@
                 "m_actorTemplateID": 1487436,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1284.854,
-                "m_cameraOffsetY": -328.954,
-                "m_cameraOffsetZ": 187.985,
+                "m_cameraOffsetX": -464.365,
+                "m_cameraOffsetY": -57.221,
+                "m_cameraOffsetZ": 191.6,
                 "m_pitch": 0.15,
-                "m_yaw": -2.097121,
+                "m_yaw": -2.482221,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -255,7 +271,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z02_Volcano",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam_06",
+                  "LM_Standin_Dasein_05"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -274,11 +294,11 @@
                 "m_actorTemplateID": 1487430,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1368.715,
-                "m_cameraOffsetY": -466.542,
-                "m_cameraOffsetZ": 184.396,
+                "m_cameraOffsetX": 984.893,
+                "m_cameraOffsetY": 547.62,
+                "m_cameraOffsetZ": 191.6,
                 "m_pitch": 0.15,
-                "m_yaw": -2.33804,
+                "m_yaw": 1.593469,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -287,7 +307,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z02_Volcano",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam_06",
+                  "LM_Standin_Dasein_05"
+                ]
               }
             ]
           }
@@ -371,7 +395,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z02_Volcano",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam_06"
+                ]
               }
             ]
           }
@@ -441,11 +468,11 @@
                 "m_actorTemplateID": 1487436,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1284.854,
-                "m_cameraOffsetY": -328.954,
-                "m_cameraOffsetZ": 187.985,
+                "m_cameraOffsetX": -464.365,
+                "m_cameraOffsetY": -57.221,
+                "m_cameraOffsetZ": 191.6,
                 "m_pitch": 0.15,
-                "m_yaw": -2.097121,
+                "m_yaw": -2.482221,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -454,7 +481,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z02_Volcano",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam_06",
+                  "LM_Standin_Dasein_05"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -473,11 +504,11 @@
                 "m_actorTemplateID": 1487430,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1368.715,
-                "m_cameraOffsetY": -466.542,
-                "m_cameraOffsetZ": 184.396,
+                "m_cameraOffsetX": 984.893,
+                "m_cameraOffsetY": 547.62,
+                "m_cameraOffsetZ": 191.6,
                 "m_pitch": 0.15,
-                "m_yaw": -2.33804,
+                "m_yaw": 1.593469,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -486,7 +517,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z02_Volcano",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam_06",
+                  "LM_Standin_Dasein_05"
+                ]
               }
             ]
           }
@@ -557,11 +592,11 @@
                 "m_actorTemplateID": 1487440,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 2125.203,
-                "m_cameraOffsetY": 390.285,
-                "m_cameraOffsetZ": 162.231,
+                "m_cameraOffsetX": -464.365,
+                "m_cameraOffsetY": -57.221,
+                "m_cameraOffsetZ": 191.6,
                 "m_pitch": 0.15,
-                "m_yaw": 1.781102,
+                "m_yaw": -2.482221,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -570,7 +605,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z02_Volcano",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam_06",
+                  "LM_Standin_Dasein_05"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -602,7 +641,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z02_Volcano",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam_06",
+                  "LM_Standin_Dasein_05"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -621,11 +664,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 984.893,
-                "m_cameraOffsetY": 547.62,
+                "m_cameraOffsetX": -464.365,
+                "m_cameraOffsetY": -57.221,
                 "m_cameraOffsetZ": 191.6,
                 "m_pitch": 0.15,
-                "m_yaw": 1.593469,
+                "m_yaw": -2.482221,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -634,7 +677,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z02_Volcano",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam_06",
+                  "LM_Standin_Dasein_05"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -666,7 +713,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z02_Volcano",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Bantam_06",
+                  "LM_Standin_Dasein_05"
+                ]
               }
             ]
           }

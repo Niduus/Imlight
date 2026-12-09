@@ -76,7 +76,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z02_VolcanoClimb",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_PreCombat_01"
+                ]
               }
             ]
           }
@@ -159,7 +162,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z02_VolcanoClimb",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_PreCombat_01",
+                  "LM_Standin_FieryKillipede_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -178,11 +185,11 @@
                 "m_actorTemplateID": 1524810,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -8603.081,
-                "m_cameraOffsetY": 4190.614,
-                "m_cameraOffsetZ": 186.084,
+                "m_cameraOffsetX": -5692.184,
+                "m_cameraOffsetY": 5146.883,
+                "m_cameraOffsetZ": 177.58,
                 "m_pitch": 0.15,
-                "m_yaw": -1.977135,
+                "m_yaw": -1.427483,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -191,7 +198,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z02_VolcanoClimb",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_PreCombat_01",
+                  "LM_Standin_FieryKillipede_01"
+                ]
               }
             ]
           }
@@ -275,7 +286,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z02_VolcanoClimb",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_PreCombat_01"
+                ]
               }
             ]
           }
@@ -345,11 +359,11 @@
                 "m_actorTemplateID": 1524810,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -8603.081,
-                "m_cameraOffsetY": 4190.614,
-                "m_cameraOffsetZ": 186.084,
+                "m_cameraOffsetX": -5692.184,
+                "m_cameraOffsetY": 5146.883,
+                "m_cameraOffsetZ": 177.58,
                 "m_pitch": 0.15,
-                "m_yaw": -1.977135,
+                "m_yaw": -1.427483,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -358,7 +372,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z02_VolcanoClimb",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_PreCombat_01"
+                ]
               }
             ]
           }
@@ -520,7 +537,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z02_VolcanoClimb",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_PreCombat_01"
+                ]
               }
             ]
           }

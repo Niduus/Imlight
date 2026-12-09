@@ -96,11 +96,11 @@
                 "m_actorTemplateID": 1546259,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -2607.377,
-                "m_cameraOffsetY": -1273.245,
-                "m_cameraOffsetZ": 162.0,
+                "m_cameraOffsetX": -33.207,
+                "m_cameraOffsetY": -683.426,
+                "m_cameraOffsetZ": 162.1,
                 "m_pitch": 0.15,
-                "m_yaw": 1.186018,
+                "m_yaw": 3.030295,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -109,7 +109,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_I01_GeneralQuarters",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-MooBu instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -128,11 +131,11 @@
                 "m_actorTemplateID": 1546259,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -2607.377,
-                "m_cameraOffsetY": -1273.245,
-                "m_cameraOffsetZ": 162.0,
+                "m_cameraOffsetX": -33.207,
+                "m_cameraOffsetY": -683.426,
+                "m_cameraOffsetZ": 162.1,
                 "m_pitch": 0.15,
-                "m_yaw": 1.186018,
+                "m_yaw": 3.030295,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -141,7 +144,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_I01_GeneralQuarters",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-MooBu instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -160,11 +166,11 @@
                 "m_actorTemplateID": 1546259,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -2607.377,
-                "m_cameraOffsetY": -1273.245,
-                "m_cameraOffsetZ": 162.0,
+                "m_cameraOffsetX": -33.207,
+                "m_cameraOffsetY": -683.426,
+                "m_cameraOffsetZ": 162.1,
                 "m_pitch": 0.15,
-                "m_yaw": 1.186018,
+                "m_yaw": 3.030295,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -173,7 +179,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_I01_GeneralQuarters",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-MooBu instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -205,7 +214,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_I01_GeneralQuarters",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-MooBu instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -237,7 +249,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_I01_GeneralQuarters",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-MooBu instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -269,7 +284,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_I01_GeneralQuarters",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-MooBu instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -288,11 +306,11 @@
                 "m_actorTemplateID": 1546259,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -2607.377,
-                "m_cameraOffsetY": -1273.245,
-                "m_cameraOffsetZ": 162.0,
+                "m_cameraOffsetX": -33.207,
+                "m_cameraOffsetY": -683.426,
+                "m_cameraOffsetZ": 162.1,
                 "m_pitch": 0.15,
-                "m_yaw": 1.186018,
+                "m_yaw": 3.030295,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -301,7 +319,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_I01_GeneralQuarters",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-MooBu instance"
+                ]
               }
             ]
           }
@@ -537,7 +558,10 @@
                 "m_cameraZoneName": "Novus/NV_Z04_NewVicorgia",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-MooBu instance"
+                ]
               }
             ]
           }

@@ -164,7 +164,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1397304,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 439.52,
+                "m_cameraOffsetY": 1476.053,
+                "m_cameraOffsetZ": 160.184,
+                "m_pitch": 0.15,
+                "m_yaw": -3.042649,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Housing_Gauntlet_Voyage/Gauntlet_01/Z02_KalypsoDeck",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG-StandIn-JockCoosto instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -181,7 +199,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1397304,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 439.52,
+                "m_cameraOffsetY": 1476.053,
+                "m_cameraOffsetZ": 160.184,
+                "m_pitch": 0.15,
+                "m_yaw": -3.042649,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Housing_Gauntlet_Voyage/Gauntlet_01/Z02_KalypsoDeck",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG-StandIn-JockCoosto instance"
+                ]
               }
             ]
           }
@@ -612,7 +648,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1397304,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 484.676,
+                "m_cameraOffsetY": -163.287,
+                "m_cameraOffsetZ": 170.189,
+                "m_pitch": 0.15,
+                "m_yaw": 1.95021,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Housing_Gauntlet_Voyage/Gauntlet_01/Z04_DataCavern",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG-StandIn-JockCoosto instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -629,7 +683,25 @@
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1397304,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 484.676,
+                "m_cameraOffsetY": -163.287,
+                "m_cameraOffsetZ": 170.189,
+                "m_pitch": 0.15,
+                "m_yaw": 1.95021,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Housing_Gauntlet_Voyage/Gauntlet_01/Z04_DataCavern",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG-StandIn-JockCoosto instance"
+                ]
               }
             ]
           }
@@ -705,11 +777,11 @@
                 "m_actorTemplateID": 1397304,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 66.38,
-                "m_cameraOffsetY": -266.117,
+                "m_cameraOffsetX": 484.676,
+                "m_cameraOffsetY": -163.287,
                 "m_cameraOffsetZ": 170.189,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 1.95021,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -718,7 +790,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Voyage/Gauntlet_01/Z04_DataCavern",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG-StandIn-JockCoosto instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -737,11 +812,11 @@
                 "m_actorTemplateID": 1397304,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 66.38,
-                "m_cameraOffsetY": -266.117,
+                "m_cameraOffsetX": 484.676,
+                "m_cameraOffsetY": -163.287,
                 "m_cameraOffsetZ": 170.189,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 1.95021,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -750,7 +825,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Voyage/Gauntlet_01/Z04_DataCavern",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG-StandIn-JockCoosto instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -769,11 +847,11 @@
                 "m_actorTemplateID": 1397304,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 66.38,
-                "m_cameraOffsetY": -266.117,
+                "m_cameraOffsetX": 484.676,
+                "m_cameraOffsetY": -163.287,
                 "m_cameraOffsetZ": 170.189,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 1.95021,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -782,7 +860,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Voyage/Gauntlet_01/Z04_DataCavern",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG-StandIn-JockCoosto instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -801,11 +882,11 @@
                 "m_actorTemplateID": 1397304,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 66.38,
-                "m_cameraOffsetY": -266.117,
+                "m_cameraOffsetX": 484.676,
+                "m_cameraOffsetY": -163.287,
                 "m_cameraOffsetZ": 170.189,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 1.95021,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -814,7 +895,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Voyage/Gauntlet_01/Z04_DataCavern",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG-StandIn-JockCoosto instance"
+                ]
               }
             ]
           }
@@ -880,11 +964,11 @@
                 "m_actorTemplateID": 1397304,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -4904.224,
-                "m_cameraOffsetY": 4057.004,
-                "m_cameraOffsetZ": 1069.0,
+                "m_cameraOffsetX": -4305.439,
+                "m_cameraOffsetY": 3577.96,
+                "m_cameraOffsetZ": 1097.363,
                 "m_pitch": 0.15,
-                "m_yaw": 1.602258,
+                "m_yaw": -0.761335,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -893,7 +977,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Voyage/Gauntlet_01/Z04_DataCavern",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG-StandIn-JockCoosto02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -912,11 +999,11 @@
                 "m_actorTemplateID": 1397304,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -4904.224,
-                "m_cameraOffsetY": 4057.004,
-                "m_cameraOffsetZ": 1069.0,
+                "m_cameraOffsetX": -4305.439,
+                "m_cameraOffsetY": 3577.96,
+                "m_cameraOffsetZ": 1097.363,
                 "m_pitch": 0.15,
-                "m_yaw": 1.602258,
+                "m_yaw": -0.761335,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -925,7 +1012,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Voyage/Gauntlet_01/Z04_DataCavern",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG-StandIn-JockCoosto02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -944,11 +1034,11 @@
                 "m_actorTemplateID": 1397304,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -4904.224,
-                "m_cameraOffsetY": 4057.004,
-                "m_cameraOffsetZ": 1069.0,
+                "m_cameraOffsetX": -4305.439,
+                "m_cameraOffsetY": 3577.96,
+                "m_cameraOffsetZ": 1097.363,
                 "m_pitch": 0.15,
-                "m_yaw": 1.602258,
+                "m_yaw": -0.761335,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -957,7 +1047,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Voyage/Gauntlet_01/Z04_DataCavern",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG-StandIn-JockCoosto02 instance"
+                ]
               }
             ]
           }
@@ -1410,11 +1503,11 @@
                 "m_actorTemplateID": 1397304,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 66.38,
-                "m_cameraOffsetY": -266.117,
-                "m_cameraOffsetZ": 170.189,
+                "m_cameraOffsetX": -4305.439,
+                "m_cameraOffsetY": 3577.96,
+                "m_cameraOffsetZ": 1097.363,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": -0.761335,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1423,7 +1516,10 @@
                 "m_cameraZoneName": "Housing_Gauntlet_Voyage/Gauntlet_01/Z04_DataCavern",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "HG-StandIn-JockCoosto02 instance"
+                ]
               }
             ]
           }

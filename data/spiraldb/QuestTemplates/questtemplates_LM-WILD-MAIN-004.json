@@ -151,7 +151,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z01_WildLands",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein-WildLands-Ichabod"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -183,7 +186,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z01_WildLands",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein-WildLands-Ichabod"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -215,7 +221,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z01_WildLands",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein-WildLands-Ichabod"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -247,7 +256,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z01_WildLands",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein-WildLands-Ichabod"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -279,7 +291,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z01_WildLands",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein-WildLands-Ichabod"
+                ]
               }
             ]
           }
@@ -360,7 +375,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein-NightForest instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -392,7 +410,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein-NightForest instance"
+                ]
               }
             ]
           }
@@ -546,7 +567,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -565,11 +589,11 @@
                 "m_actorTemplateID": 1521360,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 1261.124,
-                "m_cameraOffsetY": -6466.926,
+                "m_cameraOffsetX": 28.666,
+                "m_cameraOffsetY": -6390.616,
                 "m_cameraOffsetZ": -133.343,
                 "m_pitch": 0.15,
-                "m_yaw": -1.143214,
+                "m_yaw": 1.808857,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -578,7 +602,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -610,7 +637,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_01 instance"
+                ]
               }
             ]
           }
@@ -655,7 +685,7 @@
         "m_entryName": "Complete",
         "m_displayName": null,
         "m_isQuestRegistry": true,
-        "m_questName": "LM-WILD-MAIN-003",
+        "m_questName": "LM-TELOS-MAIN-004",
         "m_applyNOT": false,
         "m_operator": "ROP_AND"
       }

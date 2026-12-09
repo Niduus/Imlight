@@ -76,7 +76,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_JudgeVeg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -108,7 +111,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_JudgeVeg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -140,7 +146,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_JudgeVeg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -172,7 +181,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_JudgeVeg instance"
+                ]
               }
             ]
           }
@@ -255,7 +267,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -287,7 +302,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -319,7 +337,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -351,7 +372,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -383,7 +407,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans instance"
+                ]
               }
             ]
           }
@@ -466,7 +493,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans instance"
+                ]
               }
             ]
           }
@@ -554,7 +584,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -586,7 +619,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans instance"
+                ]
               }
             ]
           }
@@ -882,7 +918,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans instance"
+                ]
               }
             ]
           }
@@ -1194,7 +1233,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1226,7 +1268,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1258,7 +1303,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Hans instance"
+                ]
               }
             ]
           }
@@ -1343,7 +1391,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_JudgeVeg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1375,7 +1426,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_JudgeVeg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1407,7 +1461,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_JudgeVeg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1439,7 +1496,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_JudgeVeg instance"
+                ]
               }
             ]
           }
@@ -1489,7 +1549,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-BLACK-NPC18_Persona",
+                "m_personaName": "KM_StandIn_JudgeVeg_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -1501,14 +1561,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/JudgeVeg_003_15.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487326,
+                "m_actorTemplateID": 1513124,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 9.11,
-                "m_cameraOffsetY": -2842.088,
+                "m_cameraOffsetX": 6.024,
+                "m_cameraOffsetY": -2842.104,
                 "m_cameraOffsetZ": 700.651,
                 "m_pitch": 0.15,
-                "m_yaw": -0.010436,
+                "m_yaw": -0.0,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1517,11 +1577,14 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_JudgeVeg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-BLACK-NPC18_Persona",
+                "m_personaName": "KM_StandIn_JudgeVeg_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -1533,14 +1596,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/JudgeVeg_003_16.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487326,
+                "m_actorTemplateID": 1513124,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 9.11,
-                "m_cameraOffsetY": -2842.088,
+                "m_cameraOffsetX": 6.024,
+                "m_cameraOffsetY": -2842.104,
                 "m_cameraOffsetZ": 700.651,
                 "m_pitch": 0.15,
-                "m_yaw": -0.010436,
+                "m_yaw": -0.0,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1549,11 +1612,14 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_JudgeVeg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-BLACK-NPC18_Persona",
+                "m_personaName": "KM_StandIn_JudgeVeg_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -1565,14 +1631,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/JudgeVeg_003_19.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487326,
+                "m_actorTemplateID": 1513124,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 9.11,
-                "m_cameraOffsetY": -2842.088,
+                "m_cameraOffsetX": 6.024,
+                "m_cameraOffsetY": -2842.104,
                 "m_cameraOffsetZ": 700.651,
                 "m_pitch": 0.15,
-                "m_yaw": -0.010436,
+                "m_yaw": -0.0,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1581,11 +1647,14 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_JudgeVeg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-BLACK-NPC18_Persona",
+                "m_personaName": "KM_StandIn_JudgeVeg_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -1597,14 +1666,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/JudgeVeg_003_27.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487326,
+                "m_actorTemplateID": 1513124,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 9.11,
-                "m_cameraOffsetY": -2842.088,
+                "m_cameraOffsetX": 6.024,
+                "m_cameraOffsetY": -2842.104,
                 "m_cameraOffsetZ": 700.651,
                 "m_pitch": 0.15,
-                "m_yaw": -0.010436,
+                "m_yaw": -0.0,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1613,11 +1682,14 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_JudgeVeg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-BLACK-NPC18_Persona",
+                "m_personaName": "KM_StandIn_JudgeVeg_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -1629,14 +1701,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/JudgeVeg_003_28.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487326,
+                "m_actorTemplateID": 1513124,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 9.11,
-                "m_cameraOffsetY": -2842.088,
+                "m_cameraOffsetX": 6.024,
+                "m_cameraOffsetY": -2842.104,
                 "m_cameraOffsetZ": 700.651,
                 "m_pitch": 0.15,
-                "m_yaw": -0.010436,
+                "m_yaw": -0.0,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1645,11 +1717,14 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_JudgeVeg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-BLACK-NPC18_Persona",
+                "m_personaName": "KM_StandIn_JudgeVeg_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -1661,14 +1736,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/JudgeVeg_003_31.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487326,
+                "m_actorTemplateID": 1513124,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 9.11,
-                "m_cameraOffsetY": -2842.088,
+                "m_cameraOffsetX": 6.024,
+                "m_cameraOffsetY": -2842.104,
                 "m_cameraOffsetZ": 700.651,
                 "m_pitch": 0.15,
-                "m_yaw": -0.010436,
+                "m_yaw": -0.0,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1677,11 +1752,14 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_JudgeVeg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-BLACK-NPC18_Persona",
+                "m_personaName": "KM_StandIn_JudgeVeg_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -1693,14 +1771,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/JudgeVeg_003_25.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487326,
+                "m_actorTemplateID": 1513124,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 9.11,
-                "m_cameraOffsetY": -2842.088,
+                "m_cameraOffsetX": 6.024,
+                "m_cameraOffsetY": -2842.104,
                 "m_cameraOffsetZ": 700.651,
                 "m_pitch": 0.15,
-                "m_yaw": -0.010436,
+                "m_yaw": -0.0,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1709,11 +1787,14 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_JudgeVeg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-BLACK-NPC18_Persona",
+                "m_personaName": "KM_StandIn_JudgeVeg_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -1725,14 +1806,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/JudgeVeg_003_24.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487326,
+                "m_actorTemplateID": 1513124,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 9.11,
-                "m_cameraOffsetY": -2842.088,
+                "m_cameraOffsetX": 6.024,
+                "m_cameraOffsetY": -2842.104,
                 "m_cameraOffsetZ": 700.651,
                 "m_pitch": 0.15,
-                "m_yaw": -0.010436,
+                "m_yaw": -0.0,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1741,11 +1822,14 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_JudgeVeg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-BLACK-NPC18_Persona",
+                "m_personaName": "KM_StandIn_JudgeVeg_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -1757,14 +1841,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/JudgeVeg_003_26.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487326,
+                "m_actorTemplateID": 1513124,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 9.11,
-                "m_cameraOffsetY": -2842.088,
+                "m_cameraOffsetX": 6.024,
+                "m_cameraOffsetY": -2842.104,
                 "m_cameraOffsetZ": 700.651,
                 "m_pitch": 0.15,
-                "m_yaw": -0.010436,
+                "m_yaw": -0.0,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1773,11 +1857,14 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_JudgeVeg instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KM-BLACK-NPC18_Persona",
+                "m_personaName": "KM_StandIn_JudgeVeg_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -1789,14 +1876,14 @@
                 "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/JudgeVeg_003_17.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487326,
+                "m_actorTemplateID": 1513124,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 9.11,
-                "m_cameraOffsetY": -2842.088,
+                "m_cameraOffsetX": 6.024,
+                "m_cameraOffsetY": -2842.104,
                 "m_cameraOffsetZ": 700.651,
                 "m_pitch": 0.15,
-                "m_yaw": -0.010436,
+                "m_yaw": -0.0,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1805,7 +1892,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z08_RosinasHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_JudgeVeg instance"
+                ]
               }
             ]
           }

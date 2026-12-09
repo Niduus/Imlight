@@ -140,7 +140,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z06_SkyCity",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_BuckGordon_02_LandingPad",
+                  "LM_Standin_Dasein_B_01_NWConvo"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -172,7 +176,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z06_SkyCity",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_BuckGordon_02_LandingPad",
+                  "LM_Standin_Dasein_B_01_NWConvo"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -204,7 +212,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z06_SkyCity",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_BuckGordon_02_LandingPad",
+                  "LM_Standin_Dasein_B_01_NWConvo"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -236,7 +248,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z06_SkyCity",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_BuckGordon_02_LandingPad",
+                  "LM_Standin_Dasein_B_01_NWConvo"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -268,7 +284,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z06_SkyCity",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_BuckGordon_02_LandingPad",
+                  "LM_Standin_Dasein_B_01_NWConvo"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -300,7 +320,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z06_SkyCity",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_BuckGordon_02_LandingPad",
+                  "LM_Standin_Dasein_B_01_NWConvo"
+                ]
               }
             ]
           }
@@ -376,7 +400,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z00_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-01_BuckIntro"
+                ]
               }
             ]
           }

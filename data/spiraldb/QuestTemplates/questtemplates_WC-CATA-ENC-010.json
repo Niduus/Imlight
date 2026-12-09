@@ -181,7 +181,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/WC_Drains/Z00_BetterNinjaTunnel",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-NinjaPig-Orange-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -213,7 +216,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/WC_Drains/Z00_BetterNinjaTunnel",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-NinjaPig-Orange-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -245,7 +251,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/WC_Drains/Z00_BetterNinjaTunnel",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-NinjaPig-Orange-01 instance"
+                ]
               }
             ]
           }

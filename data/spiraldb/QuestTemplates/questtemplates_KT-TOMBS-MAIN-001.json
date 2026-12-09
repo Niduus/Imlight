@@ -150,7 +150,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/KT_Z06_Forgotten",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE-TOMBS-Standin-DrakeLockley_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -169,11 +172,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1.078,
-                "m_cameraOffsetY": 1128.35,
-                "m_cameraOffsetZ": 160.003,
+                "m_cameraOffsetX": -24240.622,
+                "m_cameraOffsetY": 39700.207,
+                "m_cameraOffsetZ": 161.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.31625,
+                "m_yaw": -0.440365,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -182,7 +185,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/KT_Z06_Forgotten",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE-TOMBS-Standin-DrakeLockley_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -214,7 +220,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/KT_Z06_Forgotten",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KT-SE-TOMBS-Standin-DrakeLockley_01 instance"
+                ]
               }
             ]
           }
@@ -248,7 +257,7 @@
         "m_entryName": "Complete",
         "m_displayName": null,
         "m_isQuestRegistry": true,
-        "m_questName": "KT-SELE-MAIN-001",
+        "m_questName": "KT-SELE-MAIN-003",
         "m_applyNOT": false,
         "m_operator": "ROP_AND"
       }

@@ -63,11 +63,11 @@
                 "m_actorTemplateID": 1608304,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1141.913,
-                "m_cameraOffsetY": 15231.864,
-                "m_cameraOffsetZ": 325.669,
+                "m_cameraOffsetX": 832.563,
+                "m_cameraOffsetY": 1944.142,
+                "m_cameraOffsetZ": 168.108,
                 "m_pitch": 0.15,
-                "m_yaw": 2.581332,
+                "m_yaw": -2.494321,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -76,7 +76,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I02_LagoonPipeline",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeLawless instance",
+                  "WL-StandIn-JudgeRozzer instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -95,11 +99,11 @@
                 "m_actorTemplateID": 1608304,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1141.913,
-                "m_cameraOffsetY": 15231.864,
-                "m_cameraOffsetZ": 325.669,
+                "m_cameraOffsetX": 832.563,
+                "m_cameraOffsetY": 1944.142,
+                "m_cameraOffsetZ": 168.108,
                 "m_pitch": 0.15,
-                "m_yaw": 2.581332,
+                "m_yaw": -2.494321,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -108,7 +112,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I02_LagoonPipeline",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeLawless instance",
+                  "WL-StandIn-JudgeRozzer instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -127,11 +135,11 @@
                 "m_actorTemplateID": 1608304,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1141.913,
-                "m_cameraOffsetY": 15231.864,
-                "m_cameraOffsetZ": 325.669,
+                "m_cameraOffsetX": 832.563,
+                "m_cameraOffsetY": 1944.142,
+                "m_cameraOffsetZ": 168.108,
                 "m_pitch": 0.15,
-                "m_yaw": 2.581332,
+                "m_yaw": -2.494321,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -140,7 +148,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I02_LagoonPipeline",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeLawless instance",
+                  "WL-StandIn-JudgeRozzer instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -172,7 +184,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I02_LagoonPipeline",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeLawless instance",
+                  "WL-StandIn-JudgeRozzer instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -191,11 +207,11 @@
                 "m_actorTemplateID": 1608352,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 405.351,
-                "m_cameraOffsetY": 11017.28,
-                "m_cameraOffsetZ": 187.382,
+                "m_cameraOffsetX": 660.932,
+                "m_cameraOffsetY": 1585.14,
+                "m_cameraOffsetZ": 166.933,
                 "m_pitch": 0.15,
-                "m_yaw": 0.0,
+                "m_yaw": 0.618506,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -204,7 +220,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I02_LagoonPipeline",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeLawless instance",
+                  "WL-StandIn-JudgeRozzer instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -223,11 +243,11 @@
                 "m_actorTemplateID": 1608304,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1141.913,
-                "m_cameraOffsetY": 15231.864,
-                "m_cameraOffsetZ": 325.669,
+                "m_cameraOffsetX": 832.563,
+                "m_cameraOffsetY": 1944.142,
+                "m_cameraOffsetZ": 168.108,
                 "m_pitch": 0.15,
-                "m_yaw": 2.581332,
+                "m_yaw": -2.494321,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -236,7 +256,11 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I02_LagoonPipeline",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeLawless instance",
+                  "WL-StandIn-JudgeRozzer instance"
+                ]
               }
             ]
           }
@@ -391,11 +415,11 @@
                 "m_actorTemplateID": 1608351,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 2620.771,
-                "m_cameraOffsetY": 7658.326,
-                "m_cameraOffsetZ": 187.166,
+                "m_cameraOffsetX": 500.342,
+                "m_cameraOffsetY": 1689.886,
+                "m_cameraOffsetZ": 167.098,
                 "m_pitch": 0.15,
-                "m_yaw": 2.325647,
+                "m_yaw": 0.648843,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -404,7 +428,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I02_LagoonPipeline",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeNelson instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -423,11 +450,11 @@
                 "m_actorTemplateID": 1608351,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 2620.771,
-                "m_cameraOffsetY": 7658.326,
-                "m_cameraOffsetZ": 187.166,
+                "m_cameraOffsetX": 500.342,
+                "m_cameraOffsetY": 1689.886,
+                "m_cameraOffsetZ": 167.098,
                 "m_pitch": 0.15,
-                "m_yaw": 2.325647,
+                "m_yaw": 0.648843,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -436,7 +463,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I02_LagoonPipeline",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeNelson instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -455,11 +485,11 @@
                 "m_actorTemplateID": 1594218,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 2620.771,
-                "m_cameraOffsetY": 7658.326,
-                "m_cameraOffsetZ": 187.166,
+                "m_cameraOffsetX": 500.342,
+                "m_cameraOffsetY": 1689.886,
+                "m_cameraOffsetZ": 167.098,
                 "m_pitch": 0.15,
-                "m_yaw": 2.325647,
+                "m_yaw": 0.648843,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -468,7 +498,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I02_LagoonPipeline",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeNelson instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -487,11 +520,11 @@
                 "m_actorTemplateID": 1608351,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 2620.771,
-                "m_cameraOffsetY": 7658.326,
-                "m_cameraOffsetZ": 187.166,
+                "m_cameraOffsetX": 500.342,
+                "m_cameraOffsetY": 1689.886,
+                "m_cameraOffsetZ": 167.098,
                 "m_pitch": 0.15,
-                "m_yaw": 2.325647,
+                "m_yaw": 0.648843,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -500,7 +533,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I02_LagoonPipeline",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeNelson instance"
+                ]
               }
             ]
           }
@@ -718,11 +754,11 @@
                 "m_actorTemplateID": 1608352,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 405.351,
-                "m_cameraOffsetY": 11017.28,
-                "m_cameraOffsetZ": 187.382,
+                "m_cameraOffsetX": 660.932,
+                "m_cameraOffsetY": 1585.14,
+                "m_cameraOffsetZ": 166.933,
                 "m_pitch": 0.15,
-                "m_yaw": 0.0,
+                "m_yaw": 0.618506,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -731,7 +767,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I02_LagoonPipeline",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeLawless instance"
+                ]
               }
             ]
           }
@@ -796,11 +835,11 @@
                 "m_actorTemplateID": 1608352,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 405.351,
-                "m_cameraOffsetY": 11017.28,
-                "m_cameraOffsetZ": 187.382,
+                "m_cameraOffsetX": 660.932,
+                "m_cameraOffsetY": 1585.14,
+                "m_cameraOffsetZ": 166.933,
                 "m_pitch": 0.15,
-                "m_yaw": 0.0,
+                "m_yaw": 0.618506,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -809,7 +848,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I02_LagoonPipeline",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeLawless instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -828,11 +870,11 @@
                 "m_actorTemplateID": 1608352,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 405.351,
-                "m_cameraOffsetY": 11017.28,
-                "m_cameraOffsetZ": 187.382,
+                "m_cameraOffsetX": 660.932,
+                "m_cameraOffsetY": 1585.14,
+                "m_cameraOffsetZ": 166.933,
                 "m_pitch": 0.15,
-                "m_yaw": 0.0,
+                "m_yaw": 0.618506,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -841,7 +883,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I02_LagoonPipeline",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeLawless instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -860,11 +905,11 @@
                 "m_actorTemplateID": 1608352,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 405.351,
-                "m_cameraOffsetY": 11017.28,
-                "m_cameraOffsetZ": 187.382,
+                "m_cameraOffsetX": 660.932,
+                "m_cameraOffsetY": 1585.14,
+                "m_cameraOffsetZ": 166.933,
                 "m_pitch": 0.15,
-                "m_yaw": 0.0,
+                "m_yaw": 0.618506,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -873,7 +918,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I02_LagoonPipeline",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeLawless instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -892,11 +940,11 @@
                 "m_actorTemplateID": 1608352,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 405.351,
-                "m_cameraOffsetY": 11017.28,
-                "m_cameraOffsetZ": 187.382,
+                "m_cameraOffsetX": 660.932,
+                "m_cameraOffsetY": 1585.14,
+                "m_cameraOffsetZ": 166.933,
                 "m_pitch": 0.15,
-                "m_yaw": 0.0,
+                "m_yaw": 0.618506,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -905,103 +953,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I02_LagoonPipeline",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "",
-                "m_nameOverride": "Tiddalik",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "The Tiddalik consumes. It's ever so sad.",
-                "m_picture": "",
-                "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Freddie_Tiddalik_WL-BILLA_002.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 0,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 2135.675,
-                "m_cameraOffsetY": 7786.072,
-                "m_cameraOffsetZ": 187.165,
-                "m_pitch": 0.15,
-                "m_yaw": -0.517824,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I02_LagoonPipeline",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "",
-                "m_nameOverride": "Tiddalik",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "That's not funny!",
-                "m_picture": "",
-                "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Tiddalik_WL-BILLA_003.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 0,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 2135.675,
-                "m_cameraOffsetY": 7786.072,
-                "m_cameraOffsetZ": 187.165,
-                "m_pitch": 0.15,
-                "m_yaw": -0.517824,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I02_LagoonPipeline",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "",
-                "m_nameOverride": "Tiddalik",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "Hahahahahahahahah!",
-                "m_picture": "",
-                "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Freddie_Tiddalik_WL-BILLA_003.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 0,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 2135.675,
-                "m_cameraOffsetY": 7786.072,
-                "m_cameraOffsetZ": 187.165,
-                "m_pitch": 0.15,
-                "m_yaw": -0.517824,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Wallaru/Interiors/WL_Z08_I02_LagoonPipeline",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-JudgeLawless instance"
+                ]
               }
             ]
           }

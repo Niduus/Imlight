@@ -95,11 +95,11 @@
                 "m_actorTemplateID": 1510041,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 121.768,
-                "m_cameraOffsetY": 4414.862,
-                "m_cameraOffsetZ": 160.007,
+                "m_cameraOffsetX": 465.55,
+                "m_cameraOffsetY": 8996.004,
+                "m_cameraOffsetZ": 159.713,
                 "m_pitch": 0.15,
-                "m_yaw": 0.10679,
+                "m_yaw": 0.153951,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -108,7 +108,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_RatingsBoard",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Good_Will_Ambassador instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -127,11 +130,11 @@
                 "m_actorTemplateID": 1510041,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 121.768,
-                "m_cameraOffsetY": 4414.862,
-                "m_cameraOffsetZ": 160.007,
+                "m_cameraOffsetX": 465.55,
+                "m_cameraOffsetY": 8996.004,
+                "m_cameraOffsetZ": 159.713,
                 "m_pitch": 0.15,
-                "m_yaw": 0.10679,
+                "m_yaw": 0.153951,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -140,7 +143,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_RatingsBoard",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Good_Will_Ambassador instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -172,7 +178,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z00_RatingsBoard",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_Good_Will_Ambassador instance"
+                ]
               }
             ]
           }

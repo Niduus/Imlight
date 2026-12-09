@@ -228,6 +228,7 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
 
         // Gates finished go-to steps opened here stay open (QuestLeftovers.OpenedWays).
         ReopenFinishedWays(wizard);
+        OpenWaysToStepZones(wizard);
 
         // A quest with nothing to do, or a step that needs something turned off, is put right (QuestSafety).
         RepairActiveQuests(wizard, fromCommand: false);
@@ -2504,6 +2505,40 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
         }
     }
 
+    /// <summary>The gates of this zone on the way to a zone a current step is in open for good (QuestLeftovers.WaysTo).</summary>
+    private void OpenWaysToStepZones(Wizard wizard) {
+        var zone = wizard?.Zone;
+        if (string.IsNullOrEmpty(zone)) {
+            return;
+        }
+        var have = new HashSet<string>((wizard.DynamodSet?.Dynamods ?? []).Where(d => d is not null).Select(d => d.ClientTag ?? ""),
+            StringComparer.OrdinalIgnoreCase);
+        foreach (var instance in wizard.QuestBehavior.CurrentQuestInstances.ToList()) {
+            var quest = CachedQuestTemplates.FirstOrDefault(q => q.m_questName == instance.QuestName);
+            foreach (var goal in quest?.m_goals ?? []) {
+                if (goal is null || !instance.IsGoalActive(goal.m_goalName)
+                    || Imlight.CoreLib.Game.Tools.OverlayQuestTracker.StepZone(goal) is not { Length: > 0 } stepZone) {
+                    continue;
+                }
+                foreach (var tag in QuestLeftovers.WaysTo(zone, stepZone).Where(have.Add)) {
+                    Logger.Information("Quest {0} step {1} is in {2}: {3} on the way there from {4} opens for {5}.",
+                        Logger.Args(quest.m_questName, goal.m_goalName, stepZone, tag, zone, wizard.CharId));
+                    SessionActor.ActorRef.Tell(new CHARACTER_103_PROTOCOL.MSG_ADDDYNAMOD {
+                        DynaMod = new ResAddDynaMod {
+                            m_dynaModClientTag = tag,
+                            m_dynaModState = "",
+                            m_zoneName = zone,
+                            m_bShowsObject = false,
+                            m_dynaModRemove = true,
+                            m_persist = true,
+                        },
+                        ContextActor = SessionActor.ActorRef,
+                    });
+                }
+            }
+        }
+    }
+
     /// <summary>
     /// On arrival: the ways finished go-to steps of the wizard's current quests opened in this zone, for steps finished
     /// before this rule existed. Each is placed at the step's own arrow spot; mods the wizard already has are not resent.
@@ -2565,11 +2600,29 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
             var named = (scavenge.m_clientTags ?? []).Any(t => ((string) t ?? "").Contains("TeleportTo", StringComparison.OrdinalIgnoreCase)
                                                            || Imlight.CoreLib.Game.Zone.Components.InteractQuestSelectComponent.IsRideName(t))
                         || ((string) scavenge.m_displayImage1 ?? "").Contains("Teleport", StringComparison.OrdinalIgnoreCase);
+            var wizard = GetActiveWizard();
+            // Or a thing whose next step is in an interior that has a landing spot for this zone and no way in from here but
+            // the use (QuestLeftovers.LandingOnlyByUse): the Outback's campfire into the Dreamscape. Not a jail door or key:
+            // their next step's zone has a door from here, or no spot for arriving from here.
+            if (!named && index >= 0 && index + 1 < goals.Count && wizard is not null
+                && goals[index + 1]?.m_destinationZone is { Length: > 0 } nextZone
+                && Imlight.CoreLib.Game.Quests.QuestLeftovers.LandingOnlyByUse(wizard.Zone, nextZone) is { } landing) {
+                Logger.Information("Quest {0} step {1}: the used thing is the only way into {2} from {3}, which lands at {4}; it takes {5} there.",
+                    Logger.Args(quest.m_questName, used.m_goalName, nextZone, wizard.Zone, landing, wizard.CharId));
+                SessionActor.ActorRef.Tell(new ZONE_102_PROTOCOL.MSG_ZONETRANSFER {
+                    DestinationZone = nextZone,
+                    DestinationLocation = landing,
+                    SendToClient = true,
+                    ByZoneDoor = true,
+                    OwnerCharId = wizard.CharId,
+                });
+                return;
+            }
+
             if (!named) {
                 return;
             }
 
-            var wizard = GetActiveWizard();
             if (index < 0 || index + 1 >= goals.Count || wizard is null
                 || Imlight.CoreLib.Game.Tools.QuestStepSpots.Find(quest, index + 2) is not { } spot
                 || string.IsNullOrEmpty(spot.Zone)
@@ -3333,6 +3386,7 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
 
     private void SendActorDialog(ActorDialog dialogEntry, string completionType, ulong questId = 0, ulong goalId = 0) {
         QuestMadlibs.NameDialogSpeakers(dialogEntry);
+        dialogEntry = TalkCamera.Aim(dialogEntry, GetActiveWizard()?.Zone, GetActiveGameObject()?.m_location);
         var serializer = new ObjectSerializer(Versionable: false);
         if (!serializer.Serialize(dialogEntry, 16, out var serializedData)) {
             Logger.Error("Failed to serialize '{0}' dialog.",

@@ -92,7 +92,10 @@
                 "m_cameraZoneName": "Darkmoor/DM_Z03_HowlingLands",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_Dimiti_NearHideout"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -124,7 +127,10 @@
                 "m_cameraZoneName": "Darkmoor/DM_Z03_HowlingLands",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_Dimiti_NearHideout"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -156,7 +162,10 @@
                 "m_cameraZoneName": "Darkmoor/DM_Z03_HowlingLands",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_Dimiti_NearHideout"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -188,7 +197,10 @@
                 "m_cameraZoneName": "Darkmoor/DM_Z03_HowlingLands",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_Dimiti_NearHideout"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -220,7 +232,10 @@
                 "m_cameraZoneName": "Darkmoor/DM_Z03_HowlingLands",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_Dimiti_NearHideout"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -252,7 +267,10 @@
                 "m_cameraZoneName": "Darkmoor/DM_Z03_HowlingLands",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_Dimiti_NearHideout"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -284,7 +302,10 @@
                 "m_cameraZoneName": "Darkmoor/DM_Z03_HowlingLands",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_Dimiti_NearHideout"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -316,7 +337,10 @@
                 "m_cameraZoneName": "Darkmoor/DM_Z03_HowlingLands",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_Dimiti_NearHideout"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -348,7 +372,10 @@
                 "m_cameraZoneName": "Darkmoor/DM_Z03_HowlingLands",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_Dimiti_NearHideout"
+                ]
               }
             ]
           }
@@ -426,7 +453,10 @@
                 "m_cameraZoneName": "Darkmoor/DM_Z03_HowlingLands",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_WerewolfHunter_PostFight"
+                ]
               }
             ]
           }
@@ -491,11 +521,11 @@
                 "m_actorTemplateID": 1634677,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -13809.237,
-                "m_cameraOffsetY": -4605.894,
+                "m_cameraOffsetX": -12175.574,
+                "m_cameraOffsetY": -6512.062,
                 "m_cameraOffsetZ": -57.417,
                 "m_pitch": 0.15,
-                "m_yaw": 1.789901,
+                "m_yaw": 0.965486,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -504,7 +534,10 @@
                 "m_cameraZoneName": "Darkmoor/DM_Z03_HowlingLands",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_WerewolfHunter_PostFight"
+                ]
               }
             ]
           }

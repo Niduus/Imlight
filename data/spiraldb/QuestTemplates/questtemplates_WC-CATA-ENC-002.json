@@ -279,11 +279,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 27.016,
-                "m_cameraOffsetY": 3600.582,
+                "m_cameraOffsetX": 24.007,
+                "m_cameraOffsetY": 3600.598,
                 "m_cameraOffsetZ": 209.048,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 0.010375,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -311,11 +311,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 27.016,
-                "m_cameraOffsetY": 3600.582,
+                "m_cameraOffsetX": 24.007,
+                "m_cameraOffsetY": 3600.598,
                 "m_cameraOffsetZ": 209.048,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 0.010375,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -343,11 +343,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 27.016,
-                "m_cameraOffsetY": 3600.582,
+                "m_cameraOffsetX": 24.007,
+                "m_cameraOffsetY": 3600.598,
                 "m_cameraOffsetZ": 209.048,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 0.010375,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -407,11 +407,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 27.016,
-                "m_cameraOffsetY": 3600.582,
+                "m_cameraOffsetX": 24.007,
+                "m_cameraOffsetY": 3600.598,
                 "m_cameraOffsetZ": 209.048,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 0.010375,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -2863,7 +2863,11 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_Crypt01",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-SirGreggor",
+                  "WC-StandIn-SquireGreggor_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2895,7 +2899,11 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_Crypt01",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-SirGreggor",
+                  "WC-StandIn-SquireGreggor_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2927,7 +2935,11 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_Crypt01",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-SirGreggor",
+                  "WC-StandIn-SquireGreggor_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2959,7 +2971,11 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_Crypt01",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-SirGreggor",
+                  "WC-StandIn-SquireGreggor_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2991,7 +3007,11 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_Crypt01",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-SirGreggor",
+                  "WC-StandIn-SquireGreggor_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3023,7 +3043,11 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_Crypt01",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-SirGreggor",
+                  "WC-StandIn-SquireGreggor_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3055,7 +3079,11 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_Crypt01",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WC-StandIn-SirGreggor",
+                  "WC-StandIn-SquireGreggor_01"
+                ]
               }
             ]
           }

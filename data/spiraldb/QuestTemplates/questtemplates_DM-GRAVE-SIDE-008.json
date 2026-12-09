@@ -201,11 +201,11 @@
                 "m_actorTemplateID": 1675655,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -253.454,
-                "m_cameraOffsetY": 178.182,
+                "m_cameraOffsetX": -434.075,
+                "m_cameraOffsetY": -500.262,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.938116,
+                "m_yaw": -2.426102,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -214,7 +214,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z01I21_ArenaOfWands",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-UnderwingGoltak_01 instance"
+                ]
               }
             ]
           }
@@ -314,11 +317,11 @@
                 "m_actorTemplateID": 1675655,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -253.454,
-                "m_cameraOffsetY": 178.182,
+                "m_cameraOffsetX": -434.075,
+                "m_cameraOffsetY": -500.262,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.938116,
+                "m_yaw": -2.426102,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -327,7 +330,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z01I21_ArenaOfWands",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-UnderwingGoltak_01 instance"
+                ]
               }
             ]
           }

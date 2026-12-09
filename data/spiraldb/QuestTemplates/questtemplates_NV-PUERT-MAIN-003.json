@@ -421,7 +421,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "NV_Standin_Ponce_Persona",
+                "m_personaName": "NV-PUERT-NPC03_C_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -433,14 +433,14 @@
                 "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Ponce_de_Gibbon_NV-PUERT_023.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1562190,
+                "m_actorTemplateID": 1575164,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 460.678,
-                "m_cameraOffsetY": -516.945,
+                "m_cameraOffsetX": 460.507,
+                "m_cameraOffsetY": -505.914,
                 "m_cameraOffsetZ": 153.705,
                 "m_pitch": 0.15,
-                "m_yaw": -0.610579,
+                "m_yaw": -0.632596,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -453,7 +453,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "NV_Standin_Ponce_Persona",
+                "m_personaName": "NV-PUERT-NPC03_C_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -465,14 +465,14 @@
                 "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Ponce_de_Gibbon_NV-PUERT_024.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1562190,
+                "m_actorTemplateID": 1575164,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 460.678,
-                "m_cameraOffsetY": -516.945,
+                "m_cameraOffsetX": 460.507,
+                "m_cameraOffsetY": -505.914,
                 "m_cameraOffsetZ": 153.705,
                 "m_pitch": 0.15,
-                "m_yaw": -0.610579,
+                "m_yaw": -0.632596,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -485,7 +485,7 @@
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "NV_Standin_Ponce_Persona",
+                "m_personaName": "NV-PUERT-NPC03_C_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -497,14 +497,14 @@
                 "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Ponce_de_Gibbon_NV-PUERT_025.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1562190,
+                "m_actorTemplateID": 1575164,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 460.678,
-                "m_cameraOffsetY": -516.945,
+                "m_cameraOffsetX": 460.507,
+                "m_cameraOffsetY": -505.914,
                 "m_cameraOffsetZ": 153.705,
                 "m_pitch": 0.15,
-                "m_yaw": -0.610579,
+                "m_yaw": -0.632596,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -599,7 +599,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_CrazyStairs",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Ponce_CrazyStairs_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -631,7 +634,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_CrazyStairs",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Ponce_CrazyStairs_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -663,7 +669,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_CrazyStairs",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Ponce_CrazyStairs_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -695,7 +704,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z03_CrazyStairs",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Ponce_CrazyStairs_01"
+                ]
               }
             ]
           }

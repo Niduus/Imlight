@@ -84,7 +84,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_Avalon",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR_StandIn_CrannocDorcha01 instance"
+                ]
               }
             ]
           }
@@ -286,7 +289,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_Avalon",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR_StandIn_CrannocDorcha01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -318,7 +324,10 @@
                 "m_cameraZoneName": "WizardCity/WC_Streets/Interiors/WC_Catacombs_Avalon",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR_StandIn_CrannocDorcha01 instance"
+                ]
               }
             ]
           }

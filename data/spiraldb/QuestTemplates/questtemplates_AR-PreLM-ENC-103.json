@@ -342,7 +342,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "AR-ARC-NPC01-M_Persona",
+                "m_personaName": "AR-ARC-NPC01-J_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -354,14 +354,14 @@
                 "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Tarak_Hadfield_AR-PreDM_017.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1704043,
+                "m_actorTemplateID": 1704040,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 534.787,
-                "m_cameraOffsetY": 6861.899,
-                "m_cameraOffsetZ": 310.015,
+                "m_cameraOffsetX": 933.663,
+                "m_cameraOffsetY": -5086.9,
+                "m_cameraOffsetZ": 219.999,
                 "m_pitch": 0.15,
-                "m_yaw": 2.308271,
+                "m_yaw": 0.747379,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -511,7 +511,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "AR-ARC-NPC01-M_Persona",
+                "m_personaName": "AR-ARC-NPC01-J_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -523,14 +523,14 @@
                 "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Tarak_Hadfield_AR-PreDM_018.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1704043,
+                "m_actorTemplateID": 1704040,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 534.787,
-                "m_cameraOffsetY": 6861.899,
-                "m_cameraOffsetZ": 310.015,
+                "m_cameraOffsetX": 933.663,
+                "m_cameraOffsetY": -5086.9,
+                "m_cameraOffsetZ": 219.999,
                 "m_pitch": 0.15,
-                "m_yaw": 2.308271,
+                "m_yaw": 0.747379,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -623,7 +623,11 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z02_WindgineRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-BrokenBranchKing_01 instance",
+                  "AR-StandIn-BrokenBranchQueen_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -642,11 +646,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 933.663,
-                "m_cameraOffsetY": -5086.9,
-                "m_cameraOffsetZ": 219.999,
+                "m_cameraOffsetX": 195.868,
+                "m_cameraOffsetY": 5853.843,
+                "m_cameraOffsetZ": 310.001,
                 "m_pitch": 0.15,
-                "m_yaw": 0.747379,
+                "m_yaw": 3.141592,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -655,7 +659,11 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z02_WindgineRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-BrokenBranchKing_01 instance",
+                  "AR-StandIn-BrokenBranchQueen_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -674,11 +682,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 933.663,
-                "m_cameraOffsetY": -5086.9,
-                "m_cameraOffsetZ": 219.999,
+                "m_cameraOffsetX": -183.602,
+                "m_cameraOffsetY": 5853.843,
+                "m_cameraOffsetZ": 310.001,
                 "m_pitch": 0.15,
-                "m_yaw": 0.747379,
+                "m_yaw": 3.141592,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -687,7 +695,11 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z02_WindgineRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-BrokenBranchKing_01 instance",
+                  "AR-StandIn-BrokenBranchQueen_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -706,11 +718,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 933.663,
-                "m_cameraOffsetY": -5086.9,
-                "m_cameraOffsetZ": 219.999,
+                "m_cameraOffsetX": 195.868,
+                "m_cameraOffsetY": 5853.843,
+                "m_cameraOffsetZ": 310.001,
                 "m_pitch": 0.15,
-                "m_yaw": 0.747379,
+                "m_yaw": 3.141592,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -719,7 +731,11 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z02_WindgineRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-BrokenBranchKing_01 instance",
+                  "AR-StandIn-BrokenBranchQueen_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -738,11 +754,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 933.663,
-                "m_cameraOffsetY": -5086.9,
-                "m_cameraOffsetZ": 219.999,
+                "m_cameraOffsetX": -183.602,
+                "m_cameraOffsetY": 5853.843,
+                "m_cameraOffsetZ": 310.001,
                 "m_pitch": 0.15,
-                "m_yaw": 0.747379,
+                "m_yaw": 3.141592,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -751,7 +767,11 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z02_WindgineRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-BrokenBranchKing_01 instance",
+                  "AR-StandIn-BrokenBranchQueen_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -770,11 +790,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 933.663,
-                "m_cameraOffsetY": -5086.9,
-                "m_cameraOffsetZ": 219.999,
+                "m_cameraOffsetX": 195.868,
+                "m_cameraOffsetY": 5853.843,
+                "m_cameraOffsetZ": 310.001,
                 "m_pitch": 0.15,
-                "m_yaw": 0.747379,
+                "m_yaw": 3.141592,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -783,7 +803,11 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z02_WindgineRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-BrokenBranchKing_01 instance",
+                  "AR-StandIn-BrokenBranchQueen_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -802,11 +826,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 933.663,
-                "m_cameraOffsetY": -5086.9,
-                "m_cameraOffsetZ": 219.999,
+                "m_cameraOffsetX": -183.602,
+                "m_cameraOffsetY": 5853.843,
+                "m_cameraOffsetZ": 310.001,
                 "m_pitch": 0.15,
-                "m_yaw": 0.747379,
+                "m_yaw": 3.141592,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -815,7 +839,11 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z02_WindgineRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-BrokenBranchKing_01 instance",
+                  "AR-StandIn-BrokenBranchQueen_01 instance"
+                ]
               }
             ]
           }
@@ -880,11 +908,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 5058.419,
-                "m_cameraOffsetY": -3267.022,
-                "m_cameraOffsetZ": 160.001,
+                "m_cameraOffsetX": -183.602,
+                "m_cameraOffsetY": 5853.843,
+                "m_cameraOffsetZ": 310.001,
                 "m_pitch": 0.15,
-                "m_yaw": 0.444247,
+                "m_yaw": 3.141592,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -893,7 +921,11 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z02_WindgineRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-BrokenBranchKing_01 instance",
+                  "AR-StandIn-BrokenBranchQueen_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -912,11 +944,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 5058.419,
-                "m_cameraOffsetY": -3267.022,
-                "m_cameraOffsetZ": 160.001,
+                "m_cameraOffsetX": -183.602,
+                "m_cameraOffsetY": 5853.843,
+                "m_cameraOffsetZ": 310.001,
                 "m_pitch": 0.15,
-                "m_yaw": 0.444247,
+                "m_yaw": 3.141592,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -925,7 +957,11 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z02_WindgineRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-BrokenBranchKing_01 instance",
+                  "AR-StandIn-BrokenBranchQueen_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -944,11 +980,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 5058.419,
-                "m_cameraOffsetY": -3267.022,
-                "m_cameraOffsetZ": 160.001,
+                "m_cameraOffsetX": 195.868,
+                "m_cameraOffsetY": 5853.843,
+                "m_cameraOffsetZ": 310.001,
                 "m_pitch": 0.15,
-                "m_yaw": 0.444247,
+                "m_yaw": 3.141592,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -957,7 +993,11 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z02_WindgineRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-BrokenBranchKing_01 instance",
+                  "AR-StandIn-BrokenBranchQueen_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -976,11 +1016,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 5058.419,
-                "m_cameraOffsetY": -3267.022,
-                "m_cameraOffsetZ": 160.001,
+                "m_cameraOffsetX": 195.868,
+                "m_cameraOffsetY": 5853.843,
+                "m_cameraOffsetZ": 310.001,
                 "m_pitch": 0.15,
-                "m_yaw": 0.444247,
+                "m_yaw": 3.141592,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -989,7 +1029,11 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z02_WindgineRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-BrokenBranchKing_01 instance",
+                  "AR-StandIn-BrokenBranchQueen_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1008,11 +1052,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 5058.419,
-                "m_cameraOffsetY": -3267.022,
-                "m_cameraOffsetZ": 160.001,
+                "m_cameraOffsetX": 195.868,
+                "m_cameraOffsetY": 5853.843,
+                "m_cameraOffsetZ": 310.001,
                 "m_pitch": 0.15,
-                "m_yaw": 0.444247,
+                "m_yaw": 3.141592,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1021,7 +1065,11 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z02_WindgineRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-BrokenBranchKing_01 instance",
+                  "AR-StandIn-BrokenBranchQueen_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1040,11 +1088,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 5058.419,
-                "m_cameraOffsetY": -3267.022,
-                "m_cameraOffsetZ": 160.001,
+                "m_cameraOffsetX": 195.868,
+                "m_cameraOffsetY": 5853.843,
+                "m_cameraOffsetZ": 310.001,
                 "m_pitch": 0.15,
-                "m_yaw": 0.444247,
+                "m_yaw": 3.141592,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1053,7 +1101,11 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z02_WindgineRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-BrokenBranchKing_01 instance",
+                  "AR-StandIn-BrokenBranchQueen_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1072,11 +1124,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 5058.419,
-                "m_cameraOffsetY": -3267.022,
-                "m_cameraOffsetZ": 160.001,
+                "m_cameraOffsetX": 195.868,
+                "m_cameraOffsetY": 5853.843,
+                "m_cameraOffsetZ": 310.001,
                 "m_pitch": 0.15,
-                "m_yaw": 0.444247,
+                "m_yaw": 3.141592,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1085,7 +1137,11 @@
                 "m_cameraZoneName": "Arcanum/Interiors/AR_Z02_WindgineRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-BrokenBranchKing_01 instance",
+                  "AR-StandIn-BrokenBranchQueen_01 instance"
+                ]
               }
             ]
           }

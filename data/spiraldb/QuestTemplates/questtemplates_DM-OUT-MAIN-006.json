@@ -390,11 +390,11 @@
                 "m_actorTemplateID": 1675597,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 92.019,
-                "m_cameraOffsetY": 5930.691,
+                "m_cameraOffsetX": -348.463,
+                "m_cameraOffsetY": 5969.032,
                 "m_cameraOffsetZ": 344.469,
                 "m_pitch": 0.15,
-                "m_yaw": -0.540561,
+                "m_yaw": -2.719103,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -403,7 +403,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z01I11_ParliamentOfNightThroneRoom",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Commander_AhkTo_01 instance"
+                ]
               }
             ]
           }

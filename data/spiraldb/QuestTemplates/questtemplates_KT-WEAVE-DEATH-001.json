@@ -71,7 +71,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z04I01_BlendedGrove",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -103,7 +106,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z04I01_BlendedGrove",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance"
+                ]
               }
             ]
           }
@@ -179,7 +185,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z04I01_BlendedGrove",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -211,7 +220,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z04I01_BlendedGrove",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance"
+                ]
               }
             ]
           }
@@ -287,7 +299,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z04I01_BlendedGrove",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -319,7 +334,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z04I01_BlendedGrove",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -351,7 +369,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z04I01_BlendedGrove",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -383,7 +404,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z04I01_BlendedGrove",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance"
+                ]
               }
             ]
           }
@@ -459,7 +483,10 @@
                 "m_cameraZoneName": "DragonSpire/DS_A2_Battle/Interiors/DS_NethellnaxGrave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -491,7 +518,10 @@
                 "m_cameraZoneName": "DragonSpire/DS_A2_Battle/Interiors/DS_NethellnaxGrave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -523,7 +553,10 @@
                 "m_cameraZoneName": "DragonSpire/DS_A2_Battle/Interiors/DS_NethellnaxGrave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance"
+                ]
               }
             ]
           }
@@ -601,7 +634,11 @@
                 "m_cameraZoneName": "DragonSpire/DS_A2_Battle/Interiors/DS_NethellnaxGrave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance",
+                  "DS-DW-Standin-VengefulDraconian_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -633,7 +670,11 @@
                 "m_cameraZoneName": "DragonSpire/DS_A2_Battle/Interiors/DS_NethellnaxGrave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance",
+                  "DS-DW-Standin-VengefulDraconian_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -665,7 +706,11 @@
                 "m_cameraZoneName": "DragonSpire/DS_A2_Battle/Interiors/DS_NethellnaxGrave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance",
+                  "DS-DW-Standin-VengefulDraconian_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -697,7 +742,11 @@
                 "m_cameraZoneName": "DragonSpire/DS_A2_Battle/Interiors/DS_NethellnaxGrave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance",
+                  "DS-DW-Standin-VengefulDraconian_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -729,7 +778,11 @@
                 "m_cameraZoneName": "DragonSpire/DS_A2_Battle/Interiors/DS_NethellnaxGrave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance",
+                  "DS-DW-Standin-VengefulDraconian_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -761,7 +814,11 @@
                 "m_cameraZoneName": "DragonSpire/DS_A2_Battle/Interiors/DS_NethellnaxGrave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance",
+                  "DS-DW-Standin-VengefulDraconian_01 instance"
+                ]
               }
             ]
           }
@@ -839,7 +896,11 @@
                 "m_cameraZoneName": "DragonSpire/DS_A2_Battle/Interiors/DS_NethellnaxGrave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance",
+                  "DS-DW-Standin-VengefulDraconian_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -871,7 +932,11 @@
                 "m_cameraZoneName": "DragonSpire/DS_A2_Battle/Interiors/DS_NethellnaxGrave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance",
+                  "DS-DW-Standin-VengefulDraconian_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -903,7 +968,11 @@
                 "m_cameraZoneName": "DragonSpire/DS_A2_Battle/Interiors/DS_NethellnaxGrave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance",
+                  "DS-DW-Standin-VengefulDraconian_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -935,7 +1004,11 @@
                 "m_cameraZoneName": "DragonSpire/DS_A2_Battle/Interiors/DS_NethellnaxGrave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance",
+                  "DS-DW-Standin-VengefulDraconian_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -967,7 +1040,11 @@
                 "m_cameraZoneName": "DragonSpire/DS_A2_Battle/Interiors/DS_NethellnaxGrave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance",
+                  "DS-DW-Standin-VengefulDraconian_01 instance"
+                ]
               }
             ]
           }
@@ -1080,7 +1157,10 @@
                 "m_cameraZoneName": "DragonSpire/DS_A2_Battle/Interiors/DS_NethellnaxGrave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1112,7 +1192,10 @@
                 "m_cameraZoneName": "DragonSpire/DS_A2_Battle/Interiors/DS_NethellnaxGrave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1144,7 +1227,10 @@
                 "m_cameraZoneName": "DragonSpire/DS_A2_Battle/Interiors/DS_NethellnaxGrave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1176,7 +1262,10 @@
                 "m_cameraZoneName": "DragonSpire/DS_A2_Battle/Interiors/DS_NethellnaxGrave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1208,7 +1297,10 @@
                 "m_cameraZoneName": "DragonSpire/DS_A2_Battle/Interiors/DS_NethellnaxGrave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1240,7 +1332,10 @@
                 "m_cameraZoneName": "DragonSpire/DS_A2_Battle/Interiors/DS_NethellnaxGrave",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance"
+                ]
               }
             ]
           }
@@ -1353,7 +1448,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z04I01_BlendedGrove",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1385,7 +1483,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z04I01_BlendedGrove",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1417,7 +1518,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z04I01_BlendedGrove",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1449,7 +1553,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z04I01_BlendedGrove",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1481,7 +1588,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z04I01_BlendedGrove",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1513,7 +1623,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z04I01_BlendedGrove",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1545,7 +1658,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z04I01_BlendedGrove",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1577,7 +1693,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z04I01_BlendedGrove",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1609,7 +1728,10 @@
                 "m_cameraZoneName": "Krokotopia/KT_Selenopolis/Interiors/KT_Z04I01_BlendedGrove",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DS-DW-Standin-Nethellnax-01 instance"
+                ]
               }
             ]
           }

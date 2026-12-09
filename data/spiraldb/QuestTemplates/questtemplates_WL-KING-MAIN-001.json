@@ -80,7 +80,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z03_I01_KangaGuruShrine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Zolomon instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -112,7 +115,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z03_I01_KangaGuruShrine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Zolomon instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -131,11 +137,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 1593.678,
-                "m_cameraOffsetY": -9529.872,
+                "m_cameraOffsetX": 1826.04,
+                "m_cameraOffsetY": -9802.669,
                 "m_cameraOffsetZ": -816.76,
                 "m_pitch": 0.15,
-                "m_yaw": -2.22568,
+                "m_yaw": -2.672328,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -144,7 +150,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z03_I01_KangaGuruShrine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Zolomon instance"
+                ]
               }
             ]
           }
@@ -197,70 +206,6 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "Spiders of the Multiverse!",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Spider_Huntsman_A_MOB.dds",
-                "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Zolomon_WL-KING_003.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 0,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 2713.037,
-                "m_cameraOffsetY": -8314.995,
-                "m_cameraOffsetZ": -816.76,
-                "m_pitch": 0.15,
-                "m_yaw": -2.769701,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Wallaru/Interiors/WL_Z03_I01_KangaGuruShrine",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "",
-                "m_nameOverride": "Zolomon",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "Hunter's Web!",
-                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Spider_Huntsman_A_MOB.dds",
-                "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Zolomon_WL-KING_004.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 0,
-                "m_cameraName": "LOCATION",
-                "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 2713.037,
-                "m_cameraOffsetY": -8314.995,
-                "m_cameraOffsetZ": -816.76,
-                "m_pitch": 0.15,
-                "m_yaw": -2.769701,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": true,
-                "m_cameraZoneName": "Wallaru/Interiors/WL_Z03_I01_KangaGuruShrine",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 2
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "",
-                "m_nameOverride": "Zolomon",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
                 "m_dialog": "WizQst1889D8_00000011",
                 "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Spider_Huntsman_A_NPC.dds",
                 "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Zolomon_WL-KING_002.mp3",
@@ -269,11 +214,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 2713.037,
-                "m_cameraOffsetY": -8314.995,
+                "m_cameraOffsetX": 1826.04,
+                "m_cameraOffsetY": -9802.669,
                 "m_cameraOffsetZ": -816.76,
                 "m_pitch": 0.15,
-                "m_yaw": -2.769701,
+                "m_yaw": -2.672328,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -282,7 +227,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z03_I01_KangaGuruShrine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Zolomon instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -314,7 +262,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z03_I01_KangaGuruShrine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Zolomon instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -346,7 +297,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z03_I01_KangaGuruShrine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Zolomon instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -378,7 +332,10 @@
                 "m_cameraZoneName": "Wallaru/Interiors/WL_Z03_I01_KangaGuruShrine",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Zolomon instance"
+                ]
               }
             ]
           }

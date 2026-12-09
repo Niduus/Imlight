@@ -190,11 +190,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1402.919,
-                "m_cameraOffsetY": 1229.424,
-                "m_cameraOffsetZ": 161.954,
+                "m_cameraOffsetX": -443.452,
+                "m_cameraOffsetY": -1973.277,
+                "m_cameraOffsetZ": 161.977,
                 "m_pitch": 0.15,
-                "m_yaw": 0.89541,
+                "m_yaw": -0.400958,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -203,11 +203,14 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I05_ChiefsTent",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Mandar_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "LM-Standin-Mandar-06_Persona",
+                "m_personaName": "LM-Standin-Mandar_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -219,14 +222,14 @@
                 "m_soundFile": "",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1487514,
+                "m_actorTemplateID": 1521421,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 875.58,
-                "m_cameraOffsetY": 964.667,
-                "m_cameraOffsetZ": 161.954,
+                "m_cameraOffsetX": -14.475,
+                "m_cameraOffsetY": -3018.26,
+                "m_cameraOffsetZ": 161.992,
                 "m_pitch": 0.15,
-                "m_yaw": 2.481851,
+                "m_yaw": -0.71178,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -235,7 +238,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I05_ChiefsTent",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Mandar_01"
+                ]
               }
             ]
           }
@@ -343,11 +349,11 @@
                 "m_actorTemplateID": 1487513,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 968.134,
-                "m_cameraOffsetY": 1277.705,
-                "m_cameraOffsetZ": 162.008,
+                "m_cameraOffsetX": -14.475,
+                "m_cameraOffsetY": -3018.26,
+                "m_cameraOffsetZ": 161.992,
                 "m_pitch": 0.15,
-                "m_yaw": -0.566598,
+                "m_yaw": -0.71178,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -356,7 +362,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I05_ChiefsTent",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Mandar_01",
+                  "LM_Standin_Krull_03"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -375,11 +385,11 @@
                 "m_actorTemplateID": 1487537,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -749.615,
-                "m_cameraOffsetY": 2097.198,
-                "m_cameraOffsetZ": 161.958,
+                "m_cameraOffsetX": 501.549,
+                "m_cameraOffsetY": 1302.423,
+                "m_cameraOffsetZ": 161.975,
                 "m_pitch": 0.15,
-                "m_yaw": 0.287832,
+                "m_yaw": -0.934277,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -388,7 +398,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I05_ChiefsTent",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Mandar_01",
+                  "LM_Standin_Krull_03"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -407,11 +421,11 @@
                 "m_actorTemplateID": 1487513,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 968.134,
-                "m_cameraOffsetY": 1277.705,
-                "m_cameraOffsetZ": 162.008,
+                "m_cameraOffsetX": -14.475,
+                "m_cameraOffsetY": -3018.26,
+                "m_cameraOffsetZ": 161.992,
                 "m_pitch": 0.15,
-                "m_yaw": -0.566598,
+                "m_yaw": -0.71178,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -420,7 +434,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I05_ChiefsTent",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Mandar_01",
+                  "LM_Standin_Krull_03"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -439,11 +457,11 @@
                 "m_actorTemplateID": 1487537,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -749.615,
-                "m_cameraOffsetY": 2097.198,
-                "m_cameraOffsetZ": 161.958,
+                "m_cameraOffsetX": 501.549,
+                "m_cameraOffsetY": 1302.423,
+                "m_cameraOffsetZ": 161.975,
                 "m_pitch": 0.15,
-                "m_yaw": 0.287832,
+                "m_yaw": -0.934277,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -452,7 +470,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I05_ChiefsTent",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Mandar_01",
+                  "LM_Standin_Krull_03"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -471,11 +493,11 @@
                 "m_actorTemplateID": 1487513,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 968.134,
-                "m_cameraOffsetY": 1277.705,
-                "m_cameraOffsetZ": 162.008,
+                "m_cameraOffsetX": -14.475,
+                "m_cameraOffsetY": -3018.26,
+                "m_cameraOffsetZ": 161.992,
                 "m_pitch": 0.15,
-                "m_yaw": -0.566598,
+                "m_yaw": -0.71178,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -484,7 +506,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I05_ChiefsTent",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Mandar_01",
+                  "LM_Standin_Krull_03"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -503,11 +529,11 @@
                 "m_actorTemplateID": 1487513,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 968.134,
-                "m_cameraOffsetY": 1277.705,
-                "m_cameraOffsetZ": 162.008,
+                "m_cameraOffsetX": -14.475,
+                "m_cameraOffsetY": -3018.26,
+                "m_cameraOffsetZ": 161.992,
                 "m_pitch": 0.15,
-                "m_yaw": -0.566598,
+                "m_yaw": -0.71178,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -516,7 +542,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I05_ChiefsTent",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-Mandar_01",
+                  "LM_Standin_Krull_03"
+                ]
               }
             ]
           }

@@ -358,11 +358,11 @@
                 "m_actorTemplateID": 1562799,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 166.751,
-                "m_cameraOffsetY": -2442.837,
+                "m_cameraOffsetX": 15.216,
+                "m_cameraOffsetY": -2399.298,
                 "m_cameraOffsetZ": 178.928,
                 "m_pitch": 0.15,
-                "m_yaw": -2.58651,
+                "m_yaw": -3.137114,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -514,7 +514,10 @@
                 "m_cameraZoneName": "Wallaru/WL_Z05_Wobbegong_JT",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Wombat instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -533,11 +536,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 3947.574,
-                "m_cameraOffsetY": -7910.67,
-                "m_cameraOffsetZ": 359.836,
+                "m_cameraOffsetX": 3781.037,
+                "m_cameraOffsetY": -7794.375,
+                "m_cameraOffsetZ": 362.58,
                 "m_pitch": 0.15,
-                "m_yaw": 0.0,
+                "m_yaw": -0.665443,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -546,7 +549,10 @@
                 "m_cameraZoneName": "Wallaru/WL_Z05_Wobbegong_JT",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Wombat instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -578,7 +584,10 @@
                 "m_cameraZoneName": "Wallaru/WL_Z05_Wobbegong_JT",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Wombat instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -610,7 +619,10 @@
                 "m_cameraZoneName": "Wallaru/WL_Z05_Wobbegong_JT",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Wombat instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -642,7 +654,10 @@
                 "m_cameraZoneName": "Wallaru/WL_Z05_Wobbegong_JT",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Wombat instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -674,7 +689,10 @@
                 "m_cameraZoneName": "Wallaru/WL_Z05_Wobbegong_JT",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Wombat instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -706,7 +724,10 @@
                 "m_cameraZoneName": "Wallaru/WL_Z05_Wobbegong_JT",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Wombat instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -738,7 +759,10 @@
                 "m_cameraZoneName": "Wallaru/WL_Z05_Wobbegong_JT",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Wombat instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -770,7 +794,10 @@
                 "m_cameraZoneName": "Wallaru/WL_Z05_Wobbegong_JT",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Wombat instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -802,7 +829,10 @@
                 "m_cameraZoneName": "Wallaru/WL_Z05_Wobbegong_JT",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Wombat instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -834,7 +864,10 @@
                 "m_cameraZoneName": "Wallaru/WL_Z05_Wobbegong_JT",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Wombat instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -866,7 +899,10 @@
                 "m_cameraZoneName": "Wallaru/WL_Z05_Wobbegong_JT",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Wombat instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -898,7 +934,10 @@
                 "m_cameraZoneName": "Wallaru/WL_Z05_Wobbegong_JT",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Wombat instance"
+                ]
               }
             ]
           }

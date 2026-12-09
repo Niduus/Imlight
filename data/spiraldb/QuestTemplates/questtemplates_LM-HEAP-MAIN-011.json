@@ -92,7 +92,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-StandIn-Shadoe_01 instance",
+                  "LM_Standin_DogTracy_Tamarin"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -111,11 +115,11 @@
                 "m_actorTemplateID": 1487559,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 14097.512,
-                "m_cameraOffsetY": -4470.497,
-                "m_cameraOffsetZ": -1891.577,
+                "m_cameraOffsetX": 3481.197,
+                "m_cameraOffsetY": -98.494,
+                "m_cameraOffsetZ": -1304.001,
                 "m_pitch": 0.15,
-                "m_yaw": -0.552037,
+                "m_yaw": 0.056243,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -124,7 +128,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-StandIn-Shadoe_01 instance",
+                  "LM_Standin_DogTracy_Tamarin"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -156,7 +164,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-StandIn-Shadoe_01 instance",
+                  "LM_Standin_DogTracy_Tamarin"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -188,7 +200,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-StandIn-Shadoe_01 instance",
+                  "LM_Standin_DogTracy_Tamarin"
+                ]
               }
             ]
           }
@@ -898,7 +914,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_Wellspring",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_Room1"
+                ]
               }
             ]
           }
@@ -986,7 +1005,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z06_MonitoringStation",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_B_01"
+                ]
               }
             ]
           }
@@ -1193,7 +1215,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z06_MonitoringStation",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_B_02"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1225,7 +1250,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z06_MonitoringStation",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_B_02"
+                ]
               }
             ]
           }

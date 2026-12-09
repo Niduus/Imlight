@@ -502,7 +502,10 @@
                 "m_cameraZoneName": "Novus/NV_Z03_PuertoNuovo_MQ",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_StandIn_Monquistan_Guard_Arrest_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -534,7 +537,10 @@
                 "m_cameraZoneName": "Novus/NV_Z03_PuertoNuovo_MQ",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_StandIn_Monquistan_Guard_Arrest_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -566,7 +572,10 @@
                 "m_cameraZoneName": "Novus/NV_Z03_PuertoNuovo_MQ",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_StandIn_Monquistan_Guard_Arrest_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -598,7 +607,10 @@
                 "m_cameraZoneName": "Novus/NV_Z03_PuertoNuovo_MQ",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_StandIn_Monquistan_Guard_Arrest_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -630,7 +642,10 @@
                 "m_cameraZoneName": "Novus/NV_Z03_PuertoNuovo_MQ",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_StandIn_Monquistan_Guard_Arrest_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -662,7 +677,10 @@
                 "m_cameraZoneName": "Novus/NV_Z03_PuertoNuovo_MQ",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_StandIn_Monquistan_Guard_Arrest_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -694,7 +712,10 @@
                 "m_cameraZoneName": "Novus/NV_Z03_PuertoNuovo_MQ",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_StandIn_Monquistan_Guard_Arrest_01"
+                ]
               }
             ]
           }
@@ -884,7 +905,10 @@
                 "m_cameraZoneName": "Novus/NV_Z03_PuertoNuovo_MQ",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_MonqSoldier_Spider"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -916,7 +940,10 @@
                 "m_cameraZoneName": "Novus/NV_Z03_PuertoNuovo_MQ",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_MonqSoldier_Spider"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -948,7 +975,10 @@
                 "m_cameraZoneName": "Novus/NV_Z03_PuertoNuovo_MQ",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_MonqSoldier_Spider"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -980,7 +1010,10 @@
                 "m_cameraZoneName": "Novus/NV_Z03_PuertoNuovo_MQ",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_MonqSoldier_Spider"
+                ]
               }
             ]
           }

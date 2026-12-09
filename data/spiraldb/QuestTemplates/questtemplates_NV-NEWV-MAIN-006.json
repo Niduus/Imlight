@@ -425,11 +425,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 18808.432,
-                "m_cameraOffsetY": -7002.354,
+                "m_cameraOffsetX": 18719.849,
+                "m_cameraOffsetY": -7290.694,
                 "m_cameraOffsetZ": 146.0,
                 "m_pitch": 0.15,
-                "m_yaw": -2.432409,
+                "m_yaw": -0.435837,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -438,7 +438,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_I07_Ship",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-DogOfWar instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -457,11 +460,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 18808.432,
-                "m_cameraOffsetY": -7002.354,
+                "m_cameraOffsetX": 18719.849,
+                "m_cameraOffsetY": -7290.694,
                 "m_cameraOffsetZ": 146.0,
                 "m_pitch": 0.15,
-                "m_yaw": -2.432409,
+                "m_yaw": -0.435837,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -470,7 +473,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_I07_Ship",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-DogOfWar instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -489,11 +495,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 18808.432,
-                "m_cameraOffsetY": -7002.354,
+                "m_cameraOffsetX": 18719.849,
+                "m_cameraOffsetY": -7290.694,
                 "m_cameraOffsetZ": 146.0,
                 "m_pitch": 0.15,
-                "m_yaw": -2.432409,
+                "m_yaw": -0.435837,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -502,7 +508,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_I07_Ship",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-DogOfWar instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -521,11 +530,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 18808.432,
-                "m_cameraOffsetY": -7002.354,
+                "m_cameraOffsetX": 18719.849,
+                "m_cameraOffsetY": -7290.694,
                 "m_cameraOffsetZ": 146.0,
                 "m_pitch": 0.15,
-                "m_yaw": -2.432409,
+                "m_yaw": -0.435837,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -534,7 +543,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_I07_Ship",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-DogOfWar instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -553,11 +565,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 18808.432,
-                "m_cameraOffsetY": -7002.354,
+                "m_cameraOffsetX": 18719.849,
+                "m_cameraOffsetY": -7290.694,
                 "m_cameraOffsetZ": 146.0,
                 "m_pitch": 0.15,
-                "m_yaw": -2.432409,
+                "m_yaw": -0.435837,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -566,7 +578,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_I07_Ship",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-DogOfWar instance"
+                ]
               }
             ]
           }
@@ -631,11 +646,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 18489.402,
-                "m_cameraOffsetY": -7481.573,
+                "m_cameraOffsetX": 18719.849,
+                "m_cameraOffsetY": -7290.694,
                 "m_cameraOffsetZ": 146.0,
                 "m_pitch": 0.15,
-                "m_yaw": 0.465522,
+                "m_yaw": -0.435837,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -644,7 +659,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_I07_Ship",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-DogOfWar instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -663,11 +681,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 18489.402,
-                "m_cameraOffsetY": -7481.573,
+                "m_cameraOffsetX": 18719.849,
+                "m_cameraOffsetY": -7290.694,
                 "m_cameraOffsetZ": 146.0,
                 "m_pitch": 0.15,
-                "m_yaw": 0.465522,
+                "m_yaw": -0.435837,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -676,7 +694,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_I07_Ship",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-DogOfWar instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -695,11 +716,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 18489.402,
-                "m_cameraOffsetY": -7481.573,
+                "m_cameraOffsetX": 18719.849,
+                "m_cameraOffsetY": -7290.694,
                 "m_cameraOffsetZ": 146.0,
                 "m_pitch": 0.15,
-                "m_yaw": 0.465522,
+                "m_yaw": -0.435837,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -708,7 +729,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z04_I07_Ship",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV-Standin-DogOfWar instance"
+                ]
               }
             ]
           }

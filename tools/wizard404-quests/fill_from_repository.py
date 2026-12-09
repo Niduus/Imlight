@@ -397,15 +397,31 @@ class World:
         # A speaker the room has only as the game's stand-in for its scene: Edie in the Supply Store is WL-StandIn-Edie.
         stand_ins = collections.defaultdict(list)
         for o in objects:
-            m = re.search(r"stand-?in-(.+?)(?:-?\d+)?(?: instance)?$", o["Tag"], re.I)
+            m = re.search(r"stand-?in[-_](.+?)(?:[-_]?room)?(?:[-_]?\d+)?(?: instance)?$", o["Tag"], re.I)
             if m:
                 stand_ins[norm(m.group(1))].append(o)
         def own(e):
-            if by_tid.get(e.get("m_actorTemplateID") or 0):
-                return by_tid[e["m_actorTemplateID"]]
+            # The speaker's copies and stand-ins in the room; the one nearest the step is filmed. Krokodile Dundara
+            # stands in the Tunnel's first room, and as WL-StandIn-KrokodileDundara-Room02 beside the second room's fight.
+            return by_tid.get(e.get("m_actorTemplateID") or 0, []) + stand_in_of(e)
+        def stand_in_of(e):
             obj = re.sub(r"_Persona$", "", e.get("m_personaName") or "")
-            return stand_ins.get(norm(self.npc_name.get(obj) or self.npc_name.get(obj.replace("_", "-")) or "-"), [])
-        placed_speakers = [x for e in entries for x in own(e)]
+            # A line with no NPC of ours keeps the wiki's speaker in its name override: "Kangaroo Bushwacker (A)".
+            name = norm(self.npc_name.get(obj) or self.npc_name.get(obj.replace("_", "-"))
+                        or re.sub(r"\(.*?\)", "", e.get("m_nameOverride") or ""))
+            if not name:
+                return []
+            if name in stand_ins:
+                return stand_ins[name]
+            # A stand-in named shorter or longer than the speaker: WL-StandIn-Kangaroo-Room02 for the Kangaroo Bushwacker.
+            close = [k for k in stand_ins if len(k) >= 4 and (k in name or name in k)]
+            return stand_ins[close[0]] if len(close) == 1 else []
+        filmed = {id(e): nearest(own(e)) for e in entries}
+        placed_speakers = [o for o in filmed.values() if o is not None]
+        # The game shows a stand-in only while a line lists it, and takes it away after (m_npcStandInList, by its zone
+        # tag): Matilda Collie stood nowhere in the Boomerang Depot while she spoke. Every line lists the stand-ins the
+        # scene films, so they stay for the whole talk; another room's stand-ins stay away.
+        shown = sorted({x["Tag"] for x in placed_speakers if re.search(r"stand-?in", x["Tag"], re.I)})
 
         scene = None  # (object, filmed from the spot)
         tags = {norm(t.replace(" instance", "")) for t in (goal or {}).get("m_clientTags") or []}
@@ -416,9 +432,13 @@ class World:
                       and ((goal or {}).get("m_goalType", "").startswith("GOAL_TYPE_BOUNTY") or (spot and d2(o, spot) < 1500 ** 2))]
             scene = nearest(sigils)
 
+        # The one talked to is filmed too: the game has no talk camera, only the shots the game's own quests carry (up to Empyrea).
+        # The server moves a shot onto the copy standing by the wizard (TalkCamera), so another spot of the same NPC is
+        # never filmed (Sandiago, Krokodile Dundara, MoMi 2026-12-09).
+
         aimed = 0
         for e in entries:
-            o = nearest(own(e))
+            o = filmed[id(e)]
             person = o is not None
             if o is None:
                 o = scene or nearest(placed_speakers)
@@ -443,6 +463,8 @@ class World:
                       "m_cameraZoneName": zone, "m_duration": 0, "m_delay": 0,
                       # 2, as every named cinematic camera of the game has: 1 left the wizard standing in the shot.
                       "m_cameraHidePlayers": 2})
+            if shown:
+                e["m_npcStandInList"] = sorted(set(e.get("m_npcStandInList") or []) | set(shown))
             aimed += 1
         return aimed
 
@@ -528,6 +550,19 @@ def wiki_kind(g):
     if "location" in icon or "sigil" in icon or "tower" in icon or (PLACE.match(verb) and not re.search(r"art quest|item", icon)):
         return "WAYPOINT"
     return "USAGE"
+
+
+USE = re.compile(r"^\s*(use|click|interact|activate|pull|push|turn|open|ring|light|press|pump|fill|search|inspect|examine|read|check)\b", re.I)
+
+
+def used_object(world, zone, target):
+    """The one placed object in the zone named for the target ("Water Pump" -> WL-OUT-WaterPump instance), stand-ins left out."""
+    want = norm(target)
+    if len(want) < 4 or not zone:
+        return ""
+    tags = {o["Tag"] for o in world.zone_objects.get(zone, [])
+            if o.get("Tag") and not re.search(r"stand-?in", o["Tag"], re.I) and want in norm(o["Tag"])}
+    return tags.pop() if len(tags) == 1 else ""
 
 
 def our_kind(goal):
@@ -777,6 +812,11 @@ def place_dialogue(sections, steps, kinds):
         ctx, lines = sec["context"], [l for l in sec["lines"] if l["text"] and l["text"] != "Unknown"]
         if not lines or re.search(r"tutorial tip|hint", ctx, re.I):
             continue
+        # Not a step's lines: what an NPC says when talked to again ("Optional dialogue when talking to Deirdre Madden
+        # again"), and a boss's battle lines ("Cheat voicelines when fighting Imogen Nightgrove"). 1134 optional and 43
+        # cheat sections were said at a step's end, and pushed the sections after them a step on.
+        if re.match(r"\s*(?:optional dialogue|cheat\b)", ctx, re.I):
+            continue
         low = ctx.lower()
         if first:
             first = False
@@ -804,7 +844,13 @@ def place_dialogue(sections, steps, kinds):
             # entering the First Tower" are both the wiki's one "Go To First Tower", not the Second Tower after it.
             near = [i for i in range(max(cursor - 1, 0), len(steps)) if kinds[i] != "PERSONA" and stems(steps[i]["text"]) & cw]
             # On a tie the step after the last one placed: a new section is usually the next moment.
-            target = max(near, key=lambda i: (len(stems(steps[i]["text"]) & cw), i >= cursor, -i), default=None)
+            # A fight said a fight step first, an exploring said a step that is not one: "After defeating Goannas in the
+            # first room of Krokodile Dundara's Secret Tunnel" shares more words with the next "Explore Krokodile Dundara's
+            # Tunnel" than with its "Defeat Goanna", and every later room's lines played a room late (A Tun of Tunnel Trouble).
+            fight = re.search(r"\b(?:defeat|beat|fight|battl|vanquish)", low)
+            wander = re.search(r"\b(?:explor|enter|arriv|reach|going to|approach)", low)
+            fits = lambda i: (kinds[i].startswith("BOUNTY") if fight else not kinds[i].startswith("BOUNTY") if wander else True)
+            target = max(near, key=lambda i: (fits(i), len(stems(steps[i]["text"]) & cw), i >= cursor, -i), default=None)
             if target is None:
                 target = next((i for i in range(cursor, len(steps)) if kinds[i] != "PERSONA"), None)
             if target is not None and re.search(r"complet|finish", low) and target >= len(steps) - 1:
@@ -857,8 +903,17 @@ def pair_steps(steps, ours, world, strings):
     pos = {id(g): k for k, g in enumerate(ours)}
     bounds = [(-1, -1)] + [(i, pos[id(g)]) for i, g in anchors] + [(len(steps), len(ours))]
     for (wi, oi), (wj, oj) in zip(bounds, bounds[1:]):
-        for w, o in zip(range(wi + 1, wj), range(oi + 1, oj)):
+        free = list(range(oi + 1, oj))
+        for n, w in enumerate(range(wi + 1, wj)):
+            # A step of the same kind first, keeping the order: in Another Day, Another Ambush the wiki's "Defeat Kangaroo
+            # Bushwacker" took our go-to "enter the Alley" by place, and the Alley's lines played a step early.
+            left = len(range(w + 1, wj))  # wiki steps still to pair after this one
+            same = [o for o in free[:len(free) - left] if our_kind(ours[o]) == wiki_kind(steps[w])] if free else []
+            o = same[0] if same else (free[0] if free else None)
+            if o is None:
+                break
             mapping[w] = ours[o]
+            free = [x for x in free if x > o]
     return mapping
 
 
@@ -891,6 +946,22 @@ def fill(quest, page, world, strings):
     placed, ctx_of = place_dialogue(page["dialogue"], steps, kinds)
     parts = placed.pop("parts", {})
     mapping = pair_steps(steps, ours, world, strings)
+    # The wiki's "Use Water Pump" where ours goes to a place ("Go To Outback", Wizard404's copy of What a Crock... Hunter):
+    # a use step on the one object of that name standing in the step's zone (MoMi, 2026-12-09).
+    for i, g in list(mapping.items()):
+        if kinds[i] == "USAGE" and our_kind(g) == "WAYPOINT" and (USE.match(steps[i]["verb"]) or steps[i]["icon"].lower().startswith("art use")):
+            tag = used_object(world, g.get("m_destinationZone") or g.get("m_zoneTag") or "", steps[i]["target"])
+            if tag:
+                was = f"{g['m_goalName']} (go to {g.get('m_zoneTag') or g.get('m_destinationZone')})"
+                for k in ("m_zoneEntry", "m_zoneTag", "m_proximityTag", "m_zoneExit"):
+                    g.pop(k, None)
+                g.update({"$type": T.format(convert.GOAL_CLASS["GOAL_TYPE_USAGE"]), "m_goalType": "GOAL_TYPE_USAGE",
+                          "m_goalTitle": strings.goal_title.get(norm(steps[i]["verb"])) or "WizardQuestGoals_UseItem",
+                          "m_clientTags": [tag], "m_autoQualify": True, "m_itemAdjectives": [], "m_itemTotal": steps[i].get("count") or 1,
+                          "m_displayImage1": image(world, steps[i]["icon"]) or g.get("m_displayImage1", "")})
+                g["m_tallyCounter"]["m_descriptor"] = steps[i]["target"]
+                g["m_tallyCounter"]["m_count"] = steps[i].get("count") or 1
+                changes.append(f"step {was} is the wiki's '{steps[i]['text']}': a use step on {tag}")
     grow = len(steps) > len(ours)
     run = repeated_run(steps)
     if grow and run:
@@ -996,6 +1067,15 @@ def fill(quest, page, world, strings):
         for b, sec in zip(followers, moved):
             spread.append((b, sec))
             changes.append(f"dialog for wiki step {where + 1} ({len(sec)} lines) said at our step '{b['m_goalName']}' after it")
+    def step_spot(holder, zone):
+        # "Goal 3", or "3_WizardQuestGoals00000208": A Tun of Tunnel Trouble's step 3 is done in its volume
+        # WL-HOPE-ENC-001-Goal03, by the second room's fight, not at the Tunnel's door.
+        number = re.match(r"Goal\s*(\d+)", holder["m_goalName"]) or re.match(r"(\d+)_", holder["m_goalName"])
+        by_number = next((at for (z, v), at in world.volume_at.items() if z == zone and code in v and number
+                          and goal_number(v) == int(number.group(1))), None)
+        return world.volume_at.get((zone, holder.get("m_proximityTag") or "")) or by_number or (
+            world.start_at.get(zone) if holder.get("m_goalType") == "GOAL_TYPE_WAYPOINT" else None)
+
     for where, lines in list(placed.items()) + [(b, sec) for b, sec in spread]:
         if not lines:
             continue
@@ -1018,11 +1098,13 @@ def fill(quest, page, world, strings):
         if holder is not quest:  # said where the step completes: its speakers there, in that room
             zone = holder.get("m_zoneTag") or holder.get("m_destinationZone") or ""
             # The step's spot; a step done on entering the zone happens where the player comes in.
-            number = re.match(r"Goal\s*(\d+)", holder["m_goalName"])
-            by_number = next((at for (z, v), at in world.volume_at.items() if z == zone and code in v and number
-                              and goal_number(v) == int(number.group(1))), None)
-            spot = world.volume_at.get((zone, holder.get("m_proximityTag") or "")) or by_number or (
-                world.start_at.get(zone) if holder.get("m_goalType") == "GOAL_TYPE_WAYPOINT" else None)
+            spot = step_spot(holder, zone)
+            if spot is None and holder.get("m_goalType", "").startswith("GOAL_TYPE_BOUNTY"):
+                # A fight has no spot of its own: it is where the step before it in this zone took the wizard. Else A Tun
+                # of Tunnel Trouble's third-room fight filmed Krokodile Dundara by the Tunnel's door.
+                k = next((n for n, b in enumerate(built) if b is holder), 0)
+                spot = next((step_spot(b, zone) for b in reversed(built[:k]) if (b.get("m_zoneTag") or b.get("m_destinationZone")) == zone
+                             and step_spot(b, zone) is not None), None)
             moved = world.room_copies(entries, zone, spot)
             if moved:
                 changes.append(f"dialog at '{holder['m_goalName']}': {moved} lines spoken by the copies standing there")
@@ -1051,6 +1133,19 @@ def fill(quest, page, world, strings):
         quest["m_startGoals"] = names[:1]
         quest["m_goalLogic"] = [{"m_goalsAND": [n], "m_goalsOR": [], "m_goalsToAdd": names[k + 1:k + 2],
                                  "m_completeQuest": k == len(names) - 1, "m_requiredORCount": 1} for k, n in enumerate(names)]
+
+    # The quest before this one, where the wiki says so on both pages (this one's "previous", that one's "next") and ours
+    # names another: Up in the Sky, It's a Bird! asked for Hope Springs' The Only Way Out is Under, where the wiki has the
+    # Outback's quest before it. It started with Kingsland's first quest, and the wizard had two main quests at once.
+    if "Main" in (page.get("type") or ""):
+        by_title = world.page_by_title
+        agreed = [by_title[t]["code"] for t in page.get("prev") or []
+                  if t in by_title and page["title"] in (by_title[t].get("next") or [])]
+        reqs = [r for r in ((quest.get("m_requirements") or {}).get("m_requirements") or [])
+                if r.get("m_questName") and r.get("m_entryName") == "Complete"]
+        if len(agreed) == 1 and len(reqs) == 1 and reqs[0]["m_questName"] != agreed[0]:
+            changes.append(f"comes after {agreed[0]}, as the wiki says on both quests' pages (was after {reqs[0]['m_questName']})")
+            reqs[0]["m_questName"] = agreed[0]
     return quest, problems, changes
 
 
@@ -1077,6 +1172,7 @@ def main():
     log(f"  {len(game_quests)} quests come from the game's own files; {len(pages)} left to fill")
     convert.NPCS = convert.Npcs(args.server, [])
     world = World(args.server, strings, args.game)
+    world.page_by_title = {p["title"]: p for p in every}
     right, wrong = World(args.server, strings, args.game).infer_voices(every, strings, hide=0.3)
     log(f"  voice numbering check: {right} of {right + wrong} known lines hidden and guessed back right")
     world.infer_voices(every, strings)

@@ -58,11 +58,11 @@
                 "m_actorTemplateID": 1521414,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 86.063,
-                "m_cameraOffsetY": -3529.021,
-                "m_cameraOffsetZ": -535.369,
+                "m_cameraOffsetX": -29.097,
+                "m_cameraOffsetY": 235.115,
+                "m_cameraOffsetZ": 331.902,
                 "m_pitch": 0.15,
-                "m_yaw": 0.250022,
+                "m_yaw": -0.049991,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -71,7 +71,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z00_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-StandIn-StallionQuartermane instance",
+                  "LM_Standin_Dasein_03 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -103,7 +107,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z00_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-StandIn-StallionQuartermane instance",
+                  "LM_Standin_Dasein_03 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -122,11 +130,11 @@
                 "m_actorTemplateID": 1521414,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 86.063,
-                "m_cameraOffsetY": -3529.021,
-                "m_cameraOffsetZ": -535.369,
+                "m_cameraOffsetX": -29.097,
+                "m_cameraOffsetY": 235.115,
+                "m_cameraOffsetZ": 331.902,
                 "m_pitch": 0.15,
-                "m_yaw": 0.250022,
+                "m_yaw": -0.049991,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -135,7 +143,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z00_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-StandIn-StallionQuartermane instance",
+                  "LM_Standin_Dasein_03 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -154,11 +166,11 @@
                 "m_actorTemplateID": 1521414,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 86.063,
-                "m_cameraOffsetY": -3529.021,
-                "m_cameraOffsetZ": -535.369,
+                "m_cameraOffsetX": -29.097,
+                "m_cameraOffsetY": 235.115,
+                "m_cameraOffsetZ": 331.902,
                 "m_pitch": 0.15,
-                "m_yaw": 0.250022,
+                "m_yaw": -0.049991,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -167,7 +179,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z00_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-StandIn-StallionQuartermane instance",
+                  "LM_Standin_Dasein_03 instance"
+                ]
               }
             ]
           }
@@ -236,7 +252,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z00_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_03 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -268,7 +287,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z00_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_03 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -300,7 +322,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z00_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_03 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -332,7 +357,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z00_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_03 instance"
+                ]
               }
             ]
           }
@@ -410,7 +438,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I07_HallofHeroesOuter",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_B_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -442,7 +473,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I07_HallofHeroesOuter",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_B_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -474,7 +508,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I07_HallofHeroesOuter",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_B_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -506,7 +543,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I07_HallofHeroesOuter",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_B_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -538,7 +578,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z00_I07_HallofHeroesOuter",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_B_01"
+                ]
               }
             ]
           }
@@ -614,7 +657,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z01_WildLands",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_SearchingForUrsai"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -646,7 +692,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z01_WildLands",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_SearchingForUrsai"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -678,7 +727,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z01_WildLands",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_SearchingForUrsai"
+                ]
               }
             ]
           }

@@ -491,11 +491,11 @@
                 "m_actorTemplateID": 1452087,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 41.635,
-                "m_cameraOffsetY": 1178.101,
-                "m_cameraOffsetZ": 352.132,
+                "m_cameraOffsetX": -12.591,
+                "m_cameraOffsetY": 999.35,
+                "m_cameraOffsetZ": 149.058,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": -2.564311,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -504,7 +504,10 @@
                 "m_cameraZoneName": "Arcanum/AR_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-OldOne-NoHat_Sybil"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -523,11 +526,11 @@
                 "m_actorTemplateID": 1452087,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 41.635,
-                "m_cameraOffsetY": 1178.101,
-                "m_cameraOffsetZ": 352.132,
+                "m_cameraOffsetX": -12.591,
+                "m_cameraOffsetY": 999.35,
+                "m_cameraOffsetZ": 149.058,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": -2.564311,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -536,7 +539,10 @@
                 "m_cameraZoneName": "Arcanum/AR_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-OldOne-NoHat_Sybil"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -555,11 +561,11 @@
                 "m_actorTemplateID": 1452087,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 41.635,
-                "m_cameraOffsetY": 1178.101,
-                "m_cameraOffsetZ": 352.132,
+                "m_cameraOffsetX": -12.591,
+                "m_cameraOffsetY": 999.35,
+                "m_cameraOffsetZ": 149.058,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": -2.564311,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -568,7 +574,10 @@
                 "m_cameraZoneName": "Arcanum/AR_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-OldOne-NoHat_Sybil"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -587,11 +596,11 @@
                 "m_actorTemplateID": 1452087,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 41.635,
-                "m_cameraOffsetY": 1178.101,
-                "m_cameraOffsetZ": 352.132,
+                "m_cameraOffsetX": -12.591,
+                "m_cameraOffsetY": 999.35,
+                "m_cameraOffsetZ": 149.058,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": -2.564311,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -600,7 +609,10 @@
                 "m_cameraZoneName": "Arcanum/AR_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-OldOne-NoHat_Sybil"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -619,11 +631,11 @@
                 "m_actorTemplateID": 1452087,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 41.635,
-                "m_cameraOffsetY": 1178.101,
-                "m_cameraOffsetZ": 352.132,
+                "m_cameraOffsetX": -12.591,
+                "m_cameraOffsetY": 999.35,
+                "m_cameraOffsetZ": 149.058,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": -2.564311,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -632,7 +644,10 @@
                 "m_cameraZoneName": "Arcanum/AR_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-OldOne-NoHat_Sybil"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -651,11 +666,11 @@
                 "m_actorTemplateID": 1452087,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 41.635,
-                "m_cameraOffsetY": 1178.101,
-                "m_cameraOffsetZ": 352.132,
+                "m_cameraOffsetX": -12.591,
+                "m_cameraOffsetY": 999.35,
+                "m_cameraOffsetZ": 149.058,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": -2.564311,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -664,7 +679,10 @@
                 "m_cameraZoneName": "Arcanum/AR_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-OldOne-NoHat_Sybil"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -683,11 +701,11 @@
                 "m_actorTemplateID": 1452087,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 41.635,
-                "m_cameraOffsetY": 1178.101,
-                "m_cameraOffsetZ": 352.132,
+                "m_cameraOffsetX": -12.591,
+                "m_cameraOffsetY": 999.35,
+                "m_cameraOffsetZ": 149.058,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": -2.564311,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -696,7 +714,10 @@
                 "m_cameraZoneName": "Arcanum/AR_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-OldOne-NoHat_Sybil"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -715,11 +736,11 @@
                 "m_actorTemplateID": 1452087,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 41.635,
-                "m_cameraOffsetY": 1178.101,
-                "m_cameraOffsetZ": 352.132,
+                "m_cameraOffsetX": -12.591,
+                "m_cameraOffsetY": 999.35,
+                "m_cameraOffsetZ": 149.058,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": -2.564311,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -728,7 +749,10 @@
                 "m_cameraZoneName": "Arcanum/AR_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-OldOne-NoHat_Sybil"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -747,11 +771,11 @@
                 "m_actorTemplateID": 1452087,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 41.635,
-                "m_cameraOffsetY": 1178.101,
-                "m_cameraOffsetZ": 352.132,
+                "m_cameraOffsetX": -12.591,
+                "m_cameraOffsetY": 999.35,
+                "m_cameraOffsetZ": 149.058,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": -2.564311,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -760,7 +784,10 @@
                 "m_cameraZoneName": "Arcanum/AR_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AR-StandIn-OldOne-NoHat_Sybil"
+                ]
               }
             ]
           }
@@ -876,11 +903,11 @@
                 "m_actorTemplateID": 1452087,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -290.239,
-                "m_cameraOffsetY": 634.215,
+                "m_cameraOffsetX": -87.446,
+                "m_cameraOffsetY": 528.017,
                 "m_cameraOffsetZ": 160.5,
                 "m_pitch": 0.15,
-                "m_yaw": 0.888133,
+                "m_yaw": 0.076682,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -908,11 +935,11 @@
                 "m_actorTemplateID": 1452087,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -290.239,
-                "m_cameraOffsetY": 634.215,
+                "m_cameraOffsetX": -87.446,
+                "m_cameraOffsetY": 528.017,
                 "m_cameraOffsetZ": 160.5,
                 "m_pitch": 0.15,
-                "m_yaw": 0.888133,
+                "m_yaw": 0.076682,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -940,11 +967,11 @@
                 "m_actorTemplateID": 1452087,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -290.239,
-                "m_cameraOffsetY": 634.215,
+                "m_cameraOffsetX": -87.446,
+                "m_cameraOffsetY": 528.017,
                 "m_cameraOffsetZ": 160.5,
                 "m_pitch": 0.15,
-                "m_yaw": 0.888133,
+                "m_yaw": 0.076682,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -972,11 +999,11 @@
                 "m_actorTemplateID": 1452087,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -290.239,
-                "m_cameraOffsetY": 634.215,
+                "m_cameraOffsetX": -87.446,
+                "m_cameraOffsetY": 528.017,
                 "m_cameraOffsetZ": 160.5,
                 "m_pitch": 0.15,
-                "m_yaw": 0.888133,
+                "m_yaw": 0.076682,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1004,11 +1031,11 @@
                 "m_actorTemplateID": 1452087,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -290.239,
-                "m_cameraOffsetY": 634.215,
+                "m_cameraOffsetX": -87.446,
+                "m_cameraOffsetY": 528.017,
                 "m_cameraOffsetZ": 160.5,
                 "m_pitch": 0.15,
-                "m_yaw": 0.888133,
+                "m_yaw": 0.076682,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1036,11 +1063,11 @@
                 "m_actorTemplateID": 1575100,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -290.239,
-                "m_cameraOffsetY": 634.215,
+                "m_cameraOffsetX": -87.446,
+                "m_cameraOffsetY": 528.017,
                 "m_cameraOffsetZ": 160.5,
                 "m_pitch": 0.15,
-                "m_yaw": 0.888133,
+                "m_yaw": 0.076682,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1068,11 +1095,11 @@
                 "m_actorTemplateID": 1575100,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -290.239,
-                "m_cameraOffsetY": 634.215,
+                "m_cameraOffsetX": -87.446,
+                "m_cameraOffsetY": 528.017,
                 "m_cameraOffsetZ": 160.5,
                 "m_pitch": 0.15,
-                "m_yaw": 0.888133,
+                "m_yaw": 0.076682,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,

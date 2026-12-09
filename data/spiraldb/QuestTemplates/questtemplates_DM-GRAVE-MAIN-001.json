@@ -83,11 +83,11 @@
                 "m_actorTemplateID": 1675660,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -191.757,
-                "m_cameraOffsetY": 1894.934,
-                "m_cameraOffsetZ": 160.301,
+                "m_cameraOffsetX": 129.54,
+                "m_cameraOffsetY": -374.728,
+                "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 2.948155,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -96,7 +96,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z01I01_FangAndClawInn",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-JacksonDaytona_02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -115,11 +118,11 @@
                 "m_actorTemplateID": 1675660,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -191.757,
-                "m_cameraOffsetY": 1894.934,
-                "m_cameraOffsetZ": 160.301,
+                "m_cameraOffsetX": 129.54,
+                "m_cameraOffsetY": -374.728,
+                "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 2.948155,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -128,7 +131,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z01I01_FangAndClawInn",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-JacksonDaytona_02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -147,11 +153,11 @@
                 "m_actorTemplateID": 1675660,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -191.757,
-                "m_cameraOffsetY": 1894.934,
-                "m_cameraOffsetZ": 160.301,
+                "m_cameraOffsetX": 129.54,
+                "m_cameraOffsetY": -374.728,
+                "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 2.948155,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -160,7 +166,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z01I01_FangAndClawInn",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-JacksonDaytona_02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -179,11 +188,11 @@
                 "m_actorTemplateID": 1675660,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -191.757,
-                "m_cameraOffsetY": 1894.934,
-                "m_cameraOffsetZ": 160.301,
+                "m_cameraOffsetX": 129.54,
+                "m_cameraOffsetY": -374.728,
+                "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 2.948155,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -192,7 +201,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z01I01_FangAndClawInn",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-JacksonDaytona_02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -224,7 +236,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z01I01_FangAndClawInn",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-JacksonDaytona_02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -243,11 +258,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1706.059,
-                "m_cameraOffsetY": 726.012,
+                "m_cameraOffsetX": 129.54,
+                "m_cameraOffsetY": -374.728,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -1.974774,
+                "m_yaw": 2.948155,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -256,7 +271,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z01I01_FangAndClawInn",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-JacksonDaytona_02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -275,11 +293,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1706.059,
-                "m_cameraOffsetY": 726.012,
+                "m_cameraOffsetX": 129.54,
+                "m_cameraOffsetY": -374.728,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -1.974774,
+                "m_yaw": 2.948155,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -288,7 +306,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z01I01_FangAndClawInn",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-JacksonDaytona_02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -307,11 +328,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1706.059,
-                "m_cameraOffsetY": 726.012,
+                "m_cameraOffsetX": 129.54,
+                "m_cameraOffsetY": -374.728,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -1.974774,
+                "m_yaw": 2.948155,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -320,7 +341,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z01I01_FangAndClawInn",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-JacksonDaytona_02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -339,11 +363,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -1706.059,
-                "m_cameraOffsetY": 726.012,
+                "m_cameraOffsetX": 129.54,
+                "m_cameraOffsetY": -374.728,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -1.974774,
+                "m_yaw": 2.948155,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -352,7 +376,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z01I01_FangAndClawInn",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-JacksonDaytona_02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -371,11 +398,11 @@
                 "m_actorTemplateID": 1675660,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -191.757,
-                "m_cameraOffsetY": 1894.934,
-                "m_cameraOffsetZ": 160.301,
+                "m_cameraOffsetX": 129.54,
+                "m_cameraOffsetY": -374.728,
+                "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 2.948155,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -384,7 +411,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z01I01_FangAndClawInn",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-JacksonDaytona_02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -416,7 +446,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z01I01_FangAndClawInn",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-JacksonDaytona_02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -448,7 +481,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z01I01_FangAndClawInn",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-JacksonDaytona_02 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -480,7 +516,10 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z01I01_FangAndClawInn",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-JacksonDaytona_02 instance"
+                ]
               }
             ]
           }
@@ -677,11 +716,11 @@
                 "m_actorTemplateID": 1704023,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -13768.065,
-                "m_cameraOffsetY": 9220.188,
+                "m_cameraOffsetX": -11239.73,
+                "m_cameraOffsetY": 8313.916,
                 "m_cameraOffsetZ": 192.0,
                 "m_pitch": 0.15,
-                "m_yaw": 0.095646,
+                "m_yaw": 0.0,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -690,7 +729,10 @@
                 "m_cameraZoneName": "Darkmoor/DM_Z01_Graveholm",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-LordArthurEaston_01 instance"
+                ]
               }
             ]
           }

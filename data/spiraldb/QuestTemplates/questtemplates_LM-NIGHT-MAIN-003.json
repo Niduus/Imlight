@@ -76,7 +76,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_ThomasCrane_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -108,7 +111,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_ThomasCrane_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -140,7 +146,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_ThomasCrane_01"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -172,7 +181,10 @@
                 "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_ThomasCrane_01"
+                ]
               }
             ]
           }
@@ -241,7 +253,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_StandIn_Solomon_Watchman_01",
+                  "LM_Standin_Dasein_04_Rinos"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -273,7 +289,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_StandIn_Solomon_Watchman_01",
+                  "LM_Standin_Dasein_04_Rinos"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -305,7 +325,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_StandIn_Solomon_Watchman_01",
+                  "LM_Standin_Dasein_04_Rinos"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -337,7 +361,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_StandIn_Solomon_Watchman_01",
+                  "LM_Standin_Dasein_04_Rinos"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -369,7 +397,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_StandIn_Solomon_Watchman_01",
+                  "LM_Standin_Dasein_04_Rinos"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -401,7 +433,11 @@
                 "m_cameraZoneName": "Lemuria/LM_Z03_NightForest",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_StandIn_Solomon_Watchman_01",
+                  "LM_Standin_Dasein_04_Rinos"
+                ]
               }
             ]
           }

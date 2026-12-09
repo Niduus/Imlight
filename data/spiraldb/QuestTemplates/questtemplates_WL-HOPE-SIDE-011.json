@@ -1901,11 +1901,11 @@
                 "m_actorTemplateID": 1594324,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -3981.076,
-                "m_cameraOffsetY": 16412.24,
-                "m_cameraOffsetZ": 195.822,
+                "m_cameraOffsetX": 210.149,
+                "m_cameraOffsetY": 14530.144,
+                "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.394006,
+                "m_yaw": 3.047019,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1914,7 +1914,10 @@
                 "m_cameraZoneName": "Wallaru/WL_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Furryosa instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1946,7 +1949,10 @@
                 "m_cameraZoneName": "Wallaru/WL_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Furryosa instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1978,7 +1984,10 @@
                 "m_cameraZoneName": "Wallaru/WL_Z01_Hub",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Furryosa instance"
+                ]
               }
             ]
           }

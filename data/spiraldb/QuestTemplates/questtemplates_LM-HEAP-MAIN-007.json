@@ -80,7 +80,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_MooCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_EarnestBovine_01",
+                  "LM_Standin_Shadoe_Room1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -99,11 +103,11 @@
                 "m_actorTemplateID": 1487556,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 614.987,
-                "m_cameraOffsetY": 6358.686,
-                "m_cameraOffsetZ": 161.256,
+                "m_cameraOffsetX": -33.874,
+                "m_cameraOffsetY": 395.192,
+                "m_cameraOffsetZ": 161.713,
                 "m_pitch": 0.15,
-                "m_yaw": -0.763251,
+                "m_yaw": -2.716345,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -112,7 +116,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_MooCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_EarnestBovine_01",
+                  "LM_Standin_Shadoe_Room1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -144,7 +152,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_MooCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_EarnestBovine_01",
+                  "LM_Standin_Shadoe_Room1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -163,11 +175,11 @@
                 "m_actorTemplateID": 1487556,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 614.987,
-                "m_cameraOffsetY": 6358.686,
-                "m_cameraOffsetZ": 161.256,
+                "m_cameraOffsetX": -33.874,
+                "m_cameraOffsetY": 395.192,
+                "m_cameraOffsetZ": 161.713,
                 "m_pitch": 0.15,
-                "m_yaw": -0.763251,
+                "m_yaw": -2.716345,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -176,7 +188,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_MooCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_EarnestBovine_01",
+                  "LM_Standin_Shadoe_Room1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -208,7 +224,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_MooCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_EarnestBovine_01",
+                  "LM_Standin_Shadoe_Room1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -240,7 +260,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_MooCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_EarnestBovine_01",
+                  "LM_Standin_Shadoe_Room1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -259,11 +283,11 @@
                 "m_actorTemplateID": 1487556,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 614.987,
-                "m_cameraOffsetY": 6358.686,
-                "m_cameraOffsetZ": 161.256,
+                "m_cameraOffsetX": -33.874,
+                "m_cameraOffsetY": 395.192,
+                "m_cameraOffsetZ": 161.713,
                 "m_pitch": 0.15,
-                "m_yaw": -0.763251,
+                "m_yaw": -2.716345,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -272,7 +296,11 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_MooCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_EarnestBovine_01",
+                  "LM_Standin_Shadoe_Room1"
+                ]
               }
             ]
           }
@@ -333,11 +361,11 @@
                 "m_actorTemplateID": 1487556,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 614.987,
-                "m_cameraOffsetY": 6358.686,
-                "m_cameraOffsetZ": 161.256,
+                "m_cameraOffsetX": -33.874,
+                "m_cameraOffsetY": 395.192,
+                "m_cameraOffsetZ": 161.713,
                 "m_pitch": 0.15,
-                "m_yaw": -0.763251,
+                "m_yaw": -2.716345,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -346,7 +374,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_MooCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Shadoe_Room1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -378,7 +409,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_MooCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Shadoe_Room1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -397,11 +431,11 @@
                 "m_actorTemplateID": 1487556,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 614.987,
-                "m_cameraOffsetY": 6358.686,
-                "m_cameraOffsetZ": 161.256,
+                "m_cameraOffsetX": -33.874,
+                "m_cameraOffsetY": 395.192,
+                "m_cameraOffsetZ": 161.713,
                 "m_pitch": 0.15,
-                "m_yaw": -0.763251,
+                "m_yaw": -2.716345,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -410,7 +444,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_MooCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Shadoe_Room1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -442,7 +479,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_MooCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Shadoe_Room1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -474,7 +514,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_MooCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Shadoe_Room1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -506,7 +549,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_MooCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Shadoe_Room1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -538,7 +584,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_MooCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Shadoe_Room1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -557,11 +606,11 @@
                 "m_actorTemplateID": 1487556,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 614.987,
-                "m_cameraOffsetY": 6358.686,
-                "m_cameraOffsetZ": 161.256,
+                "m_cameraOffsetX": -33.874,
+                "m_cameraOffsetY": 395.192,
+                "m_cameraOffsetZ": 161.713,
                 "m_pitch": 0.15,
-                "m_yaw": -0.763251,
+                "m_yaw": -2.716345,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -570,7 +619,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_MooCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Shadoe_Room1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -602,7 +654,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_MooCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Shadoe_Room1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -621,11 +676,11 @@
                 "m_actorTemplateID": 1487556,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 614.987,
-                "m_cameraOffsetY": 6358.686,
-                "m_cameraOffsetZ": 161.256,
+                "m_cameraOffsetX": -33.874,
+                "m_cameraOffsetY": 395.192,
+                "m_cameraOffsetZ": 161.713,
                 "m_pitch": 0.15,
-                "m_yaw": -0.763251,
+                "m_yaw": -2.716345,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -634,7 +689,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_MooCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Shadoe_Room1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -653,11 +711,11 @@
                 "m_actorTemplateID": 1487556,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 614.987,
-                "m_cameraOffsetY": 6358.686,
-                "m_cameraOffsetZ": 161.256,
+                "m_cameraOffsetX": -33.874,
+                "m_cameraOffsetY": 395.192,
+                "m_cameraOffsetZ": 161.713,
                 "m_pitch": 0.15,
-                "m_yaw": -0.763251,
+                "m_yaw": -2.716345,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -666,7 +724,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_MooCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Shadoe_Room1"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -698,7 +759,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_MooCafe",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Shadoe_Room1"
+                ]
               }
             ]
           }

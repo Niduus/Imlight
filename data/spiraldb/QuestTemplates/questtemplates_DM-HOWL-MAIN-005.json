@@ -96,7 +96,13 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z03_WereHollow",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_JohnWereBear instance",
+                  "DM_StandIn_QuincyWerewolf instance",
+                  "DM_StandIn_Runa instance",
+                  "DM_StandIn_Tranett instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -128,7 +134,13 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z03_WereHollow",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_JohnWereBear instance",
+                  "DM_StandIn_QuincyWerewolf instance",
+                  "DM_StandIn_Runa instance",
+                  "DM_StandIn_Tranett instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -160,7 +172,13 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z03_WereHollow",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_JohnWereBear instance",
+                  "DM_StandIn_QuincyWerewolf instance",
+                  "DM_StandIn_Runa instance",
+                  "DM_StandIn_Tranett instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -179,11 +197,11 @@
                 "m_actorTemplateID": 1634680,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -214.538,
-                "m_cameraOffsetY": 11086.862,
+                "m_cameraOffsetX": -211.356,
+                "m_cameraOffsetY": 11079.104,
                 "m_cameraOffsetZ": -1558.6,
                 "m_pitch": 0.15,
-                "m_yaw": 1.196728,
+                "m_yaw": 1.167782,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -192,7 +210,13 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z03_WereHollow",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_JohnWereBear instance",
+                  "DM_StandIn_QuincyWerewolf instance",
+                  "DM_StandIn_Runa instance",
+                  "DM_StandIn_Tranett instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -224,7 +248,13 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z03_WereHollow",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_JohnWereBear instance",
+                  "DM_StandIn_QuincyWerewolf instance",
+                  "DM_StandIn_Runa instance",
+                  "DM_StandIn_Tranett instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -256,7 +286,13 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z03_WereHollow",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_JohnWereBear instance",
+                  "DM_StandIn_QuincyWerewolf instance",
+                  "DM_StandIn_Runa instance",
+                  "DM_StandIn_Tranett instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -288,7 +324,13 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z03_WereHollow",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_JohnWereBear instance",
+                  "DM_StandIn_QuincyWerewolf instance",
+                  "DM_StandIn_Runa instance",
+                  "DM_StandIn_Tranett instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -320,7 +362,13 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z03_WereHollow",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_JohnWereBear instance",
+                  "DM_StandIn_QuincyWerewolf instance",
+                  "DM_StandIn_Runa instance",
+                  "DM_StandIn_Tranett instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -352,7 +400,13 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z03_WereHollow",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_JohnWereBear instance",
+                  "DM_StandIn_QuincyWerewolf instance",
+                  "DM_StandIn_Runa instance",
+                  "DM_StandIn_Tranett instance"
+                ]
               }
             ]
           }
@@ -430,7 +484,14 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z03_WereHollow",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_JohnWereBear instance",
+                  "DM_StandIn_LordBarghest instance",
+                  "DM_StandIn_QuincyWerewolf instance",
+                  "DM_StandIn_Runa instance",
+                  "DM_StandIn_Tranett instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -462,7 +523,14 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z03_WereHollow",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_JohnWereBear instance",
+                  "DM_StandIn_LordBarghest instance",
+                  "DM_StandIn_QuincyWerewolf instance",
+                  "DM_StandIn_Runa instance",
+                  "DM_StandIn_Tranett instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -494,7 +562,14 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z03_WereHollow",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_JohnWereBear instance",
+                  "DM_StandIn_LordBarghest instance",
+                  "DM_StandIn_QuincyWerewolf instance",
+                  "DM_StandIn_Runa instance",
+                  "DM_StandIn_Tranett instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -526,11 +601,18 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z03_WereHollow",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_JohnWereBear instance",
+                  "DM_StandIn_LordBarghest instance",
+                  "DM_StandIn_QuincyWerewolf instance",
+                  "DM_StandIn_Runa instance",
+                  "DM_StandIn_Tranett instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "DM-HOWL-NPC06A_Persona",
+                "m_personaName": "DM_StandIn_Tranett_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -542,14 +624,14 @@
                 "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Tranett_DM-HOWL_003.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1634680,
+                "m_actorTemplateID": 1634684,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -214.538,
-                "m_cameraOffsetY": 11086.862,
+                "m_cameraOffsetX": -211.356,
+                "m_cameraOffsetY": 11079.104,
                 "m_cameraOffsetZ": -1558.6,
                 "m_pitch": 0.15,
-                "m_yaw": 1.196728,
+                "m_yaw": 1.167782,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -558,7 +640,14 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z03_WereHollow",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_JohnWereBear instance",
+                  "DM_StandIn_LordBarghest instance",
+                  "DM_StandIn_QuincyWerewolf instance",
+                  "DM_StandIn_Runa instance",
+                  "DM_StandIn_Tranett instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -590,7 +679,14 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z03_WereHollow",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_JohnWereBear instance",
+                  "DM_StandIn_LordBarghest instance",
+                  "DM_StandIn_QuincyWerewolf instance",
+                  "DM_StandIn_Runa instance",
+                  "DM_StandIn_Tranett instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -622,7 +718,14 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z03_WereHollow",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_JohnWereBear instance",
+                  "DM_StandIn_LordBarghest instance",
+                  "DM_StandIn_QuincyWerewolf instance",
+                  "DM_StandIn_Runa instance",
+                  "DM_StandIn_Tranett instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -654,11 +757,18 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z03_WereHollow",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_JohnWereBear instance",
+                  "DM_StandIn_LordBarghest instance",
+                  "DM_StandIn_QuincyWerewolf instance",
+                  "DM_StandIn_Runa instance",
+                  "DM_StandIn_Tranett instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "DM_StandIn_JohnSeward_Persona",
+                "m_personaName": "DM_StandIn_JohnWereBear_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -670,14 +780,14 @@
                 "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/John_Seward_DM-HOWL_005.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1634682,
+                "m_actorTemplateID": 1624413,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -638.451,
-                "m_cameraOffsetY": 10676.976,
+                "m_cameraOffsetX": -424.269,
+                "m_cameraOffsetY": 10775.339,
                 "m_cameraOffsetZ": -1558.6,
                 "m_pitch": 0.15,
-                "m_yaw": 2.295921,
+                "m_yaw": 3.126948,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -686,7 +796,14 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z03_WereHollow",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_JohnWereBear instance",
+                  "DM_StandIn_LordBarghest instance",
+                  "DM_StandIn_QuincyWerewolf instance",
+                  "DM_StandIn_Runa instance",
+                  "DM_StandIn_Tranett instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -718,7 +835,14 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z03_WereHollow",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_JohnWereBear instance",
+                  "DM_StandIn_LordBarghest instance",
+                  "DM_StandIn_QuincyWerewolf instance",
+                  "DM_StandIn_Runa instance",
+                  "DM_StandIn_Tranett instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -750,7 +874,14 @@
                 "m_cameraZoneName": "Darkmoor/Interiors/DM_Z03_WereHollow",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM_StandIn_JohnWereBear instance",
+                  "DM_StandIn_LordBarghest instance",
+                  "DM_StandIn_QuincyWerewolf instance",
+                  "DM_StandIn_Runa instance",
+                  "DM_StandIn_Tranett instance"
+                ]
               }
             ]
           }

@@ -445,11 +445,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 13380.165,
-                "m_cameraOffsetY": 170.524,
-                "m_cameraOffsetZ": 164.993,
+                "m_cameraOffsetX": 4075.497,
+                "m_cameraOffsetY": -15104.495,
+                "m_cameraOffsetZ": -733.845,
                 "m_pitch": 0.15,
-                "m_yaw": -0.008328,
+                "m_yaw": -2.526894,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -458,7 +458,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z05_MatheusHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_CabalSoldier instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -477,11 +480,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 13380.165,
-                "m_cameraOffsetY": 170.524,
-                "m_cameraOffsetZ": 164.993,
+                "m_cameraOffsetX": 4075.497,
+                "m_cameraOffsetY": -15104.495,
+                "m_cameraOffsetZ": -733.845,
                 "m_pitch": 0.15,
-                "m_yaw": -0.008328,
+                "m_yaw": -2.526894,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -490,7 +493,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z05_MatheusHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_CabalSoldier instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -509,11 +515,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 13380.165,
-                "m_cameraOffsetY": 170.524,
-                "m_cameraOffsetZ": 164.993,
+                "m_cameraOffsetX": 4075.497,
+                "m_cameraOffsetY": -15104.495,
+                "m_cameraOffsetZ": -733.845,
                 "m_pitch": 0.15,
-                "m_yaw": -0.008328,
+                "m_yaw": -2.526894,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -522,7 +528,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z05_MatheusHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_CabalSoldier instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -541,11 +550,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 13380.165,
-                "m_cameraOffsetY": 170.524,
-                "m_cameraOffsetZ": 164.993,
+                "m_cameraOffsetX": 4075.497,
+                "m_cameraOffsetY": -15104.495,
+                "m_cameraOffsetZ": -733.845,
                 "m_pitch": 0.15,
-                "m_yaw": -0.008328,
+                "m_yaw": -2.526894,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -554,7 +563,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z05_MatheusHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_CabalSoldier instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -573,11 +585,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 13380.165,
-                "m_cameraOffsetY": 170.524,
-                "m_cameraOffsetZ": 164.993,
+                "m_cameraOffsetX": 4075.497,
+                "m_cameraOffsetY": -15104.495,
+                "m_cameraOffsetZ": -733.845,
                 "m_pitch": 0.15,
-                "m_yaw": -0.008328,
+                "m_yaw": -2.526894,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -586,7 +598,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z05_MatheusHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_CabalSoldier instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -605,11 +620,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 13380.165,
-                "m_cameraOffsetY": 170.524,
-                "m_cameraOffsetZ": 164.993,
+                "m_cameraOffsetX": 4075.497,
+                "m_cameraOffsetY": -15104.495,
+                "m_cameraOffsetZ": -733.845,
                 "m_pitch": 0.15,
-                "m_yaw": -0.008328,
+                "m_yaw": -2.526894,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -618,7 +633,10 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z05_MatheusHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_CabalSoldier instance"
+                ]
               }
             ]
           }
@@ -768,11 +786,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 13660.638,
-                "m_cameraOffsetY": 396.685,
-                "m_cameraOffsetZ": 164.993,
+                "m_cameraOffsetX": 4075.497,
+                "m_cameraOffsetY": -15104.495,
+                "m_cameraOffsetZ": -733.845,
                 "m_pitch": 0.15,
-                "m_yaw": -1.34888,
+                "m_yaw": -2.526894,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -781,7 +799,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z05_MatheusHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Basil instance",
+                  "NV_Standin_CabalSoldier instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -800,11 +822,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 13660.638,
-                "m_cameraOffsetY": 396.685,
-                "m_cameraOffsetZ": 164.993,
+                "m_cameraOffsetX": 4075.497,
+                "m_cameraOffsetY": -15104.495,
+                "m_cameraOffsetZ": -733.845,
                 "m_pitch": 0.15,
-                "m_yaw": -1.34888,
+                "m_yaw": -2.526894,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -813,7 +835,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z05_MatheusHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Basil instance",
+                  "NV_Standin_CabalSoldier instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -845,7 +871,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z05_MatheusHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Basil instance",
+                  "NV_Standin_CabalSoldier instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -877,7 +907,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z05_MatheusHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Basil instance",
+                  "NV_Standin_CabalSoldier instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -909,7 +943,11 @@
                 "m_cameraZoneName": "Novus/Interiors/NV_Z05_MatheusHouse",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_Standin_Basil instance",
+                  "NV_Standin_CabalSoldier instance"
+                ]
               }
             ]
           }

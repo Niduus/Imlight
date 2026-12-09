@@ -105,11 +105,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 61.312,
-                "m_cameraOffsetY": -289.704,
+                "m_cameraOffsetX": 47.101,
+                "m_cameraOffsetY": -289.355,
                 "m_cameraOffsetZ": 161.064,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 0.049022,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -137,11 +137,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 61.312,
-                "m_cameraOffsetY": -289.704,
+                "m_cameraOffsetX": 47.101,
+                "m_cameraOffsetY": -289.355,
                 "m_cameraOffsetZ": 161.064,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 0.049022,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -169,11 +169,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 61.312,
-                "m_cameraOffsetY": -289.704,
+                "m_cameraOffsetX": 47.101,
+                "m_cameraOffsetY": -289.355,
                 "m_cameraOffsetZ": 161.064,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 0.049022,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -201,11 +201,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 61.312,
-                "m_cameraOffsetY": -289.704,
+                "m_cameraOffsetX": 47.101,
+                "m_cameraOffsetY": -289.355,
                 "m_cameraOffsetZ": 161.064,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 0.049022,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -233,11 +233,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 61.312,
-                "m_cameraOffsetY": -289.704,
+                "m_cameraOffsetX": 47.101,
+                "m_cameraOffsetY": -289.355,
                 "m_cameraOffsetZ": 161.064,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 0.049022,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -265,11 +265,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 61.312,
-                "m_cameraOffsetY": -289.704,
+                "m_cameraOffsetX": 47.101,
+                "m_cameraOffsetY": -289.355,
                 "m_cameraOffsetZ": 161.064,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 0.049022,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -297,11 +297,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 61.312,
-                "m_cameraOffsetY": -289.704,
+                "m_cameraOffsetX": 47.101,
+                "m_cameraOffsetY": -289.355,
                 "m_cameraOffsetZ": 161.064,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 0.049022,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -423,11 +423,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 61.312,
-                "m_cameraOffsetY": -289.704,
+                "m_cameraOffsetX": 47.101,
+                "m_cameraOffsetY": -289.355,
                 "m_cameraOffsetZ": 161.064,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 0.049022,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -520,7 +520,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_LockUp",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_MooCrewEnforcer_Room2"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -552,7 +555,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_LockUp",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_MooCrewEnforcer_Room2"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -584,7 +590,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_LockUp",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_MooCrewEnforcer_Room2"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -616,7 +625,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_LockUp",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_MooCrewEnforcer_Room2"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -648,7 +660,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_LockUp",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_MooCrewEnforcer_Room2"
+                ]
               }
             ]
           }
@@ -726,7 +741,10 @@
                 "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_LockUp",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_MooCrewEnforcer_Room2"
+                ]
               }
             ]
           }

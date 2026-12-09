@@ -264,11 +264,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 13.618,
-                "m_cameraOffsetY": 1095.86,
+                "m_cameraOffsetX": 10.871,
+                "m_cameraOffsetY": 1095.873,
                 "m_cameraOffsetZ": 162.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": 0.009474,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -472,11 +472,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 13.618,
-                "m_cameraOffsetY": 1095.86,
-                "m_cameraOffsetZ": 162.0,
+                "m_cameraOffsetX": -328.865,
+                "m_cameraOffsetY": 5057.512,
+                "m_cameraOffsetZ": 162.2,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": -0.789063,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -485,7 +485,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z04_BonBon",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_CabalSoldier instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -504,11 +507,11 @@
                 "m_actorTemplateID": 0,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 13.618,
-                "m_cameraOffsetY": 1095.86,
-                "m_cameraOffsetZ": 162.0,
+                "m_cameraOffsetX": -328.865,
+                "m_cameraOffsetY": 5057.512,
+                "m_cameraOffsetZ": 162.2,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": -0.789063,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -517,7 +520,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z04_BonBon",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_CabalSoldier instance"
+                ]
               }
             ]
           }
@@ -685,11 +691,11 @@
                 "m_actorTemplateID": 1488216,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 13.618,
-                "m_cameraOffsetY": 1095.86,
-                "m_cameraOffsetZ": 162.0,
+                "m_cameraOffsetX": -101.634,
+                "m_cameraOffsetY": 7724.089,
+                "m_cameraOffsetZ": 162.2,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": -0.701331,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -698,7 +704,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z04_BonBon",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_QuakeCharmer instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -717,11 +726,11 @@
                 "m_actorTemplateID": 1488216,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 13.618,
-                "m_cameraOffsetY": 1095.86,
-                "m_cameraOffsetZ": 162.0,
+                "m_cameraOffsetX": -101.634,
+                "m_cameraOffsetY": 7724.089,
+                "m_cameraOffsetZ": 162.2,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": -0.701331,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -730,7 +739,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z04_BonBon",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_QuakeCharmer instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -749,11 +761,11 @@
                 "m_actorTemplateID": 1488216,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 13.618,
-                "m_cameraOffsetY": 1095.86,
-                "m_cameraOffsetZ": 162.0,
+                "m_cameraOffsetX": -101.634,
+                "m_cameraOffsetY": 7724.089,
+                "m_cameraOffsetZ": 162.2,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": -0.701331,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -762,7 +774,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z04_BonBon",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_QuakeCharmer instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -781,11 +796,11 @@
                 "m_actorTemplateID": 1488216,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 13.618,
-                "m_cameraOffsetY": 1095.86,
-                "m_cameraOffsetZ": 162.0,
+                "m_cameraOffsetX": -101.634,
+                "m_cameraOffsetY": 7724.089,
+                "m_cameraOffsetZ": 162.2,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": -0.701331,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -794,7 +809,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z04_BonBon",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_QuakeCharmer instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -813,11 +831,11 @@
                 "m_actorTemplateID": 1488216,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 13.618,
-                "m_cameraOffsetY": 1095.86,
-                "m_cameraOffsetZ": 162.0,
+                "m_cameraOffsetX": -101.634,
+                "m_cameraOffsetY": 7724.089,
+                "m_cameraOffsetZ": 162.2,
                 "m_pitch": 0.15,
-                "m_yaw": -0.0,
+                "m_yaw": -0.701331,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -826,7 +844,10 @@
                 "m_cameraZoneName": "Karamelle/Interiors/KM_Z04_BonBon",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "KM_StandIn_QuakeCharmer instance"
+                ]
               }
             ]
           }

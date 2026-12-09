@@ -1245,7 +1245,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "DM-GRAVE-NPC01A_Persona",
+                "m_personaName": "DM-GRAVE-NPC01E_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -1257,14 +1257,14 @@
                 "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Commander_Ahk_To_DM-GRAVE_027.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1704014,
+                "m_actorTemplateID": 1704077,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 9222.49,
-                "m_cameraOffsetY": -5158.225,
-                "m_cameraOffsetZ": 162.0,
+                "m_cameraOffsetX": -12657.456,
+                "m_cameraOffsetY": 8919.814,
+                "m_cameraOffsetZ": 192.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.70189,
+                "m_yaw": -1.593718,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1273,11 +1273,14 @@
                 "m_cameraZoneName": "Darkmoor/DM_Z01_Graveholm",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Commander_AhkTo_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "DM-GRAVE-NPC01A_Persona",
+                "m_personaName": "DM-GRAVE-NPC01E_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -1289,14 +1292,14 @@
                 "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Commander_Ahk_To_DM-GRAVE_028.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1704014,
+                "m_actorTemplateID": 1704077,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 9222.49,
-                "m_cameraOffsetY": -5158.225,
-                "m_cameraOffsetZ": 162.0,
+                "m_cameraOffsetX": -12657.456,
+                "m_cameraOffsetY": 8919.814,
+                "m_cameraOffsetZ": 192.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.70189,
+                "m_yaw": -1.593718,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1305,11 +1308,14 @@
                 "m_cameraZoneName": "Darkmoor/DM_Z01_Graveholm",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Commander_AhkTo_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "DM-GRAVE-NPC01A_Persona",
+                "m_personaName": "DM-GRAVE-NPC01E_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -1321,14 +1327,14 @@
                 "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Commander_Ahk_To_DM-GRAVE_029.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1704014,
+                "m_actorTemplateID": 1704077,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 9222.49,
-                "m_cameraOffsetY": -5158.225,
-                "m_cameraOffsetZ": 162.0,
+                "m_cameraOffsetX": -12657.456,
+                "m_cameraOffsetY": 8919.814,
+                "m_cameraOffsetZ": 192.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.70189,
+                "m_yaw": -1.593718,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1337,11 +1343,14 @@
                 "m_cameraZoneName": "Darkmoor/DM_Z01_Graveholm",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Commander_AhkTo_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "DM-GRAVE-NPC01A_Persona",
+                "m_personaName": "DM-GRAVE-NPC01E_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -1353,14 +1362,14 @@
                 "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Commander_Ahk_To_DM-GRAVE_030.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1704014,
+                "m_actorTemplateID": 1704077,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 9222.49,
-                "m_cameraOffsetY": -5158.225,
-                "m_cameraOffsetZ": 162.0,
+                "m_cameraOffsetX": -12657.456,
+                "m_cameraOffsetY": 8919.814,
+                "m_cameraOffsetZ": 192.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.70189,
+                "m_yaw": -1.593718,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1369,11 +1378,14 @@
                 "m_cameraZoneName": "Darkmoor/DM_Z01_Graveholm",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Commander_AhkTo_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "DM-GRAVE-NPC01A_Persona",
+                "m_personaName": "DM-GRAVE-NPC01E_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -1385,14 +1397,14 @@
                 "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Commander_Ahk_To_DM-GRAVE_031.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1704014,
+                "m_actorTemplateID": 1704077,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 9222.49,
-                "m_cameraOffsetY": -5158.225,
-                "m_cameraOffsetZ": 162.0,
+                "m_cameraOffsetX": -12657.456,
+                "m_cameraOffsetY": 8919.814,
+                "m_cameraOffsetZ": 192.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.70189,
+                "m_yaw": -1.593718,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1401,11 +1413,14 @@
                 "m_cameraZoneName": "Darkmoor/DM_Z01_Graveholm",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Commander_AhkTo_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "DM-GRAVE-NPC01A_Persona",
+                "m_personaName": "DM-GRAVE-NPC01E_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
@@ -1417,14 +1432,14 @@
                 "m_soundFile": "|Sound_Dialogue_DM|WorldData|Sound/Dialogue/DM_1.590/Commander_Ahk_To_DM-GRAVE_032.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1704014,
+                "m_actorTemplateID": 1704077,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": 9222.49,
-                "m_cameraOffsetY": -5158.225,
-                "m_cameraOffsetZ": 162.0,
+                "m_cameraOffsetX": -12657.456,
+                "m_cameraOffsetY": 8919.814,
+                "m_cameraOffsetZ": 192.0,
                 "m_pitch": 0.15,
-                "m_yaw": -0.70189,
+                "m_yaw": -1.593718,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1433,7 +1448,10 @@
                 "m_cameraZoneName": "Darkmoor/DM_Z01_Graveholm",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Commander_AhkTo_01 instance"
+                ]
               }
             ]
           }
@@ -1681,11 +1699,11 @@
                 "m_actorTemplateID": 1704077,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -3524.107,
-                "m_cameraOffsetY": 1720.367,
-                "m_cameraOffsetZ": 432.0,
+                "m_cameraOffsetX": -12657.456,
+                "m_cameraOffsetY": 8919.814,
+                "m_cameraOffsetZ": 192.0,
                 "m_pitch": 0.15,
-                "m_yaw": -1.949504,
+                "m_yaw": -1.593718,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1694,7 +1712,10 @@
                 "m_cameraZoneName": "Darkmoor/DM_Z01_Graveholm",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Commander_AhkTo_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1713,11 +1734,11 @@
                 "m_actorTemplateID": 1704077,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -3524.107,
-                "m_cameraOffsetY": 1720.367,
-                "m_cameraOffsetZ": 432.0,
+                "m_cameraOffsetX": -12657.456,
+                "m_cameraOffsetY": 8919.814,
+                "m_cameraOffsetZ": 192.0,
                 "m_pitch": 0.15,
-                "m_yaw": -1.949504,
+                "m_yaw": -1.593718,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1726,7 +1747,10 @@
                 "m_cameraZoneName": "Darkmoor/DM_Z01_Graveholm",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Commander_AhkTo_01 instance"
+                ]
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1745,11 +1769,11 @@
                 "m_actorTemplateID": 1704077,
                 "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 2,
-                "m_cameraOffsetX": -3524.107,
-                "m_cameraOffsetY": 1720.367,
-                "m_cameraOffsetZ": 432.0,
+                "m_cameraOffsetX": -12657.456,
+                "m_cameraOffsetY": 8919.814,
+                "m_cameraOffsetZ": 192.0,
                 "m_pitch": 0.15,
-                "m_yaw": -1.949504,
+                "m_yaw": -1.593718,
                 "m_roll": 0,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
@@ -1758,7 +1782,10 @@
                 "m_cameraZoneName": "Darkmoor/DM_Z01_Graveholm",
                 "m_duration": 0,
                 "m_delay": 0,
-                "m_cameraHidePlayers": 2
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "DM-StandIn-Commander_AhkTo_01 instance"
+                ]
               }
             ]
           }
