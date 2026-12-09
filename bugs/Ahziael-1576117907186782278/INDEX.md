@@ -15,7 +15,7 @@ A post drops off this list when its tag is removed.
 | [1577063586197676062](1577063586197676062/post.md) | Bugs Npc | Mico | 2026-11-30 | 0 | 2 | open | [Niduus/Imlight#1782](https://github.com/Niduus/Imlight/issues/1782) |
 | [1577116828671414292](1577116828671414292/post.md) | Teleporters in The Forum are mis-labeled | Mitsu | 2026-12-01 | 0 | 2 | open | [Niduus/Imlight#1781](https://github.com/Niduus/Imlight/issues/1781) |
 | [1577169028001173556](1577169028001173556/post.md) | Soft Locks in Malistaire's Dungeon | Mitsu | 2026-12-01 | 3 | 2 | open | [Niduus/Imlight#1780](https://github.com/Niduus/Imlight/issues/1780) |
-| [1577385011974508708](1577385011974508708/post.md) | quest door trigger | Mico | 2026-12-01 | 1 | 6 | open | [Niduus/Imlight#1779](https://github.com/Niduus/Imlight/issues/1779) |
+| [1577385011974508708](1577385011974508708/post.md) | quest door trigger | ANON1 | 2026-12-01 | 1 | 6 | open | [Niduus/Imlight#1779](https://github.com/Niduus/Imlight/issues/1779) |
 | [1578243086373486642](1578243086373486642/post.md) | Bug Report: Starting quest gets stuck on "Talk To Merle Ambrose in The Commons" |  | 2026-12-04 | 0 | 0 | closed | [Niduus/Imlight#1789](https://github.com/Niduus/Imlight/issues/1789) |
 | [1578264408113680394](1578264408113680394/post.md) | Unable to Talk to Lady Oriel | ANON1 | 2026-12-04 | 3 | 2 | open | [Niduus/Imlight#1778](https://github.com/Niduus/Imlight/issues/1778) |
 | [1578324723861815306](1578324723861815306/post.md) | Maycast heal being sent on an oppponent | ANON1 | 2026-12-04 | 2 | 0 | open | [Niduus/Imlight#1777](https://github.com/Niduus/Imlight/issues/1777) |

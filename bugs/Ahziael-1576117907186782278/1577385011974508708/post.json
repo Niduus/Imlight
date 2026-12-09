@@ -1,0 +1,105 @@
+{
+  "id": "1577385011974508708",
+  "title": "quest door trigger",
+  "anonymized": 2,
+  "url": "https://discord.com/channels/1576117907186782278/1577385011974508708",
+  "guildId": "1576117907186782278",
+  "guildName": "Ahziael",
+  "forumId": "1576119414838001694",
+  "forumName": "🐞┃bugs",
+  "authorName": "ANON1",
+  "createdAt": "2026-12-01T18:04:53.251Z",
+  "tags": [
+    "Not Fixed",
+    "Quests"
+  ],
+  "collected": true,
+  "issue": {
+    "repo": "Niduus/Imlight",
+    "number": 1779,
+    "url": "https://github.com/Niduus/Imlight/issues/1779",
+    "state": "open"
+  },
+  "archived": false,
+  "locked": false,
+  "syncedAt": "2026-12-09T01:01:35.574Z",
+  "messages": [
+    {
+      "id": "1577385011974508708",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-01T18:04:53.251Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "In the original Wizard101, the doors only display names—there are no images. In Olde Town, once the pet quest is completed, the doors open partially; they should then trigger to open fully after you speak with the NPC Sergeant Muldor.",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1577385012372836392",
+          "name": "attachment 1.jpg",
+          "contentType": "image/jpeg",
+          "size": 1115005,
+          "isImage": true,
+          "file": "1577385011974508708-1.jpg",
+          "pushed": false
+        },
+        {
+          "id": "1577385012834336958",
+          "name": "attachment 2.jpg",
+          "contentType": "image/jpeg",
+          "size": 1083280,
+          "isImage": true,
+          "file": "1577385011974508708-2.jpg",
+          "pushed": false
+        },
+        {
+          "id": "1577385013371084881",
+          "name": "attachment 3.jpg",
+          "contentType": "image/jpeg",
+          "size": 1076787,
+          "isImage": true,
+          "file": "1577385011974508708-3.jpg",
+          "pushed": false
+        },
+        {
+          "id": "1577385014058815660",
+          "name": "attachment 4.jpg",
+          "contentType": "image/jpeg",
+          "size": 1012772,
+          "isImage": true,
+          "file": "1577385011974508708-4.jpg",
+          "pushed": false
+        },
+        {
+          "id": "1577385014860054608",
+          "name": "attachment 5.jpg",
+          "contentType": "image/jpeg",
+          "size": 1057489,
+          "isImage": true,
+          "file": "1577385011974508708-5.jpg",
+          "pushed": false
+        },
+        {
+          "id": "1577385015766032535",
+          "name": "attachment 6.jpg",
+          "contentType": "image/jpeg",
+          "size": 1040386,
+          "isImage": true,
+          "file": "1577385011974508708-6.jpg",
+          "pushed": false
+        }
+      ]
+    },
+    {
+      "id": "1577444587583311953",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-01T22:01:37.183Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "The images are new in the retail game too, I don’t like them, they block the signs and it’s bad design. \n\nI’m also not sure how the gates are triggered to open, but you should be able to run through them just fine even though they’re closed",
+      "embeds": [],
+      "attachments": []
+    }
+  ]
+}
