@@ -1,0 +1,87 @@
+{
+  "id": "1579184893576093756",
+  "title": "**Bug Report — Ahziael UI v0.10.995**",
+  "anonymized": 2,
+  "url": "https://discord.com/channels/1576117907186782278/1579184893576093756",
+  "guildId": "1576117907186782278",
+  "guildName": "Ahziael",
+  "forumId": "1576119414838001694",
+  "forumName": "🐞┃bugs",
+  "authorName": "ANON1",
+  "createdAt": "2026-12-06T17:16:58.465Z",
+  "tags": [
+    "NPC",
+    "Items",
+    "Not Fixed",
+    "Quests"
+  ],
+  "collected": true,
+  "issue": {
+    "repo": "Niduus/Imlight",
+    "number": 1771,
+    "url": "https://github.com/Niduus/Imlight/issues/1771",
+    "state": "open"
+  },
+  "archived": false,
+  "locked": false,
+  "syncedAt": "2026-12-09T01:00:48.509Z",
+  "messages": [
+    {
+      "id": "1579184893576093756",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-06T17:16:58.465Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "**1. Trainer / Spell Window Issues (e.g., Farley / Gardening Quests)**\n- Right after completing or advancing a quest (such as `WC-GRDN-C01-001`), the spell training option does not immediately appear on the first interaction; clicking again is required to open the spell list.\n- Once a spell is trained/learned from the list, the spell list clears out and the page counter switches to `1/0`.\n\n**2. Housing Items Cannot Be Placed in House**\n- Unable to place housing items inside the house.\n\n**3. Teleport Items Cannot Be Used**\n- Unable to use teleport items.\n\n**Environment & Notes**\n- Client / UI: Ahziael (`v0.10.995`)\n- Screenshots attached showing Farley's menu right after quest progress, the spell list appearing on re-click, and the list becoming empty (`1/0`) after learning a spell.",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1579184894234333194",
+          "name": "attachment 1.png",
+          "contentType": "image/png",
+          "size": 2145447,
+          "isImage": true,
+          "file": "1579184893576093756-1.png",
+          "pushed": false
+        },
+        {
+          "id": "1579184895048155297",
+          "name": "attachment 2.png",
+          "contentType": "image/png",
+          "size": 2219731,
+          "isImage": true,
+          "file": "1579184893576093756-2.png",
+          "pushed": false
+        },
+        {
+          "id": "1579184895543218236",
+          "name": "attachment 3.png",
+          "contentType": "image/png",
+          "size": 1895389,
+          "isImage": true,
+          "file": "1579184893576093756-3.png",
+          "pushed": false
+        },
+        {
+          "id": "1579184896021241866",
+          "name": "attachment 4.jpg",
+          "contentType": "image/jpeg",
+          "size": 1279801,
+          "isImage": true,
+          "file": "1579184893576093756-4.jpg",
+          "pushed": false
+        },
+        {
+          "id": "1579184896532815986",
+          "name": "attachment 5.jpg",
+          "contentType": "image/jpeg",
+          "size": 1297280,
+          "isImage": true,
+          "file": "1579184893576093756-5.jpg",
+          "pushed": false
+        }
+      ]
+    }
+  ]
+}
