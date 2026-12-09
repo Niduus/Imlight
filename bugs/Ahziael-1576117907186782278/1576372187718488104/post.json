@@ -1,0 +1,90 @@
+{
+  "id": "1576372187718488104",
+  "title": "Bazaar sales",
+  "anonymized": 2,
+  "url": "https://discord.com/channels/1576117907186782278/1576372187718488104",
+  "guildId": "1576117907186782278",
+  "guildName": "Ahziael",
+  "forumId": "1576119414838001694",
+  "forumName": "🐞┃bugs",
+  "authorName": "ANON1",
+  "createdAt": "2026-11-28T23:00:17.131Z",
+  "tags": [
+    "NPC",
+    "Not Fixed",
+    "Interactable"
+  ],
+  "collected": true,
+  "issue": {
+    "repo": "Niduus/Imlight",
+    "number": 1788,
+    "url": "https://github.com/Niduus/Imlight/issues/1788",
+    "state": "open"
+  },
+  "archived": false,
+  "locked": false,
+  "syncedAt": "2026-12-09T01:02:37.075Z",
+  "messages": [
+    {
+      "id": "1576372187718488104",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-11-28T23:00:17.131Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "Bazaar sales are bugged and not working.",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1576372188548964633",
+          "name": "attachment 1.png",
+          "contentType": "image/png",
+          "size": 4207474,
+          "isImage": true,
+          "file": "1576372187718488104-1.png",
+          "pushed": false
+        },
+        {
+          "id": "1576372189307998218",
+          "name": "attachment 2.png",
+          "contentType": "image/png",
+          "size": 4213689,
+          "isImage": true,
+          "file": "1576372187718488104-2.png",
+          "pushed": false
+        },
+        {
+          "id": "1576372190205583370",
+          "name": "attachment 3.png",
+          "contentType": "image/png",
+          "size": 3991858,
+          "isImage": true,
+          "file": "1576372187718488104-3.png",
+          "pushed": false
+        }
+      ]
+    },
+    {
+      "id": "1576633164074328225",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-11-29T16:17:18.743Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "Bug report is submitted and should have a result in version `v0.10.994`",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1579867925383225398",
+      "authorName": "ANON3",
+      "authorIsBot": false,
+      "createdAt": "2026-12-08T14:31:05.938Z",
+      "editedAt": "",
+      "replyTo": "1576633164074328225",
+      "content": "im still having this issue. when trying to sell, the buttons are grayed out but it doesnt go through",
+      "embeds": [],
+      "attachments": []
+    }
+  ]
+}

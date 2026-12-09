@@ -6,7 +6,7 @@ A post drops off this list when its tag is removed.
 
 | Post | Title | By | Created | Replies | Pictures | Status | Issue |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [1576372187718488104](1576372187718488104/post.md) | Bazaar sales | Mico | 2026-11-28 | 2 | 3 | open | [Niduus/Imlight#1788](https://github.com/Niduus/Imlight/issues/1788) |
+| [1576372187718488104](1576372187718488104/post.md) | Bazaar sales | ANON1 | 2026-11-28 | 2 | 3 | open | [Niduus/Imlight#1788](https://github.com/Niduus/Imlight/issues/1788) |
 | [1576616372664795176](1576616372664795176/post.md) | Gauntlet Bug | ANON1 | 2026-11-29 | 1 | 3 | open | [Niduus/Imlight#1787](https://github.com/Niduus/Imlight/issues/1787) |
 | [1576670322219028661](1576670322219028661/post.md) | Qest and npc bug | ANON1 | 2026-11-29 | 1 | 10 | open | [Niduus/Imlight#1786](https://github.com/Niduus/Imlight/issues/1786) |
 | [1576672376802910259](1576672376802910259/post.md) | card tasks and side tasks | ANON1 | 2026-11-29 | 5 | 5 | open | [Niduus/Imlight#1785](https://github.com/Niduus/Imlight/issues/1785) |
