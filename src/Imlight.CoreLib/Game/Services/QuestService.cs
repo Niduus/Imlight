@@ -2550,6 +2550,22 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
         }
         foreach (var instance in wizard.QuestBehavior.CurrentQuestInstances.ToList()) {
             var quest = CachedQuestTemplates.FirstOrDefault(q => q.m_questName == instance.QuestName);
+            // The NPC who gave it keeps a gate here: it is open (QuestLeftovers.GatesBy; Collie Ranch's Judge Judi).
+            foreach (var gate in QuestLeftovers.GatesByNpc(zone, quest is null ? 0 : QuestMadlibs.GiverTemplateOf(quest))) {
+                Logger.Information("Quest {0}: the gate {1} by the one who gave it opens for {2} ({3}).",
+                    Logger.Args(quest.m_questName, gate, wizard.CharId, zone));
+                SessionActor.ActorRef.Tell(new CHARACTER_103_PROTOCOL.MSG_ADDDYNAMOD {
+                    DynaMod = new ResAddDynaMod {
+                        m_dynaModClientTag = gate,
+                        m_dynaModState = "",
+                        m_zoneName = zone,
+                        m_bShowsObject = false,
+                        m_dynaModRemove = true,
+                        m_persist = true,
+                    },
+                    ContextActor = SessionActor.ActorRef,
+                });
+            }
             foreach (var goal in quest?.m_goals ?? []) {
                 if (goal is null
                     || instance.GoalProgress.FirstOrDefault(g => g.GoalName == goal.m_goalName) is not { } progress
@@ -2669,6 +2685,24 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
         QuestLeftovers.ReleaseHidesBlockingActivePersonaGoals(GetActiveWizard());
         if (goalTemplate?.m_goalType == GOAL_TYPE.GOAL_TYPE_WAYPOINT && GetActiveGameObject()?.m_location is { } finishedAt) {
             OpenWaysAt(questName, goalName, GetActiveWizard()?.Zone, finishedAt);
+        }
+        if (goalTemplate?.m_goalType == GOAL_TYPE.GOAL_TYPE_PERSONA && GetActiveGameObject()?.m_location is { } talkedAt
+            && GetActiveWizard()?.Zone is { } talkZone) {
+            foreach (var gate in QuestLeftovers.GatesBy(talkZone, talkedAt)) {
+                Logger.Information("Quest {0} step {1}: the gate {2} by the one talked to opens for {3} ({4}).",
+                    Logger.Args(questName, goalName, gate, GetActiveWizard()?.CharId, talkZone));
+                SessionActor.ActorRef.Tell(new CHARACTER_103_PROTOCOL.MSG_ADDDYNAMOD {
+                    DynaMod = new ResAddDynaMod {
+                        m_dynaModClientTag = gate,
+                        m_dynaModState = "",
+                        m_zoneName = talkZone,
+                        m_bShowsObject = false,
+                        m_dynaModRemove = true,
+                        m_persist = true,
+                    },
+                    ContextActor = SessionActor.ActorRef,
+                });
+            }
         }
         if (goalTemplate?.m_goalType == GOAL_TYPE.GOAL_TYPE_BOUNTY && GetActiveGameObject()?.m_location is { } wonAt) {
             OpenWaysPastFight(quest, goalTemplate, GetActiveWizard()?.Zone, wonAt);
@@ -2837,6 +2871,8 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
     private const string AUTO_START_TAG = "ImlightAutoStart";
     // A class, not a value tuple: every session reads it on a thread of its own.
     private static Tuple<int, List<QuestTemplate>> s_autoStartQuests = Tuple.Create(-1, (List<QuestTemplate>) null);
+    // Quest -> the quests that need it done first, built with the list above.
+    private static Dictionary<string, List<string>> s_questsAfter = new(StringComparer.OrdinalIgnoreCase);
 
 
     // A quest no NPC gives that needs another quest done first (a chain's next link), and is not a dungeon's or an
@@ -2878,6 +2914,19 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
                     // KM-GUM-ENC-002 was given the moment KM-GUM-ENC-001 was done.
                     && !IsEncounter(q))
                 .ToList());
+            var after = new Dictionary<string, List<string>>(StringComparer.OrdinalIgnoreCase);
+            foreach (var q in QuestTemplateCollection.GetAllQuests()) {
+                try {
+                    foreach (var needed in Imlight.CoreLib.Game.Tools.QuestGuide.NeededQuests(q?.m_requirements)) {
+                        if (!after.TryGetValue(needed, out var list)) after[needed] = list = [];
+                        list.Add(q.m_questName);
+                    }
+                }
+                catch {
+                    // A quest whose requirements can't be read names no quest before it.
+                }
+            }
+            s_questsAfter = after;
             Logger.Information("Quests that start by themselves: {0}.", Logger.Args(autoStart.Item2.Count));
         }
 
@@ -2886,6 +2935,13 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
                 || QuestOptions.IsOff(template.m_questName)
                 || (wizard.HasQuestRegistryValue(template.m_questName, QUEST_COMPLETED_ENTRY)
                     && !QuestOptions.IsRepeatable(template.m_questName))) {
+                continue;
+            }
+
+            // A wizard already past it (a quest that needs it done is done) does not get it: Up in the Sky, It's a Bird!
+            // started on every zone change for MoMi, who had finished There and Outback Again after it (2026-12-09).
+            if (s_questsAfter.TryGetValue(template.m_questName, out var later)
+                && later.Any(l => wizard.HasQuestRegistryValue(l, QUEST_COMPLETED_ENTRY))) {
                 continue;
             }
 

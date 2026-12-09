@@ -234,6 +234,41 @@ internal static class QuestLeftovers {
         return result;
     }
 
+    private static readonly Regex s_gateWord = new("gate", RegexOptions.IgnoreCase | RegexOptions.Compiled);
+    private static readonly Regex s_notAGate = new("teleport|destroy|broken|open", RegexOptions.IgnoreCase | RegexOptions.Compiled);
+
+    /// <summary>
+    /// The gates by where a talk step was finished: the one talked to keeps the gate (Collie Ranch's Judge Judi by
+    /// WL-RANCH-MainGate01, which stayed shut after WL-RANCH-MAIN-001's talk, MoMi 2026-12-09). On live the talk's results
+    /// opened it; the rebuilt quests have none. A gate by its name anywhere in it ("MainGate"), placed with no spawn needs
+    /// and named by no quest; not a teleport gate or the broken copy standing in its place.
+    /// </summary>
+    public static List<string> GatesBy(string zonePath, Imcodec.Math.Vector3 at) {
+        var result = new List<string>();
+        if (s_off || string.IsNullOrEmpty(zonePath) || !ResourceManager.TryLoadArchive(zonePath, out var wad)) return result;
+        var data = ResourceManager.OpenZoneData(wad)?.ToArray();
+        if (data is null || !new BindSerializer().Deserialize<WizZoneData>(data, 1u, out var zone) || zone?.m_objectList is null) return result;
+
+        var touched = QuestTouchedTags();
+        foreach (var o in zone.m_objectList) {
+            var tag = (string?)o?.m_zoneTag;
+            if (string.IsNullOrEmpty(tag) || !s_gateWord.IsMatch(tag) || s_notAGate.IsMatch(tag)
+                || o.m_spawnRequirements?.m_requirements is { Count: > 0 } || touched.Contains(Norm(tag))
+                || DistanceSquared(o.m_location, at) > WAY_WALL_REACH * WAY_WALL_REACH) continue;
+            result.Add(tag);
+        }
+        return result;
+    }
+
+    /// <summary>The gates by where an NPC of template <paramref name="templateId"/> stands in the zone (GatesBy).</summary>
+    public static List<string> GatesByNpc(string zonePath, ulong templateId) {
+        if (s_off || templateId == 0 || string.IsNullOrEmpty(zonePath) || !ResourceManager.TryLoadArchive(zonePath, out var wad)) return [];
+        var data = ResourceManager.OpenZoneData(wad)?.ToArray();
+        if (data is null || !new BindSerializer().Deserialize<WizZoneData>(data, 1u, out var zone) || zone?.m_objectList is null) return [];
+        return zone.m_objectList.Where(o => o is not null && o.m_templateID.Full == templateId)
+            .SelectMany(o => GatesBy(zonePath, o.m_location)).Distinct().ToList();
+    }
+
     /// <summary>
     /// The spot of <paramref name="toZone"/> named for arriving from <paramref name="fromZone"/> ("Target_From_Outback" in
     /// the Dreamscape), when <paramref name="fromZone"/> has no way into it by name (no object, spot or trigger named for

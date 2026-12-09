@@ -1139,8 +1139,12 @@ def fill(quest, page, world, strings):
     # Outback's quest before it. It started with Kingsland's first quest, and the wizard had two main quests at once.
     if "Main" in (page.get("type") or ""):
         by_title = world.page_by_title
+        # A "next" entry can carry the quest's kind, cut in two at its comma: "There and Outback Again (Mainline Quest",
+        # "continues storyline)". Only the title before the bracket counts.
+        def nexts(p):
+            return {re.sub(r"\s*\(.*$", "", n).strip() for n in p.get("next") or []}
         agreed = [by_title[t]["code"] for t in page.get("prev") or []
-                  if t in by_title and page["title"] in (by_title[t].get("next") or [])]
+                  if t in by_title and page["title"] in nexts(by_title[t])]
         reqs = [r for r in ((quest.get("m_requirements") or {}).get("m_requirements") or [])
                 if r.get("m_questName") and r.get("m_entryName") == "Complete"]
         if len(agreed) == 1 and len(reqs) == 1 and reqs[0]["m_questName"] != agreed[0]:

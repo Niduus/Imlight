@@ -20,6 +20,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text.RegularExpressions;
+using System.Threading.Tasks;
 using Imcodec.ObjectProperty.TypeCache;
 using Imlight.Common;
 
@@ -36,8 +37,26 @@ internal static class TalkStepCopies {
     private static readonly Regex s_copy = new(@"^(?<main>.*\d)(?:-?[A-Za-z])?$", RegexOptions.Compiled);
 
     internal static void ApplyAll(IEnumerable<QuestTemplate> quests) {
+        var list = (quests ?? []).ToList();
+        var clock = System.Diagnostics.Stopwatch.StartNew();
+        // The talk steps' zone files read side by side first (ZoneObjectTags keeps them): read one at a time in the loop
+        // below, they held the server's start up about 10 of its 20 seconds (2026-12-09).
+        var zones = list.SelectMany(q => (q?.m_goals ?? []).OfType<PersonaGoalTemplate>())
+            .Select(g => (string) g.m_destinationZone).Where(z => !string.IsNullOrEmpty(z))
+            .Distinct(StringComparer.OrdinalIgnoreCase).ToList();
+        Parallel.ForEach(zones, new ParallelOptions { MaxDegreeOfParallelism = Math.Max(2, Environment.ProcessorCount) }, zone => {
+            try {
+                Placed(zone);
+            }
+            catch {
+                // Read again, and reported, by the loop below.
+            }
+        });
+
+        Zone.Core.ZoneObjectTags.Keep();
+        var read = clock.ElapsedMilliseconds;
         var changed = 0;
-        foreach (var quest in quests ?? []) {
+        foreach (var quest in list) {
             foreach (var goal in (quest?.m_goals ?? []).OfType<PersonaGoalTemplate>()) {
                 var zone = (string) goal.m_destinationZone;
                 var persona = PersonaName.Key(goal.m_personaName);
@@ -79,15 +98,18 @@ internal static class TalkStepCopies {
             }
         }
 
-        if (changed > 0) {
-            Logger.Information("Talk step copies: {0} talk steps name the copy placed in their zone.", Logger.Args(changed));
-        }
+        Logger.Information("Talk step copies: {0} talk steps name the copy placed in their zone ({1} zones read in {2} ms, checked in {3} ms).",
+            Logger.Args(changed, zones.Count, read, clock.ElapsedMilliseconds - read));
     }
 
+    // Built once per zone: rebuilt for every talk step (twice for some), it took most of the start's 9 seconds here.
+    private static readonly System.Collections.Concurrent.ConcurrentDictionary<string, HashSet<string>> s_placed =
+        new(StringComparer.OrdinalIgnoreCase);
+
     private static HashSet<string> Placed(string zone)
-        => Zone.Core.ZoneObjectTags.Tags(zone)
+        => s_placed.GetOrAdd(zone, z => Zone.Core.ZoneObjectTags.Tags(z)
             .Select(t => PersonaName.Key(t.Replace(" instance", "", StringComparison.OrdinalIgnoreCase).Trim()))
-            .ToHashSet(StringComparer.OrdinalIgnoreCase);
+            .ToHashSet(StringComparer.OrdinalIgnoreCase));
 
     /// <summary>
     /// The step's NPC is not placed in its zone, but exactly one NPC there has its game name: Woop Woop Workaround's
@@ -102,9 +124,8 @@ internal static class TalkStepCopies {
         }
 
         // Not a stand-in: the game builds those itself for its scenes (WL-StandIn-KrokodileDundara), so nobody talks to one.
-        var here = placed.Where(t => !string.Equals(t, persona, StringComparison.OrdinalIgnoreCase)
-                                     && !t.Contains("standin", StringComparison.OrdinalIgnoreCase)
-                                     && string.Equals(DisplayKey(t), name, StringComparison.Ordinal)).ToList();
+        var here = (ByName(zone).GetValueOrDefault(name) ?? [])
+            .Where(t => !string.Equals(t, persona, StringComparison.OrdinalIgnoreCase)).ToList();
         if (here.Count != 1) {
             return false;
         }
@@ -115,10 +136,28 @@ internal static class TalkStepCopies {
         return true;
     }
 
+    // A zone's placed NPCs (not stand-ins) by their game name, built once per zone: looked up for every object of the
+    // zone on every talk step, the names took 2.6 seconds of the server's start (2026-12-09).
+    private static readonly System.Collections.Concurrent.ConcurrentDictionary<string, Dictionary<string, List<string>>> s_byName =
+        new(StringComparer.OrdinalIgnoreCase);
+
+    private static Dictionary<string, List<string>> ByName(string zone)
+        => s_byName.GetOrAdd(zone, z => Placed(z)
+            .Where(t => !t.Contains("standin", StringComparison.OrdinalIgnoreCase))
+            .Select(t => (Tag: t, Name: DisplayKey(t)))
+            .Where(x => x.Name.Length > 0)
+            .GroupBy(x => x.Name, StringComparer.Ordinal)
+            .ToDictionary(g => g.Key, g => g.Select(x => x.Tag).ToList(), StringComparer.Ordinal));
+
+    // Kept per name: the same objects stand in many zones.
+    private static readonly System.Collections.Concurrent.ConcurrentDictionary<string, string> s_displayKeys =
+        new(StringComparer.Ordinal);
+
     private static string DisplayKey(string personaOrObject)
-        => Imlight.CoreLib.Game.Madlibs.QuestMadlibs.SpeakerTemplateOf(personaOrObject, 0) is var id and not 0
-           && Imlight.CoreLib.Shared.Resources.CoreObjectFactory.GetCoreTemplate(id) is GameObjectTemplate t
-            ? (string) t.m_displayName ?? ""
-            : "";
+        => s_displayKeys.GetOrAdd(personaOrObject ?? "", name =>
+            Imlight.CoreLib.Game.Madlibs.QuestMadlibs.SpeakerTemplateOf(name, 0) is var id and not 0
+            && Imlight.CoreLib.Shared.Resources.CoreObjectFactory.GetCoreTemplate(id) is GameObjectTemplate t
+                ? (string) t.m_displayName ?? ""
+                : "");
 
 }

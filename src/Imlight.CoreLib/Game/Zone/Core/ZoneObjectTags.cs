@@ -128,7 +128,78 @@ internal static class ZoneObjectTags {
 
     /// <summary>The tags of every object the zone file places (empty when it can't be read).</summary>
     internal static IReadOnlyCollection<string> Tags(string zonePath)
-        => string.IsNullOrEmpty(zonePath) ? [] : s_tags.GetOrAdd(zonePath, Read);
+        => string.IsNullOrEmpty(zonePath) ? [] : s_tags.GetOrAdd(zonePath, ReadKept);
+
+    // The tags kept on disk from the last start (zone-tags.json), for the same game files: reading 767 zone files
+    // for the quest talk steps held the server's start up 7.6 seconds (2026-12-09). The game's revision and Root.wad's
+    // size and file count say whether the game files are the same (as IdCatalog's list); a patch reads them all again.
+    private const string KEPT_FILE = "zone-tags.json";
+    private static readonly Lazy<Dictionary<string, string[]>> s_kept = new(LoadKept);
+    private static int s_newSinceKept;
+
+    private static HashSet<string> ReadKept(string zonePath) {
+        if (s_kept.Value.TryGetValue(zonePath, out var kept)) {
+            return new HashSet<string>(kept, StringComparer.OrdinalIgnoreCase);
+        }
+
+        var tags = Read(zonePath);
+        if (tags.Count > 0) {
+            System.Threading.Interlocked.Increment(ref s_newSinceKept);
+        }
+
+        return tags;
+    }
+
+    private static string GameFilesKey() {
+        try {
+            var revision = Imlight.Common.ConfigurationManager.Settings["Global Settings.GameRevision"].AsString();
+            if (RootArchiveLoader.GetRootWad() is null) {
+                RootArchiveLoader.ReloadRootWad();
+            }
+
+            return RootArchiveLoader.GetRootWad() is { } root ? $"{revision}|{root.Size()}/{root.FileCount}" : null;
+        }
+        catch (Exception) {
+            return null;
+        }
+    }
+
+    private sealed record KeptTags(string Key, Dictionary<string, string[]> Zones);
+
+    private static Dictionary<string, string[]> LoadKept() {
+        try {
+            if (System.IO.File.Exists(KEPT_FILE) && GameFilesKey() is { } key
+                && System.Text.Json.JsonSerializer.Deserialize<KeptTags>(System.IO.File.ReadAllText(KEPT_FILE)) is { } kept
+                && kept.Key == key && kept.Zones is not null) {
+                return new Dictionary<string, string[]>(kept.Zones, StringComparer.OrdinalIgnoreCase);
+            }
+        }
+        catch (Exception ex) {
+            Logger.Warning("Zone object tags: could not read {0}: {1}", Logger.Args(KEPT_FILE, ex.Message));
+        }
+
+        return new Dictionary<string, string[]>(StringComparer.OrdinalIgnoreCase);
+    }
+
+    /// <summary>Writes the zones read so far to disk for the next start, when any were read from their files.</summary>
+    internal static void Keep() {
+        if (System.Threading.Interlocked.Exchange(ref s_newSinceKept, 0) == 0 || GameFilesKey() is not { } key) {
+            return;
+        }
+
+        try {
+            var zones = s_tags.Where(z => z.Value.Count > 0)
+                .ToDictionary(z => z.Key, z => z.Value.ToArray(), StringComparer.OrdinalIgnoreCase);
+            System.IO.Directory.CreateDirectory(System.IO.Path.GetDirectoryName(System.IO.Path.GetFullPath(KEPT_FILE))!);
+            var temp = KEPT_FILE + ".tmp";
+            System.IO.File.WriteAllText(temp, System.Text.Json.JsonSerializer.Serialize(new KeptTags(key, zones)));
+            System.IO.File.Move(temp, KEPT_FILE, overwrite: true);
+            Logger.Information("Zone object tags: kept {0} zones in {1} for the next start.", Logger.Args(zones.Count, KEPT_FILE));
+        }
+        catch (Exception ex) {
+            Logger.Warning("Zone object tags: could not write {0}: {1}", Logger.Args(KEPT_FILE, ex.Message));
+        }
+    }
 
     private static HashSet<string> Read(string zonePath) {
         var tags = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
