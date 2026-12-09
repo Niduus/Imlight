@@ -1,0 +1,58 @@
+{
+  "id": "1578762314201698324",
+  "title": "Regarding the Merle Ambrose questline",
+  "anonymized": 2,
+  "url": "https://discord.com/channels/1576117907186782278/1578762314201698324",
+  "guildId": "1576117907186782278",
+  "guildName": "Ahziael",
+  "forumId": "1576119414838001694",
+  "forumName": "🐞┃bugs",
+  "authorName": "ANON1",
+  "createdAt": "2026-12-05T13:17:47.691Z",
+  "tags": [
+    "Not Fixed",
+    "Quests"
+  ],
+  "collected": true,
+  "issue": {
+    "repo": "Niduus/Imlight",
+    "number": 1774,
+    "url": "https://github.com/Niduus/Imlight/issues/1774",
+    "state": "open"
+  },
+  "archived": false,
+  "locked": false,
+  "syncedAt": "2026-12-09T01:01:06.935Z",
+  "messages": [
+    {
+      "id": "1578762314201698324",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-05T13:17:47.691Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "Regarding the Merle Ambrose questline, there is only one part that should be removed; there is no such thing as an \"advanced\" quest—in the original version, there is only the Unicorn Way quest at the beginning.\nThis quest appears only after consuming a level 50 elixir; it shouldn't be there from the start.",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1578762314583244911",
+          "name": "attachment 1.webp",
+          "contentType": "image/webp",
+          "size": 117818,
+          "isImage": true,
+          "file": "1578762314201698324-1.webp",
+          "pushed": false
+        },
+        {
+          "id": "1578762315111600128",
+          "name": "attachment 2.webp",
+          "contentType": "image/webp",
+          "size": 433080,
+          "isImage": true,
+          "file": "1578762314201698324-2.webp",
+          "pushed": false
+        }
+      ]
+    }
+  ]
+}

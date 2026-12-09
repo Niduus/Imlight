@@ -21,7 +21,7 @@ A post drops off this list when its tag is removed.
 | [1578324723861815306](1578324723861815306/post.md) | Maycast heal being sent on an oppponent | Laimorgue | 2026-12-04 | 2 | 0 | open | [Niduus/Imlight#1777](https://github.com/Niduus/Imlight/issues/1777) |
 | [1578547673756082340](1578547673756082340/post.md) | game bugs in | Mico | 2026-12-04 | 3 | 6 | open | [Niduus/Imlight#1776](https://github.com/Niduus/Imlight/issues/1776) |
 | [1578761704899088494](1578761704899088494/post.md) | level potion | Mico | 2026-12-05 | 1 | 1 | open | [Niduus/Imlight#1775](https://github.com/Niduus/Imlight/issues/1775) |
-| [1578762314201698324](1578762314201698324/post.md) | Regarding the Merle Ambrose questline | Mico | 2026-12-05 | 0 | 2 | open | [Niduus/Imlight#1774](https://github.com/Niduus/Imlight/issues/1774) |
+| [1578762314201698324](1578762314201698324/post.md) | Regarding the Merle Ambrose questline | ANON1 | 2026-12-05 | 0 | 2 | open | [Niduus/Imlight#1774](https://github.com/Niduus/Imlight/issues/1774) |
 | [1578859912186827015](1578859912186827015/post.md) | NPCs purchased from the marketplace for combat purposes | ANON1 | 2026-12-05 | 0 | 2 | open | [Niduus/Imlight#1773](https://github.com/Niduus/Imlight/issues/1773) |
 | [1578862021636784299](1578862021636784299/post.md) | Initial rank and ranks | ANON1 | 2026-12-05 | 0 | 1 | open | [Niduus/Imlight#1772](https://github.com/Niduus/Imlight/issues/1772) |
 | [1579184893576093756](1579184893576093756/post.md) | **Bug Report — Ahziael UI v0.10.995** | ANON1 | 2026-12-06 | 0 | 5 | open | [Niduus/Imlight#1771](https://github.com/Niduus/Imlight/issues/1771) |
