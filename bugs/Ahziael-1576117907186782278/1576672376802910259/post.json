@@ -1,0 +1,144 @@
+{
+  "id": "1576672376802910259",
+  "title": "card tasks and side tasks",
+  "anonymized": 2,
+  "url": "https://discord.com/channels/1576117907186782278/1576672376802910259",
+  "guildId": "1576117907186782278",
+  "guildName": "Ahziael",
+  "forumId": "1576119414838001694",
+  "forumName": "🐞┃bugs",
+  "authorName": "ANON1",
+  "createdAt": "2026-11-29T18:53:07.786Z",
+  "tags": [
+    "Not Fixed",
+    "Quests",
+    "Interactable"
+  ],
+  "collected": true,
+  "issue": {
+    "repo": "Niduus/Imlight",
+    "number": 1785,
+    "url": "https://github.com/Niduus/Imlight/issues/1785",
+    "state": "open"
+  },
+  "archived": false,
+  "locked": false,
+  "syncedAt": "2026-12-09T01:02:09.875Z",
+  "messages": [
+    {
+      "id": "1576672376802910259",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-11-29T18:53:07.786Z",
+      "editedAt": "2026-11-29T19:36:42.215Z",
+      "replyTo": "",
+      "content": "The card-related tasks and side quests are, frankly, very buggy—for instance, certain missions required to obtain cards, as well as tasks like taking photographs.\nMany side quests like this are bugged—they show '0', and the doors for these side quests won't open either.",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1576672377167683756",
+          "name": "attachment 1.jpg",
+          "contentType": "image/jpeg",
+          "size": 898607,
+          "isImage": true,
+          "file": "1576672376802910259-1.jpg",
+          "pushed": false
+        }
+      ]
+    },
+    {
+      "id": "1576676423479988385",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-11-29T19:09:12.589Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1576676423165411488",
+          "name": "attachment 1.jpg",
+          "contentType": "image/jpeg",
+          "size": 1309057,
+          "isImage": true,
+          "file": "1576676423479988385-1.jpg",
+          "pushed": false
+        }
+      ]
+    },
+    {
+      "id": "1576679953871802480",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-11-29T19:23:14.300Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1576679953146056946",
+          "name": "attachment 1.jpg",
+          "contentType": "image/jpeg",
+          "size": 1058187,
+          "isImage": true,
+          "file": "1576679953871802480-1.jpg",
+          "pushed": false
+        },
+        {
+          "id": "1576679953574133760",
+          "name": "attachment 2.jpg",
+          "contentType": "image/jpeg",
+          "size": 809445,
+          "isImage": true,
+          "file": "1576679953871802480-2.jpg",
+          "pushed": false
+        }
+      ]
+    },
+    {
+      "id": "1576683388486688889",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-11-29T19:36:53.176Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1576683388272771224",
+          "name": "attachment 1.jpg",
+          "contentType": "image/jpeg",
+          "size": 691402,
+          "isImage": true,
+          "file": "1576683388486688889-1.jpg",
+          "pushed": false
+        }
+      ]
+    },
+    {
+      "id": "1578702906570579969",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-05T09:21:43.808Z",
+      "editedAt": "",
+      "replyTo": "1576672376802910259",
+      "content": "Sadly side quests are very buggy we are first working on main quests",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1578760862527651941",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-05T13:12:01.585Z",
+      "editedAt": "",
+      "replyTo": "1578702906570579969",
+      "content": "I understand; I'm glad to hear that—testing is a great thing to do. Best of luck, and keep up the good work!",
+      "embeds": [],
+      "attachments": []
+    }
+  ]
+}
