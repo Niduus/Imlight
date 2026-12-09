@@ -1,0 +1,50 @@
+{
+  "id": "1576675782951051485",
+  "title": "Gardening Spelss",
+  "anonymized": 2,
+  "url": "https://discord.com/channels/1576117907186782278/1576675782951051485",
+  "guildId": "1576117907186782278",
+  "guildName": "Ahziael",
+  "forumId": "1576119414838001694",
+  "forumName": "🐞┃bugs",
+  "authorName": "ANON1",
+  "createdAt": "2026-11-29T19:06:39.875Z",
+  "tags": [
+    "NPC",
+    "Not Fixed",
+    "Interactable"
+  ],
+  "collected": true,
+  "issue": {
+    "repo": "Niduus/Imlight",
+    "number": 1784,
+    "url": "https://github.com/Niduus/Imlight/issues/1784",
+    "state": "open"
+  },
+  "archived": false,
+  "locked": false,
+  "syncedAt": "2026-12-09T01:02:05.956Z",
+  "messages": [
+    {
+      "id": "1576675782951051485",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-11-29T19:06:39.875Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "There are no garden cards either; none of them are added.",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1576675783588450536",
+          "name": "attachment 1.jpg",
+          "contentType": "image/jpeg",
+          "size": 856690,
+          "isImage": true,
+          "file": "1576675782951051485-1.jpg",
+          "pushed": false
+        }
+      ]
+    }
+  ]
+}
