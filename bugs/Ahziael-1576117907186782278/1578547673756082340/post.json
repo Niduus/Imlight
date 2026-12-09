@@ -1,0 +1,130 @@
+{
+  "id": "1578547673756082340",
+  "title": "game bugs in",
+  "anonymized": 2,
+  "url": "https://discord.com/channels/1576117907186782278/1578547673756082340",
+  "guildId": "1576117907186782278",
+  "guildName": "Ahziael",
+  "forumId": "1576119414838001694",
+  "forumName": "🐞┃bugs",
+  "authorName": "ANON1",
+  "createdAt": "2026-12-04T23:04:53.421Z",
+  "tags": [
+    "NPC",
+    "Character",
+    "Dialogue",
+    "Quests",
+    "Not Fixed"
+  ],
+  "collected": true,
+  "issue": {
+    "repo": "Niduus/Imlight",
+    "number": 1776,
+    "url": "https://github.com/Niduus/Imlight/issues/1776",
+    "state": "open"
+  },
+  "archived": false,
+  "locked": false,
+  "syncedAt": "2026-12-09T01:01:15.919Z",
+  "messages": [
+    {
+      "id": "1578547673756082340",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-04T23:04:53.421Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "The introductory training room and the sequence where the manager assigns a task and sends the player to the unicorn are broken; could you please fix these in the new patch?\nAlso, when we open the Crownshop, nothing is displayed on the page.\nI think these might have gotten a bit messed up while they were trying to fix other issues.",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1578547674435817613",
+          "name": "attachment 1.jpg",
+          "contentType": "image/jpeg",
+          "size": 999744,
+          "isImage": true,
+          "file": "1578547673756082340-1.jpg",
+          "pushed": false
+        },
+        {
+          "id": "1578547675496714381",
+          "name": "attachment 2.jpg",
+          "contentType": "image/jpeg",
+          "size": 1000522,
+          "isImage": true,
+          "file": "1578547673756082340-2.jpg",
+          "pushed": false
+        },
+        {
+          "id": "1578547677090816000",
+          "name": "attachment 3.jpg",
+          "contentType": "image/jpeg",
+          "size": 1134682,
+          "isImage": true,
+          "file": "1578547673756082340-3.jpg",
+          "pushed": false
+        },
+        {
+          "id": "1578547677552054333",
+          "name": "attachment 4.jpg",
+          "contentType": "image/jpeg",
+          "size": 1227275,
+          "isImage": true,
+          "file": "1578547673756082340-4.jpg",
+          "pushed": false
+        },
+        {
+          "id": "1578547678021947422",
+          "name": "attachment 5.jpg",
+          "contentType": "image/jpeg",
+          "size": 1374499,
+          "isImage": true,
+          "file": "1578547673756082340-5.jpg",
+          "pushed": false
+        },
+        {
+          "id": "1578547678512414813",
+          "name": "attachment 6.png",
+          "contentType": "image/png",
+          "size": 2057927,
+          "isImage": true,
+          "file": "1578547673756082340-6.png",
+          "pushed": false
+        }
+      ]
+    },
+    {
+      "id": "1578608623356084245",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-05T03:07:04.938Z",
+      "editedAt": "",
+      "replyTo": "1578524191555199109",
+      "content": "",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1578708710811902013",
+      "authorName": "ANON3",
+      "authorIsBot": false,
+      "createdAt": "2026-12-05T09:44:47.647Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "Do not post different issues in the same Forum. Each forum is to have it's own issue. Please make these other issues their own posts",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1578763940375035905",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-05T13:24:15.401Z",
+      "editedAt": "",
+      "replyTo": "1578708710811902013",
+      "content": "I’m sorry, I didn’t know; now I’m aware, so I’ve opened it again as a separate topic.",
+      "embeds": [],
+      "attachments": []
+    }
+  ]
+}
