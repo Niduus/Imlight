@@ -1,0 +1,58 @@
+{
+  "id": "1578859912186827015",
+  "title": "NPCs purchased from the marketplace for combat purposes",
+  "anonymized": 2,
+  "url": "https://discord.com/channels/1576117907186782278/1578859912186827015",
+  "guildId": "1576117907186782278",
+  "guildName": "Ahziael",
+  "forumId": "1576119414838001694",
+  "forumName": "🐞┃bugs",
+  "authorName": "ANON1",
+  "createdAt": "2026-12-05T19:45:36.864Z",
+  "tags": [
+    "Items",
+    "Not Fixed"
+  ],
+  "collected": true,
+  "issue": {
+    "repo": "Niduus/Imlight",
+    "number": 1773,
+    "url": "https://github.com/Niduus/Imlight/issues/1773",
+    "state": "open"
+  },
+  "archived": false,
+  "locked": false,
+  "syncedAt": "2026-12-09T01:01:01.570Z",
+  "messages": [
+    {
+      "id": "1578859912186827015",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-05T19:45:36.864Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "NPCs purchased from the marketplace for combat purposes are not included; could you please add them?",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1578859912673501424",
+          "name": "attachment 1.png",
+          "contentType": "image/png",
+          "size": 2598541,
+          "isImage": true,
+          "file": "1578859912186827015-1.png",
+          "pushed": false
+        },
+        {
+          "id": "1578859913080209440",
+          "name": "attachment 2.png",
+          "contentType": "image/png",
+          "size": 2780388,
+          "isImage": true,
+          "file": "1578859912186827015-2.png",
+          "pushed": false
+        }
+      ]
+    }
+  ]
+}
