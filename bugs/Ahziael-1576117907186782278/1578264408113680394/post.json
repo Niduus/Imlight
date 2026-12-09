@@ -1,0 +1,93 @@
+{
+  "id": "1578264408113680394",
+  "title": "Unable to Talk to Lady Oriel",
+  "anonymized": 2,
+  "url": "https://discord.com/channels/1576117907186782278/1578264408113680394",
+  "guildId": "1576117907186782278",
+  "guildName": "Ahziael",
+  "forumId": "1576119414838001694",
+  "forumName": "🐞┃bugs",
+  "authorName": "ANON1",
+  "createdAt": "2026-12-04T04:19:17.629Z",
+  "tags": [
+    "NPC",
+    "Dialogue",
+    "Not Fixed",
+    "Quests"
+  ],
+  "collected": true,
+  "issue": {
+    "repo": "Niduus/Imlight",
+    "number": 1778,
+    "url": "https://github.com/Niduus/Imlight/issues/1778",
+    "state": "open"
+  },
+  "archived": false,
+  "locked": false,
+  "syncedAt": "2026-12-09T01:01:28.307Z",
+  "messages": [
+    {
+      "id": "1578264408113680394",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-04T04:19:17.629Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "In the Main story quest \"Monsters and Mazes,\" I am unable to get the Interact Prompt to pop up to talk to her for my quest.",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1578264408570732736",
+          "name": "attachment 1.png",
+          "contentType": "image/png",
+          "size": 4024356,
+          "isImage": true,
+          "file": "1578264408113680394-1.png",
+          "pushed": false
+        },
+        {
+          "id": "1578264409514442823",
+          "name": "attachment 2.png",
+          "contentType": "image/png",
+          "size": 4492249,
+          "isImage": true,
+          "file": "1578264408113680394-2.png",
+          "pushed": false
+        }
+      ]
+    },
+    {
+      "id": "1578325521371103313",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-04T08:22:08.165Z",
+      "editedAt": "",
+      "replyTo": "1578264408113680394",
+      "content": "you can, the big problem is that the interaction is displaced behind her",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1578326075371692053",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-04T08:24:20.249Z",
+      "editedAt": "",
+      "replyTo": "1578325521371103313",
+      "content": "Gotcha",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1578371602440261643",
+      "authorName": "ANON3",
+      "authorIsBot": false,
+      "createdAt": "2026-12-04T11:25:14.748Z",
+      "editedAt": "",
+      "replyTo": "1578325521371103313",
+      "content": "Its the radius",
+      "embeds": [],
+      "attachments": []
+    }
+  ]
+}

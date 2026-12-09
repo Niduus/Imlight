@@ -1,0 +1,38 @@
+# Unable to Talk to Lady Oriel
+
+- Forum: #🐞┃bugs in Ahziael
+- Post: https://discord.com/channels/1576117907186782278/1578264408113680394
+- Started by: ANON1
+- Created: 2026-12-04T04:19:17.629Z
+- Tags: NPC, Dialogue, Not Fixed, Quests
+- Status: open
+- Messages: 4, attachments: 2
+- GitHub issue: https://github.com/Niduus/Imlight/issues/1778
+- Saved: 2026-12-09T01:01:28.307Z
+
+## Opening post
+**ANON1** · 2026-12-04T04:19:17.629Z
+
+In the Main story quest "Monsters and Mazes," I am unable to get the Interact Prompt to pop up to talk to her for my quest.
+
+![attachment 1.png](files/1578264408113680394-1.png)
+
+![attachment 2.png](files/1578264408113680394-2.png)
+
+## Reply 1
+**ANON2** · 2026-12-04T08:22:08.165Z
+_Replying to the opening post_
+
+you can, the big problem is that the interaction is displaced behind her
+
+## Reply 2
+**ANON1** · 2026-12-04T08:24:20.249Z
+_Replying to reply 1_
+
+Gotcha
+
+## Reply 3
+**ANON3** · 2026-12-04T11:25:14.748Z
+_Replying to reply 1_
+
+Its the radius
