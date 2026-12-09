@@ -1,0 +1,93 @@
+{
+  "id": "1577169028001173556",
+  "title": "Soft Locks in Malistaire's Dungeon",
+  "anonymized": 2,
+  "url": "https://discord.com/channels/1576117907186782278/1577169028001173556",
+  "guildId": "1576117907186782278",
+  "guildName": "Ahziael",
+  "forumId": "1576119414838001694",
+  "forumName": "🐞┃bugs",
+  "authorName": "ANON1",
+  "createdAt": "2026-12-01T03:46:38.659Z",
+  "tags": [
+    "Soft-Lock",
+    "Not Fixed",
+    "Quests"
+  ],
+  "collected": true,
+  "issue": {
+    "repo": "Niduus/Imlight",
+    "number": 1780,
+    "url": "https://github.com/Niduus/Imlight/issues/1780",
+    "state": "open"
+  },
+  "archived": false,
+  "locked": false,
+  "syncedAt": "2026-12-09T01:01:43.961Z",
+  "messages": [
+    {
+      "id": "1577169028001173556",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-01T03:46:38.659Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "The Elevator in Malistaire's Dungeon is bugged and does not work. Soft Locking the Dungeon",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1577169028412080359",
+          "name": "attachment 1.png",
+          "contentType": "image/png",
+          "size": 3242610,
+          "isImage": true,
+          "file": "1577169028001173556-1.png",
+          "pushed": false
+        }
+      ]
+    },
+    {
+      "id": "1577172323000254538",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-01T03:59:44.248Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "Soft Lock in Malistaire's Dungeon",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1578224347422785538",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-04T01:40:06.416Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "Soft Locks in Malistaire's Dungeon",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1578224537898852392",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-04T01:40:51.829Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "The Interact Prompt for the Crystal Pedestal doesn't show up, not letting you unlock the Door to Malistaire's Lair",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1578224537584275527",
+          "name": "attachment 1.png",
+          "contentType": "image/png",
+          "size": 2505027,
+          "isImage": true,
+          "file": "1578224537898852392-1.png",
+          "pushed": false
+        }
+      ]
+    }
+  ]
+}
