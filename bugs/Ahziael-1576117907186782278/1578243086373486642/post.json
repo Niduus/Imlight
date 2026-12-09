@@ -1,0 +1,39 @@
+{
+  "id": "1578243086373486642",
+  "title": "Bug Report: Starting quest gets stuck on \"Talk To Merle Ambrose in The Commons\"",
+  "anonymized": 2,
+  "url": "https://discord.com/channels/1576117907186782278/1578243086373486642",
+  "guildId": "1576117907186782278",
+  "guildName": "Ahziael",
+  "forumId": "1576119414838001694",
+  "forumName": "🐞┃bugs",
+  "authorName": "ANON1",
+  "createdAt": "2026-12-04T02:54:34.130Z",
+  "tags": [
+    "Not Fixed",
+    "Quests"
+  ],
+  "collected": true,
+  "issue": {
+    "repo": "Niduus/Imlight",
+    "number": 1789,
+    "url": "https://github.com/Niduus/Imlight/issues/1789",
+    "state": "open"
+  },
+  "archived": true,
+  "locked": false,
+  "syncedAt": "2026-12-09T01:02:46.927Z",
+  "messages": [
+    {
+      "id": "1578397387318366222",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-04T13:07:42.342Z",
+      "editedAt": "",
+      "replyTo": "1578243086373486642",
+      "content": "Probably a quest mismatch client thinks ambrose has that quest but server does not give it to ambrose",
+      "embeds": [],
+      "attachments": []
+    }
+  ]
+}
