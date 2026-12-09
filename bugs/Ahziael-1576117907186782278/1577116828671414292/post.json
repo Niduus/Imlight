@@ -1,0 +1,58 @@
+{
+  "id": "1577116828671414292",
+  "title": "Teleporters in The Forum are mis-labeled",
+  "anonymized": 2,
+  "url": "https://discord.com/channels/1576117907186782278/1577116828671414292",
+  "guildId": "1576117907186782278",
+  "guildName": "Ahziael",
+  "forumId": "1576119414838001694",
+  "forumName": "🐞┃bugs",
+  "authorName": "ANON1",
+  "createdAt": "2026-12-01T00:19:13.369Z",
+  "tags": [
+    "Not Fixed",
+    "Interactable"
+  ],
+  "collected": true,
+  "issue": {
+    "repo": "Niduus/Imlight",
+    "number": 1781,
+    "url": "https://github.com/Niduus/Imlight/issues/1781",
+    "state": "open"
+  },
+  "archived": false,
+  "locked": false,
+  "syncedAt": "2026-12-09T01:01:49.751Z",
+  "messages": [
+    {
+      "id": "1577116828671414292",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-01T00:19:13.369Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "The Teleporters at the Teleporter Hub should have the following names:\nBlue: \"To Greyscale's Tower\"\nPurple: \"To The Academy\"\nOrange: \"To Draconian Tower\"\n\nThe Teleporters back to the Teleporter Hub are also mis-labeled\nThey should all say \"To Teleport Hub\"",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1577116829011157072",
+          "name": "attachment 1.png",
+          "contentType": "image/png",
+          "size": 802809,
+          "isImage": true,
+          "file": "1577116828671414292-1.png",
+          "pushed": false
+        },
+        {
+          "id": "1577116829560864851",
+          "name": "attachment 2.png",
+          "contentType": "image/png",
+          "size": 1196261,
+          "isImage": true,
+          "file": "1577116828671414292-2.png",
+          "pushed": false
+        }
+      ]
+    }
+  ]
+}

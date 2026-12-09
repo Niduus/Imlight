@@ -13,7 +13,7 @@ A post drops off this list when its tag is removed.
 | [1576675782951051485](1576675782951051485/post.md) | Gardening Spelss | Mico | 2026-11-29 | 0 | 1 | open | [Niduus/Imlight#1784](https://github.com/Niduus/Imlight/issues/1784) |
 | [1576689343706308849](1576689343706308849/post.md) | Box Bug | Mico | 2026-11-29 | 1 | 2 | open | [Niduus/Imlight#1783](https://github.com/Niduus/Imlight/issues/1783) |
 | [1577063586197676062](1577063586197676062/post.md) | Bugs Npc | Mico | 2026-11-30 | 0 | 2 | open | [Niduus/Imlight#1782](https://github.com/Niduus/Imlight/issues/1782) |
-| [1577116828671414292](1577116828671414292/post.md) | Teleporters in The Forum are mis-labeled | Mitsu | 2026-12-01 | 0 | 2 | open | [Niduus/Imlight#1781](https://github.com/Niduus/Imlight/issues/1781) |
+| [1577116828671414292](1577116828671414292/post.md) | Teleporters in The Forum are mis-labeled | ANON1 | 2026-12-01 | 0 | 2 | open | [Niduus/Imlight#1781](https://github.com/Niduus/Imlight/issues/1781) |
 | [1577169028001173556](1577169028001173556/post.md) | Soft Locks in Malistaire's Dungeon | ANON1 | 2026-12-01 | 3 | 2 | open | [Niduus/Imlight#1780](https://github.com/Niduus/Imlight/issues/1780) |
 | [1577385011974508708](1577385011974508708/post.md) | quest door trigger | ANON1 | 2026-12-01 | 1 | 6 | open | [Niduus/Imlight#1779](https://github.com/Niduus/Imlight/issues/1779) |
 | [1578243086373486642](1578243086373486642/post.md) | Bug Report: Starting quest gets stuck on "Talk To Merle Ambrose in The Commons" |  | 2026-12-04 | 0 | 0 | closed | [Niduus/Imlight#1789](https://github.com/Niduus/Imlight/issues/1789) |
