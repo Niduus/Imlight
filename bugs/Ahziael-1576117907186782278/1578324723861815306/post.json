@@ -1,0 +1,62 @@
+{
+  "id": "1578324723861815306",
+  "title": "Maycast heal being sent on an oppponent",
+  "anonymized": 2,
+  "url": "https://discord.com/channels/1576117907186782278/1578324723861815306",
+  "guildId": "1576117907186782278",
+  "guildName": "Ahziael",
+  "forumId": "1576119414838001694",
+  "forumName": "🐞┃bugs",
+  "authorName": "ANON1",
+  "createdAt": "2026-12-04T08:18:58.024Z",
+  "tags": [
+    "Combat",
+    "Not Fixed",
+    "Pets"
+  ],
+  "collected": true,
+  "issue": {
+    "repo": "Niduus/Imlight",
+    "number": 1777,
+    "url": "https://github.com/Niduus/Imlight/issues/1777",
+    "state": "open"
+  },
+  "archived": false,
+  "locked": false,
+  "syncedAt": "2026-12-09T01:01:25.267Z",
+  "messages": [
+    {
+      "id": "1578324723861815306",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-04T08:18:58.024Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "The energizing pet talent, which is an healing current maycast, will cast the healing current on the opponent instead of healing the pet's owner.",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1578332461459308585",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-04T08:49:42.811Z",
+      "editedAt": "2026-12-04T08:49:53.582Z",
+      "replyTo": "",
+      "content": "Can confirm Energizing Battery targets the Enemy. \nIf there are any other May Casts talents not choosing the right Target, please add them here as well",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1578524191555199109",
+      "authorName": "ANON3",
+      "authorIsBot": false,
+      "createdAt": "2026-12-04T21:31:34.828Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "Each forum post is to be dedicated to one singular bug. Please file these under new forums if you feel they are important to share",
+      "embeds": [],
+      "attachments": []
+    }
+  ]
+}
