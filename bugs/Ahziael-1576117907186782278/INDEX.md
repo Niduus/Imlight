@@ -23,6 +23,6 @@ A post drops off this list when its tag is removed.
 | [1578761704899088494](1578761704899088494/post.md) | level potion | Mico | 2026-12-05 | 1 | 1 | open | [Niduus/Imlight#1775](https://github.com/Niduus/Imlight/issues/1775) |
 | [1578762314201698324](1578762314201698324/post.md) | Regarding the Merle Ambrose questline | Mico | 2026-12-05 | 0 | 2 | open | [Niduus/Imlight#1774](https://github.com/Niduus/Imlight/issues/1774) |
 | [1578859912186827015](1578859912186827015/post.md) | NPCs purchased from the marketplace for combat purposes | Mico | 2026-12-05 | 0 | 2 | open | [Niduus/Imlight#1773](https://github.com/Niduus/Imlight/issues/1773) |
-| [1578862021636784299](1578862021636784299/post.md) | Initial rank and ranks | Mico | 2026-12-05 | 0 | 1 | open | [Niduus/Imlight#1772](https://github.com/Niduus/Imlight/issues/1772) |
+| [1578862021636784299](1578862021636784299/post.md) | Initial rank and ranks | ANON1 | 2026-12-05 | 0 | 1 | open | [Niduus/Imlight#1772](https://github.com/Niduus/Imlight/issues/1772) |
 | [1579184893576093756](1579184893576093756/post.md) | **Bug Report — Ahziael UI v0.10.995** | ANON1 | 2026-12-06 | 0 | 5 | open | [Niduus/Imlight#1771](https://github.com/Niduus/Imlight/issues/1771) |
 | [1579845336833196102](1579845336833196102/post.md) | No dialogues? | ANON1 | 2026-12-08 | 4 | 0 | open | [Niduus/Imlight#1770](https://github.com/Niduus/Imlight/issues/1770) |

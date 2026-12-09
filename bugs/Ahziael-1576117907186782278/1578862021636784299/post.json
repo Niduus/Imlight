@@ -1,0 +1,49 @@
+{
+  "id": "1578862021636784299",
+  "title": "Initial rank and ranks",
+  "anonymized": 2,
+  "url": "https://discord.com/channels/1576117907186782278/1578862021636784299",
+  "guildId": "1576117907186782278",
+  "guildName": "Ahziael",
+  "forumId": "1576119414838001694",
+  "forumName": "🐞┃bugs",
+  "authorName": "ANON1",
+  "createdAt": "2026-12-05T19:53:59.796Z",
+  "tags": [
+    "Not Fixed",
+    "Quests"
+  ],
+  "collected": true,
+  "issue": {
+    "repo": "Niduus/Imlight",
+    "number": 1772,
+    "url": "https://github.com/Niduus/Imlight/issues/1772",
+    "state": "open"
+  },
+  "archived": false,
+  "locked": false,
+  "syncedAt": "2026-12-09T01:00:57.399Z",
+  "messages": [
+    {
+      "id": "1578862021636784299",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-05T19:53:59.796Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "The feature for awarding ranks after completing the game's first quest has not been implemented; it is necessary to include the original Wizard101-style ranks, especially for the very first quest.",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1578862022039179336",
+          "name": "attachment 1.png",
+          "contentType": "image/png",
+          "size": 1752219,
+          "isImage": true,
+          "file": "1578862021636784299-1.png",
+          "pushed": false
+        }
+      ]
+    }
+  ]
+}
