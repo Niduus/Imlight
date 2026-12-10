@@ -1,0 +1,54 @@
+{
+  "id": "1580279348186062868",
+  "title": "dormitories",
+  "anonymized": 2,
+  "url": "https://discord.com/channels/1576117907186782278/1580279348186062868",
+  "guildId": "1576117907186782278",
+  "guildName": "Ahziael",
+  "forumId": "1576119414838001694",
+  "forumName": "🐞┃bugs",
+  "authorName": "ANON1",
+  "createdAt": "2026-12-09T17:45:56.778Z",
+  "tags": [
+    "Character",
+    "Ahziael",
+    "Not Fixed"
+  ],
+  "collected": true,
+  "issue": null,
+  "archived": false,
+  "locked": false,
+  "syncedAt": "2026-12-10T05:24:58.820Z",
+  "messages": [
+    {
+      "id": "1580279348186062868",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-09T17:45:56.778Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "I can't get in or out of the dorms; the teleport code hasn't been written.",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1580279348601032784",
+          "name": "attachment 1.jpg",
+          "contentType": "image/jpeg",
+          "size": 890529,
+          "isImage": true,
+          "file": "1580279348186062868-1.jpg",
+          "pushed": false
+        },
+        {
+          "id": "1580279349205147841",
+          "name": "attachment 2.jpg",
+          "contentType": "image/jpeg",
+          "size": 819768,
+          "isImage": true,
+          "file": "1580279348186062868-2.jpg",
+          "pushed": false
+        }
+      ]
+    }
+  ]
+}
