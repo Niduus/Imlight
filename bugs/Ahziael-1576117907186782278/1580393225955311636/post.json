@@ -24,7 +24,7 @@
   },
   "archived": false,
   "locked": false,
-  "syncedAt": "2026-12-10T05:39:32.547Z",
+  "syncedAt": "2026-12-10T07:03:06.398Z",
   "messages": [
     {
       "id": "1580393225955311636",
@@ -67,6 +67,28 @@
       "editedAt": "",
       "replyTo": "1580458762362159125",
       "content": "So I blame you for it (jokes) 🤣",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1580479917609713788",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-10T07:02:56.255Z",
+      "editedAt": "",
+      "replyTo": "1580458904033304600",
+      "content": "Idk honestly why i did it but any dungeon is practically not replayable",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1580479933547815003",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-10T07:03:00.055Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "Simple fix but yea",
       "embeds": [],
       "attachments": []
     }

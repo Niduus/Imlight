@@ -6,9 +6,9 @@
 - Created: 2026-12-10T01:18:27.354Z
 - Tags: Dialogue, Ahziael, Not Fixed, Quests
 - Status: open
-- Messages: 4, attachments: 0
+- Messages: 6, attachments: 0
 - GitHub issue: https://github.com/Niduus/Imlight/issues/1793
-- Saved: 2026-12-10T05:39:32.547Z
+- Saved: 2026-12-10T07:03:06.398Z
 
 ## Opening post
 **ANON1** · 2026-12-10T01:18:27.354Z
@@ -31,3 +31,14 @@ I think thats my bad i intentionally made inst quests not redoable
 _Replying to reply 2_
 
 So I blame you for it (jokes) 🤣
+
+## Reply 4
+**ANON2** · 2026-12-10T07:02:56.255Z
+_Replying to reply 3_
+
+Idk honestly why i did it but any dungeon is practically not replayable
+
+## Reply 5
+**ANON2** · 2026-12-10T07:03:00.055Z
+
+Simple fix but yea
