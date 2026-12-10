@@ -19,7 +19,7 @@ A post drops off this list when its tag is removed.
 | [1578243086373486642](1578243086373486642/post.md) | Bug Report: Starting quest gets stuck on "Talk To Merle Ambrose in The Commons" | ANON1 | 2026-12-04 | 0 | 0 | closed | [Niduus/Imlight#1789](https://github.com/Niduus/Imlight/issues/1789) |
 | [1578264408113680394](1578264408113680394/post.md) | Unable to Talk to Lady Oriel | ANON1 | 2026-12-04 | 5 | 2 | open | [Niduus/Imlight#1778](https://github.com/Niduus/Imlight/issues/1778) |
 | [1578324723861815306](1578324723861815306/post.md) | Maycast heal being sent on an oppponent | ANON1 | 2026-12-04 | 2 | 0 | open | [Niduus/Imlight#1777](https://github.com/Niduus/Imlight/issues/1777) |
-| [1578547673756082340](1578547673756082340/post.md) | game bugs in | ANON1 | 2026-12-04 | 5 | 6 | open | [Niduus/Imlight#1776](https://github.com/Niduus/Imlight/issues/1776) |
+| [1578547673756082340](1578547673756082340/post.md) | game bugs in | ANON1 | 2026-12-04 | 6 | 6 | open | [Niduus/Imlight#1776](https://github.com/Niduus/Imlight/issues/1776) |
 | [1578761704899088494](1578761704899088494/post.md) | level potion | ANON1 | 2026-12-05 | 1 | 1 | open | [Niduus/Imlight#1775](https://github.com/Niduus/Imlight/issues/1775) |
 | [1578762314201698324](1578762314201698324/post.md) | Regarding the Merle Ambrose questline | ANON1 | 2026-12-05 | 0 | 2 | open | [Niduus/Imlight#1774](https://github.com/Niduus/Imlight/issues/1774) |
 | [1578859912186827015](1578859912186827015/post.md) | NPCs purchased from the marketplace for combat purposes | ANON1 | 2026-12-05 | 0 | 2 | open | [Niduus/Imlight#1773](https://github.com/Niduus/Imlight/issues/1773) |

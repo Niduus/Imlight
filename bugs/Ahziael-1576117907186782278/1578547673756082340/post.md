@@ -6,9 +6,9 @@
 - Created: 2026-12-04T23:04:53.421Z
 - Tags: NPC, Character, Dialogue, Quests, Not Fixed
 - Status: open
-- Messages: 6, attachments: 6
+- Messages: 7, attachments: 6
 - GitHub issue: https://github.com/Niduus/Imlight/issues/1776
-- Saved: 2026-12-10T21:28:20.541Z
+- Saved: 2026-12-10T21:47:37.059Z
 
 ## Opening post
 **ANON1** · 2026-12-04T23:04:53.421Z
@@ -56,3 +56,9 @@ The problem with the tutorial is the gear given by the tutorial it gives spells 
 _Replying to reply 4_
 
 The tutorial is not supported directly. I can make changes but heard there are more bugs in tutorial that I just can't be bothered
+
+## Reply 6
+**ANON4** · 2026-12-10T21:47:30.019Z
+_Replying to reply 5_
+
+I got the tutorial working.. lol
