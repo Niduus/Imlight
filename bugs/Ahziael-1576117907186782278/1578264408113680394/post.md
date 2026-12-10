@@ -6,9 +6,9 @@
 - Created: 2026-12-04T04:19:17.629Z
 - Tags: NPC, Dialogue, Not Fixed, Quests
 - Status: open
-- Messages: 4, attachments: 2
+- Messages: 5, attachments: 2
 - GitHub issue: https://github.com/Niduus/Imlight/issues/1778
-- Saved: 2026-12-09T01:01:28.307Z
+- Saved: 2026-12-10T04:30:26.295Z
 
 ## Opening post
 **ANON1** · 2026-12-04T04:19:17.629Z
@@ -36,3 +36,8 @@ Gotcha
 _Replying to reply 1_
 
 Its the radius
+
+## Reply 4
+**ANON4** · 2026-12-10T04:30:19.902Z
+
+It seems to still be broken

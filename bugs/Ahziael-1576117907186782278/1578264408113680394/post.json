@@ -24,7 +24,7 @@
   },
   "archived": false,
   "locked": false,
-  "syncedAt": "2026-12-09T01:01:28.307Z",
+  "syncedAt": "2026-12-10T04:30:26.295Z",
   "messages": [
     {
       "id": "1578264408113680394",
@@ -43,7 +43,7 @@
           "size": 4024356,
           "isImage": true,
           "file": "1578264408113680394-1.png",
-          "pushed": false
+          "pushed": true
         },
         {
           "id": "1578264409514442823",
@@ -52,7 +52,7 @@
           "size": 4492249,
           "isImage": true,
           "file": "1578264408113680394-2.png",
-          "pushed": false
+          "pushed": true
         }
       ]
     },
@@ -86,6 +86,17 @@
       "editedAt": "",
       "replyTo": "1578325521371103313",
       "content": "Its the radius",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1580441513081569433",
+      "authorName": "ANON4",
+      "authorIsBot": false,
+      "createdAt": "2026-12-10T04:30:19.902Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "It seems to still be broken",
       "embeds": [],
       "attachments": []
     }
