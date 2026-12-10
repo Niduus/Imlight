@@ -1,0 +1,64 @@
+{
+  "id": "1580398595910144081",
+  "title": "Aquila tepeort bugs",
+  "anonymized": 2,
+  "url": "https://discord.com/channels/1576117907186782278/1580398595910144081",
+  "guildId": "1576117907186782278",
+  "guildName": "Ahziael",
+  "forumId": "1576119414838001694",
+  "forumName": "🐞┃bugs",
+  "authorName": "ANON1",
+  "createdAt": "2026-12-10T01:39:47.651Z",
+  "tags": [
+    "NPC",
+    "Ahziael",
+    "Not Fixed",
+    "Stats"
+  ],
+  "collected": true,
+  "issue": null,
+  "archived": false,
+  "locked": false,
+  "syncedAt": "2026-12-10T05:24:20.891Z",
+  "messages": [
+    {
+      "id": "1580398595910144081",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-10T01:39:47.651Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "Aquila teleportation and subsequent return teleportation issues in the Cylops lane generally never work in this area; it only works with the `.teleport Aquila` command, and then when you try to teleport back, it throws you back to the Cylops lane starting point.",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1580398596493279292",
+          "name": "attachment 1.jpg",
+          "contentType": "image/jpeg",
+          "size": 1063968,
+          "isImage": true,
+          "file": "1580398595910144081-1.jpg",
+          "pushed": false
+        },
+        {
+          "id": "1580398596988342282",
+          "name": "attachment 2.jpg",
+          "contentType": "image/jpeg",
+          "size": 970745,
+          "isImage": true,
+          "file": "1580398595910144081-2.jpg",
+          "pushed": false
+        },
+        {
+          "id": "1580398597680398426",
+          "name": "attachment 3.jpg",
+          "contentType": "image/jpeg",
+          "size": 1253742,
+          "isImage": true,
+          "file": "1580398595910144081-3.jpg",
+          "pushed": false
+        }
+      ]
+    }
+  ]
+}
