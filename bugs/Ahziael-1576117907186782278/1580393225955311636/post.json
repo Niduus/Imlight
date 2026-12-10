@@ -16,10 +16,15 @@
     "Quests"
   ],
   "collected": true,
-  "issue": null,
+  "issue": {
+    "repo": "Niduus/Imlight",
+    "number": 1793,
+    "url": "https://github.com/Niduus/Imlight/issues/1793",
+    "state": "open"
+  },
   "archived": false,
   "locked": false,
-  "syncedAt": "2026-12-10T05:24:39.070Z",
+  "syncedAt": "2026-12-10T05:38:58.650Z",
   "messages": [
     {
       "id": "1580393225955311636",
@@ -40,6 +45,17 @@
       "editedAt": "",
       "replyTo": "",
       "content": "Also same as the beginning fight... you skip the entire first fight in castle Darkmoor",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1580458762362159125",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-10T05:38:52.451Z",
+      "editedAt": "",
+      "replyTo": "1580393225955311636",
+      "content": "I think thats my bad i intentionally made inst quests not redoable",
       "embeds": [],
       "attachments": []
     }

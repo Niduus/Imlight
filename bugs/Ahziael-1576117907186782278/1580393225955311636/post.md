@@ -6,8 +6,9 @@
 - Created: 2026-12-10T01:18:27.354Z
 - Tags: Dialogue, Ahziael, Not Fixed, Quests
 - Status: open
-- Messages: 2, attachments: 0
-- Saved: 2026-12-10T05:24:39.070Z
+- Messages: 3, attachments: 0
+- GitHub issue: https://github.com/Niduus/Imlight/issues/1793
+- Saved: 2026-12-10T05:38:58.650Z
 
 ## Opening post
 **ANON1** · 2026-12-10T01:18:27.354Z
@@ -18,3 +19,9 @@ For Castle Darkmoor the questline is broken... after you beat it ONCE... you can
 **ANON1** · 2026-12-10T01:18:55.340Z
 
 Also same as the beginning fight... you skip the entire first fight in castle Darkmoor
+
+## Reply 2
+**ANON2** · 2026-12-10T05:38:52.451Z
+_Replying to the opening post_
+
+I think thats my bad i intentionally made inst quests not redoable
