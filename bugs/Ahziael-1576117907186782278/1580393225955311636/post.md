@@ -6,9 +6,9 @@
 - Created: 2026-12-10T01:18:27.354Z
 - Tags: Dialogue, Ahziael, Not Fixed, Quests
 - Status: open
-- Messages: 6, attachments: 0
+- Messages: 7, attachments: 0
 - GitHub issue: https://github.com/Niduus/Imlight/issues/1793
-- Saved: 2026-12-10T07:03:06.398Z
+- Saved: 2026-12-10T19:42:05.340Z
 
 ## Opening post
 **ANON1** · 2026-12-10T01:18:27.354Z
@@ -42,3 +42,9 @@ Idk honestly why i did it but any dungeon is practically not replayable
 **ANON2** · 2026-12-10T07:03:00.055Z
 
 Simple fix but yea
+
+## Reply 6
+**ANON1** · 2026-12-10T19:41:58.560Z
+_Replying to reply 4_
+
+True, but if you want to get the gear from it you kinda have to keep doing the dungeon 🤣

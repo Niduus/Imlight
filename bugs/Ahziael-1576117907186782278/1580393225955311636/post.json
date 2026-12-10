@@ -24,7 +24,7 @@
   },
   "archived": false,
   "locked": false,
-  "syncedAt": "2026-12-10T07:03:06.398Z",
+  "syncedAt": "2026-12-10T19:42:05.340Z",
   "messages": [
     {
       "id": "1580393225955311636",
@@ -89,6 +89,17 @@
       "editedAt": "",
       "replyTo": "",
       "content": "Simple fix but yea",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1580670935881482314",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-10T19:41:58.560Z",
+      "editedAt": "",
+      "replyTo": "1580479917609713788",
+      "content": "True, but if you want to get the gear from it you kinda have to keep doing the dungeon 🤣",
       "embeds": [],
       "attachments": []
     }
