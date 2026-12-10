@@ -23,7 +23,7 @@
   },
   "archived": false,
   "locked": false,
-  "syncedAt": "2026-12-10T19:10:51.093Z",
+  "syncedAt": "2026-12-10T22:20:23.717Z",
   "messages": [
     {
       "id": "1580279348186062868",
@@ -63,6 +63,17 @@
       "editedAt": "",
       "replyTo": "",
       "content": "The dormitory is apparently gated behind clicking the home button once then when you walk out of the door then back in it should work. So try clicking the home button first then it will grant the deed to the dorm that in turn will let you enter and leave the dorm through the door itself",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1580710774266134659",
+      "authorName": "ANON3",
+      "authorIsBot": false,
+      "createdAt": "2026-12-10T22:20:16.771Z",
+      "editedAt": "",
+      "replyTo": "1580663074577317889",
+      "content": "Weird",
       "embeds": [],
       "attachments": []
     }
