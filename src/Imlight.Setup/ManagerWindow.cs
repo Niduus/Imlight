@@ -418,6 +418,7 @@ internal sealed partial class ManagerWindow : Window {
             Tab("Collect Spells", CollectSpellsTab),
             Tab("Unlearn Spells", UnlearnSpellsTab),
             Tab("Monstrology", MonstrologyTab),
+            Tab(BONUS_STATS, BonusStatsTab),
             Tab("Bosses", BossesTab),
             Tab("Player Cheats", PlayerCheatsTab),
             Tab("Customs", CustomsTab),
@@ -635,6 +636,7 @@ internal sealed partial class ManagerWindow : Window {
             case "Collect Spells": LoadCollectSpells(); break;
             case "Unlearn Spells": LoadUnlearnSpells(); break;
             case "Monstrology": await LoadMonstrologyAsync(); break;
+            case BONUS_STATS: LoadBonusStats(); break;
             case "Bosses": await LoadBossesAsync(); break;
             case "Player Cheats": ShowPlayerCheats(); break;
             case "Customs": await LoadCustomsAsync(); break;
@@ -3209,6 +3211,7 @@ internal sealed partial class ManagerWindow : Window {
         ["Unlearn Spells"] = ("undo", "Pick any spell your wizard knows and unlearn it: it leaves the spellbook and decks, and the training points it cost come back."),
         ["Collect Spells"] = ("sparkle", "Give a wizard every spell their finished quests, skipped side quests and trainers should have given them by now."),
         ["Monstrology"] = ("sparkle", "Give your wizard the game's own Summon Monster and Expel Monster treasure cards, for any monster with a Monstrology page."),
+        [BONUS_STATS] = ("bolt", "Give every player, or one wizard, extra stats or lower them: damage, resist, critical, health and more. Bonus stats, custom stats, buffs."),
         ["Best Gear"] = ("shield", "The best gear for your level and school by the stat you want, slot by slot, and where to get each piece."),
         ["Bosses"] = ("crown", "Change a boss's health, stats, spells and cheats."),
         ["Player Cheats"] = ("bolt", "Your own cheats in battle, made from the same blocks as a boss's."),

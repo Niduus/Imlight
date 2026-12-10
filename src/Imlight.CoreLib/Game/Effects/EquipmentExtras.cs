@@ -71,6 +71,7 @@ internal static class EquipmentExtras {
         wizard.AppliedCardEffects = [];
         // Rebuilt stats hold the carriers' own stats again and no custom ones: nothing of Blood Moon gear to undo.
         CustomGear.WornOn(wizard).Clear();
+        BonusStats.Forget(wizard);
     }
 
     /// <summary>
@@ -142,6 +143,7 @@ internal static class EquipmentExtras {
         }
 
         UndoCustomGear(wizard);
+        BonusStats.Undo(wizard);
         Forget(wizard);
     }
 
@@ -220,6 +222,9 @@ internal static class EquipmentExtras {
                 }
             }
         }
+
+        // Ahziael bonus stats, last, on top of everything worn.
+        BonusStats.Apply(wizard);
     }
 
     private static void AddCards(Wizard wizard, ProvideSpellEffectInfo info, uint slotHash) {
