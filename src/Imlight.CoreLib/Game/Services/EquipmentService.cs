@@ -969,6 +969,31 @@ internal partial class EquipmentService(SessionActor sessionActor) : MessageServ
             return;
         }
 
+        // A Level Up elixir (Level 50 Elixir, First Arc, test level elixirs) sets the level and is used up. As a timed
+        // elixir it only sat in the elixir slot and changed nothing.
+        if (Imlight.CoreLib.Game.Commands.Protocols.Level50Elixir.LevelUpOf(itemTemplate) is { } levelUp) {
+            if (!Imlight.CoreLib.Game.Commands.Protocols.Level50Elixir.TryUseLevelUp(SessionActor.ActorRef, GetActiveGameObject(), wizard, levelUp,
+                    out var said)) {
+                InformGameClient(said);
+
+                return;
+            }
+
+            if (wizard.InventoryBehavior.RemoveItem(item.m_globalID, out _)) {
+                WizardItemCollection.RemoveItem(wizard.CharId, item.m_globalID, reason: "used (level elixir)");
+                WizardCollection.UpdateCharacterItems(wizard);
+                SendToSocket(new GAME_5_PROTOCOL.MSG_INVENTORYBEHAVIOR_REMOVEITEM {
+                    GlobalID = wizard.GameObjectID,
+                    ItemID = item.m_globalID
+                });
+            }
+
+            PlaySound(elixirTemplate.m_equipSound);
+            InformGameClient(said);
+
+            return;
+        }
+
         uint durationSeconds = 0;
         if (!string.IsNullOrEmpty(elixirTemplate.m_expireTime)) {
             _ = uint.TryParse((string) elixirTemplate.m_expireTime, out durationSeconds);

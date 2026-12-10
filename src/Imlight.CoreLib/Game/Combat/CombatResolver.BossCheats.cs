@@ -1992,7 +1992,7 @@ public partial class CombatResolver {
             _ when code.StartsWith("slot:", StringComparison.Ordinal) => [.. allies.Concat(enemies).Where(c => code == $"slot:{c.SlotIndex}")],
             _ when template is null => [boss],
             _ => [trigger is not null && trigger.OccupiedTeam != boss.OccupiedTeam
-                  && Flatten(template).Any(e => s_enemyTargets.Contains(e.m_effectTarget))
+                  && Flatten(template).Any(e => e.m_effectType != kSpellEffects.kInvalidSpellEffect && s_enemyTargets.Contains(e.m_effectTarget))
                 ? trigger
                 : PickFreeTarget(boss, template, null)],
         };

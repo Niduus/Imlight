@@ -59,10 +59,45 @@ internal static class Level50Elixir {
 
     internal const uint TEMPLATE_ID = 1386000;
 
-    private const byte ELIXIR_LEVEL = 50;
+    internal const byte ELIXIR_LEVEL = 50;
     private static readonly string[] s_elixirWorlds = ["WC-", "KT-", "MB-", "MS-", "DS-"];
     // Gear comes from the Dragonspyre quests only, so the bags don't fill with every older reward.
     private const string GEAR_WORLD = "DS-";
+
+    /// <summary>
+    /// The Level Up behavior of an item (Level 50 Elixir, First Arc, test level elixirs), or null. World elixirs, which
+    /// are Level Up elixirs for one world's quests, are left to their own handling.
+    /// </summary>
+    internal static LevelUpElixirBehaviorTemplate LevelUpOf(WizItemTemplate template)
+        => template?.m_behaviors?.OfType<LevelUpElixirBehaviorTemplate>()
+            .FirstOrDefault(behavior => behavior is not WorldElixirBehaviorTemplate);
+
+    /// <summary>
+    /// Uses a Level Up elixir: the Level 50 Elixir as <see cref="Use"/> does; one for another level only sets the
+    /// level (the test elixirs say "no quests"). Refused for a wizard already at or past the elixir's level.
+    /// </summary>
+    /// <returns>Whether it was used; <paramref name="said"/> is the line for the chat window either way.</returns>
+    internal static bool TryUseLevelUp(IActorRef session, CoreObject characterObject, Wizard wizard,
+                                       LevelUpElixirBehaviorTemplate levelUp, out string said) {
+        var level = levelUp.m_setCharacterToLevel > 0 ? levelUp.m_setCharacterToLevel : ELIXIR_LEVEL;
+        if (wizard.MagicSchoolBehavior.Level >= level) {
+            said = $"This elixir only works below level {level}.";
+
+            return false;
+        }
+
+        if (level == ELIXIR_LEVEL) {
+            said = Use(session, characterObject, wizard);
+
+            return true;
+        }
+
+        session.Tell(new CHARACTER_103_PROTOCOL.MSG_LEVELUP { NewLevel = (byte) Math.Min(level, byte.MaxValue) }, null);
+        Logger.Information("Level Up elixir for {0}: level {1}.", Logger.Args(wizard.CharId, level));
+        said = $"Elixir used: level {level}.";
+
+        return true;
+    }
 
     /// <summary>
     /// Uses the elixir on a wizard.
