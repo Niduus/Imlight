@@ -105,7 +105,8 @@ internal static class QuestOptions {
         => questName is not null && s_changes.TryGetValue(questName, out var change) ? change : null;
 
     /// <summary>Never offered nor started by itself: turned off, or skipped (a skipped quest counts as done instead).</summary>
-    internal static bool IsOff(string questName) => ChangeOf(questName) is { } c && (c.Off || c.Skip) || IsWizard404Twin(questName);
+    internal static bool IsOff(string questName) => ChangeOf(questName) is { } c && (c.Off || c.Skip) || IsWizard404Twin(questName)
+        || QuestFixes.IsLegacy(questName);
 
     /// <summary>
     /// A quest rebuilt from Wizard404 ("-W404-") under a title the game's own quest of that kind has: the same quest twice.

@@ -30,8 +30,15 @@ public static class QuestFixes {
     private sealed record Mod(string Type, string Tag, string Zone, string State, bool Shows, bool Remove, bool Persist);
 
     // Tally: the text key the step's target is named by (its tally text), where the capture names the wrong thing.
+    // Legacy: a quest kept on purpose as legacy (its world objects are gone). Never offered or started by itself;
+    // an admin can still give it (.quest grant).
     private sealed record Entry(string Quest, string Goal, string Tag, bool Replace, List<Line> Lines, int Count,
-        List<Mod> Start = null, string Tally = null);
+        List<Mod> Start = null, string Tally = null, bool Legacy = false);
+
+    private static HashSet<string> s_legacy = new(StringComparer.OrdinalIgnoreCase);
+
+    /// <summary>A legacy quest: never offered or started by itself, only given by an admin.</summary>
+    internal static bool IsLegacy(string questName) => questName is not null && s_legacy.Contains(questName);
 
     private static readonly JsonSerializerOptions s_options = new() {
         PropertyNameCaseInsensitive = true,
@@ -51,6 +58,12 @@ public static class QuestFixes {
             var byName = quests.Where(q => q?.m_questName is not null)
                 .GroupBy(q => (string) q.m_questName, StringComparer.OrdinalIgnoreCase)
                 .ToDictionary(g => g.Key, g => g.First(), StringComparer.OrdinalIgnoreCase);
+
+            s_legacy = entries.Where(e => e?.Legacy == true && !string.IsNullOrEmpty(e.Quest))
+                .Select(e => e.Quest).ToHashSet(StringComparer.OrdinalIgnoreCase);
+            if (s_legacy.Count > 0) {
+                Logger.Information("Quest fixes: {0} legacy quests are only given by an admin.", Logger.Args(s_legacy.Count));
+            }
 
             int lines = 0, counts = 0, mods = 0, tallies = 0;
             foreach (var entry in entries) {
