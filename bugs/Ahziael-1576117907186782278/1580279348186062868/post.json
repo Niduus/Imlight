@@ -23,7 +23,7 @@
   },
   "archived": false,
   "locked": false,
-  "syncedAt": "2026-12-10T22:20:23.717Z",
+  "syncedAt": "2026-12-10T22:20:59.653Z",
   "messages": [
     {
       "id": "1580279348186062868",
@@ -74,6 +74,17 @@
       "editedAt": "",
       "replyTo": "1580663074577317889",
       "content": "Weird",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1580710925256626417",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-10T22:20:52.770Z",
+      "editedAt": "",
+      "replyTo": "1580710774266134659",
+      "content": "Is is weird indeed.",
       "embeds": [],
       "attachments": []
     }

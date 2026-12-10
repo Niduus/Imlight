@@ -6,9 +6,9 @@
 - Created: 2026-12-09T17:45:56.778Z
 - Tags: Character, Ahziael, Not Fixed
 - Status: open
-- Messages: 3, attachments: 2
+- Messages: 4, attachments: 2
 - GitHub issue: https://github.com/Niduus/Imlight/issues/1794
-- Saved: 2026-12-10T22:20:23.717Z
+- Saved: 2026-12-10T22:20:59.653Z
 
 ## Opening post
 **ANON1** · 2026-12-09T17:45:56.778Z
@@ -29,3 +29,9 @@ The dormitory is apparently gated behind clicking the home button once then when
 _Replying to reply 1_
 
 Weird
+
+## Reply 3
+**ANON2** · 2026-12-10T22:20:52.770Z
+_Replying to reply 2_
+
+Is is weird indeed.
