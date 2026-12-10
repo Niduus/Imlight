@@ -25,7 +25,7 @@
   },
   "archived": false,
   "locked": false,
-  "syncedAt": "2026-12-10T18:49:36.957Z",
+  "syncedAt": "2026-12-10T21:28:20.541Z",
   "messages": [
     {
       "id": "1578547673756082340",
@@ -134,6 +134,17 @@
       "editedAt": "",
       "replyTo": "",
       "content": "The problem with the tutorial is the gear given by the tutorial it gives spells blocking the actual spells meant to show up it auto equips the gear and that gear gives you spells those spells take place of the spells that are part of the tutorial stopping you from actually doing it I had to stop the tutorial from giving the gear all together to fix this.",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1580697675022606478",
+      "authorName": "ANON3",
+      "authorIsBot": false,
+      "createdAt": "2026-12-10T21:28:13.668Z",
+      "editedAt": "",
+      "replyTo": "1580657730425716768",
+      "content": "The tutorial is not supported directly. I can make changes but heard there are more bugs in tutorial that I just can't be bothered",
       "embeds": [],
       "attachments": []
     }
