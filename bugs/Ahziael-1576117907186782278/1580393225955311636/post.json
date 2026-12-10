@@ -1,0 +1,47 @@
+{
+  "id": "1580393225955311636",
+  "title": "Castle Darkmoor entire dungeon",
+  "anonymized": 2,
+  "url": "https://discord.com/channels/1576117907186782278/1580393225955311636",
+  "guildId": "1576117907186782278",
+  "guildName": "Ahziael",
+  "forumId": "1576119414838001694",
+  "forumName": "🐞┃bugs",
+  "authorName": "ANON1",
+  "createdAt": "2026-12-10T01:18:27.354Z",
+  "tags": [
+    "Dialogue",
+    "Ahziael",
+    "Not Fixed",
+    "Quests"
+  ],
+  "collected": true,
+  "issue": null,
+  "archived": false,
+  "locked": false,
+  "syncedAt": "2026-12-10T05:24:39.070Z",
+  "messages": [
+    {
+      "id": "1580393225955311636",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-10T01:18:27.354Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "For Castle Darkmoor the questline is broken... after you beat it ONCE... you can't do the entire proper fights. For example You can't do Shane von Shane again in graveyard if you do the dungeon again.",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1580393343337369642",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-10T01:18:55.340Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "Also same as the beginning fight... you skip the entire first fight in castle Darkmoor",
+      "embeds": [],
+      "attachments": []
+    }
+  ]
+}
