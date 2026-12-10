@@ -24,7 +24,7 @@
   },
   "archived": false,
   "locked": false,
-  "syncedAt": "2026-12-10T05:38:58.650Z",
+  "syncedAt": "2026-12-10T05:39:32.547Z",
   "messages": [
     {
       "id": "1580393225955311636",
@@ -56,6 +56,17 @@
       "editedAt": "",
       "replyTo": "1580393225955311636",
       "content": "I think thats my bad i intentionally made inst quests not redoable",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1580458904033304600",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-10T05:39:26.228Z",
+      "editedAt": "",
+      "replyTo": "1580458762362159125",
+      "content": "So I blame you for it (jokes) 🤣",
       "embeds": [],
       "attachments": []
     }
