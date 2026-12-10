@@ -15,10 +15,15 @@
     "Quests"
   ],
   "collected": true,
-  "issue": null,
+  "issue": {
+    "repo": "Niduus/Imlight",
+    "number": 1791,
+    "url": "https://github.com/Niduus/Imlight/issues/1791",
+    "state": "open"
+  },
   "archived": false,
   "locked": false,
-  "syncedAt": "2026-12-10T05:24:00.940Z",
+  "syncedAt": "2026-12-10T19:04:21.693Z",
   "messages": [
     {
       "id": "1580401748609343568",
@@ -37,7 +42,7 @@
           "size": 1324633,
           "isImage": true,
           "file": "1580401748609343568-1.jpg",
-          "pushed": false
+          "pushed": true
         },
         {
           "id": "1580401749573902356",
@@ -46,7 +51,7 @@
           "size": 1303485,
           "isImage": true,
           "file": "1580401748609343568-2.jpg",
-          "pushed": false
+          "pushed": true
         },
         {
           "id": "1580401750035144704",
@@ -55,9 +60,20 @@
           "size": 1303771,
           "isImage": true,
           "file": "1580401748609343568-3.jpg",
-          "pushed": false
+          "pushed": true
         }
       ]
+    },
+    {
+      "id": "1580661440308707420",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-10T19:04:14.639Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "It doesn’t gate to the specific world because it doesn’t have IsSameCharacterHandIn requiring the giver and npc to have same world prefix",
+      "embeds": [],
+      "attachments": []
     }
   ]
 }

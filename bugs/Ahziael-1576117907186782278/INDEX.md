@@ -29,4 +29,4 @@ A post drops off this list when its tag is removed.
 | [1580279348186062868](1580279348186062868/post.md) | dormitories | ANON1 | 2026-12-09 | 0 | 2 | open | [Niduus/Imlight#1794](https://github.com/Niduus/Imlight/issues/1794) |
 | [1580393225955311636](1580393225955311636/post.md) | Castle Darkmoor entire dungeon | ANON1 | 2026-12-10 | 5 | 0 | open | [Niduus/Imlight#1793](https://github.com/Niduus/Imlight/issues/1793) |
 | [1580398595910144081](1580398595910144081/post.md) | Aquila tepeort bugs | ANON1 | 2026-12-10 | 0 | 3 | open | [Niduus/Imlight#1792](https://github.com/Niduus/Imlight/issues/1792) |
-| [1580401748609343568](1580401748609343568/post.md) | Npc quest bugs | ANON1 | 2026-12-10 | 0 | 3 | open | [Niduus/Imlight#1791](https://github.com/Niduus/Imlight/issues/1791) |
+| [1580401748609343568](1580401748609343568/post.md) | Npc quest bugs | ANON1 | 2026-12-10 | 1 | 3 | open | [Niduus/Imlight#1791](https://github.com/Niduus/Imlight/issues/1791) |
