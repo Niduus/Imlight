@@ -1,0 +1,63 @@
+{
+  "id": "1580401748609343568",
+  "title": "Npc quest bugs",
+  "anonymized": 2,
+  "url": "https://discord.com/channels/1576117907186782278/1580401748609343568",
+  "guildId": "1576117907186782278",
+  "guildName": "Ahziael",
+  "forumId": "1576119414838001694",
+  "forumName": "🐞┃bugs",
+  "authorName": "ANON1",
+  "createdAt": "2026-12-10T01:52:19.313Z",
+  "tags": [
+    "NPC",
+    "Not Fixed",
+    "Quests"
+  ],
+  "collected": true,
+  "issue": null,
+  "archived": false,
+  "locked": false,
+  "syncedAt": "2026-12-10T05:24:00.940Z",
+  "messages": [
+    {
+      "id": "1580401748609343568",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-10T01:52:19.313Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "Instead of giving the point quests to each city's own NPC, they are given to the Wizard City NPC.",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1580401748999278674",
+          "name": "attachment 1.jpg",
+          "contentType": "image/jpeg",
+          "size": 1324633,
+          "isImage": true,
+          "file": "1580401748609343568-1.jpg",
+          "pushed": false
+        },
+        {
+          "id": "1580401749573902356",
+          "name": "attachment 2.jpg",
+          "contentType": "image/jpeg",
+          "size": 1303485,
+          "isImage": true,
+          "file": "1580401748609343568-2.jpg",
+          "pushed": false
+        },
+        {
+          "id": "1580401750035144704",
+          "name": "attachment 3.jpg",
+          "contentType": "image/jpeg",
+          "size": 1303771,
+          "isImage": true,
+          "file": "1580401748609343568-3.jpg",
+          "pushed": false
+        }
+      ]
+    }
+  ]
+}
