@@ -15,10 +15,15 @@
     "Not Fixed"
   ],
   "collected": true,
-  "issue": null,
+  "issue": {
+    "repo": "Niduus/Imlight",
+    "number": 1794,
+    "url": "https://github.com/Niduus/Imlight/issues/1794",
+    "state": "open"
+  },
   "archived": false,
   "locked": false,
-  "syncedAt": "2026-12-10T05:24:58.820Z",
+  "syncedAt": "2026-12-10T19:10:51.093Z",
   "messages": [
     {
       "id": "1580279348186062868",
@@ -37,7 +42,7 @@
           "size": 890529,
           "isImage": true,
           "file": "1580279348186062868-1.jpg",
-          "pushed": false
+          "pushed": true
         },
         {
           "id": "1580279349205147841",
@@ -46,9 +51,20 @@
           "size": 819768,
           "isImage": true,
           "file": "1580279348186062868-2.jpg",
-          "pushed": false
+          "pushed": true
         }
       ]
+    },
+    {
+      "id": "1580663074577317889",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-10T19:10:44.279Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "The dormitory is apparently gated behind clicking the home button once then when you walk out of the door then back in it should work. So try clicking the home button first then it will grant the deed to the dorm that in turn will let you enter and leave the dorm through the door itself",
+      "embeds": [],
+      "attachments": []
     }
   ]
 }
