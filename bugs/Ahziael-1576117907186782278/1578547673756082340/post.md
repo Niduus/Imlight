@@ -6,9 +6,9 @@
 - Created: 2026-12-04T23:04:53.421Z
 - Tags: NPC, Character, Dialogue, Quests, Not Fixed
 - Status: open
-- Messages: 4, attachments: 6
+- Messages: 5, attachments: 6
 - GitHub issue: https://github.com/Niduus/Imlight/issues/1776
-- Saved: 2026-12-09T01:01:15.919Z
+- Saved: 2026-12-10T18:49:36.957Z
 
 ## Opening post
 **ANON1** · 2026-12-04T23:04:53.421Z
@@ -45,3 +45,8 @@ Do not post different issues in the same Forum. Each forum is to have it's own i
 _Replying to reply 2_
 
 I’m sorry, I didn’t know; now I’m aware, so I’ve opened it again as a separate topic.
+
+## Reply 4
+**ANON4** · 2026-12-10T18:49:30.134Z
+
+The problem with the tutorial is the gear given by the tutorial it gives spells blocking the actual spells meant to show up it auto equips the gear and that gear gives you spells those spells take place of the spells that are part of the tutorial stopping you from actually doing it I had to stop the tutorial from giving the gear all together to fix this.

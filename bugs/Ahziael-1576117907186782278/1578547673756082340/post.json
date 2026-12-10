@@ -25,7 +25,7 @@
   },
   "archived": false,
   "locked": false,
-  "syncedAt": "2026-12-09T01:01:15.919Z",
+  "syncedAt": "2026-12-10T18:49:36.957Z",
   "messages": [
     {
       "id": "1578547673756082340",
@@ -44,7 +44,7 @@
           "size": 999744,
           "isImage": true,
           "file": "1578547673756082340-1.jpg",
-          "pushed": false
+          "pushed": true
         },
         {
           "id": "1578547675496714381",
@@ -53,7 +53,7 @@
           "size": 1000522,
           "isImage": true,
           "file": "1578547673756082340-2.jpg",
-          "pushed": false
+          "pushed": true
         },
         {
           "id": "1578547677090816000",
@@ -62,7 +62,7 @@
           "size": 1134682,
           "isImage": true,
           "file": "1578547673756082340-3.jpg",
-          "pushed": false
+          "pushed": true
         },
         {
           "id": "1578547677552054333",
@@ -71,7 +71,7 @@
           "size": 1227275,
           "isImage": true,
           "file": "1578547673756082340-4.jpg",
-          "pushed": false
+          "pushed": true
         },
         {
           "id": "1578547678021947422",
@@ -80,7 +80,7 @@
           "size": 1374499,
           "isImage": true,
           "file": "1578547673756082340-5.jpg",
-          "pushed": false
+          "pushed": true
         },
         {
           "id": "1578547678512414813",
@@ -89,7 +89,7 @@
           "size": 2057927,
           "isImage": true,
           "file": "1578547673756082340-6.png",
-          "pushed": false
+          "pushed": true
         }
       ]
     },
@@ -123,6 +123,17 @@
       "editedAt": "",
       "replyTo": "1578708710811902013",
       "content": "I’m sorry, I didn’t know; now I’m aware, so I’ve opened it again as a separate topic.",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1580657730425716768",
+      "authorName": "ANON4",
+      "authorIsBot": false,
+      "createdAt": "2026-12-10T18:49:30.134Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "The problem with the tutorial is the gear given by the tutorial it gives spells blocking the actual spells meant to show up it auto equips the gear and that gear gives you spells those spells take place of the spells that are part of the tutorial stopping you from actually doing it I had to stop the tutorial from giving the gear all together to fix this.",
       "embeds": [],
       "attachments": []
     }
