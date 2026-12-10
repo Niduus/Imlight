@@ -139,6 +139,12 @@ internal partial class EquipmentService(SessionActor sessionActor) : MessageServ
             // Restore active elixirs HUD countdown and start the playtime ticker.
             RestoreActiveElixirs(playerCharacter);
             StartElixirPlaytimeTicker();
+
+            // The game cannot say a stat came from the server, so the wizard's Ahziael bonus stats are listed in a
+            // notice after entering the game, and again when they change (Game/Effects/BonusStats.cs).
+            if (BonusStats.NoticeIfNew(playerCharacter) is { } bonusNotice) {
+                SessionActor.ActorRef.Tell(bonusNotice);
+            }
         }
         catch (Exception ex) {
             Logger.Error("Error while attaching effects: {0} {1}",

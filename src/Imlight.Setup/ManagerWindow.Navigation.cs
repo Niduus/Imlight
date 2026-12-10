@@ -64,8 +64,8 @@ internal sealed partial class ManagerWindow {
         // Catch up to a level or a world with the quests' real rewards, and the best gear for your level with where to
         // get it.
         ("Progress", "bolt", "Fast forward, best gear, spells",
-            "Bring a wizard up to a level or a world with the quests' real rewards, find the best gear for your level and where to get it, collect the spells you should have, unlearn the ones you don't want, and give yourself Monstrology cards.",
-            ["Fast Forward", "Best Gear", "Collect Spells", "Unlearn Spells", "Monstrology"]),
+            "Bring a wizard up to a level or a world with the quests' real rewards, find the best gear for your level and where to get it, collect the spells you should have, unlearn the ones you don't want, give yourself Monstrology cards, and give players bonus stats.",
+            ["Fast Forward", "Best Gear", "Collect Spells", "Unlearn Spells", "Monstrology", "Bonus Stats"]),
         // What you look up for your wizard first (spells, gear, items), then the house, places and pets, then the rest.
         ("Database", "search", "IDs, spells, gear, bosses",
             "Everything in the game, ready to search: a wiki page for every creature, spell and item, IDs, spell cards, gear, reagents, jewels, snacks and every other item, house items, badges, recipes, vendors and trainers, pet talents, bosses, and every line of text.",

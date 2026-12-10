@@ -137,6 +137,7 @@ internal static class ManagerTheme {
         ["Pet Talents"] = Color.FromRgb(230, 110, 160),
         ["Pet Derby"] = Color.FromRgb(240, 150, 60),
         ["Fast Forward"] = Color.FromRgb(240, 170, 60),
+        ["Bonus Stats"] = Color.FromRgb(240, 170, 60),
         ["Best Gear"] = Color.FromRgb(70, 190, 170),
         ["Collect Spells"] = Color.FromRgb(150, 120, 230),
         ["Unlearn Spells"] = Color.FromRgb(200, 110, 150),
