@@ -1,0 +1,57 @@
+{
+  "id": "1580619802647593112",
+  "title": "Rattlebones dungeon bug",
+  "anonymized": 2,
+  "url": "https://discord.com/channels/1576117907186782278/1580619802647593112",
+  "guildId": "1576117907186782278",
+  "guildName": "Ahziael",
+  "forumId": "1576119414838001694",
+  "forumName": "🐞┃bugs",
+  "authorName": "ANON1",
+  "createdAt": "2026-12-10T16:18:47.447Z",
+  "tags": [
+    "Quests",
+    "Not Fixed",
+    "Combat"
+  ],
+  "collected": true,
+  "issue": null,
+  "archived": false,
+  "locked": false,
+  "syncedAt": "2026-12-11T08:58:34.576Z",
+  "messages": [
+    {
+      "id": "1580619802647593112",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-10T16:18:47.447Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "While testing the latest version of Ahziael, I encountered a pretty bad bug with Rattlebones, where once you beat him and the fairy, the fight doesn't end.",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1580620909155188817",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-10T16:23:11.259Z",
+      "editedAt": "",
+      "replyTo": "1580619802647593112",
+      "content": "It’s because in the azazhiel version the Fairy can cast a Fairy healing spell on the already Dead boss then you get stuck because it doesn’t actually revive the boss I found this issue to.",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1580621907819110422",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-10T16:27:09.359Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "The boss is there but in an invisible state and it creates a stale fight to get out of it you can do .cheat win to at least progress forward",
+      "embeds": [],
+      "attachments": []
+    }
+  ]
+}

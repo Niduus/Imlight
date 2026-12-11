@@ -1,6 +1,6 @@
 # Bug posts tagged "Not Fixed"
 
-24 posts, collected by The Visitor from the bug forum, oldest first.
+25 posts, collected by The Visitor from the bug forum, oldest first.
 Each folder has post.md (the whole chat, pictures inline), post.json (same data) and files/ (pictures and other attachments).
 A post drops off this list when its tag is removed.
 
@@ -30,3 +30,4 @@ A post drops off this list when its tag is removed.
 | [1580393225955311636](1580393225955311636/post.md) | Castle Darkmoor entire dungeon | ANON1 | 2026-12-10 | 6 | 0 | open | [Niduus/Imlight#1793](https://github.com/Niduus/Imlight/issues/1793) |
 | [1580398595910144081](1580398595910144081/post.md) | Aquila tepeort bugs | ANON1 | 2026-12-10 | 0 | 3 | open | [Niduus/Imlight#1792](https://github.com/Niduus/Imlight/issues/1792) |
 | [1580401748609343568](1580401748609343568/post.md) | Npc quest bugs | ANON1 | 2026-12-10 | 1 | 3 | open | [Niduus/Imlight#1791](https://github.com/Niduus/Imlight/issues/1791) |
+| [1580619802647593112](1580619802647593112/post.md) | Rattlebones dungeon bug | ANON1 | 2026-12-10 | 2 | 0 | open |  |
