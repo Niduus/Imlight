@@ -82,7 +82,7 @@ internal sealed partial class UltimusDirectorActor {
     /// <summary>
     /// Rounded corners: each turn of the walk is cut a little (a quarter of each side, at most CURVE_MOST), as a player
     /// curves round a corner instead of stopping on it and turning. A cut that would leave the floor keeps the corner
-    /// (Niduus's routes rule: legal ground only).
+    /// (legal ground only).
     /// </summary>
     private static List<(float X, float Y)> Smooth(string zone, List<(float X, float Y)> points) {
         if (points.Count < 3 || string.IsNullOrEmpty(zone)) {
@@ -143,7 +143,7 @@ internal sealed partial class UltimusDirectorActor {
 
     /// <summary>
     /// A small wobble in a walk's middle points (Pace.Wobble, at most a few steps; the ends stay), so he does not walk
-    /// like a ruler. Kept small: the way stays on the legal walk (Niduus's routes rule).
+    /// like a ruler. Kept small: the way stays on the legal walk.
     /// </summary>
     private List<(float X, float Y)> Wobble(List<(float X, float Y)> points) {
         var size = (float) UltimusPlaybook.Value("Pace.Wobble");

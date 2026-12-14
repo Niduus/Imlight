@@ -575,7 +575,7 @@ internal sealed class QuestTeamMember : ReceiveActor, IWithTimers {
             self.Tell(new Arrived(counter));
         });
 
-        // A new wizard starts in the tutorial; a player may skip it, and so does the team (Niduus's rules: from the very
+        // A new wizard starts in the tutorial; a player may skip it, and so does the team (from the very
         // start, as a player would).
         if (View.Zone.StartsWith("WizardCity/Tutorial", StringComparison.OrdinalIgnoreCase)) {
             Note("skips the tutorial, as a player may");

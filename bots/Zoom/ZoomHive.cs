@@ -26,10 +26,10 @@ using Imlight.Common;
 namespace Imlight.CoreLib.Game.Ultimus;
 
 /// <summary>
-/// The Zoom Hive Mind: logs/zoom/hive. It holds what Zoom found about the bosses' cheats (ZoomCheats): for every cheat of
+/// Zoom's own cheat notes: logs/zoom/hive. It holds what Zoom found about the bosses' cheats (ZoomCheats): for every cheat of
 /// every boss he fought, how often he set it off on purpose, how often it went off, how often it should have and did not, and
 /// each time in detail (battle, round, what he did, health, the server log line to look for). cheats.json is the data,
-/// cheats.txt the same in words, cheat-log.jsonl every single observation as it came. It is his alone: the main Hive mind
+/// cheats.txt the same in words, cheat-log.jsonl every single observation as it came. It is his alone: the shared bot brain
 /// never reads it, so it can be merged in by hand later.
 /// </summary>
 internal static class ZoomHive {

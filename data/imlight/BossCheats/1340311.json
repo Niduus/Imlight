@@ -1,10 +1,9 @@
 {
   // Rattlebones (Rank 14), Rattlebones Exalted Challenge (housing gauntlet HOUSE_ULTRADUNGEON_Rattlebones_100;
-  // Heroic_WC_Rattlebones_100). From Wizard101 Central's page "Rattlebones (Rank 14)" (Niduus saved it, 2026-10-23).
+  // Heroic_WC_Rattlebones_100). From Wizard101 Central's page "Rattlebones (Rank 14)" (saved page).
   // His health (24,400), shadow pips (3), boost, resist and pierce are the game's own: his template and his amulet
   // (Rattlebones-Epic-Amulet) give what the page says, so nothing is changed here.
-  // Built first from blocks that were there (Niduus, 2026-10-23: "FIRST to be made up from EXISTING blocks, THEN create
-  // new UNIVERSAL blocks"); the new block used here is "a player joins" (EnemyJoins).
+  // Built first from blocks that were there; the new block used here is "a player joins" (EnemyJoins).
   // Each cheat's spell can be dispelled as the page says (its school's dispel stops it): DispelImmune false.
   "TemplateID": 1340311,
   "Name": "Rattlebones (Rank 14)",

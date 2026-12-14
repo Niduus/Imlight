@@ -31,7 +31,7 @@ namespace Imlight.CoreLib.Game.Tools;
 /// Writes where each wizard on the server is standing to logs/positions.txt, for the Position card in
 /// ImlightManager. It only reads what the game already sends the server when a wizard moves.
 /// Also writes logs/player-looks.json: each wizard's look (the avatar parts and colours chosen at creation) and the
-/// gear they wear, slot by slot, for Blood Moon to show every wizard in a zone as they really look.
+/// gear they wear, slot by slot, for the zone editor to show every wizard in a zone as they really look.
 /// </summary>
 internal static class PlayerPositions {
 
@@ -133,7 +133,7 @@ internal static class PlayerPositions {
 
             // One wizard per line, tab separated: name, zone, X, Y, Z, facing (radians), local time of the last move,
             // "local" when that wizard's game runs on this PC (else "remote"), so Use my position can pick the host's wizard,
-            // and the wizard's id (for commands meant for that one wizard, such as Blood Moon's "Go here in the game").
+            // and the wizard's id (for commands meant for that one wizard, such as the zone editor's "Go here in the game").
             var text = new StringBuilder();
             foreach (var (charId, p) in s_positions.OrderByDescending(e => e.Value.Updated)) {
                 text.Append(p.Wizard).Append('\t').Append(p.Zone).Append('\t')

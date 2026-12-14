@@ -1,8 +1,8 @@
 {
   // The Shedder (Rank 18, Shadow, 15 health), Unknown. The Shedder: a late wizard stunned, Hired Hooves, Shadowstrike when hurt, and Super Shedder at 1 health.
   // From Wizard404's data (fetched 2026-10-24; its cheat notes are wiki-written, so they guide, not prove; ones it marks as needing verification are made as if confirmed).
-  // Built first from blocks that were there, then from new universal blocks where a Notes names one (Niduus,
-  // 2026-10-23: "ALL CHEATS are to be compatible for PLAYERS and CREATURES"). Lines are the game's own, by key.
+  // Built first from blocks that were there, then from new universal blocks where a Notes names one.
+  // Lines are the game's own, by key.
   "TemplateID": 1489251,
   "Name": "The Shedder (Rank 18)",
   "ShadowPips": 3,

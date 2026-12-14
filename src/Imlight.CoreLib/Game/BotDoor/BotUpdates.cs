@@ -62,7 +62,7 @@ internal static class BotUpdates {
 
     /// <summary>
     /// Where bot updates come from ([Bots] CodeRepository). So the bots' code and its bots-v releases live in the private
-    /// bots repo. It is private, so reading it takes the read-only GitHub key Niduus pastes into the bots app once
+    /// bots' private repository. It is private, so reading it takes the read-only GitHub key Niduus pastes into the bots app once
     /// (%LOCALAPPDATA%\Hellhound\github-key.txt), or a key in the server's bots folder (bots\github-key.txt). The key is
     /// sent only to api.github.com and never written to a log.
     /// </summary>
@@ -70,7 +70,7 @@ internal static class BotUpdates {
 
     private const string KEY_FILE = "github-key.txt";
 
-    // The key for the private bots repo, read fresh each check so a key pasted later works at once.
+    // The key for the bots' private repository, read fresh each check so a key pasted later works at once.
     private static string Key() {
         foreach (var path in new[] {
                      Path.Combine(BotLoader.Folder, KEY_FILE),
@@ -89,7 +89,7 @@ internal static class BotUpdates {
         return null;
     }
 
-    // A GitHub request for the bots repo, with the key when there is one (only ever to api.github.com).
+    // A GitHub request for the bots' private repository, with the key when there is one (only ever to api.github.com).
     private static HttpRequestMessage CodeRequest(string url, bool file = false) {
         var request = new HttpRequestMessage(HttpMethod.Get, url);
         if (file) {
@@ -382,7 +382,7 @@ internal static class BotUpdates {
         }
 
         try {
-            // A bot update from the bots repo is always the bots' newest code (the server's own bots stopped changing
+            // A bot update from the bots' private repository is always the bots' newest code (the server's own bots stopped changing
             // when the bots moved there), so it is taken over them; only one from the server's own repo can be older.
             var sameRepo = botsRepo.Length == 0 || botsRepo.Equals(Repository, StringComparison.OrdinalIgnoreCase);
             var status = sameRepo ? await CompareAsync(serverCommit, botsCommit) : "ahead";

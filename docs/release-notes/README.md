@@ -27,7 +27,7 @@ Test: Open it, pick Private Stillson, turn off one of his quests, then talk to h
 
 ## Keep it simple
 
-Niduus, 2026-11-14: the patch notes "seem to become more... cryptic". Each note becomes one line in the release and in
+Each note becomes one line in the release and in
 Ahziael's What's New, so write it to read well as that one line:
 
 - One change per note. A big change is several notes, each with its own `New:`, `Fixed:` or `Changed:` title line.

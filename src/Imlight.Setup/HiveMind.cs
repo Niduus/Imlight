@@ -29,7 +29,7 @@ using System.Text.RegularExpressions;
 namespace Imlight.Setup;
 
 /// <summary>
-/// The Hive mind. It reads what every bot wrote down (Ultimus, the TCO7, the Quest Team) and keeps only what is certain:
+/// The shared bot brain. It reads what every bot wrote down (Ultimus, the TCO7, the Quest Team) and keeps only what is certain:
 /// <list type="bullet">
 /// <item>a quest counts only when a bot finished it start to finish by itself: no step finished by Ahziael, no step
 /// flagged broken, not picked up partway or after a restart;</item>

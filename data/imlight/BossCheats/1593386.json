@@ -1,9 +1,9 @@
 {
   // Buck Gordon (Rank 21, Fire, 12,890 health), Lemuria. Buck Gordon: Smoke Mantle for a late wizard, Convert Blade, and a Rain of Fire warning.
   // From Wizard404's data (fetched 2026-10-24; its cheat notes are wiki-written, so they guide, not prove; ones it marks as needing verification are made as if confirmed).
-  // Built first from blocks that were there, then from new universal blocks where a Notes names one (Niduus,
-  // 2026-10-23: "ALL CHEATS are to be compatible for PLAYERS and CREATURES"). Lines are the game's own, by key.
-  // Re-made with the closer blocks (Niduus, 2026-10-25: "Expand on existing cheats"): Convert Blade when an ally blades him (the When "an ally's spell lands").
+  // Built first from blocks that were there, then from new universal blocks where a Notes names one.
+  // Lines are the game's own, by key.
+  // Re-made with the closer blocks: Convert Blade when an ally blades him (the When "an ally's spell lands").
   "TemplateID": 1593386,
   "Name": "Buck Gordon (Rank 21)",
   "ShadowPips": 2,

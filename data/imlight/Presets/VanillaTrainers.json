@@ -1,5 +1,5 @@
 {
- "Notes": "The spells each school's trainers teach (section 1) and the ones other schools' trainers teach that school's wizards (section 2), from the 'All <School> Spells' pages Niduus supplied (Niduus, 2026-10-23). Shown is the card's name in the game, School the card's school when the page names one, Template the spell template the server prefers when a trainer of the game does not teach one of that name. The server's CustomNpcPresets.cs reads it.",
+ "Notes": "The spells each school's trainers teach (section 1) and the ones other schools' trainers teach that school's wizards (section 2), from the game's 'All <School> Spells' pages. Shown is the card's name in the game, School the card's school when the page names one, Template the spell template the server prefers when a trainer of the game does not teach one of that name. The server's CustomNpcPresets.cs reads it.",
  "Trainers": {
   "Balance": [
    {

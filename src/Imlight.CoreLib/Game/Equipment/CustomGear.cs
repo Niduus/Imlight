@@ -36,7 +36,7 @@ using Imlight.CoreLib.WizardData.Models.Player;
 namespace Imlight.CoreLib.Game.Equipment;
 
 /// <summary>
-/// Gear made in Blood Moon. Each piece lives in spiraldb-extra/Customs/CustomGear.json (read again when the file
+/// Gear made in the zone editor. Each piece lives in spiraldb-extra/Customs/CustomGear.json (read again when the file
 /// changes, no restart). A piece is a real game item of its slot, the "carrier": the developers' QA item for that slot,
 /// so it can be worn by anyone at any level. Its look is the QA item's own unless the maker picked another item of the
 /// same slot, which is shown the way the Seamstress shows a stitched look (m_displayID). While worn, the carrier's own
@@ -134,7 +134,7 @@ internal static class CustomGear {
         problem = null;
         var carrier = Carrier(piece.Slot);
         if (carrier is null) {
-            problem = $"Blood Moon gear for the {SlotWord(piece.Slot)} slot can't be made: the game files have no QA item for it.";
+            problem = $"Custom gear for the {SlotWord(piece.Slot)} slot can't be made: the game files have no QA item for it.";
             return null;
         }
 

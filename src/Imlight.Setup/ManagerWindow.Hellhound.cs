@@ -16,9 +16,8 @@ using Avalonia.Threading;
 namespace Imlight.Setup;
 
 /// <summary>
-/// Hellhound's own pages: Home with the kill switch, the locks, every bot with its switch and pause, and the bot updates;
-/// Watch, one bot live (its map as it moves, its quest, and its hand in battle under the map: "battle hand here", "Minimap to
-/// update in real time, not some choppy shit show"); and Hellhound, its own version and updates. The bot pages themselves are
+/// The bots app's own pages: Home with the off switch, the locks, every bot with its switch and pause, and the bot updates;
+/// Watch, one bot live (its map as it moves, its quest, and its hand in battle under the map, all updating in real time); and the bots app, its own version and updates. The bot pages themselves are
 /// Ahziael's, as they are.
 /// </summary>
 internal sealed partial class ManagerWindow {
@@ -80,7 +79,7 @@ internal sealed partial class ManagerWindow {
     private int _watchSeen = -1;
     private bool _watchFilling;
 
-    // Hellhound.
+    // The bots app.
     private readonly TextBlock _hhSelfState = new() { TextWrapping = TextWrapping.Wrap };
     private readonly TextBox _hhKeyBox = new() { PasswordChar = '•', Watermark = "Paste the key here (it starts with github_pat_)", Width = 420 };
 
@@ -190,7 +189,7 @@ internal sealed partial class ManagerWindow {
     }
 
     // ---------------------------------------------------------------------
-    // Home: the kill switch, the locks, every bot, the bot updates
+    // Home: the off switch, the locks, every bot, the bot updates
     // ---------------------------------------------------------------------
 
     private Control HellhoundHome() {
@@ -391,7 +390,7 @@ internal sealed partial class ManagerWindow {
         }
 
         await Task.Run(() => _manager.SaveSettings([new Setting(bot.Section, "Enabled", on ? "true" : "false", "")]));
-        // Every change Hellhound makes is written down (2026-11-22: nobody could tell who switched the bots off).
+        // Every change the bots app makes is written down (2026-11-22: nobody could tell who switched the bots off).
         HellhoundStart.Log($"Switched {bot.Name} ([{bot.Section}] Enabled) {(on ? "on" : "off")}.");
         Say(on ? $"{bot.Name} is on. The server starts it within a few seconds." : $"{bot.Name} is off. The server logs it out within a few seconds.");
     }
@@ -579,7 +578,7 @@ internal sealed partial class ManagerWindow {
     }
 
     // ---------------------------------------------------------------------
-    // Hellhound: its version and its own updates
+    // The bots app: its version and its own updates
     // ---------------------------------------------------------------------
 
     private Control HellhoundTab() {

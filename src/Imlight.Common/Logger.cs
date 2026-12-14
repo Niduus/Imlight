@@ -72,7 +72,7 @@ public class Logger {
     private static readonly string s_logLevel = ConfigurationManager.Settings["Logging.LogLevel"].AsString()
         ?? "INFO";
     // Old daily logs are deleted by themselves: the newest [Logging] KeepLogFiles files stay (default 7). The bot results
-    // are kept for good in the Hive mind archive.
+    // are kept for good in the bot results archive.
     private static readonly int s_keepFiles = int.TryParse(ConfigurationManager.Settings["Logging.KeepLogFiles"].AsString(), out var keep) && keep > 0
         ? keep : 7;
     private static readonly string s_seqUrl = ConfigurationManager.Settings["Logging.SeqSinkUrl"].AsString()

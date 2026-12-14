@@ -29,12 +29,12 @@ using Avalonia.Threading;
 namespace Imlight.Setup;
 
 /// <summary>
-/// The Hive mind tab. Two parts: the pages of the "Hive mind" folder on GitHub (<see cref="HiveMindShelf"/>), and what this
+/// The bot guide tab. Two parts: the pages of the bot guide folder on GitHub (<see cref="HiveMindShelf"/>), and what this
 /// server's bots did, collected each time the server starts (<see cref="HiveMind"/>).
 /// </summary>
 internal sealed partial class ManagerWindow {
 
-    private const string HIVE_MIND_TAB = "Hive mind";
+    private const string HIVE_MIND_TAB = "Bot guide";
 
     private readonly TextBlock _hiveStatus = new() { TextWrapping = TextWrapping.Wrap };
     private readonly TextBlock _hiveGitHubNote = new() { TextWrapping = TextWrapping.Wrap };
@@ -62,9 +62,9 @@ internal sealed partial class ManagerWindow {
         _hiveGitHubTimer.Tick += async (_, _) => await RefreshHiveGitHubAsync(quiet: true);
         _hiveGitHubTimer.Start();
 
-        var intro = Fold("hive", HIVE_MIND_TAB, "Hive mind",
+        var intro = Fold("hive", HIVE_MIND_TAB, "Bot guide",
             "How the bots (Ultimus, the TCO7 and the Quest Team) get each quest done, in two parts. The pages from GitHub come from the " +
-            "\"Hive mind\" folder of Niduus/Imlight, so a change there shows here without an update of Ahziael. The part from this server " +
+            "bot guide folder of Niduus/Imlight, so a change there shows here without an update of Ahziael. The part from this server " +
             "is collected from the bots' own logs each time the server starts, and keeps only what is certain: a quest a bot finished " +
             "start to finish by itself, a fix that worked every time it was tried, and a fight style seen in at least 5 fights.",
             _hiveStatus,
@@ -77,7 +77,7 @@ internal sealed partial class ManagerWindow {
             _hiveSearch);
 
         var github = Fold("link", HIVE_MIND_TAB, "From GitHub",
-            "The Hive mind's pages, as they are in the \"Hive mind\" folder on GitHub. Checked when Ahziael opens, when the server starts " +
+            "The bot guide's pages, as they are in its folder on GitHub. Checked when Ahziael opens, when the server starts " +
             "and every 30 minutes. The last copy stays on this PC, so they show with no internet too.",
             _hiveGitHubNote, _hiveGitHub);
 
@@ -149,11 +149,11 @@ internal sealed partial class ManagerWindow {
         try {
             _hivePages = await HiveMindShelf.RefreshAsync(_manager.LogFolder);
             _hiveGitHubNote.Text = _hivePages.Count == 0
-                ? "The \"Hive mind\" folder on GitHub has no pages yet."
+                ? "The bot guide folder on GitHub has no pages yet."
                 : $"{HiveMind.Plural(_hivePages.Count, "page")}, checked {DateTime.Now:MMM d HH:mm}.";
             ShowHivePages();
             if (!quiet) {
-                Say("The Hive mind's pages are up to date with GitHub.");
+                Say("The bot guide's pages are up to date with GitHub.");
             }
         }
         catch (Exception e) when (e is HttpRequestException or TaskCanceledException or System.IO.IOException or System.Text.Json.JsonException) {

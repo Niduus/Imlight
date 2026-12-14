@@ -1,8 +1,8 @@
 {
   // Shadowbones (Rank 17, Shadow, 8,000 health), Grandfather Spider Rematch. Shadowbones: tag. A marked wizard has to hit him with a one-target spell that round; anyone else's spells heal him.
   // From Wizard404's data on the gauntlets (fetched 2026-10-24; its cheat notes are wiki-written, so they guide, not prove).
-  // Built first from blocks that were there, then from the new universal blocks each Notes names (Niduus,
-  // 2026-10-23: "ALL CHEATS are to be compatible for PLAYERS and CREATURES"). Lines are the game's own, by key.
+  // Built first from blocks that were there, then from the new universal blocks each Notes names.
+  // Lines are the game's own, by key.
   "TemplateID": 1668859,
   "Name": "Shadowbones (Rank 17)",
   "ShadowPips": 2,

@@ -204,7 +204,7 @@ internal static class CustomPlacements {
     }
 
     /// <summary>
-    /// Whether a placement was made in Blood Moon, Niduus's 3D zone viewer ("By": "Blood Moon"): Blood Moon keeps those
+    /// Whether a placement was made in the zone editor (its "By" field names it): the zone editor keeps those
     /// itself, so the Customs tab leaves them as they are (never folds them into an area file or clears them on Save).
     /// </summary>
     internal static bool MadeInBloodMoon(JsonObject placement)

@@ -77,7 +77,7 @@ public static class BotLoader {
     }
 
     /// <summary>
-    /// Ahziael's own kill switch for the bots: when Ahziael started this server with it on, no bots are loaded at all.
+    /// Ahziael's own off switch for the bots: when Ahziael started this server with it on, no bots are loaded at all.
     /// Mini servers inherit the setting from the game server.
     /// </summary>
     public static bool AhziaelSwitchedBotsOff() => Environment.GetEnvironmentVariable("IMLIGHT_AHZIAEL_BOTS_OFF") == "1";
@@ -88,8 +88,8 @@ public static class BotLoader {
     /// </summary>
     public static bool LoadAtStart() {
         if (AhziaelSwitchedBotsOff()) {
-            Logger.Error("Bots: Ahziael's bot kill switch is on, so the server runs without Ultimus, the TCO7, the Quest Team and Bot Players.");
-            Problem = "Ahziael's bot kill switch is on";
+            Logger.Error("Bots: Ahziael's bot off switch is on, so the server runs without Ultimus, the TCO7, the Quest Team and Bot Players.");
+            Problem = "Ahziael's bot off switch is on";
             BotUpdates.WriteState();
 
             return false;
@@ -173,7 +173,7 @@ public static class BotLoader {
         }
 
         if (AhziaelSwitchedBotsOff()) {
-            Logger.Fatal("Bots: Ahziael's bot kill switch is on, so the mini server does not run.");
+            Logger.Fatal("Bots: Ahziael's bot off switch is on, so the mini server does not run.");
 
             return true;
         }
@@ -350,7 +350,7 @@ public static class BotLoader {
     /// </summary>
     internal static async Task<string> SwapAsync(string version, string why) {
         if (AhziaelSwitchedBotsOff()) {
-            return "Ahziael's bot kill switch is on";
+            return "Ahziael's bot off switch is on";
         }
 
         if (!await s_swap.WaitAsync(TimeSpan.Zero)) {

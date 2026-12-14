@@ -1,8 +1,8 @@
 {
   // Zeus Sky Father (Rank 14, Myth, 22,000 health), Zeus Exalted Duel. Zeus Sky Father, with Cronus and two of the four gods. Wizard404 lists the gods' spells and lines but not when most go off: only the clear ones are made.
   // From Wizard404's data on the gauntlets (fetched 2026-10-24; its cheat notes are wiki-written, so they guide, not prove).
-  // Built first from blocks that were there, then from the new universal blocks each Notes names (Niduus,
-  // 2026-10-23: "ALL CHEATS are to be compatible for PLAYERS and CREATURES"). Lines are the game's own, by key.
+  // Built first from blocks that were there, then from the new universal blocks each Notes names.
+  // Lines are the game's own, by key.
   "TemplateID": 1336710,
   "Name": "Zeus Sky Father (Rank 14)",
   "ShadowPips": 1,

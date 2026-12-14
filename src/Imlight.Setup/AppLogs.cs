@@ -254,7 +254,7 @@ internal static partial class AppLogs {
     // ---------------------------------------------------------------------
 
 #if HELLHOUND
-    // Hellhound keeps its own note, so it and Ahziael never put each other in safe start.
+    // The bots app keeps its own note, so it and Ahziael never put each other in safe start.
     private const string OPENING = ".hellhound-opening";
 #else
     private const string OPENING = ".ahziael-opening";

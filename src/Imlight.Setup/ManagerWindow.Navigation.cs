@@ -47,8 +47,8 @@ internal sealed partial class ManagerWindow {
         (BOTS, "users", "Ultimus, TCO7, Kitharas, Zoom, True Form, Quest Team",
             "Every bot the server plays: its stats, gear, jewels, pets, deck, treasure cards, spells, quests, issues and logs.",
             [.. BotParts.SelectMany(p => p.Tabs)]),
-        ("Hive mind", "hive", "How the bots do it",
-            "How the bots get each quest done: pages from the Hive mind folder, and what this server's bots did.", [HIVE_MIND_TAB]),
+        ("Bot guide", "hive", "How the bots do it",
+            "How the bots get each quest done: pages from the bot guide folder, and what this server's bots did.", [HIVE_MIND_TAB]),
         (HELLHOUND_TAB, "download", "Version and updates", "Hellhound's own version, and its updates from the private bots repo.", [HELLHOUND_TAB]),
     ];
 #else
@@ -89,9 +89,9 @@ internal sealed partial class ManagerWindow {
             "Every wizard the server plays by itself: Ultimus the Solo Quester, the seven of the TCO7, " +
             "and the Bot Players who fill the streets.",
             [.. BotParts.SelectMany(p => p.Tabs)]),
-        // Hive mind"... Tells the user how the bots complete each task" (ManagerWindow.HiveMind.cs).
-        ("Hive mind", "hive", "How the bots do it",
-            "How the bots get each quest done: pages from the Hive mind folder on GitHub, and what this server's bots did, collected when the server starts.",
+        // The bot guide: how the bots complete each task (ManagerWindow.HiveMind.cs).
+        ("Bot guide", "hive", "How the bots do it",
+            "How the bots get each quest done: pages from the bot guide folder on GitHub, and what this server's bots did, collected when the server starts.",
             [HIVE_MIND_TAB]),
         ("Server", "server", "Start, settings, accounts, logs",
             "Run the server and set it up: start and stop, every setting, who can log in, logs, game files, and Ahziael itself.",

@@ -55,7 +55,7 @@ internal static class PetProgress {
     // Double XP & Rewards, which the feed window shows: snack experience counts twice.
     private static bool DoubleSnackXp => s_doubleSnackXp ??= ReadSetting("Pets.DoubleSnackXp", true);
 
-    // Renamed from FavoriteSnackBonus (was 1.5) so old ini values do not stick; Niduus's rule has no liked bonus.
+    // Renamed from FavoriteSnackBonus (was 1.5) so old ini values do not stick; the rule has no liked bonus.
     private static float LikedSnackBonus => s_likedSnackBonus ??= Math.Max(0f, ReadSetting("Pets.LikedSnackBonus", 1.0f));
 
     private static T ReadSetting<T>(string key, T defaultValue) {

@@ -308,7 +308,7 @@ internal sealed partial class UltimusDirectorActor {
                 var history = TalkWith(heard.SpeakerCharId).ToList();
                 var keyword = reply.Text;
                 // A keyword answer that only says he doesn't know is no fact to keep: the AI may answer from its own Wizard101
-                // knowledge instead (Niduus's chat, 2026-11-15: "Where do I get Tower Shield?" got "I am not sure about that").
+                // knowledge instead.
                 var hint = KeywordKnowsNothing(reply) ? "" : keyword;
                 var learned = UltimusAiLearned.Find(heard.Text);
                 _nextLine = DateTime.UtcNow + TimeSpan.FromSeconds(15);
@@ -408,8 +408,8 @@ internal sealed partial class UltimusDirectorActor {
             $"Name: {self.Name}. School: {self.School}. Level: {self.Level}.",
             $"Where: {self.Area}, {self.World}.",
             $"Quest: {(string.IsNullOrWhiteSpace(self.Quest) ? "none right now" : self.Quest)}. Step: {BotSocial.Tidy(self.Step) ?? "none"}.",
-            // Where the quest itself is, which is not always where he stands (Niduus's chat, 2026-11-15: grouped up and taken
-            // to Aquila, the AI said his Marleybone quest "Internal Investigation" was "right here in Aquila").
+            // Where the quest itself is, which is not always where he stands (in Aquila the AI once said a Marleybone quest
+            // was right there).
             QuestWhereFact(me),
             $"Doing now: {BotSocial.Tidy(self.Doing) ?? "questing"}. In a battle: {(self.InBattle ? "yes" : "no")}. Health: {(self.Health >= 0 ? self.Health + "%" : "unknown")}. Mood: {self.Mood}.",
             $"Worlds been to: {string.Join(", ", self.Worlds ?? [])}.",

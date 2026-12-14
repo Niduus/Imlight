@@ -237,7 +237,7 @@ internal sealed partial class ManagerWindow {
         if (BossChanges.FindIn(placements, area.Room) is JsonObject room) {
             var objects = Arr(work, "Objects");
             foreach (var (name, node) in room) {
-                // Things made in Blood Moon stay Blood Moon's: never folded into the area file (CustomPlacements.MadeInBloodMoon).
+                // Things made in the zone editor stay the zone editor's: never folded into the area file (CustomPlacements).
                 if (node is not JsonObject placement || CustomPlacements.MadeInBloodMoon(placement)) {
                     continue;
                 }

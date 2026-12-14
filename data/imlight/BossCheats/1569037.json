@@ -1,8 +1,8 @@
 {
   // The Nullity (Rank 21, Shadow, 40,000 health), Unknown. The Nullity: Force Pass in round 1, Power Current each round, and a school cycle every three rounds.
   // From Wizard404's data (fetched 2026-10-24; its cheat notes are wiki-written, so they guide, not prove; ones it marks as needing verification are made as if confirmed).
-  // Built first from blocks that were there, then from new universal blocks where a Notes names one (Niduus,
-  // 2026-10-23: "ALL CHEATS are to be compatible for PLAYERS and CREATURES"). Lines are the game's own, by key.
+  // Built first from blocks that were there, then from new universal blocks where a Notes names one.
+  // Lines are the game's own, by key.
   // Checked against its Wizard101 Central page (saved 2026-10-24): the school cycle and the fire cycle's Fire Elf match; Threefold Fever goes on one wizard.
   "TemplateID": 1569037,
   "Name": "The Nullity (Rank 21)",

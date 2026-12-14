@@ -13,19 +13,19 @@ using System.Text.Json;
 namespace Imlight.Setup;
 
 /// <summary>
-/// Hellhound keeps itself up to date. It looks in the private bots repo (Niduus/ahziael-bots) for a newer
+/// The bots app keeps itself up to date. It looks in the bots' private repository for a newer
 /// hellhound-v&lt;major&gt;.&lt;minor&gt; release when it starts and every 30 minutes, downloads its Hellhound.exe, checks it
-/// against GitHub's own SHA-256 of the file, puts it in place of the running exe (the old one is renamed Hellhound.old.exe
+/// against GitHub's own SHA-256 of the file, puts it in place of the running exe (the old one is renamed with .old.exe
 /// and removed next start) and starts it on the same address, so the open window carries on by itself. The repo is private,
-/// so this needs a read-only GitHub key that Niduus pastes into Hellhound once; it is kept only in
+/// so this needs a read-only GitHub key that Niduus pastes into the bots app once; it is kept only in
 /// %LOCALAPPDATA%\Hellhound\github-key.txt and sent only to api.github.com.
 /// </summary>
 internal static class HellhoundUpdate {
 
-    /// <summary>What Hellhound was started with, passed on to the new copy.</summary>
+    /// <summary>What the bots app was started with, passed on to the new copy.</summary>
     internal static string[] Args { get; set; } = [];
 
-    /// <summary>Hellhound's own number, major.minor.</summary>
+    /// <summary>the bots app's own number, major.minor.</summary>
     internal static string CurrentVersion {
         get {
             var v = typeof(HellhoundUpdate).Assembly.GetName().Version;
@@ -55,7 +55,7 @@ internal static class HellhoundUpdate {
         }
     });
 
-    /// <summary>Saves the pasted key (after checking that it can read the bots repo) and looks for an update at once.</summary>
+    /// <summary>Saves the pasted key (after checking that it can read the bots' private repository) and looks for an update at once.</summary>
     internal static string SaveKey(string key) {
         key = (key ?? "").Trim();
         if (key.Length is < 20 or > 400 || key.Any(char.IsWhiteSpace)) {

@@ -75,8 +75,8 @@ internal sealed partial class ManagerWindow {
         return Page(
             Fold("flag", BOTS, "Zoom's mind",
                 "Zoom, the quest scout, runs the main Story quests ahead of Ultimus and the teams to find what is broken before they " +
-                "get there. He is top level with True Form's gear and spells, quests with Ultimus's brain and everything the bots and " +
-                "the Hive mind know, teleports to each step and wins every fight in one hit. He never finishes anything by command. " +
+                "get there. He is top level with True Form's gear and spells, quests with Ultimus's brain and everything the bots " +
+                "know, teleports to each step and wins every fight in one hit. He never finishes anything by command. " +
                 "A step that does not finish in 10 minutes is a broken step; no next main quest 10 minutes after one he finished is a " +
                 "broken quest. Each is written here, in his own mind file (logs\\zoom\\zoom-mind.json), and in his Issues.",
                 _zoomMindSummary,

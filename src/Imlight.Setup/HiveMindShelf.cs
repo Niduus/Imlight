@@ -28,7 +28,7 @@ using System.Threading.Tasks;
 namespace Imlight.Setup;
 
 /// <summary>
-/// The Hive mind's pages on GitHub. Ahziael reads the <see cref="REPO_FOLDER"/> folder of Niduus/Imlight (and the folders
+/// The shared bot brain's pages on GitHub. Ahziael reads the <see cref="REPO_FOLDER"/> folder of Niduus/Imlight (and the folders
 /// inside it, one deep), downloads only pages that changed, and keeps the last copy on this PC so the tab still shows them
 /// with no internet. Pages are plain text with a few marks (# title, ## heading, - point), never code.
 /// </summary>
@@ -58,7 +58,7 @@ internal static class HiveMindShelf {
             }
         }
 
-        /// <summary>The folder inside "Hive mind" it is in, or "" for the top.</summary>
+        /// <summary>The folder inside the bot guide folder it is in, or "" for the top.</summary>
         internal string Group => Path.Contains('/') ? Path[..Path.LastIndexOf('/')] : "";
     }
 

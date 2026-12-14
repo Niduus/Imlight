@@ -814,7 +814,7 @@ internal sealed class UltimusMember : ReceiveActor, IWithTimers {
             self.Tell(new Arrived(counter));
         });
 
-        // A new wizard starts in the tutorial; a player may skip it, and so does Ultimus (Niduus's rules: from the very
+        // A new wizard starts in the tutorial; a player may skip it, and so does Ultimus (from the very
         // start, as a player would).
         if (View.Zone.StartsWith("WizardCity/Tutorial", StringComparison.OrdinalIgnoreCase)) {
             Note("skips the tutorial, as a player may");

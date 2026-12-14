@@ -54,7 +54,7 @@
  *   TemplateID  the object or creature template (a .lookup id).
  *   X, Y, Z     where it stands.
  *   Yaw         which way it faces, in radians (the in-game "Rotation"; "Angle" is the same in degrees).
- *   Pitch, Roll its tilt forward or back and to one side, in radians, 0 (upright) if left out (Blood Moon's tilt rings).
+ *   Pitch, Roll its tilt forward or back and to one side, in radians, 0 (upright) if left out (the zone editor's tilt rings).
  *   Scale       its size, 1 if left out (objects only).
  *   StartState  the state it starts in, empty for the template's own (objects only).
  *   Sigil       for a dungeon sigil pad (a MinigameSigilInfo, made by ZoneSigilSupervisor and used through
@@ -411,7 +411,7 @@ internal static class ZoneObjects {
             AddArenaMonsters(zonePath, variant, arenaMonsters, results);
         }
 
-        // Blood Moon's moves of the zone's own objects, while the list is still as the game files have it (ZoneMoves).
+        // The zone editor's moves of the zone's own objects, while the list is still as the game files have it (ZoneMoves).
         if (results?.ZoneData?.m_objectList is { } own && !isArena) {
             ZoneMoves.Mark(zonePath, own);
         }

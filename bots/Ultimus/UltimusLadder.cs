@@ -34,7 +34,7 @@ namespace Imlight.CoreLib.Game.Ultimus;
 /// wrong for anyone there (so nobody repeats it). Any seat, whatever its rung, gets these on its quest: the best time on
 /// the ladder is the one to beat (not only Ultimus's), and the successes and failures go into its stuck thinking and its
 /// heads-up when it picks the quest. Knowledge only: no setting or hard limit changes. It also writes ladder-quests.txt in
-/// Ultimus's folder, for the Hive mind and for Niduus.
+/// Ultimus's folder, for the shared bot brain and for Niduus.
 /// </summary>
 internal static class UltimusLadder {
 

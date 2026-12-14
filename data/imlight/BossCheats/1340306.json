@@ -1,6 +1,6 @@
 {
   // Fairy Queen (Rank 7), Rattlebones Master Challenge (Heroic_WC_DarkFairy). From Wizard101 Central's pages
-  // "Rattlebones (Rank 7)", which holds her cheats, and "Fairy Queen (Rank 7)" (Niduus saved them, 2026-10-23). Made
+  // "Rattlebones (Rank 7)", which holds her cheats, and "Fairy Queen (Rank 7)" (saved page). Made
   // from her Rank 14 file (1340312.json). Her health (4,800) and stats are the game's own; the pages give her no shadow
   // pips. Her Satyr is a spell of her deck at this rank, not a cheat, and the page names no extra fairy once
   // Rattlebones is defeated. Her fairies come from the game's own Rank 7 summon, Fairy Queen-Lesser Epic Summon, which
@@ -9,7 +9,7 @@
   "Name": "Fairy Queen (Rank 7)",
   "Cheats": [
     { "When": "Passive", "Passive": "Circle", "Circle": 4,
-      "Notes": "She always stands on the 4th circle of the enemy side (Niduus, 2026-10-24: \"make Fairy Queens assign for 4th spot a passive block\")." },
+      "Notes": "She always stands on the 4th circle of the enemy side." },
     { "When": "BattleStart",
       "Casts": [ { "Spell": "Fairy Queen-Lesser Epic Summon", "DispelImmune": false }, { "Spell": "Fairy Queen-Lesser Epic Summon", "DispelImmune": false } ],
       "Line": "Spells_00001415", "Once": true,

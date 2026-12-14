@@ -51,7 +51,7 @@ internal sealed class BotsSide : BotSide {
             return;
         }
 
-        // The kill switch (killswitch.txt in Niduus/ahziael-bots, signed into the Hive Mind file) beats everything: on, or not
+        // The off switch (killswitch.txt in the bots' private repository, signed into the brain file) beats everything: on, or not
         // readable from a fresh signed file, means no bot plays.
         if (!BotShared.BotKillSwitch.AllowsPlay()) {
             return;
@@ -59,13 +59,13 @@ internal sealed class BotsSide : BotSide {
 
         BotShared.BotKillSwitch.StartWatching();
 
-        // The signed Hive Mind file is checked and its result logged (stage 1: nothing about play changes yet).
+        // The signed brain file is checked and its result logged (stage 1: nothing about play changes yet).
         _ = BotShared.BotHive.Valid;
 
         // The Ahziael signal is listened for and logged (phase 1: nothing about play changes yet).
         BotShared.BotAhziaelSignal.StartListening();
 
-        // Zoom's and True Form's leftovers in the shared books go first (Hive Mind audit, 2026-11-22).
+        // Zoom's and True Form's leftovers in the shared books go first (bot brain audit, 2026-11-22).
         BotShared.BotMistakes.ForgetKeptApart();
         BotBodies.Start(system);
     }

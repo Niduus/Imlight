@@ -19,13 +19,13 @@
  * ZONE MOVES
  * ========================================================================
  *
- * PURPOSE: Moves of a zone's OWN objects and NPCs (the ones in its gamedata.bin), made in Blood Moon, Niduus's 3D
- * zone viewer. Read from spiraldb-extra/Customs/ZoneMoves.json, which Blood Moon writes; the game files are never
+ * PURPOSE: Moves of a zone's OWN objects and NPCs (the ones in its gamedata.bin), made in the zone editor, Niduus's 3D
+ * zone viewer. Read from spiraldb-extra/Customs/ZoneMoves.json, which the zone editor writes; the game files are never
  * changed. The file:
  *   { "WizardCity/WC_Hub": { "88:77892": { "X": .., "Y": .., "Z": .., "Yaw": .., "Pitch": .., "Roll": .., "Scale": .., "Name": "..", "TemplateID": 77892 } } }
  * A key is the object's place in the zone's own object list (gamedata.bin m_objectList, empty entries counted) and its
  * template id; the template must match, so a game update that reorders the list moves nothing by mistake. Yaw, Pitch
- * (tip forward or back) and Roll (lean sideways) are in radians; a tilt left out keeps the game's own. Name, TemplateID and Saved are notes for Blood Moon.
+ * (tip forward or back) and Roll (lean sideways) are in radians; a tilt left out keeps the game's own. Name, TemplateID and Saved are notes for the zone editor.
  * Every copy of the zone uses the moves when it loads (ZoneObjects.AddTo marks the list before anything is added or left
  * out), and the file is watched: a change reaches every loaded copy at once (MSG_ZONEOBJECTSCHANGED OwnMovesChanged), where
  * ZoneObjectSupervisor takes a moved object away from the players and sends it again at its new place. An object whose

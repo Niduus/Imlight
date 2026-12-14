@@ -1,8 +1,8 @@
 {
   // Corporal Tenni'syn (Rank 16, Storm, 64,000 health), Empyrea. Corporal Tenni'syn: Natural Attack chains, Donate Power, Lord of the Squall at 7 shadow pips, and dispel and feint cycles.
   // From Wizard404's data (fetched 2026-10-24; its cheat notes are wiki-written, so they guide, not prove; ones it marks as needing verification are made as if confirmed).
-  // Built first from blocks that were there, then from new universal blocks where a Notes names one (Niduus,
-  // 2026-10-23: "ALL CHEATS are to be compatible for PLAYERS and CREATURES"). Lines are the game's own, by key.
+  // Built first from blocks that were there, then from new universal blocks where a Notes names one.
+  // Lines are the game's own, by key.
   // Checked against its Wizard101 Central page (saved 2026-10-24): late join after round 2; power pips one fewer than the wizards; Mass Feint counts as a Feint (Balance Feint does not).
   "TemplateID": 1430804,
   "Name": "Corporal Tenni'syn (Rank 16)",

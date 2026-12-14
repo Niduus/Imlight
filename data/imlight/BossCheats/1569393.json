@@ -1,8 +1,8 @@
 {
   // Basil the Brigand (Rank 22, Death, 13,265 health), Novus. Basil the Brigand: a random answer to blades, traps and globals.
   // From Wizard404's data (fetched 2026-10-24; its cheat notes are wiki-written, so they guide, not prove; ones it marks as needing verification are made as if confirmed).
-  // Built first from blocks that were there, then from new universal blocks where a Notes names one (Niduus,
-  // 2026-10-23: "ALL CHEATS are to be compatible for PLAYERS and CREATURES"). Lines are the game's own, by key.
+  // Built first from blocks that were there, then from new universal blocks where a Notes names one.
+  // Lines are the game's own, by key.
   "TemplateID": 1569393,
   "Name": "Basil the Brigand (Rank 22)",
   "ShadowPips": 1,
