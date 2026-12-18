@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -3677,7 +3678,7 @@ internal sealed partial class CombatDuelComponent(ZoneEntity entity)
 
         var revive = circle.SlotType == caster.SlotType
                      && CoreObjectFactory.GetCoreTemplate(message.SpellTemplateId) is SpellTemplate template
-                     && Game.Combat.CombatResolver.CanGoOnFallen(template);
+                     && Game.Combat.CombatResolver.CanGoOnFallen(template, circle);
         if (circle.Occupied && circle.AddedToDuel && (circle.IsAlive || revive)) {
             return null;
         }
