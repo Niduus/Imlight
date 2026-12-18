@@ -6,9 +6,9 @@
 - Created: 2026-12-06T17:16:58.465Z
 - Tags: NPC, Items, Not Fixed, Quests
 - Status: open
-- Messages: 1, attachments: 5
+- Messages: 3, attachments: 6
 - GitHub issue: https://github.com/Niduus/Imlight/issues/1771
-- Saved: 2026-12-09T01:00:48.509Z
+- Saved: 2026-12-18T17:12:55.757Z
 
 ## Opening post
 **ANON1** · 2026-12-06T17:16:58.465Z
@@ -36,3 +36,16 @@
 ![attachment 4.jpg](files/1579184893576093756-4.jpg)
 
 ![attachment 5.jpg](files/1579184893576093756-5.jpg)
+
+## Reply 1
+**ANON2** · 2026-12-11T13:31:06.207Z
+_Replying to the opening post_
+
+_(no text)_
+
+Attachment: [attachment 1.zip](files/1580939990613884968-1.zip)
+
+## Reply 2
+**ANON1** · 2026-12-11T15:50:41.038Z
+
+Thanks, but it would be much better if Niduus added its solutions to GitHub.
