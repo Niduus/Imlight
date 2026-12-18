@@ -24,7 +24,7 @@
   },
   "archived": false,
   "locked": false,
-  "syncedAt": "2026-12-10T18:58:18.000Z",
+  "syncedAt": "2026-12-18T17:13:12.960Z",
   "messages": [
     {
       "id": "1578264408113680394",
@@ -108,6 +108,17 @@
       "editedAt": "",
       "replyTo": "",
       "content": "Walking behind her cues the talking to her the fix is making the proximity actually answer upon walking into the zone. It can be fixed by using m_proximityTag",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1580933356068151299",
+      "authorName": "ANON5",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T13:04:44.408Z",
+      "editedAt": "",
+      "replyTo": "1580441513081569433",
+      "content": "Sent the fix to Niduus and Momi for this.",
       "embeds": [],
       "attachments": []
     }

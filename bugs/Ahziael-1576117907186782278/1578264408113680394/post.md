@@ -6,9 +6,9 @@
 - Created: 2026-12-04T04:19:17.629Z
 - Tags: NPC, Dialogue, Not Fixed, Quests
 - Status: open
-- Messages: 6, attachments: 2
+- Messages: 7, attachments: 2
 - GitHub issue: https://github.com/Niduus/Imlight/issues/1778
-- Saved: 2026-12-10T18:58:18.000Z
+- Saved: 2026-12-18T17:13:12.960Z
 
 ## Opening post
 **ANON1** · 2026-12-04T04:19:17.629Z
@@ -46,3 +46,9 @@ It seems to still be broken
 **ANON5** · 2026-12-10T18:58:11.250Z
 
 Walking behind her cues the talking to her the fix is making the proximity actually answer upon walking into the zone. It can be fixed by using m_proximityTag
+
+## Reply 6
+**ANON5** · 2026-12-11T13:04:44.408Z
+_Replying to reply 4_
+
+Sent the fix to Niduus and Momi for this.
