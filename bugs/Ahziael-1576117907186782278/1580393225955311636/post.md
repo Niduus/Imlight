@@ -6,9 +6,9 @@
 - Created: 2026-12-10T01:18:27.354Z
 - Tags: Dialogue, Ahziael, Not Fixed, Quests
 - Status: open
-- Messages: 7, attachments: 0
+- Messages: 10, attachments: 1
 - GitHub issue: https://github.com/Niduus/Imlight/issues/1793
-- Saved: 2026-12-10T19:42:05.340Z
+- Saved: 2026-12-18T17:12:48.387Z
 
 ## Opening post
 **ANON1** · 2026-12-10T01:18:27.354Z
@@ -48,3 +48,21 @@ Simple fix but yea
 _Replying to reply 4_
 
 True, but if you want to get the gear from it you kinda have to keep doing the dungeon 🤣
+
+## Reply 7
+**ANON3** · 2026-12-11T21:57:34.629Z
+
+_(no text)_
+
+Attachment: [attachment 1.zip](files/1581067448893841590-1.zip)
+
+## Reply 8
+**ANON1** · 2026-12-11T21:58:11.022Z
+_Replying to reply 7_
+
+What to do with this?
+
+## Reply 9
+**ANON3** · 2026-12-11T21:58:52.098Z
+
+Read me has the install steps.

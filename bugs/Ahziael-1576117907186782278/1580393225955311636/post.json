@@ -24,7 +24,7 @@
   },
   "archived": false,
   "locked": false,
-  "syncedAt": "2026-12-10T19:42:05.340Z",
+  "syncedAt": "2026-12-18T17:12:48.387Z",
   "messages": [
     {
       "id": "1580393225955311636",
@@ -100,6 +100,49 @@
       "editedAt": "",
       "replyTo": "1580479917609713788",
       "content": "True, but if you want to get the gear from it you kinda have to keep doing the dungeon 🤣",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1581067448893841590",
+      "authorName": "ANON3",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T21:57:34.629Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1581067448520544357",
+          "name": "attachment 1.zip",
+          "contentType": "application/zip",
+          "size": 49520,
+          "isImage": false,
+          "file": "1581067448893841590-1.zip",
+          "pushed": false
+        }
+      ]
+    },
+    {
+      "id": "1581067601537400986",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T21:58:11.022Z",
+      "editedAt": "",
+      "replyTo": "1581067448893841590",
+      "content": "What to do with this?",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1581067773822509128",
+      "authorName": "ANON3",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T21:58:52.098Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "Read me has the install steps.",
       "embeds": [],
       "attachments": []
     }
