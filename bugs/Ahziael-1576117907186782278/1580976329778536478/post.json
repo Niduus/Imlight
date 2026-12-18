@@ -1,0 +1,160 @@
+{
+  "id": "1580976329778536478",
+  "title": "Bazaar Sell",
+  "anonymized": 2,
+  "url": "https://discord.com/channels/1576117907186782278/1580976329778536478",
+  "guildId": "1576117907186782278",
+  "guildName": "Ahziael",
+  "forumId": "1576119414838001694",
+  "forumName": "🐞┃bugs",
+  "authorName": "ANON1",
+  "createdAt": "2026-12-11T15:55:30.139Z",
+  "tags": [
+    "NPC",
+    "Not Fixed"
+  ],
+  "collected": true,
+  "issue": null,
+  "archived": false,
+  "locked": false,
+  "syncedAt": "2026-12-18T17:12:15.699Z",
+  "messages": [
+    {
+      "id": "1580976329778536478",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T15:55:30.139Z",
+      "editedAt": "2026-12-11T15:59:00.285Z",
+      "replyTo": "",
+      "content": "The issue with marketplace sales still persists. Have you managed to resolve this, or does it require some configuration in the panel? Nothing is selling—not clothing, household items, or anything else.\nInteractions occur in multiple sales, but in a single sales interaction, a problem cycle develops.",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1580976330160349244",
+          "name": "attachment 1.png",
+          "contentType": "image/png",
+          "size": 1480765,
+          "isImage": true,
+          "file": "1580976329778536478-1.png",
+          "pushed": false
+        }
+      ]
+    },
+    {
+      "id": "1581061297506881617",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T21:33:08.024Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1581061297166876672",
+          "name": "attachment 1.zip",
+          "contentType": "application/zip",
+          "size": 2036,
+          "isImage": false,
+          "file": "1581061297506881617-1.zip",
+          "pushed": false
+        }
+      ]
+    },
+    {
+      "id": "1581062580078645269",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T21:38:13.813Z",
+      "editedAt": "",
+      "replyTo": "1580976329778536478",
+      "content": "fastest unblock without rebuilding: panel Game Rules → [Bazaar]: set Enabled = true, Mode = Unlimited, restart the game server (confirm via their log for Bazaar: category … but the Bazaar is Closed/Disabled). The packaged patch makes it permanent regardless of bot/config state — apply, rebuild dotnet publish src/Imlight.Director -c Release, deploy DLLs, restart.",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1581073892448141517",
+      "authorName": "ANON3",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T22:23:10.892Z",
+      "editedAt": "",
+      "replyTo": "1581061297506881617",
+      "content": "is it possible to patch this if you dont build from source?",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1581076101772480633",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T22:31:57.636Z",
+      "editedAt": "",
+      "replyTo": "1581073892448141517",
+      "content": "Dmed you the answer.",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1581121755378876477",
+      "authorName": "ANON3",
+      "authorIsBot": false,
+      "createdAt": "2026-12-12T01:33:22.304Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "no luck still sadly",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1581121755026559036",
+          "name": "attachment 1.png",
+          "contentType": "image/png",
+          "size": 1112297,
+          "isImage": true,
+          "file": "1581121755378876477-1.png",
+          "pushed": false
+        }
+      ]
+    },
+    {
+      "id": "1581185405313749097",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-12T05:46:17.631Z",
+      "editedAt": "",
+      "replyTo": "1581121755378876477",
+      "content": "I’m working on it",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1581188020302905365",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-12T05:56:41.093Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "working after this variation",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1581188018436575324",
+          "name": "attachment 1.zip",
+          "contentType": "application/zip",
+          "size": 3762271,
+          "isImage": false,
+          "file": "1581188020302905365-1.zip",
+          "pushed": false
+        },
+        {
+          "id": "1581188019421974609",
+          "name": "attachment 2.mov",
+          "contentType": "video/quicktime",
+          "size": 5338582,
+          "isImage": false,
+          "file": "1581188020302905365-2.mov",
+          "pushed": false
+        }
+      ]
+    }
+  ]
+}
