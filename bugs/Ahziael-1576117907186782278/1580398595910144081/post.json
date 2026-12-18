@@ -16,10 +16,15 @@
     "Stats"
   ],
   "collected": true,
-  "issue": null,
+  "issue": {
+    "repo": "Niduus/Imlight",
+    "number": 1792,
+    "url": "https://github.com/Niduus/Imlight/issues/1792",
+    "state": "open"
+  },
   "archived": false,
   "locked": false,
-  "syncedAt": "2026-12-10T05:24:20.891Z",
+  "syncedAt": "2026-12-18T17:12:44.470Z",
   "messages": [
     {
       "id": "1580398595910144081",
@@ -38,7 +43,7 @@
           "size": 1063968,
           "isImage": true,
           "file": "1580398595910144081-1.jpg",
-          "pushed": false
+          "pushed": true
         },
         {
           "id": "1580398596988342282",
@@ -47,7 +52,7 @@
           "size": 970745,
           "isImage": true,
           "file": "1580398595910144081-2.jpg",
-          "pushed": false
+          "pushed": true
         },
         {
           "id": "1580398597680398426",
@@ -56,9 +61,63 @@
           "size": 1253742,
           "isImage": true,
           "file": "1580398595910144081-3.jpg",
+          "pushed": true
+        }
+      ]
+    },
+    {
+      "id": "1581065733746593832",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T21:50:45.706Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1581065733239214233",
+          "name": "attachment 1.zip",
+          "contentType": "application/zip",
+          "size": 53572,
+          "isImage": false,
+          "file": "1581065733746593832-1.zip",
           "pushed": false
         }
       ]
+    },
+    {
+      "id": "1581364443940659273",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-12T17:37:43.766Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "ANON2 I copied all these files into the server directory and restarted the server, but there’s no response—no \"teleporting\" message appears. Are we certain that the vehicle is actually reaching the location and that the issue has been fixed?",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1581364676141256715",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-12T17:38:39.127Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "I’ll check again myself soon give me a bit I’m working forwards fixing the bazaar for you right this second.",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1581364995944353884",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-12T17:39:55.374Z",
+      "editedAt": "",
+      "replyTo": "1581364676141256715",
+      "content": "ok thanks",
+      "embeds": [],
+      "attachments": []
     }
   ]
 }
