@@ -93,6 +93,9 @@ public class Wizard {
     public List<UsedQuestLook> UsedQuestLooks { get; set; } = [];
     // The tutorial tips this wizard read; the game shows them no more (Game/Quests/TutorialTipGate).
     public List<uint> TutorialTipsRead { get; set; } = [];
+    // The tutorial stage reached (Game/Services/TutorialService): echoed back in MSG_TUTORIALS on attach so a
+    // relogin mid-tutorial resumes the client's script at this stage instead of restarting it from stage 0.
+    public int TutorialStage { get; set; }
     // Badges earned by older fork builds. BadgeService moves them into BadgeBehavior at login.
     public List<uint> Badges { get; set; } = [];
     // The Monstrology tome: the Animus kept for each monster (its tome template id), see Game/Monstrology.

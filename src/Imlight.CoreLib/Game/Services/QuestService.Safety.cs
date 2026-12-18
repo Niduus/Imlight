@@ -19,6 +19,13 @@ internal partial class QuestService {
     // What this session already told the wizard about a step it can't do now, so a zone change doesn't repeat it.
     private readonly HashSet<string> _safetyTold = new(StringComparer.Ordinal);
 
+    // The tutorial's script-driven control quests (TutorialService): the client lua owns their steps, so the
+    // safety guards must never move them on or finish them - auto-completing C05-001 at the tower-interior zone
+    // load blocks the round-1 spell grant goal ("player damage 1") and leaves the duel hand empty.
+    private static readonly HashSet<string> s_tutorialControlQuests = new(StringComparer.OrdinalIgnoreCase) {
+        "WC-TUT-C05-001", "WC-TUT-C08-001", "WC-TUT-C03-001", "WC-TUT-C03-002", "WC-TUT-C09-014", "WC-TUT-C09-016", "Tutorial_Intro",
+    };
+
     private bool IsActiveUseStep(Wizard wizard, string questName, string goalName)
         => wizard.QuestBehavior.CurrentQuestInstances.Any(q => q is not null
             && string.Equals(q.QuestName, questName, StringComparison.OrdinalIgnoreCase) && q.IsGoalActive(goalName));
@@ -92,7 +99,9 @@ internal partial class QuestService {
                 }
 
                 // Dungeon quests follow their instance; a step waiting on its completion dialog isn't stuck.
-                var guarded = QuestSafety.Covers(qTemplate) && !DungeonQuestIndex.IsDungeonQuest(qInstance.QuestName)
+                // Tutorial control quests are script-driven (above): never guarded here.
+                var guarded = QuestSafety.Covers(qTemplate) && !s_tutorialControlQuests.Contains(qInstance.QuestName)
+                    && !DungeonQuestIndex.IsDungeonQuest(qInstance.QuestName)
                     && !_pendingGoalCompletions.Any(p => p.QuestId == qInstance.ID);
                 if (!guarded && !fromCommand) {
                     continue;
