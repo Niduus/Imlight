@@ -234,6 +234,9 @@ public static class SpiralDB {
             // The game's codes for the quests we rebuilt, so its zone scripts see them.
             QuestCodeAliases.Load(extraPath);
 
+            // Quests of the live game we have no file for, which the game's files wait on: they count as done.
+            QuestsCountedDone.Load(extraPath);
+
             // Spells the real game's quests teach that our quest files lack (school spells, Ra, Plow and Revive).
             QuestSpellRewards.ApplyAll(questTemplates, extraPath);
 
