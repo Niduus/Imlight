@@ -961,7 +961,9 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
             return;
         }
 
-        if (gTemplate.m_goalType != GOAL_TYPE.GOAL_TYPE_WAYPOINT) {
+        // An encounter's "enter the room" step is reached the same way; it was refused, so the wizard stood in the Drains'
+        // Boss Office with the step never done and no fight in it counting (#1785).
+        if (!IsPlaceGoal(gTemplate)) {
             Logger.Warning("Player '{0}' attempted to complete proximity goal ID '{1}' for quest ID '{2}' but that goal is not a waypoint goal.",
                 Logger.Args(wizard.CharId, message.GoalID, message.QuestID));
 
@@ -1795,9 +1797,11 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
                 continue;
             }
 
+            // "Defeat, then collect" steps (GOAL_TYPE_COLLECTAFTERBOUNTY: Bugs Dig Doug's sanitation workers in the Olde Town
+            // Drains, nine Khrysalis quests) are won battles too. They never counted, so the quest stopped there and the
+            // Drains doors, which wait for the steps after it, stayed shut (player report #1785, 2026-12-18).
             var combatGoals = qTemplate.m_goals
-                .Where(gTemplate => gTemplate.m_goalType == GOAL_TYPE.GOAL_TYPE_BOUNTY
-                    || gTemplate.m_goalType == GOAL_TYPE.GOAL_TYPE_BOUNTYCOLLECT);
+                .Where(gTemplate => IsCombatGoal(gTemplate));
 
             if (!combatGoals.Any()) {
                 continue;
@@ -2105,7 +2109,7 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
         foreach (var quest in CachedQuestTemplates) {
             // Check to see if the quest has any waypoint goals that trigger on zone entry.
             var waypointGoals = quest.m_goals
-                .Where(gTemplate => gTemplate.m_goalType == GOAL_TYPE.GOAL_TYPE_WAYPOINT)
+                .Where(IsPlaceGoal)
                 .Where(wTemplate => wTemplate is WaypointGoalTemplate wGoalTemplate
                     && wGoalTemplate.m_zoneEntry);
 
@@ -2147,7 +2151,7 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
         foreach (var quest in CachedQuestTemplates) {
             // Check to see if the quest has any waypoint goals that trigger on zone exit.
             var waypointGoals = quest.m_goals
-                .Where(gTemplate => gTemplate.m_goalType == GOAL_TYPE.GOAL_TYPE_WAYPOINT)
+                .Where(IsPlaceGoal)
                 .Where(wTemplate => wTemplate is WaypointGoalTemplate wGoalTemplate
                     && wGoalTemplate.m_zoneExit);
 
@@ -3053,7 +3057,19 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
     private static bool IsTalliedGoal(GoalTemplate gTemplate)
         => gTemplate.m_goalType is GOAL_TYPE.GOAL_TYPE_BOUNTY
             or GOAL_TYPE.GOAL_TYPE_BOUNTYCOLLECT
+            or GOAL_TYPE.GOAL_TYPE_COLLECTAFTERBOUNTY
             or GOAL_TYPE.GOAL_TYPE_USAGE;
+
+    // A step a won battle counts for: defeat, defeat and collect, and defeat then collect.
+    private static bool IsCombatGoal(GoalTemplate gTemplate)
+        => gTemplate?.m_goalType is GOAL_TYPE.GOAL_TYPE_BOUNTY
+            or GOAL_TYPE.GOAL_TYPE_BOUNTYCOLLECT
+            or GOAL_TYPE.GOAL_TYPE_COLLECTAFTERBOUNTY;
+
+    // A step done by getting somewhere: a place, or (GOAL_TYPE_ENCOUNTER_WAYPOINT_FOREACH) a room of an encounter that each
+    // wizard enters for themselves ("Enter the Boss Office" in Bugs Dig Doug, the Catacombs, Empyrea's Nimbus encounters).
+    private static bool IsPlaceGoal(GoalTemplate gTemplate)
+        => gTemplate?.m_goalType is GOAL_TYPE.GOAL_TYPE_WAYPOINT or GOAL_TYPE.GOAL_TYPE_ENCOUNTER_WAYPOINT_FOREACH;
 
     private void SendCompleteGoal(ulong questId, ulong goalId) {
         var gCompleteMsg = new QUEST_MESSAGES_52_PROTOCOL.MSG_COMPLETEGOAL {
@@ -3113,7 +3129,7 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
             return;
         }
 
-        if (goalTemplate.m_goalType == GOAL_TYPE.GOAL_TYPE_BOUNTYCOLLECT) {
+        if (goalTemplate.m_goalType is GOAL_TYPE.GOAL_TYPE_BOUNTYCOLLECT or GOAL_TYPE.GOAL_TYPE_COLLECTAFTERBOUNTY) {
             var chance = goalTemplate.m_tallyCounter?.m_percentChance ?? DEFAULT_KILL_COLLECT_CHANCE;
             // Most quests give the chance in percent (90, 100), a few as a fraction (1.0).
             if (chance > 1f) {
