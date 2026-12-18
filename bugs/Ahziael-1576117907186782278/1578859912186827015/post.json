@@ -22,7 +22,7 @@
   },
   "archived": false,
   "locked": false,
-  "syncedAt": "2026-12-09T01:01:01.570Z",
+  "syncedAt": "2026-12-18T17:13:00.202Z",
   "messages": [
     {
       "id": "1578859912186827015",
@@ -41,7 +41,7 @@
           "size": 2598541,
           "isImage": true,
           "file": "1578859912186827015-1.png",
-          "pushed": false
+          "pushed": true
         },
         {
           "id": "1578859913080209440",
@@ -50,6 +50,27 @@
           "size": 2780388,
           "isImage": true,
           "file": "1578859912186827015-2.png",
+          "pushed": true
+        }
+      ]
+    },
+    {
+      "id": "1581077491517489232",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T22:37:28.977Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1581077490854666370",
+          "name": "attachment 1.zip",
+          "contentType": "application/zip",
+          "size": 13830,
+          "isImage": false,
+          "file": "1581077491517489232-1.zip",
           "pushed": false
         }
       ]
