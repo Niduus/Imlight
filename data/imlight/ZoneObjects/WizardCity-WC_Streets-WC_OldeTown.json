@@ -1,0 +1,10 @@
+{
+  "Zone": "WizardCity/WC_Streets/WC_OldeTown",
+  "Notes": "Olde Town's three street gates (Triton Avenue, Firecat Alley, Cyclops Lane) came with a game update. The game files give them only a closed look (IdleClosed) and an open one (IdleOpen), and nothing that says when to open them: the live server keeps that itself. Triton and Firecat have no start look at all, so the game drew them half raised; Cyclops stayed shut. Each wizard now sees them shut until they finish Secret Strife of Pets by talking to Sergeant Muldoon, and open after that. A wizard who finishes it while in Olde Town sees them play their way open. Walking through is not changed: the doorways keep the game's own needs.",
+  "Objects": [],
+  "StateOnQuest": [
+    { "Tag": "WC-GateStreet_TritonLane instance", "Entries": [ "WC-OLDE-MAIN-001_Complete" ], "State": "IdleOpen", "Before": "IdleClosed" },
+    { "Tag": "WC-GateStreet_FireCatAlley instance", "Entries": [ "WC-OLDE-MAIN-001_Complete" ], "State": "IdleOpen", "Before": "IdleClosed" },
+    { "Tag": "WC-GateStreet_CyclopsLane instance", "Entries": [ "WC-OLDE-MAIN-001_Complete" ], "State": "IdleOpen", "Before": "IdleClosed" }
+  ]
+}
