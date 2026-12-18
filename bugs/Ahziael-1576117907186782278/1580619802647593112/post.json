@@ -15,10 +15,15 @@
     "Combat"
   ],
   "collected": true,
-  "issue": null,
+  "issue": {
+    "repo": "Niduus/Imlight",
+    "number": 1796,
+    "url": "https://github.com/Niduus/Imlight/issues/1796",
+    "state": "open"
+  },
   "archived": false,
   "locked": false,
-  "syncedAt": "2026-12-11T08:58:34.576Z",
+  "syncedAt": "2026-12-18T17:12:37.604Z",
   "messages": [
     {
       "id": "1580619802647593112",
@@ -52,6 +57,27 @@
       "content": "The boss is there but in an invisible state and it creates a stale fight to get out of it you can do .cheat win to at least progress forward",
       "embeds": [],
       "attachments": []
+    },
+    {
+      "id": "1581058845893992499",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T21:23:23.514Z",
+      "editedAt": "",
+      "replyTo": "1580619802647593112",
+      "content": "",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1581058845428678676",
+          "name": "attachment 1.zip",
+          "contentType": "application/zip",
+          "size": 2852,
+          "isImage": false,
+          "file": "1581058845893992499-1.zip",
+          "pushed": false
+        }
+      ]
     }
   ]
 }

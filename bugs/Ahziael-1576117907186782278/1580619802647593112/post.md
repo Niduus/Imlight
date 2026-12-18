@@ -6,8 +6,9 @@
 - Created: 2026-12-10T16:18:47.447Z
 - Tags: Quests, Not Fixed, Combat
 - Status: open
-- Messages: 3, attachments: 0
-- Saved: 2026-12-11T08:58:34.576Z
+- Messages: 4, attachments: 1
+- GitHub issue: https://github.com/Niduus/Imlight/issues/1796
+- Saved: 2026-12-18T17:12:37.604Z
 
 ## Opening post
 **ANON1** · 2026-12-10T16:18:47.447Z
@@ -24,3 +25,11 @@ It’s because in the azazhiel version the Fairy can cast a Fairy healing spell 
 **ANON2** · 2026-12-10T16:27:09.359Z
 
 The boss is there but in an invisible state and it creates a stale fight to get out of it you can do .cheat win to at least progress forward
+
+## Reply 3
+**ANON2** · 2026-12-11T21:23:23.514Z
+_Replying to the opening post_
+
+_(no text)_
+
+Attachment: [attachment 1.zip](files/1581058845893992499-1.zip)
