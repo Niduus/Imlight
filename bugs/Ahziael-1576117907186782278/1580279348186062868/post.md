@@ -6,9 +6,9 @@
 - Created: 2026-12-09T17:45:56.778Z
 - Tags: Character, Ahziael, Not Fixed
 - Status: open
-- Messages: 4, attachments: 2
+- Messages: 5, attachments: 2
 - GitHub issue: https://github.com/Niduus/Imlight/issues/1794
-- Saved: 2026-12-10T22:20:59.653Z
+- Saved: 2026-12-18T17:12:52.257Z
 
 ## Opening post
 **ANON1** · 2026-12-09T17:45:56.778Z
@@ -35,3 +35,9 @@ Weird
 _Replying to reply 2_
 
 Is is weird indeed.
+
+## Reply 4
+**ANON2** · 2026-12-11T13:04:02.637Z
+_Replying to reply 2_
+
+Sent the fix to you and Niduus for this bug.
