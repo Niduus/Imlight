@@ -23,7 +23,7 @@
   },
   "archived": false,
   "locked": false,
-  "syncedAt": "2026-12-10T19:04:21.693Z",
+  "syncedAt": "2026-12-18T17:12:41.269Z",
   "messages": [
     {
       "id": "1580401748609343568",
@@ -72,6 +72,28 @@
       "editedAt": "",
       "replyTo": "",
       "content": "It doesn’t gate to the specific world because it doesn’t have IsSameCharacterHandIn requiring the giver and npc to have same world prefix",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1580933266377015297",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T13:04:23.024Z",
+      "editedAt": "",
+      "replyTo": "1580401748609343568",
+      "content": "Sent the fix to Niduus for this bug.",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1580974465574248541",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T15:48:05.678Z",
+      "editedAt": "",
+      "replyTo": "1580933266377015297",
+      "content": "Hunter, you’re doing a fantastic job too; congratulations to you as well.\nI’m grateful for your contributions.",
       "embeds": [],
       "attachments": []
     }
