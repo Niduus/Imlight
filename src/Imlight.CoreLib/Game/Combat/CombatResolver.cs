@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -1032,7 +1033,7 @@ public partial class CombatResolver(Duel duel, CombatDuelSubCircle[] actorSubCir
                 ? AllFreeTargets(caster, action.SpellTemplate)
                 : [delayed.Free ? PickFreeTarget(caster, action.SpellTemplate, delayed.Target) : action.SelectedTarget];
             foreach (var target in targets) {
-                var revive = target is not null && !target.IsAlive && CanGoOnFallen(action.SpellTemplate)
+                var revive = target is not null && !target.IsAlive && CanGoOnFallen(action.SpellTemplate, target)
                              && target.OccupiedTeam == caster.OccupiedTeam;
                 if (!caster.IsAlive || target is null || (!target.IsAlive && !revive) || !target.AddedToDuel) {
                     continue;
@@ -1159,7 +1160,7 @@ public partial class CombatResolver(Duel duel, CombatDuelSubCircle[] actorSubCir
         // A revive (Guardian Spirit) or a heal goes on fallen teammates too.
         var revive = CanGoOnFallen(template);
         var standing = caster._duelActor.ActiveSubCircles
-            .Where(c => c.AddedToDuel && (c.IsAlive || revive && c.OccupiedTeam == caster.OccupiedTeam)).OrderBy(c => c.SlotIndex);
+            .Where(c => c.AddedToDuel && (c.IsAlive || revive && c.IsHumanPlayer && c.OccupiedTeam == caster.OccupiedTeam)).OrderBy(c => c.SlotIndex);
         if (effects.Any(effect => s_singleEnemy.Contains(effect.m_effectTarget))) {
             return [.. standing.Where(c => c.OccupiedTeam != caster.OccupiedTeam)];
         }
@@ -1347,6 +1348,11 @@ public partial class CombatResolver(Duel duel, CombatDuelSubCircle[] actorSubCir
         => IsRevive(template) || Hits(template?.m_effects).Any(e => s_heals.Contains(e.m_effectType)
             && e.m_effectTarget is kEffectTarget.kFriendlySingle or kEffectTarget.kFriendlySingleNotMe);
 
+    // Whether this spell may go on this defeated circle: only a wizard comes back. A defeated creature is hidden by the
+    // game, so one brought back stood unseen and nobody could end the battle.
+    internal static bool CanGoOnFallen(SpellTemplate template, CombatDuelSubCircle target)
+        => target is { IsHumanPlayer: true } && CanGoOnFallen(template);
+
     private float ProcessQueuedAction(QueuedCombatAction action, CombatActionListObj combatActionList, float cinematicTimeSoFar) {
         var cinematicTime = 0.0f;
         {
@@ -1375,7 +1381,7 @@ public partial class CombatResolver(Duel duel, CombatDuelSubCircle[] actorSubCir
 
             // If our target is gone or we're stunned, pass the turn. A revive (an afterlife, such as Guardian Spirit) or a
             // heal may go on a defeated teammate.
-            var revivesFallenAlly = !action.SelectedTarget.IsAlive && CanGoOnFallen(action.SpellTemplate)
+            var revivesFallenAlly = !action.SelectedTarget.IsAlive && CanGoOnFallen(action.SpellTemplate, action.SelectedTarget)
                                     && action.SelectedTarget.OccupiedTeam == action.SpellCaster.OccupiedTeam;
             if (    action.SpellCaster.CombatParticipant.m_stunned > 0 
                 || (!action.SelectedTarget.IsAlive && !revivesFallenAlly)

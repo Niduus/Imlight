@@ -130,7 +130,7 @@ public partial class CombatResolver {
             bool Fits(CombatDuelSubCircle c) => wantsEnemy ? c != caster && c.OccupiedTeam != side
                 : c.OccupiedTeam == side && (kind != kEffectTarget.kFriendlySingleNotMe || c != caster);
             var target = action.SelectedTarget;
-            if (Fits(target) && (target.IsAlive || revive)) {
+            if (Fits(target) && (target.IsAlive || revive && target.IsHumanPlayer)) {
                 return;
             }
 
