@@ -1,0 +1,34 @@
+{
+  "id": "1582570334966648832",
+  "title": "Reagents disappearing between zones",
+  "anonymized": 2,
+  "url": "https://discord.com/channels/1576117907186782278/1582570334966648832",
+  "guildId": "1576117907186782278",
+  "guildName": "Ahziael",
+  "forumId": "1576119414838001694",
+  "forumName": "🐞┃bugs",
+  "authorName": "ANON1",
+  "createdAt": "2026-12-16T01:29:30.591Z",
+  "tags": [
+    "Items",
+    "Not Fixed"
+  ],
+  "collected": true,
+  "issue": null,
+  "archived": false,
+  "locked": false,
+  "syncedAt": "2026-12-18T21:53:02.376Z",
+  "messages": [
+    {
+      "id": "1582570334966648832",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-16T01:29:30.591Z",
+      "editedAt": "2026-12-16T17:01:40.425Z",
+      "replyTo": "",
+      "content": "certain reagents in my inventory/backpack disappear when moving between zones. it doesn't matter how i get them ether like buying, harvesting or giving me them through Ahziael they still disappear.",
+      "embeds": [],
+      "attachments": []
+    }
+  ]
+}

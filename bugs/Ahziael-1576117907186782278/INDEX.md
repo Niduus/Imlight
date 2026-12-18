@@ -1,6 +1,6 @@
 # Bug posts tagged "Not Fixed"
 
-27 posts, collected by The Visitor from the bug forum, oldest first.
+28 posts, collected by The Visitor from the bug forum, oldest first.
 Each folder has post.md (the whole chat, pictures inline), post.json (same data) and files/ (pictures and other attachments).
 A post drops off this list when its tag is removed.
 
@@ -33,3 +33,4 @@ A post drops off this list when its tag is removed.
 | [1580619802647593112](1580619802647593112/post.md) | Rattlebones dungeon bug | ANON1 | 2026-12-10 | 3 | 0 | open | [Niduus/Imlight#1796](https://github.com/Niduus/Imlight/issues/1796) |
 | [1580933538088362014](1580933538088362014/post.md) | Broken quests | ANON1 | 2026-12-11 | 22 | 2 | open | [Niduus/Imlight#1798](https://github.com/Niduus/Imlight/issues/1798) |
 | [1580976329778536478](1580976329778536478/post.md) | Bazaar Sell | ANON1 | 2026-12-11 | 7 | 2 | open | [Niduus/Imlight#1797](https://github.com/Niduus/Imlight/issues/1797) |
+| [1582570334966648832](1582570334966648832/post.md) | Reagents disappearing between zones | ANON1 | 2026-12-16 | 0 | 0 | open |  |
