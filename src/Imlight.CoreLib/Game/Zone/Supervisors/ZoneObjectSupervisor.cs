@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -75,6 +76,15 @@ internal sealed class ZoneObjectSupervisor(Core.Zone zone) : ZoneEntitySuperviso
             if (IsUnusedEditorStandIn(template)) {
                 Logger.Debug("Zone {0}: left out the editor stand-in {1} (template {2}); the live game does not show it.",
                     Logger.Args(Zone.ZonePath, (string) template.m_objectName, objectInfo.m_templateID.Full));
+
+                continue;
+            }
+
+            // A boss's Second Chance Chest waits for its boss to be beaten (SecondChanceChests), as in the live game. One the game
+            // builds itself from the zone file stands from the start, so the server keeps its copy of that one.
+            if (Imlight.CoreLib.Game.DropTables.SecondChanceChests.IsGameChestTemplate(template)
+                && objectInfo.m_loadingType is not (LoadingType.STATIC_CLIENT_SERVER or LoadingType.STATIC_CLIENT)) {
+                Imlight.CoreLib.Game.DropTables.SecondChanceChests.Hold(ZoneRef, objectInfo, template);
 
                 continue;
             }
@@ -428,6 +438,12 @@ internal sealed class ZoneObjectSupervisor(Core.Zone zone) : ZoneEntitySuperviso
         if (created) {
             _placed.Add(new PlacedObject(info, template, trainer, CreateEntityActor(trainer, template, info)));
         }
+    }
+
+    // The zone closed: the boss chests it held go with it.
+    protected override void PostStop() {
+        Imlight.CoreLib.Game.DropTables.SecondChanceChests.ForgetZone(ZoneRef);
+        base.PostStop();
     }
 
     [MessageHandler(typeof(Terminated))]

@@ -19,13 +19,14 @@
  * SECOND CHANCE CHESTS
  * ========================================================================
  *
- * PURPOSE: A boss that cheats (BossCheats.cs) leaves a Second Chance Chest where it was beaten. The wizards of that
+ * PURPOSE: A beaten boss whose room has one of the game's own chests brings that chest out, and a boss that cheats
+ * (BossCheats.cs) with no such chest leaves a stand-in Second Chance Chest where it was beaten. The wizards of that
  * battle can open it with crowns for another roll of the boss's own drops, in the game's own paid loot roll window
  * (WizardMessages.xml MSG_PAID_LOOT_ROLL_PROMPT / _RESPONSE / _RESULT, the window the game's MonsterChest objects open
  * through their PaidLootRollService).
  *
  * NOTE:
- * Imlight.ini [SecondChanceChest] (Enabled, Free, Cost, Uses, Seconds, ChestTemplate), read each time, so a change
+ * Imlight.ini [SecondChanceChest] (Enabled, Free, Cost, Uses, Seconds, ChestTemplate, GameChests, GameChestReach), read each time, so a change
  * applies from the next chest or the next open. The member benefit Second Chance Chest makes each wizard's first open
  * of a chest free, as the game's "Member Bonus - One Free Second Chance Chest". The game's chests name loot tables
  * that live on the real servers, so the chest rolls the boss's own drop tables (the ones its battle rolled) instead.
@@ -33,7 +34,7 @@
  *
  * Created by: Niduus
  * Version: KALI 1.0
- * Last Updated: 10/27/2026
+ * Last Updated: 12/18/2026
  */
 
 using System;
@@ -80,6 +81,12 @@ internal static class SecondChanceChests {
         internal required HashSet<ulong> CharIds;
         internal readonly Dictionary<ulong, int> Opened = [];
         internal readonly DateTime Made = DateTime.UtcNow;
+        // Where a chest the server made stands (to find it again for the next battle at a game chest's spot).
+        internal IActorRef Zone;
+        internal uint TemplateId;
+        internal Vector3 Spot;
+        // Made from the stand-in chest ([SecondChanceChest] ChestTemplate), not the boss's own: its prompt says "Second Chance Chest".
+        internal bool StandIn;
     }
 
     private static readonly ConcurrentDictionary<ulong, Offer> s_offers = new();
@@ -90,8 +97,10 @@ internal static class SecondChanceChests {
         => [.. (lootKeys ?? []).Distinct().Where(key => BossCheats.For(key).Any(c => c is { Off: false }))];
 
     /// <summary>
-    /// Leaves a Second Chance Chest at <paramref name="location"/> when one of the beaten creatures is a boss that
-    /// cheats. Only the wizards of <paramref name="charIds"/> can open it (anyone in the zone when that list is empty).
+    /// Leaves a Second Chance Chest after a won battle. A beaten boss whose room has one of the game's own chests (Harvest
+    /// Lord's Chest) brings that chest out, at the spot the zone placed it, as the live game does. Otherwise a boss that cheats
+    /// leaves the stand-in chest at <paramref name="location"/>. Only the wizards of <paramref name="charIds"/> can open it
+    /// (anyone in the zone when that list is empty).
     /// </summary>
     internal static void Spawn(IActorRef zoneRef, Vector3 location, IEnumerable<ulong> lootKeys, IEnumerable<ulong> charIds) {
         try {
@@ -99,8 +108,16 @@ internal static class SecondChanceChests {
                 return;
             }
 
-            var bosses = CheatingBosses(lootKeys);
-            if (bosses.Length == 0) {
+            var keys = (lootKeys ?? []).Distinct().ToArray();
+            var cheating = CheatingBosses(keys);
+            var bosses = keys.Where(key => cheating.Contains(key) || IsBoss(key)).ToArray();
+            if (bosses.Length > 0 && GameChests && GameChestFor(zoneRef, location) is { } gameChest) {
+                BringOut(zoneRef, gameChest, bosses, charIds);
+
+                return;
+            }
+
+            if (cheating.Length == 0) {
                 return;
             }
 
@@ -109,38 +126,176 @@ internal static class SecondChanceChests {
                 return;
             }
 
-            var info = new CoreObjectInfo {
-                m_templateID = templateId,
-                m_fScale = 1.0f,
-                m_zoneTag = CHEST_TAG,
-                m_location = location,
-            };
-
-            var chest = CoreObjectFactory.FinalizeCoreObject(info, template);
-            if (chest is null) {
-                return;
-            }
-
-            chest = CoreObjectFactory.InitializeCoreObjectBehaviors(chest, template);
-            Forget();
-            s_offers[chest.m_globalID.Full] = new Offer { BossKeys = bosses, CharIds = [.. charIds ?? []] };
-            zoneRef.Tell(new ZONE_102_PROTOCOL.MSG_SPAWNENTITY { CoreObject = chest, Template = template });
-
-            Logger.Information("Second Chance Chest {0} left for {1}.",
-                Logger.Args(chest.m_globalID.Full, string.Join(", ", bosses.Select(BossCheats.NameOf))));
+            SpawnChest(zoneRef, templateId, template, location, cheating, charIds, standIn: true);
         }
         catch (Exception ex) {
             Logger.Error("A Second Chance Chest could not be left: {0}", Logger.Args(ex));
         }
     }
 
-    internal static bool IsChest(ulong chestId) => s_offers.ContainsKey(chestId);
+    private static void SpawnChest(IActorRef zoneRef, uint templateId, GameObjectTemplate template, Vector3 location,
+        ulong[] bosses, IEnumerable<ulong> charIds, bool standIn = false, Vector3 orientation = default, float scale = 1.0f) {
+        var info = new CoreObjectInfo {
+            m_templateID = templateId,
+            m_fScale = scale,
+            m_zoneTag = CHEST_TAG,
+            m_location = location,
+            m_orientation = orientation,
+        };
+
+        var chest = CoreObjectFactory.FinalizeCoreObject(info, template);
+        if (chest is null) {
+            return;
+        }
+
+        chest = CoreObjectFactory.InitializeCoreObjectBehaviors(chest, template);
+        Forget();
+        s_offers[chest.m_globalID.Full] = new Offer {
+            BossKeys = bosses, CharIds = [.. charIds ?? []], Zone = zoneRef, TemplateId = templateId, Spot = location,
+            StandIn = standIn,
+        };
+        zoneRef.Tell(new ZONE_102_PROTOCOL.MSG_SPAWNENTITY { CoreObject = chest, Template = template });
+
+        Logger.Information("Second Chance Chest {0} ({1}) left for {2}.", Logger.Args(
+            chest.m_globalID.Full, (string) template.m_objectName, string.Join(", ", bosses.Select(BossCheats.NameOf))));
+    }
+
+    /*
+     * THE GAME'S OWN CHESTS
+     * A boss room's zone file places the boss's chest (WC_MonsterChest_HarvestLord and about 130 more, each with a
+     * PaidLootRollBehavior). The live game shows it only once the boss is beaten. The server used to send it to everyone
+     * from the start, and pressing X only opened its lid (issue #1783). The zone now holds it back (Hold), and a won battle
+     * with a boss in it brings out the nearest one, for that battle's wizards. A chest the game builds itself from its zone
+     * file (Stand) cannot be held back; it stays, and the battle gives it an offer instead.
+     */
+
+    /// <summary>One of the game's chests a zone placed: the chest to make, or (StandingId) the one already standing.</summary>
+    internal sealed record GameChest(uint TemplateId, GameObjectTemplate Template, Vector3 Location, Vector3 Orientation,
+        float Scale, ulong StandingId);
+
+    private static readonly ConcurrentDictionary<IActorRef, List<GameChest>> s_gameChests = new();
+
+    // [SecondChanceChest] GameChests: beaten bosses bring out the game's own chests. GameChestReach: how far from the battle a
+    // chest of the zone may stand and still be that boss's.
+    internal static bool GameChests => ConfigurationManager.GetValue("SecondChanceChest.GameChests", true);
+    private static float GameChestReach
+        => Math.Clamp(ConfigurationManager.GetValue("SecondChanceChest.GameChestReach", 4000f), 100f, 100_000f);
+
+    /// <summary>Whether a placed object is one of the game's boss chests (a monster chest with the paid loot roll).</summary>
+    internal static bool IsGameChestTemplate(GameObjectTemplate template)
+        => template is not null
+           && Imlight.CoreLib.Game.Zone.Components.SecondChanceChestComponent.ShouldAttachToEntity(template)
+           && template.m_behaviors?.Any(b => b is not null && (string) b.m_behaviorName == "PaidLootRollBehavior") == true;
+
+    /// <summary>The zone holds back one of the game's chests until its boss is beaten.</summary>
+    internal static void Hold(IActorRef zoneRef, CoreObjectInfo info, GameObjectTemplate template)
+        => Add(zoneRef, new GameChest((uint) info.m_templateID.Full, template, info.m_location, info.m_orientation,
+            info.m_fScale > 0 ? info.m_fScale : 1.0f, 0));
+
+    /// <summary>One of the game's chests that stands from the start (the game builds it itself); a beaten boss gives it an offer.</summary>
+    internal static void Stand(IActorRef zoneRef, ulong chestId, Vector3 location)
+        => Add(zoneRef, new GameChest(0, null, location, default, 1.0f, chestId));
+
+    /// <summary>The zone closed: its chests go with it.</summary>
+    internal static void ForgetZone(IActorRef zoneRef) {
+        if (zoneRef is not null) {
+            s_gameChests.TryRemove(zoneRef, out _);
+        }
+    }
+
+    private static void Add(IActorRef zoneRef, GameChest chest) {
+        if (zoneRef is null) {
+            return;
+        }
+
+        var list = s_gameChests.GetOrAdd(zoneRef, _ => []);
+        lock (list) {
+            if (chest.StandingId == 0 || list.All(c => c.StandingId != chest.StandingId)) {
+                list.Add(chest);
+            }
+        }
+    }
+
+    // The zone's chest nearest the battle, within reach.
+    private static GameChest GameChestFor(IActorRef zoneRef, Vector3 location) {
+        if (!s_gameChests.TryGetValue(zoneRef, out var list)) {
+            return null;
+        }
+
+        lock (list) {
+            var reach = GameChestReach;
+            return list
+                .Select(chest => (Chest: chest, Distance: Distance(chest.Location, location)))
+                .Where(c => c.Distance <= reach)
+                .OrderBy(c => c.Distance)
+                // A held chest a zone trigger brought back stands at the same spot: the standing one wins.
+                .ThenBy(c => c.Chest.StandingId == 0)
+                .Select(c => c.Chest)
+                .FirstOrDefault();
+        }
+    }
+
+    private static void BringOut(IActorRef zoneRef, GameChest gameChest, ulong[] bosses, IEnumerable<ulong> charIds) {
+        // One already out (from an earlier battle, still within its time) takes the new wizards in too, rather than a second
+        // chest in the same spot.
+        var standing = gameChest.StandingId != 0 ? gameChest.StandingId : OutAt(zoneRef, gameChest);
+        if (standing != 0) {
+            var offer = s_offers.AddOrUpdate(standing,
+                _ => new Offer { BossKeys = bosses, CharIds = [.. charIds ?? []] },
+                (_, old) => Expired(old) ? new Offer { BossKeys = bosses, CharIds = [.. charIds ?? []] } : Joined(old, bosses, charIds));
+            Logger.Information("Second Chance Chest {0} opened up for {1}.",
+                Logger.Args(standing, string.Join(", ", offer.BossKeys.Select(BossCheats.NameOf))));
+
+            return;
+        }
+
+        SpawnChest(zoneRef, gameChest.TemplateId, gameChest.Template, gameChest.Location, bosses, charIds,
+            orientation: gameChest.Orientation, scale: gameChest.Scale);
+    }
+
+    // The chest a battle already brought out at this game chest's spot, while it stands.
+    private static ulong OutAt(IActorRef zoneRef, GameChest gameChest)
+        => s_offers.FirstOrDefault(e => !Expired(e.Value) && e.Value.Zone == zoneRef
+                                        && e.Value.TemplateId == gameChest.TemplateId
+                                        && Distance(e.Value.Spot, gameChest.Location) < 1f).Key;
+
+    private static Offer Joined(Offer old, ulong[] bosses, IEnumerable<ulong> charIds) {
+        lock (old) {
+            if (old.CharIds.Count > 0) {
+                old.CharIds.UnionWith(charIds ?? []);
+            }
+
+            old.BossKeys = [.. old.BossKeys.Union(bosses)];
+        }
+
+        return old;
+    }
+
+    private static bool Expired(Offer offer) => DateTime.UtcNow - offer.Made > Lifetime;
+
+    private static float Distance(Vector3 a, Vector3 b) {
+        var x = a.X - b.X;
+        var y = a.Y - b.Y;
+        var z = a.Z - b.Z;
+
+        return MathF.Sqrt((x * x) + (y * y) + (z * z));
+    }
+
+    // A beaten creature the game marks as a boss (its custom's base creature for a custom).
+    private static bool IsBoss(ulong key)
+        => CoreObjectFactory.GetCoreTemplate(Customs.BaseOf(key)) is GameObjectTemplate template
+           && template.m_behaviors?.OfType<NPCBehaviorTemplate>().Any(npc => npc.IsBoss()) == true;
+
+    internal static bool IsChest(ulong chestId) => s_offers.TryGetValue(chestId, out var offer) && !Expired(offer);
+
+    /// <summary>Whether the chest is the stand-in a cheating boss with no chest of its own left.</summary>
+    internal static bool IsStandIn(ulong chestId) => s_offers.TryGetValue(chestId, out var offer) && offer.StandIn;
 
     internal static void Remove(ulong chestId) => s_offers.TryRemove(chestId, out _);
 
     /// <summary>How many more times <paramref name="charId"/> can open the chest (0 when it is not theirs).</summary>
     internal static int UsesLeft(ulong chestId, ulong charId) {
-        if (!s_offers.TryGetValue(chestId, out var offer)) {
+        if (!s_offers.TryGetValue(chestId, out var offer) || Expired(offer)) {
             return 0;
         }
 
@@ -192,7 +347,7 @@ internal static class SecondChanceChests {
     /// did not, or null.
     /// </summary>
     internal static string Open(IActorRef playerActor, CoreObject playerObject, Wizard wizard, ulong chestId) {
-        if (!s_offers.TryGetValue(chestId, out var offer)) {
+        if (!s_offers.TryGetValue(chestId, out var offer) || Expired(offer)) {
             return "This Second Chance Chest is gone.";
         }
 

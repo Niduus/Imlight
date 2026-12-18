@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -76,9 +77,12 @@ internal sealed class InteractObjectStateComponent(ZoneEntity entity)
         : (Entity.Template as GameObjectTemplate)?.m_objectName.ToString();
 
     // A wooden chest opens with one use of its own component (WoodenChestComponent); this one would answer the first use with
-    // only the Open animation.
+    // only the Open animation. A boss's Second Chance Chest is SecondChanceChestComponent's for the same reason: its option
+    // also names the IdleOpen state, so pressing X opened the lid and gave nothing (Harvest Lord's Chest, issue #1783).
     public static bool ShouldAttachToEntity(CoreTemplate template)
-        => template is GameObjectTemplate go && GetStateOptions(go).Any(ChangesWorld) && !WoodenChestComponent.ShouldAttachToEntity(template);
+        => template is GameObjectTemplate go && GetStateOptions(go).Any(ChangesWorld)
+           && !WoodenChestComponent.ShouldAttachToEntity(template)
+           && !SecondChanceChestComponent.ShouldAttachToEntity(template);
 
     public IEnumerable<ServiceOptionBase> GetServiceOptions(Wizard playerCharacter)
         => GetOfferedOptions(playerCharacter).Any()
