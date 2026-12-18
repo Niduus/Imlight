@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -63,17 +64,18 @@ internal class InteractService(SessionActor sessionActor) : MessageService(sessi
         // "ENTRY" reports an event part way through a dialog; anything else means the dialog closed.
         string completionType = message.CompletionType;
         if (!string.Equals(completionType, DIALOG_ENTRY_EVENT_COMPLETION, StringComparison.OrdinalIgnoreCase)) {
-            RefreshLastInteractedNpc();
+            RefreshLastInteractedNpc(talkClosed: true);
         }
     }
 
     [MessageHandler(typeof(QUEST_MESSAGES_52_PROTOCOL.MSG_COMPLETEPERSONA))]
     private void ReceiveCompletePersona(QUEST_MESSAGES_52_PROTOCOL.MSG_COMPLETEPERSONA message)
-        => RefreshLastInteractedNpc();
+        => RefreshLastInteractedNpc(talkClosed: true);
 
-    private void RefreshLastInteractedNpc() {
+    private void RefreshLastInteractedNpc(bool talkClosed = false) {
         _lastInteractedNpc?.Tell(new ZONE_102_PROTOCOL.MSG_REFRESHSERVICEOPTIONS {
             PlayerActor = SessionActor.ActorRef,
+            TalkClosed = talkClosed,
         });
     }
 
