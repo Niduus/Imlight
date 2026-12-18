@@ -22,7 +22,7 @@
   },
   "archived": false,
   "locked": false,
-  "syncedAt": "2026-12-09T01:01:11.720Z",
+  "syncedAt": "2026-12-18T17:13:04.772Z",
   "messages": [
     {
       "id": "1578761704899088494",
@@ -41,7 +41,7 @@
           "size": 1267536,
           "isImage": true,
           "file": "1578761704899088494-1.webp",
-          "pushed": false
+          "pushed": true
         }
       ]
     },
@@ -55,6 +55,27 @@
       "content": "level potion",
       "embeds": [],
       "attachments": []
+    },
+    {
+      "id": "1581075088839540818",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T22:27:56.134Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1581075088445407404",
+          "name": "attachment 1.zip",
+          "contentType": "application/zip",
+          "size": 3627,
+          "isImage": false,
+          "file": "1581075088839540818-1.zip",
+          "pushed": false
+        }
+      ]
     }
   ]
 }
