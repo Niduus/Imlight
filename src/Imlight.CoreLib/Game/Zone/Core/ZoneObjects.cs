@@ -44,6 +44,12 @@
  *               WhileOnQuest (a quest code) and WhileOnGoal (one of its steps) make the named triggers go to the
  *               exit only while the player is on that step; otherwise they keep the game's own teleport (one doorway
  *               used for two trips). Without WhileOnGoal the quest counts once taken, even after it is done.
+ *   StateOnQuest  the look of the zone's own objects for each wizard by their own quests: Tag (the object's zone tag,
+ *               " instance" or not), Entries (quest entries such as "WC-OLDE-MAIN-001_Complete"; any one is enough), State
+ *               (the look once the wizard has one of them) and Before (the look until then, empty to leave the zone's
+ *               own). For objects whose live server keeps the rule itself, with nothing in the game files: Olde Town's
+ *               street gates open for a wizard who finished Secret Strife of Pets, and play their way open when the
+ *               wizard finishes it while there (issue #1779).
  *   ShowOnQuest  the zone's own objects only wizards who took a quest (or finished it) see: Tag (the object's zone
  *               tag) and Quest (the quest code). The Young Battledrake on the Academy's top floor waits for The Final
  *               Countdown (DS-ACAD-C01-005) as on live.
@@ -127,6 +133,14 @@ internal static class ZoneObjects {
         public ZoneExit Exit { get; set; }
         public List<ZoneEventTeleport> EventTeleports { get; set; }
         public List<ZoneShowOnQuest> ShowOnQuest { get; set; } = [];
+        public List<ZoneStateOnQuest> StateOnQuest { get; set; } = [];
+    }
+
+    internal sealed class ZoneStateOnQuest {
+        public string Tag { get; set; } = "";
+        public List<string> Entries { get; set; } = [];
+        public string State { get; set; } = "";
+        public string Before { get; set; } = "";
     }
 
     internal sealed class ZoneShowOnQuest {
@@ -180,6 +194,47 @@ internal static class ZoneObjects {
         => !Enabled ? []
             : [.. Zones.Values.Where(f => f.Enabled && !string.IsNullOrWhiteSpace(f.Zone) && !string.IsNullOrWhiteSpace(f.Exit?.Zone))
                 .Select(f => (f.Zone.Trim(), f.Exit.Zone.Trim()))];
+
+    /// <summary>The StateOnQuest rule for the zone object with this tag, null when none names it.</summary>
+    internal static ZoneStateOnQuest StateOnQuestFor(string zonePath, string zoneTag) {
+        if (!Enabled || string.IsNullOrEmpty(zonePath) || string.IsNullOrEmpty(zoneTag)) {
+            return null;
+        }
+
+        var plain = WithoutInstance(zoneTag);
+        return FilesFor(zonePath, "").Where(f => f.Enabled).SelectMany(f => f.StateOnQuest ?? [])
+            .LastOrDefault(r => r is not null && !string.IsNullOrEmpty(r.Tag)
+                && string.Equals(WithoutInstance(r.Tag), plain, StringComparison.OrdinalIgnoreCase));
+    }
+
+    /// <summary>The look a StateOnQuest rule gives this wizard now (empty to leave the zone's own).</summary>
+    internal static string StateOnQuestFor(ZoneStateOnQuest rule, Imlight.CoreLib.WizardData.Models.Player.Wizard wizard,
+                                           IActorRef player, IActorRef zoneRef) {
+        if (rule is null || wizard is null) {
+            return "";
+        }
+
+        var entries = (rule.Entries ?? []).Where(e => !string.IsNullOrWhiteSpace(e)).ToList();
+        if (entries.Count == 0) {
+            return rule.Before ?? "";
+        }
+
+        // The game's own entry check (ReqHasEntry), so a quest renamed or skipped in the Quest Editor counts as it does
+        // for the zone's doors.
+        var needs = new RequirementList {
+            m_applyNOT = false, m_operator = Operator.ROP_AND,
+            m_requirements = [.. entries.Select(e => (Requirement) new ReqHasEntry {
+                m_entryName = e.Trim(), m_isQuestRegistry = false, m_applyNOT = false, m_operator = Operator.ROP_OR,
+            })],
+        };
+        var met = Imlight.CoreLib.Game.Requirements.RequirementDispatcher.EvaluateRequirements(needs,
+            new Imlight.CoreLib.Game.Requirements.Contexts.ZoneRequirementContext(needs, player, null, wizard, zoneRef));
+
+        return met ? rule.State ?? "" : rule.Before ?? "";
+    }
+
+    private static string WithoutInstance(string name)
+        => name?.EndsWith(" instance", StringComparison.OrdinalIgnoreCase) == true ? name[..^" instance".Length].Trim() : name?.Trim();
 
     internal static List<ZoneEventTeleport> EventTeleportsFor(string zonePath)
         => [.. FilesFor(zonePath, "").SelectMany(f => f.EventTeleports ?? [])
