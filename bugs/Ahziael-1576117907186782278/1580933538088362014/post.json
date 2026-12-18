@@ -1,0 +1,316 @@
+{
+  "id": "1580933538088362014",
+  "title": "Broken quests",
+  "anonymized": 2,
+  "url": "https://discord.com/channels/1576117907186782278/1580933538088362014",
+  "guildId": "1576117907186782278",
+  "guildName": "Ahziael",
+  "forumId": "1576119414838001694",
+  "forumName": "🐞┃bugs",
+  "authorName": "ANON1",
+  "createdAt": "2026-12-11T13:05:27.805Z",
+  "tags": [
+    "Not Fixed",
+    "Quests"
+  ],
+  "collected": true,
+  "issue": null,
+  "archived": false,
+  "locked": false,
+  "syncedAt": "2026-12-18T17:12:29.437Z",
+  "messages": [
+    {
+      "id": "1580933538088362014",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T13:05:27.805Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1580933538461524131",
+          "name": "attachment 1.png",
+          "contentType": "image/png",
+          "size": 672940,
+          "isImage": true,
+          "file": "1580933538088362014-1.png",
+          "pushed": false
+        }
+      ]
+    },
+    {
+      "id": "1580936683598123078",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T13:17:57.753Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "All three quest.",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1580936683287879793",
+          "name": "attachment 1.zip",
+          "contentType": "application/zip",
+          "size": 6724,
+          "isImage": false,
+          "file": "1580936683598123078-1.zip",
+          "pushed": false
+        }
+      ]
+    },
+    {
+      "id": "1580948173709516983",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T14:03:37.209Z",
+      "editedAt": "2026-12-11T14:03:47.208Z",
+      "replyTo": "1580936683598123078",
+      "content": "This is not only a Zamunda problem. This touches a lot of quests",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1580983023023947848",
+      "authorName": "ANON3",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T16:22:05.933Z",
+      "editedAt": "",
+      "replyTo": "1580948173709516983",
+      "content": "What quest are those",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1580983193803165841",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T16:22:46.650Z",
+      "editedAt": "",
+      "replyTo": "1580983023023947848",
+      "content": "A lot of Arc 2 quests apparently",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1580983242880712755",
+      "authorName": "ANON3",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T16:22:58.351Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "Are those main quests",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1580983284983406666",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T16:23:08.389Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "There's a mix of main quests and secondary quests",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1580983369762865224",
+      "authorName": "ANON3",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T16:23:28.602Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "Uhm i may have missed some",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1581026056217956527",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T19:13:05.846Z",
+      "editedAt": "",
+      "replyTo": "1580983284983406666",
+      "content": "Well all you need to do is tell me what quest they are.",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1581026382220365846",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T19:14:23.571Z",
+      "editedAt": "",
+      "replyTo": "1581026056217956527",
+      "content": "A lot of those and that likely extends to quests I don't have",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1581026444216377435",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T19:14:38.352Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "Checkout for Celestia Zafaria and Azteca",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1581026750991831192",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T19:15:51.493Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "Okay no problem",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1581026784902652017",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T19:15:59.578Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "Give me a bit",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1581051204035809332",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T20:53:01.553Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "Still working on this specifically hang tight.",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1581058281856831620",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T21:21:09.037Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1581058281550389268",
+          "name": "attachment 1.zip",
+          "contentType": "application/zip",
+          "size": 116083,
+          "isImage": false,
+          "file": "1581058281856831620-1.zip",
+          "pushed": false
+        }
+      ]
+    },
+    {
+      "id": "1581200829262598287",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-12T06:47:34.987Z",
+      "editedAt": "",
+      "replyTo": "1581058281856831620",
+      "content": "What should I do to ensure Ahziael recognises those? I know the quest files location but still, I'm not sure they would recognise if there's clones or whatever.\nUnless this .zip contains every quests as well as the fixed one, which would be the best way to do",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1581200866730582017",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-12T06:47:43.920Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "Hadn't checked yet but I will soon",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1581202436679540737",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-12T06:53:58.225Z",
+      "editedAt": "",
+      "replyTo": "1581200829262598287",
+      "content": "Good question — you don't need a zip with every quest, and you don't need to do anything special for Ahziael to recognise them. Here's how it works:\n\nYour server loads your base SpiralDB quest templates first, then everything in spiraldb-extra/QuestTemplates/, indexed by the m_questName inside each file. An extra file with the same name replaces the base quest wholesale; one your base doesn't have loads on its own. So the zip only ships the 23 fixed quest overlays — your SpiralDB capture supplies the other ~4,270 quests and these slot in by name. Ahziael reads the same files from disk, so what loads here is what it shows. Resyncing your base SpiralDB later is fine, spiraldb-extra is never touched by that.\n\nThe only way it breaks is clones — files load in parallel, so if two files carry the same m_questName, which one wins is basically random:\n\n1. Exactly one file per quest in spiraldb-extra/QuestTemplates/ — delete older copies from earlier packages, *-copy files, backups in that folder, etc.\n2. Put the overlays only in spiraldb-extra, never also into your base SpiralDB folder.\n3. Each file's m_questName must equal its quest code (already fixed in these copies — empty name = quest silently never appears, no error).\n4. In QuestFixes.json, delete older entries for these 23 quests before merging the new 48.\n\nAfter restarting the game server, check the boot log for Quest fixes: N dialog lines with N > 0, confirm the quests show goals in Ahziael, and test one in-game (Were-Dunnit is a good one). If a quest is missing entirely, it's almost always rule 1 or 3.",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1581207087458029610",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-12T07:12:27.057Z",
+      "editedAt": "2026-12-12T07:12:29.630Z",
+      "replyTo": "",
+      "content": "Doesn't work",
+      "embeds": [],
+      "attachments": [
+        {
+          "id": "1581207087441256568",
+          "name": "attachment 1.png",
+          "contentType": "image/webp",
+          "size": 265094,
+          "isImage": true,
+          "file": "1581207087458029610-1.png",
+          "pushed": false
+        }
+      ]
+    },
+    {
+      "id": "1581209077206360165",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-12T07:20:21.450Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "That doesn't change anything. I used the exact same .json syntax for merging the files yet it doesn't change. The problem remains there. I don't get what I've done wrong, I've just did what the .readme told me to do",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1581211564038692865",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-12T07:30:14.357Z",
+      "editedAt": "",
+      "replyTo": "",
+      "content": "Got time for a vc?",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1581211929899311115",
+      "authorName": "ANON1",
+      "authorIsBot": false,
+      "createdAt": "2026-12-12T07:31:41.585Z",
+      "editedAt": "",
+      "replyTo": "1581211564038692865",
+      "content": "Yes",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1581215459850584137",
+      "authorName": "ANON2",
+      "authorIsBot": false,
+      "createdAt": "2026-12-12T07:45:43.191Z",
+      "editedAt": "",
+      "replyTo": "1581211929899311115",
+      "content": "I’m in the vc here in the discord.",
+      "embeds": [],
+      "attachments": []
+    }
+  ]
+}

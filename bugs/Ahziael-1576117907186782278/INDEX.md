@@ -1,6 +1,6 @@
 # Bug posts tagged "Not Fixed"
 
-26 posts, collected by The Visitor from the bug forum, oldest first.
+27 posts, collected by The Visitor from the bug forum, oldest first.
 Each folder has post.md (the whole chat, pictures inline), post.json (same data) and files/ (pictures and other attachments).
 A post drops off this list when its tag is removed.
 
@@ -31,4 +31,5 @@ A post drops off this list when its tag is removed.
 | [1580398595910144081](1580398595910144081/post.md) | Aquila tepeort bugs | ANON1 | 2026-12-10 | 0 | 3 | open | [Niduus/Imlight#1792](https://github.com/Niduus/Imlight/issues/1792) |
 | [1580401748609343568](1580401748609343568/post.md) | Npc quest bugs | ANON1 | 2026-12-10 | 1 | 3 | open | [Niduus/Imlight#1791](https://github.com/Niduus/Imlight/issues/1791) |
 | [1580619802647593112](1580619802647593112/post.md) | Rattlebones dungeon bug | ANON1 | 2026-12-10 | 2 | 0 | open | [Niduus/Imlight#1796](https://github.com/Niduus/Imlight/issues/1796) |
-| [1580976329778536478](1580976329778536478/post.md) | Bazaar Sell | ANON1 | 2026-12-11 | 7 | 2 | open |  |
+| [1580933538088362014](1580933538088362014/post.md) | Broken quests | ANON1 | 2026-12-11 | 22 | 2 | open |  |
+| [1580976329778536478](1580976329778536478/post.md) | Bazaar Sell | ANON1 | 2026-12-11 | 7 | 2 | open | [Niduus/Imlight#1797](https://github.com/Niduus/Imlight/issues/1797) |
