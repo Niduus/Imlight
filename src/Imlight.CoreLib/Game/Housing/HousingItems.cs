@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -146,7 +147,16 @@ internal static class HousingItems {
     private static bool PlacesAsDecoration(IReadOnlyList<HousingFamily> families)
         => ConfigurationManager.GetValue("Housing.PlaceAnyAsDecoration", true)
             && families.All(candidate => candidate.Enabled
-                || (candidate.BlobSubType is null && candidate != HousingFamilies.CastleBlock));
+                || (candidate.BlobSubType is null && candidate != HousingFamilies.CastleBlock)
+                || s_shownAsItems.Contains(candidate.Id));
+
+    /// <summary>
+    /// Families the client has a live entry kind of their own for, which show as plain items all the same: clickable
+    /// objects, music boxes that play when clicked, and toy trains. They were refused ("That kind of object cannot be
+    /// placed in a house yet"); teleporters, Castle Magic and Monstrodomes, which have such a kind too, are placed
+    /// among the plain items and show. Placed as decorations they show, and a click does nothing yet.
+    /// </summary>
+    private static readonly HashSet<string> s_shownAsItems = new(StringComparer.Ordinal) { "Interact", "IntMusic", "Train" };
 
     /// <summary>
     /// Checks whether a template may not have another copy: the client's limit on how often a house may hold
