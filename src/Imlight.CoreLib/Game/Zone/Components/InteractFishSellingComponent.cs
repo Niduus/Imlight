@@ -33,6 +33,7 @@ using System.Linq;
 using Akka.Actor;
 using Imcodec.MessageLayer.Generated;
 using Imcodec.ObjectProperty.TypeCache;
+using Imlight.Common;
 using Imlight.CoreLib.Game.Fishing;
 using Imlight.CoreLib.Game.Services;
 using Imlight.CoreLib.Game.WizBang;
@@ -99,8 +100,20 @@ internal sealed class InteractFishSellingComponent(ZoneEntity entity) : ZoneEnti
             return;
         }
 
+        // Only the window that was picked opens. A click that no longer names one of these choices (the menu the game
+        // showed was older than this one, or the trainer's spell list was up) opened the fish seller every time, so a
+        // pick of Catch of the Day or the tournament could land in Sell Fish (issue #1782). It gets the menu back instead.
         var options = GetServiceOptions(playerCharacter).ToList();
-        var picked = serviceOptionIndex < options.Count ? options[(int) serviceOptionIndex] : options.FirstOrDefault();
+        if (serviceOptionIndex >= options.Count) {
+            Logger.Warning("Fish selling: {0} picked choice {1} of {2} at {3}; showing the menu again.",
+                Logger.Args(playerCharacter.CharId, serviceOptionIndex, options.Count,
+                    Entity.Info?.m_zoneTag is { Length: > 0 } tag ? tag : Entity.ActiveGameObject.m_debugName.ToString()));
+            Entity.GetComponentOfType<InteractServiceMementoComponent>()?.ShowServiceOptions(playerActor);
+
+            return;
+        }
+
+        var picked = options[(int) serviceOptionIndex];
         var npc = Entity.ActiveGameObject.m_globalID.Full;
         switch (picked) {
             case FishCatchOfTheDayOption:
@@ -127,6 +140,8 @@ internal sealed class InteractFishSellingComponent(ZoneEntity entity) : ZoneEnti
                     LastWeeksExpireTime = FishingDays.WeekEnd(1),
                 });
 
+                return;
+            case not FishSellingOption:
                 return;
         }
 

@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -105,6 +106,21 @@ internal sealed class InteractObjectStateComponent(ZoneEntity entity)
         // Said in the log so a puzzle piece that does nothing can be traced to its state and requirements.
         Logger.Warning("Use of {0} did nothing for {1}: no option fits its state '{2}' and the wizard's progress.",
             Logger.Args(ObjectName, playerCharacter?.CharId, CurrentState()));
+    }
+
+    /// <summary>
+    /// Whether one use now shows the object's own talk (a book that is read, like the Tome of Fishing's help pages).
+    /// Its choice carries no words of its own, so in a menu beside other choices it is labelled "Read".
+    /// </summary>
+    internal bool UseShowsDialog(Wizard playerCharacter) {
+        try {
+            var chosen = ChooseOption(GetOfferedOptions(playerCharacter).ToList(), CurrentState());
+
+            return Results(chosen)?.m_results?.Any(r => r is ResActorDialog) == true;
+        }
+        catch (Exception) {
+            return false;
+        }
     }
 
     /// <summary>
