@@ -25,7 +25,7 @@
   },
   "archived": false,
   "locked": false,
-  "syncedAt": "2026-12-10T21:47:37.059Z",
+  "syncedAt": "2026-12-18T17:13:09.173Z",
   "messages": [
     {
       "id": "1578547673756082340",
@@ -156,6 +156,17 @@
       "editedAt": "",
       "replyTo": "1580697675022606478",
       "content": "I got the tutorial working.. lol",
+      "embeds": [],
+      "attachments": []
+    },
+    {
+      "id": "1580933577674194985",
+      "authorName": "ANON4",
+      "authorIsBot": false,
+      "createdAt": "2026-12-11T13:05:37.243Z",
+      "editedAt": "",
+      "replyTo": "1578547673756082340",
+      "content": "ANON3 has the fix for the tutorial now",
       "embeds": [],
       "attachments": []
     }

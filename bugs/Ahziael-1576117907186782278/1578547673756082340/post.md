@@ -6,9 +6,9 @@
 - Created: 2026-12-04T23:04:53.421Z
 - Tags: NPC, Character, Dialogue, Quests, Not Fixed
 - Status: open
-- Messages: 7, attachments: 6
+- Messages: 8, attachments: 6
 - GitHub issue: https://github.com/Niduus/Imlight/issues/1776
-- Saved: 2026-12-10T21:47:37.059Z
+- Saved: 2026-12-18T17:13:09.173Z
 
 ## Opening post
 **ANON1** · 2026-12-04T23:04:53.421Z
@@ -62,3 +62,9 @@ The tutorial is not supported directly. I can make changes but heard there are m
 _Replying to reply 5_
 
 I got the tutorial working.. lol
+
+## Reply 7
+**ANON4** · 2026-12-11T13:05:37.243Z
+_Replying to the opening post_
+
+ANON3 has the fix for the tutorial now
