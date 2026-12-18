@@ -147,6 +147,9 @@ internal sealed class InstanceContainer(ulong instanceOwnerId, bool removeWhenEm
                 Logger.Information("Fresh run of {0} (owner {1}): its quests start over ({2}).",
                     Logger.Args(message.ZoneName, _instanceOwnerId, string.Join(", ", quests)));
             }
+
+            // Its encounters run again too (Castle Darkmoor's fights, issue #1793).
+            _questProgress.ForgetEncounterRuns();
         }
 
         if (!_zones.Remove(message.ZoneName, out var zoneActor)) {
@@ -159,6 +162,7 @@ internal sealed class InstanceContainer(ulong instanceOwnerId, bool removeWhenEm
         // walking back in replaced his quest with the instance's copy, Clanker undone). Only when the last room goes.
         if (_zones.Count == 0) {
             _questProgress.KeepOnly([]);
+            _questProgress.ForgetEncounterRuns();
         }
 
         Logger.Information("Dropping instance zone {ZoneName} (owner {OwnerId})",

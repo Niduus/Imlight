@@ -77,6 +77,16 @@ public sealed class InstanceQuestProgress {
         return forgotten;
     }
 
+    /// <summary>
+    /// The encounters this run started (EncounterRun claims) are forgotten: a fresh run, or every room closed, runs them
+    /// again. Returns how many were forgotten.
+    /// </summary>
+    public int ForgetEncounterRuns() {
+        lock (_lock) {
+            return _claims.RemoveWhere(c => c.StartsWith(nameof(InstanceQuestClaimKind.EncounterRun) + "|", StringComparison.Ordinal));
+        }
+    }
+
     public bool TryClaimStep(InstanceQuestClaimKind kind, string questName, string goalName) {
         lock (_lock) {
             if (!_claims.Add($"{kind}|{questName}|{goalName}")) {
