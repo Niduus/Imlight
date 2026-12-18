@@ -314,6 +314,7 @@ internal sealed class InteractQuestOfferComponent(ZoneEntity entity)
 
         return string.Join("; ", _givesQuests.Take(8).Select(quest => {
             string name = quest.m_questName;
+            if (GameStartedQuests.IsGameStarted(name)) return $"{name}: started by the game, not offered";
             if (QuestOptions.IsOff(name)) return $"{name}: turned off";
             if (wizard.HasQuest(name)) return $"{name}: already has it";
             if (wizard.HasCompletedQuest(name) && !QuestOptions.IsRepeatable(name)) return $"{name}: done";
@@ -343,6 +344,11 @@ internal sealed class InteractQuestOfferComponent(ZoneEntity entity)
         foreach (var quest in _givesQuests) {
             // A dungeon quest is granted by the instance on entry, never offered by an NPC.
             if (DungeonQuestIndex.IsDungeonQuest(quest.m_questName)) {
+                continue;
+            }
+
+            // Started by the game itself (Advanced Placement by the Level 50 Elixir), never offered by an NPC.
+            if (GameStartedQuests.IsGameStarted(quest.m_questName)) {
                 continue;
             }
 
