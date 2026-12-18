@@ -1,0 +1,104 @@
+{
+  "664085": {
+    "Name": "MS_Pagoda_Gauntlet",
+    "OffsetX": 0,
+    "OffsetY": -207.9,
+    "Height": 12,
+    "Turn": -90
+  },
+  "701493": {
+    "Name": "GH_WinterbaneHallGauntlet",
+    "OffsetX": -4,
+    "OffsetY": -324,
+    "Height": 20,
+    "Turn": -90.7
+  },
+  "1217443": {
+    "Name": "PA_SpiralCupGauntlet",
+    "Height": 60
+  },
+  "1233740": {
+    "Name": "HOUSE_AV_HousingGauntlet",
+    "OffsetX": 0,
+    "OffsetY": -326,
+    "Height": 20,
+    "Turn": -90
+  },
+  "1346123": {
+    "Name": "HOUSE_ULTRADUNGEON_Rattlebones_100",
+    "OffsetX": 0,
+    "OffsetY": -174,
+    "Height": 12,
+    "Turn": -90
+  },
+  "1346124": {
+    "Name": "HOUSE_ULTRADUNGEON_Rattlebones_040",
+    "OffsetX": 0,
+    "OffsetY": -171.1,
+    "Height": 12,
+    "Turn": -90
+  },
+  "1381017": {
+    "Name": "VA_Gauntlet_Clock",
+    "OffsetX": 0,
+    "OffsetY": -253.1,
+    "Height": 0,
+    "Turn": -90
+  },
+  "1461084": {
+    "Name": "HOUSE_SP_SinbadRuins",
+    "OffsetX": 0,
+    "OffsetY": -232,
+    "Height": 48,
+    "Turn": -90
+  },
+  "1487115": {
+    "Name": "HOUSE_SP_ProfessorPyramid",
+    "OffsetX": 0,
+    "OffsetY": -74,
+    "Height": 16,
+    "Turn": -90
+  },
+  "1487345": {
+    "Name": "HOUSE_SP_TrainGauntlet_Teleporter",
+    "OffsetX": 0,
+    "OffsetY": -200,
+    "Height": 40,
+    "Turn": -90
+  },
+  "1520328": {
+    "Name": "HOUSE_SP_HighlandsGauntlet",
+    "OffsetX": 0,
+    "OffsetY": -138,
+    "Height": 0,
+    "Turn": -90
+  },
+  "1560628": {
+    "Name": "HOUSE_SP_LibraryGauntlet",
+    "OffsetX": 0,
+    "OffsetY": -286,
+    "Height": 16,
+    "Turn": -90
+  },
+  "1575281": {
+    "Name": "HOUSE_SP_SwampGauntlet",
+    "OffsetX": -106,
+    "OffsetY": 226,
+    "Height": 8,
+    "Turn": 115.1
+  },
+  "1675237": {
+    "Name": "HOUSE_SP_RPGGauntlet",
+    "OffsetX": 0,
+    "OffsetY": -246,
+    "Height": 0,
+    "Turn": -90
+  },
+  "1675841": {
+    "Name": "HOUSE_SP_SITGauntlet",
+    "OffsetX": 0,
+    "OffsetY": -106,
+    "Height": 12,
+    "Turn": -90
+  }
+}
