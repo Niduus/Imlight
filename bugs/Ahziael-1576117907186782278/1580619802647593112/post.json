@@ -11,19 +11,19 @@
   "createdAt": "2026-12-10T16:18:47.447Z",
   "tags": [
     "Quests",
-    "Not Fixed",
+    "Fixed",
     "Combat"
   ],
-  "collected": true,
+  "collected": false,
   "issue": {
     "repo": "Niduus/Imlight",
     "number": 1796,
     "url": "https://github.com/Niduus/Imlight/issues/1796",
-    "state": "open"
+    "state": "closed"
   },
-  "archived": false,
-  "locked": false,
-  "syncedAt": "2026-12-18T17:12:37.604Z",
+  "archived": true,
+  "locked": true,
+  "syncedAt": "2026-12-24T03:54:10.788Z",
   "messages": [
     {
       "id": "1580619802647593112",
@@ -75,9 +75,12 @@
           "size": 2852,
           "isImage": false,
           "file": "1581058845893992499-1.zip",
-          "pushed": false
+          "pushed": true
         }
       ]
     }
-  ]
+  ],
+  "pushedAt": "2026-12-18T17:12:40.284Z",
+  "pushedRepo": "Niduus/Imlight#v2",
+  "fixedByIssue": true
 }

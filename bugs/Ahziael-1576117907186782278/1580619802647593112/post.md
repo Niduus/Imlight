@@ -4,11 +4,11 @@
 - Post: https://discord.com/channels/1576117907186782278/1580619802647593112
 - Started by: ANON1
 - Created: 2026-12-10T16:18:47.447Z
-- Tags: Quests, Not Fixed, Combat
-- Status: open
+- Tags: Quests, Fixed, Combat
+- Status: no longer tagged
 - Messages: 4, attachments: 1
 - GitHub issue: https://github.com/Niduus/Imlight/issues/1796
-- Saved: 2026-12-18T17:12:37.604Z
+- Saved: 2026-12-24T03:54:10.788Z
 
 ## Opening post
 **ANON1** · 2026-12-10T16:18:47.447Z
