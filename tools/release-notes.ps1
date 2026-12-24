@@ -175,4 +175,5 @@ foreach ($record in ($log -split [char]0x1e)) {
 $privateTopics = '(?i)kill ?switch|killswitch|signed hive mind|hive mind file|hive-mind\.ahzhive|hive-mind-check|hive mind (ok|not valid)|' +
     'ahziael''?s signal|ahziael signal|ahziael-signal|home-guard|homeguard|bots locked|bot lock|lock the bots|lock out|' +
     'only ever play on your own|official game|hellhound|deprecat'
-$result | Where-Object { $_ -notmatch $privateTopics }
+# One approved sentence may name Hellhound: the bot removal note says where the bots went.
+$result | Where-Object { ($_ -replace '(?i)\s*The bots now live in the Hellhound app\.', '') -notmatch $privateTopics }
