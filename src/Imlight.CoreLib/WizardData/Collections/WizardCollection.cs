@@ -553,6 +553,13 @@ public static class WizardCollection {
     }
 
     /// <summary>
+    /// Persists <see cref="Wizard.TutorialStage"/>.
+    /// </summary>
+    public static void UpdateCharacterTutorialStage(Wizard wizard) {
+        UpdateCharacter(wizard.CharId, existingCharacter => existingCharacter.TutorialStage = wizard.TutorialStage);
+    }
+
+    /// <summary>
     /// Persists <see cref="Wizard.Overdose"/>.
     /// </summary>
     public static void UpdateCharacterOverdose(Wizard wizard) {

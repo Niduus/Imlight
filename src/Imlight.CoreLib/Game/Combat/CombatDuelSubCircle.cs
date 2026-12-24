@@ -1906,7 +1906,10 @@ public partial class CombatDuelSubCircle {
         var equippedDeckId = _wizard.EquipmentBehavior.SlotList
             .FirstOrDefault(s => s.SlotType == EquipmentSlotType.Deck)?.ItemId;
         var skipped = new Dictionary<uint, int>();
-        foreach (var tempSpell in _wizard.SpellbookBehavior.TemporarySpells) {
+        // The tutorial duel is scripted: it hands the player the cards it teaches with, and gear cards (the starter
+        // Adept set's, a wand's) crowd those out of the hand. None of them go into a tutorial battle deck.
+        var tutorialDuel = _duelActor.IsTutorialDuel;
+        foreach (var tempSpell in _wizard.SpellbookBehavior.TemporarySpells.Where(_ => !tutorialDuel)) {
             // Skip as many copies of this item spell as are crossed out for the equipped deck.
             if (equippedDeckId != null) {
                 skipped.TryGetValue(tempSpell.m_templateID, out var done);
@@ -1941,6 +1944,11 @@ public partial class CombatDuelSubCircle {
             Logger.Information("Deckathalon: {0} fights with treasure cards only ({1} in the deck).", Logger.Args(_wizard.CharId, vaultSpells.Sum(v => (int) v.Quantity)));
             allSpells.Clear();
         }
+        if (tutorialDuel && _wizard.SpellbookBehavior.TemporarySpells.Count > 0) {
+            Logger.Information("Tutorial battle: {0} gear cards of {1} left out of the deck.",
+                Logger.Args(_wizard.SpellbookBehavior.TemporarySpells.Count, _wizard.CharId));
+        }
+
         Logger.Information("Battle deck for {0}: deck {1}, {2} item cards from gear, {3} left out as crossed out ({4}); saved crossed out: {5}.",
             Logger.Args(_wizard.CharId, equippedDeckId, _wizard.SpellbookBehavior.TemporarySpells.Count, skipped.Values.Sum(),
                 string.Join(", ", skipped.Select(pair => $"{pair.Key} x{pair.Value}")),
