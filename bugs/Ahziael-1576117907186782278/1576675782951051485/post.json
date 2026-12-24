@@ -11,19 +11,19 @@
   "createdAt": "2026-11-29T19:06:39.875Z",
   "tags": [
     "NPC",
-    "Not Fixed",
+    "Fixed",
     "Interactable"
   ],
-  "collected": true,
+  "collected": false,
   "issue": {
     "repo": "Niduus/Imlight",
     "number": 1784,
     "url": "https://github.com/Niduus/Imlight/issues/1784",
-    "state": "open"
+    "state": "closed"
   },
-  "archived": false,
-  "locked": false,
-  "syncedAt": "2026-12-09T01:02:05.956Z",
+  "archived": true,
+  "locked": true,
+  "syncedAt": "2026-12-24T03:54:07.372Z",
   "messages": [
     {
       "id": "1576675782951051485",
@@ -42,9 +42,12 @@
           "size": 856690,
           "isImage": true,
           "file": "1576675782951051485-1.jpg",
-          "pushed": false
+          "pushed": true
         }
       ]
     }
-  ]
+  ],
+  "pushedAt": "2026-12-09T01:02:08.983Z",
+  "pushedRepo": "Niduus/Imlight#v2",
+  "fixedByIssue": true
 }
