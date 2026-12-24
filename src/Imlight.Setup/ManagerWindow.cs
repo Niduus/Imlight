@@ -392,6 +392,9 @@ internal sealed partial class ManagerWindow : Window {
             // Hellhound holds only the bots' pages, with its own Watch and Hellhound pages (ManagerWindow.Hellhound.cs).
             Tab(WATCH_TAB, WatchTab),
             Tab(HELLHOUND_TAB, HellhoundTab),
+            // The bots' own settings and chat commands, which Ahziael no longer shows.
+            Tab("Settings", SettingsTab),
+            Tab("Commands", CommandsTab),
 #else
             Tab("Play", PlayTab),
             Tab("Commands", CommandsTab),
@@ -1374,9 +1377,6 @@ internal sealed partial class ManagerWindow : Window {
                 Row(Action(Plain("Copy all"), CopyLogAsync), Action(Plain("Save log to desktop"), SaveLogAsync)))),
             BazaarBotLogCard(),
             KioskBotLogCard(),
-#if HELLHOUND
-            BotPlayersLogCard(),
-#endif
             Shut(Fold("log", "Logs", "Game log",
                 "The newest log Wizard101 wrote, updated every 2 seconds.",
                 _clientLogFile,
@@ -1514,6 +1514,7 @@ internal sealed partial class ManagerWindow : Window {
                     "The colours behind the panels drift slowly and the server light breathes. They stop while you play.")),
             IsRemote ? new Panel() : BackupsCard(),
             PrivacyCard(),
+            BotFilesCard(),
 #if !HELLHOUND
             ClaudeCard(),
 #endif

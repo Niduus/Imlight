@@ -49,6 +49,8 @@ internal sealed partial class ManagerWindow {
             [.. BotParts.SelectMany(p => p.Tabs)]),
         ("Hive mind", "hive", "How the bots do it",
             "How the bots get each quest done: pages from the Hive mind folder, and what this server's bots did.", [HIVE_MIND_TAB]),
+        ("Settings", "gear", "Bot settings and commands",
+            "Every setting of the bots in the server's Imlight.ini, and every chat command for the bots.", ["Settings", "Commands"]),
         (HELLHOUND_TAB, "download", "Version and updates", "Hellhound's own version, and its updates from the private bots repo.", [HELLHOUND_TAB]),
     ];
 #else

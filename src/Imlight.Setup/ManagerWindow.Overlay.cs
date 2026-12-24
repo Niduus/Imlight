@@ -487,7 +487,11 @@ internal sealed partial class ManagerWindow {
             var seen = OverlayHost.ServerElements.GetHashCode();
             // The live quests and the watched Ultimus or Quest Team wizard changed: the picture shows them as the game
             // does, every few seconds at most, and never in the middle of a drag.
+#if HELLHOUND
             var live = HashCode.Combine(OverlayQuestData.Version, OverlayUltimusData.Version);
+#else
+            var live = OverlayQuestData.Version;
+#endif
             var liveDue = live != _ovLiveSeen && DateTime.UtcNow - _ovLiveDrawn > TimeSpan.FromSeconds(3);
             if (seen != _ovServerSeen || liveDue) {
                 _ovServerSeen = seen;
@@ -1799,7 +1803,7 @@ internal sealed partial class ManagerWindow {
 
         private string ListName(OverlayElement e) {
             var i = _ovDesign.Elements.IndexOf(e);
-            var name = e.Name.Length > 0 ? e.Name : e.IsMinimap ? $"Minimap {i + 1}" : e.IsUltimus ? e.WatchesAnyone ? $"Spectate Anyone {i + 1}" : e.WatchesTeam ? $"Quest Team {i + 1}" : $"Ultimus {i + 1}" : e.IsQuestTracker ? $"Quest Tracker {i + 1}" : e.IsPicture ? $"Picture {i + 1}" : e.IsBox ? $"Box {i + 1}" : e.Text.Length > 0 ? e.Text.Split('\n')[0] : e.IsButton ? $"Button {i + 1}" : $"Text {i + 1}";
+            var name = e.Name.Length > 0 ? e.Name : e.IsMinimap ? $"Minimap {i + 1}" : e.IsQuestTracker ? $"Quest Tracker {i + 1}" : e.IsPicture ? $"Picture {i + 1}" : e.IsBox ? $"Box {i + 1}" : e.Text.Length > 0 ? e.Text.Split('\n')[0] : e.IsButton ? $"Button {i + 1}" : $"Text {i + 1}";
 
             return name.Length > 34 ? name[..34] + "…" : name;
         }
@@ -2659,6 +2663,7 @@ internal sealed partial class ManagerWindow {
                     MinimapEditor(e, Changed);
                 }
 
+#if HELLHOUND
                 if (e.IsUltimus) {
                     // The Ultimus Spectator's pieces: their words' size and colour (Ultimus's map uses the Minimap's choices above).
                     var help = e.WatchesAnyone ? Sub(e.IsUltimusMap
@@ -2686,6 +2691,7 @@ internal sealed partial class ManagerWindow {
                         _ovEditor.Children.Add(OvGroup("Letter colour", OvPaint(e.Fill, Changed, allowNone: false)));
                     }
                 }
+#endif
 
                 if (e.IsQuestTracker) {
                     QuestTrackerEditor(e, Changed);

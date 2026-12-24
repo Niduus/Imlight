@@ -68,11 +68,13 @@ internal static class OverlayRenderer {
         panel.Children.Add(credit);
         if (window != 0) {
             AddMapButtons(panel, window, e => e.IsMinimap, window, "");
+#if HELLHOUND
             // Ultimus's own minimap gets the same full screen and zoom buttons, unless another map is full screen over it. The
             // Quest Team Spectator's map is its own, with its own buttons.
             AddMapButtons(panel, window, e => e.IsUltimusMap && !e.WatchesTeam && !e.WatchesAnyone, OverlayUltimusData.KEY, MapButton.ULTIMUS);
             AddMapButtons(panel, window, e => e.IsUltimusMap && e.WatchesAnyone, OverlayUltimusData.ANYONE_KEY, MapButton.ANYONE);
             AddMapButtons(panel, window, e => e.IsUltimusMap && e.WatchesTeam, OverlayUltimusData.TEAM_KEY, MapButton.TEAM);
+#endif
         }
 
         return panel;
@@ -124,8 +126,12 @@ internal static class OverlayRenderer {
     }
 
     // Another map (the player's, Ultimus's or the Quest Team's) is full screen over this one: no corner buttons under it.
+#if HELLHOUND
     private static bool OtherFull(long key, long window)
         => new[] { window }.Concat(OverlayUltimusData.Keys).Any(k => k != key && OverlayMinimapData.FullZoom(k) is not null);
+#else
+    private static bool OtherFull(long key, long window) => key != window && OverlayMinimapData.FullZoom(window) is not null;
+#endif
 
     /// <summary>The full screen map: it fills the game window, less a margin, whatever its design.</summary>
     internal sealed class FullMap : Border {
@@ -490,6 +496,7 @@ internal static class OverlayRenderer {
             border.Height = map.Height;
         }
 
+#if HELLHOUND
         if (e.IsUltimusMap) {
             // Ultimus's own minimap: the Minimap's drawing, centred on Ultimus, with his quest's way (never the player's).
             // It needs the Minimap add-on downloaded, not the player's Minimap on the overlay.
@@ -535,6 +542,7 @@ internal static class OverlayRenderer {
                 border.Width = 300;
             }
         }
+#endif
 
         if (e.IsBotAlerts) {
             // Over a game the alert itself is drawn by OverlayHost.WithNotice, at the top in the middle; in the designer a

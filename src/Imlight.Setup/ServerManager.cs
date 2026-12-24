@@ -377,7 +377,10 @@ internal sealed partial class ServerManager(string installFolder) {
             help.Clear();
         }
 
-#if !HELLHOUND
+#if HELLHOUND
+        // The bots' own app shows only the bots' settings.
+        sections.RemoveAll(s => !IsBotSection(s.Item1));
+#else
         // Ahziael shows none of the bots' settings.
         sections.RemoveAll(s => IsBotSection(s.Item1));
 #endif

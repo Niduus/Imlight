@@ -71,6 +71,46 @@ internal sealed partial class ManagerWindow {
             : $"Cleaned up: {removed} deleted. {skipped} still in use (today's server log while the server runs); stop the server and click Clean up again for those.");
     }
 
+    /// <summary>The bots' files: a safe copy, and old seat folders set aside (BotLeftovers). Shown only where the bots left files.</summary>
+    private Control BotFilesCard() {
+        var card = Fold("folder", "Tools", "Bot files",
+            "Keeps everything the bots did on this PC, tidied so the bots' own app reads it right.",
+            WithHint(Row(Action(Primary("Tidy bot files"), TidyBotFilesAsync)),
+                $"Makes a dated safe copy of every file the bots wrote in \"{BotLeftovers.BACKUPS_FOLDER}\" beside the server, then moves " +
+                $"seat folders that haven't changed in {BotLeftovers.STALE_DAYS} days (bots that no longer play) into that copy, so they " +
+                "no longer show as extra bots. It asks first, never deletes anything, never copies keys, and leaves bots that still play alone."));
+        card.IsVisible = !IsRemote && BotLeftovers.Any(_manager.ServerFolder);
+
+        return card;
+    }
+
+    private async Task TidyBotFilesAsync() {
+        if (IsRemote) {
+            throw new PanelException(RemoteSession.LOCAL_ONLY);
+        }
+
+        var server = _manager.ServerFolder;
+        var found = await Task.Run(() => BotLeftovers.Find(server));
+        if (found.Files.Count == 0 && found.OldSeats.Count == 0) {
+            Say("There are no bot files on this PC.");
+
+            return;
+        }
+
+        var seats = found.OldSeats.Count == 0 ? "No old seat folders were found, so nothing is moved."
+            : $"Then it moves {found.OldSeats.Count} old seat folder{(found.OldSeats.Count == 1 ? "" : "s")} into that copy:\n" +
+              string.Join("\n", found.OldSeats.Take(12).Select(s => "• " + Path.GetRelativePath(Path.Combine(server, "logs"), s)))
+              + (found.OldSeats.Count > 12 ? $"\n• and {found.OldSeats.Count - 12} more" : "");
+        if (!await ConfirmAsync($"Make a safe copy of {found.Files.Count} bot files ({found.Bytes / (1024.0 * 1024):0.#} MB)?\n\n{seats}\n\nNothing is deleted.")) {
+            return;
+        }
+
+        var install = _manager.InstallFolder;
+        var (folder, copied, skipped, moved) = await Task.Run(() => BotLeftovers.Tidy(install, server, found));
+        Say($"Bot files kept: {copied} copied" + (skipped > 0 ? $" ({skipped} in use right now were left out)" : "") +
+            $", {moved} old seat folder{(moved == 1 ? "" : "s")} set aside. The copy is in {folder}.");
+    }
+
     private async Task StopFriendsAsync() {
         if (!FriendAccess.WasTurnedOn(_manager.InstallFolder) && !await Task.Run(() => FriendAccess.HasFirewallRule())
             && !await ConfirmAsync("\"Let friends connect\" does not look turned on. Ask your router to close the server's ports anyway?")) {

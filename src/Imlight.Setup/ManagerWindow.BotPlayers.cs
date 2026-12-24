@@ -22,7 +22,8 @@ internal sealed partial class ManagerWindow {
     // The bots are one page with sub pages; the street Bot Players have their own tab there.
     private const string STREET_BOTS_TAB = "Street Bots";
 
-    private Control StreetBotsTab() => Page(BotPlayersCard());
+    // The Bot Players log sits under their switches (it was on Ahziael's Logs tab).
+    private Control StreetBotsTab() => Page(BotPlayersCard(), BotPlayersLogCard());
     private const int BOT_LOG_SHOWN_LINES = 200;
 
     private readonly TextBlock _botState = new() { TextWrapping = TextWrapping.Wrap, FontWeight = FontWeight.SemiBold };

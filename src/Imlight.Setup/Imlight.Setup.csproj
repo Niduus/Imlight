@@ -73,6 +73,7 @@
     <Compile Remove="AhziaelKillSwitch.cs" />
     <Compile Remove="AhziaelSignal.cs" />
     <Compile Remove="UltimusAiSwitches.cs" />
+    <Compile Remove="OverlayUltimus.cs" />
     <Compile Remove="WizardSheet.cs" />
     <Compile Remove="ManagerWindow.TrainingCards.cs" />
   </ItemGroup>
