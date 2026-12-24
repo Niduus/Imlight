@@ -38,8 +38,10 @@ internal sealed class SecondChanceChestComponent(ZoneEntity entity) : ZoneEntity
 
     public string ServiceName => "PaidLootRollService";
     public string NpcIcon => "GUI/QuestButtons/Use_Monster_Chest.dds";
-    // "Second Chance Chest" and "Press X to Open".
-    public string NpcNameKey => "GUI2_00000423";
+    // "Second Chance Chest" on the stand-in chest, the boss's own chest its own name ("Harvest Lord's Chest"); "Press X to Open".
+    public string NpcNameKey => SecondChanceChests.IsStandIn(ChestId)
+        ? "GUI2_00000423"
+        : (string) (Entity.Template as GameObjectTemplate)?.m_displayName is { Length: > 0 } name ? name : "GUI2_00000423";
     public string NpcTextKey => "GUI_ChestInteract";
     public WizBangs WizBang => WizBangs.None;
     public string StateName => "";
@@ -59,6 +61,15 @@ internal sealed class SecondChanceChestComponent(ZoneEntity entity) : ZoneEntity
     public override void OnStart() {
         if (SecondChanceChests.IsChest(ChestId)) {
             Timers.StartSingleTimer(EXPIRE_TIMER_KEY, new ZONE_102_PROTOCOL.MSG_DELAYEDDELETEOBJECT(), SecondChanceChests.Lifetime);
+
+            return;
+        }
+
+        // One of the game's own boss chests that stands from the start (the game builds it from its zone file): a beaten
+        // boss nearby gives it an offer (SecondChanceChests.Stand). Until then it has nothing to offer.
+        if (Entity.Template is GameObjectTemplate template && SecondChanceChests.IsGameChestTemplate(template)
+            && Entity.ActiveGameObject is { } chest) {
+            SecondChanceChests.Stand(Entity.ZoneRef, chest.m_globalID.Full, chest.m_location);
         }
     }
 
