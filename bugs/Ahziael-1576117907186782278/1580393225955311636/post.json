@@ -11,20 +11,20 @@
   "createdAt": "2026-12-10T01:18:27.354Z",
   "tags": [
     "Dialogue",
+    "Fixed",
     "Ahziael",
-    "Not Fixed",
     "Quests"
   ],
-  "collected": true,
+  "collected": false,
   "issue": {
     "repo": "Niduus/Imlight",
     "number": 1793,
     "url": "https://github.com/Niduus/Imlight/issues/1793",
-    "state": "open"
+    "state": "closed"
   },
-  "archived": false,
-  "locked": false,
-  "syncedAt": "2026-12-18T17:12:48.387Z",
+  "archived": true,
+  "locked": true,
+  "syncedAt": "2026-12-24T03:54:09.087Z",
   "messages": [
     {
       "id": "1580393225955311636",
@@ -120,7 +120,7 @@
           "size": 49520,
           "isImage": false,
           "file": "1581067448893841590-1.zip",
-          "pushed": false
+          "pushed": true
         }
       ]
     },
@@ -146,5 +146,8 @@
       "embeds": [],
       "attachments": []
     }
-  ]
+  ],
+  "pushedAt": "2026-12-18T17:12:51.469Z",
+  "pushedRepo": "Niduus/Imlight#v2",
+  "fixedByIssue": true
 }

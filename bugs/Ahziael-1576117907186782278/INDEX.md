@@ -1,6 +1,6 @@
 # Bug posts tagged "Not Fixed"
 
-22 posts, collected by The Visitor from the bug forum, oldest first.
+21 posts, collected by The Visitor from the bug forum, oldest first.
 Each folder has post.md (the whole chat, pictures inline), post.json (same data) and files/ (pictures and other attachments).
 A post drops off this list when its tag is removed.
 
@@ -21,7 +21,6 @@ A post drops off this list when its tag is removed.
 | [1578862021636784299](1578862021636784299/post.md) | Initial rank and ranks | ANON1 | 2026-12-05 | 0 | 1 | open | [Niduus/Imlight#1772](https://github.com/Niduus/Imlight/issues/1772) |
 | [1579845336833196102](1579845336833196102/post.md) | No dialogues? | ANON1 | 2026-12-08 | 4 | 0 | open | [Niduus/Imlight#1770](https://github.com/Niduus/Imlight/issues/1770) |
 | [1580279348186062868](1580279348186062868/post.md) | dormitories | ANON1 | 2026-12-09 | 4 | 2 | open | [Niduus/Imlight#1794](https://github.com/Niduus/Imlight/issues/1794) |
-| [1580393225955311636](1580393225955311636/post.md) | Castle Darkmoor entire dungeon | ANON1 | 2026-12-10 | 9 | 0 | open | [Niduus/Imlight#1793](https://github.com/Niduus/Imlight/issues/1793) |
 | [1580398595910144081](1580398595910144081/post.md) | Aquila tepeort bugs | ANON1 | 2026-12-10 | 4 | 3 | open | [Niduus/Imlight#1792](https://github.com/Niduus/Imlight/issues/1792) |
 | [1580401748609343568](1580401748609343568/post.md) | Npc quest bugs | ANON1 | 2026-12-10 | 3 | 3 | open | [Niduus/Imlight#1791](https://github.com/Niduus/Imlight/issues/1791) |
 | [1580619802647593112](1580619802647593112/post.md) | Rattlebones dungeon bug | ANON1 | 2026-12-10 | 3 | 0 | open | [Niduus/Imlight#1796](https://github.com/Niduus/Imlight/issues/1796) |

@@ -4,11 +4,11 @@
 - Post: https://discord.com/channels/1576117907186782278/1580393225955311636
 - Started by: ANON1
 - Created: 2026-12-10T01:18:27.354Z
-- Tags: Dialogue, Ahziael, Not Fixed, Quests
-- Status: open
+- Tags: Dialogue, Fixed, Ahziael, Quests
+- Status: no longer tagged
 - Messages: 10, attachments: 1
 - GitHub issue: https://github.com/Niduus/Imlight/issues/1793
-- Saved: 2026-12-18T17:12:48.387Z
+- Saved: 2026-12-24T03:54:09.087Z
 
 ## Opening post
 **ANON1** · 2026-12-10T01:18:27.354Z
