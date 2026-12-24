@@ -4,11 +4,11 @@
 - Post: https://discord.com/channels/1576117907186782278/1577385011974508708
 - Started by: ANON1
 - Created: 2026-12-01T18:04:53.251Z
-- Tags: Not Fixed, Quests
-- Status: open
+- Tags: Fixed, Quests
+- Status: no longer tagged
 - Messages: 2, attachments: 6
 - GitHub issue: https://github.com/Niduus/Imlight/issues/1779
-- Saved: 2026-12-09T01:01:35.574Z
+- Saved: 2026-12-24T03:54:05.923Z
 
 ## Opening post
 **ANON1** · 2026-12-01T18:04:53.251Z

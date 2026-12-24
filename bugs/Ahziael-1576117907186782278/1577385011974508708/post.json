@@ -10,19 +10,19 @@
   "authorName": "ANON1",
   "createdAt": "2026-12-01T18:04:53.251Z",
   "tags": [
-    "Not Fixed",
+    "Fixed",
     "Quests"
   ],
-  "collected": true,
+  "collected": false,
   "issue": {
     "repo": "Niduus/Imlight",
     "number": 1779,
     "url": "https://github.com/Niduus/Imlight/issues/1779",
-    "state": "open"
+    "state": "closed"
   },
-  "archived": false,
-  "locked": false,
-  "syncedAt": "2026-12-09T01:01:35.574Z",
+  "archived": true,
+  "locked": true,
+  "syncedAt": "2026-12-24T03:54:05.923Z",
   "messages": [
     {
       "id": "1577385011974508708",
@@ -41,7 +41,7 @@
           "size": 1115005,
           "isImage": true,
           "file": "1577385011974508708-1.jpg",
-          "pushed": false
+          "pushed": true
         },
         {
           "id": "1577385012834336958",
@@ -50,7 +50,7 @@
           "size": 1083280,
           "isImage": true,
           "file": "1577385011974508708-2.jpg",
-          "pushed": false
+          "pushed": true
         },
         {
           "id": "1577385013371084881",
@@ -59,7 +59,7 @@
           "size": 1076787,
           "isImage": true,
           "file": "1577385011974508708-3.jpg",
-          "pushed": false
+          "pushed": true
         },
         {
           "id": "1577385014058815660",
@@ -68,7 +68,7 @@
           "size": 1012772,
           "isImage": true,
           "file": "1577385011974508708-4.jpg",
-          "pushed": false
+          "pushed": true
         },
         {
           "id": "1577385014860054608",
@@ -77,7 +77,7 @@
           "size": 1057489,
           "isImage": true,
           "file": "1577385011974508708-5.jpg",
-          "pushed": false
+          "pushed": true
         },
         {
           "id": "1577385015766032535",
@@ -86,7 +86,7 @@
           "size": 1040386,
           "isImage": true,
           "file": "1577385011974508708-6.jpg",
-          "pushed": false
+          "pushed": true
         }
       ]
     },
@@ -101,5 +101,8 @@
       "embeds": [],
       "attachments": []
     }
-  ]
+  ],
+  "pushedAt": "2026-12-09T01:01:43.157Z",
+  "pushedRepo": "Niduus/Imlight#v2",
+  "fixedByIssue": true
 }
