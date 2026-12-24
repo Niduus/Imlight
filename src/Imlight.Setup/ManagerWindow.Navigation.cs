@@ -320,6 +320,7 @@ internal sealed partial class ManagerWindow {
 
         var cards = new List<Control> {
             hero,
+            HomeGameFilesNotice(),
             HomeWhosOnline(),
             HomeLostItems(),
             HomeCreateOnLogin(),

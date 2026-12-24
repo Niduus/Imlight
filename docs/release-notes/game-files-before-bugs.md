@@ -1,0 +1,4 @@
+New: Install all the game files before you report a bug
+Many bugs only happen because a game file is missing on that PC, like wizards showing as a floating head and hands or creatures you can't see. Home now starts with a gold notice that says how to get every game file: install the Steam version of Wizard101 and let it finish downloading everything (the regular launcher only downloads files as you play), then install and start Aurorium on the Game Files tab and turn on "Server uses Aurorium's files". The Discord button now shows these two steps before it opens, and Cancel takes you to the Game Files tab.
+Where: Home, at the top, the Discord button in the header, and the missing game files warning when you click Play.
+Test: open Ahziael and see the gold notice under the welcome card; click "Go to Game Files" and it opens the Game Files tab; click Discord, click Cancel and it opens the Game Files tab, click Discord again, click OK and Discord opens in your browser.
