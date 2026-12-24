@@ -235,6 +235,9 @@ public static class SpiralDB {
             // The game's codes for the quests we rebuilt, so its zone scripts see them.
             QuestCodeAliases.Load(extraPath);
 
+            // Quests of the live game we have no file for, which the game's files wait on: they count as done.
+            QuestsCountedDone.Load(extraPath);
+
             // Old names of quest steps that were renamed, so wizards partway through those quests carry on.
             QuestStepRenames.Load(extraPath);
 

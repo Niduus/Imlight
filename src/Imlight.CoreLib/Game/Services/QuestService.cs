@@ -961,7 +961,9 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
             return;
         }
 
-        if (gTemplate.m_goalType != GOAL_TYPE.GOAL_TYPE_WAYPOINT) {
+        // An encounter's "enter the room" step is reached the same way; it was refused, so the wizard stood in the Drains'
+        // Boss Office with the step never done and no fight in it counting (#1785).
+        if (!IsPlaceGoal(gTemplate)) {
             Logger.Warning("Player '{0}' attempted to complete proximity goal ID '{1}' for quest ID '{2}' but that goal is not a waypoint goal.",
                 Logger.Args(wizard.CharId, message.GoalID, message.QuestID));
 
@@ -1115,7 +1117,7 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
             case "encounter-volume": {
                 // Walked into the volume of an encounter's first step (VolumeComponent): it starts, and that step is done.
                 var parts = questName.Split('\n');
-                if (parts.Length == 2 && !wizard.HasCompletedQuest(parts[0]) && StartEncounter(wizard, parts[0])
+                if (parts.Length == 2 && StartEncounter(wizard, parts[0])
                     && wizard.QuestBehavior.CurrentQuestInstances.FirstOrDefault(q => q.QuestName == parts[0]) is { } started
                     && started.IsGoalActive(parts[1])
                     && CachedQuestTemplates.FirstOrDefault(q => q.m_questName == parts[0])?.m_goals?
@@ -1621,8 +1623,10 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
     /// (VolumeComponent) or a game result (ResAddEncounter). The trigger is the gate, so the encounter's own requirements
     /// are not asked: Karamelle's rebuilt dungeon encounters each need the one before (KM-KCITY-ENC-002 needs ENC-001), and
     /// one skipped room kept every later room's encounter from starting. It starts unless the wizard is on it or it is
-    /// turned off. One done before starts over when it may be repeated (m_questRepeat, or the Quest Editor); otherwise it
-    /// stays done.
+    /// turned off. In a dungeon copy it runs once per player per copy, whatever the player did in earlier copies: each
+    /// fresh copy runs it again, as the game does (Castle Darkmoor's fights were skipped after one clear, issue #1793).
+    /// Outside a copy, one done before starts over when it may be repeated (m_questRepeat, or the Quest Editor);
+    /// otherwise it stays done.
     /// </summary>
     private bool StartEncounter(Wizard wizard, string questName) {
         if (wizard is null || string.IsNullOrEmpty(questName)
@@ -1640,7 +1644,23 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
             return false;
         }
 
-        if (wizard.HasQuestRegistryValue(template.m_questName, QUEST_COMPLETED_ENTRY)) {
+        var doneBefore = wizard.HasQuestRegistryValue(template.m_questName, QUEST_COMPLETED_ENTRY);
+        if (QueryInstanceProgress()?.IsInstance == true) {
+            if (!ClaimEncounterRun(wizard, template.m_questName)) {
+                Logger.Information("Encounter {0} not started for {1}: it already ran for them in this dungeon copy.",
+                    Logger.Args(template.m_questName, wizard.CharId));
+                return false;
+            }
+
+            // A run in a fresh copy: the steps of the last run are forgotten, but its "Complete" mark stays, so the
+            // quests that need it (the next encounter, the story) stay open while this run is under way.
+            if (doneBefore) {
+                QuestSafety.RememberRewardsBeforeReset(wizard, template.m_questName);
+                wizard.QuestBehavior.RemoveAllQuestRegistryEntries(template.m_questName, keepComplete: true);
+                WizardCollection.UpdateCharacterQuestBehavior(wizard);
+            }
+        }
+        else if (doneBefore) {
             if (template.m_questRepeat == 0 && !QuestOptions.IsRepeatable(template.m_questName)) {
                 Logger.Information("Encounter {0} not started for {1}: done before and not repeatable.",
                     Logger.Args(template.m_questName, wizard.CharId));
@@ -1795,9 +1815,11 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
                 continue;
             }
 
+            // "Defeat, then collect" steps (GOAL_TYPE_COLLECTAFTERBOUNTY: Bugs Dig Doug's sanitation workers in the Olde Town
+            // Drains, nine Khrysalis quests) are won battles too. They never counted, so the quest stopped there and the
+            // Drains doors, which wait for the steps after it, stayed shut (player report #1785, 2026-12-18).
             var combatGoals = qTemplate.m_goals
-                .Where(gTemplate => gTemplate.m_goalType == GOAL_TYPE.GOAL_TYPE_BOUNTY
-                    || gTemplate.m_goalType == GOAL_TYPE.GOAL_TYPE_BOUNTYCOLLECT);
+                .Where(gTemplate => IsCombatGoal(gTemplate));
 
             if (!combatGoals.Any()) {
                 continue;
@@ -2105,7 +2127,7 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
         foreach (var quest in CachedQuestTemplates) {
             // Check to see if the quest has any waypoint goals that trigger on zone entry.
             var waypointGoals = quest.m_goals
-                .Where(gTemplate => gTemplate.m_goalType == GOAL_TYPE.GOAL_TYPE_WAYPOINT)
+                .Where(IsPlaceGoal)
                 .Where(wTemplate => wTemplate is WaypointGoalTemplate wGoalTemplate
                     && wGoalTemplate.m_zoneEntry);
 
@@ -2147,7 +2169,7 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
         foreach (var quest in CachedQuestTemplates) {
             // Check to see if the quest has any waypoint goals that trigger on zone exit.
             var waypointGoals = quest.m_goals
-                .Where(gTemplate => gTemplate.m_goalType == GOAL_TYPE.GOAL_TYPE_WAYPOINT)
+                .Where(IsPlaceGoal)
                 .Where(wTemplate => wTemplate is WaypointGoalTemplate wGoalTemplate
                     && wGoalTemplate.m_zoneExit);
 
@@ -2900,6 +2922,19 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
         || Imlight.CoreLib.Game.World.ZoneEncounters.IsEncounter(quest.m_questName);
 
     private void TryAutoStartQuests(Wizard wizard) {
+        // Quests only the game starts, once the wizard has what starts them (Advanced Placement after the Level 50 Elixir).
+        foreach (var name in GameStartedQuests.DueFor(wizard)) {
+            if (wizard.HasQuest(name)
+                || QuestOptions.IsOff(name)
+                || wizard.HasQuestRegistryValue(name, QUEST_COMPLETED_ENTRY)
+                || QuestTemplateCollection.GetQuestByName(name) is not { } gameStarted) {
+                continue;
+            }
+
+            Logger.Information("Quest '{0}' started by the game for {1}.", Logger.Args(name, wizard.CharId));
+            StartQuest(gameStarted, wizard);
+        }
+
         // Listed again after the Manager's Quest Editor changed quests (one may now start by itself).
         var autoStart = s_autoStartQuests;
         if (autoStart.Item1 != QuestOptions.Version || autoStart.Item2 is null) {
@@ -3053,7 +3088,19 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
     private static bool IsTalliedGoal(GoalTemplate gTemplate)
         => gTemplate.m_goalType is GOAL_TYPE.GOAL_TYPE_BOUNTY
             or GOAL_TYPE.GOAL_TYPE_BOUNTYCOLLECT
+            or GOAL_TYPE.GOAL_TYPE_COLLECTAFTERBOUNTY
             or GOAL_TYPE.GOAL_TYPE_USAGE;
+
+    // A step a won battle counts for: defeat, defeat and collect, and defeat then collect.
+    private static bool IsCombatGoal(GoalTemplate gTemplate)
+        => gTemplate?.m_goalType is GOAL_TYPE.GOAL_TYPE_BOUNTY
+            or GOAL_TYPE.GOAL_TYPE_BOUNTYCOLLECT
+            or GOAL_TYPE.GOAL_TYPE_COLLECTAFTERBOUNTY;
+
+    // A step done by getting somewhere: a place, or (GOAL_TYPE_ENCOUNTER_WAYPOINT_FOREACH) a room of an encounter that each
+    // wizard enters for themselves ("Enter the Boss Office" in Bugs Dig Doug, the Catacombs, Empyrea's Nimbus encounters).
+    private static bool IsPlaceGoal(GoalTemplate gTemplate)
+        => gTemplate?.m_goalType is GOAL_TYPE.GOAL_TYPE_WAYPOINT or GOAL_TYPE.GOAL_TYPE_ENCOUNTER_WAYPOINT_FOREACH;
 
     private void SendCompleteGoal(ulong questId, ulong goalId) {
         var gCompleteMsg = new QUEST_MESSAGES_52_PROTOCOL.MSG_COMPLETEGOAL {
@@ -3113,7 +3160,7 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
             return;
         }
 
-        if (goalTemplate.m_goalType == GOAL_TYPE.GOAL_TYPE_BOUNTYCOLLECT) {
+        if (goalTemplate.m_goalType is GOAL_TYPE.GOAL_TYPE_BOUNTYCOLLECT or GOAL_TYPE.GOAL_TYPE_COLLECTAFTERBOUNTY) {
             var chance = goalTemplate.m_tallyCounter?.m_percentChance ?? DEFAULT_KILL_COLLECT_CHANCE;
             // Most quests give the chance in percent (90, 100), a few as a fraction (1.0).
             if (chance > 1f) {
@@ -3887,6 +3934,29 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
             1 => SECOND_RUN_XP_SCALE,
             _ => LATER_RUN_XP_SCALE,
         };
+    }
+
+    // True when this dungeon copy has not run the encounter for this player yet (and marks it run). A fresh copy forgets.
+    private bool ClaimEncounterRun(Wizard wizard, string questName) {
+        var zoneActor = SessionActor.GetZoneActor();
+        if (zoneActor is null) {
+            return true;
+        }
+
+        try {
+            return zoneActor.Ask<ZONE_102_PROTOCOL.MSG_CLAIMINSTANCEQUESTRSP>(
+                new ZONE_102_PROTOCOL.MSG_CLAIMINSTANCEQUEST {
+                    Kind = InstanceQuestClaimKind.EncounterRun,
+                    QuestName = questName,
+                    GoalName = wizard.CharId.ToString(System.Globalization.CultureInfo.InvariantCulture),
+                    Origin = SessionActor.ActorRef,
+                }, INSTANCE_QUERY_TIMEOUT).Result.First;
+        }
+        catch (Exception ex) {
+            Logger.Error("Encounter claim for '{0}' failed: {1}", Logger.Args(questName, ex.Message));
+
+            return true;
+        }
     }
 
     // True when the step is the instance's first or the quest is not shared; the world effects of a step run once.

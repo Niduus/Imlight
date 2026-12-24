@@ -109,6 +109,9 @@ internal static class Level50Elixir {
                 session.Tell(new CHARACTER_103_PROTOCOL.MSG_LEVELUP { NewLevel = ELIXIR_LEVEL }, null);
             }
 
+            // As on live: the elixir marks itself used, which starts Merle Ambrose's Advanced Placement (GameStartedQuests).
+            wizard.SetRegistryValue(Imlight.CoreLib.Game.Quests.GameStartedQuests.LEVEL_50_ELIXIR_USED, 1);
+
             var quests = SpiralDB.QuestTemplates
                 .Where(q => q?.m_mainline == true && s_elixirWorlds.Any(w => ((string) q.m_questName ?? "").StartsWith(w, StringComparison.OrdinalIgnoreCase))
                             // Up to the elixir's level only: "WC-" also names Wizard City's later story quests, Moolinda's

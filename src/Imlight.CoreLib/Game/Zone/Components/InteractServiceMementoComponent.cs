@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -580,7 +581,15 @@ internal sealed class InteractServiceMementoComponent(ZoneEntity entity)
             return;
         }
         foreach (var trainer in Entity.GetComponentsOfType<InteractTrainerComponent>()) {
-            trainer.ResetSpellOptions(wizard);
+            // After a lesson the training window stays open and shows what it is sent: a trainer with a shop or another
+            // choice (Farley's Housing Shop, the Tome of Fishing) sent only its "Spell List" choice, and the window went
+            // empty (page 1/0).
+            if (message.KeepSpellList) {
+                trainer.KeepShowingSpells(wizard);
+            }
+            else {
+                trainer.ResetSpellOptions(wizard, message.TalkClosed);
+            }
         }
 
         SendLeaveServiceRange(message.PlayerActor);
@@ -850,8 +859,14 @@ internal sealed class InteractServiceMementoComponent(ZoneEntity entity)
             dropped.Add(objectState);
         }
 
+        // While a wizard has picked a trainer's "Spell List", the list sent is only the spells. Another choice beside them
+        // (the Tome of Fishing's own "read the book") made the game show a menu again, with a blank button.
+        var spellsShown = playerCharacter is not null && InteractTrainerComponent.IsShowingSpellOptions(Entity, playerCharacter);
+
         foreach (var component in _serviceComponents) {
-            var componentOptions = dropped.Contains(component) ? [] : OptionsFor(component, playerCharacter);
+            var componentOptions = dropped.Contains(component) || (spellsShown && component is not InteractTrainerComponent)
+                ? []
+                : OptionsFor(component, playerCharacter);
             if (componentOptions.Count > 0) {
                 componentsWithOptions.Add(component);
             }
@@ -867,6 +882,8 @@ internal sealed class InteractServiceMementoComponent(ZoneEntity entity)
                 allOptions.Add(option);
             }
         }
+
+        LabelUnnamedOptions(allOptions, playerCharacter);
 
         // Get UI overrides based on priority.
         // A component with nothing to offer must not set the dialog's icon, name and text (a quest
@@ -899,6 +916,57 @@ internal sealed class InteractServiceMementoComponent(ZoneEntity entity)
             m_serviceOptions = allOptions,
             m_personaMadlibs = _madlibBlock
         };
+    }
+
+    // Words the game has for a menu button: "Read", "Open" and "Teleport" (GUI.lang).
+    private const string READ_LABEL_KEY = "GUI_00000042";
+    private const string OPEN_LABEL_KEY = "GUI_Open";
+    private const string TELEPORT_LABEL_KEY = "GUI_Teleport";
+
+    /// <summary>
+    /// A use, door or book choice carries no words of its own. Alone it needs none (pressing X uses it), but once an
+    /// object offers two or more choices the game shows a menu, and such a choice was a blank button: the Tome of
+    /// Fishing beside Lucky Hookline showed a blank line above "Spell List" (issue #1782). In a menu each such choice
+    /// gets the game's own word for what it does.
+    /// </summary>
+    private void LabelUnnamedOptions(List<ServiceOptionBase> options, Wizard wizard) {
+        if (options.Count < 2) {
+            return;
+        }
+
+        foreach (var option in options) {
+            if (!string.IsNullOrEmpty(option.m_displayKey)
+                || !_optionIndexToComponent.TryGetValue((int) option.m_serviceIndex, out var component)) {
+                continue;
+            }
+
+            var label = MenuLabelFor(component, wizard);
+            if (label is null) {
+                continue;
+            }
+
+            option.m_displayKey = label;
+            if (string.IsNullOrEmpty(option.m_iconKey)) {
+                option.m_iconKey = "Interact";
+            }
+        }
+    }
+
+    private static string MenuLabelFor(IServiceComponent component, Wizard wizard) {
+        try {
+            return component switch {
+                InteractObjectStateComponent state when state.UseShowsDialog(wizard) => READ_LABEL_KEY,
+                InteractObjectStateComponent state when state.UseTeleports(wizard) => TELEPORT_LABEL_KEY,
+                InteractDeckathalonTomeComponent or PhotomancyTomeComponent => READ_LABEL_KEY,
+                InteractDoorTeleportComponent or StreetTeleporterComponent or CustomTeleporterComponent
+                    or InteractDungeonSigilComponent or InteractDeckathalonPortalComponent or InteractHousingReturnComponent
+                    or InteractPetMorphSigilComponent => TELEPORT_LABEL_KEY,
+                _ => OPEN_LABEL_KEY,
+            };
+        }
+        catch (Exception) {
+            return null;
+        }
     }
 
     /// <summary>

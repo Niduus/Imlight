@@ -79,8 +79,24 @@ internal sealed class TutorialService(SessionActor sessionActor) : MessageServic
     internal static Props Props(SessionActor parentActor)
         => Akka.Actor.Props.Create(() => new TutorialService(parentActor));
 
-    [MessageHandler(typeof(GAME_5_PROTOCOL.MSG_ATTACH))]
-    private void ReceivePostAttach(GAME_5_PROTOCOL.MSG_ATTACH msg) {
+    // Echo the persisted stage back (recovery after a disconnect/relog): the in-memory stage starts at 0
+    // for every new session, which would restart the client's tutorial script from the beginning.
+    private void SeedTutorialStage(Wizard wizard) {
+        if (wizard is not null && wizard.TutorialStage > _tutorialInfo.m_tutorialStage) {
+            _tutorialInfo.m_tutorialStage = wizard.TutorialStage;
+        }
+    }
+
+    private void PersistTutorialStage(Wizard wizard, int value) {
+        if (wizard is null || wizard.TutorialStage == value) {
+            return;
+        }
+
+        wizard.TutorialStage = value;
+        WizardCollection.UpdateCharacterTutorialStage(wizard);
+    }
+
+    private void SendTutorialInfo() {
         if (!_serializer.Serialize(_tutorialInfo,
                                    PropertyFlags.Prop_Transmit | PropertyFlags.Prop_AuthorityTransmit,
                                    out var tutorialInfoBuffer)) {
@@ -89,9 +105,6 @@ internal sealed class TutorialService(SessionActor sessionActor) : MessageServic
             return;
         }
 
-        if (!IsTutorialZone(msg.ZoneName.ToString())) {
-            return;
-        }
         var tutorialMsg = new GAME_5_PROTOCOL.MSG_TUTORIALS() {
             GlobalID = 1,
             Remove = 0,
@@ -100,6 +113,42 @@ internal sealed class TutorialService(SessionActor sessionActor) : MessageServic
         // Sent twice per retail captures: the client drops the first delivery on some attach paths.
         SendToSocket(tutorialMsg);
         SendToSocket(tutorialMsg);
+    }
+
+    internal sealed record SendSeededTutorialInfo;
+
+    [MessageHandler(typeof(SendSeededTutorialInfo))]
+    private void ReceiveSendSeededTutorialInfo() {
+        var wizard = GetActiveWizard();
+        if (wizard is null || !IsTutorialZone(wizard.Zone)) {
+            return;
+        }
+
+        SeedTutorialStage(wizard);
+        SendTutorialInfo();
+    }
+
+    [MessageHandler(typeof(GAME_5_PROTOCOL.MSG_ATTACH))]
+    private void ReceivePostAttach(GAME_5_PROTOCOL.MSG_ATTACH msg) {
+        // The wizard registers while AttachService handles MSG_ATTACH, so it is usually not available here yet.
+        // Sending the unseeded stage 0 now would make the client script enter the tutorial from the beginning
+        // (it acts on the first MSG_TUTORIALS it gets), and sending only at AttachComplete is too late on the
+        // exterior attach (the client drops it while the zone is still loading, so the outside beats never run
+        // and the script starts inside the tower instead). Send the seeded stage a beat later, once registered;
+        // AttachComplete sends it again as before.
+        var wizard = GetActiveWizard();
+        if (wizard is null) {
+            Context.System.Scheduler.ScheduleTellOnce(TimeSpan.FromMilliseconds(400), Self, new SendSeededTutorialInfo(), Self);
+
+            return;
+        }
+
+        SeedTutorialStage(wizard);
+        if (!IsTutorialZone(msg.ZoneName.ToString())) {
+            return;
+        }
+
+        SendTutorialInfo();
 
         // We don't want to give the player the tutorial quest. The client's lua script handles that.
     }
@@ -118,25 +167,19 @@ internal sealed class TutorialService(SessionActor sessionActor) : MessageServic
             GrantStarterKitIfNeeded(wizard);
         }
 
+        if (IsTutorialZone(wizard.Zone)) {
+            // The duel draws from the equipped deck. A script that fast-forwards past the ConfigurePlayer beat
+            // (recovery after a disconnect) never equips it, leaving the battle deck null; the empty-slot guards
+            // make this a no-op once equipped. Gear cards stay out of the tutorial battle deck (CombatDuelSubCircle).
+            EquipFirstStarterItem(wizard, EquipmentSlotType.Deck);
+        }
+
         if (!IsTutorialZone(wizard.Zone)) {
             return;
         }
 
-        if (!_serializer.Serialize(_tutorialInfo,
-                                   PropertyFlags.Prop_Transmit | PropertyFlags.Prop_AuthorityTransmit,
-                                   out var tutorialInfoBuffer)) {
-            Logger.Error("Failed to serialize tutorial info (AttachComplete)");
-
-            return;
-        }
-
-        var tutorialMsg = new GAME_5_PROTOCOL.MSG_TUTORIALS() {
-            GlobalID = 1,
-            Remove = 0,
-            TutorialInfo = tutorialInfoBuffer
-        };
-        SendToSocket(tutorialMsg);
-        SendToSocket(tutorialMsg);
+        SeedTutorialStage(wizard);
+        SendTutorialInfo();
     }
 
     [MessageHandler(typeof(GAME_5_PROTOCOL.MSG_SERVERTUTORIALCOMMAND))]
@@ -155,7 +198,19 @@ internal sealed class TutorialService(SessionActor sessionActor) : MessageServic
         if (!IsTutorialZone(wizard.Zone)) {
             return;
         }
-        if (wizard.HasCompletedQuest(TUTORIAL_QUEST_NAME)) {
+
+        // Recovery: a wizard who disconnected after the control quest completed (e.g. mid-finale, at the
+        // Malistaire meeting) relogs into the tutorial zone; the script still needs its terminal beats
+        // (Teleport out, Skip) and stage tracking to finish cleanly, so those pass even though the quest is done.
+        // The duel's round-1 grant goal ("player damage 1") must also pass while the tutorial intro is still
+        // unfinished: C05-001 can complete (quest safety, or a previous session) before the duel, and blocking
+        // the grant left the tutorial hand empty.
+        string goalToComplete = msg.GoalToComplete;
+        var tutorialFinished = wizard.HasCompletedQuest(TUTORIAL_QUEST_NAME)
+            && wizard.HasCompletedQuest(TUTORIAL_INTRO_QUEST_NAME);
+        if (tutorialFinished
+            && goalToComplete is not ("Teleport" or "SkipTutorialGoal")
+            && msg.Action != "Stage") {
             return;
         }
 
@@ -229,6 +284,7 @@ internal sealed class TutorialService(SessionActor sessionActor) : MessageServic
         // echoes it back, otherwise the client restarts the tutorial from stage 0 after a zone reload.
         if (action == "Stage") {
             _tutorialInfo.m_tutorialStage = value;
+            PersistTutorialStage(GetActiveWizard(), value);
             Logger.Information("Tutorial stage advanced to {0}", Logger.Args(value));
 
             return true;
@@ -284,6 +340,7 @@ internal sealed class TutorialService(SessionActor sessionActor) : MessageServic
         // the control quests so none leak into the normal world, and move the player to the headmaster's office.
         if (goalName == "SkipTutorialGoal") {
             _tutorialInfo.m_tutorialStage = 99;
+            PersistTutorialStage(wizard, 99);
             RemoveControlQuests(wizard);
             CompleteTutorialIntro(wizard, playerObj);
             EquipStarterWandAndDeck(wizard);
@@ -293,9 +350,13 @@ internal sealed class TutorialService(SessionActor sessionActor) : MessageServic
         }
 
         // Teleport: the finale (stage 8) fires this then blocks on OnTeleported; the server must move the
-        // player out of the tutorial interior.
+        // player out of the tutorial interior. The intro's school spell lives in OnlyGoal's results, which
+        // this beat never completes on its own - run it here (as the Skip path does) or the wizard finishes
+        // the tutorial without their school's first spell (Thunder Snake for Storm, and so on).
         if (goalName == "Teleport") {
             RemoveControlQuests(wizard);
+            CompleteTutorialIntro(wizard, playerObj);
+            EquipStarterWandAndDeck(wizard);
             Teleport(ConfigurationManager.Settings["Character.StartingZone"]);
 
             return true;
@@ -337,6 +398,17 @@ internal sealed class TutorialService(SessionActor sessionActor) : MessageServic
             HandleCommandPostEvent(eventName);
 
             return true;
+        }
+
+        // Tutorial_Intro may never have been added as an instance (the script completes OnlyGoal directly);
+        // CompleteTutorialIntro adds it if missing and runs the school-spell grant.
+        if (goalName == TUTORIAL_INTRO_GOAL_NAME) {
+            var learned = CompleteTutorialIntro(wizard, playerObj);
+            if (learned) {
+                EquipStarterWandAndDeck(wizard);
+            }
+
+            return learned;
         }
 
         // We need to find the quest that contains this goal.
@@ -441,6 +513,12 @@ internal sealed class TutorialService(SessionActor sessionActor) : MessageServic
     }
 
     private bool CompleteTutorialIntro(Wizard wizard, CoreObject playerObj) {
+        // Already done (the script's OnlyGoal beat ran before the Teleport beat): the school spell and refills are
+        // given once only.
+        if (wizard.HasCompletedQuest(TUTORIAL_INTRO_QUEST_NAME)) {
+            return true;
+        }
+
         // Skippers never run the client's end-of-tutorial flow, so complete Tutorial_Intro here:
         // OnlyGoal's results are the school spell (ResLearnSpell, school-gated) plus the refills.
         if (!wizard.QuestBehavior.CurrentQuestInstances.Any(q => q.QuestName == TUTORIAL_INTRO_QUEST_NAME)) {
@@ -665,6 +743,13 @@ internal sealed class TutorialService(SessionActor sessionActor) : MessageServic
             SendInventoryAdd(wizard, item);
         }
 
+        // In the tutorial the deck goes on right away: the scripted duel draws from the equipped deck, and with
+        // nothing equipped the battle deck comes up null (no cards to cast). Gear cards stay out of the tutorial
+        // battle deck (CombatDuelSubCircle), so they never crowd out the cards the script hands out.
+        if (IsTutorialZone(wizard.Zone)) {
+            EquipFirstStarterItem(wizard, EquipmentSlotType.Deck);
+        }
+
         // The Adept set and Ghulture go on right away. The starter wand and deck equipped at the end of the tutorial
         // only fill an empty slot, so the Adept wand and deck stay on.
         foreach (var item in adeptItems) {
@@ -752,24 +837,31 @@ internal sealed class TutorialService(SessionActor sessionActor) : MessageServic
     }
 
     private void SendConfigurePlayerInventoryAdd(Wizard wizard) {
-        var kitItem = wizard.InventoryBehavior.Items.FirstOrDefault();
-        if (kitItem is null) {
-            Logger.Warning("ConfigurePlayer: no inventory item to re-add; the client may stay blocked.");
-
-            return;
+        // The script blocks on OnItemAddedToInventory for the deck it is about to equip; re-add the deck
+        // specifically. (The kit's first item is a QA hat, which never unblocks it, and the duel then starts
+        // with no deck equipped.) Equipping it server-side too keeps the battle deck right even if the script's
+        // own equip never fires; the empty-slot guard makes a double equip a no-op.
+        var sent = false;
+        foreach (var item in wizard.InventoryBehavior.Items) {
+            var template = ItemHelper.GetItemTemplate(item);
+            if (ItemHelper.GetItemSlot(template)?.SlotType == EquipmentSlotType.Deck) {
+                SendInventoryAdd(wizard, item);
+                sent = true;
+            }
         }
 
-        if (!s_configureItemSerializer.Serialize(kitItem, INVENTORY_ADD_SERIALIZATION_FLAGS, out var serializedItem)) {
-            Logger.Error("ConfigurePlayer: failed to serialize item {0} for inventory-add.",
-                Logger.Args(kitItem.m_globalID.Full));
+        if (!sent) {
+            var kitItem = wizard.InventoryBehavior.Items.FirstOrDefault();
+            if (kitItem is null) {
+                Logger.Warning("ConfigurePlayer: no inventory item to re-add; the client may stay blocked.");
 
-            return;
+                return;
+            }
+
+            SendInventoryAdd(wizard, kitItem);
         }
 
-        SendToSocket(new GAME_5_PROTOCOL.MSG_INVENTORYBEHAVIOR_ADDITEM {
-            GlobalID = wizard.GameObjectID,
-            SerializedItem = serializedItem,
-        });
+        EquipFirstStarterItem(wizard, EquipmentSlotType.Deck);
     }
 
 }

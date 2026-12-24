@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -193,6 +194,9 @@ internal sealed partial class CombatDuelComponent(ZoneEntity entity)
     private HashSet<ulong> _encounterResetIds = [];
     private int _battle;
     private TutorialDuelDirector _tutorialDirector;
+
+    // A duel in the tutorial tower (TutorialDuelDirector): its fight is scripted, so the player's gear cards stay out.
+    internal bool IsTutorialDuel => _tutorialDirector?.IsActive == true;
     // Seconds of cinematics before a caster's cast; SummonMinion adds the animation delay to it.
     internal float CurrentActionCinematicOffsetSeconds;
     internal bool CheatInstantCinematics { get; set; }
@@ -308,7 +312,16 @@ internal sealed partial class CombatDuelComponent(ZoneEntity entity)
         // begun joins too, or vanishes like any monster when it can't: turned away, it stood on the circle outside the
         // fight.
         var bossOfThisFight = npc.IsBossMonster;
-        if (_tutorialDirector.IsActive || _encounter is not null || _encounterBattleCounted) {
+
+        // A tutorial duel's own mobs gather onto the circle as it forms: the second golem walks in a beat after
+        // the duel starts and is part of the scripted fight, not a wanderer. Let it join while the duel is still
+        // in round 0, or when it is the same kind of mob already fighting; later wanderers are still refused.
+        var tutorialGathering = _tutorialDirector.IsActive
+            && (Duel.m_roundNum == 0
+                || SubCircles.Any(x => x is { Occupied: true, OccupiedTeam: CombatTeam.Monster }
+                    && x.ParticipantObject is not null
+                    && x.ParticipantObject.m_templateID.Full == creature.m_templateID.Full));
+        if ((_tutorialDirector.IsActive && !tutorialGathering) || _encounter is not null || _encounterBattleCounted) {
             Refused(_tutorialDirector.IsActive ? "tutorial battle" : "the battle has its own minions");
 
             return;
@@ -3677,7 +3690,7 @@ internal sealed partial class CombatDuelComponent(ZoneEntity entity)
 
         var revive = circle.SlotType == caster.SlotType
                      && CoreObjectFactory.GetCoreTemplate(message.SpellTemplateId) is SpellTemplate template
-                     && Game.Combat.CombatResolver.CanGoOnFallen(template);
+                     && Game.Combat.CombatResolver.CanGoOnFallen(template, circle);
         if (circle.Occupied && circle.AddedToDuel && (circle.IsAlive || revive)) {
             return null;
         }

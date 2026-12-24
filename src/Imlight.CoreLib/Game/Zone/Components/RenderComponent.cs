@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -60,7 +61,7 @@ using Imlight.CoreLib.WizardData.Models.Player;
 
 namespace Imlight.CoreLib.Game.Zone.Components;
 
-internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(entity), IComponentFactory, IWithTimers {
+internal sealed partial class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(entity), IComponentFactory, IWithTimers {
 
     public ITimerScheduler Timers { get; set; }
 
@@ -349,6 +350,7 @@ internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(e
         _questCheckedAt.Remove(suspect);
         _formCheckedAt.Remove(suspect);
         _lastSeen.Remove(suspect);
+        ForgetQuestState(suspect);
         _sentTo.Remove(suspect);
 
         _waitingOnRequirements.Remove(suspect);
@@ -578,8 +580,16 @@ internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(e
 
     [MessageHandler(typeof(ZONE_102_PROTOCOL.MSG_POSTEVENT))]
     private void ReceiveQuestStatePostEvent(ZONE_102_PROTOCOL.MSG_POSTEVENT msg) {
-        if (!string.Equals(msg.EventName, "QuestStateChanged", System.StringComparison.OrdinalIgnoreCase)
-            || Entity.Info?.m_spawnRequirements is null) {
+        if (!string.Equals(msg.EventName, "QuestStateChanged", System.StringComparison.OrdinalIgnoreCase)) {
+            return;
+        }
+
+        // An object whose look follows each wizard's quests (StateOnQuest) moves for the wizard whose quests changed.
+        if (msg.PlayerActor is not null && _sentTo.Contains(msg.PlayerActor)) {
+            SendQuestStateTo(msg.PlayerActor, animate: true);
+        }
+
+        if (Entity.Info?.m_spawnRequirements is null) {
             return;
         }
 
@@ -1326,6 +1336,8 @@ internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(e
         foreach (var stateMsg in CreateCurrentStateMessages()) {
             player.Tell(stateMsg);
         }
+
+        SendQuestStateTo(player, animate: false);
     }
 
     private void CreateObjectForAllPlayers() {
@@ -1369,6 +1381,10 @@ internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(e
 
         foreach (var stateMsg in CreateCurrentStateMessages()) {
             PlayerBroadcast(stateMsg);
+        }
+
+        foreach (var player in _lastSeen.Keys.ToList()) {
+            SendQuestStateTo(player, animate: false);
         }
     }
 

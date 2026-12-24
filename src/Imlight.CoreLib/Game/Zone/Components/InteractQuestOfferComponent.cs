@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -208,6 +209,8 @@ internal sealed class InteractQuestOfferComponent(ZoneEntity entity)
     /// character often has several templates: Alwyn WoodWard takes Planning the Attack in Last Wood (KR-LastWood-NPC31),
     /// while the data names his Foothold copy (KR-LastWood-NPC02) as the giver of First Through the Breach, so he took the
     /// quest in and offered nothing (2026-11-26). The one handed in to now offers the next quest too, as live.
+    /// Only within one world: a name like Prospector Zeke, Eloise Merryweather or Headmaster Ambrose is shared by copies in
+    /// many worlds, and a match across worlds gave the Wizard City Zeke every world's collect quest.
     /// </summary>
     private static bool IsSameCharacterHandIn(QuestTemplate quest, ulong giverId, ulong npcId, bool endsAQuest) {
         if (giverId == 0 || npcId == 0 || quest?.m_requirements is null
@@ -221,10 +224,30 @@ internal sealed class InteractQuestOfferComponent(ZoneEntity entity)
             return false;
         }
 
+        // Same world only (Alwyn WoodWard's copies are all KR-..., Don Manzana's NV-...; the Zekes are WC-, KT-, MB-, ...).
+        // A name with no world code keeps the old match, so only copies known to be in different worlds are kept apart.
+        var giverWorld = WorldCodeOf(giver);
+        var npcWorld = WorldCodeOf(npc);
+        if (giverWorld.Length > 0 && npcWorld.Length > 0 && !string.Equals(giverWorld, npcWorld, StringComparison.OrdinalIgnoreCase)) {
+            return false;
+        }
+
         return endsAQuest || Imlight.CoreLib.Game.Tools.QuestGuide.NeededQuests(quest.m_requirements)
             .Select(QuestTemplateCollection.GetQuestByName)
             .Any(needed => needed?.m_goals?.Any(goal => goal is PersonaGoalTemplate persona
                 && QuestMadlibs.SpeakerTemplateOf(persona.m_personaName, 0) == npcId) == true);
+    }
+
+    /// <summary>The world code an object name starts with ("WC-StandIn-Zeke" gives "WC"), or "" when it has none.</summary>
+    private static string WorldCodeOf(GameObjectTemplate template) {
+        var name = template.m_objectName.ToString();
+        if (string.IsNullOrEmpty(name)) {
+            return "";
+        }
+
+        var separator = name.IndexOfAny(['-', '_']);
+        var code = separator > 0 ? name[..separator] : "";
+        return code.Length is >= 2 and <= 4 && code.All(char.IsAsciiLetterUpper) ? code : "";
     }
 
     private static string EnglishName(string key)
@@ -314,6 +337,7 @@ internal sealed class InteractQuestOfferComponent(ZoneEntity entity)
 
         return string.Join("; ", _givesQuests.Take(8).Select(quest => {
             string name = quest.m_questName;
+            if (GameStartedQuests.IsGameStarted(name)) return $"{name}: started by the game, not offered";
             if (QuestOptions.IsOff(name)) return $"{name}: turned off";
             if (wizard.HasQuest(name)) return $"{name}: already has it";
             if (wizard.HasCompletedQuest(name) && !QuestOptions.IsRepeatable(name)) return $"{name}: done";
@@ -343,6 +367,11 @@ internal sealed class InteractQuestOfferComponent(ZoneEntity entity)
         foreach (var quest in _givesQuests) {
             // A dungeon quest is granted by the instance on entry, never offered by an NPC.
             if (DungeonQuestIndex.IsDungeonQuest(quest.m_questName)) {
+                continue;
+            }
+
+            // Started by the game itself (Advanced Placement by the Level 50 Elixir), never offered by an NPC.
+            if (GameStartedQuests.IsGameStarted(quest.m_questName)) {
                 continue;
             }
 
