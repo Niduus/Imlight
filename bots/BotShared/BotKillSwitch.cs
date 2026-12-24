@@ -39,7 +39,8 @@ namespace Imlight.CoreLib.Game.BotShared;
 ///   - Server\bots\hive-mind.ahzhive is there and signed by Niduus, with nothing in it changed;
 ///   - it holds the switch, and the switch says "on = false";
 ///   - it was signed in the last <see cref="MAX_AGE_DAYS"/> days (an old copy of the file does not keep bots going forever).
-/// It is read at start and every 5 minutes. What the bots saw is written to logs/bots/killswitch.txt.
+///   - Hellhound has handed them a fresh lease (<see cref="BotLease"/>).
+/// It is read at start and every minute. What the bots saw is written to logs/bots/killswitch.txt.
 /// After the switch goes back to "on = false" (and the next round signs it), the bots come back at the next bot update or
 /// server start.
 /// </summary>
@@ -67,14 +68,14 @@ internal static class BotKillSwitch {
         return !s_on;
     }
 
-    /// <summary>Checks every 5 minutes while these bots run; when the bots must stop, every bot logs out.</summary>
+    /// <summary>Checks every minute while these bots run; when the bots must stop, every bot logs out.</summary>
     internal static void StartWatching() {
         if (Interlocked.Exchange(ref s_started, 1) == 1) {
             return;
         }
 
         _ = Task.Run(async () => {
-            while (await BotLife.Wait(TimeSpan.FromMinutes(5))) {
+            while (await BotLife.Wait(TimeSpan.FromMinutes(1))) {
                 if (Read(out var why) && !s_killed) {
                     s_on = true;
                     Kill(why);
@@ -118,9 +119,13 @@ internal static class BotKillSwitch {
             stop = true;
             why = "the switch says on = true (" + what + ")";
         }
+        else if (!BotLease.Fresh(out var lease)) {
+            stop = true;
+            why = lease;
+        }
         else {
             stop = false;
-            why = "the switch says on = false (" + what + ")";
+            why = "the switch says on = false (" + what + "); " + lease;
         }
 
         try {

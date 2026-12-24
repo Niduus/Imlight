@@ -13,12 +13,12 @@ using System.Text.Json;
 namespace Imlight.Setup;
 
 /// <summary>
-/// Hellhound keeps itself up to date. It looks in the private bots repo (Niduus/ahziael-bots) for a newer
+/// Hellhound keeps itself up to date. It looks on the public Ahziael page (Niduus/Imlight releases) for a newer
 /// hellhound-v&lt;major&gt;.&lt;minor&gt; release when it starts and every 30 minutes, downloads its Hellhound.exe, checks it
 /// against GitHub's own SHA-256 of the file, puts it in place of the running exe (the old one is renamed Hellhound.old.exe
-/// and removed next start) and starts it on the same address, so the open window carries on by itself. The repo is private,
-/// so this needs a read-only GitHub key that Niduus pastes into Hellhound once; it is kept only in
-/// %LOCALAPPDATA%\Hellhound\github-key.txt and sent only to api.github.com.
+/// and removed next start) and starts it on the same address, so the open window carries on by itself. No key is needed.
+/// The GitHub key Niduus may paste in (kept only in %LOCALAPPDATA%\Hellhound\github-key.txt, sent only to api.github.com)
+/// is for his own server's bot updates from the private bots repo.
 /// </summary>
 internal static class HellhoundUpdate {
 
@@ -34,7 +34,10 @@ internal static class HellhoundUpdate {
     }
 
 
-    private const string REPOSITORY = "Niduus/ahziael-bots";
+    // Hellhound's releases are on the public Ahziael page (hellhound-v1.0 on), so looking for one needs no key.
+    private const string REPOSITORY = "Niduus/Imlight";
+    // The private bots repo, which the GitHub key below must be able to read (Niduus's own PC: server bot updates).
+    private const string BOTS_REPOSITORY = "Niduus/ahziael-bots";
     private static readonly TimeSpan s_every = TimeSpan.FromMinutes(30);
 
     private static readonly SemaphoreSlim s_one = new(1, 1);
@@ -64,7 +67,7 @@ internal static class HellhoundUpdate {
 
         try {
             using var http = Client(key);
-            using var answer = http.GetAsync($"https://api.github.com/repos/{REPOSITORY}").GetAwaiter().GetResult();
+            using var answer = http.GetAsync($"https://api.github.com/repos/{BOTS_REPOSITORY}").GetAwaiter().GetResult();
             if (!answer.IsSuccessStatusCode) {
                 return $"GitHub said no to that key ({(int) answer.StatusCode}). Check it has access to the ahziael-bots repo with Contents: Read-only.";
             }
@@ -98,14 +101,9 @@ internal static class HellhoundUpdate {
     }
 
     private static async Task CheckOnceAsync() {
-        if (Key() is not { } key) {
-            State = "Off: Hellhound needs a GitHub key to read the private bots repo (see below).";
-            return;
-        }
-
         var mine = Number(CurrentVersion);
-        using var http = Client(key);
-        using var list = JsonDocument.Parse(await http.GetStringAsync($"https://api.github.com/repos/{REPOSITORY}/releases?per_page=30"));
+        using var http = Client(null);
+        using var list = JsonDocument.Parse(await http.GetStringAsync($"https://api.github.com/repos/{REPOSITORY}/releases?per_page=100"));
         JsonElement? best = null;
         var bestNumber = (0, 0);
         foreach (var release in list.RootElement.EnumerateArray()) {
@@ -209,11 +207,13 @@ internal static class HellhoundUpdate {
         }
     }
 
-    private static HttpClient Client(string key) {
+    private static HttpClient Client(string? key) {
         var http = new HttpClient { Timeout = TimeSpan.FromMinutes(2) };
         http.DefaultRequestHeaders.UserAgent.Add(new ProductInfoHeaderValue("Hellhound", "1"));
         http.DefaultRequestHeaders.Accept.Add(new MediaTypeWithQualityHeaderValue("application/vnd.github+json"));
-        http.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Bearer", key);
+        if (key is not null) {
+            http.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Bearer", key);
+        }
 
         return http;
     }

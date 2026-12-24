@@ -82,6 +82,10 @@ internal sealed partial class ManagerWindow {
 
     // Hellhound.
     private readonly TextBlock _hhSelfState = new() { TextWrapping = TextWrapping.Wrap };
+    private readonly TextBlock _hhAccessState = new() { TextWrapping = TextWrapping.Wrap };
+    private readonly TextBox _hhAccessBox = new() { PasswordChar = '•', Watermark = "Your Hellhound access key", Width = 420 };
+    private readonly StackPanel _hhLiveFiles = new() { Spacing = 6 };
+    private int _hhLiveSeen = -1;
     private readonly TextBox _hhKeyBox = new() { PasswordChar = '•', Watermark = "Paste the key here (it starts with github_pat_)", Width = 420 };
 
     private static string WatchPickFile => Path.Combine(HellhoundStart.DataFolder, "watching.txt");
@@ -156,6 +160,7 @@ internal sealed partial class ManagerWindow {
         _hhTimer.Start();
         _ = Guard(RefreshHellhoundAsync);
         HellhoundUpdate.Start();
+        HellhoundAccess.Start(_manager.ServerFolder);
     }
 
     private void HellhoundClosed() {
@@ -198,7 +203,8 @@ internal sealed partial class ManagerWindow {
 
         return Page(
             Fold("lock", "Bots", "Kill switch",
-                "Your switch in the private bots repo. When it says on = true, no bot plays. Hellhound reads it exactly as the bots do.",
+                "The bots play only while your access key is on and Niduus's kill switch is off. Hellhound asks every minute; when the " +
+                "answer is no, every bot stops within a few minutes and none can be switched on.",
                 _hhKill, _hhKillWhy),
             Fold("users", "Bots", "Every bot",
                 "Turn each bot on or off, and pause one where it stands (it stays logged in). Each change applies within a few seconds.",
@@ -244,6 +250,9 @@ internal sealed partial class ManagerWindow {
 
     private static HomeRead ReadHome(string folder, string config) {
         var (stop, why) = HellhoundKillSwitch.Read(folder);
+        if (!HellhoundAccess.Allowed) {
+            (stop, why) = (true, HellhoundAccess.State.TrimEnd('.'));
+        }
         var logs = Path.Combine(folder, "logs");
         var locks = s_hhLocks.Select(l => LastLine(Path.Combine(logs, "bots", l.File)) is { } line ? (l.Name, line, true) : (l.Name, l.Missing, false)).ToList();
         var ini = IniFile.ReadAll(config);
@@ -385,7 +394,7 @@ internal sealed partial class ManagerWindow {
             _hhPainting = true;
             toggle.IsChecked = false;
             _hhPainting = false;
-            Say($"{bot.Name} stays off: the kill switch says the bots must stop.", isError: true);
+            Say($"{bot.Name} stays off: {(HellhoundAccess.Allowed ? "the kill switch says the bots must stop" : "your access key isn't on right now")}.", isError: true);
 
             return;
         }
@@ -594,14 +603,29 @@ internal sealed partial class ManagerWindow {
             await HellhoundUpdate.CheckAsync();
             PaintSelf();
         });
+        var saveAccess = Action(Primary("Save access key"), async () => {
+            var key = _hhAccessBox.Text ?? "";
+            var said = await HellhoundAccess.SaveKeyAsync(key);
+            _hhAccessBox.Text = "";
+            Say(said, isError: !said.StartsWith("Key saved", StringComparison.Ordinal));
+            PaintSelf();
+        });
         PaintSelf();
 
         return Page(
+            Fold("lock", "Bots", "Access key",
+                "Only needed if Niduus has turned access keys on: then type the key he gave you. It is kept on this PC only and opens " +
+                "nothing but Hellhound.",
+                _hhAccessState,
+                new StackPanel { Orientation = Orientation.Horizontal, Spacing = 8, Margin = new Thickness(0, 8, 0, 0), Children = { _hhAccessBox, saveAccess } }),
+            Fold("book", "Bots", "Live files",
+                "What Niduus has put out for Hellhound, read live: changes show here within a minute. Hellhound shows them and never saves a copy.",
+                _hhLiveFiles),
             Fold("download", "Bots", "Hellhound updates",
-                "Hellhound looks for a newer copy of itself in your private bots repo when it opens and every 30 minutes, and puts it in place by itself.",
+                "Hellhound looks for a newer copy of itself on the Ahziael releases page when it opens and every 30 minutes, and puts it in place by itself.",
                 _hhSelfState, WithMargin(look, new Thickness(0, 8, 0, 0))),
-            Fold("key", "Bots", "GitHub key (once)",
-                "The bots repo is private, so Hellhound needs a read-only key to see its updates. It is kept only on this PC (in %LOCALAPPDATA%\\Hellhound) and sent only to GitHub.",
+            Fold("key", "Bots", "GitHub key (Niduus only)",
+                "Niduus only: lets this PC's server take bot updates from the private bots repo. It is kept only on this PC (in %LOCALAPPDATA%\\Hellhound) and sent only to GitHub.",
                 new TextBlock {
                     TextWrapping = TextWrapping.Wrap,
                     Text = "1. Open github.com/settings/personal-access-tokens/new (signed in as you).\n" +
@@ -614,8 +638,30 @@ internal sealed partial class ManagerWindow {
     }
 
     private void PaintSelf() {
+        _hhAccessState.Text = HellhoundAccess.State;
+        _hhAccessState.Foreground = HellhoundAccess.Allowed ? GOOD : BAD;
+        if (HellhoundAccess.Version != _hhLiveSeen) {
+            _hhLiveSeen = HellhoundAccess.Version;
+            _hhLiveFiles.Children.Clear();
+            var files = HellhoundAccess.Files;
+            if (files.Count == 0) {
+                _hhLiveFiles.Children.Add(new TextBlock { Text = HellhoundAccess.Allowed ? "Nothing put out yet." : "Shown while your access key is on.", Foreground = MUTED });
+            }
+
+            foreach (var (path, text) in files) {
+                _hhLiveFiles.Children.Add(new Expander {
+                    Header = path.StartsWith("live/", StringComparison.Ordinal) ? path[5..] : path,
+                    Content = new SelectableTextBlock {
+                        Text = text ?? "(not shown here: a file for the bots, or too big to show)", TextWrapping = TextWrapping.Wrap,
+                        FontFamily = new FontFamily("Consolas, Menlo, monospace"),
+                    },
+                });
+            }
+        }
+
+
         _hhSelfState.Text = $"This is Hellhound {HellhoundUpdate.CurrentVersion}." +
-                            (HellhoundUpdate.Latest.Length > 0 ? $" Newest in the bots repo: {HellhoundUpdate.Latest}." : "") +
+                            (HellhoundUpdate.Latest.Length > 0 ? $" Newest on the releases page: {HellhoundUpdate.Latest}." : "") +
                             "\n" + HellhoundUpdate.State +
                             (HellhoundUpdate.HasKey ? "\nThe GitHub key is saved." : "");
     }
