@@ -101,6 +101,17 @@ internal sealed class ResTeleportHandler : BaseResultHandler<ResTeleport> {
             destinationLocation = stored.m_destinationLoc;
         }
 
+        // A teleporter inside a housing gauntlet names no destination, and none was ever recorded: its name says which room
+        // of the gauntlet it leads to (GauntletRooms). The wizard stood still on every one of them (issue #1787).
+        if (string.IsNullOrEmpty(destinationZone)
+            && context is GenericResultContext { TriggerName: { Length: > 0 } gauntletTrigger }
+            && Imlight.CoreLib.Game.Housing.GauntletRooms.Destination(context.GetZonePath(), gauntletTrigger) is { } gauntletRoom) {
+            Logger.Information("Teleport: trigger {0} in gauntlet room {1} names no destination; it leads to {2}.",
+                Logger.Args(gauntletTrigger, context.GetZonePath(), gauntletRoom));
+            destinationZone = gauntletRoom;
+            destinationLocation = "";
+        }
+
         // An airship flight (Marleybone's blimps to Chelsea Court and the Ironworks) teleports the player off at the end
         // of the trip, and names no destination either: it goes where the ride's own sign goes (RideZones). The players
         // sat on the blimp after it landed until they clicked the sign.

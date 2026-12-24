@@ -54,7 +54,9 @@
  *   one-shot and rematch pedestal, take a tuned distance, a height (the deck, porch, step or platform the circles lie on)
  *   and a size (s_tuned, s_tunedModels); a smaller pad's face slots and reach shrink with it (ZoneService). Round
  *   12:.sigil (CommandSigil) sets a template's pad by hand in the game; GauntletSigils (gauntlet-sigils.json) keeps it
- *   and beats every default. Its global id comes from the lot, the item, its template, its placement and its front, so a
+ *   and beats every default. Round 13 (issue #1787): the places set by hand ship with Imlight
+ *   (spiraldb-extra/Housing/gauntlet-sigils.json), and a gauntlet with no place of its own turns its sigil -90 degrees,
+ *   as nearly all of the hand-set ones do. Its global id comes from the lot, the item, its template, its placement and its front, so a
  *   moved gauntlet's pad goes and comes back, and a trophy (no sigil behavior, or named _Trophy) has none.
  * - The dungeon is the template's m_sigilZoneInfoList: the first zone whose m_maximumLevel is at least the level of the
  *   player who starts the countdown (19, 39, ... 999 for the tiered gauntlets); the others go into that copy. A rematch
@@ -72,7 +74,7 @@
  *
  * Created by: Claude
  * Version: KALI 1.0
- * Last Updated: 10/23/2026
+ * Last Updated: 12/18/2026
  */
 
 using System;
@@ -173,10 +175,15 @@ internal static class HouseGauntlets {
         [1346015] = (40f, 8f, 1f, 0f),     // DD_PA01_Fountain, Tanglewood Terror: on the round white platform before the fountain
     };
 
-    // The Skeleton Key one-shots and the rematches: by model.
+    // The Skeleton Key one-shots and the rematches: by model. Round 13: the pedestals placed by hand in the game
+    // (Rattlebones 040 and 100) stand 172 to the side with the arc turned -90 degrees, like nearly every gauntlet set by hand.
     private static readonly (string Model, float Distance, float Height, float Scale)[] s_tunedModels = [
-        ("SP_UltraDungeon_", 40f, 8f, 0.6f), ("SP_Rematch", 40f, 8f, 0.6f), ("SP_OneShot_", 40f, 8f, 0.6f),
+        ("SP_UltraDungeon_", 172f, 12f, 0.6f), ("SP_Rematch", 172f, 12f, 0.6f), ("SP_OneShot_", 172f, 12f, 0.6f),
     ];
+
+    // Round 13: 13 of the 15 gauntlets placed by hand in the game face a quarter turn from their yaw (their sigil turned
+    // -90 degrees), so a gauntlet with no place of its own gets that turn too. The tuned ones above keep their own.
+    private const float DefaultTurn = -90f;
 
     private static (float Distance, float Height, float Scale, float Turn)? TunedOf(uint templateId) {
         if (s_tuned.TryGetValue(templateId, out var tuned)) {
@@ -186,7 +193,7 @@ internal static class HouseGauntlets {
         var model = ModelOf(templateId);
         foreach (var (name, distance, height, scale) in s_tunedModels) {
             if (model.Contains(name, StringComparison.OrdinalIgnoreCase)) {
-                return (distance, height, scale, 0f);
+                return (distance, height, scale, DefaultTurn);
             }
         }
 
@@ -387,7 +394,7 @@ internal static class HouseGauntlets {
         => CoreObjectFactory.GetCoreTemplate(templateId) is WizItemTemplate template ? template.m_objectName.ToString() : "?";
 
     // The code's own turn of a gauntlet's pad, in degrees from its yaw (a model whose front is not along its yaw).
-    private static float DefaultTurnOf(uint templateId) => TunedOf(templateId)?.Turn ?? 0f;
+    private static float DefaultTurnOf(uint templateId) => TunedOf(templateId)?.Turn ?? DefaultTurn;
 
     /// <summary>
     /// How far the front of a gauntlet's model is from where it stands.
@@ -431,7 +438,7 @@ internal static class HouseGauntlets {
             : "";
 
     private static string KeyOf(ulong lotGid, HouseGauntlet gauntlet)
-        => $"HouseGauntlet/{lotGid}/{gauntlet.ItemId}/{gauntlet.TemplateId}/{gauntlet.Position.X:0.#}/{gauntlet.Position.Y:0.#}/{gauntlet.Position.Z:0.#}/{gauntlet.Yaw:0.###}/{FrontOf(gauntlet.TemplateId)}/{LookOf(gauntlet.TemplateId)}/{s_angle}/{DefaultTurnOf(gauntlet.TemplateId)}/{GauntletSigils.Of(gauntlet.TemplateId)?.Signature ?? "code"}/v12";
+        => $"HouseGauntlet/{lotGid}/{gauntlet.ItemId}/{gauntlet.TemplateId}/{gauntlet.Position.X:0.#}/{gauntlet.Position.Y:0.#}/{gauntlet.Position.Z:0.#}/{gauntlet.Yaw:0.###}/{FrontOf(gauntlet.TemplateId)}/{LookOf(gauntlet.TemplateId)}/{s_angle}/{DefaultTurnOf(gauntlet.TemplateId)}/{GauntletSigils.Of(gauntlet.TemplateId)?.Signature ?? "code"}/v13";
 
     private static ulong PadIdOf(ulong lotGid, HouseGauntlet gauntlet) => ZoneObjects.RuntimeIdOf(KeyOf(lotGid, gauntlet));
 

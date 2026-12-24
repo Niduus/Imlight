@@ -29,13 +29,16 @@
  * GauntletSigils.Change(701493, "Winterbane", s => s.Height = 40);
  *
  * NOTE:
+ * - Every server also gets the places set by hand for the gauntlets that were checked in the game
+ *   (spiraldb-extra/Housing/gauntlet-sigils.json, shipped with Imlight). The server's own file beats them, template by
+ *   template, and the .sigil command starts from them, so a gauntlet nobody tuned on this server still gets a good place.
  * - The file is read again whenever it changes (the Manager's Reset buttons edit it), and Version moves then.
  * - OffsetX/OffsetY are in the gauntlet's own frame (so they turn with it): X along its front, Y to its side. Turn is the
  *   arc's facing in degrees from the gauntlet's yaw. A value left out (null) keeps the default.
  *
  * Created by: Claude
  * Version: KALI 1.0
- * Last Updated: 10/24/2026
+ * Last Updated: 12/18/2026
  */
 
 using System;
@@ -110,11 +113,14 @@ internal static class GauntletSigils {
         }
     }
 
-    /// <summary>The hand-set sigil of a template, or <c>null</c> when none is saved.</summary>
+    /// <summary>
+    /// The hand-set sigil of a template: this server's own (gauntlet-sigils.json) first, then the one shipped with Imlight,
+    /// or <c>null</c> when neither has it.
+    /// </summary>
     internal static GauntletSigilSetting Of(uint templateId) {
         Refresh();
         lock (s_lock) {
-            return s_current.TryGetValue(templateId, out var set) ? set : null;
+            return s_current.TryGetValue(templateId, out var set) ? set : Shipped(templateId);
         }
     }
 
@@ -130,7 +136,8 @@ internal static class GauntletSigils {
     internal static GauntletSigilSetting Change(uint templateId, string name, Action<GauntletSigilSetting> change) {
         Refresh(force: true);
         lock (s_lock) {
-            var set = s_current.TryGetValue(templateId, out var old) ? old.Copy() : new GauntletSigilSetting();
+            // A first change starts from the shipped place, so a nudge moves that place instead of the code's guess.
+            var set = s_current.TryGetValue(templateId, out var old) ? old.Copy() : Shipped(templateId)?.Copy() ?? new GauntletSigilSetting();
             change(set);
             set.Name = name ?? set.Name;
             set.Updated = DateTime.Now.ToString("yyyy-MM-dd HH:mm", CultureInfo.InvariantCulture);
@@ -147,7 +154,7 @@ internal static class GauntletSigils {
         }
     }
 
-    /// <summary>Forgets the hand-set sigil of a template, so it goes back to the defaults.</summary>
+    /// <summary>Forgets this server's hand-set sigil of a template, so it goes back to the shipped place or the defaults.</summary>
     internal static bool Remove(uint templateId) {
         Refresh(force: true);
         lock (s_lock) {
@@ -161,6 +168,34 @@ internal static class GauntletSigils {
 
             return true;
         }
+    }
+
+    private static string ShippedPath => Path.Combine(Imlight.CoreLib.WizardData.SpiralDB.ExtraPath, "Housing", FILE);
+
+    private static Dictionary<uint, GauntletSigilSetting> s_shipped;
+
+    // The places shipped with Imlight, read once; empty when the file is missing or cannot be read.
+    private static GauntletSigilSetting Shipped(uint templateId) {
+        if (s_shipped is null) {
+            var read = new Dictionary<uint, GauntletSigilSetting>();
+            try {
+                if (File.Exists(ShippedPath)) {
+                    foreach (var (key, value) in JsonSerializer.Deserialize<Dictionary<string, GauntletSigilSetting>>(File.ReadAllText(ShippedPath), s_options) ?? []) {
+                        if (value is not null && uint.TryParse(key, NumberStyles.None, CultureInfo.InvariantCulture, out var id)) {
+                            read[id] = value;
+                        }
+                    }
+                }
+
+                Logger.Information("Gauntlet: {Count} sigil place(s) shipped with Imlight.", Logger.Args(read.Count));
+            } catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or JsonException or NotSupportedException) {
+                Logger.Warning("Gauntlet: the shipped sigil places could not be read: {Reason}", Logger.Args(ex.Message));
+            }
+
+            s_shipped = read;
+        }
+
+        return s_shipped.TryGetValue(templateId, out var set) ? set : null;
     }
 
     private static void Save(Dictionary<uint, GauntletSigilSetting> next) {
