@@ -23,6 +23,10 @@ on:
       version:
         description: 'Version to release, e.g. 1.2.3'
         required: true
+      hellhound:
+        description: 'Hellhound version to publish with it, e.g. 1.0 (leave empty for none)'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -57,6 +61,9 @@ jobs:
           $version = $version.TrimStart('v')
           "version=$version" >> $env:GITHUB_OUTPUT
           "tag=v$version" >> $env:GITHUB_OUTPUT
+          $hellhound = if ("${{ github.event_name }}" -eq "workflow_dispatch") { "${{ inputs.hellhound }}".Trim().TrimStart('v') } else { "" }
+          if ($hellhound -and $hellhound -notmatch '^\d+\.\d+$') { throw "Hellhound version must look like 1.0, not '$hellhound'." }
+          "hellhound=$hellhound" >> $env:GITHUB_OUTPUT
 
       - name: Build the launcher
         shell: pwsh
@@ -104,6 +111,21 @@ jobs:
             -p:PublishSingleFile=true -p:Version=${{ steps.version.outputs.version }} -p:ImlightEdition=Manager `
             -p:SourceRevisionId=${{ github.sha }} -o out/manager
           Copy-Item out/manager/ImlightManager.exe release/
+
+      - name: Build Hellhound.exe
+        # Only when a Hellhound version is given. Built from the same code and type dump as ImlightManager.exe, and kept
+        # out of release/ so it is attached to its own release, not to this one.
+        if: steps.version.outputs.hellhound != ''
+        shell: pwsh
+        run: |
+          dotnet publish src/Imlight.Setup/Imlight.Setup.csproj -c Release -r win-x64 --self-contained true `
+            -p:PublishSingleFile=true -p:Version=${{ steps.version.outputs.hellhound }} -p:ImlightEdition=Hellhound `
+            -p:SourceRevisionId=${{ github.sha }} -o out/hellhound
+          New-Item -ItemType Directory -Force hellhound-release | Out-Null
+          Copy-Item out/hellhound/Hellhound.exe hellhound-release/
+          Copy-Item LICENSE hellhound-release/LICENSE.txt
+          # Imcodec's BSD license asks that its notice ships with every built copy.
+          Copy-Item submodule/Imcodec/LICENSE hellhound-release/Imcodec-LICENSE.txt
 
       - name: Add the generator inputs
         if: env.GENERATOR_INPUTS != ''
@@ -171,4 +193,24 @@ jobs:
           # From a file: a long list of notes passed on the command line is too long for Windows (v0.10.858 failed so).
           $notesFile = Join-Path $env:RUNNER_TEMP 'release-notes.md'
           Set-Content -Path $notesFile -Value $notes -Encoding utf8NoBOM
-          gh release create $tag (Get-ChildItem release/*).FullName --title $tag --notes-file $notesFile --target "${{ github.sha }}"
+          $hellhound = "${{ steps.version.outputs.hellhound }}"
+          $hellhoundTag = "hellhound-v$hellhound"
+          if ($hellhound) {
+            # Both or neither: Hellhound goes up first as a draft, so if anything fails before this version is out,
+            # nothing is public.
+            gh release create $hellhoundTag (Get-ChildItem hellhound-release/*).FullName --title "Hellhound v$hellhound" `
+              --notes-file .github/hellhound-release.md --target "${{ github.sha }}" --draft
+            if ($LASTEXITCODE -ne 0) { throw "Could not make the Hellhound release." }
+          }
+          gh release create $tag (Get-ChildItem release/*).FullName --title $tag --notes-file $notesFile --target "${{ github.sha }}" --latest
+          if ($LASTEXITCODE -ne 0) {
+            if ($hellhound) { gh release delete $hellhoundTag --yes --cleanup-tag }
+            throw "Could not make the release."
+          }
+          if ($hellhound) {
+            # Never the latest release: the app's own updater reads the latest release, which must stay this version.
+            gh release edit $hellhoundTag --draft=false --latest=false
+            if ($LASTEXITCODE -ne 0) { throw "The Hellhound release is still a draft: publish it by hand, not as the latest." }
+            $latest = gh api "repos/${{ github.repository }}/releases/latest" --jq .tag_name
+            if ($latest -ne $tag) { throw "The latest release is $latest, not $tag: set $tag as the latest by hand." }
+          }

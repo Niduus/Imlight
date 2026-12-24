@@ -4,11 +4,14 @@
 
 <h3 align="center">Your own private wizard adventure server. One app, one click.</h3>
 
+<p align="center"><sub>This page is home to two apps by Niduus: <b>Ahziael</b>, the server app, and <b>Hellhound</b>, the bots' app.</sub></p>
+
 <p align="center">
   <a href="https://github.com/Niduus/Imlight/releases/latest"><b>Download</b></a> ·
   <a href="#get-started">Get started</a> ·
   <a href="#whats-in-the-app">The app</a> ·
   <a href="#whats-in-the-game">The game</a> ·
+  <a href="#hellhound">Hellhound</a> ·
   <a href="#for-developers">Developers</a> ·
   <a href="https://discord.gg/FtVU6dEerP"><b>Discord</b></a>
 </p>
@@ -47,6 +50,17 @@ It's built on [Imlight](https://github.com/Revive101/Imlight), the open source s
 - **Private servers only.** It refuses to connect to the official game.
 - **Nothing to set up by hand.** No code, no command line, no config files.
 
+## One page, two apps
+
+This page is now shared by two apps that work together. Both are made by Niduus and come out here, on the [releases page](https://github.com/Niduus/Imlight/releases).
+
+| App | What it is | Download |
+|---|---|---|
+| **Ahziael** | The server app: it sets up, runs and updates your own server, and opens the game on it. Start here. | `ImlightManager.exe` from the [latest version](https://github.com/Niduus/Imlight/releases/latest) |
+| **Hellhound** | The bots' app: computer-played wizards that quest and battle on your server, and everything you need to watch and run them. Optional. | `Hellhound.exe` from the [Hellhound releases](https://github.com/Niduus/Imlight/releases?q=hellhound&expanded=true) |
+
+You only need Ahziael to play. Hellhound is an extra you can add any time.
+
 
 ## Get started
 
@@ -55,6 +69,8 @@ You need a Windows PC with **the game installed** and opened at least once.
 1. Download **`ImlightManager.exe`** from the [latest version](https://github.com/Niduus/Imlight/releases/latest).
 2. Open it. The first setup takes a few minutes. It finds your game, builds your server, asks you to make an admin account, and puts an **Ahziael** shortcut on your desktop.
 3. Open **Ahziael** and press **Play**.
+
+Want the bots too? Download **`Hellhound.exe`** (see [Hellhound](#hellhound)) and open it next to Ahziael.
 
 Ahziael updates itself each time it opens, and keeps your settings, accounts and characters. To remove it, uninstall it from **Windows Settings > Apps**. It asks before deleting any characters, and never touches your game install.
 
@@ -90,6 +106,16 @@ Almost every setting takes effect right away, with no restart.
 | **Commands** | Dozens of chat commands. Type `.help` to list them, or `.tp` and a place's name (even part of it) to go there. |
 
 <sub>Some content comes from data the game doesn't include, like quests, drops and shop lists. It's filled in from <a href="https://github.com/Revive101/spiraldb">SpiralDB</a> and this repository's <a href="data">data folder</a>, so a few areas may still be missing pieces.</sub>
+
+## Hellhound
+
+**Hellhound** is the bots' own app, created by **Niduus**. Bots are wizards played by the server itself: they quest through the story, fight, and learn as they go. Everything to do with them lives in Hellhound, so Ahziael stays light for everyone who just wants to play.
+
+- See every bot on your server live: where it is, its quests, its map and its battle hand.
+- Switch each bot on or off, and change their settings and commands.
+- Watch what the bots have learned, live, with no new download.
+
+To start, set up Ahziael first, then download **`Hellhound.exe`** from the [Hellhound releases](https://github.com/Niduus/Imlight/releases?q=hellhound&expanded=true) and open it. It finds your Ahziael server by itself and updates itself from this page.
 
 ## Playing with friends
 
@@ -173,6 +199,7 @@ Ahziael stands on the work of a lot of people. Thank you all.
 
 | Who | For |
 |---|---|
+| **Niduus** | Ahziael and Hellhound |
 | **Revive101 team** | [Imlight](https://github.com/Revive101/Imlight), the server this project is built on, and [SpiralDB](https://github.com/Revive101/spiraldb), its world data |
 | **Phill** | [Aurorium](https://github.com/Revive101/Aurorium), the open source patch server |
 | **Jooty** | [Imcodec](https://github.com/Jooty/Imcodec), which reads the game's file formats |
@@ -185,4 +212,4 @@ Ahziael stands on the work of a lot of people. Thank you all.
 
 ## License
 
-Like Imlight, Ahziael is licensed under the [GNU Affero General Public License v3.0](LICENSE).
+Like Imlight, Ahziael and Hellhound are licensed under the [GNU Affero General Public License v3.0](LICENSE).
