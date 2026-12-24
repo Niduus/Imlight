@@ -233,7 +233,7 @@ internal static class VanillaTrainers {
         => need.Class == "SecondarySchool" && !need.Not ? need.School
          : need.Items?.Select(FindSecondary).FirstOrDefault(s => s is not null);
 
-    private static HashSet<string> KnownNames(Wizard wizard) {
+    internal static HashSet<string> KnownNames(Wizard wizard) {
         var names = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         foreach (var id in wizard.SpellbookBehavior.LearnedSpellTemplateIds ?? []) {
             if (CoreObjectFactory.GetCoreTemplate(id) is SpellTemplate known && (string) known.m_name is { Length: > 0 } name) {
