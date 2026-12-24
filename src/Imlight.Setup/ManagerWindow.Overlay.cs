@@ -54,6 +54,7 @@ internal sealed partial class ManagerWindow {
 
     // The whole overlay on or off on this PC.
     private readonly ToggleSwitch _ovOn = new() { OnContent = "On", OffContent = "Off" };
+    private readonly ToggleSwitch _ovCredit = new() { OnContent = "Shown", OffContent = "Hidden" };
 
     // The server's rule.
     private readonly ToggleSwitch _ovRequired = new() { OnContent = "On", OffContent = "Off" };
@@ -74,6 +75,11 @@ internal sealed partial class ManagerWindow {
             var on = !OverlayHost.IsTurnedOff(_manager.InstallFolder);
             if (_ovOn.IsChecked != on) {
                 _ovOn.IsChecked = on;
+            }
+
+            var shown = !OverlayHost.IsCreditHidden(_manager.InstallFolder);
+            if (_ovCredit.IsChecked != shown) {
+                _ovCredit.IsChecked = shown;
             }
         };
         _ovTimer.Start();
@@ -135,6 +141,25 @@ internal sealed partial class ManagerWindow {
                   + (OverlayHost.ServerRequires ? " The server you play on requires the overlay, so it will disconnect you after a few seconds while it is off." : ""));
         };
 
+        // The Ahziael line: shown (the start) or hidden, right away, no restart. The rest of the overlay stays.
+        _ovCredit.IsChecked = !OverlayHost.IsCreditHidden(_manager.InstallFolder);
+        _ovCredit.IsCheckedChanged += (_, _) => {
+            var shown = _ovCredit.IsChecked == true;
+            if (shown == !OverlayHost.IsCreditHidden(_manager.InstallFolder)) {
+                return;
+            }
+
+            if (!OverlayHost.SetCreditHidden(!shown)) {
+                Say("Couldn't save the Ahziael line switch (the install folder can't be written to just now). Try again in a moment.", isError: true);
+                _ovCredit.IsChecked = !shown;
+
+                return;
+            }
+
+            _ovEditorPage.Refresh();
+            Say(shown ? "The Ahziael line shows on the game again." : "The Ahziael line is hidden on the game. Everything else on the overlay still shows.");
+        };
+
         // The server's switch.
         _ovRequired.IsEnabled = false;
         _ovRequired.IsCheckedChanged += async (_, _) => {
@@ -160,6 +185,10 @@ internal sealed partial class ManagerWindow {
                     "(no Ahziael line, no buttons, no add-ons, no sparkle button) and the overlay keeps no link to the server. " +
                     "Works right away, no restart, and Ahziael Overlay on its own follows it too. A server that requires the overlay " +
                     "disconnects you while it is off."),
+                SwitchRow("Ahziael line", _ovCredit,
+                    "Shown (the start): the \"Ahziael made by Niduus | version\" words sit in the game's bottom-left corner. " +
+                    "Hidden: those words go, and everything else on the overlay still shows. Works right away, no restart, " +
+                    "and Ahziael Overlay on its own follows it too."),
                 _ovEditorPage.EnabledRow(),
                 _ovStatus,
                 WithHint(Row(Action(Plain("Start the overlay on its own"), StartStandaloneOverlayAsync)),
@@ -1418,6 +1447,13 @@ internal sealed partial class ManagerWindow {
 
             // The add-ons' ticks follow what is on the overlay (added, removed, the other part picked, or changed on the game).
             ShowAddons();
+        }
+
+        /// <summary>Draws the picture again (when a switch outside the design changed what shows), once it is drawn at all.</summary>
+        internal void Refresh() {
+            if (_ovPreview.Child is not null) {
+                RenderOverlayPreview();
+            }
         }
 
         private void RenderOverlayPreview() {

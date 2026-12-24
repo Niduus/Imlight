@@ -231,6 +231,68 @@ internal static class OverlayHost {
         return true;
     }
 
+    /// <summary>
+    /// The file whose being there hides the Ahziael line (the "Ahziael made by Niduus | version" words) on the overlay, while
+    /// everything else on it still shows. A file in the install like <see cref="OFF_FILE"/>, so both copies follow it.
+    /// </summary>
+    internal const string CREDIT_OFF_FILE = "overlay-credit-off.txt";
+
+    private static bool s_creditHidden;
+    private static DateTime s_creditChecked = DateTime.MinValue;
+
+    /// <summary>True while the Ahziael line is hidden on the overlay (looked at again at most once a second).</summary>
+    internal static bool CreditHidden {
+        get {
+            if (DateTime.UtcNow - s_creditChecked > TimeSpan.FromSeconds(1)) {
+                s_creditChecked = DateTime.UtcNow;
+                s_creditHidden = IsCreditHidden(s_installFolder);
+            }
+
+            return s_creditHidden;
+        }
+    }
+
+    /// <summary>True when the Ahziael line is hidden in this install (read from the file, for a page that just opened).</summary>
+    internal static bool IsCreditHidden(string installFolder) {
+        try {
+            return installFolder.Length > 0 && File.Exists(Path.Combine(installFolder, CREDIT_OFF_FILE));
+        }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) {
+            return false;
+        }
+    }
+
+    /// <summary>
+    /// Hides the Ahziael line or shows it again, right away and without a restart. Returns false when the setting couldn't
+    /// be saved.
+    /// </summary>
+    internal static bool SetCreditHidden(bool hidden) {
+        if (s_installFolder.Length == 0) {
+            return false;
+        }
+
+        var path = Path.Combine(s_installFolder, CREDIT_OFF_FILE);
+        try {
+            if (hidden) {
+                File.WriteAllText(path, "The Ahziael line on the game overlay is hidden (Play > Overlay). Delete this file, or turn it back on there, to show it again.\r\n");
+            }
+            else if (File.Exists(path)) {
+                File.Delete(path);
+            }
+        }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) {
+            Log($"Overlay: couldn't save the Ahziael line switch: {ex.Message}");
+
+            return false;
+        }
+
+        s_creditChecked = DateTime.UtcNow;
+        s_creditHidden = hidden;
+        s_designVersion++;
+
+        return true;
+    }
+
     // Turned off: every overlay window goes, the other copy is let draw nothing either (it reads the same file), the
     // server link closes and the game windows are no longer watched.
     private static void GoQuiet() {
@@ -617,6 +679,12 @@ internal static class OverlayHost {
 
         Link.Load(s_installFolder);
         LoadFromServer();
+        // The Ahziael line hidden or shown again (here or from the other copy): draw again.
+        var creditWasHidden = s_creditHidden;
+        if (CreditHidden != creditWasHidden) {
+            s_designVersion++;
+        }
+
         var off = IsTurnedOff(s_installFolder);
         if (off != s_off) {
             s_off = off;

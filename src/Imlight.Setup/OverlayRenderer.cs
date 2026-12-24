@@ -43,7 +43,7 @@ internal static class OverlayRenderer {
     /// The whole overlay, filling a game window of this size (in device-independent pixels), in three parts: the Ahziael
     /// line, then the server's texts and boxes (<paramref name="server"/>), then the player's own. Each part is placed
     /// around the ones before it and drawn under them, so the player's never cover the server's and nothing covers the
-    /// Ahziael line.
+    /// Ahziael line. The Ahziael line is left out while it is hidden (<see cref="OverlayHost.CreditHidden"/>).
     /// </summary>
     internal static Control Build(OverlayDesign design, Words words, OverlayElement? highlight = null, bool showMine = true,
         IReadOnlyList<OverlayElement>? server = null, long window = 0) {
@@ -63,9 +63,12 @@ internal static class OverlayRenderer {
             words, highlight, OverlayPanel.CLIENT, window);
 
         Add(panel, server ?? [], words, highlight, OverlayPanel.SERVER, window);
-        var credit = Element(design.Credit, words, design.Credit == highlight, OverlayDesign.CreditLine(words.Version));
-        credit.Classes.Add(OverlayPanel.CREDIT);
-        panel.Children.Add(credit);
+        // The Ahziael line, unless it is hidden (Play > Overlay > Ahziael line).
+        if (!OverlayHost.CreditHidden) {
+            var credit = Element(design.Credit, words, design.Credit == highlight, OverlayDesign.CreditLine(words.Version));
+            credit.Classes.Add(OverlayPanel.CREDIT);
+            panel.Children.Add(credit);
+        }
         if (window != 0) {
             AddMapButtons(panel, window, e => e.IsMinimap, window, "");
             // Ultimus's own minimap gets the same full screen and zoom buttons, unless another map is full screen over it. The
