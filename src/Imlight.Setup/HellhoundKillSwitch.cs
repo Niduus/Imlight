@@ -48,6 +48,9 @@ internal static class HellhoundKillSwitch {
             : (false, "the switch says on = false (" + what + ")");
     }
 
+    /// <summary>When a Hive Mind file was signed, or null when it is not there, not signed by Niduus, or changed.</summary>
+    internal static DateTime? Made(string path) => Open(path, out _, out _, out var made) ? made : null;
+
     /// <summary>Niduus's signature over manifest.json, then every signed file against its SHA-256 (as BotHive.Open).</summary>
     private static bool Open(string path, out string what, out Dictionary<string, byte[]> signed, out DateTime made) {
         signed = new Dictionary<string, byte[]>(StringComparer.Ordinal);
