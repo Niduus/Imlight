@@ -4,11 +4,11 @@
 - Post: https://discord.com/channels/1576117907186782278/1576670322219028661
 - Started by: ANON1
 - Created: 2026-11-29T18:44:57.935Z
-- Tags: NPC, Not Fixed, Quests
-- Status: open
+- Tags: NPC, Fixed, Quests
+- Status: no longer tagged
 - Messages: 2, attachments: 10
 - GitHub issue: https://github.com/Niduus/Imlight/issues/1786
-- Saved: 2026-12-09T01:02:18.314Z
+- Saved: 2026-12-24T03:54:11.431Z
 
 ## Opening post
 **ANON1** · 2026-11-29T18:44:57.935Z

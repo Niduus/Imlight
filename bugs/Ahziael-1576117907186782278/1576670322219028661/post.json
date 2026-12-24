@@ -11,19 +11,19 @@
   "createdAt": "2026-11-29T18:44:57.935Z",
   "tags": [
     "NPC",
-    "Not Fixed",
+    "Fixed",
     "Quests"
   ],
-  "collected": true,
+  "collected": false,
   "issue": {
     "repo": "Niduus/Imlight",
     "number": 1786,
     "url": "https://github.com/Niduus/Imlight/issues/1786",
-    "state": "open"
+    "state": "closed"
   },
-  "archived": false,
-  "locked": false,
-  "syncedAt": "2026-12-09T01:02:18.314Z",
+  "archived": true,
+  "locked": true,
+  "syncedAt": "2026-12-24T03:54:11.431Z",
   "messages": [
     {
       "id": "1576670322219028661",
@@ -42,7 +42,7 @@
           "size": 927708,
           "isImage": true,
           "file": "1576670322219028661-1.jpg",
-          "pushed": false
+          "pushed": true
         },
         {
           "id": "1576670323489898696",
@@ -51,7 +51,7 @@
           "size": 1213048,
           "isImage": true,
           "file": "1576670322219028661-2.jpg",
-          "pushed": false
+          "pushed": true
         },
         {
           "id": "1576670323875512451",
@@ -60,7 +60,7 @@
           "size": 1223425,
           "isImage": true,
           "file": "1576670322219028661-3.jpg",
-          "pushed": false
+          "pushed": true
         },
         {
           "id": "1576670324504924160",
@@ -69,7 +69,7 @@
           "size": 1217717,
           "isImage": true,
           "file": "1576670322219028661-4.jpg",
-          "pushed": false
+          "pushed": true
         },
         {
           "id": "1576670325037473923",
@@ -78,7 +78,7 @@
           "size": 1220173,
           "isImage": true,
           "file": "1576670322219028661-5.jpg",
-          "pushed": false
+          "pushed": true
         },
         {
           "id": "1576670325599379476",
@@ -87,7 +87,7 @@
           "size": 1221465,
           "isImage": true,
           "file": "1576670322219028661-6.jpg",
-          "pushed": false
+          "pushed": true
         },
         {
           "id": "1576670326010683614",
@@ -96,7 +96,7 @@
           "size": 1242210,
           "isImage": true,
           "file": "1576670322219028661-7.jpg",
-          "pushed": false
+          "pushed": true
         },
         {
           "id": "1576670326526312689",
@@ -105,7 +105,7 @@
           "size": 1231398,
           "isImage": true,
           "file": "1576670322219028661-8.jpg",
-          "pushed": false
+          "pushed": true
         },
         {
           "id": "1576670327038152855",
@@ -114,7 +114,7 @@
           "size": 1049625,
           "isImage": true,
           "file": "1576670322219028661-9.jpg",
-          "pushed": false
+          "pushed": true
         },
         {
           "id": "1576670327465975899",
@@ -123,7 +123,7 @@
           "size": 1109723,
           "isImage": true,
           "file": "1576670322219028661-10.jpg",
-          "pushed": false
+          "pushed": true
         }
       ]
     },
@@ -138,5 +138,8 @@
       "embeds": [],
       "attachments": []
     }
-  ]
+  ],
+  "pushedAt": "2026-12-09T01:02:29.933Z",
+  "pushedRepo": "Niduus/Imlight#v2",
+  "fixedByIssue": true
 }
