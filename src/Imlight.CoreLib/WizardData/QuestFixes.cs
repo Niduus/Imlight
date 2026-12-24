@@ -5,6 +5,8 @@
  *    ("Underway"), what an NPC says when you walk in somewhere or use something (a step's "Completion"), or a quest
  *    offer that holds the quest before's lines ("replace": true swaps the whole dialog for these lines).
  *  - count: how many creatures a defeat step needs, where the game asks for a different number.
+ *  - proximityTag: the place (zone volume) a "go to" step finishes at, where the capture left it out and the step
+ *    finished somewhere else instead (VolumeComponent finishes it when the wizard walks into that volume).
  * Lines are written in English; QuestTextKeys gives them the game's own keys right after.
  */
 
@@ -31,7 +33,7 @@ public static class QuestFixes {
 
     // Tally: the text key the step's target is named by (its tally text), where the capture names the wrong thing.
     private sealed record Entry(string Quest, string Goal, string Tag, bool Replace, List<Line> Lines, int Count,
-        List<Mod> Start = null, string Tally = null);
+        List<Mod> Start = null, string Tally = null, string ProximityTag = null);
 
     private static readonly JsonSerializerOptions s_options = new() {
         PropertyNameCaseInsensitive = true,
@@ -52,7 +54,7 @@ public static class QuestFixes {
                 .GroupBy(q => (string) q.m_questName, StringComparer.OrdinalIgnoreCase)
                 .ToDictionary(g => g.Key, g => g.First(), StringComparer.OrdinalIgnoreCase);
 
-            int lines = 0, counts = 0, mods = 0, tallies = 0;
+            int lines = 0, counts = 0, mods = 0, tallies = 0, places = 0;
             foreach (var entry in entries) {
                 if (entry?.Quest is null || !byName.TryGetValue(entry.Quest, out var quest)) {
                     continue;
@@ -84,6 +86,16 @@ public static class QuestFixes {
                         tallies++;
                     }
 
+                    if (!string.IsNullOrEmpty(entry.ProximityTag)) {
+                        if (goal is WaypointGoalTemplate waypoint) {
+                            waypoint.m_proximityTag = entry.ProximityTag;
+                            places++;
+                        } else {
+                            Logger.Warning("Quest fixes: quest '{0}' step '{1}' is not a go-to step, so it has no place to set.",
+                                Logger.Args(entry.Quest, entry.Goal ?? ""));
+                        }
+                    }
+
                     if (entry.Lines is { Count: > 0 } && !string.IsNullOrEmpty(entry.Tag)) {
                         lines += AddLines(quest, goal, entry);
                     }
@@ -96,8 +108,8 @@ public static class QuestFixes {
                 }
             }
 
-            Logger.Information("Quest fixes: {0} dialog lines, {1} defeat counts, {2} quest-start dynamods and {3} step names set to the game's own.",
-                Logger.Args(lines, counts, mods, tallies));
+            Logger.Information("Quest fixes: {0} dialog lines, {1} defeat counts, {2} quest-start dynamods, {3} step names and {4} step places set to the game's own.",
+                Logger.Args(lines, counts, mods, tallies, places));
         } catch (Exception ex) {
             Logger.Warning("Quest fixes could not be applied: {0}", Logger.Args(ex.Message));
         }
