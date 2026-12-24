@@ -315,8 +315,7 @@ internal sealed class InteractObjectStateComponent(ZoneEntity entity)
             return false;
         }
 
-        var fire = $"{objectName}.{enterState}.EnterState";
-        if (Zone.TriggersByName?.Values.Any(t => t?.m_fireEvents?.Any(e => e == fire) == true) != true) {
+        if (!ZoneListensTo(option, objectName, enterState)) {
             return false;
         }
 
@@ -329,6 +328,63 @@ internal sealed class InteractObjectStateComponent(ZoneEntity entity)
         }
 
         return true;
+    }
+
+    /// <summary>
+    /// Whether one of the zone's triggers answers this option: it fires on the state the option puts the object in, on
+    /// the event the option posts, or it needs the object in that state. The Great Spyre's crystal stand is a piece of
+    /// several Dragonspyre quests, but on the upper floor its own option (UpperInteract) is the floor's switch: the
+    /// trigger "TriggerDoorOpener" fires on that event and needs the stand UpGreen, and then opens the locked door to
+    /// Malistaire's Lair. Only the first kind was counted, so the stand showed no Press X there and the door never opened.
+    /// </summary>
+    private bool ZoneListensTo(InteractOptionTemplate option, string objectName, string enterState) {
+        if (Zone.TriggersByName is not { Count: > 0 } triggers) {
+            return false;
+        }
+
+        var fire = $"{objectName}.{enterState}.EnterState";
+        // A quest step's own option (step tags) keeps to the first kind: its event is the step's, not the floor's.
+        var plain = !IsGoalOption(option);
+        var questEvent = plain ? (string) option.m_questEvent : null;
+        var names = new HashSet<string>(StringComparer.OrdinalIgnoreCase) { objectName };
+        names.Add(objectName.EndsWith(" instance", StringComparison.OrdinalIgnoreCase)
+            ? objectName[..^" instance".Length]
+            : objectName + " instance");
+
+        foreach (var trigger in triggers.Values) {
+            if (trigger is null) {
+                continue;
+            }
+
+            if (trigger.m_fireEvents?.Any(e => {
+                    var name = e.ToString();
+                    return name == fire || (!string.IsNullOrEmpty(questEvent) && name == questEvent);
+                }) == true) {
+                return true;
+            }
+
+            if (plain && NeedsState(trigger.m_requirements, names, enterState)) {
+                return true;
+            }
+        }
+
+        return false;
+    }
+
+    private static bool NeedsState(RequirementList list, ISet<string> names, string state) {
+        foreach (var requirement in list?.m_requirements ?? []) {
+            if (requirement is ReqTriggerObjectState { m_applyNOT: false } needs
+                && names.Contains(needs.m_triggerObjName.ToString())
+                && string.Equals(needs.m_triggerObjState.ToString(), state, StringComparison.OrdinalIgnoreCase)) {
+                return true;
+            }
+
+            if (requirement is RequirementList nested && NeedsState(nested, names, state)) {
+                return true;
+            }
+        }
+
+        return false;
     }
 
     /// <summary>

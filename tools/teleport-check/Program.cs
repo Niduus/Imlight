@@ -74,7 +74,7 @@ internal static class Program {
                         foreach (var o in ib.m_interactOptions ?? []) {
                             Console.WriteLine($"    option {o?.GetType().Name} event='{o?.m_questEvent}' tags={o?.m_goalTags?.Count}");
                             if (o is InteractStateOptionTemplate so) {
-                                Console.WriteLine($"      enterState='{so.m_enterState}' results={so.m_results?.m_results?.Count} reqs={string.Join(" ", so.m_requirements?.m_requirements?.Select(r => r?.GetType().Name) ?? [])}");
+                                Console.WriteLine($"      enterState='{so.m_enterState}' results={string.Join(",", so.m_results?.m_results?.Select(r => r?.GetType().Name + (r is ResTeleport rt ? "(" + rt.m_destinationZone + ")" : "")) ?? [])} visible={so.m_visibleState} reqs={string.Join(" ", so.m_requirements?.m_requirements?.Select(r => r?.GetType().Name) ?? [])}");
                             }
                         }
                     }
