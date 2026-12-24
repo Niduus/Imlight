@@ -581,7 +581,15 @@ internal sealed class InteractServiceMementoComponent(ZoneEntity entity)
             return;
         }
         foreach (var trainer in Entity.GetComponentsOfType<InteractTrainerComponent>()) {
-            trainer.ResetSpellOptions(wizard);
+            // After a lesson the training window stays open and shows what it is sent: a trainer with a shop or another
+            // choice (Farley's Housing Shop, the Tome of Fishing) sent only its "Spell List" choice, and the window went
+            // empty (page 1/0).
+            if (message.KeepSpellList) {
+                trainer.KeepShowingSpells(wizard);
+            }
+            else {
+                trainer.ResetSpellOptions(wizard, message.TalkClosed);
+            }
         }
 
         SendLeaveServiceRange(message.PlayerActor);

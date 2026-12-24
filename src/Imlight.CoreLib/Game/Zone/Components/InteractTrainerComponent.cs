@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -760,9 +761,12 @@ internal sealed class InteractTrainerComponent(ZoneEntity entity) : ZoneEntityCo
         || ((_isTradeTrainer || IsGardenTrainer || IsTome) && Entity.GetComponentsOfType<IServiceComponent>()
             .Any(c => c != this && (c.GetServiceOptions(wizard)?.Any() ?? false)));
 
-    // When each wizard was last sent the spell list right after finishing a quest goal here (ShowSpellsAfterGoal).
+    // When each wizard was last sent the spell list right after finishing a quest goal here (ShowSpellsAfterGoal). The
+    // spells are held until the talk closes: a 20 second hold ran out during Farley's longer talks, so the menu that came
+    // back after the talk had the quest step and the shop but no spells, and the list needed another talk (#1771).
+    // The time is only a backstop for a talk whose close never arrives.
     private readonly Dictionary<ulong, System.DateTime> _spellsAfterGoal = [];
-    private static readonly System.TimeSpan SPELLS_AFTER_GOAL_HOLD = System.TimeSpan.FromSeconds(20);
+    private static readonly System.TimeSpan SPELLS_AFTER_GOAL_HOLD = System.TimeSpan.FromMinutes(5);
 
     /// <summary>
     /// A teacher's talk goal (Lydia Greyrose's "WC-COMMONS-MAIN-002-ICE") ends with the game opening the training
@@ -793,10 +797,36 @@ internal sealed class InteractTrainerComponent(ZoneEntity entity) : ZoneEntityCo
         => wizard is not null
             && entity.GetComponentOfType<InteractTrainerComponent>()?._showingSpellOptions.Contains(wizard.CharId) == true;
 
-    internal void ResetSpellOptions(Wizard wizard) {
-        if (wizard is not null && !HoldsSpellsAfterGoal(wizard)) {
+    /// <summary>
+    /// Keeps a wizard on this trainer's spells after a lesson, while any are left to show them; with none left the
+    /// trainer's menu comes back instead.
+    /// </summary>
+    internal void KeepShowingSpells(Wizard wizard) {
+        if (wizard is null) {
+            return;
+        }
+
+        _showingSpellOptions.Add(wizard.CharId);
+        if (!(GetServiceOptions(wizard)?.Any() ?? false)) {
             _showingSpellOptions.Remove(wizard.CharId);
         }
+    }
+
+    internal void ResetSpellOptions(Wizard wizard, bool talkClosed = false) {
+        if (wizard is null) {
+            return;
+        }
+
+        // The talk that ended in the spells has closed: they stay this time, and the next refresh gives the menu back.
+        if (HoldsSpellsAfterGoal(wizard)) {
+            if (talkClosed) {
+                _spellsAfterGoal.Remove(wizard.CharId);
+            }
+
+            return;
+        }
+
+        _showingSpellOptions.Remove(wizard.CharId);
     }
 
     /// <summary>

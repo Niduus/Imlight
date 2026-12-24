@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -1743,6 +1744,15 @@ public class ZONE_102_PROTOCOL : IServerProtocol {
         public byte ServiceID { get; } = 102;
 
         public IActorRef PlayerActor;
+
+        /// <summary>
+        /// Sent after a spell is learned: a trainer keeps showing the player its spells instead of its "Spell List"
+        /// choice, because the game's training window is still open and shows what it is sent.
+        /// </summary>
+        public bool KeepSpellList;
+
+        /// <summary>Sent when the player closed a talk with the NPC (not a shop or the training window).</summary>
+        public bool TalkClosed;
 
     }
 
