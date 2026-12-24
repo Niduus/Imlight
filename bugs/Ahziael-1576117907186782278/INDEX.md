@@ -1,6 +1,6 @@
 # Bug posts tagged "Not Fixed"
 
-23 posts, collected by The Visitor from the bug forum, oldest first.
+22 posts, collected by The Visitor from the bug forum, oldest first.
 Each folder has post.md (the whole chat, pictures inline), post.json (same data) and files/ (pictures and other attachments).
 A post drops off this list when its tag is removed.
 
@@ -17,7 +17,6 @@ A post drops off this list when its tag is removed.
 | [1578324723861815306](1578324723861815306/post.md) | Maycast heal being sent on an oppponent | ANON1 | 2026-12-04 | 2 | 0 | open | [Niduus/Imlight#1777](https://github.com/Niduus/Imlight/issues/1777) |
 | [1578547673756082340](1578547673756082340/post.md) | game bugs in | ANON1 | 2026-12-04 | 7 | 6 | open | [Niduus/Imlight#1776](https://github.com/Niduus/Imlight/issues/1776) |
 | [1578761704899088494](1578761704899088494/post.md) | level potion | ANON1 | 2026-12-05 | 2 | 1 | open | [Niduus/Imlight#1775](https://github.com/Niduus/Imlight/issues/1775) |
-| [1578762314201698324](1578762314201698324/post.md) | Regarding the Merle Ambrose questline | ANON1 | 2026-12-05 | 0 | 2 | open | [Niduus/Imlight#1774](https://github.com/Niduus/Imlight/issues/1774) |
 | [1578859912186827015](1578859912186827015/post.md) | NPCs purchased from the marketplace for combat purposes | ANON1 | 2026-12-05 | 1 | 2 | open | [Niduus/Imlight#1773](https://github.com/Niduus/Imlight/issues/1773) |
 | [1578862021636784299](1578862021636784299/post.md) | Initial rank and ranks | ANON1 | 2026-12-05 | 0 | 1 | open | [Niduus/Imlight#1772](https://github.com/Niduus/Imlight/issues/1772) |
 | [1579845336833196102](1579845336833196102/post.md) | No dialogues? | ANON1 | 2026-12-08 | 4 | 0 | open | [Niduus/Imlight#1770](https://github.com/Niduus/Imlight/issues/1770) |
