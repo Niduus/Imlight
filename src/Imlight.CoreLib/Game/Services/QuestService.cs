@@ -2922,6 +2922,19 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
         || Imlight.CoreLib.Game.World.ZoneEncounters.IsEncounter(quest.m_questName);
 
     private void TryAutoStartQuests(Wizard wizard) {
+        // Quests only the game starts, once the wizard has what starts them (Advanced Placement after the Level 50 Elixir).
+        foreach (var name in GameStartedQuests.DueFor(wizard)) {
+            if (wizard.HasQuest(name)
+                || QuestOptions.IsOff(name)
+                || wizard.HasQuestRegistryValue(name, QUEST_COMPLETED_ENTRY)
+                || QuestTemplateCollection.GetQuestByName(name) is not { } gameStarted) {
+                continue;
+            }
+
+            Logger.Information("Quest '{0}' started by the game for {1}.", Logger.Args(name, wizard.CharId));
+            StartQuest(gameStarted, wizard);
+        }
+
         // Listed again after the Manager's Quest Editor changed quests (one may now start by itself).
         var autoStart = s_autoStartQuests;
         if (autoStart.Item1 != QuestOptions.Version || autoStart.Item2 is null) {
