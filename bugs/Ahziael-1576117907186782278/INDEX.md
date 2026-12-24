@@ -1,6 +1,6 @@
 # Bug posts tagged "Not Fixed"
 
-28 posts, collected by The Visitor from the bug forum, oldest first.
+27 posts, collected by The Visitor from the bug forum, oldest first.
 Each folder has post.md (the whole chat, pictures inline), post.json (same data) and files/ (pictures and other attachments).
 A post drops off this list when its tag is removed.
 
@@ -14,7 +14,6 @@ A post drops off this list when its tag is removed.
 | [1576689343706308849](1576689343706308849/post.md) | Box Bug | ANON1 | 2026-11-29 | 1 | 2 | open | [Niduus/Imlight#1783](https://github.com/Niduus/Imlight/issues/1783) |
 | [1577063586197676062](1577063586197676062/post.md) | Bugs Npc | ANON1 | 2026-11-30 | 0 | 2 | open | [Niduus/Imlight#1782](https://github.com/Niduus/Imlight/issues/1782) |
 | [1577116828671414292](1577116828671414292/post.md) | Teleporters in The Forum are mis-labeled | ANON1 | 2026-12-01 | 0 | 2 | open | [Niduus/Imlight#1781](https://github.com/Niduus/Imlight/issues/1781) |
-| [1577169028001173556](1577169028001173556/post.md) | Soft Locks in Malistaire's Dungeon | ANON1 | 2026-12-01 | 3 | 2 | open | [Niduus/Imlight#1780](https://github.com/Niduus/Imlight/issues/1780) |
 | [1577385011974508708](1577385011974508708/post.md) | quest door trigger | ANON1 | 2026-12-01 | 1 | 6 | open | [Niduus/Imlight#1779](https://github.com/Niduus/Imlight/issues/1779) |
 | [1578243086373486642](1578243086373486642/post.md) | Bug Report: Starting quest gets stuck on "Talk To Merle Ambrose in The Commons" | ANON1 | 2026-12-04 | 0 | 0 | closed | [Niduus/Imlight#1789](https://github.com/Niduus/Imlight/issues/1789) |
 | [1578264408113680394](1578264408113680394/post.md) | Unable to Talk to Lady Oriel | ANON1 | 2026-12-04 | 6 | 2 | open | [Niduus/Imlight#1778](https://github.com/Niduus/Imlight/issues/1778) |
@@ -33,4 +32,4 @@ A post drops off this list when its tag is removed.
 | [1580619802647593112](1580619802647593112/post.md) | Rattlebones dungeon bug | ANON1 | 2026-12-10 | 3 | 0 | open | [Niduus/Imlight#1796](https://github.com/Niduus/Imlight/issues/1796) |
 | [1580933538088362014](1580933538088362014/post.md) | Broken quests | ANON1 | 2026-12-11 | 22 | 2 | open | [Niduus/Imlight#1798](https://github.com/Niduus/Imlight/issues/1798) |
 | [1580976329778536478](1580976329778536478/post.md) | Bazaar Sell | ANON1 | 2026-12-11 | 7 | 2 | open | [Niduus/Imlight#1797](https://github.com/Niduus/Imlight/issues/1797) |
-| [1582570334966648832](1582570334966648832/post.md) | Reagents disappearing between zones | ANON1 | 2026-12-16 | 0 | 0 | open |  |
+| [1582570334966648832](1582570334966648832/post.md) | Reagents disappearing between zones | ANON1 | 2026-12-16 | 0 | 0 | open | [Niduus/Imlight#1815](https://github.com/Niduus/Imlight/issues/1815) |

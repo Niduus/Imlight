@@ -11,19 +11,19 @@
   "createdAt": "2026-12-01T03:46:38.659Z",
   "tags": [
     "Soft-Lock",
-    "Not Fixed",
+    "Fixed",
     "Quests"
   ],
-  "collected": true,
+  "collected": false,
   "issue": {
     "repo": "Niduus/Imlight",
     "number": 1780,
     "url": "https://github.com/Niduus/Imlight/issues/1780",
-    "state": "open"
+    "state": "closed"
   },
-  "archived": false,
-  "locked": false,
-  "syncedAt": "2026-12-09T01:01:43.961Z",
+  "archived": true,
+  "locked": true,
+  "syncedAt": "2026-12-24T03:54:05.364Z",
   "messages": [
     {
       "id": "1577169028001173556",
@@ -42,7 +42,7 @@
           "size": 3242610,
           "isImage": true,
           "file": "1577169028001173556-1.png",
-          "pushed": false
+          "pushed": true
         }
       ]
     },
@@ -85,9 +85,12 @@
           "size": 2505027,
           "isImage": true,
           "file": "1578224537898852392-1.png",
-          "pushed": false
+          "pushed": true
         }
       ]
     }
-  ]
+  ],
+  "pushedAt": "2026-12-09T01:01:48.703Z",
+  "pushedRepo": "Niduus/Imlight#v2",
+  "fixedByIssue": true
 }
