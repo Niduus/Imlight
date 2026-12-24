@@ -54,8 +54,8 @@ internal static partial class GameDownloadCheck {
         ("_Shared-WorldData.wad", "shared art"),
     ];
 
-    private const string MESSAGE_FIX = "Open Wizard101 from its own KingsIsle launcher once and let it finish downloading everything, " +
-        "then play here again.";
+    private const string MESSAGE_FIX = "Install the Steam version of Wizard101, open it once from Steam and let it finish downloading " +
+        "everything, then play here again. The regular KingsIsle launcher only downloads files as you play.";
 
     /// <summary>
     /// Plain-words problems found: the hosts file blocking KingsIsle's downloads, body and creature files missing,

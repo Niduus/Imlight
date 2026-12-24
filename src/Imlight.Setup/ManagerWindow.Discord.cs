@@ -26,7 +26,8 @@ namespace Imlight.Setup;
 
 /// <summary>
 /// The Discord button in the header: Discord's own blue, its logo and the word, between the search box and the server
-/// light, so it shows on every page. Clicking it opens the invite in the default browser.
+/// light, so it shows on every page. Clicking it asks whether all the game files are installed, then opens the invite in
+/// the default browser.
 /// </summary>
 internal sealed partial class ManagerWindow {
 
@@ -62,7 +63,8 @@ internal sealed partial class ManagerWindow {
         button.PointerExited += (_, _) => button.Background = idle;
         button.PointerReleased += (_, e) => {
             if (e.InitialPressMouseButton == MouseButton.Left) {
-                OpenInBrowser(DISCORD_URL);
+                // Asks first whether all the game files are in (ManagerWindow.GameFilesNotice.cs).
+                _ = Guard(OpenDiscordAsync);
             }
         };
 
