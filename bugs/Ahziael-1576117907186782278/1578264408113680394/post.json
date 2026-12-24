@@ -12,19 +12,19 @@
   "tags": [
     "NPC",
     "Dialogue",
-    "Not Fixed",
+    "Fixed",
     "Quests"
   ],
-  "collected": true,
+  "collected": false,
   "issue": {
     "repo": "Niduus/Imlight",
     "number": 1778,
     "url": "https://github.com/Niduus/Imlight/issues/1778",
-    "state": "open"
+    "state": "closed"
   },
-  "archived": false,
-  "locked": false,
-  "syncedAt": "2026-12-18T17:13:12.960Z",
+  "archived": true,
+  "locked": true,
+  "syncedAt": "2026-12-24T03:54:12.209Z",
   "messages": [
     {
       "id": "1578264408113680394",
@@ -122,5 +122,8 @@
       "embeds": [],
       "attachments": []
     }
-  ]
+  ],
+  "pushedAt": "2026-12-18T17:13:15.635Z",
+  "pushedRepo": "Niduus/Imlight#v2",
+  "fixedByIssue": true
 }
