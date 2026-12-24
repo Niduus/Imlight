@@ -1,6 +1,6 @@
 # Bug posts tagged "Not Fixed"
 
-16 posts, collected by The Visitor from the bug forum, oldest first.
+15 posts, collected by The Visitor from the bug forum, oldest first.
 Each folder has post.md (the whole chat, pictures inline), post.json (same data) and files/ (pictures and other attachments).
 A post drops off this list when its tag is removed.
 
@@ -18,7 +18,6 @@ A post drops off this list when its tag is removed.
 | [1579845336833196102](1579845336833196102/post.md) | No dialogues? | ANON1 | 2026-12-08 | 4 | 0 | open | [Niduus/Imlight#1770](https://github.com/Niduus/Imlight/issues/1770) |
 | [1580279348186062868](1580279348186062868/post.md) | dormitories | ANON1 | 2026-12-09 | 4 | 2 | open | [Niduus/Imlight#1794](https://github.com/Niduus/Imlight/issues/1794) |
 | [1580398595910144081](1580398595910144081/post.md) | Aquila tepeort bugs | ANON1 | 2026-12-10 | 4 | 3 | open | [Niduus/Imlight#1792](https://github.com/Niduus/Imlight/issues/1792) |
-| [1580401748609343568](1580401748609343568/post.md) | Npc quest bugs | ANON1 | 2026-12-10 | 3 | 3 | open | [Niduus/Imlight#1791](https://github.com/Niduus/Imlight/issues/1791) |
 | [1580933538088362014](1580933538088362014/post.md) | Broken quests | ANON1 | 2026-12-11 | 22 | 2 | open | [Niduus/Imlight#1798](https://github.com/Niduus/Imlight/issues/1798) |
 | [1580976329778536478](1580976329778536478/post.md) | Bazaar Sell | ANON1 | 2026-12-11 | 7 | 2 | open | [Niduus/Imlight#1797](https://github.com/Niduus/Imlight/issues/1797) |
 | [1582570334966648832](1582570334966648832/post.md) | Reagents disappearing between zones | ANON1 | 2026-12-16 | 0 | 0 | open | [Niduus/Imlight#1815](https://github.com/Niduus/Imlight/issues/1815) |

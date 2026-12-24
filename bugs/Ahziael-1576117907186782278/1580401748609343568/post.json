@@ -11,19 +11,19 @@
   "createdAt": "2026-12-10T01:52:19.313Z",
   "tags": [
     "NPC",
-    "Not Fixed",
+    "Fixed",
     "Quests"
   ],
-  "collected": true,
+  "collected": false,
   "issue": {
     "repo": "Niduus/Imlight",
     "number": 1791,
     "url": "https://github.com/Niduus/Imlight/issues/1791",
-    "state": "open"
+    "state": "closed"
   },
-  "archived": false,
-  "locked": false,
-  "syncedAt": "2026-12-18T17:12:41.269Z",
+  "archived": true,
+  "locked": true,
+  "syncedAt": "2026-12-24T03:54:12.707Z",
   "messages": [
     {
       "id": "1580401748609343568",
@@ -97,5 +97,8 @@
       "embeds": [],
       "attachments": []
     }
-  ]
+  ],
+  "pushedAt": "2026-12-18T17:12:43.463Z",
+  "pushedRepo": "Niduus/Imlight#v2",
+  "fixedByIssue": true
 }
