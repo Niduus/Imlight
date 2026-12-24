@@ -212,5 +212,5 @@ jobs:
             gh release edit $hellhoundTag --draft=false --latest=false
             if ($LASTEXITCODE -ne 0) { throw "The Hellhound release is still a draft: publish it by hand, not as the latest." }
             $latest = gh api "repos/${{ github.repository }}/releases/latest" --jq .tag_name
-            if ($latest -ne $tag) { throw "The latest release is $latest, not $tag: set $tag as the latest by hand." }
+            if ($latest -ne $tag) { throw "The latest release is ${latest}, not ${tag}. Set ${tag} as the latest by hand." }
           }
