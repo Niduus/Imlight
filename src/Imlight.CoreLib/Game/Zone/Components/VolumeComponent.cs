@@ -187,12 +187,36 @@ internal sealed class VolumeComponent(ZoneEntity entity) : ZoneEntityComponent(e
     internal static string EncounterCode(string volumeName)
         => s_encounterCode.Match(volumeName ?? "") is { Success: true } m ? m.Value : null;
 
+    // The players this dungeon copy's volume already asked to start an encounter: once per player per copy.
+    private readonly HashSet<(ulong CharId, string Quest)> _encountersAsked = [];
+
+    /// <summary>
+    /// Whether walking in should ask the quest service to start the encounter. Outside a dungeon copy an encounter the
+    /// player finished stays done. In a copy every encounter runs again (the quest service keeps it to once per copy):
+    /// before, an encounter finished once never started again in any later copy, so Castle Darkmoor's Main Hall,
+    /// Upper Halls and Graveyard fights were skipped after one clear (issue #1793), and the same in every dungeon whose
+    /// encounters start on walking in.
+    /// </summary>
+    private bool MayAskEncounter(Wizard playerWizard, string questName) {
+        if (playerWizard.HasQuest(questName)) {
+            return false;
+        }
+
+        if (Entity.Zone?.IsInstance != true) {
+            return !playerWizard.HasCompletedQuest(questName);
+        }
+
+        lock (_encountersAsked) {
+            return _encountersAsked.Add((playerWizard.CharId, questName));
+        }
+    }
+
     /// <summary>Encounters this volume is named after (ReceiveVolumeDetails): they start when a player walks in.</summary>
     private readonly List<string> _namedEncounters = [];
 
     private void StartNamedEncounters(IActorRef playerActor, Wizard playerWizard) {
         foreach (var questName in _namedEncounters) {
-            if (playerWizard.HasQuest(questName) || playerWizard.HasCompletedQuest(questName)) {
+            if (!MayAskEncounter(playerWizard, questName)) {
                 continue;
             }
 
@@ -287,7 +311,7 @@ internal sealed class VolumeComponent(ZoneEntity entity) : ZoneEntityComponent(e
 
     private void StartEncounters(IActorRef playerActor, Wizard playerWizard) {
         foreach (var (questName, goalName) in _encounterStarts) {
-            if (playerWizard.HasQuest(questName) || playerWizard.HasCompletedQuest(questName)) {
+            if (!MayAskEncounter(playerWizard, questName)) {
                 continue;
             }
 

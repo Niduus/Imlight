@@ -83,6 +83,8 @@ public enum InstanceQuestClaimKind : byte {
     GoalStart,
     GoalComplete,
     QuestComplete,
+    // An encounter started for one player in this dungeon copy (goal name = the player's character id): once per copy.
+    EncounterRun,
 }
 
 /// <summary>

@@ -1117,7 +1117,7 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
             case "encounter-volume": {
                 // Walked into the volume of an encounter's first step (VolumeComponent): it starts, and that step is done.
                 var parts = questName.Split('\n');
-                if (parts.Length == 2 && !wizard.HasCompletedQuest(parts[0]) && StartEncounter(wizard, parts[0])
+                if (parts.Length == 2 && StartEncounter(wizard, parts[0])
                     && wizard.QuestBehavior.CurrentQuestInstances.FirstOrDefault(q => q.QuestName == parts[0]) is { } started
                     && started.IsGoalActive(parts[1])
                     && CachedQuestTemplates.FirstOrDefault(q => q.m_questName == parts[0])?.m_goals?
@@ -1623,8 +1623,10 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
     /// (VolumeComponent) or a game result (ResAddEncounter). The trigger is the gate, so the encounter's own requirements
     /// are not asked: Karamelle's rebuilt dungeon encounters each need the one before (KM-KCITY-ENC-002 needs ENC-001), and
     /// one skipped room kept every later room's encounter from starting. It starts unless the wizard is on it or it is
-    /// turned off. One done before starts over when it may be repeated (m_questRepeat, or the Quest Editor); otherwise it
-    /// stays done.
+    /// turned off. In a dungeon copy it runs once per player per copy, whatever the player did in earlier copies: each
+    /// fresh copy runs it again, as the game does (Castle Darkmoor's fights were skipped after one clear, issue #1793).
+    /// Outside a copy, one done before starts over when it may be repeated (m_questRepeat, or the Quest Editor);
+    /// otherwise it stays done.
     /// </summary>
     private bool StartEncounter(Wizard wizard, string questName) {
         if (wizard is null || string.IsNullOrEmpty(questName)
@@ -1642,7 +1644,23 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
             return false;
         }
 
-        if (wizard.HasQuestRegistryValue(template.m_questName, QUEST_COMPLETED_ENTRY)) {
+        var doneBefore = wizard.HasQuestRegistryValue(template.m_questName, QUEST_COMPLETED_ENTRY);
+        if (QueryInstanceProgress()?.IsInstance == true) {
+            if (!ClaimEncounterRun(wizard, template.m_questName)) {
+                Logger.Information("Encounter {0} not started for {1}: it already ran for them in this dungeon copy.",
+                    Logger.Args(template.m_questName, wizard.CharId));
+                return false;
+            }
+
+            // A run in a fresh copy: the steps of the last run are forgotten, but its "Complete" mark stays, so the
+            // quests that need it (the next encounter, the story) stay open while this run is under way.
+            if (doneBefore) {
+                QuestSafety.RememberRewardsBeforeReset(wizard, template.m_questName);
+                wizard.QuestBehavior.RemoveAllQuestRegistryEntries(template.m_questName, keepComplete: true);
+                WizardCollection.UpdateCharacterQuestBehavior(wizard);
+            }
+        }
+        else if (doneBefore) {
             if (template.m_questRepeat == 0 && !QuestOptions.IsRepeatable(template.m_questName)) {
                 Logger.Information("Encounter {0} not started for {1}: done before and not repeatable.",
                     Logger.Args(template.m_questName, wizard.CharId));
@@ -3903,6 +3921,29 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
             1 => SECOND_RUN_XP_SCALE,
             _ => LATER_RUN_XP_SCALE,
         };
+    }
+
+    // True when this dungeon copy has not run the encounter for this player yet (and marks it run). A fresh copy forgets.
+    private bool ClaimEncounterRun(Wizard wizard, string questName) {
+        var zoneActor = SessionActor.GetZoneActor();
+        if (zoneActor is null) {
+            return true;
+        }
+
+        try {
+            return zoneActor.Ask<ZONE_102_PROTOCOL.MSG_CLAIMINSTANCEQUESTRSP>(
+                new ZONE_102_PROTOCOL.MSG_CLAIMINSTANCEQUEST {
+                    Kind = InstanceQuestClaimKind.EncounterRun,
+                    QuestName = questName,
+                    GoalName = wizard.CharId.ToString(System.Globalization.CultureInfo.InvariantCulture),
+                    Origin = SessionActor.ActorRef,
+                }, INSTANCE_QUERY_TIMEOUT).Result.First;
+        }
+        catch (Exception ex) {
+            Logger.Error("Encounter claim for '{0}' failed: {1}", Logger.Args(questName, ex.Message));
+
+            return true;
+        }
     }
 
     // True when the step is the instance's first or the quest is not shared; the world effects of a step run once.

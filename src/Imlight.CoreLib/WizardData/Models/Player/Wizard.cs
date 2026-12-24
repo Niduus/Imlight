@@ -2985,10 +2985,11 @@ public class Wizard {
                 continue;
             }
 
-            // Remove completed quests. A quest the Quest Editor made repeatable keeps its "Complete" mark while a new
-            // run is under way, so that run stays.
+            // Remove completed quests. A quest the Quest Editor made repeatable, and an encounter run again in a fresh
+            // dungeon copy, keep their "Complete" mark while a new run is under way, so that run stays.
             if (QuestBehavior.HasCompletedQuest(quest.QuestName)
-                && !Imlight.CoreLib.Game.Quests.QuestOptions.IsRepeatable(quest.QuestName)) {
+                && !Imlight.CoreLib.Game.Quests.QuestOptions.IsRepeatable(quest.QuestName)
+                && QuestTemplateCollection.GetQuestByName(quest.QuestName) is not EncounterTemplate) {
                 QuestBehavior.CurrentQuestInstances.Remove(quest);
                 QuestInstanceCollection.RemoveQuestInstance(CharId, quest.QuestName);
 

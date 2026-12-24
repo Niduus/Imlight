@@ -893,7 +893,7 @@ public partial class Zone : ReceiveProtocolDispatcher, IWithTimers {
 
         // Everyone in the instance, in this room or another of the dungeon's rooms, is brought to the same quests and
         // steps.
-        if (first && message.Kind != InstanceQuestClaimKind.GoalStart) {
+        if (first && message.Kind is not (InstanceQuestClaimKind.GoalStart or InstanceQuestClaimKind.EncounterRun)) {
             var changed = new ZONE_102_PROTOCOL.MSG_ZONEBROADCAST {
                 Messages = [new ZONE_102_PROTOCOL.MSG_INSTANCEQUESTSCHANGED()],
                 Targets = ZoneBroadcastTarget.Players,
