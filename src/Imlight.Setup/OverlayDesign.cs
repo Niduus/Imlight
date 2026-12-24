@@ -324,7 +324,12 @@ internal sealed class OverlayDesign {
             credit.Fill = look.Fill;
         }
 
+#if HELLHOUND
         Elements = (Elements ?? []).Where(e => e is not null).Take(MAX_ELEMENTS).Select(e => e.Clean()).ToList();
+#else
+        // Ahziael leaves out every piece about the bots, from any design, add-on or server.
+        Elements = (Elements ?? []).Where(e => e is not null && !e.IsForBots).Take(MAX_ELEMENTS).Select(e => e.Clean()).ToList();
+#endif
         FixFamily(Elements);
 
         return this;
@@ -544,6 +549,9 @@ internal sealed class OverlayElement {
     /// <summary>Any of the Ultimus Spectator's pieces (they need the Minimap on the overlay too).</summary>
     internal bool IsUltimus => Kind is ULTIMUS_MAP or ULTIMUS_QUEST or ULTIMUS_SPELLS;
 
+    /// <summary>A piece about the bots (Bot Alerts, the spectators' pieces, the bots' buttons), which Ahziael leaves out.</summary>
+    internal bool IsForBots => Kind is BOT_ALERTS or ULTIMUS_MAP or ULTIMUS_QUEST or ULTIMUS_SPELLS || Kind == BUTTON && OverlayAction.ForBots(Action);
+
     internal bool IsPicture => Kind == PICTURE;
 
     internal bool IsButton => Kind == BUTTON;
@@ -676,8 +684,16 @@ internal static class OverlayAction {
     /// <summary>Spectate Anyone: watch the one named in the button's Command (a wizard's name, or the start of it).</summary>
     internal const string ANYONE_WATCH = "AnyoneWatch";
 
+#if HELLHOUND
     internal static readonly string[] KINDS = [COMMAND, CHEAT, MOB_CHEAT, DESIGNER, TOGGLE_MINE, OPEN_AHZIAEL, TEAM_NEXT, PAUSE_AI, TEAM_WATCH, SPECTATE_GOTO,
         ANYONE_NEXT, ANYONE_WATCH];
+#else
+    // Ahziael's buttons have nothing to do with the bots.
+    internal static readonly string[] KINDS = [COMMAND, CHEAT, MOB_CHEAT, DESIGNER, TOGGLE_MINE, OPEN_AHZIAEL];
+#endif
+
+    /// <summary>The bots' buttons, which Ahziael leaves out of every design.</summary>
+    internal static bool ForBots(string? kind) => kind is TEAM_NEXT or PAUSE_AI or TEAM_WATCH or SPECTATE_GOTO or ANYONE_NEXT or ANYONE_WATCH;
 
     // The minimap's own buttons (not a choice in the designer): full screen or back, closer, farther.
     internal const string MAP_FULL = "MapFull";
@@ -701,11 +717,11 @@ internal static class OverlayAction {
     internal const string DISMISS_NOTE = "DismissNote";
 
     /// <summary>The words for each kind in the designer.</summary>
-    internal static readonly string[] LABELS = [
+    internal static readonly string[] LABELS = ((string[]) [
         "Run an Imlight or Ahziael command", "Use one of my player cheats", "Set off a mob (creature) cheat", "Open the overlay designer", "Show or hide my own pieces", "Open Ahziael",
         "Quest Team Spectator: next member", "Pause or resume Ultimus's AI (1 hour)", "Quest Team Spectator: watch one member",
         "Spectator: go to the bot watched", "Spectate Anyone: next one (or \"back\")", "Spectate Anyone: watch someone by name",
-    ];
+    ])[..KINDS.Length];
 
     internal const string USE = "Use";
     internal const string ON = "On";

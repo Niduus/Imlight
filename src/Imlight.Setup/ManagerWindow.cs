@@ -450,7 +450,6 @@ internal sealed partial class ManagerWindow : Window {
             Tab(QUEST_TEAM_ISSUES_TAB, QuestTeamIssuesTab),
             Tab(QUEST_TEAM_LOGS_TAB, QuestTeamLogsTab),
             Tab(QUEST_TEAM_WIZARDS_TAB, QuestTeamWizardsTab),
-#endif
             // Ultimus's pages are kept where a TCO7 member's page can show them too (ManagerWindow.Tco7.cs).
             Tab(ULTIMUS_TAB, () => UltimusPart(0, UltimusTab)),
             Tab(ULTIMUS_ISSUES_TAB, () => UltimusPart(1, UltimusIssuesTab)),
@@ -461,6 +460,9 @@ internal sealed partial class ManagerWindow : Window {
             Tab(TRUE_FORM_TAB, TrueFormTab),
             Tab(HIVE_MIND_TAB, HiveMindTab),
         }.Concat(Tco7Tabs()).Concat(FamilyTabs()).Concat(ZoomTabs()).ToDictionary(t => (string) t.Tag!);
+#else
+        }.ToDictionary(t => (string) t.Tag!);
+#endif
         // The side bar's pages, with these tabs inside them (ManagerWindow.Navigation.cs).
         var nav = Navigation(tabs);
         AddHandler(KeyDownEvent, OnShortcutKey, Avalonia.Interactivity.RoutingStrategies.Tunnel);
@@ -502,8 +504,8 @@ internal sealed partial class ManagerWindow : Window {
 #if HELLHOUND
                         // "If a issue occures, it will announce it in Ahziael": the Quest Team's banner.
                         WithDock(QuestTeamBanner(), Dock.Top),
-#endif
                         WithDock(UltimusBanner(), Dock.Top),
+#endif
                         WithDock(_messageBar, Dock.Bottom),
                         WithDock(_saveBar, Dock.Bottom),
                         body,
@@ -612,8 +614,10 @@ internal sealed partial class ManagerWindow : Window {
 
         _shownPage = shownTab;
         SideBarShown(shownTab);
+#if HELLHOUND
         // The Ultimus pages show Ultimus, or the TCO7 member whose page is open (ManagerWindow.Tco7.cs).
         UltimusSeatFor(shownTab);
+#endif
         RefreshMissingNotes();
         switch (shownTab) {
             case "Play": await LoadPlayAsync(); break;
@@ -1096,19 +1100,6 @@ internal sealed partial class ManagerWindow : Window {
         return row;
     }
 
-    private Control IgnoreBotsForRestartSwitch() {
-        var toggle = new ToggleSwitch { OnContent = "On", OffContent = "Off", IsChecked = _manager.RestartIgnoresBots };
-        toggle.IsCheckedChanged += (_, _) => SaveUpdateChoice(() => _manager.RestartIgnoresBots = toggle.IsChecked == true, toggle.IsChecked == true
-            ? "Update restarts no longer wait for the server's bots: only for people playing and their battles."
-            : "Update restarts wait again for the server's bots to leave dungeons (up to 2 hours) and finish their battles.");
-
-        var row = SwitchRow("Ignore bots for restarts", toggle, "On: an update restart waits only for people, not for Ultimus, the TCO7 or other server bots in a dungeon or a battle. The bots log back in by themselves after the restart.");
-        ToolTip.SetTip(row, "Off: a \"when nobody is playing\" restart also waits (up to 2 hours) for a bot to come out of a dungeon, " +
-            "and a countdown restart waits for bots' battles to end too.");
-
-        return row;
-    }
-
     private Control GameFilesTab() {
         Action(_copyGameFiles, CopyGameFilesAsync);
         Action(_readGameFiles, ReadGameFilesAsync);
@@ -1383,7 +1374,9 @@ internal sealed partial class ManagerWindow : Window {
                 Row(Action(Plain("Copy all"), CopyLogAsync), Action(Plain("Save log to desktop"), SaveLogAsync)))),
             BazaarBotLogCard(),
             KioskBotLogCard(),
+#if HELLHOUND
             BotPlayersLogCard(),
+#endif
             Shut(Fold("log", "Logs", "Game log",
                 "The newest log Wizard101 wrote, updated every 2 seconds.",
                 _clientLogFile,
@@ -1514,8 +1507,7 @@ internal sealed partial class ManagerWindow : Window {
                 $"{Edition.NAME} {SelfUpdate.CurrentVersion}. Update Ahziael and What's new are at the top of the window, on every page.",
                 AutoUpdateBox(),
                 AutoInstallSwitch(),
-                InstantUpdateSwitch(),
-                IgnoreBotsForRestartSwitch()),
+                InstantUpdateSwitch()),
             Fold("sparkle", "What's New", "Look",
                 "How Ahziael looks.",
                 SwitchRow("Moving background", _movingBackground,
@@ -1608,8 +1600,9 @@ internal sealed partial class ManagerWindow : Window {
         ShowHomeStatus(status);
 #if !HELLHOUND
         TickServerRestart(status.Running);
-#endif
+#else
         TickHiveMind(status);
+#endif
         _startButton.IsEnabled = !status.Running && !IsRemote;
         _stopButton.IsEnabled = status.Running && !IsRemote;
         _restartButton.IsEnabled = status.Running && !IsRemote;
@@ -3222,10 +3215,12 @@ internal sealed partial class ManagerWindow : Window {
         ["Server"] = ("server", "Start, restart and stop the server, and pick where the server comes from."),
         ["Game Modes"] = ("dice", "Whole-server modes such as Randomizer and Die = Delete, and what spell trainers ask for."),
         ["Battles and World"] = ("sword", "Switches for battles, pips, pets, jewels, houses and the world, Tamed Drops, and how fast plants grow."),
+#if HELLHOUND
         [ZOOM_TAB] = ("user", "Zoom, the Story quest scout: his own page like every contender's, with his Overview, Issues and Logs."),
         [ZOOM_MIND_TAB] = ("flag", "Zoom's mind: the broken quests and broken quest steps Zoom found ahead of Ultimus and the teams, and the quests he scouted."),
         [TRUE_FORM_TAB] = ("user", "True Form, the helper bot anyone can call: where he is, who he helps, how he plays, his gear, jewels and look."),
         [STREET_BOTS_TAB] = ("users", "Bot Players: wizards the server plays in the streets so the game feels busy. Turn them on, how many, and the ones out now."),
+#endif
         ["On and Off"] = ("power", "Turn any NPC, creature, zone or world of the game, or any of your customs, on or off, with no restart."),
         ["What NPCs Give"] = ("bag", "Pick an NPC and switch each quest it offers, and each item, treasure card or spell it sells or teaches, on or off."),
         ["Teleport Rooms"] = ("sigil", "Pick which rooms of dungeons, towers and instances can be teleported into: like the game, open to friends, or closed."),
@@ -3240,16 +3235,15 @@ internal sealed partial class ManagerWindow : Window {
         [Edition.NAME] = ("wrench", "Ahziael itself: updates, how it looks, privacy, its folders, and removing it."),
         ["Remote"] = ("link", "Manage an Imlight server on another PC with your Administrator account there, or let admins manage this one."),
         ["Account Transfer"] = ("download", "Download your account from a server you play on, and bring accounts from other servers into this one."),
+#if HELLHOUND
         [QUEST_TEAM_TAB] = ("users", "Four wizards the server plays through the story by itself, like players: turn them on, see what they are doing, and when to tell you about an issue."),
         [QUEST_TEAM_WIZARDS_TAB] = ("users", "Pick a Quest Team wizard to see its stats, gear, deck and the quest it is on."),
         [QUEST_TEAM_ISSUES_TAB] = ("flag", "Every quest the Quest Team could not finish, when it got stuck, and quests that took too long, with what happened."),
         [QUEST_TEAM_LOGS_TAB] = ("log", "The Quest Team's quest log (each quest, its steps and how long it took) and what each wizard did."),
         [ULTIMUS_TAB] = ("user", "Ultimus, the Solo Quester: one Balance wizard the server plays through the Main Story alone. Its quest, stats, gear and deck."),
         [ULTIMUS_ISSUES_TAB] = ("flag", "Every quest Ultimus could not finish, with a debug report to fix it from."),
-#if HELLHOUND
         [WATCH_TAB] = ("eye", "One bot at a time, live: its map as it moves, its quest, and its hand in battle."),
         [HELLHOUND_TAB] = ("download", "Hellhound's own version and its updates from the private bots repo."),
-#endif
         [BOT_UPDATES_TAB] = ("download", "Which bots the server runs, every bot update with its notes, and live bot updates (the bots update without a new Ahziael)."),
         [ULTIMUS_AI_TAB] = ("user", "Optional AI chat for Ultimus on your own PC (Ollama or LM Studio): setup steps, model picks, PC scan and a test."),
         [ULTIMUS_LOGS_TAB] = ("log", "Ultimus's quest log and what it did, with odd things it noticed in pink."),
@@ -3283,6 +3277,7 @@ internal sealed partial class ManagerWindow : Window {
         ["Crimes Against Kitharas"] = ("user", "Crimes Against Kitharas, the Kitharas Family's Myth wizard: the same page as Ultimus's, for Crimes Against Kitharas."),
         ["Kitharas Umbella"] = ("user", "Kitharas Umbella, the Kitharas Family's Life wizard: the same page as Ultimus's, for Kitharas Umbella."),
         ["AlchemiZist of Kitharas"] = ("user", "AlchemiZist of Kitharas, the Kitharas Family's Fire wizard: the same page as Ultimus's, for AlchemiZist of Kitharas."),
+#endif
     };
 
     /// <summary>What a tab that could not be built shows instead: the reason, and where it was written down.</summary>
@@ -3338,7 +3333,11 @@ internal sealed partial class ManagerWindow : Window {
     }
 
     // Tabs made for testing Imlight itself while it is built. They say so at the top. Those are out of the app.
+#if HELLHOUND
     private static readonly HashSet<string> s_testingTools = [QUEST_TEAM_ISSUES_TAB, ULTIMUS_ISSUES_TAB];
+#else
+    private static readonly HashSet<string> s_testingTools = [];
+#endif
 
     private static Control TestingToolNote() => new Border {
         Margin = new Thickness(24, 6, 24, 0), MaxWidth = ManagerTheme.TWO_COLUMN_MAX_WIDTH - 2, Padding = new Thickness(10, 6),

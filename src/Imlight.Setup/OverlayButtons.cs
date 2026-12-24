@@ -184,6 +184,7 @@ internal static class OverlayButtons {
 
                 return;
             }
+#if HELLHOUND
             case OverlayAction.PAUSE_AI: {
                 // Ultimus's AI paused for an hour, or back on: the host's own server settings only.
                 var (ok, said) = UltimusAiSwitches.TogglePause(InstalledCommands.ConfigFile(OverlayHost.InstallFolder));
@@ -191,6 +192,7 @@ internal static class OverlayButtons {
 
                 return;
             }
+#endif
             case OverlayAction.MAP_FULL:
                 // One full screen map at a time: the player's, or Ultimus's (a button on Ultimus's map acts on his).
                 if (OverlayMinimapData.FullZoom(mapKey) is null) {

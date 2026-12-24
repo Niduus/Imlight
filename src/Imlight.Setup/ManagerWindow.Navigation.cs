@@ -82,17 +82,6 @@ internal sealed partial class ManagerWindow {
             // animation time in detail, and times of your own. What each NPC gives (quests, shop items, treasure cards,
             // spells), each with a switch. Which rooms of dungeons, towers and instances can be teleported into.
             ["Game Modes", "Battles and World", "On and Off", "What NPCs Give", "Teleport Rooms", "Animations", "Events", "Shops and Codes"]),
-        // Ultimus, the TCO7, the Quest Team and the street Bot Players on one page of the side bar, each a part of its own
-        // there (s_groupParts). Before: (Quest Team, ManagerWindow.QuestTeam.cs; Ultimus, ManagerWindow.Ultimus.cs) and
-        // 2026-11-16 (TCO7, ManagerWindow.Tco7.cs) had a page each.
-        (BOTS, "users", "Ultimus, TCO7, street bots",
-            "Every wizard the server plays by itself: Ultimus the Solo Quester, the seven of the TCO7, " +
-            "and the Bot Players who fill the streets.",
-            [.. BotParts.SelectMany(p => p.Tabs)]),
-        // Hive mind"... Tells the user how the bots complete each task" (ManagerWindow.HiveMind.cs).
-        ("Hive mind", "hive", "How the bots do it",
-            "How the bots get each quest done: pages from the Hive mind folder on GitHub, and what this server's bots did, collected when the server starts.",
-            [HIVE_MIND_TAB]),
         ("Server", "server", "Start, settings, accounts, logs",
             "Run the server and set it up: start and stop, every setting, who can log in, logs, game files, and Ahziael itself.",
             // Ahziael on a server hosted on another PC, for its admins. Players take their account from one
@@ -105,17 +94,15 @@ internal sealed partial class ManagerWindow {
     ];
 #endif
 
+#if HELLHOUND
     private const string BOTS = "Bots";
 
     /// <summary>The parts of the Bots page in the side bar: a heading each that opens its tabs.</summary>
     private static (string Name, string Icon, string[] Tabs)[] BotParts => [
         ("Ultimus", "user", [ULTIMUS_TAB, ULTIMUS_ISSUES_TAB, ULTIMUS_LOGS_TAB, ULTIMUS_AI_TAB]),
         ("TCO7", "users", Tco7TabNames),
-        // The Kitharas Family and the Quest Team are out of Ahziael.
-#if HELLHOUND
         ("Kitharas Family", "users", KitharasTabNames),
         ("Quest Team", "users", [QUEST_TEAM_TAB, QUEST_TEAM_WIZARDS_TAB, QUEST_TEAM_ISSUES_TAB, QUEST_TEAM_LOGS_TAB]),
-#endif
         ("True Form", "user", [TRUE_FORM_TAB]),
         // (ManagerWindow.Zoom.cs).
         ("Zoom", "user", ZoomTabNames),
@@ -126,6 +113,10 @@ internal sealed partial class ManagerWindow {
 
     /// <summary>A page's parts in the side bar, for the pages that have them.</summary>
     private static (string Name, string Icon, string[] Tabs)[]? PartsOf(string group) => group == BOTS ? BotParts : null;
+#else
+    // Ahziael has no page with parts.
+    private static (string Name, string Icon, string[] Tabs)[]? PartsOf(string group) => null;
+#endif
 
     private const string HOME = "Home";
 

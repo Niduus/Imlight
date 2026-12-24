@@ -377,8 +377,18 @@ internal sealed partial class ServerManager(string installFolder) {
             help.Clear();
         }
 
+#if !HELLHOUND
+        // Ahziael shows none of the bots' settings.
+        sections.RemoveAll(s => IsBotSection(s.Item1));
+#endif
         return sections;
     }
+
+    // The bots' own sections of Imlight.ini (also the TCO7's and the Kitharas Family's per-wizard ones).
+    private static readonly string[] s_botSections = ["Bots", "BotPlayers", "QuestTeam", "Ultimus", "TCO7", "TrueForm", "Zoom", "Kitharas", "Savitar"];
+
+    internal static bool IsBotSection(string section) => s_botSections.Any(b => section.Equals(b, StringComparison.OrdinalIgnoreCase)
+        || section.StartsWith(b + "-", StringComparison.OrdinalIgnoreCase));
 
     // Read only when the server starts: ports, addresses, paths, logging, the locale and the database.
     private static readonly HashSet<string> s_startupSections = new(StringComparer.OrdinalIgnoreCase) {
@@ -691,19 +701,6 @@ internal sealed partial class ServerManager(string installFolder) {
     }
 
     private const string AUTO_INSTALL_ON_FILE = "auto-install-updates-on.txt";
-
-    /// <summary>
-    /// Whether an update restart leaves the server's own bots out (Ultimus, the TCO7, the Kitharas Family, the Quest Team
-    /// and street bots): it does not wait for them to leave a dungeon or finish a battle, only for people. On unless the
-    /// marker file says off.
-    /// </summary>
-    internal bool RestartIgnoresBots {
-        get => !File.Exists(Path.Combine(InstallFolder, RESTART_WAITS_FOR_BOTS_FILE));
-        set => Remember(RESTART_WAITS_FOR_BOTS_FILE, !value,
-            "An update restart waits for the server's bots to leave dungeons and finish battles while this file exists. The Ahziael tab in the app changes it.");
-    }
-
-    private const string RESTART_WAITS_FOR_BOTS_FILE = "restart-waits-for-bots.txt";
 
     internal string LogFolder => RemoteSession.Current?.LogFolder ?? Path.Combine(ServerFolder, "logs");
 

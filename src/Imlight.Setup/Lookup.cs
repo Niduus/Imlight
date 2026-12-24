@@ -88,7 +88,22 @@ internal sealed class Lookup {
     /// CommandGuide.cs (shared with the server's .help).
     /// </summary>
     internal static readonly LookupEntry[] COMMANDS
-        = [.. CommandGuide.All.Select(c => new LookupEntry("Command", c.Name, "", c.Who, c.Typed, c.Help, c.Custom))];
+        = [.. Commands.Select(c => new LookupEntry("Command", c.Name, "", c.Who, c.Typed, c.Help, c.Custom))];
+
+    /// <summary>The commands Ahziael shows: every one, but in Ahziael none of the bots' commands.</summary>
+    internal static IEnumerable<CommandGuideEntry> Commands => CommandGuide.All.Where(c => !IsBotCommand(c));
+
+    private static bool IsBotCommand(CommandGuideEntry c) {
+#if HELLHOUND
+        return false;
+#else
+        // A local list: COMMANDS above is built before any later static field would be.
+        string[] botCommands = [".bot", ".questteam", ".ultimus", ".kitharas", ".zoom", ".savitar", ".trueform"];
+        var typed = c.Typed.TrimStart();
+        return botCommands.Any(b => typed.StartsWith(b + " ", StringComparison.OrdinalIgnoreCase) || typed.Equals(b, StringComparison.OrdinalIgnoreCase)
+            || typed.StartsWith(b + "\t", StringComparison.OrdinalIgnoreCase));
+#endif
+    }
 
     private readonly List<LookupEntry> _entries;
 

@@ -673,7 +673,7 @@ internal sealed partial class ManagerWindow {
             _ovPlugins.MinWidth = 230;
             _ovPlugins.MaxWidth = 300;
             _ovPlugins.PlaceholderText = "Pick a plugin piece";
-            ToolTip.SetTip(_ovPlugins, "Every piece from your add-ons: Minimap, Quest Tracker, the Ultimus and Quest Team Spectators and more. " +
+            ToolTip.SetTip(_ovPlugins, "Every piece from your add-ons: Minimap, Quest Tracker and more. " +
                                        "\"(on)\" means it is on now; \"(download)\" gets it first.");
             var put = Action(Primary("Put on"), PutPluginOnAsync);
             var off = Action(Plain("Take off"), TakePluginOffAsync);
@@ -886,8 +886,7 @@ internal sealed partial class ManagerWindow {
                                 Spaced(Action(Plain("Take it off"), TakePluginOffAsync)),
                             },
                         },
-                        "Every piece from your add-ons (the overlay's plugins, like the Minimap, Quest Tracker and the Ultimus and Quest Team " +
-                        "Spectators) in one list. Pick one and click \"Put on the overlay\"; one marked \"on\" is on it now. Niduus's add-ons you " +
+                        "Every piece from your add-ons (the overlay's plugins, like the Minimap and Quest Tracker) in one list. Pick one and click \"Put on the overlay\"; one marked \"on\" is on it now. Niduus's add-ons you " +
                         "haven't downloaded yet are in the list too: putting one on downloads it first (with any add-on it needs). " +
                         "Downloading, adding a file and making your own are under Add-ons, below."),
                     _ovPluginNote,
@@ -1376,7 +1375,7 @@ internal sealed partial class ManagerWindow {
                         "keeps to its corner or side, so the design looks as you set it up on every game window, even several at once.\n\n" +
                         "The picture is a stand-in for the game window. Click a text or box to pick it, drag it to move it, and drag its right or bottom edge (or the corner) to size it. " +
                         "The Ahziael line always sits in the bottom-left corner and can't be moved or changed. The outlined one is the one you are changing. Changes show on the game at once. " +
-                        "While you play, the Quest Tracker and the Ultimus and Quest Team boxes show your real quests, just as they look in the game."),
+                        "While you play, the Quest Tracker shows your real quests, just as it looks in the game."),
                     WithMargin(new Viewbox { Stretch = Stretch.Uniform, MaxHeight = 400, Child = _ovPreview }, new Thickness(0, 0, 0, 6)),
                     editor,
                     new Expander {
@@ -2201,7 +2200,7 @@ internal sealed partial class ManagerWindow {
                 case OverlayAction.COMMAND: {
                     var typed = OvText(e.Command, v => { e.Command = v; OverlayChanged(false); }, 300);
                     // Every Imlight and Ahziael chat command, by topic: picking one puts it in the box to finish off.
-                    var entries = Imlight.CoreLib.Game.Commands.CommandGuide.All.Where(c => c.Typed.StartsWith('.')).ToList();
+                    var entries = Lookup.Commands.Where(c => c.Typed.StartsWith('.')).ToList();
                     var pickCommand = new ComboBox {
                         MinWidth = 300, MaxDropDownHeight = 420, PlaceholderText = "Pick an Imlight or Ahziael command",
                         ItemsSource = entries.Select(c => $"{c.Section}: {c.Name}  ({c.Typed.Split("   ")[0]})").ToList(),
@@ -2294,6 +2293,7 @@ internal sealed partial class ManagerWindow {
                 case OverlayAction.OPEN_AHZIAEL:
                     panel.Children.Add(Sub("Brings Ahziael to the front (or starts it, when only the overlay is running)."));
                     break;
+#if HELLHOUND
                 case OverlayAction.PAUSE_AI:
                     panel.Children.Add(Sub("Pauses Ultimus's AI (his AI chat, stuck thinking and the Quest Team's AI answers) for one hour; clicking it " +
                         "again while paused turns the AI back on. Works only on the PC that runs your server."));
@@ -2348,6 +2348,7 @@ internal sealed partial class ManagerWindow {
                         "map or quest box is on the overlay."));
                     break;
                 }
+#endif
             }
 
             if (_ovServerPart) {
