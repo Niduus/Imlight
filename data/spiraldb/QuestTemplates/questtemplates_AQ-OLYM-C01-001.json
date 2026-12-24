@@ -1,8 +1,9 @@
 {
-  "$type": "Imcodec.ObjectProperty.TypeCache.QuestTemplate, Imcodec.ObjectProperty",
+  "$type": "Imcodec.ObjectProperty.TypeCache.EncounterTemplate, Imcodec.ObjectProperty",
+  "m_vars": [],
   "m_questName": "AQ-OLYM-C01-001",
   "m_questNameID": 0,
-  "m_questTitle": "Wisdom and Grace",
+  "m_questTitle": "QuestTitle_C9311",
   "m_questInfo": "",
   "m_questPrep": "",
   "m_questUnderway": "",
@@ -16,7 +17,7 @@
       "m_personaName": "AQ-OLYM-NPC01_Persona",
       "m_usePatron": false,
       "m_goalName": "Goal",
-      "m_goalNameID": 2559431,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -30,19 +31,12 @@
           }
         ]
       },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Mount Olympus",
-      "m_displayImage1": "",
+      "m_locationName": "ZoneLocName_683305",
+      "m_displayImage1": "GUI/NpcPortraits/Portrait_Gryphon_Owl_A_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_AQ_MO_Athena"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -51,7 +45,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -61,12 +55,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Hail, Challenger. You have traveled far to reach Mount Olympus. Are you eager to test yourself in our Games?",
+                "m_dialog": "WizQstC9311_00000000",
                 "m_picture": "",
-                "m_soundFile": "",
+                "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/AthenaBattleSight_AQL_01.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 824080,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -78,7 +72,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -128,12 +122,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Your first task is to collect three Legion Tokens. You will find the first in the Sun Chamber, defended by Apollo Bright One.",
+                "m_dialog": "WizQstC9311_00000001",
                 "m_picture": "",
-                "m_soundFile": "",
+                "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/AthenaBattleSight_AQL_02.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 824080,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -145,7 +139,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -198,9 +192,6 @@
       "m_goalType": "GOAL_TYPE_PERSONA",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
-      "m_activateResults": {
-        "m_results": []
-      },
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
       "m_requiresMagicWeavingSchool": "",
@@ -209,12 +200,12 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
       "m_zoneEntry": false,
-      "m_zoneTag": "Aquila/Interiors/AQ_Z01_Apollo_Room",
+      "m_zoneTag": "",
       "m_proximityTag": "Enter_Volume-ApolloTaunt",
       "m_zoneExit": false,
       "m_goalName": "Goal 1",
-      "m_goalNameID": 572984775,
-      "m_goalTitle": "WizardQuestGoals_ExploreZone",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000022",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
@@ -234,27 +225,27 @@
                   "m_nameOverride": "WC-NPCs_00002291",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
-                  "m_dialog": "WizQstC9312_00000049",
+                  "m_dialog": "WizQstC9311_00000003",
                   "m_picture": "GUI/NpcPortraits/Portrait_Gryphon_Rooster_A_MOB.dds",
                   "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/ApolloBrightOne_AQL_01.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
+                  "m_cameraName": "",
                   "m_interpolationDuration": 0,
-                  "m_cameraOffsetX": -549.4034,
-                  "m_cameraOffsetY": -273.1063,
-                  "m_cameraOffsetZ": -4.660715,
-                  "m_pitch": -0.2322773,
-                  "m_yaw": 0.4736937,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Aquila/Interiors/AQ_Z01_Apollo_Room",
+                  "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 0,
@@ -279,7 +270,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -310,18 +301,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQstC9311_00000002",
         "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "Sun Chamber",
-      "m_displayImage1": "",
+      "m_locationName": "ZoneLocName_824071",
+      "m_displayImage1": "GUI/NpcPortraits/Portrait_Gryphon_Rooster_A_MOB.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_AQ_MO_Apollo"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -329,9 +319,6 @@
       "m_goalType": "GOAL_TYPE_WAYPOINT",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
-      "m_activateResults": {
-        "m_results": []
-      },
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
       "m_requiresMagicWeavingSchool": "",
@@ -345,17 +332,13 @@
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL",
       "m_goalName": "Goal 2",
-      "m_goalNameID": 606539207,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
       "m_completeResults": {
         "m_results": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
-            "m_secondsToWait": 1
-          },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
             "m_dialogPrefix": "",
@@ -370,42 +353,40 @@
                   "m_nameOverride": "WC-NPCs_00002291",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
-                  "m_dialog": "WizQstC9312_00000051",
+                  "m_dialog": "WizQstC9311_00000004",
                   "m_picture": "GUI/NpcPortraits/Portrait_Gryphon_Rooster_A_NPC.dds",
                   "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/ApolloBrightOne_AQL_02.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
-                  "m_interpolationDuration": 1,
-                  "m_cameraOffsetX": -79.14175,
-                  "m_cameraOffsetY": 995.3553,
-                  "m_cameraOffsetZ": 92.95855,
-                  "m_pitch": 0.1377229,
-                  "m_yaw": -0.3063065,
+                  "m_cameraName": "",
+                  "m_interpolationDuration": 0,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Aquila/Interiors/AQ_Z01_Apollo_Room",
+                  "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 0,
-                  "m_walkAwayNpcTemplateID": 1397331,
+                  "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
-                  "m_walkAwayFadeTime": 1,
-                  "m_walkAwayUseCurrentFacing": true,
+                  "m_walkAwayFadeTime": 0,
+                  "m_walkAwayUseCurrentFacing": false,
                   "m_standInPlayerTag": "",
                   "m_fadeOutCamera": false,
                   "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [
-                    "AQ-Immortal-Apollo_StandIn instance"
-                  ],
+                  "m_npcStandInList": [],
                   "m_dialogAnimationList": [],
                   "m_dialogTurningList": [],
                   "m_npcYawOffsetInDegrees": 0,
@@ -417,7 +398,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -448,18 +429,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
+        "m_percentChance": 100,
         "m_descriptor": "",
-        "m_descriptor2": "Apollo Bright One",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_descriptor2": "WizardMobs_00001510",
+        "m_count": 1
       },
-      "m_locationName": "Sun Chamber",
-      "m_displayImage1": "",
+      "m_locationName": "ZoneLocName_824071",
+      "m_displayImage1": "GUI/NpcPortraits/Portrait_Gryphon_Rooster_A_MOB.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_AQ_MO_Apollo"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -467,9 +447,6 @@
       "m_goalType": "GOAL_TYPE_BOUNTY",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
-      "m_activateResults": {
-        "m_results": []
-      },
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
       "m_requiresMagicWeavingSchool": "",
@@ -482,8 +459,8 @@
       ],
       "m_itemTotal": 1,
       "m_goalName": "Goal 3",
-      "m_goalNameID": 640093639,
-      "m_goalTitle": "WizardQuestGoals_UseItem",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000058",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
@@ -500,30 +477,30 @@
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                   "m_personaName": "",
-                  "m_nameOverride": "",
+                  "m_nameOverride": "WizQstC9312_00000042",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
-                  "m_dialog": "WizQstC9312_00000052",
+                  "m_dialog": "WizQstC9311_00000005",
                   "m_picture": "GUI/QuestButtons/Art_Quest_ChessPiece_Ophidian.dds",
                   "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/Narrator_AQL_08.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
+                  "m_cameraName": "",
                   "m_interpolationDuration": 0,
-                  "m_cameraOffsetX": -494.5429,
-                  "m_cameraOffsetY": 1335.973,
-                  "m_cameraOffsetZ": 196.3276,
-                  "m_pitch": 0.4877227,
-                  "m_yaw": 1.333694,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Aquila/Interiors/AQ_Z01_Apollo_Room",
+                  "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 0,
@@ -548,7 +525,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -584,19 +561,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Legion Token",
+        "m_percentChance": 100,
+        "m_descriptor": "Items_00008318",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "Sun Chamber",
-      "m_displayImage1": "",
+      "m_locationName": "ZoneLocName_824071",
+      "m_displayImage1": "GUI/QuestButtons/Art_Quest_ChessPiece_Ophidian.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "AQ-Token-Legion"
+        "EVENT-LegionToken",
+        "Ddl_AQ_MO_Token1"
       ],
       "m_genericEvents": [
         "EVENT-LegionToken"
@@ -607,9 +582,6 @@
       "m_goalType": "GOAL_TYPE_USAGE",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
-      "m_activateResults": {
-        "m_results": []
-      },
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
       "m_requiresMagicWeavingSchool": "",
@@ -620,7 +592,7 @@
       "m_personaName": "AQ-OLYM-NPC01_Persona",
       "m_usePatron": false,
       "m_goalName": "Goal 4",
-      "m_goalNameID": 673648071,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -634,19 +606,12 @@
           }
         ]
       },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Mount Olympus",
-      "m_displayImage1": "",
+      "m_locationName": "ZoneLocName_683305",
+      "m_displayImage1": "GUI/NpcPortraits/Portrait_Gryphon_Owl_A_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_AQ_MO_Athena"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -655,7 +620,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -665,12 +630,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Good beginning, Wizard. You will find the next Legion Token in the Moon Chamber.",
+                "m_dialog": "WizQstC9311_00000006",
                 "m_picture": "",
-                "m_soundFile": "",
+                "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/AthenaBattleSight_AQL_03.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 824080,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -682,7 +647,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -732,12 +697,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Lucky for you, my sister Artemis New Moon is away. However, I doubt she left the Token undefended.",
+                "m_dialog": "WizQstC9311_00000007",
                 "m_picture": "",
-                "m_soundFile": "",
+                "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/AthenaBattleSight_AQL_04.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 824080,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -749,7 +714,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -802,9 +767,6 @@
       "m_goalType": "GOAL_TYPE_PERSONA",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
-      "m_activateResults": {
-        "m_results": []
-      },
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
       "m_requiresMagicWeavingSchool": "",
@@ -813,12 +775,12 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
       "m_zoneEntry": false,
-      "m_zoneTag": "Aquila/Interiors/AQ_Z01_ArtemusRoom",
+      "m_zoneTag": "",
       "m_proximityTag": "Enter_Volume-ArtemisTaunt",
       "m_zoneExit": false,
       "m_goalName": "Goal 5",
-      "m_goalNameID": 707202503,
-      "m_goalTitle": "WizardQuestGoals_ExploreZone",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000022",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
@@ -838,30 +800,30 @@
                   "m_nameOverride": "WC-NPCs_00002292",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
-                  "m_dialog": "WizQstC9312_00000055",
+                  "m_dialog": "WizQstC9311_00000009",
                   "m_picture": "GUI/NpcPortraits/Portrait_Centaur_WarriorF_MOB.dds",
                   "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/CrescentMoonCentaur_AQL_01.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
+                  "m_cameraName": "",
                   "m_interpolationDuration": 0,
-                  "m_cameraOffsetX": -598.5901,
-                  "m_cameraOffsetY": -465.2048,
-                  "m_cameraOffsetZ": 71.41575,
-                  "m_pitch": -0.04219804,
-                  "m_yaw": 0.6358021,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Aquila/Interiors/AQ_Z01_ArtemusRoom",
+                  "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -883,7 +845,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -914,18 +876,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQstC9311_00000008",
         "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "Moon Chamber",
-      "m_displayImage1": "",
+      "m_locationName": "ZoneLocName_741202",
+      "m_displayImage1": "GUI/NpcPortraits/Portrait_Centaur_WarriorF_MOB.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_AQ_MO_Centuar"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -933,9 +894,6 @@
       "m_goalType": "GOAL_TYPE_WAYPOINT",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
-      "m_activateResults": {
-        "m_results": []
-      },
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
       "m_requiresMagicWeavingSchool": "",
@@ -949,17 +907,13 @@
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL",
       "m_goalName": "Goal 6",
-      "m_goalNameID": 740756935,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
       "m_completeResults": {
         "m_results": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
-            "m_secondsToWait": 1
-          },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
             "m_dialogPrefix": "",
@@ -974,165 +928,27 @@
                   "m_nameOverride": "WC-NPCs_00002292",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
-                  "m_dialog": "WizQstC9312_00000057",
+                  "m_dialog": "WizQstC9311_00000010",
                   "m_picture": "GUI/NpcPortraits/Portrait_Centaur_WarriorF_NPC.dds",
                   "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/CrescentMoonCentaur_AQL_02.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
-                  "m_interpolationDuration": 1,
-                  "m_cameraOffsetX": -121.121,
-                  "m_cameraOffsetY": 1051.265,
-                  "m_cameraOffsetZ": 196.785,
-                  "m_pitch": 0.2200001,
-                  "m_yaw": -0.1900006,
-                  "m_roll": 0,
-                  "m_cameraShakeType": "",
-                  "m_cameraShakeDuration": 0,
-                  "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Aquila/Interiors/AQ_Z01_ArtemusRoom",
-                  "m_duration": 0,
-                  "m_delay": 0,
-                  "m_cameraHidePlayers": 0,
-                  "m_walkAwayNpcTemplateID": 1397330,
-                  "m_walkAwayExitDirectionInDegrees": 0,
-                  "m_walkAwayFadeTime": 0,
-                  "m_walkAwayUseCurrentFacing": false,
-                  "m_standInPlayerTag": "",
-                  "m_fadeOutCamera": false,
-                  "m_snapCameraToPlayerAtExit": false,
-                  "m_secondaryCameraName": "",
-                  "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [
-                    "AQ-Centaur-Artemis_StandIn instance"
-                  ],
-                  "m_dialogAnimationList": [],
-                  "m_dialogTurningList": [],
-                  "m_npcYawOffsetInDegrees": 0,
-                  "m_allowPlayerToMove": false,
-                  "m_soundEffectFile": "",
-                  "m_musicFile": "",
-                  "m_nonStackableMusic": false,
-                  "m_nonRepeatableMusic": false,
-                  "m_playMusicAtSFXVolume": false,
-                  "m_soundEffectDelay": 0,
-                  "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
-                  "m_dontReleaseCameraAtExit": false,
-                  "m_disableBackButton": false,
-                  "m_enableExitButton": false,
-                  "m_cameraFadeType": "",
-                  "m_cameraFadeTime": 0,
-                  "m_idleAnimation": "",
-                  "m_spamTime": 0,
-                  "m_playSoundIfSpamming": false,
-                  "m_playMusicIfSpamming": false,
-                  "m_stopMusicFadeTime": 0,
-                  "m_restartMusicFadeTime": 0,
-                  "m_meetsRequirements": false,
-                  "m_secondaryCameraInitalDelay": 0,
-                  "m_displayButtonsOnTimedDialog": false
-                }
-              ],
-              "m_madlibs": [],
-              "m_dialogEvents": [],
-              "m_noAggroWhileDialogIsUp": false,
-              "m_noAggroNoDelay": false
-            },
-            "m_randomDialog": false,
-            "m_quest": "",
-            "m_broadcastToZone": false,
-            "m_displayInQuestList": false,
-            "m_oneShot": false
-          }
-        ]
-      },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "Crescent Moon Centaur",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Moon Chamber",
-      "m_displayImage1": "",
-      "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": false,
-      "m_autoComplete": false,
-      "m_destinationZone": "Aquila/Interiors/AQ_Z01_ArtemusRoom",
-      "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_noQuestHelper": false,
-      "m_petOnlyQuest": false,
-      "m_activateResults": {
-        "m_results": []
-      },
-      "m_hideGoalFloatyText": false,
-      "m_hideGoal": false,
-      "m_requiresMagicWeavingSchool": "",
-      "m_behaviors": []
-    },
-    {
-      "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
-      "m_itemAdjectives": [
-        "AQ-Token-Legion2.AdjRef"
-      ],
-      "m_itemTotal": 1,
-      "m_goalName": "Goal 7",
-      "m_goalNameID": 774311367,
-      "m_goalTitle": "WizardQuestGoals_UseItem",
-      "m_goalUnderway": "",
-      "m_hyperlink": "",
-      "m_completeText": "",
-      "m_completeResults": {
-        "m_results": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResModifyTriggerObject, Imcodec.ObjectProperty",
-            "m_triggerObjName": "AQ_Quest_Light-Moon",
-            "m_triggerObjState": "On"
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
-            "m_dialogPrefix": "",
-            "m_activePersona": "",
-            "m_registryEntry": "",
-            "m_dialog": {
-              "m_dialogTag": "Hyperlink",
-              "m_dialogEntries": [
-                {
-                  "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "",
-                  "m_nameOverride": "WizQstC9312_00000042",
-                  "m_nameSTKey": "",
-                  "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
-                  "m_invisible": false,
-                  "m_dialog": "WizQstC9312_00000058",
-                  "m_picture": "GUI/QuestButtons/Art_Quest_ChessPiece_Minotaur.dds",
-                  "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/Narrator_AQL_09.mp3",
-                  "m_action": "",
-                  "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
+                  "m_cameraName": "",
                   "m_interpolationDuration": 0,
-                  "m_cameraOffsetX": -718.6036,
-                  "m_cameraOffsetY": 1446.622,
-                  "m_cameraOffsetZ": 300.4145,
-                  "m_pitch": 0.3578023,
-                  "m_yaw": 1.315804,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Aquila/Interiors/AQ_Z01_ArtemusRoom",
+                  "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 0,
@@ -1157,7 +973,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -1188,19 +1004,149 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Legion Token",
-        "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_percentChance": 100,
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00001512",
+        "m_count": 1
       },
-      "m_locationName": "Moon Chamber",
-      "m_displayImage1": "",
+      "m_locationName": "ZoneLocName_741202",
+      "m_displayImage1": "GUI/NpcPortraits/Portrait_Centaur_WarriorF_MOB.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "AQ-Token-Legion2"
+        "Ddl_AQ_MO_Centuar"
+      ],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Aquila/Interiors/AQ_Z01_ArtemusRoom",
+      "m_goalType": "GOAL_TYPE_BOUNTY",
+      "m_noQuestHelper": true,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": []
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
+      "m_itemAdjectives": [
+        "AQ-Token-Legion.AdjRef"
+      ],
+      "m_itemTotal": 1,
+      "m_goalName": "Goal 7",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000058",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
+            "m_dialogPrefix": "",
+            "m_activePersona": "",
+            "m_registryEntry": "",
+            "m_dialog": {
+              "m_dialogTag": "Hyperlink",
+              "m_dialogEntries": [
+                {
+                  "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                  "m_personaName": "",
+                  "m_nameOverride": "WizQstC9312_00000042",
+                  "m_nameSTKey": "",
+                  "m_guiDisplay": "",
+                  "m_maxTimeSeconds": 0,
+                  "m_invisible": false,
+                  "m_dialog": "WizQstC9311_00000012",
+                  "m_picture": "GUI/QuestButtons/Art_Quest_ChessPiece_Minotaur.dds",
+                  "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/Narrator_AQL_09.mp3",
+                  "m_action": "",
+                  "m_dialogEvent": "",
+                  "m_actorTemplateID": 0,
+                  "m_cameraName": "",
+                  "m_interpolationDuration": 0,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
+                  "m_roll": 0,
+                  "m_cameraShakeType": "",
+                  "m_cameraShakeDuration": 0,
+                  "m_cameraShakeAmplitude": 0,
+                  "m_bypassCameraOnReview": true,
+                  "m_cameraZoneName": "",
+                  "m_duration": 0,
+                  "m_delay": 0,
+                  "m_cameraHidePlayers": 0,
+                  "m_walkAwayNpcTemplateID": 0,
+                  "m_walkAwayExitDirectionInDegrees": 0,
+                  "m_walkAwayFadeTime": 0,
+                  "m_walkAwayUseCurrentFacing": false,
+                  "m_standInPlayerTag": "",
+                  "m_fadeOutCamera": false,
+                  "m_snapCameraToPlayerAtExit": false,
+                  "m_secondaryCameraName": "",
+                  "m_secondaryInterpolationDuration": 0,
+                  "m_npcStandInList": [],
+                  "m_dialogAnimationList": [],
+                  "m_dialogTurningList": [],
+                  "m_npcYawOffsetInDegrees": 0,
+                  "m_allowPlayerToMove": false,
+                  "m_soundEffectFile": "",
+                  "m_musicFile": "",
+                  "m_nonStackableMusic": false,
+                  "m_nonRepeatableMusic": false,
+                  "m_playMusicAtSFXVolume": false,
+                  "m_soundEffectDelay": 0,
+                  "m_musicDelay": 0,
+                  "m_musicFadeTime": 0,
+                  "m_dontReleaseCameraAtExit": false,
+                  "m_disableBackButton": false,
+                  "m_enableExitButton": false,
+                  "m_cameraFadeType": "",
+                  "m_cameraFadeTime": 0,
+                  "m_idleAnimation": "",
+                  "m_spamTime": 0,
+                  "m_playSoundIfSpamming": false,
+                  "m_playMusicIfSpamming": false,
+                  "m_stopMusicFadeTime": 0,
+                  "m_restartMusicFadeTime": 0,
+                  "m_meetsRequirements": false,
+                  "m_secondaryCameraInitalDelay": 0,
+                  "m_displayButtonsOnTimedDialog": false
+                }
+              ],
+              "m_madlibs": [],
+              "m_dialogEvents": [],
+              "m_noAggroWhileDialogIsUp": false,
+              "m_noAggroNoDelay": false
+            },
+            "m_randomDialog": false,
+            "m_quest": "",
+            "m_broadcastToZone": false,
+            "m_displayInQuestList": false,
+            "m_oneShot": false
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResModifyTriggerObject, Imcodec.ObjectProperty",
+            "m_triggerObjName": "AQ_Quest_Light-Moon",
+            "m_triggerObjState": "On"
+          }
+        ]
+      },
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Items_00008318",
+        "m_descriptor2": "",
+        "m_count": 1
+      },
+      "m_locationName": "ZoneLocName_741202",
+      "m_displayImage1": "GUI/QuestButtons/Art_Quest_ChessPiece_Minotaur.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [
+        "EVENT-LegionToken",
+        "Ddl_AQ_MO_Token2"
       ],
       "m_genericEvents": [
         "EVENT-LegionToken"
@@ -1211,9 +1157,6 @@
       "m_goalType": "GOAL_TYPE_USAGE",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
-      "m_activateResults": {
-        "m_results": []
-      },
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
       "m_requiresMagicWeavingSchool": "",
@@ -1224,7 +1167,7 @@
       "m_personaName": "AQ-OLYM-NPC01_Persona",
       "m_usePatron": false,
       "m_goalName": "Goal 8",
-      "m_goalNameID": 807865799,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -1238,19 +1181,12 @@
           }
         ]
       },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Mount Olympus",
-      "m_displayImage1": "",
+      "m_locationName": "ZoneLocName_683305",
+      "m_displayImage1": "GUI/NpcPortraits/Portrait_Gryphon_Owl_A_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_AQ_MO_Athena"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -1259,7 +1195,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1269,12 +1205,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "A second victory! Well played,Wizard.",
+                "m_dialog": "WizQstC9311_00000013",
                 "m_picture": "",
-                "m_soundFile": "",
+                "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/AthenaBattleSight_AQL_05.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 824080,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -1286,7 +1222,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -1336,12 +1272,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Now, for the third Legion Token.",
+                "m_dialog": "WizQstC9311_00000014",
                 "m_picture": "",
-                "m_soundFile": "",
+                "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/AthenaBattleSight_AQL_06.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 824080,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -1353,7 +1289,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -1403,12 +1339,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Climb up to the Sky Balcony and take it from the Praetorian Guard. Did I mention they were Zeus\u0027 personal guard? Don\u0027t fret.",
+                "m_dialog": "WizQstC9311_00000015",
                 "m_picture": "",
-                "m_soundFile": "",
+                "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/AthenaBattleSight_AQL_07.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 824080,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -1420,7 +1356,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -1473,9 +1409,6 @@
       "m_goalType": "GOAL_TYPE_PERSONA",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
-      "m_activateResults": {
-        "m_results": []
-      },
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
       "m_requiresMagicWeavingSchool": "",
@@ -1484,12 +1417,12 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
       "m_zoneEntry": false,
-      "m_zoneTag": "Aquila/AQ_Z01_MountOlympus",
-      "m_proximityTag": "Volume-PraetorianGuardTaunt",
+      "m_zoneTag": "",
+      "m_proximityTag": "Enter_Volume-PraetorianGuardTaunt",
       "m_zoneExit": false,
       "m_goalName": "Goal 9",
-      "m_goalNameID": 841420231,
-      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000022",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
@@ -1509,170 +1442,27 @@
                   "m_nameOverride": "WC-NPCs_00002296",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
-                  "m_dialog": "WizQstC9312_00000062",
+                  "m_dialog": "WizQstC9311_00000017",
                   "m_picture": "GUI/NpcPortraits/Portrait_Eagle_Guard_C_MOB.dds",
                   "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/PraetorianGuard_AQL_01.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
-                  "m_interpolationDuration": 1,
-                  "m_cameraOffsetX": -342.7436,
-                  "m_cameraOffsetY": 13141.83,
-                  "m_cameraOffsetZ": 549.513,
-                  "m_pitch": 0.2999994,
-                  "m_yaw": 0.6568108,
+                  "m_cameraName": "",
+                  "m_interpolationDuration": 0,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Aquila/AQ_Z01_MountOlympus",
-                  "m_duration": 0,
-                  "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
-                  "m_walkAwayNpcTemplateID": 0,
-                  "m_walkAwayExitDirectionInDegrees": 0,
-                  "m_walkAwayFadeTime": 0,
-                  "m_walkAwayUseCurrentFacing": false,
-                  "m_standInPlayerTag": "",
-                  "m_fadeOutCamera": false,
-                  "m_snapCameraToPlayerAtExit": false,
-                  "m_secondaryCameraName": "",
-                  "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [],
-                  "m_dialogAnimationList": [],
-                  "m_dialogTurningList": [],
-                  "m_npcYawOffsetInDegrees": 0,
-                  "m_allowPlayerToMove": false,
-                  "m_soundEffectFile": "",
-                  "m_musicFile": "",
-                  "m_nonStackableMusic": false,
-                  "m_nonRepeatableMusic": false,
-                  "m_playMusicAtSFXVolume": false,
-                  "m_soundEffectDelay": 0,
-                  "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
-                  "m_dontReleaseCameraAtExit": false,
-                  "m_disableBackButton": false,
-                  "m_enableExitButton": false,
-                  "m_cameraFadeType": "",
-                  "m_cameraFadeTime": 0,
-                  "m_idleAnimation": "",
-                  "m_spamTime": 0,
-                  "m_playSoundIfSpamming": false,
-                  "m_playMusicIfSpamming": false,
-                  "m_stopMusicFadeTime": 0,
-                  "m_restartMusicFadeTime": 0,
-                  "m_meetsRequirements": false,
-                  "m_secondaryCameraInitalDelay": 0,
-                  "m_displayButtonsOnTimedDialog": false
-                }
-              ],
-              "m_madlibs": [],
-              "m_dialogEvents": [],
-              "m_noAggroWhileDialogIsUp": false,
-              "m_noAggroNoDelay": false
-            },
-            "m_randomDialog": false,
-            "m_quest": "",
-            "m_broadcastToZone": false,
-            "m_displayInQuestList": false,
-            "m_oneShot": false
-          }
-        ]
-      },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Sky Balcony",
-      "m_displayImage1": "",
-      "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": false,
-      "m_autoComplete": false,
-      "m_destinationZone": "Aquila/AQ_Z01_MountOlympus",
-      "m_goalType": "GOAL_TYPE_WAYPOINT",
-      "m_noQuestHelper": false,
-      "m_petOnlyQuest": false,
-      "m_activateResults": {
-        "m_results": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
-            "m_eventName": "EVENT-SpawnSpartan",
-            "m_subEventName": ""
-          }
-        ]
-      },
-      "m_hideGoalFloatyText": false,
-      "m_hideGoal": false,
-      "m_requiresMagicWeavingSchool": "",
-      "m_behaviors": []
-    },
-    {
-      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
-      "m_npcAdjectives": [
-        "AQ-Eagle-Praetorian.AdjRef",
-        "AQ-Eagle-Guard.AdjRef"
-      ],
-      "m_bountyTotal": 1,
-      "m_bountyType": "BT_MOB_KILL",
-      "m_goalName": "Goal 10",
-      "m_goalNameID": 572984771,
-      "m_goalTitle": "WizardQuestGoals_Kill",
-      "m_goalUnderway": "",
-      "m_hyperlink": "",
-      "m_completeText": "",
-      "m_completeResults": {
-        "m_results": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
-            "m_secondsToWait": 2
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
-            "m_dialogPrefix": "",
-            "m_activePersona": "",
-            "m_registryEntry": "",
-            "m_dialog": {
-              "m_dialogTag": "Hyperlink",
-              "m_dialogEntries": [
-                {
-                  "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "",
-                  "m_nameOverride": "WC-NPCs_00002296",
-                  "m_nameSTKey": "",
-                  "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
-                  "m_invisible": false,
-                  "m_dialog": "WizQstC9312_00000064",
-                  "m_picture": "GUI/NpcPortraits/Portrait_Eagle_Guard_B_NPC.dds",
-                  "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/PraetorianGuard_AQL_02.mp3",
-                  "m_action": "",
-                  "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
-                  "m_interpolationDuration": 3,
-                  "m_cameraOffsetX": 745.7385,
-                  "m_cameraOffsetY": 15193.34,
-                  "m_cameraOffsetZ": 359.2305,
-                  "m_pitch": -0.05000031,
-                  "m_yaw": 0.6268113,
-                  "m_roll": 0,
-                  "m_cameraShakeType": "",
-                  "m_cameraShakeDuration": 0,
-                  "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Aquila/AQ_Z01_MountOlympus",
+                  "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 0,
@@ -1697,7 +1487,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -1728,18 +1518,146 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "Praetorian Guard",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_percentChance": 100,
+        "m_descriptor": "WizQstC9311_00000016",
+        "m_descriptor2": "",
+        "m_count": 1
       },
-      "m_locationName": "Sky Balcony",
-      "m_displayImage1": "",
+      "m_locationName": "ZoneLocName_683305",
+      "m_displayImage1": "GUI/NpcPortraits/Portrait_Eagle_Guard_C_MOB.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_AQ_MO_Guard"
+      ],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Aquila/AQ_Z01_MountOlympus",
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": []
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
+      "m_npcAdjectives": [
+        "AQ-Eagle-Guard.AdjRef",
+        "AQ-Eagle-Praetorian.AdjRef"
+      ],
+      "m_bountyTotal": 1,
+      "m_bountyType": "BT_MOB_KILL",
+      "m_goalName": "Goal 10",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_Kill",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
+            "m_dialogPrefix": "",
+            "m_activePersona": "",
+            "m_registryEntry": "",
+            "m_dialog": {
+              "m_dialogTag": "Hyperlink",
+              "m_dialogEntries": [
+                {
+                  "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                  "m_personaName": "",
+                  "m_nameOverride": "WC-NPCs_00002296",
+                  "m_nameSTKey": "",
+                  "m_guiDisplay": "",
+                  "m_maxTimeSeconds": 0,
+                  "m_invisible": false,
+                  "m_dialog": "WizQstC9311_00000018",
+                  "m_picture": "GUI/NpcPortraits/Portrait_Eagle_Guard_B_NPC.dds",
+                  "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/PraetorianGuard_AQL_02.mp3",
+                  "m_action": "",
+                  "m_dialogEvent": "",
+                  "m_actorTemplateID": 0,
+                  "m_cameraName": "",
+                  "m_interpolationDuration": 0,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
+                  "m_roll": 0,
+                  "m_cameraShakeType": "",
+                  "m_cameraShakeDuration": 0,
+                  "m_cameraShakeAmplitude": 0,
+                  "m_bypassCameraOnReview": true,
+                  "m_cameraZoneName": "",
+                  "m_duration": 0,
+                  "m_delay": 0,
+                  "m_cameraHidePlayers": 0,
+                  "m_walkAwayNpcTemplateID": 0,
+                  "m_walkAwayExitDirectionInDegrees": 0,
+                  "m_walkAwayFadeTime": 0,
+                  "m_walkAwayUseCurrentFacing": false,
+                  "m_standInPlayerTag": "",
+                  "m_fadeOutCamera": false,
+                  "m_snapCameraToPlayerAtExit": false,
+                  "m_secondaryCameraName": "",
+                  "m_secondaryInterpolationDuration": 0,
+                  "m_npcStandInList": [],
+                  "m_dialogAnimationList": [],
+                  "m_dialogTurningList": [],
+                  "m_npcYawOffsetInDegrees": 0,
+                  "m_allowPlayerToMove": false,
+                  "m_soundEffectFile": "",
+                  "m_musicFile": "",
+                  "m_nonStackableMusic": false,
+                  "m_nonRepeatableMusic": false,
+                  "m_playMusicAtSFXVolume": false,
+                  "m_soundEffectDelay": 0,
+                  "m_musicDelay": 0,
+                  "m_musicFadeTime": 0,
+                  "m_dontReleaseCameraAtExit": false,
+                  "m_disableBackButton": false,
+                  "m_enableExitButton": false,
+                  "m_cameraFadeType": "",
+                  "m_cameraFadeTime": 0,
+                  "m_idleAnimation": "",
+                  "m_spamTime": 0,
+                  "m_playSoundIfSpamming": false,
+                  "m_playMusicIfSpamming": false,
+                  "m_stopMusicFadeTime": 0,
+                  "m_restartMusicFadeTime": 0,
+                  "m_meetsRequirements": false,
+                  "m_secondaryCameraInitalDelay": 0,
+                  "m_displayButtonsOnTimedDialog": false
+                }
+              ],
+              "m_madlibs": [],
+              "m_dialogEvents": [],
+              "m_noAggroWhileDialogIsUp": false,
+              "m_noAggroNoDelay": false
+            },
+            "m_randomDialog": false,
+            "m_quest": "",
+            "m_broadcastToZone": false,
+            "m_displayInQuestList": false,
+            "m_oneShot": false
+          }
+        ]
+      },
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00001513",
+        "m_count": 1
+      },
+      "m_locationName": "ZoneLocName_683305",
+      "m_displayImage1": "GUI/NpcPortraits/Portrait_Eagle_Guard_C_MOB.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [
+        "Ddl_AQ_MO_Guard"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -1747,15 +1665,6 @@
       "m_goalType": "GOAL_TYPE_BOUNTY",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
-      "m_activateResults": {
-        "m_results": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
-            "m_eventName": "EVENT-SpawnSpartan",
-            "m_subEventName": ""
-          }
-        ]
-      },
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
       "m_requiresMagicWeavingSchool": "",
@@ -1764,12 +1673,12 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "AQ-Token-Legion3.AdjRef"
+        "AQ-Token-Legion.AdjRef"
       ],
       "m_itemTotal": 1,
       "m_goalName": "Goal 11",
-      "m_goalNameID": 1646726595,
-      "m_goalTitle": "WizardQuestGoals_UseItem",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000058",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
@@ -1789,27 +1698,27 @@
                   "m_nameOverride": "WizQstC9312_00000042",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
-                  "m_dialog": "WizQstC9312_00000065",
+                  "m_dialog": "WizQstC9311_00000019",
                   "m_picture": "GUI/QuestButtons/Art_Quest_ChessPiece_Elephant.dds",
                   "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/Narrator_AQL_10.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
+                  "m_cameraName": "",
                   "m_interpolationDuration": 0,
-                  "m_cameraOffsetX": 1192.426,
-                  "m_cameraOffsetY": 15253.96,
-                  "m_cameraOffsetZ": 560.0575,
-                  "m_pitch": 0.4899989,
-                  "m_yaw": -1.51,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Aquila/AQ_Z01_MountOlympus",
+                  "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 0,
@@ -1834,7 +1743,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -1865,19 +1774,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Legion Token",
+        "m_percentChance": 100,
+        "m_descriptor": "Items_00008318",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "Sky Balcony",
-      "m_displayImage1": "",
+      "m_locationName": "ZoneLocName_683305",
+      "m_displayImage1": "GUI/QuestButtons/Art_Quest_ChessPiece_Elephant.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "AQ-Token-Legion3"
+        "EVENT-LegionToken",
+        "Ddl_AQ_MO_Token3"
       ],
       "m_genericEvents": [
         "EVENT-LegionToken"
@@ -1888,9 +1795,6 @@
       "m_goalType": "GOAL_TYPE_USAGE",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
-      "m_activateResults": {
-        "m_results": []
-      },
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
       "m_requiresMagicWeavingSchool": "",
@@ -1901,27 +1805,17 @@
       "m_personaName": "AQ-OLYM-NPC01_Persona",
       "m_usePatron": false,
       "m_goalName": "Goal 12",
-      "m_goalNameID": 1574498877,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Mount Olympus",
-      "m_displayImage1": "",
+      "m_locationName": "ZoneLocName_683305",
+      "m_displayImage1": "GUI/NpcPortraits/Portrait_Gryphon_Owl_A_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_AQ_MO_Athena"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -1930,7 +1824,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1940,12 +1834,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Well done, Wizard. You have acquired the three Legion Tokens you require. Take them down to the Arena.",
+                "m_dialog": "WizQstC9311_00000020",
                 "m_picture": "",
-                "m_soundFile": "",
+                "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/AthenaBattleSight_AQL_08.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 824080,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -1957,7 +1851,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -2007,12 +1901,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "You will meet my discordant sister. Call her Eris Golden Apple. She will try to confound and confuse you.",
+                "m_dialog": "WizQstC9311_00000021",
                 "m_picture": "",
-                "m_soundFile": "",
+                "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/AthenaBattleSight_AQL_09.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 824080,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -2024,7 +1918,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -2074,12 +1968,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Unravel Eris\u0027 mysteries and get the Key she holds. Then come back to me.",
+                "m_dialog": "WizQstC9311_00000022",
                 "m_picture": "",
-                "m_soundFile": "",
+                "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/AthenaBattleSight_AQL_10.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 824080,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -2091,7 +1985,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -2144,9 +2038,6 @@
       "m_goalType": "GOAL_TYPE_PERSONA",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
-      "m_activateResults": {
-        "m_results": []
-      },
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
       "m_requiresMagicWeavingSchool": "",
@@ -2157,27 +2048,17 @@
       "m_personaName": "AQ-OLYM-NPC05_Persona",
       "m_usePatron": false,
       "m_goalName": "Goal 13",
-      "m_goalNameID": 500757053,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Arena",
-      "m_displayImage1": "",
+      "m_locationName": "ZoneLocName_683305",
+      "m_displayImage1": "GUI/NpcPortraits/Portrait_Eagle_DruidF_D_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_AQ_MO_Eris"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -2186,7 +2067,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2196,12 +2077,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "A Wizard come to challenge the Immortals, hmmmm? Prepare to be dazed and confused!",
+                "m_dialog": "WizQstC9312_00000000",
                 "m_picture": "",
-                "m_soundFile": "",
+                "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/ErisGoldenApple_AQL_01.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 824089,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -2213,7 +2094,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -2263,12 +2144,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "You are very fair, I must admit. I\u0027ll implore Zeus to let me keep you. I have a golden cage that\u0027s just the right size.",
+                "m_dialog": "WizQstC9312_00000001",
                 "m_picture": "",
-                "m_soundFile": "",
+                "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/ErisGoldenApple_AQL_02.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 824089,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -2280,7 +2161,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -2330,24 +2211,24 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "You want the Key I possess? You\u0027re going to have to unravel my clever game by brain or brawn before I give it up.",
+                "m_dialog": "WizQstC9312_00000002",
                 "m_picture": "",
-                "m_soundFile": "",
+                "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/ErisGoldenApple_AQL_03.mp3",
                 "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 824089,
-                "m_cameraName": "",
+                "m_dialogEvent": "EVENT-SetupPuzzle",
+                "m_actorTemplateID": 0,
+                "m_cameraName": "LOCATION",
                 "m_interpolationDuration": 0,
-                "m_cameraOffsetX": 0,
-                "m_cameraOffsetY": 0,
-                "m_cameraOffsetZ": 0,
-                "m_pitch": 0,
-                "m_yaw": 0,
-                "m_roll": 0,
+                "m_cameraOffsetX": -4.422195,
+                "m_cameraOffsetY": 9311.104,
+                "m_cameraOffsetZ": -1321.776,
+                "m_pitch": 0.1170477,
+                "m_yaw": 3.140738,
+                "m_roll": -3.576279E-07,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -2397,24 +2278,24 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "I have three Legionnaires to defend me. Figure out each one\u0027s weakness and you can have the key.",
+                "m_dialog": "WizQstC9312_00000003",
                 "m_picture": "",
-                "m_soundFile": "",
+                "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/ErisGoldenApple_AQL_04.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 824089,
-                "m_cameraName": "",
-                "m_interpolationDuration": 0,
-                "m_cameraOffsetX": 0,
-                "m_cameraOffsetY": 0,
-                "m_cameraOffsetZ": 0,
-                "m_pitch": 0,
-                "m_yaw": 0,
-                "m_roll": 0,
+                "m_actorTemplateID": 0,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -5.636539,
+                "m_cameraOffsetY": 10731.33,
+                "m_cameraOffsetZ": -1154.781,
+                "m_pitch": 0.1170477,
+                "m_yaw": 3.140738,
+                "m_roll": -3.576279E-07,
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -2467,60 +2348,203 @@
       "m_goalType": "GOAL_TYPE_PERSONA",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
-      "m_activateResults": {
-        "m_results": []
-      },
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
       "m_requiresMagicWeavingSchool": "",
       "m_behaviors": []
     },
     {
-      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
-      "m_zoneEntry": false,
-      "m_zoneTag": "Aquila/AQ_Z01_MountOlympus",
-      "m_proximityTag": "",
-      "m_zoneExit": false,
+      "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
+      "m_itemAdjectives": [],
+      "m_itemTotal": 1,
       "m_goalName": "Goal 14",
       "m_goalNameID": 0,
-      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalTitle": "WizardQuestGoals_00000353",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
       "m_completeResults": {
-        "m_results": []
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
+            "m_dialogPrefix": "",
+            "m_activePersona": "",
+            "m_registryEntry": "",
+            "m_dialog": {
+              "m_dialogTag": "Hyperlink",
+              "m_dialogEntries": [
+                {
+                  "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                  "m_personaName": "AQ-OLYM-NPC05_Persona",
+                  "m_nameOverride": "",
+                  "m_nameSTKey": "",
+                  "m_guiDisplay": "",
+                  "m_maxTimeSeconds": -1,
+                  "m_invisible": false,
+                  "m_dialog": "CinematicDialogs_00000329",
+                  "m_picture": "",
+                  "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/ErisGoldenApple_AQL_05.mp3",
+                  "m_action": "",
+                  "m_dialogEvent": "",
+                  "m_actorTemplateID": 0,
+                  "m_cameraName": "",
+                  "m_interpolationDuration": 0,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
+                  "m_roll": 0,
+                  "m_cameraShakeType": "",
+                  "m_cameraShakeDuration": 0,
+                  "m_cameraShakeAmplitude": 0,
+                  "m_bypassCameraOnReview": true,
+                  "m_cameraZoneName": "",
+                  "m_duration": 0,
+                  "m_delay": 0,
+                  "m_cameraHidePlayers": 0,
+                  "m_walkAwayNpcTemplateID": 0,
+                  "m_walkAwayExitDirectionInDegrees": 0,
+                  "m_walkAwayFadeTime": 0,
+                  "m_walkAwayUseCurrentFacing": false,
+                  "m_standInPlayerTag": "",
+                  "m_fadeOutCamera": false,
+                  "m_snapCameraToPlayerAtExit": false,
+                  "m_secondaryCameraName": "",
+                  "m_secondaryInterpolationDuration": 0,
+                  "m_npcStandInList": [],
+                  "m_dialogAnimationList": [],
+                  "m_dialogTurningList": [],
+                  "m_npcYawOffsetInDegrees": 0,
+                  "m_allowPlayerToMove": false,
+                  "m_soundEffectFile": "",
+                  "m_musicFile": "",
+                  "m_nonStackableMusic": false,
+                  "m_nonRepeatableMusic": false,
+                  "m_playMusicAtSFXVolume": false,
+                  "m_soundEffectDelay": 0,
+                  "m_musicDelay": 0,
+                  "m_musicFadeTime": 0,
+                  "m_dontReleaseCameraAtExit": false,
+                  "m_disableBackButton": false,
+                  "m_enableExitButton": false,
+                  "m_cameraFadeType": "",
+                  "m_cameraFadeTime": 0,
+                  "m_idleAnimation": "",
+                  "m_spamTime": 0,
+                  "m_playSoundIfSpamming": false,
+                  "m_playMusicIfSpamming": false,
+                  "m_stopMusicFadeTime": 0,
+                  "m_restartMusicFadeTime": 0,
+                  "m_meetsRequirements": false,
+                  "m_secondaryCameraInitalDelay": 0,
+                  "m_displayButtonsOnTimedDialog": false
+                },
+                {
+                  "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                  "m_personaName": "AQ-OLYM-NPC05_Persona",
+                  "m_nameOverride": "",
+                  "m_nameSTKey": "",
+                  "m_guiDisplay": "",
+                  "m_maxTimeSeconds": -1,
+                  "m_invisible": false,
+                  "m_dialog": "CinematicDialogs_00000330",
+                  "m_picture": "",
+                  "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/ErisGoldenApple_AQL_06.mp3",
+                  "m_action": "",
+                  "m_dialogEvent": "",
+                  "m_actorTemplateID": 0,
+                  "m_cameraName": "",
+                  "m_interpolationDuration": 0,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
+                  "m_roll": 0,
+                  "m_cameraShakeType": "",
+                  "m_cameraShakeDuration": 0,
+                  "m_cameraShakeAmplitude": 0,
+                  "m_bypassCameraOnReview": true,
+                  "m_cameraZoneName": "",
+                  "m_duration": 0,
+                  "m_delay": 0,
+                  "m_cameraHidePlayers": 0,
+                  "m_walkAwayNpcTemplateID": 0,
+                  "m_walkAwayExitDirectionInDegrees": 0,
+                  "m_walkAwayFadeTime": 0,
+                  "m_walkAwayUseCurrentFacing": false,
+                  "m_standInPlayerTag": "",
+                  "m_fadeOutCamera": false,
+                  "m_snapCameraToPlayerAtExit": false,
+                  "m_secondaryCameraName": "",
+                  "m_secondaryInterpolationDuration": 0,
+                  "m_npcStandInList": [],
+                  "m_dialogAnimationList": [],
+                  "m_dialogTurningList": [],
+                  "m_npcYawOffsetInDegrees": 0,
+                  "m_allowPlayerToMove": false,
+                  "m_soundEffectFile": "",
+                  "m_musicFile": "",
+                  "m_nonStackableMusic": false,
+                  "m_nonRepeatableMusic": false,
+                  "m_playMusicAtSFXVolume": false,
+                  "m_soundEffectDelay": 0,
+                  "m_musicDelay": 0,
+                  "m_musicFadeTime": 0,
+                  "m_dontReleaseCameraAtExit": false,
+                  "m_disableBackButton": false,
+                  "m_enableExitButton": false,
+                  "m_cameraFadeType": "",
+                  "m_cameraFadeTime": 0,
+                  "m_idleAnimation": "",
+                  "m_spamTime": 0,
+                  "m_playSoundIfSpamming": false,
+                  "m_playMusicIfSpamming": false,
+                  "m_stopMusicFadeTime": 0,
+                  "m_restartMusicFadeTime": 0,
+                  "m_meetsRequirements": false,
+                  "m_secondaryCameraInitalDelay": 0,
+                  "m_displayButtonsOnTimedDialog": false
+                }
+              ],
+              "m_madlibs": [],
+              "m_dialogEvents": [],
+              "m_noAggroWhileDialogIsUp": false,
+              "m_noAggroNoDelay": false
+            },
+            "m_randomDialog": false,
+            "m_quest": "",
+            "m_broadcastToZone": false,
+            "m_displayInQuestList": false,
+            "m_oneShot": false
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
+            "m_eventName": "EVENT-CleanUp",
+            "m_subEventName": ""
+          }
+        ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Eris\u0027 puzzle",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQstC9312_00000043",
         "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "Arena",
+      "m_locationName": "ZoneLocName_683305",
       "m_displayImage1": "",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [
         "EVENT-PuzzleFinished"
       ],
-      "m_autoQualify": false,
+      "m_autoQualify": true,
       "m_autoComplete": false,
       "m_destinationZone": "Aquila/AQ_Z01_MountOlympus",
-      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_goalType": "GOAL_TYPE_USAGE",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
-      "m_activateResults": {
-        "m_results": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
-            "m_eventName": "EVENT-SetupPuzzle",
-            "m_subEventName": ""
-          }
-        ]
-      },
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
       "m_requiresMagicWeavingSchool": "",
@@ -2531,7 +2555,7 @@
       "m_personaName": "AQ-OLYM-NPC01_Persona",
       "m_usePatron": false,
       "m_goalName": "Goal 15",
-      "m_goalNameID": 1646726594,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -2545,19 +2569,12 @@
           }
         ]
       },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Mount Olympus",
-      "m_displayImage1": "",
+      "m_locationName": "ZoneLocName_683305",
+      "m_displayImage1": "GUI/NpcPortraits/Portrait_Gryphon_Owl_A_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_AQ_MO_Athena"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -2566,7 +2583,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -2576,12 +2593,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "The Key you took from Eris will allow you to open the Hall of the Watchful Eye.",
+                "m_dialog": "WizQstC9312_00000004",
                 "m_picture": "",
-                "m_soundFile": "",
+                "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/AthenaBattleSight_AQL_11.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 824080,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -2593,7 +2610,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -2643,12 +2660,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "You will have to pass through the Hall, and the Elite Cyclops Guard, to reach the Forge of Hephaestus.",
+                "m_dialog": "WizQstC9312_00000005",
                 "m_picture": "",
-                "m_soundFile": "",
+                "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/AthenaBattleSight_AQL_12.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 824080,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -2660,7 +2677,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -2710,12 +2727,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "You must win Hephaestus to your cause.",
+                "m_dialog": "WizQstC9312_00000006",
                 "m_picture": "",
-                "m_soundFile": "",
+                "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/AthenaBattleSight_AQL_13.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 824080,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -2727,7 +2744,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -2780,9 +2797,6 @@
       "m_goalType": "GOAL_TYPE_PERSONA",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
-      "m_activateResults": {
-        "m_results": []
-      },
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
       "m_requiresMagicWeavingSchool": "",
@@ -2791,12 +2805,12 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
       "m_zoneEntry": false,
-      "m_zoneTag": "Aquila/Interiors/AQ_Z01_HallOfWatchfulEye",
+      "m_zoneTag": "",
       "m_proximityTag": "Enter_Volume-Taunt",
       "m_zoneExit": false,
       "m_goalName": "Goal 16",
-      "m_goalNameID": 1574498878,
-      "m_goalTitle": "WizardQuestGoals_ExploreZone",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000022",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
@@ -2816,7 +2830,7 @@
                   "m_nameOverride": "WC-NPCs_00002294",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQstC9312_00000009",
                   "m_picture": "GUI/NpcPortraits/Portrait_Cyclops_Guard_A_MOB.dds",
@@ -2826,17 +2840,17 @@
                   "m_actorTemplateID": 0,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 0,
-                  "m_cameraOffsetX": -391.3915,
-                  "m_cameraOffsetY": -512.9728,
-                  "m_cameraOffsetZ": 21.60074,
-                  "m_pitch": -0.1799996,
-                  "m_yaw": 0.7468068,
+                  "m_cameraOffsetX": 5.905885,
+                  "m_cameraOffsetY": -1814.298,
+                  "m_cameraOffsetZ": 514.5051,
+                  "m_pitch": 0.1200005,
+                  "m_yaw": -0.0131929,
                   "m_roll": -3.576279E-07,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Aquila/Interiors/AQ_Z01_HallOfWatchfulEye",
+                  "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 0,
@@ -2861,7 +2875,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -2892,16 +2906,13 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQstC9312_00000044",
         "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "Hall of the Watchful Eye",
-      "m_displayImage1": "",
+      "m_locationName": "ZoneLocName_824074",
+      "m_displayImage1": "GUI/NpcPortraits/Portrait_Cyclops_Guard_A_MOB.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -2911,9 +2922,6 @@
       "m_goalType": "GOAL_TYPE_WAYPOINT",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
-      "m_activateResults": {
-        "m_results": []
-      },
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
       "m_requiresMagicWeavingSchool": "",
@@ -2927,17 +2935,13 @@
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL",
       "m_goalName": "Goal 17",
-      "m_goalNameID": 500757054,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
       "m_completeResults": {
         "m_results": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
-            "m_secondsToWait": 1
-          },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
             "m_dialogPrefix": "",
@@ -2952,7 +2956,7 @@
                   "m_nameOverride": "WizQstC9312_00000017",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQstC9312_00000010",
                   "m_picture": "GUI/NpcPortraits/Portrait_Cyclops_Guard_A_NPC.dds",
@@ -2960,34 +2964,32 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
-                  "m_interpolationDuration": 1,
-                  "m_cameraOffsetX": 62.1621,
-                  "m_cameraOffsetY": 1178.55,
-                  "m_cameraOffsetZ": 61.26897,
-                  "m_pitch": 0.01000035,
-                  "m_yaw": -0.0999897,
+                  "m_cameraName": "",
+                  "m_interpolationDuration": 0,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Aquila/Interiors/AQ_Z01_HallOfWatchfulEye",
+                  "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 0,
-                  "m_walkAwayNpcTemplateID": 1397332,
-                  "m_walkAwayExitDirectionInDegrees": 180,
-                  "m_walkAwayFadeTime": 3,
+                  "m_walkAwayNpcTemplateID": 0,
+                  "m_walkAwayExitDirectionInDegrees": 0,
+                  "m_walkAwayFadeTime": 0,
                   "m_walkAwayUseCurrentFacing": false,
                   "m_standInPlayerTag": "",
                   "m_fadeOutCamera": false,
                   "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [
-                    "AQ-Cyclops-Guard_StandIn instance"
-                  ],
+                  "m_npcStandInList": [],
                   "m_dialogAnimationList": [],
                   "m_dialogTurningList": [],
                   "m_npcYawOffsetInDegrees": 0,
@@ -2999,7 +3001,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -3030,16 +3032,13 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
+        "m_percentChance": 100,
         "m_descriptor": "",
-        "m_descriptor2": "Elite Cyclops Guard",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_descriptor2": "WizardMobs_00001514",
+        "m_count": 1
       },
-      "m_locationName": "Hall of the Watchful Eye",
-      "m_displayImage1": "",
+      "m_locationName": "ZoneLocName_824074",
+      "m_displayImage1": "GUI/NpcPortraits/Portrait_Cyclops_Guard_A_MOB.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -3049,9 +3048,6 @@
       "m_goalType": "GOAL_TYPE_BOUNTY",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
-      "m_activateResults": {
-        "m_results": []
-      },
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
       "m_requiresMagicWeavingSchool": "",
@@ -3062,7 +3058,7 @@
       "m_personaName": "AQ-OLYM-NPC03_Persona",
       "m_usePatron": false,
       "m_goalName": "Goal 18",
-      "m_goalNameID": 572984769,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -3076,17 +3072,8 @@
           }
         ]
       },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Hephaestus\u0027 Forge",
-      "m_displayImage1": "",
+      "m_locationName": "ZoneLocName_824073",
+      "m_displayImage1": "GUI/NpcPortraits/Gryphon_Eagle_D.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -3097,7 +3084,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3107,12 +3094,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Hail, Challenger. It has been a long time since a Wizard has made it this far. Who was the last? One of Cyrus\u0027s pupils, I think.",
+                "m_dialog": "WizQstC9312_00000011",
                 "m_picture": "",
-                "m_soundFile": "",
+                "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/HephaestusCoppersmith_AQL_01.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 824084,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -3124,7 +3111,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -3174,12 +3161,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "You want my aid? I am...indisposed. My Bronze Eagles have wandered off and I cannot get around without them.",
+                "m_dialog": "WizQstC9312_00000012",
                 "m_picture": "",
-                "m_soundFile": "",
+                "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/HephaestusCoppersmith_AQL_02.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 824084,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -3191,7 +3178,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -3241,12 +3228,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Search Olympus for my Bronze Eagles and bring them back here. Then we will talk.",
+                "m_dialog": "WizQstC9312_00000013",
                 "m_picture": "",
-                "m_soundFile": "",
+                "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/HephaestusCoppersmith_AQL_03.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 824084,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -3258,7 +3245,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -3311,9 +3298,6 @@
       "m_goalType": "GOAL_TYPE_PERSONA",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
-      "m_activateResults": {
-        "m_results": []
-      },
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
       "m_requiresMagicWeavingSchool": "",
@@ -3326,18 +3310,13 @@
       ],
       "m_itemTotal": 4,
       "m_goalName": "Goal 19",
-      "m_goalNameID": 1646726593,
-      "m_goalTitle": "WizardQuestGoals_UseItem",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000159",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
       "m_completeResults": {
         "m_results": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
-            "m_eventName": "EVENT-ShowStatues",
-            "m_subEventName": ""
-          },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.ResModifyTriggerObject, Imcodec.ObjectProperty",
             "m_triggerObjName": "AQ_Quest_Light-Eye",
@@ -3346,19 +3325,16 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Bronze Eagles",
+        "m_percentChance": 100,
+        "m_descriptor": "Items_00008317",
         "m_descriptor2": "",
-        "m_count": 4,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "Mount Olympus",
-      "m_displayImage1": "",
+      "m_locationName": "ZoneLocName_683305",
+      "m_displayImage1": "GUI/QuestButtons/Art_Quest_AQ_BronzeEagle.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "AQ-BronzeEagle"
+        "EVENT-AQ-BrozeEagle"
       ],
       "m_genericEvents": [
         "EVENT-AQ-BrozeEagle"
@@ -3367,11 +3343,8 @@
       "m_autoComplete": false,
       "m_destinationZone": "Aquila/AQ_Z01_MountOlympus",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_noQuestHelper": false,
+      "m_noQuestHelper": true,
       "m_petOnlyQuest": false,
-      "m_activateResults": {
-        "m_results": []
-      },
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
       "m_requiresMagicWeavingSchool": "",
@@ -3382,7 +3355,7 @@
       "m_personaName": "AQ-OLYM-NPC03_Persona",
       "m_usePatron": false,
       "m_goalName": "Goal 20",
-      "m_goalNameID": 606539203,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -3401,17 +3374,8 @@
           }
         ]
       },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Hephaestus\u0027 Forge",
-      "m_displayImage1": "",
+      "m_locationName": "ZoneLocName_824073",
+      "m_displayImage1": "GUI/NpcPortraits/Gryphon_Eagle_D.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -3422,7 +3386,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -3432,12 +3396,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Now, to help your quest. Ultimately, you must face Zeus himself. You\u0027ll want a wicked weapon to even the odds.",
+                "m_dialog": "WizQstC9312_00000014",
                 "m_picture": "",
-                "m_soundFile": "",
+                "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/HephaestusCoppersmith_AQL_05.mp3",
                 "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 824084,
+                "m_dialogEvent": "EVENT-ShowStatues",
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -3449,7 +3413,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -3499,12 +3463,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "I have crafted such a thing recently, for my brother, Ares. Go up to the Sky Balcony and into the Hall of Battle beyond it.",
+                "m_dialog": "WizQstC9312_00000015",
                 "m_picture": "",
-                "m_soundFile": "",
+                "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/HephaestusCoppersmith_AQL_06.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 824084,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -3516,7 +3480,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -3566,12 +3530,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Duel Ares Savage Spear and take the Sky Iron Hasta from him. Good luck, Wizard.",
+                "m_dialog": "WizQstC9312_00000016",
                 "m_picture": "",
-                "m_soundFile": "",
+                "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/HephaestusCoppersmith_AQL_07.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 824084,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -3583,7 +3547,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -3636,9 +3600,6 @@
       "m_goalType": "GOAL_TYPE_PERSONA",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
-      "m_activateResults": {
-        "m_results": []
-      },
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
       "m_requiresMagicWeavingSchool": "",
@@ -3647,12 +3608,12 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
       "m_zoneEntry": false,
-      "m_zoneTag": "Aquila/Interiors/AQ_Z01_HallOfBattle",
+      "m_zoneTag": "",
       "m_proximityTag": "Enter_Volume-AresTaunt",
       "m_zoneExit": false,
       "m_goalName": "Goal 21",
-      "m_goalNameID": 1680281027,
-      "m_goalTitle": "WizardQuestGoals_ExploreZone",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000022",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
@@ -3672,7 +3633,7 @@
                   "m_nameOverride": "WizQstC9312_00000022",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQstC9312_00000023",
                   "m_picture": "GUI/NpcPortraits/Portrait_Gryphon_Eagle_B_MOB.dds",
@@ -3682,20 +3643,20 @@
                   "m_actorTemplateID": 0,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 0,
-                  "m_cameraOffsetX": -315.5474,
-                  "m_cameraOffsetY": -586.5815,
-                  "m_cameraOffsetZ": 26.71764,
-                  "m_pitch": -0.282144,
-                  "m_yaw": 0.5513298,
+                  "m_cameraOffsetX": -0.1404495,
+                  "m_cameraOffsetY": -1545.188,
+                  "m_cameraOffsetZ": 418.1749,
+                  "m_pitch": 0.1200005,
+                  "m_yaw": 0.009998376,
                   "m_roll": -3.576279E-07,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Aquila/Interiors/AQ_Z01_HallOfBattle",
+                  "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -3717,7 +3678,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -3739,7 +3700,7 @@
                   "m_nameOverride": "WizQstC9312_00000022",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQstC9312_00000024",
                   "m_picture": "GUI/NpcPortraits/Portrait_Gryphon_Eagle_B_MOB.dds",
@@ -3784,7 +3745,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -3815,16 +3776,13 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQstC9312_00000021",
         "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "Hall of Battle",
-      "m_displayImage1": "",
+      "m_locationName": "ZoneLocName_824087",
+      "m_displayImage1": "GUI/NpcPortraits/Portrait_Gryphon_Eagle_B_MOB.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -3834,9 +3792,6 @@
       "m_goalType": "GOAL_TYPE_WAYPOINT",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
-      "m_activateResults": {
-        "m_results": []
-      },
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
       "m_requiresMagicWeavingSchool": "",
@@ -3850,26 +3805,13 @@
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL",
       "m_goalName": "Goal 22",
-      "m_goalNameID": 1540944445,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
       "m_completeResults": {
         "m_results": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResItemLoot, Imcodec.ObjectProperty",
-            "m_itemTemplateID": 1203038,
-            "m_ignoreBankLimit": false,
-            "m_zoneLevelMin": 0,
-            "m_zoneLevelMax": 0,
-            "m_sendLootMessage": false,
-            "m_sourceType": ""
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
-            "m_secondsToWait": 1
-          },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
             "m_dialogPrefix": "",
@@ -3884,7 +3826,7 @@
                   "m_nameOverride": "WizQstC9312_00000022",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQstC9312_00000025",
                   "m_picture": "GUI/NpcPortraits/Portrait_Gryphon_Eagle_B_NPC.dds",
@@ -3892,19 +3834,19 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
-                  "m_interpolationDuration": 1,
-                  "m_cameraOffsetX": 45.24046,
-                  "m_cameraOffsetY": 1448.549,
-                  "m_cameraOffsetZ": 102.6583,
-                  "m_pitch": -0.04000026,
-                  "m_yaw": -0.09999984,
+                  "m_cameraName": "",
+                  "m_interpolationDuration": 0,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Aquila/Interiors/AQ_Z01_HallOfBattle",
+                  "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 0,
@@ -3917,12 +3859,10 @@
                   "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [
-                    "AQ-Immortal-Ares_StandIn instance"
-                  ],
+                  "m_npcStandInList": [],
                   "m_dialogAnimationList": [],
                   "m_dialogTurningList": [],
-                  "m_npcYawOffsetInDegrees": -12,
+                  "m_npcYawOffsetInDegrees": 0,
                   "m_allowPlayerToMove": false,
                   "m_soundEffectFile": "",
                   "m_musicFile": "",
@@ -3931,7 +3871,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -3953,7 +3893,7 @@
                   "m_nameOverride": "WizQstC9312_00000022",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQstC9312_00000026",
                   "m_picture": "GUI/NpcPortraits/Portrait_Gryphon_Eagle_B_NPC.dds",
@@ -3986,9 +3926,7 @@
                   "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [
-                    "AQ-Immortal-Ares_StandIn instance"
-                  ],
+                  "m_npcStandInList": [],
                   "m_dialogAnimationList": [],
                   "m_dialogTurningList": [],
                   "m_npcYawOffsetInDegrees": 0,
@@ -4000,7 +3938,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -4022,7 +3960,7 @@
                   "m_nameOverride": "WizQstC9312_00000022",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQstC9312_00000027",
                   "m_picture": "GUI/NpcPortraits/Portrait_Gryphon_Eagle_B_NPC.dds",
@@ -4046,18 +3984,16 @@
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 0,
-                  "m_walkAwayNpcTemplateID": 1397333,
-                  "m_walkAwayExitDirectionInDegrees": 180,
-                  "m_walkAwayFadeTime": 1,
-                  "m_walkAwayUseCurrentFacing": true,
+                  "m_walkAwayNpcTemplateID": 0,
+                  "m_walkAwayExitDirectionInDegrees": 0,
+                  "m_walkAwayFadeTime": 0,
+                  "m_walkAwayUseCurrentFacing": false,
                   "m_standInPlayerTag": "",
                   "m_fadeOutCamera": false,
                   "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [
-                    "AQ-Immortal-Ares_StandIn instance"
-                  ],
+                  "m_npcStandInList": [],
                   "m_dialogAnimationList": [],
                   "m_dialogTurningList": [],
                   "m_npcYawOffsetInDegrees": 0,
@@ -4069,7 +4005,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -4096,20 +4032,26 @@
             "m_broadcastToZone": false,
             "m_displayInQuestList": false,
             "m_oneShot": false
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResItemLoot, Imcodec.ObjectProperty",
+            "m_itemTemplateID": 1203038,
+            "m_ignoreBankLimit": false,
+            "m_zoneLevelMin": 0,
+            "m_zoneLevelMax": 0,
+            "m_sendLootMessage": false,
+            "m_sourceType": ""
           }
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
+        "m_percentChance": 100,
         "m_descriptor": "",
-        "m_descriptor2": "Ares Savage Spear",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_descriptor2": "WizardMobs_00001515",
+        "m_count": 1
       },
-      "m_locationName": "Hall of Battle",
-      "m_displayImage1": "",
+      "m_locationName": "ZoneLocName_824087",
+      "m_displayImage1": "GUI/NpcPortraits/Portrait_Gryphon_Eagle_B_MOB.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -4119,9 +4061,6 @@
       "m_goalType": "GOAL_TYPE_BOUNTY",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
-      "m_activateResults": {
-        "m_results": []
-      },
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
       "m_requiresMagicWeavingSchool": "",
@@ -4130,12 +4069,12 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
       "m_zoneEntry": false,
-      "m_zoneTag": "Aquila/Interiors/AQ_Z01_Throne_Room",
+      "m_zoneTag": "",
       "m_proximityTag": "Enter_Volume-ZeusTaunt",
       "m_zoneExit": false,
       "m_goalName": "Goal 23",
-      "m_goalNameID": 467202621,
-      "m_goalTitle": "WizardQuestGoals_ExploreZone",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000022",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
@@ -4155,7 +4094,7 @@
                   "m_nameOverride": "WizQstC9312_00000029",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQstC9312_00000030",
                   "m_picture": "GUI/NpcPortraits/Portrait_Gryphon_Eagle_A_MOB.dds",
@@ -4163,19 +4102,19 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
+                  "m_cameraName": "",
                   "m_interpolationDuration": 0,
-                  "m_cameraOffsetX": -281.4655,
-                  "m_cameraOffsetY": -1067.008,
-                  "m_cameraOffsetZ": 1.706437,
-                  "m_pitch": -0.4322519,
-                  "m_yaw": 0.2635398,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Aquila/Interiors/AQ_Z01_Throne_Room",
+                  "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 0,
@@ -4200,7 +4139,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -4222,27 +4161,27 @@
                   "m_nameOverride": "WizQstC9312_00000029",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQstC9312_00000031",
-                  "m_picture": "GUI/NpcPortraits/Portrait_Gryphon_Eagle_A_MOB.dds",
+                  "m_picture": "",
                   "m_soundFile": "|Sound_Dialogue_AQL|WorldData|Sound/Dialogue/ZeusSkyFather_AQL_02.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
-                  "m_interpolationDuration": 4,
-                  "m_cameraOffsetX": -343.6062,
-                  "m_cameraOffsetY": -1853.081,
-                  "m_cameraOffsetZ": 542.429,
-                  "m_pitch": 0.4077484,
-                  "m_yaw": 0.3235397,
+                  "m_cameraName": "",
+                  "m_interpolationDuration": 0,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Aquila/Interiors/AQ_Z01_Throne_Room",
+                  "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 0,
@@ -4267,7 +4206,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -4298,16 +4237,13 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQstC9312_00000028",
         "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "Throne Room",
-      "m_displayImage1": "",
+      "m_locationName": "ZoneLocName_824072",
+      "m_displayImage1": "GUI/NpcPortraits/Portrait_Gryphon_Eagle_A_MOB.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -4317,9 +4253,6 @@
       "m_goalType": "GOAL_TYPE_WAYPOINT",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
-      "m_activateResults": {
-        "m_results": []
-      },
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
       "m_requiresMagicWeavingSchool": "",
@@ -4333,7 +4266,7 @@
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL",
       "m_goalName": "Goal 24",
-      "m_goalNameID": 606539202,
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -4361,10 +4294,6 @@
             "m_triggerObjState": "Off"
           },
           {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
-            "m_secondsToWait": 1
-          },
-          {
             "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
             "m_dialogPrefix": "",
             "m_activePersona": "",
@@ -4386,22 +4315,22 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
-                  "m_interpolationDuration": 1,
-                  "m_cameraOffsetX": 91.9617,
-                  "m_cameraOffsetY": 287.0195,
-                  "m_cameraOffsetZ": 88.84701,
-                  "m_pitch": -0.1622518,
-                  "m_yaw": -0.216461,
+                  "m_cameraName": "",
+                  "m_interpolationDuration": 0,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
                   "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Aquila/Interiors/AQ_Z01_Throne_Room",
+                  "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -4411,9 +4340,7 @@
                   "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [
-                    "AQ-Immortal-Zeus-A_StandIn instance"
-                  ],
+                  "m_npcStandInList": [],
                   "m_dialogAnimationList": [],
                   "m_dialogTurningList": [],
                   "m_npcYawOffsetInDegrees": 0,
@@ -4425,7 +4352,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -4471,18 +4398,16 @@
                   "m_duration": 0,
                   "m_delay": 0,
                   "m_cameraHidePlayers": 0,
-                  "m_walkAwayNpcTemplateID": 1397334,
-                  "m_walkAwayExitDirectionInDegrees": 1,
-                  "m_walkAwayFadeTime": 1,
-                  "m_walkAwayUseCurrentFacing": true,
+                  "m_walkAwayNpcTemplateID": 0,
+                  "m_walkAwayExitDirectionInDegrees": 0,
+                  "m_walkAwayFadeTime": 0,
+                  "m_walkAwayUseCurrentFacing": false,
                   "m_standInPlayerTag": "",
                   "m_fadeOutCamera": false,
                   "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [
-                    "AQ-Immortal-Zeus-A_StandIn instance"
-                  ],
+                  "m_npcStandInList": [],
                   "m_dialogAnimationList": [],
                   "m_dialogTurningList": [],
                   "m_npcYawOffsetInDegrees": 0,
@@ -4494,7 +4419,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -4525,16 +4450,13 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
+        "m_percentChance": 100,
         "m_descriptor": "",
-        "m_descriptor2": "Zeus Sky Father",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_descriptor2": "WizardMobs_00001516",
+        "m_count": 1
       },
-      "m_locationName": "Throne Room",
-      "m_displayImage1": "",
+      "m_locationName": "ZoneLocName_824072",
+      "m_displayImage1": "GUI/NpcPortraits/Portrait_Gryphon_Eagle_A_MOB.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -4544,47 +4466,20 @@
       "m_goalType": "GOAL_TYPE_BOUNTY",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
-      "m_activateResults": {
-        "m_results": []
-      },
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
       "m_requiresMagicWeavingSchool": "",
       "m_behaviors": []
     }
   ],
-  "m_startResults": {
-    "m_results": []
-  },
   "m_endResults": {
     "m_results": [
       {
         "$type": "Imcodec.ObjectProperty.TypeCache.ResDropTable, Imcodec.ObjectProperty",
         "m_tableName": "AQ-OLYM-C01-001",
-        "m_maxRolls": 1
+        "m_maxRolls": 0
       }
     ]
-  },
-  "m_requirements": {
-    "m_requirements": [
-      {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ReqInZone, Imcodec.ObjectProperty",
-        "m_zoneName": "Aquila/AQ_Z01_MountOlympus",
-        "m_applyNOT": false,
-        "m_operator": "ROP_AND"
-      },
-      {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
-        "m_entryName": "Complete",
-        "m_displayName": "",
-        "m_isQuestRegistry": true,
-        "m_questName": "AQ-GARD-C01-001",
-        "m_applyNOT": false,
-        "m_operator": "ROP_AND"
-      }
-    ],
-    "m_applyNOT": false,
-    "m_operator": "ROP_AND"
   },
   "m_prepAlways": false,
   "m_clientTags": [],
@@ -4598,7 +4493,7 @@
         "Goal 1"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
@@ -4609,7 +4504,7 @@
         "Goal 2"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
@@ -4620,7 +4515,7 @@
         "Goal 3"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
@@ -4631,7 +4526,7 @@
         "Goal 4"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
@@ -4642,7 +4537,7 @@
         "Goal 5"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
@@ -4653,7 +4548,7 @@
         "Goal 6"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
@@ -4664,7 +4559,7 @@
         "Goal 7"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
@@ -4675,7 +4570,7 @@
         "Goal 8"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
@@ -4686,7 +4581,7 @@
         "Goal 9"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
@@ -4697,7 +4592,7 @@
         "Goal 10"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
@@ -4708,7 +4603,7 @@
         "Goal 11"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
@@ -4719,7 +4614,7 @@
         "Goal 12"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
@@ -4730,7 +4625,7 @@
         "Goal 13"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
@@ -4741,7 +4636,7 @@
         "Goal 14"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
@@ -4752,7 +4647,7 @@
         "Goal 15"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
@@ -4763,7 +4658,7 @@
         "Goal 16"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
@@ -4774,7 +4669,7 @@
         "Goal 17"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
@@ -4785,7 +4680,7 @@
         "Goal 18"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
@@ -4796,7 +4691,7 @@
         "Goal 19"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
@@ -4807,7 +4702,7 @@
         "Goal 20"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
@@ -4818,7 +4713,7 @@
         "Goal 21"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
@@ -4829,7 +4724,7 @@
         "Goal 22"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
@@ -4840,7 +4735,7 @@
         "Goal 23"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
@@ -4851,7 +4746,7 @@
         "Goal 24"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
@@ -4860,19 +4755,23 @@
       "m_goalsOR": [],
       "m_goalsToAdd": [],
       "m_completeQuest": true,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     }
   ],
-  "m_questLevel": 76,
-  "m_questRepeat": 0,
+  "m_questLevel": 1,
+  "m_questRepeat": 1,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
+  "m_dialogList": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+    "m_dialogs": []
+  },
   "m_missionDoors": [],
   "m_dynaMods": [],
   "m_isHidden": false,
   "m_outdated": false,
   "m_noQuestHelper": false,
-  "m_mainline": true,
+  "m_mainline": false,
   "m_defaultDialogAnimation": [],
   "m_skipQHAutoSelect": false,
   "m_questEffectInfoList": [],

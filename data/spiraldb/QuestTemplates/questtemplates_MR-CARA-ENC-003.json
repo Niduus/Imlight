@@ -408,7 +408,12 @@
       "m_locationName": "ZoneLocName_1391126",
       "m_displayImage1": "GUI/QuestButtons/Art_Portrait_PowerOrb.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "MR_MedicineBall instance",
+        "MR_MedicineBall_01",
+        "MR_MedicineBall_02",
+        "MR_MedicineBall_03"
+      ],
       "m_genericEvents": [
         "Goal_Use_MedicineBall_01"
       ],

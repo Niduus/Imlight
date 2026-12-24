@@ -149,8 +149,10 @@ internal sealed class InteractQuestSelectComponent(ZoneEntity entity)
             goalList.Add(goal);
         }
 
+        // Steps rebuilt from Wizard404 name the placed object by its zone tag, not its kind.
         foreach (var (questName, goal) in StandInGoalsOf(gameObjectTemplate, Entity.Zone?.ZonePath)
-                     .Concat(UnnamedUsageGoals.Of(gameObjectTemplate, Entity.Zone?.ZonePath))) {
+                     .Concat(UnnamedUsageGoals.Of(gameObjectTemplate, Entity.Zone?.ZonePath))
+                     .Concat(UsageGoals.OfTag(Entity.Info?.m_zoneTag))) {
             if (!_usageGoalsByQuest.TryGetValue(questName, out var goalList)) {
                 goalList = [];
                 _usageGoalsByQuest[questName] = goalList;
@@ -315,7 +317,7 @@ internal sealed class InteractQuestSelectComponent(ZoneEntity entity)
     // Words that mark a thing as a ride or a way somewhere.
     private static readonly string[] s_travelWords =
         ["Teleport", "Portal", "Pod", "Wing", "Ship", "Boat", "Balloon", "Glider", "Cannon", "Zeppelin", "Blimp", "Raft",
-         "Carriage", "Lift", "Elevator", "Gondola", "Catapult", "Launcher"];
+         "Carriage", "Lift", "Elevator", "Gondola", "Catapult", "Launcher", "Dingy", "Dinghy", "Rowboat"];
 
     /// <summary>
     /// A ride the live server runs: a thing used for a step that does nothing itself (no state, no results of its own),
@@ -329,7 +331,7 @@ internal sealed class InteractQuestSelectComponent(ZoneEntity entity)
                                   List<(QuestInstance Quest, GoalTemplate Goal, GoalInstance GoalProgress)> activeGoals) {
         var name = (Entity.Template as GameObjectTemplate)?.m_objectName.ToString() ?? "";
         var here = Entity.Zone?.ZonePath;
-        if (string.IsNullOrEmpty(here) || Entity.GetComponentOfType<InteractDoorTeleportComponent>() is not null
+        if (string.IsNullOrEmpty(here) || InteractDoorTeleportComponent.IsDoor(Entity)
             || Entity.GetComponentOfType<InteractObjectStateComponent>() is not null) {
             return;
         }
@@ -483,7 +485,7 @@ internal sealed class InteractQuestSelectComponent(ZoneEntity entity)
     // uses of Survey Camp's teleport stone, the only one there: the first use took the stone away for the wizard, so the
     // step stopped at 1 of 3 for good (Zoom's log, 2026-11-25 16:40-17:15).
     private bool IsTravel => Entity.GetComponentOfType<StreetTeleporterComponent>() is not null
-                             || Entity.GetComponentOfType<InteractDoorTeleportComponent>() is not null
+                             || InteractDoorTeleportComponent.IsDoor(Entity)
                              || Entity.GetComponentOfType<WorldTeleportDoorComponent>() is not null
                              || Entity.GetComponentOfType<CustomTeleporterComponent>() is not null;
 
@@ -620,6 +622,10 @@ internal sealed class InteractQuestSelectComponent(ZoneEntity entity)
     internal static IEnumerable<(string Quest, GoalTemplate Goal)> UsageGoalsOf(GameObjectTemplate template)
         => UsageGoals.Of(template);
 
+    /// <summary>The usage goals that name one placed object by its zone tag ("AH_AH-FORB-MAIN-004_Goal01_01 instance").</summary>
+    internal static IEnumerable<(string Quest, GoalTemplate Goal)> UsageGoalsOfTag(string zoneTag)
+        => UsageGoals.OfTag(zoneTag);
+
     private static IEnumerable<InteractOptionTemplate> InteractOptions(GameObjectTemplate gameObjectTemplate)
         => gameObjectTemplate.m_behaviors
             .OfType<InteractableBehaviorTemplate>()
@@ -658,8 +664,13 @@ internal sealed class InteractQuestSelectComponent(ZoneEntity entity)
 
                     var index = _all.Count;
                     _all.Add((quest.m_questName, goal));
+                    // A step that names the placed object ("NV_FrameTeleport_LVR_To_NucGallery instance") names its kind too:
+                    // the object is found by kind, and Mad Maxine's frame never counted its step (MoMi, 2026-12-08).
                     foreach (var tag in goal.m_clientTags ?? []) {
                         Add(_byTag, tag, index);
+                        if (((string) tag)?.EndsWith(" instance", StringComparison.OrdinalIgnoreCase) == true) {
+                            Add(_byTag, ((string) tag)[..^" instance".Length], index);
+                        }
                     }
 
                     Add(_byGoal, (quest.m_questName, goal.m_goalName), index);
@@ -758,6 +769,19 @@ internal sealed class InteractQuestSelectComponent(ZoneEntity entity)
             var goals = Current();
 
             return Matches(template).Distinct().Order().Select(index => goals._all[index]);
+        }
+
+        internal static IEnumerable<(string Quest, GoalTemplate Goal)> OfTag(string zoneTag) {
+            if (string.IsNullOrEmpty(zoneTag)) {
+                return [];
+            }
+
+            var goals = Current();
+            var bare = zoneTag.EndsWith(" instance", StringComparison.OrdinalIgnoreCase) ? zoneTag[..^" instance".Length] : zoneTag;
+
+            return new[] { zoneTag, bare, bare + " instance" }.Distinct()
+                .SelectMany(tag => goals._byTag.TryGetValue(tag, out var list) ? list : [])
+                .Distinct().Order().Select(index => goals._all[index]).ToList();
         }
 
         private static IEnumerable<int> Matches(GameObjectTemplate template) {

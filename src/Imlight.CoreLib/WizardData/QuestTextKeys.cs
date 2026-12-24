@@ -60,6 +60,20 @@ public static partial class QuestTextKeys {
             .SelectMany(d => d.m_dialogEntries ?? [])
             .OfType<NPCDialogEntry>() ?? [];
 
+    private static IEnumerable<NPCDialogEntry> ResultEntries(ResultList results)
+        => results?.m_results?.OfType<ResActorDialog>()
+            .SelectMany(r => r.m_dialog?.m_dialogEntries ?? [])
+            .OfType<NPCDialogEntry>() ?? [];
+
+    // Every line of the quest: its dialogs, its steps' dialogs, and the dialogs its results play (a step's ending
+    // scene, as Dasein's lines in the Treble Chamber, LM-TELOS-MAIN-011).
+    private static IEnumerable<NPCDialogEntry> AllEntries(QuestTemplate quest)
+        => DialogEntries(quest.m_dialogList)
+            .Concat(ResultEntries(quest.m_startResults))
+            .Concat(ResultEntries(quest.m_endResults))
+            .Concat((quest.m_goals ?? []).Where(g => g is not null)
+                .SelectMany(g => DialogEntries(g.m_dialogList).Concat(ResultEntries(g.m_completeResults))));
+
     private static void Resolve(IReadOnlyList<QuestTemplate> quests) {
         var wanted = new HashSet<string>(StringComparer.Ordinal);
         void Want(string value) {
@@ -69,18 +83,16 @@ public static partial class QuestTextKeys {
         }
 
         var ours = quests.Where(q => q is not null && (IsText(q.m_questTitle)
-            || DialogEntries(q.m_dialogList).Any(e => IsText(e.m_dialog) || IsText(e.m_nameOverride))
-            || q.m_goals.Any(g => DialogEntries(g.m_dialogList).Any(e => IsText(e.m_nameOverride)))
+            || AllEntries(q).Any(e => IsText(e.m_dialog) || IsText(e.m_nameOverride))
             || q.m_goals.Any(g => IsText(g.m_goalTitle)
-                || IsText(g.m_tallyCounter?.m_descriptor) || IsText(g.m_tallyCounter?.m_descriptor2)
-                || DialogEntries(g.m_dialogList).Any(e => IsText(e.m_dialog))))).ToList();
+                || IsText(g.m_tallyCounter?.m_descriptor) || IsText(g.m_tallyCounter?.m_descriptor2)))).ToList();
         if (ours.Count == 0) {
             return;
         }
 
         foreach (var quest in ours) {
             Want(quest.m_questTitle);
-            foreach (var entry in DialogEntries(quest.m_dialogList)) {
+            foreach (var entry in AllEntries(quest)) {
                 Want(entry.m_dialog);
                 Want(entry.m_nameOverride);
             }
@@ -89,10 +101,6 @@ public static partial class QuestTextKeys {
                 Want(goal.m_goalTitle);
                 Want(goal.m_tallyCounter?.m_descriptor);
                 Want(goal.m_tallyCounter?.m_descriptor2);
-                foreach (var entry in DialogEntries(goal.m_dialogList)) {
-                    Want(entry.m_dialog);
-                    Want(entry.m_nameOverride);
-                }
             }
         }
 
@@ -137,8 +145,7 @@ public static partial class QuestTextKeys {
 
         foreach (var quest in ours) {
             // The quest's own dialogue table is the one most of its lines are in.
-            var allLines = DialogEntries(quest.m_dialogList)
-                .Concat(quest.m_goals.SelectMany(g => DialogEntries(g.m_dialogList)))
+            var allLines = AllEntries(quest)
                 .Select(e => (string) e.m_dialog)
                 .Concat(quest.m_goals.SelectMany(g => new[] { (string) g.m_tallyCounter?.m_descriptor, (string) g.m_tallyCounter?.m_descriptor2 }))
                 .Where(IsText)
@@ -151,7 +158,7 @@ public static partial class QuestTextKeys {
                 .FirstOrDefault()?.Key;
 
             quest.m_questTitle = Pick(quest.m_questTitle, null, "QuestTitle", "QuestTitle*");
-            foreach (var entry in DialogEntries(quest.m_dialogList)) {
+            foreach (var entry in AllEntries(quest)) {
                 entry.m_dialog = Pick(entry.m_dialog, home, "WizQst*");
                 entry.m_nameOverride = SpeakerName(entry.m_nameOverride);
             }
@@ -161,11 +168,6 @@ public static partial class QuestTextKeys {
                 if (goal.m_tallyCounter is { } tally) {
                     tally.m_descriptor = Pick(tally.m_descriptor, home, "WizardMobs", "WizItems", "WizardGameObjects", "WizQst*");
                     tally.m_descriptor2 = Pick(tally.m_descriptor2, home, "WizardMobs", "WizItems", "WizardGameObjects", "WizQst*");
-                }
-
-                foreach (var entry in DialogEntries(goal.m_dialogList)) {
-                    entry.m_dialog = Pick(entry.m_dialog, home, "WizQst*");
-                    entry.m_nameOverride = SpeakerName(entry.m_nameOverride);
                 }
             }
         }

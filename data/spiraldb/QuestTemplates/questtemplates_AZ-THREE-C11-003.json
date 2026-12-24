@@ -2,41 +2,31 @@
   "$type": "Imcodec.ObjectProperty.TypeCache.QuestTemplate, Imcodec.ObjectProperty",
   "m_questName": "AZ-THREE-C11-003",
   "m_questNameID": 0,
-  "m_questTitle": "King and Stoneheart",
+  "m_questTitle": "QuestTitle_9D105",
   "m_questInfo": "",
   "m_questPrep": "",
   "m_questUnderway": "",
   "m_questComplete": "",
   "m_startGoals": [
-    "1_WizardQuestGoalsTalkNPC"
+    "Goal"
   ],
   "m_goals": [
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
       "m_personaName": "AZ-3POINTS-NPC07_Persona",
       "m_usePatron": false,
-      "m_goalName": "1_WizardQuestGoalsTalkNPC",
-      "m_goalNameID": 2559431,
+      "m_goalName": "Goal",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Three Points",
+      "m_locationName": "ZoneLocName_643242",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Tritops_Warrior_J_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_AZ_3Points_OldManHuehue"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -45,7 +35,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -55,12 +45,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Ah, the Statue of Aztlan! Did you know he was one of the first heroes of Azteca?",
-                "m_picture": "GUI/NpcPortraits/Portrait_Tritops_Warrior_J_NPC.dds",
+                "m_dialog": "WizQst9D105_00000004",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/OldManHuehue_AZT_01.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 643266,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -122,12 +112,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Of course I can help you fix it! I have some excellent tools. (And maybe a little bit of magic). Good as new!",
-                "m_picture": "GUI/NpcPortraits/Portrait_Tritops_Warrior_J_NPC.dds",
+                "m_dialog": "WizQst9D105_00000005",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/OldManHuehue_AZT_02.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 643266,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -189,12 +179,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "You can raise it to the plaza in the Zocalo now!",
-                "m_picture": "GUI/NpcPortraits/Portrait_Tritops_Warrior_J_NPC.dds",
+                "m_dialog": "WizQst9D105_00000006",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/OldManHuehue_AZT_03.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 643266,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -267,14 +257,12 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "AZ-BrokenStatue_Body.AdjRef",
-        "AZ-BrokenStatue_Head.AdjRef",
         "AZ-BrokenStatue_Fixed.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "2_Restore",
-      "m_goalNameID": 572984775,
-      "m_goalTitle": "Restore",
+      "m_goalName": "Goal 1",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000364",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
@@ -294,7 +282,7 @@
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQst9D105_00000007",
                   "m_picture": "GUI/QuestButtons/Location_AZ_Statue_Zocolo_Broken.dds",
@@ -303,7 +291,7 @@
                   "m_dialogEvent": "FixStatue",
                   "m_actorTemplateID": 0,
                   "m_cameraName": "LOCATION",
-                  "m_interpolationDuration": 6,
+                  "m_interpolationDuration": 1,
                   "m_cameraOffsetX": 439.9586,
                   "m_cameraOffsetY": 9244.898,
                   "m_cameraOffsetZ": 1029.282,
@@ -313,11 +301,11 @@
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
+                  "m_bypassCameraOnReview": false,
                   "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -339,7 +327,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -361,7 +349,7 @@
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQst9D105_00000008",
                   "m_picture": "GUI/QuestButtons/Location_AZ_Statue_Zocolo_Broken.dds",
@@ -380,11 +368,11 @@
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
+                  "m_bypassCameraOnReview": false,
                   "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -406,7 +394,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -437,21 +425,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Statue",
+        "m_percentChance": 100,
+        "m_descriptor": "GUI_00000010",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "The Zocalo",
+      "m_locationName": "ZoneLocName_643250",
       "m_displayImage1": "GUI/QuestButtons/Location_AZ_Statue_Zocolo_Broken.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "AZ-BrokenStatue_Body",
-        "AZ-BrokenStatue_Head",
-        "AZ-BrokenStatue_Fixed"
+        "AZ-BrokenStatue_Fixed_Used",
+        "Ddl_AZ_Zoca_BrokenStatue"
       ],
       "m_genericEvents": [
         "AZ-BrokenStatue_Fixed_Used"
@@ -459,10 +443,6 @@
       "m_autoQualify": true,
       "m_autoComplete": false,
       "m_destinationZone": "Azteca/AZ_Z00_Zocalo",
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": []
-      },
       "m_goalType": "GOAL_TYPE_USAGE",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
@@ -475,28 +455,18 @@
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
       "m_personaName": "AZ-3POINTS-NPC04_Persona",
       "m_usePatron": false,
-      "m_goalName": "3_WizardQuestGoalsTalkNPC",
-      "m_goalNameID": 606539207,
+      "m_goalName": "Goal 2",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Three Points",
+      "m_locationName": "ZoneLocName_643242",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Raptor_WarriorF_A_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_AZ_3Points_TociTwoFace"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -505,7 +475,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -515,12 +485,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Thank you for your help, Magician. Anything we can do to unite the people in this time of strife is important.",
-                "m_picture": "GUI/NpcPortraits/Portrait_Raptor_WarriorF_A_NPC.dds",
+                "m_dialog": "WizQst9D105_00000003",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/TociTwoFace_AZT_20.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 643263,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -591,9 +561,6 @@
       "m_behaviors": []
     }
   ],
-  "m_startResults": {
-    "m_results": []
-  },
   "m_endResults": {
     "m_results": [
       {
@@ -603,65 +570,50 @@
       }
     ]
   },
-  "m_requirements": {
-    "m_requirements": [
-      {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
-        "m_entryName": "Complete",
-        "m_displayName": "",
-        "m_isQuestRegistry": true,
-        "m_questName": "AZ-THREE-C11-002",
-        "m_applyNOT": false,
-        "m_operator": "ROP_AND"
-      }
-    ],
-    "m_applyNOT": false,
-    "m_operator": "ROP_AND"
-  },
   "m_prepAlways": false,
   "m_clientTags": [],
   "m_goalLogic": [
     {
       "m_goalsAND": [
-        "1_WizardQuestGoalsTalkNPC"
+        "Goal"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "2_Restore"
+        "Goal 1"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "2_Restore"
+        "Goal 1"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "3_WizardQuestGoalsTalkNPC"
+        "Goal 2"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "3_WizardQuestGoalsTalkNPC"
+        "Goal 2"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [],
       "m_completeQuest": true,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     }
   ],
-  "m_questLevel": 81,
-  "m_questRepeat": 0,
+  "m_questLevel": 1,
+  "m_questRepeat": 1,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
   "m_dialogList": {
     "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
     "m_dialogs": [
       {
-        "m_dialogTag": "Prep",
+        "m_dialogTag": "Underway",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -671,12 +623,88 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "That was a joke! I wouldn\u0027t expect a Magician to know anything about stone work.",
-            "m_picture": "GUI/NpcPortraits/Portrait_Raptor_WarriorF_A_NPC.dds",
+            "m_dialog": "WizQst9D105_00000000",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/TociTwoFace_AZT_19.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 0,
+            "m_cameraName": "",
+            "m_interpolationDuration": 0,
+            "m_cameraOffsetX": 0,
+            "m_cameraOffsetY": 0,
+            "m_cameraOffsetZ": 0,
+            "m_pitch": 0,
+            "m_yaw": 0,
+            "m_roll": 0,
+            "m_cameraShakeType": "",
+            "m_cameraShakeDuration": 0,
+            "m_cameraShakeAmplitude": 0,
+            "m_bypassCameraOnReview": false,
+            "m_cameraZoneName": "",
+            "m_duration": 0,
+            "m_delay": 0,
+            "m_cameraHidePlayers": 0,
+            "m_walkAwayNpcTemplateID": 0,
+            "m_walkAwayExitDirectionInDegrees": 0,
+            "m_walkAwayFadeTime": 0,
+            "m_walkAwayUseCurrentFacing": false,
+            "m_standInPlayerTag": "",
+            "m_fadeOutCamera": false,
+            "m_snapCameraToPlayerAtExit": false,
+            "m_secondaryCameraName": "",
+            "m_secondaryInterpolationDuration": 0,
+            "m_npcStandInList": [],
+            "m_dialogAnimationList": [],
+            "m_dialogTurningList": [],
+            "m_npcYawOffsetInDegrees": 0,
+            "m_allowPlayerToMove": false,
+            "m_soundEffectFile": "",
+            "m_musicFile": "",
+            "m_nonStackableMusic": false,
+            "m_nonRepeatableMusic": false,
+            "m_playMusicAtSFXVolume": false,
+            "m_soundEffectDelay": 0,
+            "m_musicDelay": 0,
+            "m_musicFadeTime": 0,
+            "m_dontReleaseCameraAtExit": false,
+            "m_disableBackButton": false,
+            "m_enableExitButton": false,
+            "m_cameraFadeType": "",
+            "m_cameraFadeTime": 0,
+            "m_idleAnimation": "",
+            "m_spamTime": 0,
+            "m_playSoundIfSpamming": false,
+            "m_playMusicIfSpamming": false,
+            "m_stopMusicFadeTime": 0,
+            "m_restartMusicFadeTime": 0,
+            "m_meetsRequirements": false,
+            "m_secondaryCameraInitalDelay": 0,
+            "m_displayButtonsOnTimedDialog": false
+          }
+        ],
+        "m_madlibs": [],
+        "m_dialogEvents": [],
+        "m_noAggroWhileDialogIsUp": false,
+        "m_noAggroNoDelay": false
+      },
+      {
+        "m_dialogTag": "QuestInfo",
+        "m_dialogEntries": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "AZ-3POINTS-NPC04_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": "",
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_dialog": "WizQst9D105_00000001",
+            "m_picture": "",
             "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/TociTwoFace_AZT_17.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 643263,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -738,88 +766,12 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "However, if you take the pieces over to Old Man Huehue, he can help you restore the Aztlan Statue. Then you can raise it up!",
-            "m_picture": "GUI/NpcPortraits/Portrait_Raptor_WarriorF_A_NPC.dds",
+            "m_dialog": "WizQst9D105_00000002",
+            "m_picture": "",
             "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/TociTwoFace_AZT_18.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 643263,
-            "m_cameraName": "",
-            "m_interpolationDuration": 0,
-            "m_cameraOffsetX": 0,
-            "m_cameraOffsetY": 0,
-            "m_cameraOffsetZ": 0,
-            "m_pitch": 0,
-            "m_yaw": 0,
-            "m_roll": 0,
-            "m_cameraShakeType": "",
-            "m_cameraShakeDuration": 0,
-            "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
-            "m_cameraZoneName": "",
-            "m_duration": 0,
-            "m_delay": 0,
-            "m_cameraHidePlayers": 0,
-            "m_walkAwayNpcTemplateID": 0,
-            "m_walkAwayExitDirectionInDegrees": 0,
-            "m_walkAwayFadeTime": 0,
-            "m_walkAwayUseCurrentFacing": false,
-            "m_standInPlayerTag": "",
-            "m_fadeOutCamera": false,
-            "m_snapCameraToPlayerAtExit": false,
-            "m_secondaryCameraName": "",
-            "m_secondaryInterpolationDuration": 0,
-            "m_npcStandInList": [],
-            "m_dialogAnimationList": [],
-            "m_dialogTurningList": [],
-            "m_npcYawOffsetInDegrees": 0,
-            "m_allowPlayerToMove": false,
-            "m_soundEffectFile": "",
-            "m_musicFile": "",
-            "m_nonStackableMusic": false,
-            "m_nonRepeatableMusic": false,
-            "m_playMusicAtSFXVolume": false,
-            "m_soundEffectDelay": 0,
-            "m_musicDelay": 0,
-            "m_musicFadeTime": 0,
-            "m_dontReleaseCameraAtExit": false,
-            "m_disableBackButton": false,
-            "m_enableExitButton": false,
-            "m_cameraFadeType": "",
-            "m_cameraFadeTime": 0,
-            "m_idleAnimation": "",
-            "m_spamTime": 0,
-            "m_playSoundIfSpamming": false,
-            "m_playMusicIfSpamming": false,
-            "m_stopMusicFadeTime": 0,
-            "m_restartMusicFadeTime": 0,
-            "m_meetsRequirements": false,
-            "m_secondaryCameraInitalDelay": 0,
-            "m_displayButtonsOnTimedDialog": false
-          }
-        ],
-        "m_madlibs": [],
-        "m_dialogEvents": [],
-        "m_noAggroWhileDialogIsUp": false,
-        "m_noAggroNoDelay": false
-      },
-      {
-        "m_dialogTag": "Underway",
-        "m_dialogEntries": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "AZ-3POINTS-NPC04_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": "",
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_dialog": "Take the parts of the Statue to Old Man Huehue. He\u0027s a skilled craftsman. Once he repairs it, raise it up!",
-            "m_picture": "GUI/NpcPortraits/Portrait_Raptor_WarriorF_A_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/TociTwoFace_AZT_19.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 643263,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,

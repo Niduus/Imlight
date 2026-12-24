@@ -17,13 +17,18 @@
       "m_hyperlink": null,
       "m_completeText": null,
       "m_completeResults": {
-        "m_results": []
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 1
+          }
+        ]
       },
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 100,
-        "m_descriptor": "Mounted Cannons",
-        "m_descriptor2": "Combat Wombat",
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00004404",
         "m_count": 4,
         "m_tallyResults": {
           "m_results": []
@@ -35,14 +40,57 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "WL-RANCH-NPC01_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1852CC_00000010",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Koala_JudgeF_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Judge_Judi_WL-RANCH_020.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1594052,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 217.04,
+                "m_cameraOffsetY": -2820.463,
+                "m_cameraOffsetZ": -353.37,
+                "m_pitch": 0.15,
+                "m_yaw": 0.993602,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/WL_Z06_CollieRanch",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Wallaru/WL_Z06_CollieRanch",
       "m_locationName": "Collie Ranch",
       "m_goalName": "1_WizardQuestGoalsKillCollect",
       "m_goalTitle": "WizardQuestGoals_KillCollect",
       "m_goalType": "GOAL_TYPE_BOUNTYCOLLECT",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "WL_Wombat_Combat_A_02.AdjRef"
+      ],
       "m_bountyTotal": 4,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -56,13 +104,54 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Koala_JudgeF_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "WL-RANCH-NPC01_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1852CC_00000011",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Koala_JudgeF_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Judge_Judi_WL-RANCH_021.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1594052,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 217.04,
+                "m_cameraOffsetY": -2820.463,
+                "m_cameraOffsetZ": -353.37,
+                "m_pitch": 0.15,
+                "m_yaw": 0.993602,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/WL_Z06_CollieRanch",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Wallaru/WL_Z06_CollieRanch",
       "m_locationName": "WL_Z06_CollieRanch",
@@ -153,9 +242,9 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "Now, where is Ned Collie?",
+            "m_dialog": "WizQst1852CC_00000000",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Koala_JudgeF_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/Judge_Judi_WL-RANCH_017.mp3",
+            "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Judge_Judi_WL-RANCH_017.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1594052,
@@ -170,9 +259,9 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "Ned who now? Ain't never heard of no Ned Collie.",
+            "m_dialog": "WizQst1852CC_00000001",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Dingo_Base_C_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/Luke_Collie_WL-RANCH_006.mp3",
+            "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Luke_Collie_WL-RANCH_006.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1594053,
@@ -187,9 +276,9 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "Don't spit in my face and call it Dream Water. This is COLLIE Ranch. Did you really think I'd fall for that? Do I look like my name is Luke?",
+            "m_dialog": "WizQst1852CC_00000002",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Koala_JudgeF_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/Judge_Judi_WL-RANCH_018.mp3",
+            "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Judge_Judi_WL-RANCH_018.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1594052,
@@ -204,9 +293,9 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "No, ma'am. Sorry, ma'am. Look, Judge, we're just simple ranchin' folk. Ain't no bandits here.",
+            "m_dialog": "WizQst1852CC_00000003",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Dingo_Base_C_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/Luke_Collie_WL-RANCH_007.mp3",
+            "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Luke_Collie_WL-RANCH_007.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1594053,
@@ -221,9 +310,9 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "You ain't gettin' me, Judge! You want me hostages? You give me my deal!",
+            "m_dialog": "WizQst1852CC_00000005",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Dingo_Ned_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/Ned_Collie_WL-RANCH_023.mp3",
+            "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Ned_Collie_WL-RANCH_023.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1594084,
@@ -238,9 +327,9 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "Crud.",
+            "m_dialog": "WizQst1852CC_00000007",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Dingo_Base_C_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/Luke_Collie_WL-RANCH_008.mp3",
+            "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Luke_Collie_WL-RANCH_008.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1594053,
@@ -255,9 +344,9 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "Hmm, another gate. Magically sealed. But those mounted Wombat cannons could blast right through it. Grab some..",
+            "m_dialog": "WizQst1852CC_00000008",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Koala_JudgeF_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/Judge_Judi_WL-RANCH_019.mp3",
+            "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Judge_Judi_WL-RANCH_019.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1594052,
@@ -266,7 +355,7 @@
         ]
       },
       {
-        "m_dialogTag": "Complete",
+        "m_dialogTag": "Underway",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -277,9 +366,9 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "Now, hand me that cannon.",
+            "m_dialog": "WizQst1852CC_00000008",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Koala_JudgeF_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/Judge_Judi_WL-RANCH_021.mp3",
+            "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Judge_Judi_WL-RANCH_019.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1594052,

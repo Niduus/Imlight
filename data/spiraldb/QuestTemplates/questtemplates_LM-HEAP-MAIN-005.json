@@ -17,7 +17,12 @@
       "m_hyperlink": null,
       "m_completeText": null,
       "m_completeResults": {
-        "m_results": []
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 1
+          }
+        ]
       },
       "m_goalRequirements": null,
       "m_tallyCounter": {
@@ -57,13 +62,94 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Cow_BullGangster_B_MOB.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "LM_Standin_PipsMooless_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17442B_00000005",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Cow_BullGangster_B_MOB.dds",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Pips_Mooless_LM-HEAP_003.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1524907,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 14.034,
+                "m_cameraOffsetY": 6897.282,
+                "m_cameraOffsetZ": 161.065,
+                "m_pitch": 0.15,
+                "m_yaw": -0.032481,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_LockUp",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_Room3",
+                  "LM_Standin_PipsMooless_Room3"
+                ]
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "LM_Standin_Dasein_B_01_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17442B_00000006",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Khrulhu_Nothing_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Dasein_LM-HEAP_154.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1487464,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 696.752,
+                "m_cameraOffsetY": 6179.015,
+                "m_cameraOffsetZ": 163.057,
+                "m_pitch": 0.15,
+                "m_yaw": 0.711971,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z07_LockUp",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Dasein_Room3",
+                  "LM_Standin_PipsMooless_Room3"
+                ]
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Lemuria/Interiors/LM_Z07_LockUp",
       "m_locationName": "LM_Z07_LockUp",
@@ -72,11 +158,13 @@
       "m_goalType": "GOAL_TYPE_BOUNTY",
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "LM_Cow_BullGangster_B_01.AdjRef"
+      ],
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Pips Mooless",
-        "m_descriptor2": "",
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00003935",
         "m_count": 1,
         "m_tallyResults": {
           "m_results": []
@@ -93,13 +181,54 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Location_Universal.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "LM-HEAP-NPC01_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17442B_00000007",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Khrulhu_Nothing_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Dasein_LM-HEAP_155.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1524741,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 4262.634,
+                "m_cameraOffsetY": -9484.656,
+                "m_cameraOffsetZ": -1573.201,
+                "m_pitch": 0.15,
+                "m_yaw": -0.073112,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Lemuria/LM_Z07_Heap",
       "m_locationName": "LM_Z07_Heap",
@@ -112,7 +241,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "LM_Z07_Heap",
+        "m_descriptor": "Heap",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -130,13 +259,54 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Khrulhu_Nothing_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "LM-HEAP-NPC01_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17442B_00000008",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Khrulhu_Nothing_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Dasein_LM-HEAP_156.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1524741,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 4262.634,
+                "m_cameraOffsetY": -9484.656,
+                "m_cameraOffsetZ": -1573.201,
+                "m_pitch": 0.15,
+                "m_yaw": -0.073112,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Lemuria/LM_Z07_Heap",
       "m_locationName": "LM_Z07_Heap",
@@ -242,19 +412,19 @@
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-HEAP-NPC03_Persona",
+            "m_personaName": "LM_Standin_DogTracy_04_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "And this Golden Lion is the original source of all the gangs' Mana! He's the one that made Heap such a mess! This ain't no flea collar, get me?",
+            "m_dialog": "WizQst17442B_00000000",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Dog_Hero_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/LM/Dog_Tracy_LM-HEAP_019.mp3",
+            "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Dog_Tracy_LM-HEAP_019.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1524747,
+            "m_actorTemplateID": 1487545,
             "m_cameraName": ""
           },
           {
@@ -266,9 +436,9 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "And what about dinner, Tracy? You can't keep running yourself ragged like this.",
+            "m_dialog": "WizQst17442B_00000001",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Deer_Scientist_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/LM/Tessa_Truehart_LM-HEAP_008.mp3",
+            "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Tessa_Truehart_LM-HEAP_008.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1524749,
@@ -276,75 +446,75 @@
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-HEAP-NPC03_Persona",
+            "m_personaName": "LM_Standin_DogTracy_04_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "I can't eat when there's gangsters on the loose! Gangsters with Mana. Rats, the lot of them, rats shaped like cows that throw burping goblins!",
+            "m_dialog": "WizQst17442B_00000002",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Dog_Hero_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/LM/Dog_Tracy_LM-HEAP_020.mp3",
+            "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Dog_Tracy_LM-HEAP_020.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1524747,
+            "m_actorTemplateID": 1487545,
             "m_cameraName": ""
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-HEAP-NPC03_Persona",
+            "m_personaName": "LM_Standin_DogTracy_04_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "I won't have it! They're all primed on this new Mana to get out from under the Golden Lion's paw. I've gotta stop them before they tear Heap apart!",
+            "m_dialog": "WizQst17442B_00000003",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Dog_Hero_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/LM/Dog_Tracy_LM-HEAP_021.mp3",
+            "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Dog_Tracy_LM-HEAP_021.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1524747,
+            "m_actorTemplateID": 1487545,
             "m_cameraName": ""
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-HEAP-NPC01_Persona",
+            "m_personaName": "LM_Standin_Dasein_B_01_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "These gangs do seem oppressive, like Lucien. It is good Tracy seeks to defeat them. We must talk to Bumbles though to find the Golden Lion's Mana.",
+            "m_dialog": "WizQst17442B_00000004",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Khrulhu_Nothing_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/LM/Dasein_LM-HEAP_153.mp3",
+            "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Dasein_LM-HEAP_153.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1524741,
+            "m_actorTemplateID": 1487464,
             "m_cameraName": ""
           }
         ]
       },
       {
-        "m_dialogTag": "Complete",
+        "m_dialogTag": "Underway",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-HEAP-NPC01_Persona",
+            "m_personaName": "LM_Standin_Dasein_B_01_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "If only we had a way to track them. It is a shame we don't occupy forms with heightened senses of some kind. I wonder if I can't manifest-",
+            "m_dialog": "WizQst17442B_00000004",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Khrulhu_Nothing_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/LM/Dasein_LM-HEAP_156.mp3",
+            "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Dasein_LM-HEAP_153.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1524741,
+            "m_actorTemplateID": 1487464,
             "m_cameraName": ""
           }
         ]

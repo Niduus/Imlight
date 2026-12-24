@@ -2,41 +2,31 @@
   "$type": "Imcodec.ObjectProperty.TypeCache.QuestTemplate, Imcodec.ObjectProperty",
   "m_questName": "AV-ABBEY-C10-001",
   "m_questNameID": 0,
-  "m_questTitle": "Foxes, Goblins, and Bears",
+  "m_questTitle": "QuestTitle_00000803",
   "m_questInfo": "",
   "m_questPrep": "",
   "m_questUnderway": "",
   "m_questComplete": "",
   "m_startGoals": [
-    "1_WizardQuestGoalsTalkNPC"
+    "Goal"
   ],
   "m_goals": [
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
       "m_personaName": "AV-ABBEY-NPC15_Persona",
       "m_usePatron": false,
-      "m_goalName": "1_WizardQuestGoalsTalkNPC",
-      "m_goalNameID": 2559431,
+      "m_goalName": "Goal",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Abbey Road",
+      "m_locationName": "ZoneLocName_617149",
       "m_displayImage1": "GUI/NpcPortraits/Art_Portrait_AV_Fox_Merchant_Siban_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_AV_AR_Siban"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -45,7 +35,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -53,14 +43,14 @@
                 "m_nameOverride": "",
                 "m_nameSTKey": "",
                 "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
+                "m_maxTimeSeconds": -1,
                 "m_invisible": false,
-                "m_dialog": "Oh, my poor Courtney! Since she lost that stuffed bear of hers, she can\u2019t sleep a wink. And neither can I!",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_AV_Fox_Merchant_Siban_NPC.dds",
+                "m_dialog": "WizQst96AF3_00000003",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/Siban_AVA_01.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 617205,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -72,7 +62,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -120,14 +110,14 @@
                 "m_nameOverride": "",
                 "m_nameSTKey": "",
                 "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
+                "m_maxTimeSeconds": -1,
                 "m_invisible": false,
-                "m_dialog": "Please, Wizard, can you find her stuffed bear, Orson? I think she may have left it down by the pond in Caer Lyon.",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_AV_Fox_Merchant_Siban_NPC.dds",
+                "m_dialog": "WizQst96AF3_00000004",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/Siban_AVA_02.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 617205,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -139,74 +129,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
-                "m_cameraZoneName": "",
-                "m_duration": 0,
-                "m_delay": 0,
-                "m_cameraHidePlayers": 0,
-                "m_walkAwayNpcTemplateID": 0,
-                "m_walkAwayExitDirectionInDegrees": 0,
-                "m_walkAwayFadeTime": 0,
-                "m_walkAwayUseCurrentFacing": false,
-                "m_standInPlayerTag": "",
-                "m_fadeOutCamera": false,
-                "m_snapCameraToPlayerAtExit": false,
-                "m_secondaryCameraName": "",
-                "m_secondaryInterpolationDuration": 0,
-                "m_npcStandInList": [],
-                "m_dialogAnimationList": [],
-                "m_dialogTurningList": [],
-                "m_npcYawOffsetInDegrees": 0,
-                "m_allowPlayerToMove": false,
-                "m_soundEffectFile": "",
-                "m_musicFile": "",
-                "m_nonStackableMusic": false,
-                "m_nonRepeatableMusic": false,
-                "m_playMusicAtSFXVolume": false,
-                "m_soundEffectDelay": 0,
-                "m_musicDelay": 0,
-                "m_musicFadeTime": 0,
-                "m_dontReleaseCameraAtExit": false,
-                "m_disableBackButton": false,
-                "m_enableExitButton": false,
-                "m_cameraFadeType": "",
-                "m_cameraFadeTime": 0,
-                "m_idleAnimation": "",
-                "m_spamTime": 0,
-                "m_playSoundIfSpamming": false,
-                "m_playMusicIfSpamming": false,
-                "m_stopMusicFadeTime": 0,
-                "m_restartMusicFadeTime": 0,
-                "m_meetsRequirements": false,
-                "m_secondaryCameraInitalDelay": 0,
-                "m_displayButtonsOnTimedDialog": false
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "AV-ABBEY-NPC15_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": "",
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_dialog": "How awful. Don\u2019t let Courtney see him!",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_AV_Fox_Merchant_Siban_NPC.dds",
-                "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/Siban_AVA_03.mp3",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 617205,
-                "m_cameraName": "",
-                "m_interpolationDuration": 0,
-                "m_cameraOffsetX": 0,
-                "m_cameraOffsetY": 0,
-                "m_cameraOffsetZ": 0,
-                "m_pitch": 0,
-                "m_yaw": 0,
-                "m_roll": 0,
-                "m_cameraShakeType": "",
-                "m_cameraShakeDuration": 0,
-                "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -270,8 +193,8 @@
       "m_zoneTag": "Avalon/AV_Z03_CaerLyon",
       "m_proximityTag": "Enter_Activator Volume CearLyonPark",
       "m_zoneExit": false,
-      "m_goalName": "2_WizardQuestGoalsExplore",
-      "m_goalNameID": 572984775,
+      "m_goalName": "Goal 1",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Explore",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -315,7 +238,7 @@
                   "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -337,7 +260,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -368,18 +291,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Caer Lyon Park",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst96AF3_00000006",
         "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Caer Lyon",
+      "m_locationName": "ZoneLocName_602091",
       "m_displayImage1": "GUI/QuestButtons/Location_AV_Caer_Lyon_Park.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_AV_CL_Park"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -395,15 +317,12 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "AV-BTeddyBearArm.AdjRef",
-        "AV-BTeddyBearBody.AdjRef",
-        "AV-BTeddyBearHead.AdjRef",
-        "AV-BTeddyBearLeg.AdjRef"
+        "AV-BTeddyBearArm.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "3_WizardQuestGoals00000058",
-      "m_goalNameID": 606539207,
-      "m_goalTitle": "WizardQuestGoals_00000058",
+      "m_goalName": "Goal 2",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000159",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
@@ -422,22 +341,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Teddy Bear Part",
+        "m_percentChance": 100,
+        "m_descriptor": "WizItems_00001848",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Caer Lyon",
+      "m_locationName": "ZoneLocName_602091",
       "m_displayImage1": "GUI/QuestButtons/Quest_AV_Teddy_Arm.dds",
       "m_displayImage2": "",
       "m_clientTags": [
         "AV-BTeddyBearArm",
-        "AV-BTeddyBearBody",
-        "AV-BTeddyBearHead",
-        "AV-BTeddyBearLeg"
+        "Ddl_AV_CL_TeddyParts"
       ],
       "m_genericEvents": [
         "AV-BTeddyBearArm"
@@ -456,15 +370,12 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "AV-BTeddyBearArm.AdjRef",
-        "AV-BTeddyBearBody.AdjRef",
-        "AV-BTeddyBearHead.AdjRef",
-        "AV-BTeddyBearLeg.AdjRef"
+        "AV-BTeddyBearBody.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "4_WizardQuestGoals00000058",
-      "m_goalNameID": 673648071,
-      "m_goalTitle": "WizardQuestGoals_00000058",
+      "m_goalName": "Goal 4",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000154",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
@@ -483,22 +394,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Teddy Bear Part",
+        "m_percentChance": 100,
+        "m_descriptor": "WizItems_00001848",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Caer Lyon",
+      "m_locationName": "ZoneLocName_602091",
       "m_displayImage1": "GUI/QuestButtons/Quest_AV_Teddy_Body.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "AV-BTeddyBearArm",
         "AV-BTeddyBearBody",
-        "AV-BTeddyBearHead",
-        "AV-BTeddyBearLeg"
+        "Ddl_AV_CL_TeddyParts"
       ],
       "m_genericEvents": [
         "AV-BTeddyBearBody"
@@ -517,15 +423,12 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "AV-BTeddyBearArm.AdjRef",
-        "AV-BTeddyBearBody.AdjRef",
-        "AV-BTeddyBearHead.AdjRef",
         "AV-BTeddyBearLeg.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "5_WizardQuestGoals00000058",
-      "m_goalNameID": 707202503,
-      "m_goalTitle": "WizardQuestGoals_00000058",
+      "m_goalName": "Goal 5",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000159",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
@@ -544,22 +447,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Teddy Bear Part",
+        "m_percentChance": 100,
+        "m_descriptor": "WizItems_00001848",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Caer Lyon",
+      "m_locationName": "ZoneLocName_602091",
       "m_displayImage1": "GUI/QuestButtons/Quest_AV_Teddy_Leg.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "AV-BTeddyBearArm",
-        "AV-BTeddyBearBody",
-        "AV-BTeddyBearHead",
-        "AV-BTeddyBearLeg"
+        "AV-BTeddyBearLeg",
+        "Ddl_AV_CL_TeddyParts"
       ],
       "m_genericEvents": [
         "AV-BTeddyBearLeg"
@@ -578,15 +476,12 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "AV-BTeddyBearArm.AdjRef",
-        "AV-BTeddyBearBody.AdjRef",
-        "AV-BTeddyBearHead.AdjRef",
-        "AV-BTeddyBearLeg.AdjRef"
+        "AV-BTeddyBearHead.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "6_WizardQuestGoals00000058",
-      "m_goalNameID": 740756935,
-      "m_goalTitle": "WizardQuestGoals_00000058",
+      "m_goalName": "Goal 6",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000067",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
@@ -639,7 +534,7 @@
                   "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -661,7 +556,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -692,22 +587,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Teddy Bear Part",
+        "m_percentChance": 100,
+        "m_descriptor": "WizItems_00001848",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Caer Lyon",
+      "m_locationName": "ZoneLocName_602091",
       "m_displayImage1": "GUI/QuestButtons/Quest_AV_Teddy_Head.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "AV-BTeddyBearArm",
-        "AV-BTeddyBearBody",
         "AV-BTeddyBearHead",
-        "AV-BTeddyBearLeg"
+        "Ddl_AV_CL_TeddyParts"
       ],
       "m_genericEvents": [
         "AV-BTeddyBearHead"
@@ -727,32 +617,103 @@
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
       "m_personaName": "AV-ABBEY-NPC15_Persona",
       "m_usePatron": false,
-      "m_goalName": "7_WizardQuestGoalsTalkNPC",
-      "m_goalNameID": 640093639,
+      "m_goalName": "Goal 3",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Abbey Road",
+      "m_locationName": "ZoneLocName_617149",
       "m_displayImage1": "GUI/NpcPortraits/Art_Portrait_AV_Fox_Merchant_Siban_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_AV_AR_Siban"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
       "m_destinationZone": "Avalon/AV_Z01_AbbeyRoad",
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Hyperlink",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "AV-ABBEY-NPC15_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": "",
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": -1,
+                "m_invisible": false,
+                "m_dialog": "WizQst96AF3_00000005",
+                "m_picture": "",
+                "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/Siban_AVA_03.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 0,
+                "m_cameraName": "",
+                "m_interpolationDuration": 0,
+                "m_cameraOffsetX": 0,
+                "m_cameraOffsetY": 0,
+                "m_cameraOffsetZ": 0,
+                "m_pitch": 0,
+                "m_yaw": 0,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 0,
+                "m_walkAwayNpcTemplateID": 0,
+                "m_walkAwayExitDirectionInDegrees": 0,
+                "m_walkAwayFadeTime": 0,
+                "m_walkAwayUseCurrentFacing": false,
+                "m_standInPlayerTag": "",
+                "m_fadeOutCamera": false,
+                "m_snapCameraToPlayerAtExit": false,
+                "m_secondaryCameraName": "",
+                "m_secondaryInterpolationDuration": 0,
+                "m_npcStandInList": [],
+                "m_dialogAnimationList": [],
+                "m_dialogTurningList": [],
+                "m_npcYawOffsetInDegrees": 0,
+                "m_allowPlayerToMove": false,
+                "m_soundEffectFile": "",
+                "m_musicFile": "",
+                "m_nonStackableMusic": false,
+                "m_nonRepeatableMusic": false,
+                "m_playMusicAtSFXVolume": false,
+                "m_soundEffectDelay": 0,
+                "m_musicDelay": 0,
+                "m_musicFadeTime": 0,
+                "m_dontReleaseCameraAtExit": false,
+                "m_disableBackButton": false,
+                "m_enableExitButton": false,
+                "m_cameraFadeType": "",
+                "m_cameraFadeTime": 0,
+                "m_idleAnimation": "",
+                "m_spamTime": 0,
+                "m_playSoundIfSpamming": false,
+                "m_playMusicIfSpamming": false,
+                "m_stopMusicFadeTime": 0,
+                "m_restartMusicFadeTime": 0,
+                "m_meetsRequirements": false,
+                "m_secondaryCameraInitalDelay": 0,
+                "m_displayButtonsOnTimedDialog": false
+              }
+            ],
+            "m_madlibs": [],
+            "m_dialogEvents": [],
+            "m_noAggroWhileDialogIsUp": false,
+            "m_noAggroNoDelay": false
+          }
+        ]
+      },
       "m_goalType": "GOAL_TYPE_PERSONA",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
@@ -762,9 +723,6 @@
       "m_behaviors": []
     }
   ],
-  "m_startResults": {
-    "m_results": []
-  },
   "m_endResults": {
     "m_results": [
       {
@@ -778,10 +736,10 @@
     "m_requirements": [
       {
         "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
-        "m_entryName": "Complete",
+        "m_entryName": "AV-CAER-C01-001_Complete",
         "m_displayName": "",
-        "m_isQuestRegistry": true,
-        "m_questName": "AV-CAER-C01-001",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
         "m_applyNOT": false,
         "m_operator": "ROP_AND"
       }
@@ -794,81 +752,67 @@
   "m_goalLogic": [
     {
       "m_goalsAND": [
-        "1_WizardQuestGoalsTalkNPC"
+        "Goal"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "2_WizardQuestGoalsExplore"
+        "Goal 1"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "2_WizardQuestGoalsExplore"
+        "Goal 1"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "3_WizardQuestGoals00000058"
+        "Goal 2",
+        "Goal 4",
+        "Goal 5"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "3_WizardQuestGoals00000058"
+        "Goal 1",
+        "Goal 5",
+        "Goal 4",
+        "Goal 2"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "4_WizardQuestGoals00000058"
+        "Goal 6"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "4_WizardQuestGoals00000058"
+        "Goal 2",
+        "Goal 4",
+        "Goal 5",
+        "Goal 6"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "5_WizardQuestGoals00000058"
+        "Goal 3"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "5_WizardQuestGoals00000058"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "6_WizardQuestGoals00000058"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "6_WizardQuestGoals00000058"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "7_WizardQuestGoalsTalkNPC"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "7_WizardQuestGoalsTalkNPC"
+        "Goal 3"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [],
       "m_completeQuest": true,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     }
   ],
-  "m_questLevel": 68,
+  "m_questLevel": 0,
   "m_questRepeat": 0,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
@@ -876,7 +820,7 @@
     "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
     "m_dialogs": [
       {
-        "m_dialogTag": "Prep",
+        "m_dialogTag": "Underway",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -884,14 +828,14 @@
             "m_nameOverride": "",
             "m_nameSTKey": "",
             "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
+            "m_maxTimeSeconds": -1,
             "m_invisible": false,
-            "m_dialog": "Please, can you help me? I\u2019ve lost Orson, my bear, and I can\u2019t find him anywhere. He\u2019s my very best friend. He\u0027s scared and missing me.",
+            "m_dialog": "WizQst96AF3_00000000",
             "m_picture": "",
-            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/Courtney_AVA_01.mp3",
+            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/Courtney_AVA_05.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 617204,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -903,74 +847,7 @@
             "m_cameraShakeType": "",
             "m_cameraShakeDuration": 0,
             "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
-            "m_cameraZoneName": "",
-            "m_duration": 0,
-            "m_delay": 0,
-            "m_cameraHidePlayers": 0,
-            "m_walkAwayNpcTemplateID": 0,
-            "m_walkAwayExitDirectionInDegrees": 0,
-            "m_walkAwayFadeTime": 0,
-            "m_walkAwayUseCurrentFacing": false,
-            "m_standInPlayerTag": "",
-            "m_fadeOutCamera": false,
-            "m_snapCameraToPlayerAtExit": false,
-            "m_secondaryCameraName": "",
-            "m_secondaryInterpolationDuration": 0,
-            "m_npcStandInList": [],
-            "m_dialogAnimationList": [],
-            "m_dialogTurningList": [],
-            "m_npcYawOffsetInDegrees": 0,
-            "m_allowPlayerToMove": false,
-            "m_soundEffectFile": "",
-            "m_musicFile": "",
-            "m_nonStackableMusic": false,
-            "m_nonRepeatableMusic": false,
-            "m_playMusicAtSFXVolume": false,
-            "m_soundEffectDelay": 0,
-            "m_musicDelay": 0,
-            "m_musicFadeTime": 0,
-            "m_dontReleaseCameraAtExit": false,
-            "m_disableBackButton": false,
-            "m_enableExitButton": false,
-            "m_cameraFadeType": "",
-            "m_cameraFadeTime": 0,
-            "m_idleAnimation": "",
-            "m_spamTime": 0,
-            "m_playSoundIfSpamming": false,
-            "m_playMusicIfSpamming": false,
-            "m_stopMusicFadeTime": 0,
-            "m_restartMusicFadeTime": 0,
-            "m_meetsRequirements": false,
-            "m_secondaryCameraInitalDelay": 0,
-            "m_displayButtonsOnTimedDialog": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "AV-ABBEY-NPC14_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": "",
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_dialog": "Can you please help me find him? My mom, Siban, is over there. She might know where to look.",
-            "m_picture": "",
-            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/Courtney_AVA_02.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 617204,
-            "m_cameraName": "",
-            "m_interpolationDuration": 0,
-            "m_cameraOffsetX": 0,
-            "m_cameraOffsetY": 0,
-            "m_cameraOffsetZ": 0,
-            "m_pitch": 0,
-            "m_yaw": 0,
-            "m_roll": 0,
-            "m_cameraShakeType": "",
-            "m_cameraShakeDuration": 0,
-            "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
+            "m_bypassCameraOnReview": true,
             "m_cameraZoneName": "",
             "m_duration": 0,
             "m_delay": 0,
@@ -1019,7 +896,7 @@
         "m_noAggroNoDelay": false
       },
       {
-        "m_dialogTag": "Underway",
+        "m_dialogTag": "QuestInfo",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1027,14 +904,14 @@
             "m_nameOverride": "",
             "m_nameSTKey": "",
             "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
+            "m_maxTimeSeconds": -1,
             "m_invisible": false,
-            "m_dialog": "Ask my Mom, Siban, about my bear, Orson. I know he must be missing me.",
+            "m_dialog": "WizQst96AF3_00000001",
             "m_picture": "",
-            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/Courtney_AVA_05.mp3",
+            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/Courtney_AVA_01.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 617204,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -1046,7 +923,74 @@
             "m_cameraShakeType": "",
             "m_cameraShakeDuration": 0,
             "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
+            "m_bypassCameraOnReview": true,
+            "m_cameraZoneName": "",
+            "m_duration": 0,
+            "m_delay": 0,
+            "m_cameraHidePlayers": 0,
+            "m_walkAwayNpcTemplateID": 0,
+            "m_walkAwayExitDirectionInDegrees": 0,
+            "m_walkAwayFadeTime": 0,
+            "m_walkAwayUseCurrentFacing": false,
+            "m_standInPlayerTag": "",
+            "m_fadeOutCamera": false,
+            "m_snapCameraToPlayerAtExit": false,
+            "m_secondaryCameraName": "",
+            "m_secondaryInterpolationDuration": 0,
+            "m_npcStandInList": [],
+            "m_dialogAnimationList": [],
+            "m_dialogTurningList": [],
+            "m_npcYawOffsetInDegrees": 0,
+            "m_allowPlayerToMove": false,
+            "m_soundEffectFile": "",
+            "m_musicFile": "",
+            "m_nonStackableMusic": false,
+            "m_nonRepeatableMusic": false,
+            "m_playMusicAtSFXVolume": false,
+            "m_soundEffectDelay": 0,
+            "m_musicDelay": 0,
+            "m_musicFadeTime": 0,
+            "m_dontReleaseCameraAtExit": false,
+            "m_disableBackButton": false,
+            "m_enableExitButton": false,
+            "m_cameraFadeType": "",
+            "m_cameraFadeTime": 0,
+            "m_idleAnimation": "",
+            "m_spamTime": 0,
+            "m_playSoundIfSpamming": false,
+            "m_playMusicIfSpamming": false,
+            "m_stopMusicFadeTime": 0,
+            "m_restartMusicFadeTime": 0,
+            "m_meetsRequirements": false,
+            "m_secondaryCameraInitalDelay": 0,
+            "m_displayButtonsOnTimedDialog": false
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "AV-ABBEY-NPC14_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": "",
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": -1,
+            "m_invisible": false,
+            "m_dialog": "WizQst96AF3_00000002",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_AVA|WorldData|Sound/Dialogue/Courtney_AVA_02.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 0,
+            "m_cameraName": "",
+            "m_interpolationDuration": 0,
+            "m_cameraOffsetX": 0,
+            "m_cameraOffsetY": 0,
+            "m_cameraOffsetZ": 0,
+            "m_pitch": 0,
+            "m_yaw": 0,
+            "m_roll": 0,
+            "m_cameraShakeType": "",
+            "m_cameraShakeDuration": 0,
+            "m_cameraShakeAmplitude": 0,
+            "m_bypassCameraOnReview": true,
             "m_cameraZoneName": "",
             "m_duration": 0,
             "m_delay": 0,

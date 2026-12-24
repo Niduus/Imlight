@@ -2,13 +2,13 @@
   "$type": "Imcodec.ObjectProperty.TypeCache.QuestTemplate, Imcodec.ObjectProperty",
   "m_questName": "CL-LAND-C06-001",
   "m_questNameID": 0,
-  "m_questTitle": "Light My Fire",
+  "m_questTitle": "QuestTitle_44DE5",
   "m_questInfo": "",
   "m_questPrep": "",
   "m_questUnderway": "",
   "m_questComplete": "",
   "m_startGoals": [
-    "1_Light"
+    "Goal"
   ],
   "m_goals": [
     {
@@ -17,23 +17,14 @@
         "CL-SacredFire.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "1_Light",
-      "m_goalNameID": 2559431,
-      "m_goalTitle": "Light",
+      "m_goalName": "Goal",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000266",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
       "m_completeResults": {
         "m_results": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResCinematic, Imcodec.ObjectProperty",
-            "m_blocking": false,
-            "m_cinematicName": "Cinematic_Empowering_Aura_Myth",
-            "m_endAtActor": false,
-            "m_endAtTargetActor": false,
-            "m_startAtActor": false,
-            "m_startAtTargetActor": false
-          },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
             "m_dialogPrefix": "",
@@ -48,7 +39,7 @@
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQst44DE5_00000008",
                   "m_picture": "GUI/QuestButtons/Quest_CL_Sacred_Fire.dds",
@@ -56,29 +47,29 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
+                  "m_cameraName": "",
                   "m_interpolationDuration": 0,
-                  "m_cameraOffsetX": 1309.096,
-                  "m_cameraOffsetY": 25862.36,
-                  "m_cameraOffsetZ": -4.372387,
-                  "m_pitch": 0.4170967,
-                  "m_yaw": 0.9972638,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Celestia/CL_Z05_The_Floating_Land",
+                  "m_bypassCameraOnReview": false,
+                  "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
                   "m_walkAwayUseCurrentFacing": false,
                   "m_standInPlayerTag": "",
                   "m_fadeOutCamera": false,
-                  "m_snapCameraToPlayerAtExit": true,
+                  "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
                   "m_npcStandInList": [],
@@ -124,19 +115,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Sacred Fire",
+        "m_percentChance": 100,
+        "m_descriptor": "WizardGameObjects_00000315",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "The Floating Land",
+      "m_locationName": "ZoneLocName_227141",
       "m_displayImage1": "GUI/QuestButtons/Quest_CL_Sacred_Fire.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "CL-SacredFire"
+        "CL-UseSacredFire",
+        "DDL_CL_Z05_SacredFire"
       ],
       "m_genericEvents": [
         "CL-UseSacredFire"
@@ -158,9 +147,9 @@
         "CL-VillageFire.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "2_Light",
-      "m_goalNameID": 572984775,
-      "m_goalTitle": "Light",
+      "m_goalName": "Goal 1",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000266",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
@@ -180,7 +169,7 @@
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQst44DE5_00000009",
                   "m_picture": "GUI/QuestButtons/Quest_CL_Village_Fire.dds",
@@ -188,29 +177,29 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
+                  "m_cameraName": "",
                   "m_interpolationDuration": 0,
-                  "m_cameraOffsetX": 2482.98,
-                  "m_cameraOffsetY": 24490.75,
-                  "m_cameraOffsetZ": 99.72559,
-                  "m_pitch": 0.6677158,
-                  "m_yaw": 2.457902,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Celestia/CL_Z05_The_Floating_Land",
+                  "m_bypassCameraOnReview": false,
+                  "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
                   "m_walkAwayUseCurrentFacing": false,
                   "m_standInPlayerTag": "",
                   "m_fadeOutCamera": false,
-                  "m_snapCameraToPlayerAtExit": true,
+                  "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
                   "m_npcStandInList": [],
@@ -252,32 +241,21 @@
             "m_broadcastToZone": false,
             "m_displayInQuestList": false,
             "m_oneShot": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResCinematic, Imcodec.ObjectProperty",
-            "m_blocking": false,
-            "m_cinematicName": "Cinematic_LightningStandAlone",
-            "m_endAtActor": false,
-            "m_endAtTargetActor": false,
-            "m_startAtActor": false,
-            "m_startAtTargetActor": false
           }
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Village Fire",
+        "m_percentChance": 100,
+        "m_descriptor": "WizardGameObjects_00000316",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "The Floating Land",
+      "m_locationName": "ZoneLocName_227141",
       "m_displayImage1": "GUI/QuestButtons/Quest_CL_Village_Fire.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "CL-VillageFire"
+        "CL-UseVillageFire",
+        "DDL_CL_Z05_VillageFire"
       ],
       "m_genericEvents": [
         "CL-UseVillageFire"
@@ -297,28 +275,18 @@
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
       "m_personaName": "CL-LAND-NPC02_Persona",
       "m_usePatron": false,
-      "m_goalName": "3_WizardQuestGoalsTalkNPC",
-      "m_goalNameID": 606539207,
+      "m_goalName": "Goal 2",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "The Floating Land",
+      "m_locationName": "ZoneLocName_227141",
       "m_displayImage1": "GUI/NpcPortraits/Art_Portrait_CL_Platypus_Chief_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_CL_TupaTaua"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -327,7 +295,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -337,12 +305,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Curse over now! Peaceful time soon to come!",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_CL_Platypus_Chief_NPC.dds",
+                "m_dialog": "WizQst44DE5_00000010",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_CL|WorldData|Sound/Dialogue/TupaTaua_CEL_32.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 211525,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -413,9 +381,6 @@
       "m_behaviors": []
     }
   ],
-  "m_startResults": {
-    "m_results": []
-  },
   "m_endResults": {
     "m_results": [
       {
@@ -429,10 +394,10 @@
     "m_requirements": [
       {
         "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
-        "m_entryName": "Complete",
+        "m_entryName": "CL-LAND-C05-002_Complete",
         "m_displayName": "",
-        "m_isQuestRegistry": true,
-        "m_questName": "CL-LAND-C05-002",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
         "m_applyNOT": false,
         "m_operator": "ROP_AND"
       }
@@ -445,37 +410,37 @@
   "m_goalLogic": [
     {
       "m_goalsAND": [
-        "1_Light"
+        "Goal"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "2_Light"
+        "Goal 1"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "2_Light"
+        "Goal 1"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "3_WizardQuestGoalsTalkNPC"
+        "Goal 2"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "3_WizardQuestGoalsTalkNPC"
+        "Goal 2"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [],
       "m_completeQuest": true,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     }
   ],
-  "m_questLevel": 48,
+  "m_questLevel": 0,
   "m_questRepeat": 0,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
@@ -483,7 +448,7 @@
     "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
     "m_dialogs": [
       {
-        "m_dialogTag": "Prep",
+        "m_dialogTag": "Underway",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -493,12 +458,12 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "\u003CITALICS\u003ETupa Taua hands you an unlit torch and gestures towards the sacred fire. \u003C/ITALICS\u003E",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_CL_Platypus_Chief_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_CL|WorldData|Sound/Dialogue/Narrator_CEL_PU_25.mp3",
+            "m_dialog": "WizQst44DE5_00000000",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_CL|WorldData|Sound/Dialogue/TupaTaua_CEL_31.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 211525,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -559,7 +524,7 @@
         "m_noAggroNoDelay": false
       },
       {
-        "m_dialogTag": "Underway",
+        "m_dialogTag": "QuestInfo",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -569,79 +534,12 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "Light sacred fire and throw cursed totem into flame. All be good then!",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_CL_Platypus_Chief_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_CL|WorldData|Sound/Dialogue/TupaTaua_CEL_31.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 211525,
-            "m_cameraName": "",
-            "m_interpolationDuration": 0,
-            "m_cameraOffsetX": 0,
-            "m_cameraOffsetY": 0,
-            "m_cameraOffsetZ": 0,
-            "m_pitch": 0,
-            "m_yaw": 0,
-            "m_roll": 0,
-            "m_cameraShakeType": "",
-            "m_cameraShakeDuration": 0,
-            "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
-            "m_cameraZoneName": "",
-            "m_duration": 0,
-            "m_delay": 0,
-            "m_cameraHidePlayers": 0,
-            "m_walkAwayNpcTemplateID": 0,
-            "m_walkAwayExitDirectionInDegrees": 0,
-            "m_walkAwayFadeTime": 0,
-            "m_walkAwayUseCurrentFacing": false,
-            "m_standInPlayerTag": "",
-            "m_fadeOutCamera": false,
-            "m_snapCameraToPlayerAtExit": false,
-            "m_secondaryCameraName": "",
-            "m_secondaryInterpolationDuration": 0,
-            "m_npcStandInList": [],
-            "m_dialogAnimationList": [],
-            "m_dialogTurningList": [],
-            "m_npcYawOffsetInDegrees": 0,
-            "m_allowPlayerToMove": false,
-            "m_soundEffectFile": "",
-            "m_musicFile": "",
-            "m_nonStackableMusic": false,
-            "m_nonRepeatableMusic": false,
-            "m_playMusicAtSFXVolume": false,
-            "m_soundEffectDelay": 0,
-            "m_musicDelay": 0,
-            "m_musicFadeTime": 0,
-            "m_dontReleaseCameraAtExit": false,
-            "m_disableBackButton": false,
-            "m_enableExitButton": false,
-            "m_cameraFadeType": "",
-            "m_cameraFadeTime": 0,
-            "m_idleAnimation": "",
-            "m_spamTime": 0,
-            "m_playSoundIfSpamming": false,
-            "m_playMusicIfSpamming": false,
-            "m_stopMusicFadeTime": 0,
-            "m_restartMusicFadeTime": 0,
-            "m_meetsRequirements": false,
-            "m_secondaryCameraInitalDelay": 0,
-            "m_displayButtonsOnTimedDialog": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "CL-LAND-NPC02_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": "",
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_dialog": "Good you found totem. Old magic in that. Will be of help to you and sky people. Totem is cursed... cause much misery.",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_CL_Platypus_Chief_NPC.dds",
+            "m_dialog": "WizQst44DE5_00000001",
+            "m_picture": "",
             "m_soundFile": "|Sound_Dialogue_CL|WorldData|Sound/Dialogue/TupaTaua_CEL_27.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 211525,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -703,12 +601,12 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "It was not this way always. Bloodbats were not menace before. Now they must be appeased by offering of fire.",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_CL_Platypus_Chief_NPC.dds",
+            "m_dialog": "WizQst44DE5_00000002",
+            "m_picture": "",
             "m_soundFile": "|Sound_Dialogue_CL|WorldData|Sound/Dialogue/TupaTaua_CEL_28.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 211525,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -770,12 +668,12 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "Sacred fire went out when sky fish crash. You help restore peaceful time to Water-Moles and to sky people.",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_CL_Platypus_Chief_NPC.dds",
+            "m_dialog": "WizQst44DE5_00000003",
+            "m_picture": "",
             "m_soundFile": "|Sound_Dialogue_CL|WorldData|Sound/Dialogue/TupaTaua_CEL_29.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 211525,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -837,12 +735,79 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "If you light village fire with sacred fire and throw cursed totem into it, Bloodbats become happy and they leave us alone.",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_CL_Platypus_Chief_NPC.dds",
+            "m_dialog": "WizQst44DE5_00000004",
+            "m_picture": "",
             "m_soundFile": "|Sound_Dialogue_CL|WorldData|Sound/Dialogue/TupaTaua_CEL_30.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 211525,
+            "m_actorTemplateID": 0,
+            "m_cameraName": "",
+            "m_interpolationDuration": 0,
+            "m_cameraOffsetX": 0,
+            "m_cameraOffsetY": 0,
+            "m_cameraOffsetZ": 0,
+            "m_pitch": 0,
+            "m_yaw": 0,
+            "m_roll": 0,
+            "m_cameraShakeType": "",
+            "m_cameraShakeDuration": 0,
+            "m_cameraShakeAmplitude": 0,
+            "m_bypassCameraOnReview": false,
+            "m_cameraZoneName": "",
+            "m_duration": 0,
+            "m_delay": 0,
+            "m_cameraHidePlayers": 0,
+            "m_walkAwayNpcTemplateID": 0,
+            "m_walkAwayExitDirectionInDegrees": 0,
+            "m_walkAwayFadeTime": 0,
+            "m_walkAwayUseCurrentFacing": false,
+            "m_standInPlayerTag": "",
+            "m_fadeOutCamera": false,
+            "m_snapCameraToPlayerAtExit": false,
+            "m_secondaryCameraName": "",
+            "m_secondaryInterpolationDuration": 0,
+            "m_npcStandInList": [],
+            "m_dialogAnimationList": [],
+            "m_dialogTurningList": [],
+            "m_npcYawOffsetInDegrees": 0,
+            "m_allowPlayerToMove": false,
+            "m_soundEffectFile": "",
+            "m_musicFile": "",
+            "m_nonStackableMusic": false,
+            "m_nonRepeatableMusic": false,
+            "m_playMusicAtSFXVolume": false,
+            "m_soundEffectDelay": 0,
+            "m_musicDelay": 0,
+            "m_musicFadeTime": 0,
+            "m_dontReleaseCameraAtExit": false,
+            "m_disableBackButton": false,
+            "m_enableExitButton": false,
+            "m_cameraFadeType": "",
+            "m_cameraFadeTime": 0,
+            "m_idleAnimation": "",
+            "m_spamTime": 0,
+            "m_playSoundIfSpamming": false,
+            "m_playMusicIfSpamming": false,
+            "m_stopMusicFadeTime": 0,
+            "m_restartMusicFadeTime": 0,
+            "m_meetsRequirements": false,
+            "m_secondaryCameraInitalDelay": 0,
+            "m_displayButtonsOnTimedDialog": false
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "CL-LAND-NPC02_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": "",
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_dialog": "WizQst44DE5_00000005",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_CL|WorldData|Sound/Dialogue/Narrator_CEL_PU_25.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,

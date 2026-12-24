@@ -2,22 +2,22 @@
   "$type": "Imcodec.ObjectProperty.TypeCache.QuestTemplate, Imcodec.ObjectProperty",
   "m_questName": "ZF-STONE-C23-002",
   "m_questNameID": 0,
-  "m_questTitle": "Glue Stick",
+  "m_questTitle": "QuestTitle_82A6A",
   "m_questInfo": "",
   "m_questPrep": "",
   "m_questUnderway": "",
   "m_questComplete": "",
   "m_startGoals": [
-    "1_WizardQuestGoalsTalkNPC"
+    "Goal"
   ],
   "m_goals": [
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
       "m_personaName": "ZF-WATER-NPC05_Persona",
       "m_usePatron": false,
-      "m_goalName": "1_WizardQuestGoalsTalkNPC",
+      "m_goalName": "Goal",
       "m_goalNameID": 0,
-      "m_goalTitle": "WizardQuestGoals_TalkNPC",
+      "m_goalTitle": "WizardQuestGoals_00000007",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
@@ -40,19 +40,12 @@
           }
         ]
       },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Waterfront",
+      "m_locationName": "ZoneLocName_527089",
       "m_displayImage1": "GUI/NpcPortraits/Art_Portrait_ZF_Zeddgan_Spellfeather.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_ZF_ZeddganSpellfeather"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -61,7 +54,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -69,14 +62,14 @@
                 "m_nameOverride": "",
                 "m_nameSTKey": "",
                 "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
+                "m_maxTimeSeconds": -1,
                 "m_invisible": false,
-                "m_dialog": "Jambo. Birch-bark Tar? I would give it to you with the twitch of an ear. But my last pot was stolen by Cultists! Tell Zarafa I am sorry.",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_ZF_Zeddgan_Spellfeather.dds",
+                "m_dialog": "WizQst82A6A_00000003",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/ZeddganSpellfeather_ZFA_16.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 527100,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -88,7 +81,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -150,9 +143,9 @@
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
       "m_personaName": "ZF-WATER-NPC06_Persona",
       "m_usePatron": false,
-      "m_goalName": "2_WizardQuestGoalsTalkNPC",
+      "m_goalName": "Goal 1",
       "m_goalNameID": 0,
-      "m_goalTitle": "WizardQuestGoals_TalkNPC",
+      "m_goalTitle": "WizardQuestGoals_00000007",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
@@ -175,19 +168,12 @@
           }
         ]
       },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Waterfront",
+      "m_locationName": "ZoneLocName_465307",
       "m_displayImage1": "GUI/NpcPortraits/Art_Portrait_ZF_ Zarafa_Bayleaf_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_ZF_ZarafaBayleaf"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -196,7 +182,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -204,14 +190,14 @@
                 "m_nameOverride": "",
                 "m_nameSTKey": "",
                 "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
+                "m_maxTimeSeconds": -1,
                 "m_invisible": false,
-                "m_dialog": "That is terrible news!",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_ZF_ Zarafa_Bayleaf_NPC.dds",
+                "m_dialog": "WizQst82A6A_00000004",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/ZarafaBayleaf_ZFA_23.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 527160,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -223,7 +209,7 @@
                 "m_cameraShakeType": "",
                 "m_cameraShakeDuration": 0,
                 "m_cameraShakeAmplitude": 0,
-                "m_bypassCameraOnReview": false,
+                "m_bypassCameraOnReview": true,
                 "m_cameraZoneName": "",
                 "m_duration": 0,
                 "m_delay": 0,
@@ -282,9 +268,6 @@
       "m_behaviors": []
     }
   ],
-  "m_startResults": {
-    "m_results": []
-  },
   "m_endResults": {
     "m_results": [
       {
@@ -298,10 +281,10 @@
     "m_requirements": [
       {
         "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
-        "m_entryName": "Complete",
+        "m_entryName": "ZF-STONE-C23-001_Complete",
         "m_displayName": "",
-        "m_isQuestRegistry": true,
-        "m_questName": "ZF-STONE-C23-001",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
         "m_applyNOT": false,
         "m_operator": "ROP_AND"
       }
@@ -314,26 +297,26 @@
   "m_goalLogic": [
     {
       "m_goalsAND": [
-        "1_WizardQuestGoalsTalkNPC"
+        "Goal"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "2_WizardQuestGoalsTalkNPC"
+        "Goal 1"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "2_WizardQuestGoalsTalkNPC"
+        "Goal 1"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [],
       "m_completeQuest": true,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     }
   ],
-  "m_questLevel": 58,
+  "m_questLevel": 0,
   "m_questRepeat": 0,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
@@ -341,7 +324,7 @@
     "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
     "m_dialogs": [
       {
-        "m_dialogTag": "Prep",
+        "m_dialogTag": "Underway",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -349,14 +332,14 @@
             "m_nameOverride": "",
             "m_nameSTKey": "",
             "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
+            "m_maxTimeSeconds": -1,
             "m_invisible": false,
-            "m_dialog": "I can\u0027t believe those good-for-nothing Berserkers broke the Akkadian Stone! Before I can use it, it must be repaired.",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_ZF_ Zarafa_Bayleaf_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/ZarafaBayleaf_ZFA_20.mp3",
+            "m_dialog": "WizQst82A6A_00000000",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/ZarafaBayleaf_ZFA_22.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 527160,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -368,74 +351,7 @@
             "m_cameraShakeType": "",
             "m_cameraShakeDuration": 0,
             "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
-            "m_cameraZoneName": "",
-            "m_duration": 0,
-            "m_delay": 0,
-            "m_cameraHidePlayers": 0,
-            "m_walkAwayNpcTemplateID": 0,
-            "m_walkAwayExitDirectionInDegrees": 0,
-            "m_walkAwayFadeTime": 0,
-            "m_walkAwayUseCurrentFacing": false,
-            "m_standInPlayerTag": "",
-            "m_fadeOutCamera": false,
-            "m_snapCameraToPlayerAtExit": false,
-            "m_secondaryCameraName": "",
-            "m_secondaryInterpolationDuration": 0,
-            "m_npcStandInList": [],
-            "m_dialogAnimationList": [],
-            "m_dialogTurningList": [],
-            "m_npcYawOffsetInDegrees": 0,
-            "m_allowPlayerToMove": false,
-            "m_soundEffectFile": "",
-            "m_musicFile": "",
-            "m_nonStackableMusic": false,
-            "m_nonRepeatableMusic": false,
-            "m_playMusicAtSFXVolume": false,
-            "m_soundEffectDelay": 0,
-            "m_musicDelay": 0,
-            "m_musicFadeTime": 0,
-            "m_dontReleaseCameraAtExit": false,
-            "m_disableBackButton": false,
-            "m_enableExitButton": false,
-            "m_cameraFadeType": "",
-            "m_cameraFadeTime": 0,
-            "m_idleAnimation": "",
-            "m_spamTime": 0,
-            "m_playSoundIfSpamming": false,
-            "m_playMusicIfSpamming": false,
-            "m_stopMusicFadeTime": 0,
-            "m_restartMusicFadeTime": 0,
-            "m_meetsRequirements": false,
-            "m_secondaryCameraInitalDelay": 0,
-            "m_displayButtonsOnTimedDialog": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "ZF-WATER-NPC06_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": "",
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_dialog": "Could you seek out the witch doctor Zeddgan Spellfeather and ask him for a pot of Birch-bark Tar, so we can fix it?",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_ZF_ Zarafa_Bayleaf_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/ZarafaBayleaf_ZFA_21.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 527160,
-            "m_cameraName": "",
-            "m_interpolationDuration": 0,
-            "m_cameraOffsetX": 0,
-            "m_cameraOffsetY": 0,
-            "m_cameraOffsetZ": 0,
-            "m_pitch": 0,
-            "m_yaw": 0,
-            "m_roll": 0,
-            "m_cameraShakeType": "",
-            "m_cameraShakeDuration": 0,
-            "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
+            "m_bypassCameraOnReview": true,
             "m_cameraZoneName": "",
             "m_duration": 0,
             "m_delay": 0,
@@ -484,7 +400,7 @@
         "m_noAggroNoDelay": false
       },
       {
-        "m_dialogTag": "Underway",
+        "m_dialogTag": "QuestInfo",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -492,14 +408,14 @@
             "m_nameOverride": "",
             "m_nameSTKey": "",
             "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
+            "m_maxTimeSeconds": -1,
             "m_invisible": false,
-            "m_dialog": "Find Zeddgan Spellfeather and ask him for a pot of Birch-bark Tar! Hurry back here.",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_ZF_ Zarafa_Bayleaf_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/ZarafaBayleaf_ZFA_22.mp3",
+            "m_dialog": "WizQst82A6A_00000001",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/ZarafaBayleaf_ZFA_20.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 527160,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -511,7 +427,74 @@
             "m_cameraShakeType": "",
             "m_cameraShakeDuration": 0,
             "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
+            "m_bypassCameraOnReview": true,
+            "m_cameraZoneName": "",
+            "m_duration": 0,
+            "m_delay": 0,
+            "m_cameraHidePlayers": 0,
+            "m_walkAwayNpcTemplateID": 0,
+            "m_walkAwayExitDirectionInDegrees": 0,
+            "m_walkAwayFadeTime": 0,
+            "m_walkAwayUseCurrentFacing": false,
+            "m_standInPlayerTag": "",
+            "m_fadeOutCamera": false,
+            "m_snapCameraToPlayerAtExit": false,
+            "m_secondaryCameraName": "",
+            "m_secondaryInterpolationDuration": 0,
+            "m_npcStandInList": [],
+            "m_dialogAnimationList": [],
+            "m_dialogTurningList": [],
+            "m_npcYawOffsetInDegrees": 0,
+            "m_allowPlayerToMove": false,
+            "m_soundEffectFile": "",
+            "m_musicFile": "",
+            "m_nonStackableMusic": false,
+            "m_nonRepeatableMusic": false,
+            "m_playMusicAtSFXVolume": false,
+            "m_soundEffectDelay": 0,
+            "m_musicDelay": 0,
+            "m_musicFadeTime": 0,
+            "m_dontReleaseCameraAtExit": false,
+            "m_disableBackButton": false,
+            "m_enableExitButton": false,
+            "m_cameraFadeType": "",
+            "m_cameraFadeTime": 0,
+            "m_idleAnimation": "",
+            "m_spamTime": 0,
+            "m_playSoundIfSpamming": false,
+            "m_playMusicIfSpamming": false,
+            "m_stopMusicFadeTime": 0,
+            "m_restartMusicFadeTime": 0,
+            "m_meetsRequirements": false,
+            "m_secondaryCameraInitalDelay": 0,
+            "m_displayButtonsOnTimedDialog": false
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "ZF-WATER-NPC06_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": "",
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": -1,
+            "m_invisible": false,
+            "m_dialog": "WizQst82A6A_00000002",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/ZarafaBayleaf_ZFA_21.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 0,
+            "m_cameraName": "",
+            "m_interpolationDuration": 0,
+            "m_cameraOffsetX": 0,
+            "m_cameraOffsetY": 0,
+            "m_cameraOffsetZ": 0,
+            "m_pitch": 0,
+            "m_yaw": 0,
+            "m_roll": 0,
+            "m_cameraShakeType": "",
+            "m_cameraShakeDuration": 0,
+            "m_cameraShakeAmplitude": 0,
+            "m_bypassCameraOnReview": true,
             "m_cameraZoneName": "",
             "m_duration": 0,
             "m_delay": 0,

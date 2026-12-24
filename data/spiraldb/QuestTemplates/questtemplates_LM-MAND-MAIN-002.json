@@ -17,7 +17,12 @@
       "m_hyperlink": null,
       "m_completeText": null,
       "m_completeResults": {
-        "m_results": []
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 1
+          }
+        ]
       },
       "m_goalRequirements": null,
       "m_tallyCounter": {
@@ -35,7 +40,48 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "LM-Mandoria-NPC01_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst170119_00000003",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_HeroineF_B_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Duck_Savage_LM-MAND_046.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1507624,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -488.435,
+                "m_cameraOffsetY": -7428.684,
+                "m_cameraOffsetZ": -880.104,
+                "m_pitch": 0.15,
+                "m_yaw": 0.0,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/LM_Z05_Mandoria",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Lemuria/LM_Z05_Mandoria",
       "m_locationName": "Mandoria",
@@ -54,10 +100,15 @@
       "m_hyperlink": null,
       "m_completeText": null,
       "m_completeResults": {
-        "m_results": []
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 1
+          }
+        ]
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/LM-Location-Mandoria-MetalDoor.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -76,7 +127,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "LM_Z05_I08_AncientTemple",
+        "m_descriptor": "Ancient Shrine",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -94,13 +145,92 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Mander_Warrior_E_MOB.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "LM-Standin-DuckSavage-B-01_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst170119_00000004",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_HeroineF_B_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Duck_Savage_LM-MAND_047.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1487498,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -1103.793,
+                "m_cameraOffsetY": 84.58,
+                "m_cameraOffsetZ": -960.843,
+                "m_pitch": 0.15,
+                "m_yaw": 1.321094,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I08_AncientTemple",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-01"
+                ]
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "LM-Mandoria-NPC03-B_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst170119_00000005",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Mander_Warrior_E_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Amra_LM-MAND_001.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1487500,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -363.507,
+                "m_cameraOffsetY": 32.531,
+                "m_cameraOffsetZ": -960.842,
+                "m_pitch": 0.15,
+                "m_yaw": -1.57301,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/Interiors/LM_Z05_I08_AncientTemple",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM-Standin-DuckSavage-B-01"
+                ]
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Lemuria/Interiors/LM_Z05_I08_AncientTemple",
       "m_locationName": "LM_Z05_I08_AncientTemple",
@@ -109,11 +239,13 @@
       "m_goalType": "GOAL_TYPE_BOUNTY",
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "LM_Mander_Warrior_A_01.AdjRef"
+      ],
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Shrine Guardian",
-        "m_descriptor2": "",
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00003907",
         "m_count": 1,
         "m_tallyResults": {
           "m_results": []
@@ -130,13 +262,54 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Mander_Warrior_E_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "LM-Mandoria-NPC03_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst170119_00000006",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Mander_Warrior_E_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Amra_LM-MAND_002.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1507627,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -2921.374,
+                "m_cameraOffsetY": 3930.282,
+                "m_cameraOffsetZ": -1321.341,
+                "m_pitch": 0.15,
+                "m_yaw": -1.976569,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/LM_Z05_Mandoria",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Lemuria/LM_Z05_Mandoria",
       "m_locationName": "LM_Z05_Mandoria",
@@ -249,9 +422,9 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "But all is not well - it seems water from an incredibly rare rainstorm seeped into my pack and ruined all my maps and notes.",
+            "m_dialog": "WizQst170119_00000001",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_HeroineF_B_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/LM/Duck_Savage_LM-MAND_043.mp3",
+            "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Duck_Savage_LM-MAND_043.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1507624,
@@ -266,9 +439,9 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "Luckily, I memorized my notes long ago. I hadn't pinpointed the Old One's Monitoring Station when I was here, but I think I know where to look.",
-            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_HeroineF_B_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/LM/Duck_Savage_LM-MAND_044.mp3",
+            "m_dialog": "WizQst170119_00000002",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_HeroineF_A_NPC.dds",
+            "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Duck_Savage_LM-MAND_044.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1507624,
@@ -277,23 +450,23 @@
         ]
       },
       {
-        "m_dialogTag": "Complete",
+        "m_dialogTag": "Underway",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-Mandoria-NPC03_Persona",
+            "m_personaName": "LM-Mandoria-NPC01_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "I know you not, young one. But you... I remember well the Metal Bird.",
-            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Mander_Warrior_E_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/LM/Amra_LM-MAND_002.mp3",
+            "m_dialog": "WizQst170119_00000002",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Duck_HeroineF_A_NPC.dds",
+            "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Duck_Savage_LM-MAND_044.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1507627,
+            "m_actorTemplateID": 1507624,
             "m_cameraName": ""
           }
         ]

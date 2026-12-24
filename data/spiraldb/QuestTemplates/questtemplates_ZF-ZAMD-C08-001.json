@@ -2,13 +2,13 @@
   "$type": "Imcodec.ObjectProperty.TypeCache.QuestTemplate, Imcodec.ObjectProperty",
   "m_questName": "ZF-ZAMD-C08-001",
   "m_questNameID": 0,
-  "m_questTitle": "Into the Zebra Tomb",
+  "m_questTitle": "QuestTitle_719DD",
   "m_questInfo": "",
   "m_questPrep": "",
   "m_questUnderway": "",
   "m_questComplete": "",
   "m_startGoals": [
-    "1_WizardQuestGoalsKillCollect"
+    "Goal"
   ],
   "m_goals": [
     {
@@ -16,30 +16,26 @@
       "m_npcAdjectives": [
         "ZF-Elephant-Shaman-R10.AdjRef"
       ],
-      "m_bountyTotal": 3,
+      "m_bountyTotal": 4,
       "m_bountyType": "BT_MOB_KILL",
-      "m_goalName": "1_WizardQuestGoalsKillCollect",
-      "m_goalNameID": 2559431,
+      "m_goalName": "Goal",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_KillCollect",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
       "m_tallyCounter": {
-        "m_percentChance": 80,
-        "m_descriptor": "Magic Powder",
-        "m_descriptor2": "Longdreamer Shamans",
-        "m_count": 3,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_percentChance": 40,
+        "m_descriptor": "WizQst719DD_00000008",
+        "m_descriptor2": "WizardMobs_00000997",
+        "m_count": 0
       },
-      "m_locationName": "Zamunda",
+      "m_locationName": "ZoneLocName_466176",
       "m_displayImage1": "GUI/NpcPortraits/Art_Portrait_ZF_Elephant_Shaman.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_ZF_LongdreamerShaman_Zamunda"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -57,30 +53,25 @@
       "m_itemAdjectives": [
         "ZF_Brazier_Iron.AdjRef"
       ],
-      "m_itemTotal": 1,
-      "m_goalName": "2_WizardQuestGoalsUseItem",
-      "m_goalNameID": 606539207,
+      "m_itemTotal": 2,
+      "m_goalName": "Goal 2",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_UseItem",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Black Smoke Brazier",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst719DD_00000009",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Zamunda",
+      "m_locationName": "ZoneLocName_466176",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_ZF_IronBrazer.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "ZF_Brazier_Iron"
+        "ZF_Brasier_Iron",
+        "Ddl_ZF_BrazierIron"
       ],
       "m_genericEvents": [
         "ZF_Brasier_Iron"
@@ -88,10 +79,6 @@
       "m_autoQualify": true,
       "m_autoComplete": false,
       "m_destinationZone": "Zafaria/ZF_Z06_Zamunda",
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": []
-      },
       "m_goalType": "GOAL_TYPE_USAGE",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
@@ -106,14 +93,101 @@
         "ZF_Brazier_Iron_WhiteSmoke.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "3_WizardQuestGoalsUseItem",
-      "m_goalNameID": 572984775,
-      "m_goalTitle": "WizardQuestGoals_UseItem",
+      "m_goalName": "Goal 1",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000267",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
       "m_completeResults": {
         "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
+            "m_dialogPrefix": "",
+            "m_activePersona": "",
+            "m_registryEntry": "",
+            "m_dialog": {
+              "m_dialogTag": "Hyperlink",
+              "m_dialogEntries": [
+                {
+                  "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                  "m_personaName": "",
+                  "m_nameOverride": "",
+                  "m_nameSTKey": "",
+                  "m_guiDisplay": "",
+                  "m_maxTimeSeconds": 0,
+                  "m_invisible": false,
+                  "m_dialog": "WizQst719DD_00000006",
+                  "m_picture": "GUI/QuestButtons/Location_ZF_Kings_Tomb_Outside.dds",
+                  "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/Narrator_ZFA_67.mp3",
+                  "m_action": "",
+                  "m_dialogEvent": "",
+                  "m_actorTemplateID": 0,
+                  "m_cameraName": "",
+                  "m_interpolationDuration": 0,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
+                  "m_roll": 0,
+                  "m_cameraShakeType": "",
+                  "m_cameraShakeDuration": 0,
+                  "m_cameraShakeAmplitude": 0,
+                  "m_bypassCameraOnReview": false,
+                  "m_cameraZoneName": "",
+                  "m_duration": 0,
+                  "m_delay": 0,
+                  "m_cameraHidePlayers": 0,
+                  "m_walkAwayNpcTemplateID": 0,
+                  "m_walkAwayExitDirectionInDegrees": 0,
+                  "m_walkAwayFadeTime": 0,
+                  "m_walkAwayUseCurrentFacing": false,
+                  "m_standInPlayerTag": "",
+                  "m_fadeOutCamera": false,
+                  "m_snapCameraToPlayerAtExit": false,
+                  "m_secondaryCameraName": "",
+                  "m_secondaryInterpolationDuration": 0,
+                  "m_npcStandInList": [],
+                  "m_dialogAnimationList": [],
+                  "m_dialogTurningList": [],
+                  "m_npcYawOffsetInDegrees": 0,
+                  "m_allowPlayerToMove": false,
+                  "m_soundEffectFile": "",
+                  "m_musicFile": "",
+                  "m_nonStackableMusic": false,
+                  "m_nonRepeatableMusic": false,
+                  "m_playMusicAtSFXVolume": false,
+                  "m_soundEffectDelay": 0,
+                  "m_musicDelay": 0,
+                  "m_musicFadeTime": 0,
+                  "m_dontReleaseCameraAtExit": false,
+                  "m_disableBackButton": false,
+                  "m_enableExitButton": false,
+                  "m_cameraFadeType": "",
+                  "m_cameraFadeTime": 0,
+                  "m_idleAnimation": "",
+                  "m_spamTime": 0,
+                  "m_playSoundIfSpamming": false,
+                  "m_playMusicIfSpamming": false,
+                  "m_stopMusicFadeTime": 0,
+                  "m_restartMusicFadeTime": 0,
+                  "m_meetsRequirements": false,
+                  "m_secondaryCameraInitalDelay": 0,
+                  "m_displayButtonsOnTimedDialog": false
+                }
+              ],
+              "m_madlibs": [],
+              "m_dialogEvents": [],
+              "m_noAggroWhileDialogIsUp": false,
+              "m_noAggroNoDelay": false
+            },
+            "m_randomDialog": false,
+            "m_quest": "",
+            "m_broadcastToZone": false,
+            "m_displayInQuestList": false,
+            "m_oneShot": false
+          },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.ResAddDynaMod, Imcodec.ObjectProperty",
             "m_dynaModClientTag": "ZF_Z06_KingsTomb",
@@ -133,110 +207,21 @@
             "m_zoneName": "Zafaria/Interiors/ZF_Z06_I04_Kings_Tomb_Anteroom",
             "m_bShowsObject": false,
             "m_persist": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
-            "m_dialogPrefix": "",
-            "m_activePersona": "",
-            "m_registryEntry": "",
-            "m_dialog": {
-              "m_dialogTag": "Hyperlink",
-              "m_dialogEntries": [
-                {
-                  "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "",
-                  "m_nameOverride": "",
-                  "m_nameSTKey": "",
-                  "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
-                  "m_invisible": false,
-                  "m_dialog": "WizQst719DD_00000006",
-                  "m_picture": "GUI/QuestButtons/Location_ZF_Kings_Tomb_Outside.dds",
-                  "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/Narrator_ZFA_67.mp3",
-                  "m_action": "",
-                  "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
-                  "m_interpolationDuration": 0,
-                  "m_cameraOffsetX": 5632.655,
-                  "m_cameraOffsetY": 5824.59,
-                  "m_cameraOffsetZ": 861.8752,
-                  "m_pitch": 0.09000049,
-                  "m_yaw": 0.8899996,
-                  "m_roll": 0,
-                  "m_cameraShakeType": "",
-                  "m_cameraShakeDuration": 0,
-                  "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Zafaria/ZF_Z06_Zamunda",
-                  "m_duration": 0,
-                  "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
-                  "m_walkAwayNpcTemplateID": 0,
-                  "m_walkAwayExitDirectionInDegrees": 0,
-                  "m_walkAwayFadeTime": 0,
-                  "m_walkAwayUseCurrentFacing": false,
-                  "m_standInPlayerTag": "",
-                  "m_fadeOutCamera": false,
-                  "m_snapCameraToPlayerAtExit": true,
-                  "m_secondaryCameraName": "",
-                  "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [],
-                  "m_dialogAnimationList": [],
-                  "m_dialogTurningList": [],
-                  "m_npcYawOffsetInDegrees": 0,
-                  "m_allowPlayerToMove": false,
-                  "m_soundEffectFile": "",
-                  "m_musicFile": "",
-                  "m_nonStackableMusic": false,
-                  "m_nonRepeatableMusic": false,
-                  "m_playMusicAtSFXVolume": false,
-                  "m_soundEffectDelay": 0,
-                  "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
-                  "m_dontReleaseCameraAtExit": false,
-                  "m_disableBackButton": false,
-                  "m_enableExitButton": false,
-                  "m_cameraFadeType": "",
-                  "m_cameraFadeTime": 0.5,
-                  "m_idleAnimation": "",
-                  "m_spamTime": 1,
-                  "m_playSoundIfSpamming": true,
-                  "m_playMusicIfSpamming": true,
-                  "m_stopMusicFadeTime": 0,
-                  "m_restartMusicFadeTime": 0,
-                  "m_meetsRequirements": true,
-                  "m_secondaryCameraInitalDelay": 0,
-                  "m_displayButtonsOnTimedDialog": false
-                }
-              ],
-              "m_madlibs": [],
-              "m_dialogEvents": [],
-              "m_noAggroWhileDialogIsUp": false,
-              "m_noAggroNoDelay": false
-            },
-            "m_randomDialog": false,
-            "m_quest": "",
-            "m_broadcastToZone": false,
-            "m_displayInQuestList": false,
-            "m_oneShot": false
           }
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "White Smoke Brazier",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst719DD_00000011",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Zamunda",
+      "m_locationName": "ZoneLocName_466176",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_ZF_IronBrazer.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "ZF_Brazier_Iron_WhiteSmoke"
+        "Ddl_ZF_BrazierIron",
+        "ZF_Brasier_Iron_White"
       ],
       "m_genericEvents": [
         "ZF_Brasier_Iron_White"
@@ -255,14 +240,12 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "ZF_Gate_KingsTomb.AdjRef",
-        "ZF_Door_KingsTomb.AdjRef",
-        "ZF_KingsTombDoor_Opening.AdjRef"
+        "ZF-Axe_Quagga_Blade.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "4_WizardQuestGoalsExploreZone",
-      "m_goalNameID": 640093639,
-      "m_goalTitle": "WizardQuestGoals_ExploreZone",
+      "m_goalName": "Goal 3",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000069",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
@@ -295,21 +278,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "King\u0027s Tomb",
+        "m_percentChance": 100,
+        "m_descriptor": "WC-NPCs_00001970",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "King\u0027s Tomb",
+      "m_locationName": "ZoneLocName_466151",
       "m_displayImage1": "GUI/QuestButtons/Location_ZF_Kings_Tomb.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "ZF_Gate_KingsTomb",
-        "ZF_Door_KingsTomb",
-        "ZF_KingsTombDoor_Opening"
+        "ZF_Quagga_Blade",
+        "Ddl_ZF_QuaggaBlade"
       ],
       "m_genericEvents": [
         "ZF_Quagga_Blade"
@@ -329,28 +308,18 @@
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
       "m_personaName": "ZF-ZAM-NPC03_Persona",
       "m_usePatron": false,
-      "m_goalName": "5_WizardQuestGoalsTalkNPC",
-      "m_goalNameID": 673648071,
-      "m_goalTitle": "WizardQuestGoals_TalkNPC",
+      "m_goalName": "Goal 4",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000007",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Zamunda",
+      "m_locationName": "ZoneLocName_466176",
       "m_displayImage1": "GUI/NpcPortraits/Art_Portrait_Queen_Amahle_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_ZF_AmahleAutumnrain"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -359,7 +328,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -369,12 +338,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "You chased Tse-Tse into the Tomb of the Zebra Kings, and then met the ghost of Zanga Zebu?",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_Queen_Amahle_NPC.dds",
+                "m_dialog": "WizQst719DD_00000007",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/AmahleAutumnrain_ZFA_22.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 465286,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -445,9 +414,6 @@
       "m_behaviors": []
     }
   ],
-  "m_startResults": {
-    "m_results": []
-  },
   "m_endResults": {
     "m_results": [
       {
@@ -461,10 +427,10 @@
     "m_requirements": [
       {
         "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
-        "m_entryName": "Complete",
+        "m_entryName": "ZF-ZAMD-C07-004_Complete",
         "m_displayName": "",
-        "m_isQuestRegistry": true,
-        "m_questName": "ZF-ZAMD-C07-004",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
         "m_applyNOT": false,
         "m_operator": "ROP_AND"
       }
@@ -477,59 +443,61 @@
   "m_goalLogic": [
     {
       "m_goalsAND": [
-        "1_WizardQuestGoalsKillCollect"
+        "Goal"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "2_WizardQuestGoalsUseItem"
+        "Goal 2"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "2_WizardQuestGoalsUseItem"
+        "Goal",
+        "Goal 2"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "3_WizardQuestGoalsUseItem"
+        "Goal 1"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "3_WizardQuestGoalsUseItem"
+        "Goal 1",
+        "Goal 2"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "4_WizardQuestGoalsExploreZone"
+        "Goal 3"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "4_WizardQuestGoalsExploreZone"
+        "Goal 3"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "5_WizardQuestGoalsTalkNPC"
+        "Goal 4"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "5_WizardQuestGoalsTalkNPC"
+        "Goal 4"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [],
       "m_completeQuest": true,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     }
   ],
-  "m_questLevel": 62,
+  "m_questLevel": 0,
   "m_questRepeat": 0,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
@@ -537,7 +505,7 @@
     "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
     "m_dialogs": [
       {
-        "m_dialogTag": "Prep",
+        "m_dialogTag": "Underway",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -547,12 +515,12 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "The chief\u0027s magician, Tse-Tse, attacked me, then went into the tomb. I never saw it coming. I can\u0027t even open the tomb!",
+            "m_dialog": "WizQst719DD_00000000",
             "m_picture": "",
-            "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/ThembaTruestride_ZFA_03.mp3",
+            "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/ThembaTruestride_ZFA_07.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 465303,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -614,146 +582,12 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "Tse-Tse used a Magic Powder he got from the Longdreamer Shamans. Defeat some Shamans to get some.",
+            "m_dialog": "WizQst719DD_00000001",
             "m_picture": "",
-            "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/ThembaTruestride_ZFA_04.mp3",
+            "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/ThembaTruestride_ZFA_08.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 465303,
-            "m_cameraName": "",
-            "m_interpolationDuration": 0,
-            "m_cameraOffsetX": 0,
-            "m_cameraOffsetY": 0,
-            "m_cameraOffsetZ": 0,
-            "m_pitch": 0,
-            "m_yaw": 0,
-            "m_roll": 0,
-            "m_cameraShakeType": "",
-            "m_cameraShakeDuration": 0,
-            "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
-            "m_cameraZoneName": "",
-            "m_duration": 0,
-            "m_delay": 0,
-            "m_cameraHidePlayers": 0,
-            "m_walkAwayNpcTemplateID": 0,
-            "m_walkAwayExitDirectionInDegrees": 0,
-            "m_walkAwayFadeTime": 0,
-            "m_walkAwayUseCurrentFacing": false,
-            "m_standInPlayerTag": "",
-            "m_fadeOutCamera": false,
-            "m_snapCameraToPlayerAtExit": false,
-            "m_secondaryCameraName": "",
-            "m_secondaryInterpolationDuration": 0,
-            "m_npcStandInList": [],
-            "m_dialogAnimationList": [],
-            "m_dialogTurningList": [],
-            "m_npcYawOffsetInDegrees": 0,
-            "m_allowPlayerToMove": false,
-            "m_soundEffectFile": "",
-            "m_musicFile": "",
-            "m_nonStackableMusic": false,
-            "m_nonRepeatableMusic": false,
-            "m_playMusicAtSFXVolume": false,
-            "m_soundEffectDelay": 0,
-            "m_musicDelay": 0,
-            "m_musicFadeTime": 0,
-            "m_dontReleaseCameraAtExit": false,
-            "m_disableBackButton": false,
-            "m_enableExitButton": false,
-            "m_cameraFadeType": "",
-            "m_cameraFadeTime": 0,
-            "m_idleAnimation": "",
-            "m_spamTime": 0,
-            "m_playSoundIfSpamming": false,
-            "m_playMusicIfSpamming": false,
-            "m_stopMusicFadeTime": 0,
-            "m_restartMusicFadeTime": 0,
-            "m_meetsRequirements": false,
-            "m_secondaryCameraInitalDelay": 0,
-            "m_displayButtonsOnTimedDialog": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "ZF-ZAM-NPC06_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": "",
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_dialog": "Then use the Magic Powder to make the Braziers burn like a Zebra\u0027s stripes. You want them to burn white and black.",
-            "m_picture": "",
-            "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/ThembaTruestride_ZFA_05.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 465303,
-            "m_cameraName": "",
-            "m_interpolationDuration": 0,
-            "m_cameraOffsetX": 0,
-            "m_cameraOffsetY": 0,
-            "m_cameraOffsetZ": 0,
-            "m_pitch": 0,
-            "m_yaw": 0,
-            "m_roll": 0,
-            "m_cameraShakeType": "",
-            "m_cameraShakeDuration": 0,
-            "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
-            "m_cameraZoneName": "",
-            "m_duration": 0,
-            "m_delay": 0,
-            "m_cameraHidePlayers": 0,
-            "m_walkAwayNpcTemplateID": 0,
-            "m_walkAwayExitDirectionInDegrees": 0,
-            "m_walkAwayFadeTime": 0,
-            "m_walkAwayUseCurrentFacing": false,
-            "m_standInPlayerTag": "",
-            "m_fadeOutCamera": false,
-            "m_snapCameraToPlayerAtExit": false,
-            "m_secondaryCameraName": "",
-            "m_secondaryInterpolationDuration": 0,
-            "m_npcStandInList": [],
-            "m_dialogAnimationList": [],
-            "m_dialogTurningList": [],
-            "m_npcYawOffsetInDegrees": 0,
-            "m_allowPlayerToMove": false,
-            "m_soundEffectFile": "",
-            "m_musicFile": "",
-            "m_nonStackableMusic": false,
-            "m_nonRepeatableMusic": false,
-            "m_playMusicAtSFXVolume": false,
-            "m_soundEffectDelay": 0,
-            "m_musicDelay": 0,
-            "m_musicFadeTime": 0,
-            "m_dontReleaseCameraAtExit": false,
-            "m_disableBackButton": false,
-            "m_enableExitButton": false,
-            "m_cameraFadeType": "",
-            "m_cameraFadeTime": 0,
-            "m_idleAnimation": "",
-            "m_spamTime": 0,
-            "m_playSoundIfSpamming": false,
-            "m_playMusicIfSpamming": false,
-            "m_stopMusicFadeTime": 0,
-            "m_restartMusicFadeTime": 0,
-            "m_meetsRequirements": false,
-            "m_secondaryCameraInitalDelay": 0,
-            "m_displayButtonsOnTimedDialog": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "ZF-ZAM-NPC06_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": "",
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_dialog": "Explore the Tomb to find out what Tse-Tse wants, then tell Queen Autumnrain what you discovered!",
-            "m_picture": "",
-            "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/ThembaTruestride_ZFA_06.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 465303,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -814,7 +648,7 @@
         "m_noAggroNoDelay": false
       },
       {
-        "m_dialogTag": "Underway",
+        "m_dialogTag": "QuestInfo",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -824,12 +658,12 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "Defeat Longdreamer Shamans to get their Magic Powder. Use it on the Braziers to make them smoke white and black like a Zebra\u0027s stripes.",
+            "m_dialog": "WizQst719DD_00000002",
             "m_picture": "",
-            "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/ThembaTruestride_ZFA_07.mp3",
+            "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/ThembaTruestride_ZFA_03.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 465303,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -891,12 +725,146 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "You\u0027ve got to defeat Tse-Tse, then tell Queen Autumnrain about his schemes!",
+            "m_dialog": "WizQst719DD_00000003",
             "m_picture": "",
-            "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/ThembaTruestride_ZFA_08.mp3",
+            "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/ThembaTruestride_ZFA_04.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 465303,
+            "m_actorTemplateID": 0,
+            "m_cameraName": "",
+            "m_interpolationDuration": 0,
+            "m_cameraOffsetX": 0,
+            "m_cameraOffsetY": 0,
+            "m_cameraOffsetZ": 0,
+            "m_pitch": 0,
+            "m_yaw": 0,
+            "m_roll": 0,
+            "m_cameraShakeType": "",
+            "m_cameraShakeDuration": 0,
+            "m_cameraShakeAmplitude": 0,
+            "m_bypassCameraOnReview": false,
+            "m_cameraZoneName": "",
+            "m_duration": 0,
+            "m_delay": 0,
+            "m_cameraHidePlayers": 0,
+            "m_walkAwayNpcTemplateID": 0,
+            "m_walkAwayExitDirectionInDegrees": 0,
+            "m_walkAwayFadeTime": 0,
+            "m_walkAwayUseCurrentFacing": false,
+            "m_standInPlayerTag": "",
+            "m_fadeOutCamera": false,
+            "m_snapCameraToPlayerAtExit": false,
+            "m_secondaryCameraName": "",
+            "m_secondaryInterpolationDuration": 0,
+            "m_npcStandInList": [],
+            "m_dialogAnimationList": [],
+            "m_dialogTurningList": [],
+            "m_npcYawOffsetInDegrees": 0,
+            "m_allowPlayerToMove": false,
+            "m_soundEffectFile": "",
+            "m_musicFile": "",
+            "m_nonStackableMusic": false,
+            "m_nonRepeatableMusic": false,
+            "m_playMusicAtSFXVolume": false,
+            "m_soundEffectDelay": 0,
+            "m_musicDelay": 0,
+            "m_musicFadeTime": 0,
+            "m_dontReleaseCameraAtExit": false,
+            "m_disableBackButton": false,
+            "m_enableExitButton": false,
+            "m_cameraFadeType": "",
+            "m_cameraFadeTime": 0,
+            "m_idleAnimation": "",
+            "m_spamTime": 0,
+            "m_playSoundIfSpamming": false,
+            "m_playMusicIfSpamming": false,
+            "m_stopMusicFadeTime": 0,
+            "m_restartMusicFadeTime": 0,
+            "m_meetsRequirements": false,
+            "m_secondaryCameraInitalDelay": 0,
+            "m_displayButtonsOnTimedDialog": false
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "ZF-ZAM-NPC06_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": "",
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_dialog": "WizQst719DD_00000004",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/ThembaTruestride_ZFA_05.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 0,
+            "m_cameraName": "",
+            "m_interpolationDuration": 0,
+            "m_cameraOffsetX": 0,
+            "m_cameraOffsetY": 0,
+            "m_cameraOffsetZ": 0,
+            "m_pitch": 0,
+            "m_yaw": 0,
+            "m_roll": 0,
+            "m_cameraShakeType": "",
+            "m_cameraShakeDuration": 0,
+            "m_cameraShakeAmplitude": 0,
+            "m_bypassCameraOnReview": false,
+            "m_cameraZoneName": "",
+            "m_duration": 0,
+            "m_delay": 0,
+            "m_cameraHidePlayers": 0,
+            "m_walkAwayNpcTemplateID": 0,
+            "m_walkAwayExitDirectionInDegrees": 0,
+            "m_walkAwayFadeTime": 0,
+            "m_walkAwayUseCurrentFacing": false,
+            "m_standInPlayerTag": "",
+            "m_fadeOutCamera": false,
+            "m_snapCameraToPlayerAtExit": false,
+            "m_secondaryCameraName": "",
+            "m_secondaryInterpolationDuration": 0,
+            "m_npcStandInList": [],
+            "m_dialogAnimationList": [],
+            "m_dialogTurningList": [],
+            "m_npcYawOffsetInDegrees": 0,
+            "m_allowPlayerToMove": false,
+            "m_soundEffectFile": "",
+            "m_musicFile": "",
+            "m_nonStackableMusic": false,
+            "m_nonRepeatableMusic": false,
+            "m_playMusicAtSFXVolume": false,
+            "m_soundEffectDelay": 0,
+            "m_musicDelay": 0,
+            "m_musicFadeTime": 0,
+            "m_dontReleaseCameraAtExit": false,
+            "m_disableBackButton": false,
+            "m_enableExitButton": false,
+            "m_cameraFadeType": "",
+            "m_cameraFadeTime": 0,
+            "m_idleAnimation": "",
+            "m_spamTime": 0,
+            "m_playSoundIfSpamming": false,
+            "m_playMusicIfSpamming": false,
+            "m_stopMusicFadeTime": 0,
+            "m_restartMusicFadeTime": 0,
+            "m_meetsRequirements": false,
+            "m_secondaryCameraInitalDelay": 0,
+            "m_displayButtonsOnTimedDialog": false
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "ZF-ZAM-NPC06_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": "",
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_dialog": "WizQst719DD_00000005",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_ZF|WorldData|Sound/Dialogue/ThembaTruestride_ZFA_06.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,

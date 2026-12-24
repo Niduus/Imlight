@@ -66,28 +66,24 @@ public static class LoginWarmup {
     private const uint WarmupOfferSeconds = 1;
     private const uint WarmupOfferMilliseconds = 1;
 
-    private static readonly TimeSpan s_timeout = TimeSpan.FromSeconds(30);
 
     /// <summary>
     /// Warms the login path. Logs how long it took, or why it failed. Returns when it has finished
     /// or after the timeout, whichever comes first.
     /// </summary>
+    // It no longer holds the start up: it runs beside it, and the server opens its ports straight away (it uses its own
+    // account, so a real login meanwhile is not in its way). Waited for, it was the last 0.6 s of every start (2026-12-09).
     public static void Run() {
         var stopwatch = Stopwatch.StartNew();
-        try {
-            var warmup = Task.Run(Warm);
-            if (!warmup.Wait(s_timeout)) {
-                Logger.Warning("Login warmup did not finish within {Seconds} s, booting on.",
-                    Logger.Args(s_timeout.TotalSeconds));
-
+        Task.Run(Warm).ContinueWith(warmup => {
+            if (warmup.Exception is { } ex) {
+                Logger.Warning("Login warmup failed after {Elapsed} ms. {Exception}",
+                    Logger.Args(stopwatch.ElapsedMilliseconds, ex.GetBaseException().Message));
                 return;
             }
 
             Logger.Information("Login warmup completed in {Elapsed} ms.", Logger.Args(stopwatch.ElapsedMilliseconds));
-        } catch (Exception ex) {
-            Logger.Warning("Login warmup failed after {Elapsed} ms. {Exception}",
-                Logger.Args(stopwatch.ElapsedMilliseconds, ex.GetBaseException().Message));
-        }
+        }, TaskScheduler.Default);
     }
 
     private static void Warm() {

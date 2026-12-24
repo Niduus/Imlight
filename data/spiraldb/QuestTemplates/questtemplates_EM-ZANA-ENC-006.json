@@ -107,7 +107,7 @@
                 },
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "EM_StandIn_Pork02_Persona",
+                  "m_personaName": "EM_StandIn_Pork_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -118,7 +118,7 @@
                   "m_soundFile": "|Sound_Dialogue_EMP|WorldData|Sound/Dialogue/Pork_EMP_140.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1397674,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 0,
                   "m_cameraOffsetX": -2882.153,
@@ -861,7 +861,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "EM_StandIn_Mallori_Persona",
+                  "m_personaName": "EM_StandIn_Mallori_BatEssence_Persona",
                   "m_nameOverride": "WizardNPC_00000793",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -872,7 +872,7 @@
                   "m_soundFile": "|Sound_Dialogue_EMP|WorldData|Sound/Dialogue/Mellori_EMP_01.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1254531,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 3,
                   "m_cameraOffsetX": 5469.533,
@@ -1189,7 +1189,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "EM_StandIn_Mallori_Persona",
+                  "m_personaName": "EM_StandIn_Mallori_BatEssence_Persona",
                   "m_nameOverride": "WizardNPC_00000793",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -1200,7 +1200,7 @@
                   "m_soundFile": "|Sound_Dialogue_EMP|WorldData|Sound/Dialogue/Mellori_EMP_02.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1254531,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 2.75,
                   "m_cameraOffsetX": 11267.53,
@@ -1387,7 +1387,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "EM_StandIn_Mallori_Persona",
+                  "m_personaName": "EM_StandIn_Mallori_BatEssence_Persona",
                   "m_nameOverride": "WizardNPC_00000793",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -1398,7 +1398,7 @@
                   "m_soundFile": "|Sound_Dialogue_EMP|WorldData|Sound/Dialogue/Mellori_EMP_03.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1254531,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 5,
                   "m_cameraOffsetX": 4833.322,

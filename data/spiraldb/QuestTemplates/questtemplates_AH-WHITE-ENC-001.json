@@ -812,7 +812,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Spider Clan Fang",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00005197",
         "m_count": 1,
         "m_tallyResults": {
@@ -832,7 +832,9 @@
       "m_goalName": "2_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "AH_Khrulhu_BugF_A_06.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -1256,7 +1258,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Weapons Card",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00005202",
         "m_count": 1,
         "m_tallyResults": {
@@ -1276,7 +1278,9 @@
       "m_goalName": "4_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "AH_Card_SpellCard_B_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     }

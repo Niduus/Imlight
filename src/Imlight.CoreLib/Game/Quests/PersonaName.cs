@@ -66,6 +66,18 @@ internal static class PersonaName {
             && !Imlight.CoreLib.Game.Madlibs.QuestMadlibs.HasObjectFile(own);
     }
 
+    /// <summary>
+    /// True when both name copies of one NPC: the same object name but for a last copy letter (LM-HEAP-NPC03 and
+    /// LM-HEAP-NPC03d, LM-TELOS-NPC10 and LM-TELOS-NPC10-B).
+    /// </summary>
+    internal static bool SameNpc(string personaName, string objectName) {
+        static string Main(string name) => System.Text.RegularExpressions.Regex.Replace(Key(name), @"(?<=\d)-?[A-Za-z]$", "");
+
+        return !string.IsNullOrEmpty(personaName) && !string.IsNullOrEmpty(objectName)
+            && System.Text.RegularExpressions.Regex.IsMatch(Key(objectName), @"\d(-?[A-Za-z])?$")
+            && string.Equals(Main(personaName), Main(objectName), StringComparison.OrdinalIgnoreCase);
+    }
+
     /// <summary>The same object name spelled the other way (dashes for underscores, or the reverse), or "".</summary>
     internal static string OtherSpelling(string objectName) {
         if (string.IsNullOrEmpty(objectName)) {

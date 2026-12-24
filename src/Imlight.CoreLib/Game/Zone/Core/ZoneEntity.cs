@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -622,6 +623,10 @@ public class ZoneEntity(
     private T BuildClientObject<T>() where T : ClientObject, new() {
         var gameObj = new T() {
             m_debugName = ActiveGameObject.m_debugName,
+            // The name the zone file gives this one placed object (CoreObjectFactory.OverrideNameKey). The game shows it
+            // over the object instead of the template's name: Dragonspyre's hub stones "To Greyscale's Tower", "To The
+            // Academy", "To Draconian Tower" and their street stones "To Teleport Hub", not "Teleport Stone".
+            m_displayKey = ActiveGameObject.m_displayKey,
             m_globalID = ActiveGameObject.m_globalID,
             m_location = ActiveGameObject.m_location,
             m_nMobileID = ActiveGameObject.m_nMobileID,

@@ -772,7 +772,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "MR-ALKA-NPC07_Persona",
+                  "m_personaName": "MR-ALKA-NPC07-B_Persona",
                   "m_nameOverride": "WizQst151355_00000017",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -783,7 +783,7 @@
                   "m_soundFile": "|Sound_Dialogue_MIR|WorldData|Sound/Dialogue/ChronomancerTyrehl_MIR_02.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1365010,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 3.5,
                   "m_cameraOffsetX": -418.6501,
@@ -985,7 +985,7 @@
                 },
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "MR-ALKA-NPC07_Persona",
+                  "m_personaName": "MR-ALKA-NPC07-B_Persona",
                   "m_nameOverride": "WizQst151355_00000023",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -996,7 +996,7 @@
                   "m_soundFile": "|Sound_Dialogue_MIR|WorldData|Sound/Dialogue/ChronomancerTyrehl_MIR_03.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1365010,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 0,
                   "m_cameraOffsetX": -19.3041,

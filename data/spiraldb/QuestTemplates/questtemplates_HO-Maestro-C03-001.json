@@ -32,7 +32,9 @@
       "m_locationName": "ZoneLocName_1300212",
       "m_displayImage1": "GUI/NpcPortraits/Art_Portrait_The_Professor.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "ME-MB-BlankObject instance"
+      ],
       "m_genericEvents": [
         "EVENT-HelpProfessor"
       ],

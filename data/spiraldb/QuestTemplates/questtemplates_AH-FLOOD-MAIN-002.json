@@ -35,7 +35,121 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "",
+                "m_nameOverride": "Mysterious Girl (A)",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "?????!",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Khrulhu_BaseF_A_MOB.dds",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Mysterious_Girl_A_AH-FLOOD_001.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 0,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -210.301,
+                "m_cameraOffsetY": -485.216,
+                "m_cameraOffsetZ": 160.0,
+                "m_pitch": 0.15,
+                "m_yaw": -0.0,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Ahmarra/Interiors/AH_Z02I01_UnknownTear",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH-StandIn-Mysterious_Girl_D_01 instance"
+                ]
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "",
+                "m_nameOverride": "Mysterious Girl (B)",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "????",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Khrulhu_BaseF_A_MOB.dds",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Mysterious_Girl_B_AH-FLOOD_001.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 0,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -210.301,
+                "m_cameraOffsetY": -485.216,
+                "m_cameraOffsetZ": 160.0,
+                "m_pitch": 0.15,
+                "m_yaw": -0.0,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Ahmarra/Interiors/AH_Z02I01_UnknownTear",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH-StandIn-Mysterious_Girl_D_01 instance"
+                ]
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "",
+                "m_nameOverride": "Mysterious Girl (C)",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "????",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Khrulhu_BaseF_A_MOB.dds",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Mysterious_Girl_C_AH-FLOOD_001.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 0,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -210.301,
+                "m_cameraOffsetY": -485.216,
+                "m_cameraOffsetZ": 160.0,
+                "m_pitch": 0.15,
+                "m_yaw": -0.0,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Ahmarra/Interiors/AH_Z02I01_UnknownTear",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH-StandIn-Mysterious_Girl_D_01 instance"
+                ]
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Ahmarra/Interiors/AH_Z02I01_UnknownTear",
       "m_locationName": "Flooded City",
@@ -59,7 +173,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Mysterious Girl",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00005143",
         "m_count": 1,
         "m_tallyResults": {
@@ -72,14 +186,60 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "AH-FLOOD-NPC04_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1ABBE2_00000012",
+                "m_picture": "GUI/NpcPortraits/Portrait_Khrulhu_BaseF_A_NPC.dds",
+                "m_soundFile": "",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1752096,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -210.301,
+                "m_cameraOffsetY": -485.216,
+                "m_cameraOffsetZ": 160.0,
+                "m_pitch": 0.15,
+                "m_yaw": -0.0,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Ahmarra/Interiors/AH_Z02I01_UnknownTear",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "AH-StandIn-Mysterious_Girl_D_01 instance"
+                ]
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Ahmarra/Interiors/AH_Z02I01_UnknownTear",
       "m_locationName": "Flooded City",
       "m_goalName": "2_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "AH_Khrulhu_BaseF_A_01.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -116,20 +276,35 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "AH-FLOOD-NPC01-A_Persona",
+                "m_personaName": "AH-FLOOD-NPC01_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "Wizard, you return just in time. The receiver is fully connected. Let us see what the Theodolites can tell us about this place.",
+                "m_dialog": "WizQst1ABBE2_00000013",
                 "m_picture": "GUI/NpcPortraits/Portrait_Cat_Professor_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/AH/Qismah_Shasa_AH-FLOOD_017.mp3",
+                "m_soundFile": "",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1752090,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 6850.031,
+                "m_cameraOffsetY": -7786.127,
+                "m_cameraOffsetZ": 765.344,
+                "m_pitch": 0.15,
+                "m_yaw": -1.419754,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Ahmarra/AH_Z02_FloodedCity",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
@@ -229,7 +404,7 @@
             "m_requirements": null,
             "m_dialog": "????!",
             "m_picture": "GUI/NpcPortraits/Portrait_Khrulhu_BaseF_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Mysterious_Girl_AH-FLOOD_005.mp3",
+            "m_soundFile": "",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1752096,
@@ -246,7 +421,29 @@
             "m_requirements": null,
             "m_dialog": "?????!",
             "m_picture": "GUI/NpcPortraits/Portrait_Khrulhu_BaseF_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Mysterious_Girl_AH-FLOOD_006.mp3",
+            "m_soundFile": "",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 1752096,
+            "m_cameraName": ""
+          }
+        ]
+      },
+      {
+        "m_dialogTag": "Underway",
+        "m_dialogEntries": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "AH-FLOOD-NPC04_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": null,
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_requirements": null,
+            "m_dialog": "?????!",
+            "m_picture": "GUI/NpcPortraits/Portrait_Khrulhu_BaseF_A_NPC.dds",
+            "m_soundFile": "",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1752096,

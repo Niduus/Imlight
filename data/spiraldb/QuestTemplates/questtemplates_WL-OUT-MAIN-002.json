@@ -17,7 +17,12 @@
       "m_hyperlink": null,
       "m_completeText": null,
       "m_completeResults": {
-        "m_results": []
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 1
+          }
+        ]
       },
       "m_goalRequirements": null,
       "m_tallyCounter": {
@@ -35,7 +40,112 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "WL-OUT-NPC02-C_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D895_00000002",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Gator_Hunter_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Krokodile_Dundara_WL-OUT_048.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1562755,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 8674.257,
+                "m_cameraOffsetY": -3346.536,
+                "m_cameraOffsetZ": 237.283,
+                "m_pitch": 0.15,
+                "m_yaw": 0.713979,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/WL_Z02_Outback",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "WL-OUT-NPC02-C_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D895_00000003",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Gator_Hunter_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Krokodile_Dundara_WL-OUT_049.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1562755,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 8674.257,
+                "m_cameraOffsetY": -3346.536,
+                "m_cameraOffsetZ": 237.283,
+                "m_pitch": 0.15,
+                "m_yaw": 0.713979,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/WL_Z02_Outback",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "WL-OUT-NPC02-C_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D895_00000004",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Gator_Hunter_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Krokodile_Dundara_WL-OUT_050.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1562755,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 8674.257,
+                "m_cameraOffsetY": -3346.536,
+                "m_cameraOffsetZ": 237.283,
+                "m_pitch": 0.15,
+                "m_yaw": 0.713979,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/WL_Z02_Outback",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Wallaru/WL_Z02_Outback",
       "m_locationName": "Outback",
@@ -57,7 +167,7 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Location_Universal.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -76,7 +186,7 @@
       "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "WL_Z02_Outback",
+        "m_descriptor": "Outback",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -94,13 +204,54 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_BeardDragon_Base_C_MOB.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "WL-OUT-NPC02-C_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D895_00000005",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Gator_Hunter_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Krokodile_Dundara_WL-OUT_051.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1562755,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 8674.257,
+                "m_cameraOffsetY": -3346.536,
+                "m_cameraOffsetZ": 237.283,
+                "m_pitch": 0.15,
+                "m_yaw": 0.713979,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/WL_Z02_Outback",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Wallaru/WL_Z02_Outback",
       "m_locationName": "WL_Z02_Outback",
@@ -109,11 +260,13 @@
       "m_goalType": "GOAL_TYPE_BOUNTY",
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "WL_BeardDragon_Base_C_03.AdjRef"
+      ],
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Goanna",
-        "m_descriptor2": "",
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00004391",
         "m_count": 1,
         "m_tallyResults": {
           "m_results": []
@@ -130,13 +283,54 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Gator_Hunter_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "WL-OUT-NPC02_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D895_00000006",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Gator_Hunter_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Krokodile_Dundara_WL-OUT_052.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1562753,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -16656.588,
+                "m_cameraOffsetY": -6927.868,
+                "m_cameraOffsetZ": 332.577,
+                "m_pitch": 0.15,
+                "m_yaw": 1.508552,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/WL_Z02_Outback",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Wallaru/WL_Z02_Outback",
       "m_locationName": "WL_Z02_Outback",
@@ -249,9 +443,9 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "Kroks haven't been common in Wallaru since the Roos ejected them in the Great Punch-Out, meaning Krok tracks should be distinct.",
+            "m_dialog": "WizQst17D895_00000000",
             "m_picture": "GUI/NpcPortraits/Portrait_Dromel_Wizard_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/Sandiago_WL-OUT_032.mp3",
+            "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Sandiago_WL-OUT_032.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1608160,
@@ -266,9 +460,9 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "Explore the Outback, Wizard, find Mr. Dundara's footprints and follow them.",
+            "m_dialog": "WizQst17D895_00000001",
             "m_picture": "GUI/NpcPortraits/Portrait_Dromel_Wizard_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/Sandiago_WL-OUT_033.mp3",
+            "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Sandiago_WL-OUT_033.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1608160,
@@ -277,23 +471,23 @@
         ]
       },
       {
-        "m_dialogTag": "Complete",
+        "m_dialogTag": "Underway",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "WL-OUT-NPC02_Persona",
+            "m_personaName": "WL-OUT-NPC01_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "Whew, thanks a bunch. Normally, of course, I could have handled them m'self. But I'm still a bit woozy from that last row with my old foe.",
-            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Gator_Hunter_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/Krokodile_Dundara_WL-OUT_052.mp3",
+            "m_dialog": "WizQst17D895_00000001",
+            "m_picture": "GUI/NpcPortraits/Portrait_Dromel_Wizard_A_NPC.dds",
+            "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Sandiago_WL-OUT_033.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1562753,
+            "m_actorTemplateID": 1608160,
             "m_cameraName": ""
           }
         ]

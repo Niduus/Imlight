@@ -228,6 +228,7 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
 
         // Gates finished go-to steps opened here stay open (QuestLeftovers.OpenedWays).
         ReopenFinishedWays(wizard);
+        OpenWaysToStepZones(wizard);
 
         // A quest with nothing to do, or a step that needs something turned off, is put right (QuestSafety).
         RepairActiveQuests(wizard, fromCommand: false);
@@ -688,7 +689,8 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
         foreach (var qInstance in wizard.QuestBehavior.CurrentQuestInstances.ToList()) {
             var qTemplate = CachedQuestTemplates.FirstOrDefault(q => q.m_questName == qInstance.QuestName);
             foreach (var goal in qTemplate?.m_goals ?? []) {
-                if (goal is not ScavengeGoalTemplate scavenge || !qInstance.IsGoalActive(goal.m_goalName) || !Names(scavenge)) {
+                if (goal is not ScavengeGoalTemplate scavenge || !qInstance.IsGoalActive(goal.m_goalName)
+                    || !(Names(scavenge) || NamedByCounter(scavenge, template, wizard, anyFish: true))) {
                     continue;
                 }
 
@@ -823,6 +825,11 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
                                     && (string.Equals(text, p.FileName, StringComparison.OrdinalIgnoreCase)
                                         || string.Equals(text, p.ObjectName, StringComparison.OrdinalIgnoreCase)))
                                 || (scavenge.m_itemAdjectives ?? []).Any(a => p.Adjectives.Contains(a))));
+                        if (match.Id == 0 && photoStep) {
+                            match = photographed.FirstOrDefault(p => NamedByCounter(scavenge,
+                                Imlight.CoreLib.Shared.Resources.CoreObjectFactory.GetCoreTemplate(p.Id) as GameObjectTemplate, wizard, anyFish: false));
+                        }
+
                         if (match.Id == 0) {
                             continue;
                         }
@@ -863,6 +870,38 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
         catch (Exception ex) {
             Logger.Error("Quest photo steps: counting a photo failed. {0}", Logger.Args(ex));
         }
+    }
+
+    /// <summary>
+    /// A step that names no object (no tag, no adjective) counts the thing whose English name its counter text gives,
+    /// caught or photographed in the step's own zone: the photo and fishing steps rebuilt from Wizard404 kept only that
+    /// text ("Take Photo of Whalebird", "Catch Bright Unicorn Fish" in Ahmarra), so no photo or catch counted for them.
+    /// A fishing step whose counter is just "Fish" counts any fish caught there.
+    /// </summary>
+    private static bool NamedByCounter(ScavengeGoalTemplate goal, GameObjectTemplate thing, Wizard wizard, bool anyFish) {
+        if (thing is null || (goal.m_clientTags?.Count ?? 0) > 0 || (goal.m_itemAdjectives?.Count ?? 0) > 0
+            || !string.Equals(goal.m_destinationZone, wizard?.Zone, StringComparison.OrdinalIgnoreCase)) {
+            return false;
+        }
+
+        static string English(string text) {
+            if (string.IsNullOrWhiteSpace(text)) {
+                return "";
+            }
+
+            try { text = Imlight.CoreLib.Shared.Resources.Locale.GetEnglishName(text) ?? text; }
+            catch (Exception) { }
+
+            text = new string(text.Where(char.IsLetterOrDigit).ToArray()).ToLowerInvariant();
+            return text.Length > 4 && text.EndsWith('s') ? text[..^1] : text;
+        }
+
+        var counter = English(goal.m_tallyCounter?.m_descriptor);
+        if (counter.Length < 3) {
+            return false;
+        }
+
+        return counter == English(thing.m_displayName) || (anyFish && counter == "fish");
     }
 
     // A "Photomance" step: its picture is the photo one, or its title says Photomance.
@@ -922,7 +961,9 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
             return;
         }
 
-        if (gTemplate.m_goalType != GOAL_TYPE.GOAL_TYPE_WAYPOINT) {
+        // An encounter's "enter the room" step is reached the same way; it was refused, so the wizard stood in the Drains'
+        // Boss Office with the step never done and no fight in it counting (#1785).
+        if (!IsPlaceGoal(gTemplate)) {
             Logger.Warning("Player '{0}' attempted to complete proximity goal ID '{1}' for quest ID '{2}' but that goal is not a waypoint goal.",
                 Logger.Args(wizard.CharId, message.GoalID, message.QuestID));
 
@@ -1028,6 +1069,35 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
         ReleaseChainedTalk(quest.m_questName, accepted: true);
     }
 
+    /// <summary>
+    /// The wizard turned into their pet (Play as Pet, CommandPetFormProtocol): a "use" step that names nothing to use and
+    /// whose counter says "Pet Mode" is done, in its zone. Nose for Clues (LM-HEAP-MAIN-006, "Use Pet Mode to Find
+    /// Bumbles") was rebuilt from Wizard404 with no object on its step, so nothing ever counted it (MoMisGrand, 2026-12-04).
+    /// Steps that name a thing (Karamelle's Nana's key) keep waiting for it.
+    /// </summary>
+    private void CompletePetModeSteps(Wizard wizard) {
+        if (wizard?.QuestBehavior is null) {
+            return;
+        }
+        foreach (var instance in wizard.QuestBehavior.CurrentQuestInstances.ToList()) {
+            var quest = CachedQuestTemplates.FirstOrDefault(q => q.m_questName == instance.QuestName);
+            foreach (var goal in quest?.m_goals?.OfType<ScavengeGoalTemplate>().ToList() ?? []) {
+                string counter = goal.m_tallyCounter?.m_descriptor;
+                if (!instance.IsGoalActive(goal.m_goalName)
+                    || goal.m_clientTags is { Count: > 0 } || goal.m_itemAdjectives is { Count: > 0 }
+                    || string.IsNullOrEmpty(counter)
+                    || !(Imlight.CoreLib.Shared.Resources.Locale.GetEnglishName(counter) ?? counter).StartsWith("Pet Mode", StringComparison.OrdinalIgnoreCase)
+                    || !string.IsNullOrEmpty(goal.m_destinationZone)
+                        && !string.Equals(goal.m_destinationZone, wizard.Zone, StringComparison.OrdinalIgnoreCase)) {
+                    continue;
+                }
+                Logger.Information("Quest {0} step {1}: done by turning into the pet (\"{2}\").",
+                    Logger.Args(instance.QuestName, goal.m_goalName, counter));
+                CompleteGoal(instance, goal);
+            }
+        }
+    }
+
     [MessageHandler(typeof(CHARACTER_103_PROTOCOL.MSG_QUESTCOMMAND))]
     private void ReceiveQuestCommand(CHARACTER_103_PROTOCOL.MSG_QUESTCOMMAND message) {
         var wizard = GetActiveWizard();
@@ -1047,7 +1117,7 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
             case "encounter-volume": {
                 // Walked into the volume of an encounter's first step (VolumeComponent): it starts, and that step is done.
                 var parts = questName.Split('\n');
-                if (parts.Length == 2 && !wizard.HasCompletedQuest(parts[0]) && StartEncounter(wizard, parts[0])
+                if (parts.Length == 2 && StartEncounter(wizard, parts[0])
                     && wizard.QuestBehavior.CurrentQuestInstances.FirstOrDefault(q => q.QuestName == parts[0]) is { } started
                     && started.IsGoalActive(parts[1])
                     && CachedQuestTemplates.FirstOrDefault(q => q.m_questName == parts[0])?.m_goals?
@@ -1056,6 +1126,9 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
                 }
                 return;
             }
+            case "petmode":
+                CompletePetModeSteps(wizard);
+                return;
             case "remove":
                 CommandRemoveQuest(wizard, questName);
                 return;
@@ -1550,8 +1623,10 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
     /// (VolumeComponent) or a game result (ResAddEncounter). The trigger is the gate, so the encounter's own requirements
     /// are not asked: Karamelle's rebuilt dungeon encounters each need the one before (KM-KCITY-ENC-002 needs ENC-001), and
     /// one skipped room kept every later room's encounter from starting. It starts unless the wizard is on it or it is
-    /// turned off. One done before starts over when it may be repeated (m_questRepeat, or the Quest Editor); otherwise it
-    /// stays done.
+    /// turned off. In a dungeon copy it runs once per player per copy, whatever the player did in earlier copies: each
+    /// fresh copy runs it again, as the game does (Castle Darkmoor's fights were skipped after one clear, issue #1793).
+    /// Outside a copy, one done before starts over when it may be repeated (m_questRepeat, or the Quest Editor);
+    /// otherwise it stays done.
     /// </summary>
     private bool StartEncounter(Wizard wizard, string questName) {
         if (wizard is null || string.IsNullOrEmpty(questName)
@@ -1569,7 +1644,23 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
             return false;
         }
 
-        if (wizard.HasQuestRegistryValue(template.m_questName, QUEST_COMPLETED_ENTRY)) {
+        var doneBefore = wizard.HasQuestRegistryValue(template.m_questName, QUEST_COMPLETED_ENTRY);
+        if (QueryInstanceProgress()?.IsInstance == true) {
+            if (!ClaimEncounterRun(wizard, template.m_questName)) {
+                Logger.Information("Encounter {0} not started for {1}: it already ran for them in this dungeon copy.",
+                    Logger.Args(template.m_questName, wizard.CharId));
+                return false;
+            }
+
+            // A run in a fresh copy: the steps of the last run are forgotten, but its "Complete" mark stays, so the
+            // quests that need it (the next encounter, the story) stay open while this run is under way.
+            if (doneBefore) {
+                QuestSafety.RememberRewardsBeforeReset(wizard, template.m_questName);
+                wizard.QuestBehavior.RemoveAllQuestRegistryEntries(template.m_questName, keepComplete: true);
+                WizardCollection.UpdateCharacterQuestBehavior(wizard);
+            }
+        }
+        else if (doneBefore) {
             if (template.m_questRepeat == 0 && !QuestOptions.IsRepeatable(template.m_questName)) {
                 Logger.Information("Encounter {0} not started for {1}: done before and not repeatable.",
                     Logger.Args(template.m_questName, wizard.CharId));
@@ -1724,9 +1815,11 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
                 continue;
             }
 
+            // "Defeat, then collect" steps (GOAL_TYPE_COLLECTAFTERBOUNTY: Bugs Dig Doug's sanitation workers in the Olde Town
+            // Drains, nine Khrysalis quests) are won battles too. They never counted, so the quest stopped there and the
+            // Drains doors, which wait for the steps after it, stayed shut (player report #1785, 2026-12-18).
             var combatGoals = qTemplate.m_goals
-                .Where(gTemplate => gTemplate.m_goalType == GOAL_TYPE.GOAL_TYPE_BOUNTY
-                    || gTemplate.m_goalType == GOAL_TYPE.GOAL_TYPE_BOUNTYCOLLECT);
+                .Where(gTemplate => IsCombatGoal(gTemplate));
 
             if (!combatGoals.Any()) {
                 continue;
@@ -2034,7 +2127,7 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
         foreach (var quest in CachedQuestTemplates) {
             // Check to see if the quest has any waypoint goals that trigger on zone entry.
             var waypointGoals = quest.m_goals
-                .Where(gTemplate => gTemplate.m_goalType == GOAL_TYPE.GOAL_TYPE_WAYPOINT)
+                .Where(IsPlaceGoal)
                 .Where(wTemplate => wTemplate is WaypointGoalTemplate wGoalTemplate
                     && wGoalTemplate.m_zoneEntry);
 
@@ -2076,7 +2169,7 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
         foreach (var quest in CachedQuestTemplates) {
             // Check to see if the quest has any waypoint goals that trigger on zone exit.
             var waypointGoals = quest.m_goals
-                .Where(gTemplate => gTemplate.m_goalType == GOAL_TYPE.GOAL_TYPE_WAYPOINT)
+                .Where(IsPlaceGoal)
                 .Where(wTemplate => wTemplate is WaypointGoalTemplate wGoalTemplate
                     && wGoalTemplate.m_zoneExit);
 
@@ -2173,6 +2266,10 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
             Messages = [new ZONE_102_PROTOCOL.MSG_REFRESHSERVICEOPTIONS { PlayerActor = SessionActor.ActorRef }],
             Targets = ZoneBroadcastTarget.Objects,
         });
+
+        // A talk step that names one copy of an NPC hides the room's other copies now (and the next step shows them again),
+        // not only on the next zone.
+        SessionActor.ActorRef.Tell(new RecheckNpcCopies());
 
         // Play goal start dialogue if it exists.
         var goalId = questInstance.GoalProgress.First(g => g.GoalName == goalTemplate.m_goalName).ID;
@@ -2351,6 +2448,50 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
     }
 
     /// <summary>
+    /// A won "defeat" step in a dungeon of combat rooms opens the gates and walls up to the next room's fight, for this
+    /// wizard (QuestLeftovers.WaysPastFight). When the quest has as many defeat steps in the zone as the zone has fights,
+    /// the step's place in that order says which fight it was (also on arrival, with <paramref name="at"/> null);
+    /// otherwise the fight nearest where it was won. The mods are kept, as OpenWaysAt's.
+    /// </summary>
+    private void OpenWaysPastFight(QuestTemplate quest, GoalTemplate goal, string zone, Imcodec.Math.Vector3? at) {
+        if (string.IsNullOrEmpty(zone) || quest?.m_goals is null) {
+            return;
+        }
+        var fightsHere = quest.m_goals.Where(g => g?.m_goalType == GOAL_TYPE.GOAL_TYPE_BOUNTY
+            && string.Equals(g.m_destinationZone, zone, StringComparison.OrdinalIgnoreCase)).ToList();
+        if (!fightsHere.Contains(goal)) {
+            return;
+        }
+        List<(string Tag, string State, bool Remove)> ways;
+        try {
+            var nth = fightsHere.IndexOf(goal);
+            ways = QuestLeftovers.FightCount(zone) == fightsHere.Count
+                ? QuestLeftovers.WaysPastFight(zone, nth, null)
+                : at is { } spot ? QuestLeftovers.WaysPastFight(zone, null, spot) : [];
+        }
+        catch (Exception e) {
+            Logger.Warning("Quest {0} step {1}: the ways its fight opens could not be worked out: {2}",
+                Logger.Args(quest.m_questName, goal.m_goalName, e.Message));
+            return;
+        }
+        foreach (var (tag, state, remove) in ways) {
+            Logger.Information("Quest {0} step {1}: {2} {3} past the won fight ({4}).",
+                Logger.Args(quest.m_questName, goal.m_goalName, tag, remove ? "goes, a wall on the way," : $"opens to {state}", zone));
+            SessionActor.ActorRef.Tell(new CHARACTER_103_PROTOCOL.MSG_ADDDYNAMOD {
+                DynaMod = new ResAddDynaMod {
+                    m_dynaModClientTag = tag,
+                    m_dynaModState = state,
+                    m_zoneName = zone,
+                    m_bShowsObject = false,
+                    m_dynaModRemove = remove,
+                    m_persist = true,
+                },
+                ContextActor = SessionActor.ActorRef,
+            });
+        }
+    }
+
+    /// <summary>
     /// A finished "use" step opens the way it works on the quest's road, in whichever zone it is (QuestLeftovers.LinkedWays):
     /// a lever's bridge lowers and the wall on it goes, for this wizard. The mods are kept, so a way in another zone is
     /// there on arrival. With <paramref name="onlyZone"/>, only the ways in that zone (on arrival, for steps finished
@@ -2386,6 +2527,40 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
         }
     }
 
+    /// <summary>The gates of this zone on the way to a zone a current step is in open for good (QuestLeftovers.WaysTo).</summary>
+    private void OpenWaysToStepZones(Wizard wizard) {
+        var zone = wizard?.Zone;
+        if (string.IsNullOrEmpty(zone)) {
+            return;
+        }
+        var have = new HashSet<string>((wizard.DynamodSet?.Dynamods ?? []).Where(d => d is not null).Select(d => d.ClientTag ?? ""),
+            StringComparer.OrdinalIgnoreCase);
+        foreach (var instance in wizard.QuestBehavior.CurrentQuestInstances.ToList()) {
+            var quest = CachedQuestTemplates.FirstOrDefault(q => q.m_questName == instance.QuestName);
+            foreach (var goal in quest?.m_goals ?? []) {
+                if (goal is null || !instance.IsGoalActive(goal.m_goalName)
+                    || Imlight.CoreLib.Game.Tools.OverlayQuestTracker.StepZone(goal) is not { Length: > 0 } stepZone) {
+                    continue;
+                }
+                foreach (var tag in QuestLeftovers.WaysTo(zone, stepZone).Where(have.Add)) {
+                    Logger.Information("Quest {0} step {1} is in {2}: {3} on the way there from {4} opens for {5}.",
+                        Logger.Args(quest.m_questName, goal.m_goalName, stepZone, tag, zone, wizard.CharId));
+                    SessionActor.ActorRef.Tell(new CHARACTER_103_PROTOCOL.MSG_ADDDYNAMOD {
+                        DynaMod = new ResAddDynaMod {
+                            m_dynaModClientTag = tag,
+                            m_dynaModState = "",
+                            m_zoneName = zone,
+                            m_bShowsObject = false,
+                            m_dynaModRemove = true,
+                            m_persist = true,
+                        },
+                        ContextActor = SessionActor.ActorRef,
+                    });
+                }
+            }
+        }
+    }
+
     /// <summary>
     /// On arrival: the ways finished go-to steps of the wizard's current quests opened in this zone, for steps finished
     /// before this rule existed. Each is placed at the step's own arrow spot; mods the wizard already has are not resent.
@@ -2397,6 +2572,22 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
         }
         foreach (var instance in wizard.QuestBehavior.CurrentQuestInstances.ToList()) {
             var quest = CachedQuestTemplates.FirstOrDefault(q => q.m_questName == instance.QuestName);
+            // The NPC who gave it keeps a gate here: it is open (QuestLeftovers.GatesBy; Collie Ranch's Judge Judi).
+            foreach (var gate in QuestLeftovers.GatesByNpc(zone, quest is null ? 0 : QuestMadlibs.GiverTemplateOf(quest))) {
+                Logger.Information("Quest {0}: the gate {1} by the one who gave it opens for {2} ({3}).",
+                    Logger.Args(quest.m_questName, gate, wizard.CharId, zone));
+                SessionActor.ActorRef.Tell(new CHARACTER_103_PROTOCOL.MSG_ADDDYNAMOD {
+                    DynaMod = new ResAddDynaMod {
+                        m_dynaModClientTag = gate,
+                        m_dynaModState = "",
+                        m_zoneName = zone,
+                        m_bShowsObject = false,
+                        m_dynaModRemove = true,
+                        m_persist = true,
+                    },
+                    ContextActor = SessionActor.ActorRef,
+                });
+            }
             foreach (var goal in quest?.m_goals ?? []) {
                 if (goal is null
                     || instance.GoalProgress.FirstOrDefault(g => g.GoalName == goal.m_goalName) is not { } progress
@@ -2405,6 +2596,10 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
                 }
                 if (goal.m_goalType == GOAL_TYPE.GOAL_TYPE_USAGE) {
                     OpenLinkedWays(quest, goal, onlyZone: zone);
+                    continue;
+                }
+                if (goal.m_goalType == GOAL_TYPE.GOAL_TYPE_BOUNTY) {
+                    OpenWaysPastFight(quest, goal, zone, at: null);
                     continue;
                 }
                 if (goal.m_goalType != GOAL_TYPE.GOAL_TYPE_WAYPOINT) {
@@ -2443,14 +2638,33 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
             var named = (scavenge.m_clientTags ?? []).Any(t => ((string) t ?? "").Contains("TeleportTo", StringComparison.OrdinalIgnoreCase)
                                                            || Imlight.CoreLib.Game.Zone.Components.InteractQuestSelectComponent.IsRideName(t))
                         || ((string) scavenge.m_displayImage1 ?? "").Contains("Teleport", StringComparison.OrdinalIgnoreCase);
+            var wizard = GetActiveWizard();
+            // Or a thing whose next step is in an interior that has a landing spot for this zone and no way in from here but
+            // the use (QuestLeftovers.LandingOnlyByUse): the Outback's campfire into the Dreamscape. Not a jail door or key:
+            // their next step's zone has a door from here, or no spot for arriving from here.
+            if (!named && index >= 0 && index + 1 < goals.Count && wizard is not null
+                && goals[index + 1]?.m_destinationZone is { Length: > 0 } nextZone
+                && Imlight.CoreLib.Game.Quests.QuestLeftovers.LandingOnlyByUse(wizard.Zone, nextZone) is { } landing) {
+                Logger.Information("Quest {0} step {1}: the used thing is the only way into {2} from {3}, which lands at {4}; it takes {5} there.",
+                    Logger.Args(quest.m_questName, used.m_goalName, nextZone, wizard.Zone, landing, wizard.CharId));
+                SessionActor.ActorRef.Tell(new ZONE_102_PROTOCOL.MSG_ZONETRANSFER {
+                    DestinationZone = nextZone,
+                    DestinationLocation = landing,
+                    SendToClient = true,
+                    ByZoneDoor = true,
+                    OwnerCharId = wizard.CharId,
+                });
+                return;
+            }
+
             if (!named) {
                 return;
             }
 
-            var wizard = GetActiveWizard();
             if (index < 0 || index + 1 >= goals.Count || wizard is null
                 || Imlight.CoreLib.Game.Tools.QuestStepSpots.Find(quest, index + 2) is not { } spot
-                || string.IsNullOrEmpty(spot.Zone) || string.Equals(spot.Zone, wizard.Zone, StringComparison.OrdinalIgnoreCase)) {
+                || string.IsNullOrEmpty(spot.Zone)
+                || string.Equals(spot.Zone, wizard.Zone, StringComparison.OrdinalIgnoreCase) && !FarInZone(spot.Location)) {
                 return;
             }
 
@@ -2469,6 +2683,16 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
             Logger.Warning("Quest {0} step {1}: could not take the wizard on: {2}", Logger.Args(quest?.m_questName, used?.m_goalName, e.Message));
         }
     }
+    // A ride whose next step is in its own zone still carries the wizard there when that step is far off: Contested Shard's
+    // dinghy (NV-PUERT-ENC-005) rows to the next island, and its event has no trigger in the zone file.
+    private bool FarInZone(string location) {
+        var parts = (location ?? "").Split(',');
+        return parts.Length >= 2 && GetActiveGameObject()?.m_location is { } at
+            && float.TryParse(parts[0], System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var x)
+            && float.TryParse(parts[1], System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var y)
+            && (x - at.X) * (x - at.X) + (y - at.Y) * (y - at.Y) > 2000f * 2000f;
+    }
+
     // Zone triggers listen for this event to react to a goal (an NPC walks to a new spot, a barricade falls).
     private void PostGoalCompleteEvent(string questName, string goalName) {
         var zoneActor = SessionActor.GetZoneActor();
@@ -2483,6 +2707,27 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
         QuestLeftovers.ReleaseHidesBlockingActivePersonaGoals(GetActiveWizard());
         if (goalTemplate?.m_goalType == GOAL_TYPE.GOAL_TYPE_WAYPOINT && GetActiveGameObject()?.m_location is { } finishedAt) {
             OpenWaysAt(questName, goalName, GetActiveWizard()?.Zone, finishedAt);
+        }
+        if (goalTemplate?.m_goalType == GOAL_TYPE.GOAL_TYPE_PERSONA && GetActiveGameObject()?.m_location is { } talkedAt
+            && GetActiveWizard()?.Zone is { } talkZone) {
+            foreach (var gate in QuestLeftovers.GatesBy(talkZone, talkedAt)) {
+                Logger.Information("Quest {0} step {1}: the gate {2} by the one talked to opens for {3} ({4}).",
+                    Logger.Args(questName, goalName, gate, GetActiveWizard()?.CharId, talkZone));
+                SessionActor.ActorRef.Tell(new CHARACTER_103_PROTOCOL.MSG_ADDDYNAMOD {
+                    DynaMod = new ResAddDynaMod {
+                        m_dynaModClientTag = gate,
+                        m_dynaModState = "",
+                        m_zoneName = talkZone,
+                        m_bShowsObject = false,
+                        m_dynaModRemove = true,
+                        m_persist = true,
+                    },
+                    ContextActor = SessionActor.ActorRef,
+                });
+            }
+        }
+        if (goalTemplate?.m_goalType == GOAL_TYPE.GOAL_TYPE_BOUNTY && GetActiveGameObject()?.m_location is { } wonAt) {
+            OpenWaysPastFight(quest, goalTemplate, GetActiveWizard()?.Zone, wonAt);
         }
         if (goalTemplate?.m_goalType == GOAL_TYPE.GOAL_TYPE_USAGE) {
             OpenLinkedWays(quest, goalTemplate);
@@ -2557,6 +2802,8 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
         }
 
         Logger.Information("Quest complete: {0} quest '{1}'.", Logger.Args(wizard.CharId, questInstance.QuestName));
+        // Its talk step's own copy of an NPC goes back to the room's usual one (NpcCopies).
+        SessionActor.ActorRef.Tell(new RecheckNpcCopies());
         // The NPC's follow-on offer puts the quest that needs this one first (InteractQuestOfferComponent).
         Imlight.CoreLib.Game.Zone.Components.InteractQuestOfferComponent.NoteCompleted(wizard.CharId, questInstance.QuestName);
 
@@ -2646,6 +2893,8 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
     private const string AUTO_START_TAG = "ImlightAutoStart";
     // A class, not a value tuple: every session reads it on a thread of its own.
     private static Tuple<int, List<QuestTemplate>> s_autoStartQuests = Tuple.Create(-1, (List<QuestTemplate>) null);
+    // Quest -> the quests that need it done first, built with the list above.
+    private static Dictionary<string, List<string>> s_questsAfter = new(StringComparer.OrdinalIgnoreCase);
 
 
     // A quest no NPC gives that needs another quest done first (a chain's next link), and is not a dungeon's or an
@@ -2673,6 +2922,19 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
         || Imlight.CoreLib.Game.World.ZoneEncounters.IsEncounter(quest.m_questName);
 
     private void TryAutoStartQuests(Wizard wizard) {
+        // Quests only the game starts, once the wizard has what starts them (Advanced Placement after the Level 50 Elixir).
+        foreach (var name in GameStartedQuests.DueFor(wizard)) {
+            if (wizard.HasQuest(name)
+                || QuestOptions.IsOff(name)
+                || wizard.HasQuestRegistryValue(name, QUEST_COMPLETED_ENTRY)
+                || QuestTemplateCollection.GetQuestByName(name) is not { } gameStarted) {
+                continue;
+            }
+
+            Logger.Information("Quest '{0}' started by the game for {1}.", Logger.Args(name, wizard.CharId));
+            StartQuest(gameStarted, wizard);
+        }
+
         // Listed again after the Manager's Quest Editor changed quests (one may now start by itself).
         var autoStart = s_autoStartQuests;
         if (autoStart.Item1 != QuestOptions.Version || autoStart.Item2 is null) {
@@ -2687,6 +2949,19 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
                     // KM-GUM-ENC-002 was given the moment KM-GUM-ENC-001 was done.
                     && !IsEncounter(q))
                 .ToList());
+            var after = new Dictionary<string, List<string>>(StringComparer.OrdinalIgnoreCase);
+            foreach (var q in QuestTemplateCollection.GetAllQuests()) {
+                try {
+                    foreach (var needed in Imlight.CoreLib.Game.Tools.QuestGuide.NeededQuests(q?.m_requirements)) {
+                        if (!after.TryGetValue(needed, out var list)) after[needed] = list = [];
+                        list.Add(q.m_questName);
+                    }
+                }
+                catch {
+                    // A quest whose requirements can't be read names no quest before it.
+                }
+            }
+            s_questsAfter = after;
             Logger.Information("Quests that start by themselves: {0}.", Logger.Args(autoStart.Item2.Count));
         }
 
@@ -2695,6 +2970,13 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
                 || QuestOptions.IsOff(template.m_questName)
                 || (wizard.HasQuestRegistryValue(template.m_questName, QUEST_COMPLETED_ENTRY)
                     && !QuestOptions.IsRepeatable(template.m_questName))) {
+                continue;
+            }
+
+            // A wizard already past it (a quest that needs it done is done) does not get it: Up in the Sky, It's a Bird!
+            // started on every zone change for MoMi, who had finished There and Outback Again after it (2026-12-09).
+            if (s_questsAfter.TryGetValue(template.m_questName, out var later)
+                && later.Any(l => wizard.HasQuestRegistryValue(l, QUEST_COMPLETED_ENTRY))) {
                 continue;
             }
 
@@ -2806,7 +3088,19 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
     private static bool IsTalliedGoal(GoalTemplate gTemplate)
         => gTemplate.m_goalType is GOAL_TYPE.GOAL_TYPE_BOUNTY
             or GOAL_TYPE.GOAL_TYPE_BOUNTYCOLLECT
+            or GOAL_TYPE.GOAL_TYPE_COLLECTAFTERBOUNTY
             or GOAL_TYPE.GOAL_TYPE_USAGE;
+
+    // A step a won battle counts for: defeat, defeat and collect, and defeat then collect.
+    private static bool IsCombatGoal(GoalTemplate gTemplate)
+        => gTemplate?.m_goalType is GOAL_TYPE.GOAL_TYPE_BOUNTY
+            or GOAL_TYPE.GOAL_TYPE_BOUNTYCOLLECT
+            or GOAL_TYPE.GOAL_TYPE_COLLECTAFTERBOUNTY;
+
+    // A step done by getting somewhere: a place, or (GOAL_TYPE_ENCOUNTER_WAYPOINT_FOREACH) a room of an encounter that each
+    // wizard enters for themselves ("Enter the Boss Office" in Bugs Dig Doug, the Catacombs, Empyrea's Nimbus encounters).
+    private static bool IsPlaceGoal(GoalTemplate gTemplate)
+        => gTemplate?.m_goalType is GOAL_TYPE.GOAL_TYPE_WAYPOINT or GOAL_TYPE.GOAL_TYPE_ENCOUNTER_WAYPOINT_FOREACH;
 
     private void SendCompleteGoal(ulong questId, ulong goalId) {
         var gCompleteMsg = new QUEST_MESSAGES_52_PROTOCOL.MSG_COMPLETEGOAL {
@@ -2866,7 +3160,7 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
             return;
         }
 
-        if (goalTemplate.m_goalType == GOAL_TYPE.GOAL_TYPE_BOUNTYCOLLECT) {
+        if (goalTemplate.m_goalType is GOAL_TYPE.GOAL_TYPE_BOUNTYCOLLECT or GOAL_TYPE.GOAL_TYPE_COLLECTAFTERBOUNTY) {
             var chance = goalTemplate.m_tallyCounter?.m_percentChance ?? DEFAULT_KILL_COLLECT_CHANCE;
             // Most quests give the chance in percent (90, 100), a few as a fraction (1.0).
             if (chance > 1f) {
@@ -3195,6 +3489,7 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
 
     private void SendActorDialog(ActorDialog dialogEntry, string completionType, ulong questId = 0, ulong goalId = 0) {
         QuestMadlibs.NameDialogSpeakers(dialogEntry);
+        dialogEntry = TalkCamera.Aim(dialogEntry, GetActiveWizard()?.Zone, GetActiveGameObject()?.m_location);
         var serializer = new ObjectSerializer(Versionable: false);
         if (!serializer.Serialize(dialogEntry, 16, out var serializedData)) {
             Logger.Error("Failed to serialize '{0}' dialog.",
@@ -3639,6 +3934,29 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
             1 => SECOND_RUN_XP_SCALE,
             _ => LATER_RUN_XP_SCALE,
         };
+    }
+
+    // True when this dungeon copy has not run the encounter for this player yet (and marks it run). A fresh copy forgets.
+    private bool ClaimEncounterRun(Wizard wizard, string questName) {
+        var zoneActor = SessionActor.GetZoneActor();
+        if (zoneActor is null) {
+            return true;
+        }
+
+        try {
+            return zoneActor.Ask<ZONE_102_PROTOCOL.MSG_CLAIMINSTANCEQUESTRSP>(
+                new ZONE_102_PROTOCOL.MSG_CLAIMINSTANCEQUEST {
+                    Kind = InstanceQuestClaimKind.EncounterRun,
+                    QuestName = questName,
+                    GoalName = wizard.CharId.ToString(System.Globalization.CultureInfo.InvariantCulture),
+                    Origin = SessionActor.ActorRef,
+                }, INSTANCE_QUERY_TIMEOUT).Result.First;
+        }
+        catch (Exception ex) {
+            Logger.Error("Encounter claim for '{0}' failed: {1}", Logger.Args(questName, ex.Message));
+
+            return true;
+        }
     }
 
     // True when the step is the instance's first or the quest is not shared; the world effects of a step run once.

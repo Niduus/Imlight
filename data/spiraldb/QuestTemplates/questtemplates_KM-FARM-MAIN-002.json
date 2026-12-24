@@ -304,7 +304,7 @@
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
                 "m_personaName": "KM-FARM-NPC02_Persona",
-                "m_nameOverride": "NPCs_01749034",
+                "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
@@ -463,7 +463,7 @@
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
             "m_personaName": "KM-FARM-NPC02_Persona",
-            "m_nameOverride": "NPCs_01749034",
+            "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
@@ -480,7 +480,7 @@
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
             "m_personaName": "KM-FARM-NPC02_Persona",
-            "m_nameOverride": "NPCs_01749034",
+            "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
@@ -508,9 +508,9 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "This is no time for the mingling and the moseying. You must get the Spit from the Chocolate Moose.",
+            "m_dialog": "WizQst171684_00000002",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Fairy_FarmerF_A_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/FarmerEsther_003_09.mp3",
+            "m_soundFile": "|Sound_Dialogue_003|WorldData|Sound/Dialogue/FarmerEsther_003_08.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1513080,

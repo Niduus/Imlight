@@ -536,9 +536,10 @@ internal sealed partial class ZoneTriggerSupervisor(Core.Zone zone) : ZoneEntity
         }
 
         // A ladder end around itself is only one with another end over or under it (a quest's web ladder that is used for
-        // its step, not climbed, keeps its own use).
+        // its step, not climbed, keeps its own use). Other transports (Catmandu's elevator) keep their spot: their way
+        // goes elsewhere in the zone.
         var ownEnds = spots.Where(spot => spot.UsesHeight).ToList();
-        foreach (var end in ownEnds.Where(end => !ownEnds.Any(other => !ReferenceEquals(other, end)
+        foreach (var end in ownEnds.Where(end => (end.ObjectTag ?? "").Contains("ladder", StringComparison.OrdinalIgnoreCase) && !ownEnds.Any(other => !ReferenceEquals(other, end)
                      && MathF.Abs(other.Z - end.Z) >= 150f
                      && ((other.X - end.X) * (other.X - end.X)) + ((other.Y - end.Y) * (other.Y - end.Y)) <= 900f * 900f))) {
             spots.Remove(end);
@@ -1045,7 +1046,7 @@ internal sealed partial class ZoneTriggerSupervisor(Core.Zone zone) : ZoneEntity
 
     private bool HoldsObject(string objectName)
         => _triggerObjects.Values.Any(x => string.Equals(x.Tag, objectName, StringComparison.OrdinalIgnoreCase))
-           || Zone.ZoneData.m_objectList.Any(x => string.Equals(x.m_zoneTag, objectName, StringComparison.OrdinalIgnoreCase));
+           || (Zone.ZoneData?.m_objectList?.Any(x => x is not null && string.Equals(x.m_zoneTag, objectName, StringComparison.OrdinalIgnoreCase)) ?? false);
 
     private void ApplyObjectState(string objectName, string stateName, IActorRef playerActor, CoreObject playerObject, bool playerSpawned = false) {
         if (string.IsNullOrEmpty(objectName) || string.IsNullOrEmpty(stateName)) {

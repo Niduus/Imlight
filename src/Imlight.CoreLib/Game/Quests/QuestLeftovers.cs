@@ -202,6 +202,112 @@ internal static class QuestLeftovers {
     private static Tuple<int, HashSet<string>> s_questTouched;
 
     /// <summary>
+    /// The gates of a zone on its way to another zone: a placed blocker (a gate, barrier, wall ... by name) with no spawn
+    /// needs, no quest naming it, standing by the zone's "From &lt;place&gt;" spot for that zone. A step there opens it.
+    /// Kingsland's WL-Gate-Kingsland stood shut by "From Outback" while WL-KING-MAIN-003 said "Talk To Sandiago in
+    /// Outback": the rebuilt quest has no results, and on live a quest result took the gate away (MoMi, 2026-12-09).
+    /// </summary>
+    public static List<string> WaysTo(string zonePath, string toZone) {
+        var result = new List<string>();
+        if (s_off || string.IsNullOrEmpty(zonePath) || string.IsNullOrEmpty(toZone)
+            || string.Equals(zonePath, toZone, StringComparison.OrdinalIgnoreCase)
+            || !ResourceManager.TryLoadArchive(zonePath, out var wad)) return result;
+        var data = ResourceManager.OpenZoneData(wad)?.ToArray();
+        if (data is null || !new BindSerializer().Deserialize<WizZoneData>(data, 1u, out var zone) || zone?.m_objectList is null) return result;
+
+        var target = Regex.Replace(toZone.Split('/')[^1], "[^a-z0-9]", "", RegexOptions.IgnoreCase).ToLowerInvariant();
+        var doors = (zone.m_locationList ?? []).Where(l => l?.m_locName is { } n
+                && Regex.Match((string)n, @"^\W*(?:target\W*)?from\W*(.+)$", RegexOptions.IgnoreCase) is { Success: true } m
+                && Regex.Replace(m.Groups[1].Value, "[^a-z0-9]", "", RegexOptions.IgnoreCase).ToLowerInvariant() is { Length: >= 4 } place
+                && (target == place || target.EndsWith(place)))
+            .Select(l => l.m_location).ToList();
+        if (doors.Count == 0) return result;
+
+        var touched = QuestTouchedTags();
+        foreach (var o in zone.m_objectList) {
+            var tag = (string?)o?.m_zoneTag;
+            if (string.IsNullOrEmpty(tag) || o.m_spawnRequirements?.m_requirements is { Count: > 0 }
+                || touched.Contains(Norm(tag)) || !LooksLikeBlocker(tag)
+                || !doors.Any(d => DistanceSquared(d, o.m_location) <= WAY_REACH * WAY_REACH)) continue;
+            result.Add(tag);
+        }
+        return result;
+    }
+
+    private static readonly Regex s_gateWord = new("gate", RegexOptions.IgnoreCase | RegexOptions.Compiled);
+    private static readonly Regex s_notAGate = new("teleport|destroy|broken|open", RegexOptions.IgnoreCase | RegexOptions.Compiled);
+
+    /// <summary>
+    /// The gates by where a talk step was finished: the one talked to keeps the gate (Collie Ranch's Judge Judi by
+    /// WL-RANCH-MainGate01, which stayed shut after WL-RANCH-MAIN-001's talk, MoMi 2026-12-09). On live the talk's results
+    /// opened it; the rebuilt quests have none. A gate by its name anywhere in it ("MainGate"), placed with no spawn needs
+    /// and named by no quest; not a teleport gate or the broken copy standing in its place.
+    /// </summary>
+    public static List<string> GatesBy(string zonePath, Imcodec.Math.Vector3 at) {
+        var result = new List<string>();
+        if (s_off || string.IsNullOrEmpty(zonePath) || !ResourceManager.TryLoadArchive(zonePath, out var wad)) return result;
+        var data = ResourceManager.OpenZoneData(wad)?.ToArray();
+        if (data is null || !new BindSerializer().Deserialize<WizZoneData>(data, 1u, out var zone) || zone?.m_objectList is null) return result;
+
+        var touched = QuestTouchedTags();
+        foreach (var o in zone.m_objectList) {
+            var tag = (string?)o?.m_zoneTag;
+            if (string.IsNullOrEmpty(tag) || !s_gateWord.IsMatch(tag) || s_notAGate.IsMatch(tag)
+                || o.m_spawnRequirements?.m_requirements is { Count: > 0 } || touched.Contains(Norm(tag))
+                || DistanceSquared(o.m_location, at) > WAY_WALL_REACH * WAY_WALL_REACH) continue;
+            result.Add(tag);
+        }
+        return result;
+    }
+
+    /// <summary>The gates by where an NPC of template <paramref name="templateId"/> stands in the zone (GatesBy).</summary>
+    public static List<string> GatesByNpc(string zonePath, ulong templateId) {
+        if (s_off || templateId == 0 || string.IsNullOrEmpty(zonePath) || !ResourceManager.TryLoadArchive(zonePath, out var wad)) return [];
+        var data = ResourceManager.OpenZoneData(wad)?.ToArray();
+        if (data is null || !new BindSerializer().Deserialize<WizZoneData>(data, 1u, out var zone) || zone?.m_objectList is null) return [];
+        return zone.m_objectList.Where(o => o is not null && o.m_templateID.Full == templateId)
+            .SelectMany(o => GatesBy(zonePath, o.m_location)).Distinct().ToList();
+    }
+
+    /// <summary>
+    /// The spot of <paramref name="toZone"/> named for arriving from <paramref name="fromZone"/> ("Target_From_Outback" in
+    /// the Dreamscape), when <paramref name="fromZone"/> has no way into it by name (no object, spot or trigger named for
+    /// it: a sigil, a door, a teleport volume). Then the way in is something used there, as the Outback's campfire into
+    /// the Dreamscape (WL-OUT-MAIN-006, MoMi 2026-12-09), and the rebuilt quest lost the teleport it ran.
+    /// </summary>
+    public static string LandingOnlyByUse(string fromZone, string toZone) {
+        if (s_off || string.IsNullOrEmpty(fromZone) || string.IsNullOrEmpty(toZone)
+            || string.Equals(fromZone, toZone, StringComparison.OrdinalIgnoreCase)
+            || !toZone.Contains("/Interiors/", StringComparison.OrdinalIgnoreCase)
+            || !ResourceManager.TryLoadArchive(toZone, out var toWad)
+            || ResourceManager.OpenZoneData(toWad)?.ToArray() is not { } toData
+            || !new BindSerializer().Deserialize<WizZoneData>(toData, 1u, out var to)) return null;
+
+        static string Flat(string s) => Regex.Replace(s ?? "", "[^a-z0-9]", "", RegexOptions.IgnoreCase).ToLowerInvariant();
+        static string Place(string zone) => Flat(Regex.Replace(zone.Split('/')[^1], @"^[A-Za-z]+_Z\d+_?(I\d+_)?", ""));
+        var fromStem = Flat(fromZone.Split('/')[^1]);
+        var fromPlace = Place(fromZone);
+        var landing = (to?.m_locationList ?? []).Select(l => (string)l?.m_locName).FirstOrDefault(n => n is not null
+            && Regex.Match(n, @"from\W*(.+)$", RegexOptions.IgnoreCase) is { Success: true } m
+            && Flat(m.Groups[1].Value) is { Length: >= 4 } p
+            && (p == fromStem || p == fromPlace || fromStem.EndsWith(p)));
+        if (landing is null) return null;
+
+        var toPlace = Place(toZone);
+        if (toPlace.Length < 4 || !ResourceManager.TryLoadArchive(fromZone, out var wad)) return null;
+        var names = new List<string>();
+        if (ResourceManager.OpenZoneData(wad)?.ToArray() is { } data && new BindSerializer().Deserialize<WizZoneData>(data, 1u, out var from)) {
+            names.AddRange((from?.m_objectList ?? []).Select(o => (string)o?.m_zoneTag));
+            names.AddRange((from?.m_locationList ?? []).Select(l => (string)l?.m_locName));
+        }
+        if (wad.OpenFile("triggers.xml")?.ToArray() is { } bytes
+            && new BindSerializer().Deserialize<WizZoneTriggers>(bytes, 1, out var triggers) && triggers?.m_triggers is not null) {
+            names.AddRange(triggers.m_triggers.Select(t => (string)t?.m_triggerName));
+        }
+        return names.Any(n => Flat(n).Contains(toPlace)) ? null : landing;
+    }
+
+    /// <summary>
     /// The way a finished step opens where it was finished: a gate or door near the spot (an object whose state set has
     /// one way out of its start state, ending in an "open" state it never leaves) that has a wall right by it (a blocker
     /// by name, or a bare collision). The gate goes to its open state and the wall goes, for this wizard. The Basstille's
@@ -242,6 +348,91 @@ internal static class QuestLeftovers {
         return result.Distinct().ToList();
     }
 
+    /// <summary>
+    /// The ways a won fight opens in a dungeon of combat rooms: the gates (OpenState) and walls (named collision, blocker
+    /// or barrier, or a bare collision) between that room's fight and the next one, counted from the zone's start spot.
+    /// The Lock-Up's bars LM-LockUp_Gate_R1 and wall LM-FortressDoor_Blocker_R1 stayed shut after Room 1's Moo Crew
+    /// (LM-HEAP-ENC-002, MoMisGrand 2026-12-04): live opens them with the encounter's step results, which the rebuilt quest
+    /// lacks, and no trigger of the room names them (its Monster_Killed triggers only respawn the mobs). Water Treatment's
+    /// fences are the same. A fight is a combat sigil a room trigger starts (ResInitiateCombat); only zones with two or
+    /// more. The fight is the <paramref name="nth"/> one from the start, or else the one nearest <paramref name="at"/>.
+    /// Objects a quest or a trigger of the zone names are left to them.
+    /// </summary>
+    public static List<(string Tag, string State, bool Remove)> WaysPastFight(string zonePath, int? nth, Imcodec.Math.Vector3? at) {
+        var result = new List<(string Tag, string State, bool Remove)>();
+        if (!ReadFightRooms(zonePath, out var zone, out var triggers, out var start, out var sigils, out var fights)) return result;
+        var results = triggers.SelectMany(t => t.m_results?.m_results ?? []).Where(r => r is not null).ToList();
+
+        int won;
+        if (nth is { } n && n >= 0 && n < fights.Count) won = n;
+        else if (at is { } spot) {
+            var sigilSpots = zone.m_objectList.Where(o => o is not null && sigils.Contains((string)o.m_zoneTag)).ToList();
+            var nearest = sigilSpots.OrderBy(o => DistanceSquared(o.m_location, spot)).First();
+            won = fights.IndexOf(Flat(start.m_location, nearest.m_location));
+        }
+        else return result;
+        var from = fights[won];
+        var to = won + 1 < fights.Count ? fights[won + 1] : double.MaxValue;
+
+        // A trigger that waits only on events nothing posts never fires, so the objects it names are not left to it: the
+        // Bass Chamber's doors open on "OpenDoor01" and "OpenDoor02", which live's encounter steps post and the rebuilt
+        // quest (LM-TELOS-ENC-001) does not.
+        var posted = results.OfType<ResPostEvent>().Select(r => (string)r.m_eventName).Concat(QuestPostedEvents())
+            .Where(e => !string.IsNullOrEmpty(e)).ToHashSet(StringComparer.OrdinalIgnoreCase);
+        results = triggers.Where(t => !WaitsOnNothing(t, posted)).SelectMany(t => t.m_results?.m_results ?? []).Where(r => r is not null).ToList();
+        var named = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        foreach (var r in results) {
+            if (r is ResRemoveTriggerObject rm) named.Add(Norm((string)rm.m_triggerObjName));
+            if (r is ResModifyTriggerObject md) named.Add(Norm((string)md.m_triggerObjName));
+            if (r is ResAddTriggerObject ad) named.Add(Norm((string)ad.m_triggerObjName));
+        }
+        foreach (var t in triggers) {
+            if (t.m_triggerObjInfo?.m_zoneTag is { } tag) named.Add(Norm((string)tag));
+        }
+        var touched = QuestTouchedTags();
+        foreach (var o in zone.m_objectList) {
+            var tag = (string?)o?.m_zoneTag;
+            if (string.IsNullOrEmpty(tag) || touched.Contains(Norm(tag)) || named.Contains(Norm(tag))) continue;
+            var d = Flat(start.m_location, o.m_location);
+            if (d <= from || d >= to) continue;
+            var template = CoreObjectFactory.GetCoreTemplate(o.m_templateID) as GameObjectTemplate;
+            if (OpenState(template) is { } open) result.Add((tag, open, false));
+            else if (s_wallWord.IsMatch(tag) || Imlight.CoreLib.Game.Zone.Components.UsedQuestObjects.IsBareBlocker(template)) result.Add((tag, "", true));
+        }
+        return result;
+    }
+
+    /// <summary>How many room fights (combat sigils a room trigger starts) a dungeon has; 0 when fewer than two.</summary>
+    public static int FightCount(string zonePath)
+        => ReadFightRooms(zonePath, out _, out _, out _, out _, out var fights) ? fights.Count : 0;
+
+    // A zone's objects and triggers, its start spot, its fight sigils' tags and their floor distances from the start (sorted);
+    // false unless it has a start spot and two fights or more.
+    private static bool ReadFightRooms(string zonePath, out WizZoneData zone, out List<Trigger> triggers, out LocationTemplate start,
+        out HashSet<string> sigils, out List<double> fights) {
+        zone = null; triggers = []; start = null; sigils = []; fights = [];
+        if (s_off || string.IsNullOrEmpty(zonePath) || !ResourceManager.TryLoadArchive(zonePath, out var wad)) return false;
+        var data = ResourceManager.OpenZoneData(wad)?.ToArray();
+        var triggerBytes = wad.OpenFile("triggers.xml")?.ToArray();
+        if (data is null || triggerBytes is null
+            || !new BindSerializer().Deserialize<WizZoneData>(data, 1u, out zone) || zone?.m_objectList is null
+            || !new BindSerializer().Deserialize<WizZoneTriggers>(triggerBytes, 1u, out var zoneTriggers)) return false;
+        triggers = zoneTriggers?.m_triggers?.Where(t => t is not null).ToList() ?? [];
+        sigils = triggers.SelectMany(t => t.m_results?.m_results ?? []).OfType<ResInitiateCombat>()
+            .Select(r => (string)r.m_sigilLabel).Where(s => !string.IsNullOrEmpty(s)).ToHashSet(StringComparer.OrdinalIgnoreCase);
+        start = zone.m_locationList?.FirstOrDefault(l => l is not null && string.Equals(l.m_locName, "Start", StringComparison.OrdinalIgnoreCase));
+        if (start is null) return false;
+        var from = start.m_location;
+        var tags = sigils;
+        fights = zone.m_objectList.Where(o => o is not null && tags.Contains((string)o.m_zoneTag))
+            .Select(o => Flat(from, o.m_location)).OrderBy(d => d).ToList();
+        return fights.Count >= 2;
+    }
+
+    // How far a spot is from the start on the floor (height left out: a wall's center stands higher than its gate's).
+    private static double Flat(Imcodec.Math.Vector3 a, Imcodec.Math.Vector3 b)
+        => Math.Sqrt((a.X - b.X) * (double)(a.X - b.X) + (a.Y - b.Y) * (double)(a.Y - b.Y));
+
     // Words that say what kind of thing an object is, not which one: a lever named for the bridge it works is
     // "PL_Bridge_Control_Lever", and only "Bridge" ties it to PL_TrollBridge and PL-BridgeBlago_Collision.
     private static readonly HashSet<string> s_kindWords = new(StringComparer.OrdinalIgnoreCase) {
@@ -249,7 +440,9 @@ internal static class QuestLeftovers {
         "collision", "collide", "blocker", "block", "blocking", "instance", "object", "quest", "item", "use", "the", "and",
         "of", "int", "ext", "anim", "fx", "state", "states", "trigger", "volume", "npc", "mob", "new", "old", "big", "small",
     };
-    private static readonly Regex s_wallWord = new("collision|blocker|barrier", RegexOptions.IgnoreCase | RegexOptions.Compiled);
+    // Also "block" and a "Col" of its own: the Wellspring's LM_ComplexBlock_Col (and LM_CombelxBlock_Col) is the wall behind
+    // LM_ComplexBlocker, so the door opened past the won fight while its wall stayed.
+    private static readonly Regex s_wallWord = new(@"collision|blocker|barrier|block|(^|[_\- ])col($|[_\- \d])", RegexOptions.IgnoreCase | RegexOptions.Compiled);
     private static readonly Regex s_words =new("[A-Z]+(?![a-z])|[A-Z]?[a-z]+|\\d+", RegexOptions.Compiled);
 
     private static HashSet<string> NameWords(string name) {
@@ -389,6 +582,47 @@ internal static class QuestLeftovers {
     }
 
     /// <summary>Tags any quest names in its results or steps: those objects are the quest's to change.</summary>
+    // Events the game or the server raises on its own, which no result posts.
+    private static readonly HashSet<string> s_raisedEvents = new(StringComparer.OrdinalIgnoreCase) {
+        "StartZone", "EnterZone", "ExitZone", "Monster_Killed", "QuestStateChanged", "ExplodeIt", "AZ-SkyPillarRise",
+    };
+    private static readonly Regex s_questCode = new(@"[A-Z]{2,4}-[A-Za-z0-9]+-", RegexOptions.Compiled);
+
+    /// <summary>Whether every event a trigger fires on is one nothing posts: not raised by the game or the server (an
+    /// entered volume, a state change, a step's own event), and posted by no result of the zone or of any quest.</summary>
+    private static bool WaitsOnNothing(Trigger trigger, HashSet<string> posted)
+        => trigger.m_fireEvents is { Count: > 0 } fires && fires.All(f => {
+            var e = (string)f ?? "";
+            return e.Length > 0 && !posted.Contains(e) && !s_raisedEvents.Contains(e) && !e.Contains('.')
+                   && !e.StartsWith("Enter_", StringComparison.OrdinalIgnoreCase) && !e.StartsWith("Exit_", StringComparison.OrdinalIgnoreCase)
+                   && !e.StartsWith("CLIENTEVENT", StringComparison.OrdinalIgnoreCase) && !s_questCode.IsMatch(e);
+        });
+
+    private static Tuple<int, HashSet<string>> s_questPosted;
+
+    /// <summary>Every event a quest's results post.</summary>
+    private static HashSet<string> QuestPostedEvents() {
+        var version = QuestOptions.Version;
+        var cached = s_questPosted;
+        if (cached is not null && cached.Item1 == version) return cached.Item2;
+        var events = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        void Results(ResultList list) {
+            foreach (var r in list?.m_results ?? []) {
+                if (r is ResPostEvent post && (string)post.m_eventName is { Length: > 0 } name) events.Add(name);
+            }
+        }
+        foreach (var quest in QuestTemplateCollection.GetAllQuests()) {
+            if (quest is null) continue;
+            Results(quest.m_startResults);
+            Results(quest.m_endResults);
+            foreach (var goal in quest.m_goals ?? []) {
+                if (goal is not null) Results(goal.m_completeResults);
+            }
+        }
+        s_questPosted = Tuple.Create(version, events);
+        return events;
+    }
+
     private static HashSet<string> QuestTouchedTags() {
         var version = QuestOptions.Version;
         var cached = s_questTouched;

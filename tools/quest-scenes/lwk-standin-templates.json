@@ -1,0 +1,1542 @@
+{
+  "1335148": {
+    "Object": "Player Stand In",
+    "Display": ""
+  },
+  "1487140": {
+    "Object": "KM_StandIn_Maulwurf_01",
+    "Display": "WizardNPC_00000885"
+  },
+  "1487150": {
+    "Object": "KM_StandIn_HangryGobbler_01",
+    "Display": "NPCs_01749038"
+  },
+  "1487163": {
+    "Object": "KM_StandIn_Rosina_01",
+    "Display": "NPCs_01749037"
+  },
+  "1487164": {
+    "Object": "KM_StandIn_GobblerGuardA_01",
+    "Display": "NPCs_01749068"
+  },
+  "1487165": {
+    "Object": "KM_StandIn_GobblerGuardB_01",
+    "Display": "NPCs_01749068"
+  },
+  "1487166": {
+    "Object": "KM_StandIn_Rosina_02",
+    "Display": "NPCs_01749037"
+  },
+  "1487172": {
+    "Object": "KM_StandIn_Rosina_03",
+    "Display": "NPCs_01749037"
+  },
+  "1487178": {
+    "Object": "KM_StandIn_Gobbler_Claude_01",
+    "Display": "NPCs_01749053"
+  },
+  "1487179": {
+    "Object": "KM_StandIn_Gobbler_Adalard_01",
+    "Display": "NPCs_01749044"
+  },
+  "1487200": {
+    "Object": "KM_StandIn_RedVelvetTroll_01",
+    "Display": "WizardMobs_00003682"
+  },
+  "1487201": {
+    "Object": "KM_StandIn_CinnamonTroll_01",
+    "Display": "WizardMobs_00003676"
+  },
+  "1487207": {
+    "Object": "KM_StandIn_GobaWyrmtongue_01",
+    "Display": "NPCs_01749041"
+  },
+  "1487223": {
+    "Object": "KM_StandIn_Samantha_01",
+    "Display": "NPCs_01748999"
+  },
+  "1487224": {
+    "Object": "KM_StandIn_Andora_01",
+    "Display": "NPCs_01749023"
+  },
+  "1487225": {
+    "Object": "KM_StandIn_Tabitha_01",
+    "Display": "NPCs_01749024"
+  },
+  "1487231": {
+    "Object": "KM_StandIn_Hans_Sour",
+    "Display": "NPCs_01748997"
+  },
+  "1487233": {
+    "Object": "KM_StandIn_HazmattHamster_03",
+    "Display": "WizardNPC_00000923"
+  },
+  "1487234": {
+    "Object": "KM_Standin_Uwe",
+    "Display": "NPCs_01749059"
+  },
+  "1487235": {
+    "Object": "KM-StandIn-Gunter_02",
+    "Display": "WizardNPC_00000900"
+  },
+  "1487236": {
+    "Object": "KM-StandIn-Gunter_03",
+    "Display": "WizardNPC_00000900"
+  },
+  "1487237": {
+    "Object": "KM-StandIn-Gunter_04",
+    "Display": "WizardNPC_00000900"
+  },
+  "1487264": {
+    "Object": "KM_Standin_Greta-07",
+    "Display": "WizardNPC_00000891"
+  },
+  "1487265": {
+    "Object": "KM_Standin_Gobbler_Agustus",
+    "Display": "NPCs_01749076"
+  },
+  "1487292": {
+    "Object": "KM-StandIn-Burgomaster_02",
+    "Display": "NPCs_01748994"
+  },
+  "1487293": {
+    "Object": "KM_GobblerSkinny_StandIn_02",
+    "Display": "WizardMobs_00003665"
+  },
+  "1487295": {
+    "Object": "KM_StandIn_Samantha_05",
+    "Display": "NPCs_01748999"
+  },
+  "1487298": {
+    "Object": "KM_StandIn_Hans-E",
+    "Display": "NPCs_01748997"
+  },
+  "1487330": {
+    "Object": "KM_StandIn_Scaregoat",
+    "Display": ""
+  },
+  "1487408": {
+    "Object": "LM_Standin_Dasein_02",
+    "Display": "WizardNPC_00000930"
+  },
+  "1487409": {
+    "Object": "LM_Standin_Killipede_01",
+    "Display": "WizardNPC_00000993"
+  },
+  "1487416": {
+    "Object": "LM_StandIn_Koolakamba_01",
+    "Display": "WizardMobs_00003877"
+  },
+  "1487418": {
+    "Object": "LM_StandIn_Koolakamba_Believer_01",
+    "Display": "WizardMobs_00003879"
+  },
+  "1487419": {
+    "Object": "LM_StandIn_Koolakamba_Believer_02",
+    "Display": "WizardMobs_00003879"
+  },
+  "1487429": {
+    "Object": "LM_Standin_Dasein_03",
+    "Display": "WizardNPC_00000930"
+  },
+  "1487430": {
+    "Object": "LM_Standin_Dasein_04",
+    "Display": "WizardNPC_00000930"
+  },
+  "1487431": {
+    "Object": "LM_Standin_FieryKillipede_01",
+    "Display": "WizardMobs_00003891"
+  },
+  "1487433": {
+    "Object": "LM-Standin-Bantam_02",
+    "Display": "NPCs_01749145"
+  },
+  "1487434": {
+    "Object": "LM-Standin-Bantam_03",
+    "Display": "NPCs_01749145"
+  },
+  "1487435": {
+    "Object": "LM-Standin-Bantam_04",
+    "Display": "NPCs_01749145"
+  },
+  "1487436": {
+    "Object": "LM-Standin-Bantam_05",
+    "Display": "NPCs_01749145"
+  },
+  "1487437": {
+    "Object": "LM_Standin_Dasein_05",
+    "Display": "WizardNPC_00000930"
+  },
+  "1487438": {
+    "Object": "LM-Standin-Bantam_06",
+    "Display": "NPCs_01749145"
+  },
+  "1487440": {
+    "Object": "LM-Standin-Bantam_07",
+    "Display": "NPCs_01749145"
+  },
+  "1487445": {
+    "Object": "LM_StandIn_Nothing_02",
+    "Display": "NPCs_01749157"
+  },
+  "1487446": {
+    "Object": "LM_Standin_OldOneScreen_01",
+    "Display": ""
+  },
+  "1487451": {
+    "Object": "LM_Standin_ThomasCrane_01",
+    "Display": "NPCs_01749152"
+  },
+  "1487452": {
+    "Object": "LM_StandIn_SolomonCrane_02",
+    "Display": "NPCs_01749153"
+  },
+  "1487457": {
+    "Object": "LM_StandIn_SolomonCrane_03",
+    "Display": "NPCs_01749153"
+  },
+  "1487458": {
+    "Object": "LM_StandIn_SolomonCrane_04",
+    "Display": "NPCs_01749153"
+  },
+  "1487459": {
+    "Object": "LM_Standin_Lemur_Ghost_01",
+    "Display": "WizardNPC_00001002"
+  },
+  "1487460": {
+    "Object": "LM_Standin_Lemur_Ghost_02",
+    "Display": "WizardNPC_00001002"
+  },
+  "1487464": {
+    "Object": "LM_Standin_Dasein_B_01",
+    "Display": "WizardNPC_00000930"
+  },
+  "1487465": {
+    "Object": "LM_Standin_Dasein_B_02",
+    "Display": "WizardNPC_00000930"
+  },
+  "1487466": {
+    "Object": "LM_Standin_Dasein_B_03",
+    "Display": "WizardNPC_00000930"
+  },
+  "1487471": {
+    "Object": "LM-StandIn-SnowQueen_01",
+    "Display": "WizardMobs_00003970"
+  },
+  "1487472": {
+    "Object": "LM_Standin_Shark_TA_01",
+    "Display": "WizardMobs_00003971"
+  },
+  "1487473": {
+    "Object": "LM_Standin_Shark_Student_01",
+    "Display": "WizardMobs_00003974"
+  },
+  "1487474": {
+    "Object": "LM_Standin_Shark_Student_02",
+    "Display": "WizardMobs_00003974"
+  },
+  "1487475": {
+    "Object": "LM_Standin_Shark_Principal_01",
+    "Display": "WizardMobs_00003973"
+  },
+  "1487476": {
+    "Object": "LM_Standin_DemandingKid_02",
+    "Display": "WizardNPC_00000997"
+  },
+  "1487477": {
+    "Object": "LM_Standin_UnforgivingTree_02",
+    "Display": "WizardNPC_00000998"
+  },
+  "1487478": {
+    "Object": "LM_Standin_TheWriter_01",
+    "Display": "WizardNPC_00001009"
+  },
+  "1487483": {
+    "Object": "LM_Standin_BantamWolf_01",
+    "Display": "NPCs_01749170"
+  },
+  "1487484": {
+    "Object": "LM_Standin_BantamWolf_02",
+    "Display": "NPCs_01749170"
+  },
+  "1487485": {
+    "Object": "LM_Standin_BantamWolf_03",
+    "Display": "NPCs_01749170"
+  },
+  "1487487": {
+    "Object": "LM_Standin_BantamWolf_04",
+    "Display": "NPCs_01749170"
+  },
+  "1487488": {
+    "Object": "LM_Standin_BantamWolf_05",
+    "Display": "NPCs_01749170"
+  },
+  "1487489": {
+    "Object": "LM_Standin_BantamWolf_06",
+    "Display": "NPCs_01749170"
+  },
+  "1487491": {
+    "Object": "LM_Standin_DissidentGhost_02",
+    "Display": "WizardMobs_00003990"
+  },
+  "1487492": {
+    "Object": "LM_StandIn_WingPirate_01",
+    "Display": "WizardMobs_00003991"
+  },
+  "1487496": {
+    "Object": "LM_StandIn_Tosh_02",
+    "Display": "NPCs_01749140"
+  },
+  "1487497": {
+    "Object": "LM-Standin-DuckSavage-02",
+    "Display": "WizardNPC_00000929"
+  },
+  "1487498": {
+    "Object": "LM-Standin-DuckSavage-B-01",
+    "Display": "WizardNPC_00000929"
+  },
+  "1487499": {
+    "Object": "LM-Standin-DuckSavage-B-02",
+    "Display": "WizardNPC_00000929"
+  },
+  "1487501": {
+    "Object": "LM-Standin-DuckSavage-B-03",
+    "Display": "WizardNPC_00000929"
+  },
+  "1487504": {
+    "Object": "LM-Standin-MothAmon_Projection_01",
+    "Display": "WizardNPC_00001013"
+  },
+  "1487505": {
+    "Object": "LM-Standin-DuckSavage-B-04",
+    "Display": "WizardNPC_00000929"
+  },
+  "1487506": {
+    "Object": "LM-Standin-DuckSavage-B-05",
+    "Display": "WizardNPC_00000929"
+  },
+  "1487507": {
+    "Object": "LM-Standin-DuckSavage-B-06",
+    "Display": "WizardNPC_00000929"
+  },
+  "1487508": {
+    "Object": "LM-Standin-Mandar-02",
+    "Display": "WizardNPC_00000933"
+  },
+  "1487510": {
+    "Object": "LM-Standin-MandorianHunter-01",
+    "Display": "WizardMobs_00003911"
+  },
+  "1487511": {
+    "Object": "LM-Standin-Mandar-03",
+    "Display": "WizardNPC_00000933"
+  },
+  "1487512": {
+    "Object": "LM-Standin-Mandar-04",
+    "Display": "WizardNPC_00000933"
+  },
+  "1487513": {
+    "Object": "LM-Standin-Mandar-05",
+    "Display": "WizardNPC_00000933"
+  },
+  "1487514": {
+    "Object": "LM-Standin-Mandar-06",
+    "Display": "WizardNPC_00000933"
+  },
+  "1487517": {
+    "Object": "LM-Standin-Mandar-B-01",
+    "Display": "WizardNPC_00000933"
+  },
+  "1487518": {
+    "Object": "LM_StandIn_Koolakamba_Renegade_01",
+    "Display": "WizardMobs_00003921"
+  },
+  "1487519": {
+    "Object": "LM_Standin_BuckGordon_02",
+    "Display": "WizardNPC_00000935"
+  },
+  "1487528": {
+    "Object": "LM_Standin_Dasein_B_04",
+    "Display": "WizardNPC_00000930"
+  },
+  "1487530": {
+    "Object": "LM_Standin_BuckGordon_03",
+    "Display": "WizardNPC_00000935"
+  },
+  "1487531": {
+    "Object": "LM_Standin_BuckGordon_04",
+    "Display": "WizardNPC_00000935"
+  },
+  "1487532": {
+    "Object": "LM_Standin_BuckGordon_05",
+    "Display": "WizardNPC_00000935"
+  },
+  "1487533": {
+    "Object": "LM_Standin_BuckGordon_06",
+    "Display": "WizardNPC_00000935"
+  },
+  "1487534": {
+    "Object": "LM-Standin-Mandar-07",
+    "Display": "WizardNPC_00000933"
+  },
+  "1487535": {
+    "Object": "LM-Standin-Mandar-08",
+    "Display": "WizardNPC_00000933"
+  },
+  "1487536": {
+    "Object": "LM-Standin-Boarbarian_01",
+    "Display": "WizardMobs_00003905"
+  },
+  "1487537": {
+    "Object": "LM_Standin_Krull_01",
+    "Display": "WizardMobs_00003916"
+  },
+  "1487538": {
+    "Object": "LM-Standin-Mandar-09",
+    "Display": "WizardNPC_00000933"
+  },
+  "1487539": {
+    "Object": "LM-Standin-Mandar-B-02",
+    "Display": "WizardNPC_00000933"
+  },
+  "1487543": {
+    "Object": "LM_Standin_DogTracy_02",
+    "Display": "WizardNPC_00000943"
+  },
+  "1487544": {
+    "Object": "LM_Standin_DogTracy_03",
+    "Display": "WizardNPC_00000943"
+  },
+  "1487545": {
+    "Object": "LM_Standin_DogTracy_04",
+    "Display": "WizardNPC_00000943"
+  },
+  "1487546": {
+    "Object": "LM_Standin_Shadoe_02",
+    "Display": ""
+  },
+  "1487547": {
+    "Object": "LM_Standin_TessaTruehart_01",
+    "Display": "WizardNPC_00000944"
+  },
+  "1487548": {
+    "Object": "LM_Standin_MooCrewEnforcer_02",
+    "Display": "WizardNPC_00000969"
+  },
+  "1487553": {
+    "Object": "LM_Standin_EarnestBovine_01",
+    "Display": "WizardNPC_00000970"
+  },
+  "1487556": {
+    "Object": "LM_Standin_Shadoe_03",
+    "Display": "WizardNPC_00000948"
+  },
+  "1487558": {
+    "Object": "LM_Standin_CrimeMime_01",
+    "Display": "WizardMobs_00003938"
+  },
+  "1487567": {
+    "Object": "LM_Standin_Shadoe_04",
+    "Display": "WizardNPC_00000948"
+  },
+  "1487578": {
+    "Object": "LM-StandIn-PanickedLemur-02",
+    "Display": ""
+  },
+  "1487579": {
+    "Object": "LM-StandIn-PanickedLemurF-02",
+    "Display": ""
+  },
+  "1487603": {
+    "Object": "LM_Standin_Almuric_01",
+    "Display": "WizardNPC_00001003"
+  },
+  "1487604": {
+    "Object": "LM_Standin_Miniontaur_01",
+    "Display": "WizardMobs_00004022"
+  },
+  "1487606": {
+    "Object": "LM_Standin_KoolakambaChief_01",
+    "Display": "WizardNPC_00001021"
+  },
+  "1487608": {
+    "Object": "LM_Standin_Skeletaur_01",
+    "Display": "WizardMobs_00003988"
+  },
+  "1487615": {
+    "Object": "LM_Standin_PowerGrey_Borg_01",
+    "Display": "WizardMobs_00003965"
+  },
+  "1487616": {
+    "Object": "LM_Standin_PowerPurple_Borg_01",
+    "Display": "WizardMobs_00003964"
+  },
+  "1487627": {
+    "Object": "LM_AMBIENT_HEAP_Bull_Diner_Standing_01",
+    "Display": ""
+  },
+  "1487656": {
+    "Object": "LM-StandIn-SnowQueen_02",
+    "Display": "WizardMobs_00003970"
+  },
+  "1487659": {
+    "Object": "LM-Standin-DuckSavage-03",
+    "Display": "WizardNPC_00000929"
+  },
+  "1488202": {
+    "Object": "KM_StandIn_GnomeWorker",
+    "Display": "WizardNPC_00000916"
+  },
+  "1488203": {
+    "Object": "KM_StandIn_Maulwurf",
+    "Display": "NPCs_01748992"
+  },
+  "1488230": {
+    "Object": "KM-StandIn_CopyQhat",
+    "Display": "NPCs_01749013"
+  },
+  "1488231": {
+    "Object": "KM-StandIn_CopyQhat-B",
+    "Display": "NPCs_01749013"
+  },
+  "1488249": {
+    "Object": "KM_Standin_Greta",
+    "Display": "WizardNPC_00000891"
+  },
+  "1488261": {
+    "Object": "KM_StandIn_ChiefManfred",
+    "Display": "NPCs_01749026"
+  },
+  "1488274": {
+    "Object": "KM_StandIn_Gerhart",
+    "Display": "NPCs_01749018"
+  },
+  "1488275": {
+    "Object": "KM_StandIn_CopyQhat",
+    "Display": "NPCs_01749051"
+  },
+  "1488278": {
+    "Object": "KM_StandIn_GutenNana-A",
+    "Display": "NPCs_01748995"
+  },
+  "1488279": {
+    "Object": "KM_StandIn_GutenNana-B",
+    "Display": "NPCs_01748995"
+  },
+  "1488280": {
+    "Object": "KM_StandIn_GutenNana-C",
+    "Display": "NPCs_01748995"
+  },
+  "1488282": {
+    "Object": "KM_StandIn_CherryGobbler",
+    "Display": "NPCs_01749052"
+  },
+  "1488292": {
+    "Object": "KM_Standin_TheWizard",
+    "Display": "NPCs_01749069"
+  },
+  "1488310": {
+    "Object": "KM_StandIn_Heidi",
+    "Display": "NPCs_01749061"
+  },
+  "1488315": {
+    "Object": "KM_StandIn_CabalSoldier",
+    "Display": "WizardNPC_00000881"
+  },
+  "1488316": {
+    "Object": "KM_StandIn_QuakeCharmer",
+    "Display": "WizardNPC_00000882"
+  },
+  "1488317": {
+    "Object": "KM_StandIn_Jamburglar",
+    "Display": "WizardNPC_00000915"
+  },
+  "1506528": {
+    "Object": "KM-GOBB-NPC14",
+    "Display": "NPCs_01749046"
+  },
+  "1506774": {
+    "Object": "KM-StandIn-CharleneWard",
+    "Display": "NPCs_01749074"
+  },
+  "1506775": {
+    "Object": "KM_Standin_Bookminder",
+    "Display": "WizardNPC_00000912"
+  },
+  "1507258": {
+    "Object": "KM_StandIn_Blair",
+    "Display": ""
+  },
+  "1507259": {
+    "Object": "KM_StandIn_Sabrina",
+    "Display": ""
+  },
+  "1507262": {
+    "Object": "KM-StandIn-Burgomaster",
+    "Display": "NPCs_01748994"
+  },
+  "1507266": {
+    "Object": "KM-StandIn_Treemugger",
+    "Display": "WizardNPC_00000924"
+  },
+  "1507286": {
+    "Object": "KM_StandIn_KaiserTroll",
+    "Display": "WizardNPC_00000925"
+  },
+  "1507287": {
+    "Object": "KM_StandIn_RedVelvetTroll",
+    "Display": "WizardNPC_00000926"
+  },
+  "1507290": {
+    "Object": "KM-StandIng-Gunter",
+    "Display": "WizardNPC_00000900"
+  },
+  "1507291": {
+    "Object": "KM_GobblerSkinny_StandIn",
+    "Display": "WizardMobs_00003665"
+  },
+  "1507293": {
+    "Object": "KM_GobblerFat_StandIn",
+    "Display": "WizardMobs_00003666"
+  },
+  "1507714": {
+    "Object": "LM_StandIn_Almuric",
+    "Display": "WizardNPC_00001003"
+  },
+  "1507715": {
+    "Object": "LM_StandIn_DeathLemur",
+    "Display": "WizardMobs_00003986"
+  },
+  "1513060": {
+    "Object": "KM_StandIn_Maulwurf-B",
+    "Display": "NPCs_01748992"
+  },
+  "1513061": {
+    "Object": "KM_StandIn_Maulwurf-C",
+    "Display": "NPCs_01748992"
+  },
+  "1513062": {
+    "Object": "KM_StandIn_Maulwurf-D",
+    "Display": "NPCs_01748992"
+  },
+  "1513063": {
+    "Object": "KM_StandIn_Hans",
+    "Display": "NPCs_01748997"
+  },
+  "1513064": {
+    "Object": "KM_StandIn_Hans-B",
+    "Display": "NPCs_01748997"
+  },
+  "1513065": {
+    "Object": "KM_StandIn_Hans-C",
+    "Display": "NPCs_01748997"
+  },
+  "1513067": {
+    "Object": "KM_StandIn_Hans-D",
+    "Display": "NPCs_01748997"
+  },
+  "1513068": {
+    "Object": "KM_StandIn_Jellymancer-B",
+    "Display": "NPCs_01749027"
+  },
+  "1513124": {
+    "Object": "KM_StandIn_JudgeVeg",
+    "Display": "NPCs_01749058"
+  },
+  "1513125": {
+    "Object": "KM_StandIn_JudgeVeg-B",
+    "Display": "NPCs_01749058"
+  },
+  "1513151": {
+    "Object": "KM_StandIn_HamsterFactory_01",
+    "Display": "NPCs_01749094"
+  },
+  "1513152": {
+    "Object": "KM_StandIn_HamsterFactory_02",
+    "Display": "NPCs_01749094"
+  },
+  "1513153": {
+    "Object": "KM_StandIn_NanaBlackLicorice",
+    "Display": ""
+  },
+  "1513164": {
+    "Object": "KM_StandIn_Taskmaster",
+    "Display": ""
+  },
+  "1513165": {
+    "Object": "KM_StandIn_Samantha",
+    "Display": "NPCs_01748999"
+  },
+  "1513166": {
+    "Object": "KM_StandIn_Taskmaster_02",
+    "Display": ""
+  },
+  "1513167": {
+    "Object": "KM_StandIn_Samantha_02",
+    "Display": "NPCs_01748999"
+  },
+  "1513168": {
+    "Object": "KM_StandIn_Samantha_03",
+    "Display": ""
+  },
+  "1513169": {
+    "Object": "KM_StandIn_Taskmaster_03",
+    "Display": ""
+  },
+  "1513170": {
+    "Object": "KM_StandIn_Samantha_04",
+    "Display": ""
+  },
+  "1513176": {
+    "Object": "KM_Standin_Greta-02",
+    "Display": "WizardNPC_00000891"
+  },
+  "1513178": {
+    "Object": "KM_Standin_Greta-03",
+    "Display": "WizardNPC_00000891"
+  },
+  "1513179": {
+    "Object": "KM_Standin_Greta-04",
+    "Display": "WizardNPC_00000891"
+  },
+  "1513181": {
+    "Object": "KM_Standin_Greta-05",
+    "Display": "WizardNPC_00000891"
+  },
+  "1513182": {
+    "Object": "KM_StandIn_GrandNana-B",
+    "Display": "NPCs_01749035"
+  },
+  "1513186": {
+    "Object": "KM_StandIn_Whatchamagolem",
+    "Display": ""
+  },
+  "1513188": {
+    "Object": "KM_StandIn_Sentimentalist",
+    "Display": ""
+  },
+  "1513189": {
+    "Object": "KM_StandIn_Sentimentalist_02",
+    "Display": ""
+  },
+  "1513190": {
+    "Object": "KM_StandIn_Good_Will_Ambassador",
+    "Display": ""
+  },
+  "1513195": {
+    "Object": "KM_Standin_JellybeanCounter",
+    "Display": ""
+  },
+  "1513197": {
+    "Object": "KM_Standin_SpiritGobbler",
+    "Display": ""
+  },
+  "1513203": {
+    "Object": "KM_Standin_BlackLicoriceGoat",
+    "Display": ""
+  },
+  "1513211": {
+    "Object": "KM_StandIn_Tullah",
+    "Display": ""
+  },
+  "1513219": {
+    "Object": "KM_StandIn_HazmattHamster_01",
+    "Display": "WizardNPC_00000923"
+  },
+  "1513220": {
+    "Object": "KM_StandIn_HazmattHamster_02",
+    "Display": "WizardNPC_00000923"
+  },
+  "1513221": {
+    "Object": "KM_StandIn_HazmattHamster",
+    "Display": ""
+  },
+  "1513229": {
+    "Object": "KM_Standin_Wonky",
+    "Display": "NPCs_01749079"
+  },
+  "1513253": {
+    "Object": "KM_Standin_Greta-06",
+    "Display": "WizardNPC_00000891"
+  },
+  "1513266": {
+    "Object": "KM_StandIn_CopyQhat-B",
+    "Display": "NPCs_01749051"
+  },
+  "1513267": {
+    "Object": "KM_StandIn_QuakeCharmer-B",
+    "Display": "WizardNPC_00000882"
+  },
+  "1513268": {
+    "Object": "KM_StandIn_GrandNana-C",
+    "Display": "NPCs_01749035"
+  },
+  "1520169": {
+    "Object": "LM_StandIn_Nothing_01",
+    "Display": "NPCs_01749157"
+  },
+  "1520172": {
+    "Object": "LM_StandIn_Tosh",
+    "Display": "NPCs_01749140"
+  },
+  "1520205": {
+    "Object": "LM_Standin_Dasein-WildLands",
+    "Display": "WizardNPC_00000930"
+  },
+  "1520214": {
+    "Object": "LM_Standin_Dasein-WildLands-B",
+    "Display": "WizardNPC_00000930"
+  },
+  "1520215": {
+    "Object": "LM_Standin_Dasein-NightForest",
+    "Display": "WizardNPC_00000930"
+  },
+  "1520218": {
+    "Object": "LM_StandIn_Solomon",
+    "Display": "NPCs_01749153"
+  },
+  "1520267": {
+    "Object": "LM_Standin_Malughast",
+    "Display": "WizardNPC_00000995"
+  },
+  "1520270": {
+    "Object": "LM_Standin_Pharoah",
+    "Display": "WizardMobs_00003951"
+  },
+  "1520275": {
+    "Object": "LM_StandIn_Koolashaman",
+    "Display": "NPCs_01749148"
+  },
+  "1520278": {
+    "Object": "LM_Standin_DissidentGhost",
+    "Display": "WizardMobs_00003990"
+  },
+  "1520282": {
+    "Object": "LM_Standin_VPRool",
+    "Display": "WizardNPC_00000996"
+  },
+  "1520290": {
+    "Object": "LM_Standin_DemandingKid",
+    "Display": "WizardNPC_00000997"
+  },
+  "1520291": {
+    "Object": "LM_Standin_UnforgivingTree",
+    "Display": "WizardNPC_00000998"
+  },
+  "1520556": {
+    "Object": "NV_Standin_Maxine",
+    "Display": "NPCs_01749309"
+  },
+  "1521320": {
+    "Object": "LM-StandIn-StallionQuartermane",
+    "Display": "NPCs_01749127"
+  },
+  "1521321": {
+    "Object": "LM-StandIn-StallionQuartermane-B",
+    "Display": "NPCs_01749127"
+  },
+  "1521360": {
+    "Object": "LM-Standin-Dasein",
+    "Display": "WizardNPC_00000954"
+  },
+  "1521361": {
+    "Object": "LM-Standin-Dasein-B",
+    "Display": "WizardNPC_00000954"
+  },
+  "1521362": {
+    "Object": "LM-Standin-Bantam",
+    "Display": "NPCs_01749145"
+  },
+  "1521403": {
+    "Object": "LM-StandIn-PanickedLemur",
+    "Display": ""
+  },
+  "1521404": {
+    "Object": "LM-StandIn-PanickedLemurF",
+    "Display": ""
+  },
+  "1521407": {
+    "Object": "LM-StandIn-KoolakambaWarrior",
+    "Display": ""
+  },
+  "1521408": {
+    "Object": "LM-Standint-Citizen01",
+    "Display": ""
+  },
+  "1521409": {
+    "Object": "LM-Standint-Citizen02",
+    "Display": ""
+  },
+  "1521416": {
+    "Object": "LM-Standin-DuckSavage",
+    "Display": "WizardNPC_00000929"
+  },
+  "1521421": {
+    "Object": "LM-Standin-Mandar",
+    "Display": "WizardNPC_00000933"
+  },
+  "1521440": {
+    "Object": "LM_StandIn_MandrakeTheMaligician",
+    "Display": "WizardMobs_00003956"
+  },
+  "1521463": {
+    "Object": "LM-Standin-OldOnesSion",
+    "Display": "WizardMobs_00003950"
+  },
+  "1521467": {
+    "Object": "LM-TELOS-NPC04-B",
+    "Display": "WizardNPC_00000955"
+  },
+  "1521488": {
+    "Object": "LM_Standin_Khrulhu_Nothing_A",
+    "Display": "WizardNPC_00000930"
+  },
+  "1521489": {
+    "Object": "LM-Standint-DonnyKong",
+    "Display": "WizardMobs_00003954"
+  },
+  "1524810": {
+    "Object": "LM_Standin_Dasein_01",
+    "Display": "WizardNPC_00000930"
+  },
+  "1524818": {
+    "Object": "LM_Standin_WilmaDeering",
+    "Display": "WizardNPC_00000939"
+  },
+  "1524822": {
+    "Object": "LM_Standin_Kitty_Data",
+    "Display": "WizardNPC_00000959"
+  },
+  "1524830": {
+    "Object": "LM_Standin_Lucy",
+    "Display": "WizardNPC_00000960"
+  },
+  "1524832": {
+    "Object": "LM_Standin_Shadoe",
+    "Display": ""
+  },
+  "1524833": {
+    "Object": "LM_Standin_BuckGordon",
+    "Display": "WizardNPC_00000935"
+  },
+  "1524836": {
+    "Object": "LM_Standin_BullyIrregular",
+    "Display": "WizardNPC_00000965"
+  },
+  "1524838": {
+    "Object": "LM_Standin_DoctorPrune",
+    "Display": "WizardNPC_00000967"
+  },
+  "1524840": {
+    "Object": "LM_Standin_MooCrewA",
+    "Display": "WizardNPC_00000968"
+  },
+  "1524854": {
+    "Object": "LM_Standin_ShameDemon",
+    "Display": "WizardNPC_00000977"
+  },
+  "1524855": {
+    "Object": "LM_Standin_TerrorDemon",
+    "Display": "WizardNPC_00000978"
+  },
+  "1524862": {
+    "Object": "LM_Standin_PowerGreen",
+    "Display": "WizardNPC_00000983"
+  },
+  "1524863": {
+    "Object": "LM_Standin_PowerPink",
+    "Display": "WizardMobs_00003963"
+  },
+  "1524865": {
+    "Object": "LM_Standin_GrayReaper",
+    "Display": "WizardNPC_00000971"
+  },
+  "1524874": {
+    "Object": "LM_Standin_DogTracy",
+    "Display": "WizardNPC_00000943"
+  },
+  "1524875": {
+    "Object": "LM_Standin_CrueltyDemon",
+    "Display": "WizardNPC_00000990"
+  },
+  "1524876": {
+    "Object": "LM_Standin_SelfishnessDemon",
+    "Display": "WizardNPC_00000991"
+  },
+  "1524898": {
+    "Object": "LM_Standin_TweeKi",
+    "Display": "WizardNPC_00000957"
+  },
+  "1524901": {
+    "Object": "LM_Standin_Morg",
+    "Display": "WizardNPC_00000992"
+  },
+  "1524903": {
+    "Object": "LM_Standin_GRStoolie",
+    "Display": "WizardNPC_00000946"
+  },
+  "1524905": {
+    "Object": "LM_Standin_Bumbles",
+    "Display": "WizardNPC_00000949"
+  },
+  "1524907": {
+    "Object": "LM_Standin_PipsMooless",
+    "Display": "WizardNPC_00000945"
+  },
+  "1524941": {
+    "Object": "LM_Standin_KRool",
+    "Display": "WizardNPC_00000982"
+  },
+  "1524943": {
+    "Object": "LM_Standin_PowerGreen2",
+    "Display": "WizardNPC_00001015"
+  },
+  "1524944": {
+    "Object": "LM_Standin_PowerDraconian",
+    "Display": "WizardNPC_00000999"
+  },
+  "1524945": {
+    "Object": "LM_Standin_Goldaur",
+    "Display": "WizardNPC_00000981"
+  },
+  "1524948": {
+    "Object": "LM_Standin_OneTumTammy",
+    "Display": "WizardNPC_00001000"
+  },
+  "1524979": {
+    "Object": "LM_Standin_CyberBeast",
+    "Display": "WizardMobs_00003927"
+  },
+  "1524981": {
+    "Object": "LM_Standin_CyberBeast2",
+    "Display": "WizardMobs_00003927"
+  },
+  "1560366": {
+    "Object": "WL-StandIn-DropBear",
+    "Display": ""
+  },
+  "1560367": {
+    "Object": "WL-StandIn-DropBear-02",
+    "Display": ""
+  },
+  "1560389": {
+    "Object": "WL-StandIn-GiftShopOwner",
+    "Display": ""
+  },
+  "1560427": {
+    "Object": "WL-StandIn-Joan_Locke_Memory_01",
+    "Display": "NPCs_01749345"
+  },
+  "1560428": {
+    "Object": "WL-StandIn-Memory_of_Marleybone_01",
+    "Display": "NPCs_01749421"
+  },
+  "1560442": {
+    "Object": "WL-StandIn-SandiagoMemory_01",
+    "Display": "NPCs_01748570"
+  },
+  "1560444": {
+    "Object": "WL-StandIn-OldOne_01",
+    "Display": ""
+  },
+  "1560445": {
+    "Object": "WL-StandIn-Sandiago-B",
+    "Display": "NPCs_01748570"
+  },
+  "1560447": {
+    "Object": "WL-StandIn-SandiagoMemory_02",
+    "Display": "NPCs_01748570"
+  },
+  "1560450": {
+    "Object": "WL-StandIn-JudgeVeg_01",
+    "Display": "NPCs_01749058"
+  },
+  "1560451": {
+    "Object": "WL-StandIn-JudgeVeg_02",
+    "Display": "NPCs_01749058"
+  },
+  "1560452": {
+    "Object": "WL-StandIn-Judge_Veg_Memory_01",
+    "Display": "NPCs_01749058"
+  },
+  "1560454": {
+    "Object": "WL-StandIn-FreddieKroaker_B_02",
+    "Display": "NPCs_01749385"
+  },
+  "1560455": {
+    "Object": "WL-StandIn-FreddieKroaker_B_01",
+    "Display": "NPCs_01749385"
+  },
+  "1560459": {
+    "Object": "WL-StandIn-FurryosaMemory_A",
+    "Display": ""
+  },
+  "1560465": {
+    "Object": "WL-StandIn-FurryosaMemory_B",
+    "Display": ""
+  },
+  "1560466": {
+    "Object": "WL-StandIn-Townie_Dream_A",
+    "Display": ""
+  },
+  "1560467": {
+    "Object": "WL-StandIn-Drover_Dream_A",
+    "Display": ""
+  },
+  "1560484": {
+    "Object": "WL-StandIn-FurryosaMemory_C",
+    "Display": ""
+  },
+  "1560485": {
+    "Object": "WL-StandIn-FreddieKroaker_B_03",
+    "Display": "NPCs_01749385"
+  },
+  "1560489": {
+    "Object": "WL-StandIn-KoalaRider_Base_C_01",
+    "Display": "NPCs_01749445"
+  },
+  "1560490": {
+    "Object": "WL-StandIn-Wallaby_Punk_B_01",
+    "Display": "NPCs_01749446"
+  },
+  "1560494": {
+    "Object": "WL-StandIn-Dingo_BaseF_B_01",
+    "Display": ""
+  },
+  "1560495": {
+    "Object": "WL-StandIn-Dingo_Base_D_01",
+    "Display": ""
+  },
+  "1560506": {
+    "Object": "WL-StandIn-MemoryofJudgeVeg_01",
+    "Display": "NPCs_01749058"
+  },
+  "1560507": {
+    "Object": "WL-StandIn-FreddieKroaker_A_01",
+    "Display": "NPCs_01749385"
+  },
+  "1562209": {
+    "Object": "NV_Standin_DonManzana",
+    "Display": "WizardNPC_00001045"
+  },
+  "1562280": {
+    "Object": "NV_Standin_Mario",
+    "Display": "WizardNPC_00001053"
+  },
+  "1562764": {
+    "Object": "WL-StandIn-NedCollie",
+    "Display": "NPCs_01749382"
+  },
+  "1562769": {
+    "Object": "WL-StandIn-Hildy",
+    "Display": ""
+  },
+  "1562772": {
+    "Object": "WL-StandIn-EmuRider",
+    "Display": "WizardMobs_00004377"
+  },
+  "1562777": {
+    "Object": "WL-StandIn-LordVeryTall",
+    "Display": "WizardMobs_00004378"
+  },
+  "1562779": {
+    "Object": "WL-StandIn-PunkWallaby",
+    "Display": "WizardMobs_00004379"
+  },
+  "1562785": {
+    "Object": "WL-StandIn-AirRider",
+    "Display": "WizardMobs_00004380"
+  },
+  "1562786": {
+    "Object": "WL-StandIn-Phett",
+    "Display": "WizardMobs_00004381"
+  },
+  "1562787": {
+    "Object": "WL-StandIn-Cadd",
+    "Display": "WizardMobs_00004382"
+  },
+  "1562790": {
+    "Object": "WL-StandIn-FreddieKroaker",
+    "Display": "WizardMobs_00004383"
+  },
+  "1562806": {
+    "Object": "WL-StandIn-KrokHunter",
+    "Display": "WizardNPC_00001123"
+  },
+  "1562812": {
+    "Object": "WL-StandIn-Rocko",
+    "Display": "WizardMobs_00004490"
+  },
+  "1562853": {
+    "Object": "WL-StandIn-EmuRiderF_A",
+    "Display": "WizardMobs_00004377"
+  },
+  "1575079": {
+    "Object": "NV_Standin_Dasein_Rottingham_01",
+    "Display": "WizardNPC_00000930"
+  },
+  "1594102": {
+    "Object": "WL-StandIn-Luigi",
+    "Display": "npcs_01749394"
+  },
+  "1594124": {
+    "Object": "WL-StandIn-JudgeJudi",
+    "Display": "NPCs_01749340"
+  },
+  "1594127": {
+    "Object": "WL-StandIn-WOBB-Freddie",
+    "Display": ""
+  },
+  "1594128": {
+    "Object": "WL-StandIn-Sam",
+    "Display": "NPCs_01749412"
+  },
+  "1594129": {
+    "Object": "WL-StandIn-Elmer",
+    "Display": "NPCs_01749406"
+  },
+  "1594132": {
+    "Object": "WL-StandIn-Wombat",
+    "Display": ""
+  },
+  "1594134": {
+    "Object": "WL-StandIn-JudgeDecker",
+    "Display": "NPCs_01749400"
+  },
+  "1594137": {
+    "Object": "WL-StandIn-JudgeLogan",
+    "Display": "NPCs_01749410"
+  },
+  "1594138": {
+    "Object": "WL-StandIn-JudgeSteel",
+    "Display": "NPCs_01749411"
+  },
+  "1594141": {
+    "Object": "WL-StandIn-LiamCollie",
+    "Display": "NPCs_01749343"
+  },
+  "1594143": {
+    "Object": "WL-StandIn-ChrisCollie",
+    "Display": "NPCs_01749342"
+  },
+  "1594144": {
+    "Object": "WL-StandIn-LukeCollie",
+    "Display": "NPCs_01749341"
+  },
+  "1594149": {
+    "Object": "WL-StandIn-DingoGuard",
+    "Display": ""
+  },
+  "1594150": {
+    "Object": "WL-StandIn-KangaRanger",
+    "Display": ""
+  },
+  "1594152": {
+    "Object": "WL-StandIn-NedCollie2",
+    "Display": "NPCs_01749382"
+  },
+  "1594153": {
+    "Object": "WL-StandIn-NedCollie3",
+    "Display": "NPCs_01749382"
+  },
+  "1594156": {
+    "Object": "WL-StandIn-JudgeAnderson",
+    "Display": "NPCs_01749408"
+  },
+  "1594157": {
+    "Object": "WL-StandIn-JudgeGrel",
+    "Display": "NPCs_01749409"
+  },
+  "1594183": {
+    "Object": "WL-StandIn-Riley",
+    "Display": ""
+  },
+  "1594187": {
+    "Object": "WL-StandIn-Wally",
+    "Display": ""
+  },
+  "1594190": {
+    "Object": "WL-StandIn-PhantomRoo",
+    "Display": ""
+  },
+  "1594197": {
+    "Object": "WL-StandIn-NedCollie-Armored",
+    "Display": "NPCs_01749382"
+  },
+  "1594203": {
+    "Object": "WL-StandIn-DingoGuard2",
+    "Display": ""
+  },
+  "1594204": {
+    "Object": "WL-StandIn-DingoGuard3",
+    "Display": ""
+  },
+  "1594205": {
+    "Object": "WL-StandIn-DingoGuard4",
+    "Display": ""
+  },
+  "1594206": {
+    "Object": "WL-StandIn-JudgeJudi2",
+    "Display": "NPCs_01749340"
+  },
+  "1594220": {
+    "Object": "WL-StandIn-JudgeGoodman",
+    "Display": "NPCs_01749401"
+  },
+  "1594326": {
+    "Object": "WL-StandIn-Malus",
+    "Display": "NPCs_01749468"
+  },
+  "1608068": {
+    "Object": "WL-StandIn-KrokodileDundara",
+    "Display": ""
+  },
+  "1608086": {
+    "Object": "WL-StandIn-Huntsman",
+    "Display": ""
+  },
+  "1608087": {
+    "Object": "WL-StandIn-EmbassyClerk",
+    "Display": ""
+  },
+  "1608089": {
+    "Object": "WL-StandIn-DingoBandit",
+    "Display": ""
+  },
+  "1608090": {
+    "Object": "WL-StandIn-Edie",
+    "Display": ""
+  },
+  "1608091": {
+    "Object": "WL-StandIn-MatildaCollie",
+    "Display": "NPCs_01749391"
+  },
+  "1608092": {
+    "Object": "WL-StandIn-KangarooBushwhacker",
+    "Display": ""
+  },
+  "1608096": {
+    "Object": "WL-StandIn-Sandiago",
+    "Display": "NPCs_01748570"
+  },
+  "1608099": {
+    "Object": "WL-StandIn-Furryosa",
+    "Display": ""
+  },
+  "1608100": {
+    "Object": "WL-StandIn-Furryosa-B",
+    "Display": ""
+  },
+  "1608104": {
+    "Object": "WL-StandIn-Furryosa-C",
+    "Display": ""
+  },
+  "1608105": {
+    "Object": "WL-StandIn-JudgeHopner",
+    "Display": "NPCs_01749336"
+  },
+  "1608139": {
+    "Object": "WL-StandIn-MsBrowder",
+    "Display": ""
+  },
+  "1608140": {
+    "Object": "WL-StandIn-RoyalDetachment",
+    "Display": ""
+  },
+  "1608173": {
+    "Object": "WL-StandIn-RescuedGuestA",
+    "Display": ""
+  },
+  "1608174": {
+    "Object": "WL-StandIn-RescuedGuestB",
+    "Display": ""
+  },
+  "1608175": {
+    "Object": "WL-StandIn-Hostess",
+    "Display": ""
+  },
+  "1608295": {
+    "Object": "WL-StandIn-Zolomon",
+    "Display": ""
+  },
+  "1608297": {
+    "Object": "WL-StandIn-JoanLocke",
+    "Display": ""
+  },
+  "1608306": {
+    "Object": "WL-StandIn-KrokodileHunter",
+    "Display": ""
+  },
+  "1608308": {
+    "Object": "WL-StandIn-MrCane",
+    "Display": ""
+  },
+  "1608311": {
+    "Object": "WL-StandIn-AvantGuard",
+    "Display": ""
+  },
+  "1608312": {
+    "Object": "WL-StandIn-Uwe",
+    "Display": ""
+  },
+  "1608314": {
+    "Object": "WL-StandIn-Vel",
+    "Display": ""
+  },
+  "1608315": {
+    "Object": "WL-StandIn-Daphne",
+    "Display": ""
+  },
+  "1608316": {
+    "Object": "WL-StandIn-Scrappers",
+    "Display": ""
+  },
+  "1608317": {
+    "Object": "WL-StandIn-Fredrick",
+    "Display": ""
+  },
+  "1608331": {
+    "Object": "WL-StandIn-RebelWallaby",
+    "Display": ""
+  },
+  "1608332": {
+    "Object": "WL-StandIn-RebelWallaby02",
+    "Display": ""
+  },
+  "1608335": {
+    "Object": "WL-StandIn-KrokodileDundara-B",
+    "Display": ""
+  },
+  "1608344": {
+    "Object": "WL-StandIn-Morp",
+    "Display": ""
+  },
+  "1608345": {
+    "Object": "WL-StandIn-JudgeNelson",
+    "Display": "NPCs_01749360"
+  },
+  "1608346": {
+    "Object": "WL-StandIn-JudgeLawless",
+    "Display": "NPCs_01749361"
+  },
+  "1608347": {
+    "Object": "WL-StandIn-JudgeRozzer",
+    "Display": "NPCs_01749359"
+  },
+  "1608358": {
+    "Object": "WL-StandIn-Freddie_Tiddalik",
+    "Display": ""
+  },
+  "1608364": {
+    "Object": "WL-StandIn-CrashtheBanditCoot",
+    "Display": ""
+  },
+  "1608368": {
+    "Object": "WL-StandIn-TamTim",
+    "Display": ""
+  },
+  "1608378": {
+    "Object": "WL-StandIn-ClaudiaBea",
+    "Display": ""
+  },
+  "1608446": {
+    "Object": "WL-StandIn-Judge",
+    "Display": ""
+  },
+  "1608448": {
+    "Object": "WL-StandIn-PunkWallaby-B",
+    "Display": "WizardMobs_00004379"
+  },
+  "1608449": {
+    "Object": "WL-StandIn-DingoBanditF",
+    "Display": ""
+  },
+  "1608452": {
+    "Object": "WL-StandIn-RobbieMargot",
+    "Display": ""
+  },
+  "1608453": {
+    "Object": "WL-StandIn-Taika",
+    "Display": ""
+  },
+  "1608454": {
+    "Object": "WL-StandIn-ProfessorHex",
+    "Display": ""
+  },
+  "1608470": {
+    "Object": "WL-StandIn-PhantasmanianDevil",
+    "Display": ""
+  },
+  "1608479": {
+    "Object": "WL-StandIn-WallyKangaroo",
+    "Display": ""
+  },
+  "1608487": {
+    "Object": "WL-StandIn-FrogTourist_A",
+    "Display": ""
+  },
+  "1608488": {
+    "Object": "WL-StandIn-FrogTouristF_A",
+    "Display": ""
+  },
+  "1624000": {
+    "Object": "WL-StandIn-Goanna",
+    "Display": "WizardMobs_00004391"
+  },
+  "1624001": {
+    "Object": "WL-StandIn-JudgeGeorge",
+    "Display": "WizardMobs_00004486"
+  },
+  "1624002": {
+    "Object": "WL-StandIn-JudgePearce",
+    "Display": "WizardMobs_00004463"
+  },
+  "1634034": {
+    "Object": "WL-StandIn-Dungeon-TownieA",
+    "Display": "WizardMobs_00004429"
+  },
+  "1634036": {
+    "Object": "WL-StandIn-Dungeon-DroverB",
+    "Display": "WizardMobs_00004430"
+  },
+  "1634088": {
+    "Object": "WL-StandIn-HatredDingo",
+    "Display": "WizardMobs_00004538"
+  },
+  "1634089": {
+    "Object": "WL-StandIn-HatredTownie",
+    "Display": "WizardMobs_00004536"
+  },
+  "1634090": {
+    "Object": "WL-StandIn-HatredEmu",
+    "Display": "WizardMobs_00004535"
+  },
+  "1634091": {
+    "Object": "WL-StandIn-HatredDrover",
+    "Display": "WizardMobs_00004537"
+  },
+  "1656432": {
+    "Object": "LM-Raid-Standin-Dougie-the-Thuggie",
+    "Display": "WizardMobs_00004860"
+  },
+  "1675362": {
+    "Object": "LM-StandIn-Shadoe_01",
+    "Display": "WizardNPC_00000948"
+  },
+  "1704268": {
+    "Object": "DM-StandIn-StreetHierarch_01",
+    "Display": ""
+  },
+  "1704269": {
+    "Object": "DM-StandIn-KoolakambaHunter_01",
+    "Display": ""
+  },
+  "1704307": {
+    "Object": "DM-StandIn-Vana_01",
+    "Display": ""
+  },
+  "1704308": {
+    "Object": "DM-StandIn-AngryNana_01",
+    "Display": ""
+  }
+}

@@ -270,7 +270,7 @@ public partial class CombatResolver {
                     var own = cheat.Is("ICast") && mover == boss;
                     var before = own || (cheat.Is("EnemyCasts") && IsFoe(boss, mover));
                     // A spell that won't go off (its target is gone) sets off no "before it lands" cheat.
-                    if (before ? !targetStands && !CanGoOnFallen(spell) || !Matches(cheat, spell, aimed, boss, mover)
+                    if (before ? !targetStands && !CanGoOnFallen(spell, action.SelectedTarget) || !Matches(cheat, spell, aimed, boss, mover)
                             : !cheat.Interrupts || !targetStands || !SetOffBy(cheat, boss, mover, spell, aimed, crit: null)) {
                         continue;
                     }
@@ -1992,7 +1992,7 @@ public partial class CombatResolver {
             _ when code.StartsWith("slot:", StringComparison.Ordinal) => [.. allies.Concat(enemies).Where(c => code == $"slot:{c.SlotIndex}")],
             _ when template is null => [boss],
             _ => [trigger is not null && trigger.OccupiedTeam != boss.OccupiedTeam
-                  && Flatten(template).Any(e => s_enemyTargets.Contains(e.m_effectTarget))
+                  && Flatten(template).Any(e => e.m_effectType != kSpellEffects.kInvalidSpellEffect && s_enemyTargets.Contains(e.m_effectTarget))
                 ? trigger
                 : PickFreeTarget(boss, template, null)],
         };

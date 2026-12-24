@@ -19,6 +19,13 @@ internal partial class QuestService {
     // What this session already told the wizard about a step it can't do now, so a zone change doesn't repeat it.
     private readonly HashSet<string> _safetyTold = new(StringComparer.Ordinal);
 
+    // The tutorial's script-driven control quests (TutorialService): the client lua owns their steps, so the
+    // safety guards must never move them on or finish them - auto-completing C05-001 at the tower-interior zone
+    // load blocks the round-1 spell grant goal ("player damage 1") and leaves the duel hand empty.
+    private static readonly HashSet<string> s_tutorialControlQuests = new(StringComparer.OrdinalIgnoreCase) {
+        "WC-TUT-C05-001", "WC-TUT-C08-001", "WC-TUT-C03-001", "WC-TUT-C03-002", "WC-TUT-C09-014", "WC-TUT-C09-016", "Tutorial_Intro",
+    };
+
     private bool IsActiveUseStep(Wizard wizard, string questName, string goalName)
         => wizard.QuestBehavior.CurrentQuestInstances.Any(q => q is not null
             && string.Equals(q.QuestName, questName, StringComparison.OrdinalIgnoreCase) && q.IsGoalActive(goalName));
@@ -71,6 +78,7 @@ internal partial class QuestService {
     /// </summary>
     private List<string> RepairActiveQuests(Wizard wizard, bool fromCommand) {
         var lines = new List<string>();
+        TakeUpRetiredCopies(wizard);
         try {
             if (wizard?.QuestBehavior is null || !QuestSafety.Enabled) {
                 return lines;
@@ -91,7 +99,9 @@ internal partial class QuestService {
                 }
 
                 // Dungeon quests follow their instance; a step waiting on its completion dialog isn't stuck.
-                var guarded = QuestSafety.Covers(qTemplate) && !DungeonQuestIndex.IsDungeonQuest(qInstance.QuestName)
+                // Tutorial control quests are script-driven (above): never guarded here.
+                var guarded = QuestSafety.Covers(qTemplate) && !s_tutorialControlQuests.Contains(qInstance.QuestName)
+                    && !DungeonQuestIndex.IsDungeonQuest(qInstance.QuestName)
                     && !_pendingGoalCompletions.Any(p => p.QuestId == qInstance.ID);
                 if (!guarded && !fromCommand) {
                     continue;
@@ -177,6 +187,60 @@ internal partial class QuestService {
             Logger.Args(wizard.CharId, qInstance.QuestName));
         CompleteQuest(qInstance);
         return wizard.HasQuest(qInstance.QuestName) ? null : "every step was done, so it is finished now.";
+    }
+
+    /// <summary>
+    /// A quest code the server no longer has that points at one it has (QuestCodeAliases) is that quest: the Wizard404
+    /// copies (DM-W404-763016334, one step, 5 lines) were retired for the game-named quests they copied (DM-OUT-MAIN-005,
+    /// 9 steps, 44 lines). What the wizard finished or noted under the old code moves to the named one, and a copy they
+    /// hold is swapped for the named quest from its start.
+    /// </summary>
+    private void TakeUpRetiredCopies(Wizard wizard) {
+        try {
+            var behavior = wizard?.QuestBehavior;
+            if (behavior is null) {
+                return;
+            }
+
+            static string Ours(string code)
+                => Imlight.CoreLib.WizardData.QuestCodeAliases.Resolve(code) is { } ours && ours != code
+                   && !WizardData.SpiralDB.QuestExists(code) && WizardData.SpiralDB.QuestExists(ours) ? ours : null;
+
+            var moved = 0;
+            foreach (var key in behavior.Registry.Keys.ToList()) {
+                var cut = key.IndexOf('_');
+                if (cut <= 0 || Ours(key[..cut]) is not { } ours) {
+                    continue;
+                }
+
+                behavior.Registry.TryAdd(ours + key[cut..], behavior.Registry[key]);
+                behavior.Registry.Remove(key);
+                moved++;
+            }
+
+            if (moved > 0) {
+                WizardData.Collections.WizardCollection.UpdateCharacterQuestBehavior(wizard);
+                Logger.Information("Retired quests: {0} registry entries of {1} moved to the named quests.", Logger.Args(moved, wizard.CharId));
+            }
+
+            foreach (var held in behavior.CurrentQuestInstances.Where(q => q is not null).Select(q => q.QuestName).Distinct().ToList()) {
+                if (Ours(held) is not { } ours || GetQuestTemplate(ours) is not { } named) {
+                    continue;
+                }
+
+                RemoveQuestEverywhere(wizard, held);
+                var start = !wizard.HasQuest(ours) && !wizard.HasCompletedQuest(ours);
+                if (start) {
+                    StartQuest(named, wizard);
+                }
+
+                Logger.Information("Retired quests: {0} held '{1}', a retired copy; {2}.",
+                    Logger.Args(wizard.CharId, held, start ? $"'{ours}' starts in its place" : $"they already have or finished '{ours}'"));
+            }
+        }
+        catch (Exception ex) {
+            Logger.Error("Retired quests could not be taken up for {0}: {1}", Logger.Args(wizard?.CharId, ex.Message));
+        }
     }
 
     /// <summary>

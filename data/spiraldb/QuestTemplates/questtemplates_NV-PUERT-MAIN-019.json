@@ -17,7 +17,12 @@
       "m_hyperlink": null,
       "m_completeText": null,
       "m_completeResults": {
-        "m_results": []
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 1
+          }
+        ]
       },
       "m_goalRequirements": null,
       "m_tallyCounter": {
@@ -35,7 +40,48 @@
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "NV-PUERT-NPC30_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D61E_00000001",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Unicorn_Guard_C_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Captured_Valencian_Soldier_NV-PUERT_001.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1562184,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 418.021,
+                "m_cameraOffsetY": -890.806,
+                "m_cameraOffsetZ": 160.0,
+                "m_pitch": 0.15,
+                "m_yaw": 2.827571,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Novus/Interiors/NV_Z03_SoldiersHideout",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Novus/Interiors/NV_Z03_SoldiersHideout",
       "m_locationName": "Puerto Nuovo",
@@ -54,16 +100,205 @@
       "m_hyperlink": null,
       "m_completeText": null,
       "m_completeResults": {
-        "m_results": []
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 1
+          }
+        ]
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Unicorn_AberrantGuard_A_MOB.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "NV_StandIn_Dasein_AberrantUnicorn_01_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D61E_00000002",
+                "m_picture": "|_Shared|WorldData|GUI/QuestButtons/KM_Z00_CavityChamberVoid.dds",
+                "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Dasein_NV-PUERT_015.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1575189,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 534.096,
+                "m_cameraOffsetY": -507.567,
+                "m_cameraOffsetZ": 160.0,
+                "m_pitch": 0.15,
+                "m_yaw": 2.266397,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Novus/Interiors/NV_Z03_SoldiersHideout",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_StandIn_Dasein_AberrantUnicorn_01 instance"
+                ]
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "NV_StandIn_Dasein_AberrantUnicorn_01_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D61E_00000003",
+                "m_picture": "|_Shared|WorldData|GUI/QuestButtons/KM_Z00_CavityChamberVoid.dds",
+                "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Dasein_NV-PUERT_016.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1575189,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 534.096,
+                "m_cameraOffsetY": -507.567,
+                "m_cameraOffsetZ": 160.0,
+                "m_pitch": 0.15,
+                "m_yaw": 2.266397,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Novus/Interiors/NV_Z03_SoldiersHideout",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_StandIn_Dasein_AberrantUnicorn_01 instance"
+                ]
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "NV_StandIn_Dasein_AberrantUnicorn_01_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D61E_00000004",
+                "m_picture": "|_Shared|WorldData|GUI/QuestButtons/KM_Z00_CavityChamberVoid.dds",
+                "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Dasein_NV-PUERT_017.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1575189,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 534.096,
+                "m_cameraOffsetY": -507.567,
+                "m_cameraOffsetZ": 160.0,
+                "m_pitch": 0.15,
+                "m_yaw": 2.266397,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Novus/Interiors/NV_Z03_SoldiersHideout",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_StandIn_Dasein_AberrantUnicorn_01 instance"
+                ]
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "NV_StandIn_Dasein_AberrantUnicorn_01_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D61E_00000005",
+                "m_picture": "|_Shared|WorldData|GUI/QuestButtons/KM_Z00_CavityChamberVoid.dds",
+                "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Dasein_NV-PUERT_018.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1575189,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 534.096,
+                "m_cameraOffsetY": -507.567,
+                "m_cameraOffsetZ": 160.0,
+                "m_pitch": 0.15,
+                "m_yaw": 2.266397,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Novus/Interiors/NV_Z03_SoldiersHideout",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_StandIn_Dasein_AberrantUnicorn_01 instance"
+                ]
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "NV-AMB-Captured_VA_Soldier_01_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D61E_00000006",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Unicorn_Guard_C_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Captured_Valencian_Soldier_NV-PUERT_002.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1575190,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 786.636,
+                "m_cameraOffsetY": -919.561,
+                "m_cameraOffsetZ": 160.0,
+                "m_pitch": 0.15,
+                "m_yaw": 2.499812,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Novus/Interiors/NV_Z03_SoldiersHideout",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "NV_StandIn_Dasein_AberrantUnicorn_01 instance"
+                ]
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Novus/Interiors/NV_Z03_SoldiersHideout",
       "m_locationName": "NV_Z03_SoldiersHideout",
@@ -72,11 +307,13 @@
       "m_goalType": "GOAL_TYPE_BOUNTY",
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "NV_Unicorn_AberrantGuard_A_01.AdjRef"
+      ],
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Aberrant Valencian",
-        "m_descriptor2": "",
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00004174",
         "m_count": 1,
         "m_tallyResults": {
           "m_results": []
@@ -93,13 +330,54 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Unicorn_Guard_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "NV-PUERT-NPC13_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17D61E_00000007",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Unicorn_Guard_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Captain_Argento_NV-PUERT_027.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1562160,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -16731.838,
+                "m_cameraOffsetY": 20215.268,
+                "m_cameraOffsetZ": -1861.508,
+                "m_pitch": 0.15,
+                "m_yaw": 1.398734,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Novus/NV_Z03_PuertoNuovo_VA",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Novus/NV_Z03_PuertoNuovo_VA",
       "m_locationName": "NV_Z03_PuertoNuovo_VA",
@@ -137,7 +415,7 @@
         "m_entryName": "Complete",
         "m_displayName": null,
         "m_isQuestRegistry": true,
-        "m_questName": "NV-PUERT-MAIN-018",
+        "m_questName": "NV-NEWV-MAIN-014",
         "m_applyNOT": false,
         "m_operator": "ROP_AND"
       }
@@ -201,31 +479,9 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "And worse, there are monsters! Oily, shadowy abominations, they chased some of my men into that building there. Per Favore, you must rescue them!",
+            "m_dialog": "WizQst17D61E_00000000",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Unicorn_Guard_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/Captain_Argento_NV-PUERT_026.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 1562160,
-            "m_cameraName": ""
-          }
-        ]
-      },
-      {
-        "m_dialogTag": "Complete",
-        "m_dialogEntries": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "NV-PUERT-NPC13_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": null,
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_requirements": null,
-            "m_dialog": "You saved them? I am again in your debt, my friend.",
-            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Unicorn_Guard_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/Captain_Argento_NV-PUERT_027.mp3",
+            "m_soundFile": "|Sound_Dialogue_NV|WorldData|Sound/Dialogue/Captain_Argento_NV-PUERT_026.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1562160,

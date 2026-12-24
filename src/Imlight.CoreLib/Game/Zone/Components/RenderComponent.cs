@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -60,7 +61,7 @@ using Imlight.CoreLib.WizardData.Models.Player;
 
 namespace Imlight.CoreLib.Game.Zone.Components;
 
-internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(entity), IComponentFactory, IWithTimers {
+internal sealed partial class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(entity), IComponentFactory, IWithTimers {
 
     public ITimerScheduler Timers { get; set; }
 
@@ -233,6 +234,16 @@ internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(e
                      || d.ZoneName.Equals(Entity.Zone?.ZonePath, System.StringComparison.OrdinalIgnoreCase)
                      || d.ZoneName.Equals(Entity.Zone.ZoneData.m_zoneName, System.StringComparison.OrdinalIgnoreCase))
             .ToList() ?? [];
+        // The room's other copy of an NPC the wizard's current step names (NpcCopies) is not sent, unless a mod says otherwise.
+        if (relevantDynaMods.Count == 0 && (IsHiddenCopyFor(wizard) || IdleStepCopy(wizard))) {
+            // Looked at again as the player moves (ShowIfQuestCallsFor): the next step can name this copy.
+            _hiddenUntilQuest[suspect] = wizard;
+            _questCheckedAt[suspect] = System.DateTime.UtcNow;
+            RemoveClientCopy(suspect);
+
+            return;
+        }
+
         string persistedState = null;
         foreach (var mod in relevantDynaMods) {
             // If the player has a dynamod that disables this object, do not spawn it for them.
@@ -337,7 +348,9 @@ internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(e
         // Remove the player from the list of players in range.
         _playersInRange.Remove(suspect);
         _questCheckedAt.Remove(suspect);
+        _formCheckedAt.Remove(suspect);
         _lastSeen.Remove(suspect);
+        ForgetQuestState(suspect);
         _sentTo.Remove(suspect);
 
         _waitingOnRequirements.Remove(suspect);
@@ -374,6 +387,10 @@ internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(e
             ShowIfQuestCallsFor(playerActor, playerWizard);
 
             return;
+        }
+
+        if (playerWizard is not null) {
+            StepBackForAnotherForm(playerActor, playerWizard);
         }
 
         if (_waitingOnRequirements.ContainsKey(playerActor)) {
@@ -563,8 +580,16 @@ internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(e
 
     [MessageHandler(typeof(ZONE_102_PROTOCOL.MSG_POSTEVENT))]
     private void ReceiveQuestStatePostEvent(ZONE_102_PROTOCOL.MSG_POSTEVENT msg) {
-        if (!string.Equals(msg.EventName, "QuestStateChanged", System.StringComparison.OrdinalIgnoreCase)
-            || Entity.Info?.m_spawnRequirements is null) {
+        if (!string.Equals(msg.EventName, "QuestStateChanged", System.StringComparison.OrdinalIgnoreCase)) {
+            return;
+        }
+
+        // An object whose look follows each wizard's quests (StateOnQuest) moves for the wizard whose quests changed.
+        if (msg.PlayerActor is not null && _sentTo.Contains(msg.PlayerActor)) {
+            SendQuestStateTo(msg.PlayerActor, animate: true);
+        }
+
+        if (Entity.Info?.m_spawnRequirements is null) {
             return;
         }
 
@@ -855,6 +880,11 @@ internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(e
             return false;
         }
 
+        // One character stands once: another form or copy of it here is the one the player's step talks to now.
+        if (AnotherFormIsCalled(wizard) || IsHiddenCopyFor(wizard) || IdleStepCopy(wizard)) {
+            return false;
+        }
+
         // A dynamod of the player's shows it (only the ones that do not hide it reach here).
         var tag = Entity.Info?.m_zoneTag;
         if (wizard.DynamodSet?.Dynamods?.Any(d => !IsDespawnState(d.ModState)
@@ -873,7 +903,43 @@ internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(e
             || Entity.GetComponentOfType<InteractQuestOfferComponent>()?.GetServiceOptions(wizard).Any() == true
             // A quest step of the player's uses this object now.
             || Entity.GetComponentOfType<InteractQuestSelectComponent>()?.GetServiceOptions(wizard).Any() == true
-            || SpeaksInQuestTalkFor(wizard);
+            || SpeaksInQuestTalkFor(wizard)
+            || SpeaksAtStepFor(wizard);
+    }
+
+    /// <summary>
+    /// The character has a line in a step of a quest the player holds, while that step is under way or is the one just
+    /// done (its talk plays as it completes): Don Manzana in the Governor's Mansion. Only the copy the step's lines name
+    /// comes out, and only then: Dasein has a copy in the Nucleus Gallery for each of his quests' steps, and counting
+    /// every quest he speaks in put four of him there.
+    /// </summary>
+    private bool SpeaksAtStepFor(Wizard wizard) {
+        var self = (ulong) ((Entity.Template as GameObjectTemplate)?.m_templateID ?? 0);
+        if (self == 0) {
+            return false;
+        }
+
+        foreach (var quest in (wizard.QuestBehavior?.CurrentQuestInstances ?? []).ToList()) {
+            QuestTemplate template;
+            try { template = Imlight.CoreLib.WizardData.Collections.QuestTemplateCollection.GetQuestByName(quest.QuestName); }
+            catch { continue; }
+            var goals = template?.m_goals ?? [];
+            for (var i = 0; i < goals.Count; i++) {
+                var goal = goals[i];
+                if (goal is null) {
+                    continue;
+                }
+
+                var now = quest.IsGoalActive(goal.m_goalName)
+                    || (i + 1 < goals.Count && goals[i + 1] is { } next && quest.IsGoalActive(next.m_goalName)
+                        && quest.GoalProgress.Any(g => g.GoalName == goal.m_goalName && g.IsGoalCompleted()));
+                if (now && Imlight.CoreLib.Game.Quests.QuestDialogSpeakers.SpeakersOf(goal).Contains(self)) {
+                    return true;
+                }
+            }
+        }
+
+        return false;
     }
 
     private System.Tuple<int, List<QuestTemplate>> _talksHere;
@@ -961,7 +1027,8 @@ internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(e
 
         _questCheckedAt[player] = now;
         wizard ??= _hiddenUntilQuest[player];
-        if (QuestCallsFor(wizard)) {
+        // A copy hidden for another copy (not quest-only) comes back once no step names the other.
+        if (IsQuestOnly ? QuestCallsFor(wizard) : !IsHiddenCopyFor(wizard) && !IdleStepCopy(wizard)) {
             Reveal(player, wizard);
         }
     }
@@ -991,6 +1058,87 @@ internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(e
             CreateObjectForPlayer(player);
             _playersInRange.Add(player);
         }
+    }
+
+    /// <summary>
+    /// A character has several forms (templates), each placed hidden where the story needs it: Dog Tracy is LM-HEAP-NPC03
+    /// in the Precinct when he offers Crime and PUNishment, LM-HEAP-NPC03e when its fourth step talks to him there. Each
+    /// came out as the player's quest called for it and nothing took the first away, so two Dog Tracys stood side by side
+    /// (MoMisGrand, 2026-12-04). A form steps back while the player's active talk step in this zone is with another form
+    /// of the same character placed here, and no step of the player's talks to this one.
+    /// </summary>
+    // The room's other copy of an NPC the wizard's current step names (NpcCopies).
+    private bool IsHiddenCopyFor(Wizard wizard)
+        => wizard is not null && Entity.Info?.m_zoneTag is { } copyTag
+           && System.Text.RegularExpressions.Regex.IsMatch((string) copyTag, @"\d-?[A-Za-z]?( instance)?$")
+           && NpcCopies.HiddenFor(wizard, Entity.Zone?.ZonePath).Contains((string) copyTag, System.StringComparer.OrdinalIgnoreCase);
+
+    /// <summary>
+    /// A copy of an NPC that is there for one quest step (NpcCopies.IsStepCopy) with nothing for this wizard now: no talk
+    /// step, no quest to offer, no line in their step. The NPC's own one stands instead. Dasein's -B, -C and -D all came back
+    /// beside him in the Nucleus Gallery once Mad Maxine was done (MoMi, 2026-12-08).
+    /// </summary>
+    private bool IdleStepCopy(Wizard wizard)
+        => wizard is not null && Entity.Info?.m_zoneTag is { } copyTag
+           && NpcCopies.IsStepCopy((string) copyTag, Entity.Zone?.ZonePath)
+           && !CharacterOfferedByQuest(wizard) && !SpeaksAtStepFor(wizard) && !SpeaksInQuestTalkFor(wizard);
+
+    private bool AnotherFormIsCalled(Wizard wizard) {
+        if (Entity.Template is not GameObjectTemplate self || string.IsNullOrEmpty((string) self.m_displayName)
+            || !self.m_behaviors.Any(b => b is NPCBehaviorTemplate) || InteractPersonaGoalComponent.HasPendingGoalFor(Entity, wizard)) {
+            return false;
+        }
+
+        var placed = (Entity.Zone?.ZoneData?.m_objectList ?? []).Where(o => o is not null).Select(o => o.m_templateID.Full).ToHashSet();
+        foreach (var quest in (wizard.QuestBehavior?.CurrentQuestInstances ?? []).ToList()) {
+            QuestTemplate template;
+            try { template = Imlight.CoreLib.WizardData.Collections.QuestTemplateCollection.GetQuestByName(quest.QuestName); }
+            catch { continue; }
+            foreach (var goal in template?.m_goals?.OfType<PersonaGoalTemplate>() ?? []) {
+                if (!quest.IsGoalActive(goal.m_goalName)
+                    || (!string.Equals(goal.m_destinationZone, Entity.Zone?.ZonePath, System.StringComparison.OrdinalIgnoreCase)
+                        && !string.Equals(goal.m_destinationZone, Entity.Zone?.ZoneData?.m_zoneName, System.StringComparison.OrdinalIgnoreCase))) {
+                    continue;
+                }
+
+                var other = Imlight.CoreLib.Game.Madlibs.QuestMadlibs.SpeakerTemplateOf(goal.m_personaName, 0);
+                if (other != 0 && other != (ulong) self.m_templateID && placed.Contains(other)
+                    && Imlight.CoreLib.Shared.Resources.CoreObjectFactory.GetCoreTemplate(other) is GameObjectTemplate form
+                    && string.Equals((string) form.m_displayName, (string) self.m_displayName, System.StringComparison.Ordinal)) {
+                    return true;
+                }
+            }
+        }
+
+        return false;
+    }
+
+    private readonly Dictionary<IActorRef, System.DateTime> _formCheckedAt = new();
+
+    // A quest-only character the player sees goes away again when another form of it is the one called for now.
+    private void StepBackForAnotherForm(IActorRef player, Wizard wizard) {
+        var now = System.DateTime.UtcNow;
+        if (_formCheckedAt.TryGetValue(player, out var last) && now - last < QUEST_CHECK_INTERVAL) {
+            return;
+        }
+
+        _formCheckedAt[player] = now;
+        var idleCopy = IdleStepCopy(wizard);
+        if (!_playersWithRequirementsMet.ContainsKey(wizard) || !(IsQuestOnly && AnotherFormIsCalled(wizard) || idleCopy)) {
+            return;
+        }
+
+        Logger.Information("Object {0} in {1}: steps back for {2}; their step talks to another form of the same character here.",
+            Logger.Args(Entity.Info?.m_zoneTag, Entity.Zone?.ZonePath, wizard.CharId));
+        if (idleCopy) {
+            Logger.Information("NPC copies: {0} in {1} steps back for {2}: no step, offer or line of theirs needs this copy.",
+                Logger.Args(Entity.Info?.m_zoneTag, Entity.Zone?.ZonePath, wizard.CharId));
+        }
+        _playersWithRequirementsMet.Remove(wizard);
+        _playersInRange.Remove(player);
+        DespawnObjectForPlayer(player);
+        _hiddenUntilQuest[player] = wizard;
+        _questCheckedAt[player] = now;
     }
 
     private void Reveal(IActorRef player, Wizard wizard) {
@@ -1188,6 +1336,8 @@ internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(e
         foreach (var stateMsg in CreateCurrentStateMessages()) {
             player.Tell(stateMsg);
         }
+
+        SendQuestStateTo(player, animate: false);
     }
 
     private void CreateObjectForAllPlayers() {
@@ -1231,6 +1381,10 @@ internal sealed class RenderComponent(ZoneEntity entity) : ZoneEntityComponent(e
 
         foreach (var stateMsg in CreateCurrentStateMessages()) {
             PlayerBroadcast(stateMsg);
+        }
+
+        foreach (var player in _lastSeen.Keys.ToList()) {
+            SendQuestStateTo(player, animate: false);
         }
     }
 

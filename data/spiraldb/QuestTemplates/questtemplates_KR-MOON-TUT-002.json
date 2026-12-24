@@ -7,13 +7,7 @@
   "m_questUnderway": null,
   "m_questComplete": null,
   "m_startGoals": [
-    "1_FormYourPact_Storm",
-    "2_FormYourPact_Ice",
-    "3_FormYourPact_Life",
-    "4_FormYourPact_Fire",
-    "5_FormYourPact_Myth",
-    "6_FormYourPact_Death",
-    "7_FormYourPact_Balance"
+    "1_FormYourPact_Storm"
   ],
   "m_goals": [
     {
@@ -47,7 +41,7 @@
           "m_results": []
         }
       },
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_DPS_Shrike_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -55,47 +49,7 @@
       "m_autoComplete": false,
       "m_dialogList": {
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": [
-          {
-            "m_dialogTag": "Completion",
-            "m_dialogEntries": [
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KR-Tutorial-Shadow-NPC-008_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "Hello, little Diviner, come to me, let me supercharge your already temperamental spells for even more... devastation.",
-                "m_picture": "",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1700214,
-                "m_cameraName": ""
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KR-Tutorial-Shadow-NPC-008_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "Signed and sealed. Now we are one, Wizard. Call on my power, feed me what I ask and we'll strike like lightning.",
-                "m_picture": "",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1700214,
-                "m_cameraName": ""
-              }
-            ]
-          }
-        ]
+        "m_dialogs": []
       },
       "m_noQuestHelper": false,
       "m_destinationZone": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
@@ -137,7 +91,7 @@
           "m_results": []
         }
       },
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Tank_Sentinel_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -145,47 +99,7 @@
       "m_autoComplete": false,
       "m_dialogList": {
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": [
-          {
-            "m_dialogTag": "Completion",
-            "m_dialogEntries": [
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KR-Tutorial-Shadow-NPC-005_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "Thaumaturges defend. I can improve that. And expand it. A wall that falls can crush an army. We can be so much more than a shield. ",
-                "m_picture": "",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1700211,
-                "m_cameraName": ""
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KR-Tutorial-Shadow-NPC-005_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "The pact is forged. We will tear through your foes with nary a scratch.",
-                "m_picture": "",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1700211,
-                "m_cameraName": ""
-              }
-            ]
-          }
-        ]
+        "m_dialogs": []
       },
       "m_noQuestHelper": false,
       "m_destinationZone": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
@@ -227,7 +141,7 @@
           "m_results": []
         }
       },
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Healer_Seraph_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -235,47 +149,7 @@
       "m_autoComplete": false,
       "m_dialogList": {
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": [
-          {
-            "m_dialogTag": "Completion",
-            "m_dialogEntries": [
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KR-Tutorial-Shadow-NPC-006_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "Night was created with the day, order is supported this way. Thus am I no scourge, embrace the Shadow, little Theurge.",
-                "m_picture": "",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1700212,
-                "m_cameraName": ""
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KR-Tutorial-Shadow-NPC-006_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
-                "m_dialog": "My services are thine, your offerings mine. I may ask a steep price, but methinks it a small sacrifice.",
-                "m_picture": "",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1700212,
-                "m_cameraName": ""
-              }
-            ]
-          }
-        ]
+        "m_dialogs": []
       },
       "m_noQuestHelper": false,
       "m_destinationZone": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
@@ -317,7 +191,7 @@
           "m_results": []
         }
       },
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Shadow_Fiend_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -338,30 +212,28 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "Burn. In the dark, things still burn. Fire, the only light. And it consumes. Like Pyromancers. Bright lights of destruction.",
-                "m_picture": "",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1700210,
-                "m_cameraName": ""
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KR-Tutorial-Shadow-NPC-004_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
                 "m_dialog": "The pact is seared into our souls. Let us burn!",
-                "m_picture": "",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Shadow_Fiend_A_NPC.dds",
                 "m_soundFile": "",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1700210,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 248.193,
+                "m_cameraOffsetY": -1453.269,
+                "m_cameraOffsetZ": 160.0,
+                "m_pitch": 0.15,
+                "m_yaw": 0.632114,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
@@ -375,6 +247,374 @@
       "m_goalType": "GOAL_TYPE_PERSONA",
       "m_personaName": "KR-Tutorial-Shadow-NPC-004_Persona",
       "m_usePatron": false
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 1544204517,
+      "m_goalUnderway": null,
+      "m_hyperlink": null,
+      "m_completeText": null,
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_goalRequirements": null,
+      "m_tallyCounter": {
+        "m_percentChance": 1.0,
+        "m_descriptor": "",
+        "m_descriptor2": "",
+        "m_count": 0,
+        "m_tallyResults": {
+          "m_results": []
+        }
+      },
+      "m_displayImage1": "GUI/NpcPortraits/Portrait_Mice_Summoner_A_NPC.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_dialogList": null,
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+      "m_locationName": "Moon Cliffs",
+      "m_goalName": "W3_TalkTo",
+      "m_goalTitle": "WizardQuestGoals_00000007",
+      "m_goalType": "GOAL_TYPE_PERSONA",
+      "m_personaName": "KR-MoonCliffs-NPC04_Persona",
+      "m_usePatron": false
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 521929052,
+      "m_goalUnderway": null,
+      "m_hyperlink": null,
+      "m_completeText": null,
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_goalRequirements": null,
+      "m_tallyCounter": {
+        "m_percentChance": 1.0,
+        "m_descriptor": "Your Pact",
+        "m_descriptor2": "",
+        "m_count": 1,
+        "m_tallyResults": {
+          "m_results": []
+        }
+      },
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Location_Universal.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_dialogList": null,
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+      "m_locationName": "Moon Cliffs",
+      "m_goalName": "W4_Form",
+      "m_goalTitle": "WizardQuestGoals_00000854",
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_zoneEntry": true,
+      "m_zoneTag": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+      "m_proximityTag": "",
+      "m_zoneExit": false
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 1544204325,
+      "m_goalUnderway": null,
+      "m_hyperlink": null,
+      "m_completeText": null,
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_goalRequirements": null,
+      "m_tallyCounter": {
+        "m_percentChance": 1.0,
+        "m_descriptor": "",
+        "m_descriptor2": "",
+        "m_count": 0,
+        "m_tallyResults": {
+          "m_results": []
+        }
+      },
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Tank_Sentinel_NPC.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "KR-Tutorial-Shadow-NPC-005_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "The pact is forged. We will tear through your foes with nary a scratch.",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Tank_Sentinel_NPC.dds",
+                "m_soundFile": "",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1700211,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 336.034,
+                "m_cameraOffsetY": -2375.501,
+                "m_cameraOffsetZ": 160.0,
+                "m_pitch": 0.15,
+                "m_yaw": 0.372843,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
+              }
+            ]
+          }
+        ]
+      },
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+      "m_locationName": "Moon Cliffs",
+      "m_goalName": "W5_TalkTo",
+      "m_goalTitle": "WizardQuestGoals_00000007",
+      "m_goalType": "GOAL_TYPE_PERSONA",
+      "m_personaName": "KR-Tutorial-Shadow-NPC-005_Persona",
+      "m_usePatron": false
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 1544204357,
+      "m_goalUnderway": null,
+      "m_hyperlink": null,
+      "m_completeText": null,
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_goalRequirements": null,
+      "m_tallyCounter": {
+        "m_percentChance": 1.0,
+        "m_descriptor": "",
+        "m_descriptor2": "",
+        "m_count": 0,
+        "m_tallyResults": {
+          "m_results": []
+        }
+      },
+      "m_displayImage1": "GUI/NpcPortraits/Portrait_Mice_Summoner_A_NPC.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_dialogList": null,
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+      "m_locationName": "Moon Cliffs",
+      "m_goalName": "W6_TalkTo",
+      "m_goalTitle": "WizardQuestGoals_00000007",
+      "m_goalType": "GOAL_TYPE_PERSONA",
+      "m_personaName": "KR-MoonCliffs-NPC04_Persona",
+      "m_usePatron": false
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 521929020,
+      "m_goalUnderway": null,
+      "m_hyperlink": null,
+      "m_completeText": null,
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_goalRequirements": null,
+      "m_tallyCounter": {
+        "m_percentChance": 1.0,
+        "m_descriptor": "Your Pact",
+        "m_descriptor2": "",
+        "m_count": 1,
+        "m_tallyResults": {
+          "m_results": []
+        }
+      },
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Location_Universal.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_dialogList": null,
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+      "m_locationName": "Moon Cliffs",
+      "m_goalName": "W7_Form",
+      "m_goalTitle": "WizardQuestGoals_00000854",
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_zoneEntry": true,
+      "m_zoneTag": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+      "m_proximityTag": "",
+      "m_zoneExit": false
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 1544204677,
+      "m_goalUnderway": null,
+      "m_hyperlink": null,
+      "m_completeText": null,
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_goalRequirements": null,
+      "m_tallyCounter": {
+        "m_percentChance": 1.0,
+        "m_descriptor": "",
+        "m_descriptor2": "",
+        "m_count": 0,
+        "m_tallyResults": {
+          "m_results": []
+        }
+      },
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_DPS_Shrike_NPC.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "KR-Tutorial-Shadow-NPC-008_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "Signed and sealed. Now we are one, Wizard. Call on my power, feed me what I ask and we'll strike like lightning.",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_DPS_Shrike_NPC.dds",
+                "m_soundFile": "",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1700214,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -210.591,
+                "m_cameraOffsetY": -1431.744,
+                "m_cameraOffsetZ": 160.0,
+                "m_pitch": 0.15,
+                "m_yaw": -0.937498,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
+              }
+            ]
+          }
+        ]
+      },
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+      "m_locationName": "Moon Cliffs",
+      "m_goalName": "W8_TalkTo",
+      "m_goalTitle": "WizardQuestGoals_00000007",
+      "m_goalType": "GOAL_TYPE_PERSONA",
+      "m_personaName": "KR-Tutorial-Shadow-NPC-008_Persona",
+      "m_usePatron": false
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 1544204709,
+      "m_goalUnderway": null,
+      "m_hyperlink": null,
+      "m_completeText": null,
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_goalRequirements": null,
+      "m_tallyCounter": {
+        "m_percentChance": 1.0,
+        "m_descriptor": "",
+        "m_descriptor2": "",
+        "m_count": 0,
+        "m_tallyResults": {
+          "m_results": []
+        }
+      },
+      "m_displayImage1": "GUI/NpcPortraits/Portrait_Mice_Summoner_A_NPC.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_dialogList": null,
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+      "m_locationName": "Moon Cliffs",
+      "m_goalName": "W9_TalkTo",
+      "m_goalTitle": "WizardQuestGoals_00000007",
+      "m_goalType": "GOAL_TYPE_PERSONA",
+      "m_personaName": "KR-MoonCliffs-NPC04_Persona",
+      "m_usePatron": false
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 478134379,
+      "m_goalUnderway": null,
+      "m_hyperlink": null,
+      "m_completeText": null,
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_goalRequirements": null,
+      "m_tallyCounter": {
+        "m_percentChance": 1.0,
+        "m_descriptor": "Your Pact",
+        "m_descriptor2": "",
+        "m_count": 1,
+        "m_tallyResults": {
+          "m_results": []
+        }
+      },
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Location_Universal.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_dialogList": null,
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+      "m_locationName": "Moon Cliffs",
+      "m_goalName": "W10_Form",
+      "m_goalTitle": "WizardQuestGoals_00000854",
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_zoneEntry": true,
+      "m_zoneTag": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+      "m_proximityTag": "",
+      "m_zoneExit": false
     },
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
@@ -407,7 +647,7 @@
           "m_results": []
         }
       },
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Shadow_Nova_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -428,30 +668,28 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "What is the birth of a dark star? Not a source of light, but maybe the blooming of a thought, a metaphysical impulse to inspire a Conjurer like you?",
-                "m_picture": "",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1700213,
-                "m_cameraName": ""
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KR-Tutorial-Shadow-NPC-007_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
                 "m_dialog": "Our pact is made, our stories merged. We are each other's negative space. Let us be complete.",
-                "m_picture": "",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Shadow_Nova_A_NPC.dds",
                 "m_soundFile": "",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1700213,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 375.037,
+                "m_cameraOffsetY": -1794.65,
+                "m_cameraOffsetZ": 160.0,
+                "m_pitch": 0.15,
+                "m_yaw": 1.028136,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
@@ -465,6 +703,185 @@
       "m_goalType": "GOAL_TYPE_PERSONA",
       "m_personaName": "KR-Tutorial-Shadow-NPC-007_Persona",
       "m_usePatron": false
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 2125063076,
+      "m_goalUnderway": null,
+      "m_hyperlink": null,
+      "m_completeText": null,
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_goalRequirements": null,
+      "m_tallyCounter": {
+        "m_percentChance": 1.0,
+        "m_descriptor": "",
+        "m_descriptor2": "",
+        "m_count": 0,
+        "m_tallyResults": {
+          "m_results": []
+        }
+      },
+      "m_displayImage1": "GUI/NpcPortraits/Portrait_Mice_Summoner_A_NPC.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_dialogList": null,
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+      "m_locationName": "Moon Cliffs",
+      "m_goalName": "W12_TalkTo",
+      "m_goalTitle": "WizardQuestGoals_00000007",
+      "m_goalType": "GOAL_TYPE_PERSONA",
+      "m_personaName": "KR-MoonCliffs-NPC04_Persona",
+      "m_usePatron": false
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 478137451,
+      "m_goalUnderway": null,
+      "m_hyperlink": null,
+      "m_completeText": null,
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_goalRequirements": null,
+      "m_tallyCounter": {
+        "m_percentChance": 1.0,
+        "m_descriptor": "Your Pact",
+        "m_descriptor2": "",
+        "m_count": 1,
+        "m_tallyResults": {
+          "m_results": []
+        }
+      },
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Location_Universal.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_dialogList": null,
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+      "m_locationName": "Moon Cliffs",
+      "m_goalName": "W13_Form",
+      "m_goalTitle": "WizardQuestGoals_00000854",
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_zoneEntry": true,
+      "m_zoneTag": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+      "m_proximityTag": "",
+      "m_zoneExit": false
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 2125069220,
+      "m_goalUnderway": null,
+      "m_hyperlink": null,
+      "m_completeText": null,
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_goalRequirements": null,
+      "m_tallyCounter": {
+        "m_percentChance": 1.0,
+        "m_descriptor": "",
+        "m_descriptor2": "",
+        "m_count": 0,
+        "m_tallyResults": {
+          "m_results": []
+        }
+      },
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Healer_Seraph_NPC.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_dialogList": null,
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+      "m_locationName": "Moon Cliffs",
+      "m_goalName": "W14_TalkTo",
+      "m_goalTitle": "WizardQuestGoals_00000007",
+      "m_goalType": "GOAL_TYPE_PERSONA",
+      "m_personaName": "KR-Tutorial-Shadow-NPC-006_Persona",
+      "m_usePatron": false
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 2125070244,
+      "m_goalUnderway": null,
+      "m_hyperlink": null,
+      "m_completeText": null,
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_goalRequirements": null,
+      "m_tallyCounter": {
+        "m_percentChance": 1.0,
+        "m_descriptor": "",
+        "m_descriptor2": "",
+        "m_count": 0,
+        "m_tallyResults": {
+          "m_results": []
+        }
+      },
+      "m_displayImage1": "GUI/NpcPortraits/Portrait_Mice_Summoner_A_NPC.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_dialogList": null,
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+      "m_locationName": "Moon Cliffs",
+      "m_goalName": "W15_TalkTo",
+      "m_goalTitle": "WizardQuestGoals_00000007",
+      "m_goalType": "GOAL_TYPE_PERSONA",
+      "m_personaName": "KR-MoonCliffs-NPC04_Persona",
+      "m_usePatron": false
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 478140523,
+      "m_goalUnderway": null,
+      "m_hyperlink": null,
+      "m_completeText": null,
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_goalRequirements": null,
+      "m_tallyCounter": {
+        "m_percentChance": 1.0,
+        "m_descriptor": "Your Pact",
+        "m_descriptor2": "",
+        "m_count": 1,
+        "m_tallyResults": {
+          "m_results": []
+        }
+      },
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Location_Universal.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_dialogList": null,
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+      "m_locationName": "Moon Cliffs",
+      "m_goalName": "W16_Form",
+      "m_goalTitle": "WizardQuestGoals_00000854",
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_zoneEntry": true,
+      "m_zoneTag": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+      "m_proximityTag": "",
+      "m_zoneExit": false
     },
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
@@ -497,7 +914,7 @@
           "m_results": []
         }
       },
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Shadow_Shepherd_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -511,20 +928,35 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KR-Tutorial-Shadow-NPC-003_Persona",
+                "m_personaName": "KR-Tutorial-Shadow-NPC-006_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": null,
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "Come, Necromancer. Learn more of the darkness you already embrace.",
-                "m_picture": "",
+                "m_dialog": "My services are thine, your offerings mine. I may ask a steep price, but methinks it a small sacrifice.",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Healer_Seraph_NPC.dds",
                 "m_soundFile": "",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 1700209,
-                "m_cameraName": ""
+                "m_actorTemplateID": 1700212,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -13.659,
+                "m_cameraOffsetY": -1367.92,
+                "m_cameraOffsetZ": 160.0,
+                "m_pitch": 0.15,
+                "m_yaw": -0.0,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -536,12 +968,27 @@
                 "m_invisible": false,
                 "m_requirements": null,
                 "m_dialog": "Our pact is signed. I will bring death to your enemies. You will bring me whatever I ask.",
-                "m_picture": "",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Shadow_Shepherd_A_NPC.dds",
                 "m_soundFile": "",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1700209,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -368.898,
+                "m_cameraOffsetY": -1873.864,
+                "m_cameraOffsetZ": 160.0,
+                "m_pitch": 0.15,
+                "m_yaw": -0.923359,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
@@ -555,6 +1002,78 @@
       "m_goalType": "GOAL_TYPE_PERSONA",
       "m_personaName": "KR-Tutorial-Shadow-NPC-003_Persona",
       "m_usePatron": false
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 2125056932,
+      "m_goalUnderway": null,
+      "m_hyperlink": null,
+      "m_completeText": null,
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_goalRequirements": null,
+      "m_tallyCounter": {
+        "m_percentChance": 1.0,
+        "m_descriptor": "",
+        "m_descriptor2": "",
+        "m_count": 0,
+        "m_tallyResults": {
+          "m_results": []
+        }
+      },
+      "m_displayImage1": "GUI/NpcPortraits/Portrait_Mice_Summoner_A_NPC.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_dialogList": null,
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+      "m_locationName": "Moon Cliffs",
+      "m_goalName": "W18_TalkTo",
+      "m_goalTitle": "WizardQuestGoals_00000007",
+      "m_goalType": "GOAL_TYPE_PERSONA",
+      "m_personaName": "KR-MoonCliffs-NPC04_Persona",
+      "m_usePatron": false
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 478143595,
+      "m_goalUnderway": null,
+      "m_hyperlink": null,
+      "m_completeText": null,
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_goalRequirements": null,
+      "m_tallyCounter": {
+        "m_percentChance": 1.0,
+        "m_descriptor": "Your Pact",
+        "m_descriptor2": "",
+        "m_count": 1,
+        "m_tallyResults": {
+          "m_results": []
+        }
+      },
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Location_Universal.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_dialogList": null,
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+      "m_locationName": "Moon Cliffs",
+      "m_goalName": "W19_Form",
+      "m_goalTitle": "WizardQuestGoals_00000854",
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_zoneEntry": true,
+      "m_zoneTag": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+      "m_proximityTag": "",
+      "m_zoneExit": false
     },
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
@@ -587,7 +1106,7 @@
           "m_results": []
         }
       },
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Shadow_Trickster_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -608,30 +1127,28 @@
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
                 "m_requirements": null,
-                "m_dialog": "Hahaha! Oh, a Sorcerer seeks to blend their already hybrid spells with the forbidden magic? Sounds like a gas! Let's go!",
-                "m_picture": "",
-                "m_soundFile": "",
-                "m_action": "",
-                "m_dialogEvent": "",
-                "m_actorTemplateID": 1700215,
-                "m_cameraName": ""
-              },
-              {
-                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "KR-Tutorial-Shadow-NPC-009_Persona",
-                "m_nameOverride": "",
-                "m_nameSTKey": null,
-                "m_guiDisplay": "",
-                "m_maxTimeSeconds": 0,
-                "m_invisible": false,
-                "m_requirements": null,
                 "m_dialog": "And now you have signed a pact with me. Oh, what fun! But remember my price, it could be anything at any time. But I take it very seriously.",
-                "m_picture": "",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Shadow_Trickster_NPC.dds",
                 "m_soundFile": "",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1700215,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -404.596,
+                "m_cameraOffsetY": -2415.18,
+                "m_cameraOffsetZ": 160.0,
+                "m_pitch": 0.15,
+                "m_yaw": -0.085808,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
@@ -687,12 +1204,27 @@
                 "m_invisible": false,
                 "m_requirements": null,
                 "m_dialog": "You will not regret this pact, I promise you. And you can return here at any time to commune with your Shadow Creature and deepen your bond.",
-                "m_picture": "",
+                "m_picture": "GUI/NpcPortraits/Portrait_Mice_Summoner_A_NPC.dds",
                 "m_soundFile": "",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1700183,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 797.573,
+                "m_cameraOffsetY": 613.462,
+                "m_cameraOffsetZ": -12.381,
+                "m_pitch": 0.15,
+                "m_yaw": 1.530659,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -704,12 +1236,27 @@
                 "m_invisible": false,
                 "m_requirements": null,
                 "m_dialog": "The Shadow may seem bizarre, its creatures untrusting. But they need not consume you, so long as you mind the price of any spell.",
-                "m_picture": "",
+                "m_picture": "GUI/NpcPortraits/Portrait_Mice_Summoner_A_NPC.dds",
                 "m_soundFile": "",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1700183,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 797.573,
+                "m_cameraOffsetY": 613.462,
+                "m_cameraOffsetZ": -12.381,
+                "m_pitch": 0.15,
+                "m_yaw": 1.530659,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               },
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -721,12 +1268,59 @@
                 "m_invisible": false,
                 "m_requirements": null,
                 "m_dialog": "If you do, the Shadow will always be yours to control, and you will be able to shift easily from its darkness to the light.",
-                "m_picture": "",
+                "m_picture": "GUI/NpcPortraits/Portrait_Mice_Summoner_A_NPC.dds",
                 "m_soundFile": "",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1700183,
-                "m_cameraName": ""
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 797.573,
+                "m_cameraOffsetY": 613.462,
+                "m_cameraOffsetZ": -12.381,
+                "m_pitch": 0.15,
+                "m_yaw": 1.530659,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "KR-Tutorial-Shadow-NPC-001_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "Now... *clears throat*...",
+                "m_picture": "GUI/NpcPortraits/Portrait_Mice_Summoner_A_NPC.dds",
+                "m_soundFile": "",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1700183,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 797.573,
+                "m_cameraOffsetY": 613.462,
+                "m_cameraOffsetZ": -12.381,
+                "m_pitch": 0.15,
+                "m_yaw": 1.530659,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Khrysalis/Interiors/KR_Z02_MoonCliffs_Int01_01",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
               }
             ]
           }
@@ -774,16 +1368,241 @@
   "m_clientTags": [],
   "m_goalLogic": [
     {
-      "m_goalsAND": [],
-      "m_goalsOR": [
-        "1_FormYourPact_Storm",
-        "2_FormYourPact_Ice",
-        "3_FormYourPact_Life",
-        "4_FormYourPact_Fire",
-        "5_FormYourPact_Myth",
-        "6_FormYourPact_Death",
+      "m_goalsAND": [
+        "1_FormYourPact_Storm"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "2_FormYourPact_Ice"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 1
+    },
+    {
+      "m_goalsAND": [
+        "2_FormYourPact_Ice"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "3_FormYourPact_Life"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 1
+    },
+    {
+      "m_goalsAND": [
+        "3_FormYourPact_Life"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "4_FormYourPact_Fire"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 1
+    },
+    {
+      "m_goalsAND": [
+        "4_FormYourPact_Fire"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "W3_TalkTo"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 1
+    },
+    {
+      "m_goalsAND": [
+        "W3_TalkTo"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "W4_Form"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 1
+    },
+    {
+      "m_goalsAND": [
+        "W4_Form"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "W5_TalkTo"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 1
+    },
+    {
+      "m_goalsAND": [
+        "W5_TalkTo"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "W6_TalkTo"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 1
+    },
+    {
+      "m_goalsAND": [
+        "W6_TalkTo"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "W7_Form"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 1
+    },
+    {
+      "m_goalsAND": [
+        "W7_Form"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "W8_TalkTo"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 1
+    },
+    {
+      "m_goalsAND": [
+        "W8_TalkTo"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "W9_TalkTo"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 1
+    },
+    {
+      "m_goalsAND": [
+        "W9_TalkTo"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "W10_Form"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 1
+    },
+    {
+      "m_goalsAND": [
+        "W10_Form"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "5_FormYourPact_Myth"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 1
+    },
+    {
+      "m_goalsAND": [
+        "5_FormYourPact_Myth"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "W12_TalkTo"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 1
+    },
+    {
+      "m_goalsAND": [
+        "W12_TalkTo"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "W13_Form"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 1
+    },
+    {
+      "m_goalsAND": [
+        "W13_Form"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "W14_TalkTo"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 1
+    },
+    {
+      "m_goalsAND": [
+        "W14_TalkTo"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "W15_TalkTo"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 1
+    },
+    {
+      "m_goalsAND": [
+        "W15_TalkTo"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "W16_Form"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 1
+    },
+    {
+      "m_goalsAND": [
+        "W16_Form"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "6_FormYourPact_Death"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 1
+    },
+    {
+      "m_goalsAND": [
+        "6_FormYourPact_Death"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "W18_TalkTo"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 1
+    },
+    {
+      "m_goalsAND": [
+        "W18_TalkTo"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "W19_Form"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 1
+    },
+    {
+      "m_goalsAND": [
+        "W19_Form"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
         "7_FormYourPact_Balance"
       ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 1
+    },
+    {
+      "m_goalsAND": [
+        "7_FormYourPact_Balance"
+      ],
+      "m_goalsOR": [],
       "m_goalsToAdd": [
         "8_WizardQuestGoalsTalkNPC"
       ],
@@ -812,24 +1631,7 @@
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KR-Tutorial-Shadow-NPC-001_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": null,
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_requirements": null,
-            "m_dialog": "Now... *clears throat*...",
-            "m_picture": "",
-            "m_soundFile": "",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 1700183,
-            "m_cameraName": ""
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KR-Tutorial-Shadow-NPC-001_Persona",
+            "m_personaName": "KR-MoonCliffs-NPC04_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -837,33 +1639,33 @@
             "m_invisible": false,
             "m_requirements": null,
             "m_dialog": "After the pact is made, the Shadow will always be yours to call upon. As your relationship deepens, they can also teach you new spells and fusions.",
-            "m_picture": "",
+            "m_picture": "GUI/NpcPortraits/Portrait_Mice_Summoner_A_NPC.dds",
             "m_soundFile": "",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1700183,
+            "m_actorTemplateID": 1223183,
             "m_cameraName": ""
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KR-Tutorial-Shadow-NPC-001_Persona",
+            "m_personaName": "KR-MoonCliffs-NPC04_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "As for which creature to pact with, well each breed of creature offers advantages to the techniques of each Magical School. ",
-            "m_picture": "",
+            "m_dialog": "As for which creature to pact with, well each breed of creature offers advantages to the techniques of each Magical School.",
+            "m_picture": "GUI/NpcPortraits/Portrait_Mice_Summoner_A_NPC.dds",
             "m_soundFile": "",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1700183,
+            "m_actorTemplateID": 1223183,
             "m_cameraName": ""
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "KR-Tutorial-Shadow-NPC-001_Persona",
+            "m_personaName": "KR-MoonCliffs-NPC04_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
@@ -871,11 +1673,152 @@
             "m_invisible": false,
             "m_requirements": null,
             "m_dialog": "Listen... and one of them will call out to you.",
-            "m_picture": "",
+            "m_picture": "GUI/NpcPortraits/Portrait_Mice_Summoner_A_NPC.dds",
             "m_soundFile": "",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1700183,
+            "m_actorTemplateID": 1223183,
+            "m_cameraName": ""
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "KR-Tutorial-Shadow-NPC-004_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": null,
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_requirements": null,
+            "m_dialog": "Burn. In the dark, things still burn. Fire, the only light. And it consumes. Like Pyromancers. Bright lights of destruction.",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Shadow_Fiend_A_NPC.dds",
+            "m_soundFile": "",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 1700210,
+            "m_cameraName": ""
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "KR-Tutorial-Shadow-NPC-005_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": null,
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_requirements": null,
+            "m_dialog": "Thaumaturges defend. I can improve that. And expand it. A wall that falls can crush an army. We can be so much more than a shield.",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Tank_Sentinel_NPC.dds",
+            "m_soundFile": "",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 1700211,
+            "m_cameraName": ""
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "KR-Tutorial-Shadow-NPC-008_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": null,
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_requirements": null,
+            "m_dialog": "Hello, little Diviner, come to me, let me supercharge your already temperamental spells for even more... devastation.",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_DPS_Shrike_NPC.dds",
+            "m_soundFile": "",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 1700214,
+            "m_cameraName": ""
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "KR-Tutorial-Shadow-NPC-007_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": null,
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_requirements": null,
+            "m_dialog": "What is the birth of a dark star? Not a source of light, but maybe the blooming of a thought, a metaphysical impulse to inspire a Conjurer like you?",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Shadow_Nova_A_NPC.dds",
+            "m_soundFile": "",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 1700213,
+            "m_cameraName": ""
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "KR-Tutorial-Shadow-NPC-006_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": null,
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_requirements": null,
+            "m_dialog": "Night was created with the day, order is supported this way. Thus am I no scourge, embrace the Shadow, little Theurge.",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Healer_Seraph_NPC.dds",
+            "m_soundFile": "",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 1700212,
+            "m_cameraName": ""
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "KR-Tutorial-Shadow-NPC-003_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": null,
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_requirements": null,
+            "m_dialog": "Come, Necromancer. Learn more of the darkness you already embrace.",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Shadow_Shepherd_A_NPC.dds",
+            "m_soundFile": "",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 1700209,
+            "m_cameraName": ""
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "KR-Tutorial-Shadow-NPC-009_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": null,
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_requirements": null,
+            "m_dialog": "Hahaha! Oh, a Sorcerer seeks to blend their already hybrid spells with the forbidden magic? Sounds like a gas! Let's go!",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Shadow_Trickster_NPC.dds",
+            "m_soundFile": "",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 1700215,
+            "m_cameraName": ""
+          }
+        ]
+      },
+      {
+        "m_dialogTag": "Underway",
+        "m_dialogEntries": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "KR-Tutorial-Shadow-NPC-009_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": null,
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_requirements": null,
+            "m_dialog": "Hahaha! Oh, a Sorcerer seeks to blend their already hybrid spells with the forbidden magic? Sounds like a gas! Let's go!",
+            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Shadow_Trickster_NPC.dds",
+            "m_soundFile": "",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 1700215,
             "m_cameraName": ""
           }
         ]

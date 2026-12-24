@@ -2,21 +2,21 @@
   "$type": "Imcodec.ObjectProperty.TypeCache.QuestTemplate, Imcodec.ObjectProperty",
   "m_questName": "CL-DIST-C04-002",
   "m_questNameID": 0,
-  "m_questTitle": "Symbol Life",
+  "m_questTitle": "QuestTitle_00000157",
   "m_questInfo": "",
   "m_questPrep": "",
   "m_questUnderway": "",
   "m_questComplete": "",
   "m_startGoals": [
-    "1_WizardQuestGoalsTalkNPC"
+    "Goal"
   ],
   "m_goals": [
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
       "m_personaName": "CL-DIST-NPC02_Persona",
       "m_usePatron": false,
-      "m_goalName": "1_WizardQuestGoalsTalkNPC",
-      "m_goalNameID": 2559431,
+      "m_goalName": "Goal",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -35,19 +35,12 @@
           }
         ]
       },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "District of the Stars",
+      "m_locationName": "ZoneLocName_1161805",
       "m_displayImage1": "GUI/QuestButtons/Quest_CL_archivist.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_CL_The Archivist"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -56,7 +49,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -66,12 +59,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "I am the Archivist, a construct to aid research in the Astral Archive. How may I assist you?",
-                "m_picture": "GUI/QuestButtons/Quest_CL_archivist.dds",
+                "m_dialog": "WizQst3D8CB_00000003",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_CL|WorldData|Sound/Dialogue/Archivist_CEL_37.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 227131,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -133,12 +126,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "That symbol is catalogued within the Astral Archive. Please consult the Preceptor of Congruency for more information.",
-                "m_picture": "GUI/QuestButtons/Quest_CL_archivist.dds",
+                "m_dialog": "WizQst3D8CB_00000004",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_CL|WorldData|Sound/Dialogue/Archivist_CEL_38.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 227131,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -214,8 +207,8 @@
         "CL-StrangeDevice.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "2_WizardQuestGoalsUseItem",
-      "m_goalNameID": 572984775,
+      "m_goalName": "Goal 1",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_UseItem",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -240,19 +233,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Preceptor of Congruency",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst3D8CB_00000011",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "District of the Stars",
+      "m_locationName": "ZoneLocName_1161805",
       "m_displayImage1": "GUI/QuestButtons/Quest_CL_strange_pedestal_white.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "CL-StrangeDevice"
+        "CL-DIST-C04-002UseStrangeDevice",
+        "DDL_CL_Strange_Device"
       ],
       "m_genericEvents": [
         "CL-DIST-C04-002UseStrangeDevice"
@@ -271,11 +262,11 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
       "m_zoneEntry": false,
-      "m_zoneTag": "Celestia/Interiors/CL_Z03i2_District_of_the_Stars",
+      "m_zoneTag": "",
       "m_proximityTag": "Enter_VolumeCL-DIST-C04-002",
       "m_zoneExit": false,
-      "m_goalName": "3_WizardQuestGoalsExplore",
-      "m_goalNameID": 673648071,
+      "m_goalName": "Goal 4",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Explore",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -296,7 +287,7 @@
                   "m_nameOverride": "WizQst3D8CB_00000011",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQst3D8CB_00000007",
                   "m_picture": "GUI/QuestButtons/Quest_CL_strange_pedestal_white.dds",
@@ -315,11 +306,11 @@
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
+                  "m_bypassCameraOnReview": false,
                   "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -372,18 +363,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Hall of Congruencies",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst3D8CB_00000013",
         "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Hall of Congruencies",
+      "m_locationName": "ZoneLocName_1161805",
       "m_displayImage1": "GUI/QuestButtons/Quest_CL_strange_pedestal_white.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "DDL_CL_Strange_Device"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -399,11 +389,11 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
       "m_zoneEntry": false,
-      "m_zoneTag": "Celestia/Interiors/CL_Z03i2_District_of_the_Stars",
+      "m_zoneTag": "",
       "m_proximityTag": "Enter_CL-DIST-C03-002-Goal2",
       "m_zoneExit": false,
-      "m_goalName": "4_WizardQuestGoalsExplore",
-      "m_goalNameID": 606539207,
+      "m_goalName": "Goal 2",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Explore",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -424,7 +414,7 @@
                   "m_nameOverride": "WizQst3D8CB_00000014",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQst3D8CB_00000009",
                   "m_picture": "GUI/QuestButtons/Quest_CL_celestian_pedestal_03.dds",
@@ -443,11 +433,11 @@
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
+                  "m_bypassCameraOnReview": false,
                   "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -491,7 +481,7 @@
                   "m_nameOverride": "WizQst3D8CB_00000014",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQst3D8CB_00000010",
                   "m_picture": "GUI/QuestButtons/Quest_CL_celestian_pedestal_03.dds",
@@ -510,11 +500,11 @@
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
+                  "m_bypassCameraOnReview": false,
                   "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -567,18 +557,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Hall of Congruencies",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQst3D8CB_00000013",
         "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 0
       },
-      "m_locationName": "Hall of Congruencies",
+      "m_locationName": "ZoneLocName_1161805",
       "m_displayImage1": "GUI/QuestButtons/Quest_CL_celestian_pedestal_03.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "DDL_CL_Archival_Pedestal"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -595,28 +584,18 @@
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
       "m_personaName": "CL-DIST-NPC01_Persona",
       "m_usePatron": false,
-      "m_goalName": "5_WizardQuestGoalsTalkNPC",
-      "m_goalNameID": 640093639,
+      "m_goalName": "Goal 3",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "District of the Stars",
+      "m_locationName": "ZoneLocName_1161805",
       "m_displayImage1": "GUI/NpcPortraits/Art_Portrait_CL_Excavator02.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_CL_ThorntonLewis"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -625,7 +604,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -635,12 +614,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Did you learn what the symbol meant?",
-                "m_picture": "GUI/NpcPortraits/Art_Portrait_CL_Excavator02.dds",
+                "m_dialog": "WizQst3D8CB_00000005",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_CL|WorldData|Sound/Dialogue/ThorntonLewis_CEL_72.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 227117,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -712,7 +691,11 @@
     }
   ],
   "m_startResults": {
-    "m_results": []
+    "m_results": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ResAddMissionDoor, Imcodec.ObjectProperty"
+      }
+    ]
   },
   "m_endResults": {
     "m_results": [
@@ -723,78 +706,64 @@
       }
     ]
   },
-  "m_requirements": {
-    "m_requirements": [
-      {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ReqMagicLevel, Imcodec.ObjectProperty",
-        "m_magicSchool": "",
-        "m_numericValue": 48,
-        "m_operatorType": "OPERATOR_GREATER_THAN_EQ",
-        "m_applyNOT": false,
-        "m_operator": "ROP_AND"
-      }
-    ],
-    "m_applyNOT": false,
-    "m_operator": "ROP_AND"
-  },
   "m_prepAlways": false,
   "m_clientTags": [],
   "m_goalLogic": [
     {
       "m_goalsAND": [
-        "1_WizardQuestGoalsTalkNPC"
+        "Goal"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "2_WizardQuestGoalsUseItem"
+        "Goal 1"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "2_WizardQuestGoalsUseItem"
+        "Goal 1"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "3_WizardQuestGoalsExplore"
+        "Goal 4"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "3_WizardQuestGoalsExplore"
+        "Goal 4"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "4_WizardQuestGoalsExplore"
+        "Goal 2"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "4_WizardQuestGoalsExplore"
+        "Goal 2"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "5_WizardQuestGoalsTalkNPC"
+        "Goal 3"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "5_WizardQuestGoalsTalkNPC"
+        "Goal 3"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [],
       "m_completeQuest": true,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     }
   ],
-  "m_questLevel": 48,
+  "m_questLevel": 0,
   "m_questRepeat": 0,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
@@ -802,7 +771,7 @@
     "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
     "m_dialogs": [
       {
-        "m_dialogTag": "Prep",
+        "m_dialogTag": "Underway",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -812,12 +781,88 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "I\u2019m a bit confused about this symbol on the map. I\u2019m sure you drew it correctly, but for the life of me I don\u2019t know what it is!",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_CL_Excavator02.dds",
+            "m_dialog": "WizQst3D8CB_00000000",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_CL|WorldData|Sound/Dialogue/ThorntonLewis_CEL_71.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 0,
+            "m_cameraName": "",
+            "m_interpolationDuration": 0,
+            "m_cameraOffsetX": 0,
+            "m_cameraOffsetY": 0,
+            "m_cameraOffsetZ": 0,
+            "m_pitch": 0,
+            "m_yaw": 0,
+            "m_roll": 0,
+            "m_cameraShakeType": "",
+            "m_cameraShakeDuration": 0,
+            "m_cameraShakeAmplitude": 0,
+            "m_bypassCameraOnReview": false,
+            "m_cameraZoneName": "",
+            "m_duration": 0,
+            "m_delay": 0,
+            "m_cameraHidePlayers": 0,
+            "m_walkAwayNpcTemplateID": 0,
+            "m_walkAwayExitDirectionInDegrees": 0,
+            "m_walkAwayFadeTime": 0,
+            "m_walkAwayUseCurrentFacing": false,
+            "m_standInPlayerTag": "",
+            "m_fadeOutCamera": false,
+            "m_snapCameraToPlayerAtExit": false,
+            "m_secondaryCameraName": "",
+            "m_secondaryInterpolationDuration": 0,
+            "m_npcStandInList": [],
+            "m_dialogAnimationList": [],
+            "m_dialogTurningList": [],
+            "m_npcYawOffsetInDegrees": 0,
+            "m_allowPlayerToMove": false,
+            "m_soundEffectFile": "",
+            "m_musicFile": "",
+            "m_nonStackableMusic": false,
+            "m_nonRepeatableMusic": false,
+            "m_playMusicAtSFXVolume": false,
+            "m_soundEffectDelay": 0,
+            "m_musicDelay": 0,
+            "m_musicFadeTime": 0,
+            "m_dontReleaseCameraAtExit": false,
+            "m_disableBackButton": false,
+            "m_enableExitButton": false,
+            "m_cameraFadeType": "",
+            "m_cameraFadeTime": 0,
+            "m_idleAnimation": "",
+            "m_spamTime": 0,
+            "m_playSoundIfSpamming": false,
+            "m_playMusicIfSpamming": false,
+            "m_stopMusicFadeTime": 0,
+            "m_restartMusicFadeTime": 0,
+            "m_meetsRequirements": false,
+            "m_secondaryCameraInitalDelay": 0,
+            "m_displayButtonsOnTimedDialog": false
+          }
+        ],
+        "m_madlibs": [],
+        "m_dialogEvents": [],
+        "m_noAggroWhileDialogIsUp": false,
+        "m_noAggroNoDelay": false
+      },
+      {
+        "m_dialogTag": "QuestInfo",
+        "m_dialogEntries": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "CL-DIST-NPC01_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": "",
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_dialog": "WizQst3D8CB_00000001",
+            "m_picture": "",
             "m_soundFile": "|Sound_Dialogue_CL|WorldData|Sound/Dialogue/ThorntonLewis_CEL_69.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 227117,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -879,88 +924,12 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "Could you go to the Astral Archive and consult the Archivist. I\u2019m sure you\u2019ll get the answer there!",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_CL_Excavator02.dds",
+            "m_dialog": "WizQst3D8CB_00000002",
+            "m_picture": "",
             "m_soundFile": "|Sound_Dialogue_CL|WorldData|Sound/Dialogue/ThorntonLewis_CEL_70.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 227117,
-            "m_cameraName": "",
-            "m_interpolationDuration": 0,
-            "m_cameraOffsetX": 0,
-            "m_cameraOffsetY": 0,
-            "m_cameraOffsetZ": 0,
-            "m_pitch": 0,
-            "m_yaw": 0,
-            "m_roll": 0,
-            "m_cameraShakeType": "",
-            "m_cameraShakeDuration": 0,
-            "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
-            "m_cameraZoneName": "",
-            "m_duration": 0,
-            "m_delay": 0,
-            "m_cameraHidePlayers": 0,
-            "m_walkAwayNpcTemplateID": 0,
-            "m_walkAwayExitDirectionInDegrees": 0,
-            "m_walkAwayFadeTime": 0,
-            "m_walkAwayUseCurrentFacing": false,
-            "m_standInPlayerTag": "",
-            "m_fadeOutCamera": false,
-            "m_snapCameraToPlayerAtExit": false,
-            "m_secondaryCameraName": "",
-            "m_secondaryInterpolationDuration": 0,
-            "m_npcStandInList": [],
-            "m_dialogAnimationList": [],
-            "m_dialogTurningList": [],
-            "m_npcYawOffsetInDegrees": 0,
-            "m_allowPlayerToMove": false,
-            "m_soundEffectFile": "",
-            "m_musicFile": "",
-            "m_nonStackableMusic": false,
-            "m_nonRepeatableMusic": false,
-            "m_playMusicAtSFXVolume": false,
-            "m_soundEffectDelay": 0,
-            "m_musicDelay": 0,
-            "m_musicFadeTime": 0,
-            "m_dontReleaseCameraAtExit": false,
-            "m_disableBackButton": false,
-            "m_enableExitButton": false,
-            "m_cameraFadeType": "",
-            "m_cameraFadeTime": 0,
-            "m_idleAnimation": "",
-            "m_spamTime": 0,
-            "m_playSoundIfSpamming": false,
-            "m_playMusicIfSpamming": false,
-            "m_stopMusicFadeTime": 0,
-            "m_restartMusicFadeTime": 0,
-            "m_meetsRequirements": false,
-            "m_secondaryCameraInitalDelay": 0,
-            "m_displayButtonsOnTimedDialog": false
-          }
-        ],
-        "m_madlibs": [],
-        "m_dialogEvents": [],
-        "m_noAggroWhileDialogIsUp": false,
-        "m_noAggroNoDelay": false
-      },
-      {
-        "m_dialogTag": "Underway",
-        "m_dialogEntries": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "CL-DIST-NPC01_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": "",
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_dialog": "If you could go to the Astral Archive and consult the Archivist about this symbol... that\u2019d be grand!",
-            "m_picture": "GUI/NpcPortraits/Art_Portrait_CL_Excavator02.dds",
-            "m_soundFile": "|Sound_Dialogue_CL|WorldData|Sound/Dialogue/ThorntonLewis_CEL_71.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 227117,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,

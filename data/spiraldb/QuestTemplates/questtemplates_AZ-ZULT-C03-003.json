@@ -2,29 +2,116 @@
   "$type": "Imcodec.ObjectProperty.TypeCache.QuestTemplate, Imcodec.ObjectProperty",
   "m_questName": "AZ-ZULT-C03-003",
   "m_questNameID": 0,
-  "m_questTitle": "Lemon Scented",
+  "m_questTitle": "QuestTitle_00000947",
   "m_questInfo": "",
   "m_questPrep": "",
   "m_questUnderway": "",
   "m_questComplete": "",
   "m_startGoals": [
-    "1_WizardQuestGoals00000015"
+    "Goal"
   ],
   "m_goals": [
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
       "m_zoneEntry": false,
-      "m_zoneTag": "Azteca/AZ_Z05_ZultunDock",
+      "m_zoneTag": "",
       "m_proximityTag": "Enter_Activator Volume AZ-Z05-Charred Tower",
       "m_zoneExit": false,
-      "m_goalName": "1_WizardQuestGoals00000015",
-      "m_goalNameID": 2559431,
-      "m_goalTitle": "WizardQuestGoals_00000015",
+      "m_goalName": "Goal",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000164",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
       "m_completeResults": {
         "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
+            "m_dialogPrefix": "",
+            "m_activePersona": "",
+            "m_registryEntry": "",
+            "m_dialog": {
+              "m_dialogTag": "Hyperlink",
+              "m_dialogEntries": [
+                {
+                  "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                  "m_personaName": "",
+                  "m_nameOverride": "",
+                  "m_nameSTKey": "",
+                  "m_guiDisplay": "",
+                  "m_maxTimeSeconds": 0,
+                  "m_invisible": false,
+                  "m_dialog": "WizQstA8402_00000012",
+                  "m_picture": "GUI/QuestButtons/Art_Quest_AZ_Purple_EnergyWard.dds",
+                  "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/Narrator_AZT_56.mp3",
+                  "m_action": "",
+                  "m_dialogEvent": "",
+                  "m_actorTemplateID": 0,
+                  "m_cameraName": "",
+                  "m_interpolationDuration": 0,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
+                  "m_roll": 0,
+                  "m_cameraShakeType": "",
+                  "m_cameraShakeDuration": 0,
+                  "m_cameraShakeAmplitude": 0,
+                  "m_bypassCameraOnReview": false,
+                  "m_cameraZoneName": "",
+                  "m_duration": 0,
+                  "m_delay": 0,
+                  "m_cameraHidePlayers": 0,
+                  "m_walkAwayNpcTemplateID": 0,
+                  "m_walkAwayExitDirectionInDegrees": 0,
+                  "m_walkAwayFadeTime": 0,
+                  "m_walkAwayUseCurrentFacing": false,
+                  "m_standInPlayerTag": "",
+                  "m_fadeOutCamera": false,
+                  "m_snapCameraToPlayerAtExit": false,
+                  "m_secondaryCameraName": "",
+                  "m_secondaryInterpolationDuration": 0,
+                  "m_npcStandInList": [],
+                  "m_dialogAnimationList": [],
+                  "m_dialogTurningList": [],
+                  "m_npcYawOffsetInDegrees": 0,
+                  "m_allowPlayerToMove": false,
+                  "m_soundEffectFile": "",
+                  "m_musicFile": "",
+                  "m_nonStackableMusic": false,
+                  "m_nonRepeatableMusic": false,
+                  "m_playMusicAtSFXVolume": false,
+                  "m_soundEffectDelay": 0,
+                  "m_musicDelay": 0,
+                  "m_musicFadeTime": 0,
+                  "m_dontReleaseCameraAtExit": false,
+                  "m_disableBackButton": false,
+                  "m_enableExitButton": false,
+                  "m_cameraFadeType": "",
+                  "m_cameraFadeTime": 0,
+                  "m_idleAnimation": "",
+                  "m_spamTime": 0,
+                  "m_playSoundIfSpamming": false,
+                  "m_playMusicIfSpamming": false,
+                  "m_stopMusicFadeTime": 0,
+                  "m_restartMusicFadeTime": 0,
+                  "m_meetsRequirements": false,
+                  "m_secondaryCameraInitalDelay": 0,
+                  "m_displayButtonsOnTimedDialog": false
+                }
+              ],
+              "m_madlibs": [],
+              "m_dialogEvents": [],
+              "m_noAggroWhileDialogIsUp": false,
+              "m_noAggroNoDelay": false
+            },
+            "m_randomDialog": false,
+            "m_quest": "",
+            "m_broadcastToZone": false,
+            "m_displayInQuestList": false,
+            "m_oneShot": false
+          },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.ResAddDynaMod, Imcodec.ObjectProperty",
             "m_dynaModClientTag": "AZ-ZULTUN-WARD instance",
@@ -54,117 +141,25 @@
             "m_zoneName": "Azteca/AZ_Z05_ZultunDock",
             "m_bShowsObject": false,
             "m_persist": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
-            "m_dialogPrefix": "",
-            "m_activePersona": "",
-            "m_registryEntry": "",
-            "m_dialog": {
-              "m_dialogTag": "Hyperlink",
-              "m_dialogEntries": [
-                {
-                  "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "",
-                  "m_nameOverride": "",
-                  "m_nameSTKey": "",
-                  "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
-                  "m_invisible": false,
-                  "m_dialog": "WizQstA8402_00000012",
-                  "m_picture": "GUI/QuestButtons/Art_Quest_AZ_Purple_EnergyWard.dds",
-                  "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/Narrator_AZT_56.mp3",
-                  "m_action": "",
-                  "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
-                  "m_interpolationDuration": 1,
-                  "m_cameraOffsetX": -1337,
-                  "m_cameraOffsetY": 33.94055,
-                  "m_cameraOffsetZ": 481.5299,
-                  "m_pitch": 0.7380223,
-                  "m_yaw": -0.9147052,
-                  "m_roll": 0,
-                  "m_cameraShakeType": "",
-                  "m_cameraShakeDuration": 0,
-                  "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Azteca/AZ_Z05_ZultunDock",
-                  "m_duration": 0,
-                  "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
-                  "m_walkAwayNpcTemplateID": 0,
-                  "m_walkAwayExitDirectionInDegrees": 0,
-                  "m_walkAwayFadeTime": 0,
-                  "m_walkAwayUseCurrentFacing": false,
-                  "m_standInPlayerTag": "",
-                  "m_fadeOutCamera": false,
-                  "m_snapCameraToPlayerAtExit": false,
-                  "m_secondaryCameraName": "",
-                  "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [],
-                  "m_dialogAnimationList": [],
-                  "m_dialogTurningList": [],
-                  "m_npcYawOffsetInDegrees": 0,
-                  "m_allowPlayerToMove": false,
-                  "m_soundEffectFile": "",
-                  "m_musicFile": "",
-                  "m_nonStackableMusic": false,
-                  "m_nonRepeatableMusic": false,
-                  "m_playMusicAtSFXVolume": false,
-                  "m_soundEffectDelay": 0,
-                  "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
-                  "m_dontReleaseCameraAtExit": false,
-                  "m_disableBackButton": false,
-                  "m_enableExitButton": false,
-                  "m_cameraFadeType": "",
-                  "m_cameraFadeTime": 0,
-                  "m_idleAnimation": "",
-                  "m_spamTime": 0,
-                  "m_playSoundIfSpamming": false,
-                  "m_playMusicIfSpamming": false,
-                  "m_stopMusicFadeTime": 0,
-                  "m_restartMusicFadeTime": 0,
-                  "m_meetsRequirements": false,
-                  "m_secondaryCameraInitalDelay": 0,
-                  "m_displayButtonsOnTimedDialog": false
-                }
-              ],
-              "m_madlibs": [],
-              "m_dialogEvents": [],
-              "m_noAggroWhileDialogIsUp": false,
-              "m_noAggroNoDelay": false
-            },
-            "m_randomDialog": false,
-            "m_quest": "",
-            "m_broadcastToZone": false,
-            "m_displayInQuestList": false,
-            "m_oneShot": false
           }
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Ward",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQstA8402_00000013",
         "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "Zultun Dock",
+      "m_locationName": "ZoneLocName_689128",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_AZ_Purple_EnergyWard.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_AZ_ZD_Ward"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
       "m_destinationZone": "Azteca/AZ_Z05_ZultunDock",
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": []
-      },
       "m_goalType": "GOAL_TYPE_WAYPOINT",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
@@ -176,11 +171,11 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
       "m_zoneEntry": false,
-      "m_zoneTag": "Azteca/Interiors/AZ_Z05_CharredTower",
+      "m_zoneTag": "",
       "m_proximityTag": "Enter_YazarekTauntVol",
       "m_zoneExit": false,
-      "m_goalName": "2_WizardQuestGoalsExplore",
-      "m_goalNameID": 673648071,
+      "m_goalName": "Goal 4",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Explore",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -201,7 +196,7 @@
                   "m_nameOverride": "WizQstA8402_00000009",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQstA8402_00000008",
                   "m_picture": "GUI/NpcPortraits/Portrait_Shdweave_Warrior_E_MOB.dds",
@@ -209,22 +204,22 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
-                  "m_interpolationDuration": 1,
-                  "m_cameraOffsetX": -414.9306,
-                  "m_cameraOffsetY": 23.45387,
-                  "m_cameraOffsetZ": 104.0285,
-                  "m_pitch": -0.1962591,
-                  "m_yaw": -0.6189939,
+                  "m_cameraName": "",
+                  "m_interpolationDuration": 0,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Azteca/Interiors/AZ_Z05_CharredTower",
+                  "m_bypassCameraOnReview": false,
+                  "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
+                  "m_cameraHidePlayers": 0,
                   "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
                   "m_walkAwayFadeTime": 0,
@@ -246,7 +241,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -277,26 +272,21 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Charred Tower",
+        "m_percentChance": 100,
+        "m_descriptor": "WizQstA8402_00000014",
         "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "Charred Tower",
+      "m_locationName": "ZoneLocName_689160",
       "m_displayImage1": "GUI/QuestButtons/Location_AZ_Charred_Tower.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_AZ_ZD_CharredTower"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
       "m_destinationZone": "Azteca/Interiors/AZ_Z05_CharredTower",
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": []
-      },
       "m_goalType": "GOAL_TYPE_WAYPOINT",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
@@ -312,18 +302,14 @@
       ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL",
-      "m_goalName": "3_WizardQuestGoalsKill",
-      "m_goalNameID": 572984775,
+      "m_goalName": "Goal 1",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
       "m_completeResults": {
         "m_results": [
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
-            "m_secondsToWait": 1
-          },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.ResActorDialog, Imcodec.ObjectProperty",
             "m_dialogPrefix": "",
@@ -338,7 +324,7 @@
                   "m_nameOverride": "WizQstA8402_00000009",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
-                  "m_maxTimeSeconds": -1,
+                  "m_maxTimeSeconds": 0,
                   "m_invisible": false,
                   "m_dialog": "WizQstA8402_00000010",
                   "m_picture": "GUI/NpcPortraits/Portrait_Shdweave_Warrior_E_MOB.dds",
@@ -346,34 +332,32 @@
                   "m_action": "",
                   "m_dialogEvent": "",
                   "m_actorTemplateID": 0,
-                  "m_cameraName": "LOCATION",
-                  "m_interpolationDuration": 1,
-                  "m_cameraOffsetX": -414.9306,
-                  "m_cameraOffsetY": 23.45387,
-                  "m_cameraOffsetZ": 104.0285,
-                  "m_pitch": -0.1962591,
-                  "m_yaw": -0.6189939,
+                  "m_cameraName": "",
+                  "m_interpolationDuration": 0,
+                  "m_cameraOffsetX": 0,
+                  "m_cameraOffsetY": 0,
+                  "m_cameraOffsetZ": 0,
+                  "m_pitch": 0,
+                  "m_yaw": 0,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
                   "m_cameraShakeDuration": 0,
                   "m_cameraShakeAmplitude": 0,
-                  "m_bypassCameraOnReview": true,
-                  "m_cameraZoneName": "Azteca/Interiors/AZ_Z05_CharredTower",
+                  "m_bypassCameraOnReview": false,
+                  "m_cameraZoneName": "",
                   "m_duration": 0,
                   "m_delay": 0,
-                  "m_cameraHidePlayers": 1,
-                  "m_walkAwayNpcTemplateID": 1397282,
+                  "m_cameraHidePlayers": 0,
+                  "m_walkAwayNpcTemplateID": 0,
                   "m_walkAwayExitDirectionInDegrees": 0,
-                  "m_walkAwayFadeTime": 1,
-                  "m_walkAwayUseCurrentFacing": true,
+                  "m_walkAwayFadeTime": 0,
+                  "m_walkAwayUseCurrentFacing": false,
                   "m_standInPlayerTag": "",
                   "m_fadeOutCamera": false,
                   "m_snapCameraToPlayerAtExit": false,
                   "m_secondaryCameraName": "",
                   "m_secondaryInterpolationDuration": 0,
-                  "m_npcStandInList": [
-                    "AZ-Shdweave-Warrior-E_StandIn instance"
-                  ],
+                  "m_npcStandInList": [],
                   "m_dialogAnimationList": [],
                   "m_dialogTurningList": [],
                   "m_npcYawOffsetInDegrees": 0,
@@ -385,7 +369,7 @@
                   "m_playMusicAtSFXVolume": false,
                   "m_soundEffectDelay": 0,
                   "m_musicDelay": 0,
-                  "m_musicFadeTime": 3,
+                  "m_musicFadeTime": 0,
                   "m_dontReleaseCameraAtExit": false,
                   "m_disableBackButton": false,
                   "m_enableExitButton": false,
@@ -418,24 +402,19 @@
       "m_tallyCounter": {
         "m_percentChance": 100,
         "m_descriptor": "",
-        "m_descriptor2": "Yazarek Dream Prowler",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_descriptor2": "WizardMobs_00001410",
+        "m_count": 1
       },
-      "m_locationName": "Charred Tower",
+      "m_locationName": "ZoneLocName_00000128",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Shdweave_Warrior_E_MOB.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_AZ_ZD_DreamProwler"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
       "m_destinationZone": "Azteca/Interiors/AZ_Z05_CharredTower",
-      "m_dialogList": {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
-        "m_dialogs": []
-      },
       "m_goalType": "GOAL_TYPE_BOUNTY",
       "m_noQuestHelper": false,
       "m_petOnlyQuest": false,
@@ -447,15 +426,12 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "AZ-ZULTUN-GUARDS1.AdjRef",
-        "AZ-ZULTUN-GUARDS2.AdjRef",
-        "AZ-ZULTUN-GUARDS3.AdjRef",
-        "AZ-ZULTUN-GUARDS4.AdjRef"
+        "AZ-ZULTUN-GUARDS1.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "4_WizardQuestGoals00000006",
-      "m_goalNameID": 740756935,
-      "m_goalTitle": "WizardQuestGoals_00000006",
+      "m_goalName": "Goal 6",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000372",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
@@ -474,22 +450,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Imprisoned Guard",
+        "m_percentChance": 100,
+        "m_descriptor": "WizItems_00001892",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "Charred Tower",
+      "m_locationName": "ZoneLocName_689160",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_AZ_Spider_Web_Cage.dds",
       "m_displayImage2": "",
       "m_clientTags": [
         "AZ-ZULTUN-GUARDS1",
-        "AZ-ZULTUN-GUARDS2",
-        "AZ-ZULTUN-GUARDS3",
-        "AZ-ZULTUN-GUARDS4"
+        "Ddl_AZ_ZD_ImprisonedGuards"
       ],
       "m_genericEvents": [
         "AZ-ZULTUN-GUARDS1"
@@ -498,7 +469,7 @@
       "m_autoComplete": false,
       "m_destinationZone": "Azteca/Interiors/AZ_Z05_CharredTower",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_noQuestHelper": false,
+      "m_noQuestHelper": true,
       "m_petOnlyQuest": false,
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
@@ -508,15 +479,12 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "AZ-ZULTUN-GUARDS1.AdjRef",
-        "AZ-ZULTUN-GUARDS2.AdjRef",
-        "AZ-ZULTUN-GUARDS3.AdjRef",
-        "AZ-ZULTUN-GUARDS4.AdjRef"
+        "AZ-ZULTUN-GUARDS1.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "5_WizardQuestGoals00000006",
-      "m_goalNameID": 774311367,
-      "m_goalTitle": "WizardQuestGoals_00000006",
+      "m_goalName": "Goal 7",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000372",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
@@ -535,22 +503,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Imprisoned Guard",
+        "m_percentChance": 100,
+        "m_descriptor": "WizItems_00001892",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "Charred Tower",
+      "m_locationName": "ZoneLocName_689160",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_AZ_Spider_Web_Cage.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "AZ-ZULTUN-GUARDS1",
         "AZ-ZULTUN-GUARDS2",
-        "AZ-ZULTUN-GUARDS3",
-        "AZ-ZULTUN-GUARDS4"
+        "Ddl_AZ_ZD_ImprisonedGuards"
       ],
       "m_genericEvents": [
         "AZ-ZULTUN-GUARDS2"
@@ -559,7 +522,7 @@
       "m_autoComplete": false,
       "m_destinationZone": "Azteca/Interiors/AZ_Z05_CharredTower",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_noQuestHelper": false,
+      "m_noQuestHelper": true,
       "m_petOnlyQuest": false,
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
@@ -569,15 +532,12 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "AZ-ZULTUN-GUARDS1.AdjRef",
-        "AZ-ZULTUN-GUARDS2.AdjRef",
-        "AZ-ZULTUN-GUARDS3.AdjRef",
-        "AZ-ZULTUN-GUARDS4.AdjRef"
+        "AZ-ZULTUN-GUARDS1.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "6_WizardQuestGoals00000006",
-      "m_goalNameID": 707202503,
-      "m_goalTitle": "WizardQuestGoals_00000006",
+      "m_goalName": "Goal 5",
+      "m_goalNameID": 0,
+      "m_goalTitle": "WizardQuestGoals_00000084",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
@@ -596,22 +556,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Imprisoned Guard",
+        "m_percentChance": 100,
+        "m_descriptor": "WizItems_00001892",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "Charred Tower",
+      "m_locationName": "ZoneLocName_689160",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_AZ_Spider_Web_Cage.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "AZ-ZULTUN-GUARDS1",
-        "AZ-ZULTUN-GUARDS2",
         "AZ-ZULTUN-GUARDS3",
-        "AZ-ZULTUN-GUARDS4"
+        "Ddl_AZ_ZD_ImprisonedGuards"
       ],
       "m_genericEvents": [
         "AZ-ZULTUN-GUARDS3"
@@ -620,7 +575,7 @@
       "m_autoComplete": false,
       "m_destinationZone": "Azteca/Interiors/AZ_Z05_CharredTower",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_noQuestHelper": false,
+      "m_noQuestHelper": true,
       "m_petOnlyQuest": false,
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
@@ -630,14 +585,11 @@
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
       "m_itemAdjectives": [
-        "AZ-ZULTUN-GUARDS1.AdjRef",
-        "AZ-ZULTUN-GUARDS2.AdjRef",
-        "AZ-ZULTUN-GUARDS3.AdjRef",
-        "AZ-ZULTUN-GUARDS4.AdjRef"
+        "AZ-ZULTUN-GUARDS1.AdjRef"
       ],
       "m_itemTotal": 1,
-      "m_goalName": "7_WizardQuestGoals00000006",
-      "m_goalNameID": 606539207,
+      "m_goalName": "Goal 2",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_00000006",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -672,22 +624,17 @@
         ]
       },
       "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "Imprisoned Guard",
+        "m_percentChance": 100,
+        "m_descriptor": "WizItems_00001892",
         "m_descriptor2": "",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_count": 1
       },
-      "m_locationName": "Charred Tower",
+      "m_locationName": "ZoneLocName_00000128",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_AZ_Spider_Web_Cage.dds",
       "m_displayImage2": "",
       "m_clientTags": [
-        "AZ-ZULTUN-GUARDS1",
-        "AZ-ZULTUN-GUARDS2",
-        "AZ-ZULTUN-GUARDS3",
-        "AZ-ZULTUN-GUARDS4"
+        "AZ-ZULTUN-GUARDS4",
+        "Ddl_AZ_ZD_ImprisonedGuards"
       ],
       "m_genericEvents": [
         "AZ-ZULTUN-GUARDS4"
@@ -696,7 +643,7 @@
       "m_autoComplete": false,
       "m_destinationZone": "Azteca/Interiors/AZ_Z05_CharredTower",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_noQuestHelper": false,
+      "m_noQuestHelper": true,
       "m_petOnlyQuest": false,
       "m_hideGoalFloatyText": false,
       "m_hideGoal": false,
@@ -707,8 +654,8 @@
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
       "m_personaName": "AZ-ZULTUN-NPC01_Persona",
       "m_usePatron": false,
-      "m_goalName": "8_WizardQuestGoalsTalkNPC",
-      "m_goalNameID": 640093639,
+      "m_goalName": "Goal 3",
+      "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
@@ -757,19 +704,12 @@
           }
         ]
       },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Zultun Dock",
+      "m_locationName": "ZoneLocName_689128",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Jaguar_ShamanF_B_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Ddl_AZ_ZD_OnyxRainSun"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -778,7 +718,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -788,12 +728,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Hah! It sounds like a decisive victory for our side!",
-                "m_picture": "GUI/NpcPortraits/Portrait_Jaguar_ShamanF_B_NPC.dds",
+                "m_dialog": "WizQstA8402_00000011",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/OnyxRainSun_AZT_21.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 689136,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -864,9 +804,6 @@
       "m_behaviors": []
     }
   ],
-  "m_startResults": {
-    "m_results": []
-  },
   "m_endResults": {
     "m_results": [
       {
@@ -876,120 +813,82 @@
       }
     ]
   },
-  "m_requirements": {
-    "m_requirements": [
-      {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
-        "m_entryName": "Complete",
-        "m_displayName": "",
-        "m_isQuestRegistry": true,
-        "m_questName": "AZ-ZULT-C03-002",
-        "m_applyNOT": false,
-        "m_operator": "ROP_AND"
-      }
-    ],
-    "m_applyNOT": false,
-    "m_operator": "ROP_AND"
-  },
   "m_prepAlways": false,
   "m_clientTags": [],
   "m_goalLogic": [
     {
       "m_goalsAND": [
-        "1_WizardQuestGoals00000015"
+        "Goal"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "2_WizardQuestGoalsExplore"
+        "Goal 4"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "2_WizardQuestGoalsExplore"
+        "Goal 4",
+        "Goal"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "3_WizardQuestGoalsKill"
+        "Goal 1"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "3_WizardQuestGoalsKill"
+        "Goal 1"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "4_WizardQuestGoals00000006"
+        "Goal 6",
+        "Goal 7",
+        "Goal 5",
+        "Goal 2"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "4_WizardQuestGoals00000006"
+        "Goal 2",
+        "Goal 5",
+        "Goal 7",
+        "Goal 6",
+        "Goal 1",
+        "Goal 4",
+        "Goal"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "5_WizardQuestGoals00000006"
+        "Goal 3"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "5_WizardQuestGoals00000006"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "6_WizardQuestGoals00000006"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "6_WizardQuestGoals00000006"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "7_WizardQuestGoals00000006"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "7_WizardQuestGoals00000006"
-      ],
-      "m_goalsOR": [],
-      "m_goalsToAdd": [
-        "8_WizardQuestGoalsTalkNPC"
-      ],
-      "m_completeQuest": false,
-      "m_requiredORCount": 1
-    },
-    {
-      "m_goalsAND": [
-        "8_WizardQuestGoalsTalkNPC"
+        "Goal 3"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [],
       "m_completeQuest": true,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     }
   ],
-  "m_questLevel": 82,
-  "m_questRepeat": 0,
+  "m_questLevel": 1,
+  "m_questRepeat": 1,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
   "m_dialogList": {
     "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
     "m_dialogs": [
       {
-        "m_dialogTag": "Prep",
+        "m_dialogTag": "Underway",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -999,143 +898,9 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "There, I mixed up a potent Wash that will cleanse away the Ward.",
-            "m_picture": "GUI/NpcPortraits/Portrait_Jaguar_ShamanF_B_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/OnyxRainSun_AZT_18.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 689136,
-            "m_cameraName": "",
-            "m_interpolationDuration": 0,
-            "m_cameraOffsetX": 0,
-            "m_cameraOffsetY": 0,
-            "m_cameraOffsetZ": 0,
-            "m_pitch": 0,
-            "m_yaw": 0,
-            "m_roll": 0,
-            "m_cameraShakeType": "",
-            "m_cameraShakeDuration": 0,
-            "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
-            "m_cameraZoneName": "",
-            "m_duration": 0,
-            "m_delay": 0,
-            "m_cameraHidePlayers": 0,
-            "m_walkAwayNpcTemplateID": 0,
-            "m_walkAwayExitDirectionInDegrees": 0,
-            "m_walkAwayFadeTime": 0,
-            "m_walkAwayUseCurrentFacing": false,
-            "m_standInPlayerTag": "",
-            "m_fadeOutCamera": false,
-            "m_snapCameraToPlayerAtExit": false,
-            "m_secondaryCameraName": "",
-            "m_secondaryInterpolationDuration": 0,
-            "m_npcStandInList": [],
-            "m_dialogAnimationList": [],
-            "m_dialogTurningList": [],
-            "m_npcYawOffsetInDegrees": 0,
-            "m_allowPlayerToMove": false,
-            "m_soundEffectFile": "",
-            "m_musicFile": "",
-            "m_nonStackableMusic": false,
-            "m_nonRepeatableMusic": false,
-            "m_playMusicAtSFXVolume": false,
-            "m_soundEffectDelay": 0,
-            "m_musicDelay": 0,
-            "m_musicFadeTime": 0,
-            "m_dontReleaseCameraAtExit": false,
-            "m_disableBackButton": false,
-            "m_enableExitButton": false,
-            "m_cameraFadeType": "",
-            "m_cameraFadeTime": 0,
-            "m_idleAnimation": "",
-            "m_spamTime": 0,
-            "m_playSoundIfSpamming": false,
-            "m_playMusicIfSpamming": false,
-            "m_stopMusicFadeTime": 0,
-            "m_restartMusicFadeTime": 0,
-            "m_meetsRequirements": false,
-            "m_secondaryCameraInitalDelay": 0,
-            "m_displayButtonsOnTimedDialog": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "AZ-ZULTUN-NPC01_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": "",
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_dialog": "Here is some wash from the Jar. Use it to open the Charred Tower. Once inside, defeat the Shadow Queen\u0027s servant and free Chantico\u0027s men.",
-            "m_picture": "GUI/NpcPortraits/Portrait_Jaguar_ShamanF_B_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/OnyxRainSun_AZT_19.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 689136,
-            "m_cameraName": "",
-            "m_interpolationDuration": 0,
-            "m_cameraOffsetX": 0,
-            "m_cameraOffsetY": 0,
-            "m_cameraOffsetZ": 0,
-            "m_pitch": 0,
-            "m_yaw": 0,
-            "m_roll": 0,
-            "m_cameraShakeType": "",
-            "m_cameraShakeDuration": 0,
-            "m_cameraShakeAmplitude": 0,
-            "m_bypassCameraOnReview": false,
-            "m_cameraZoneName": "",
-            "m_duration": 0,
-            "m_delay": 0,
-            "m_cameraHidePlayers": 0,
-            "m_walkAwayNpcTemplateID": 0,
-            "m_walkAwayExitDirectionInDegrees": 0,
-            "m_walkAwayFadeTime": 0,
-            "m_walkAwayUseCurrentFacing": false,
-            "m_standInPlayerTag": "",
-            "m_fadeOutCamera": false,
-            "m_snapCameraToPlayerAtExit": false,
-            "m_secondaryCameraName": "",
-            "m_secondaryInterpolationDuration": 0,
-            "m_npcStandInList": [],
-            "m_dialogAnimationList": [],
-            "m_dialogTurningList": [],
-            "m_npcYawOffsetInDegrees": 0,
-            "m_allowPlayerToMove": false,
-            "m_soundEffectFile": "",
-            "m_musicFile": "",
-            "m_nonStackableMusic": false,
-            "m_nonRepeatableMusic": false,
-            "m_playMusicAtSFXVolume": false,
-            "m_soundEffectDelay": 0,
-            "m_musicDelay": 0,
-            "m_musicFadeTime": 0,
-            "m_dontReleaseCameraAtExit": false,
-            "m_disableBackButton": false,
-            "m_enableExitButton": false,
-            "m_cameraFadeType": "",
-            "m_cameraFadeTime": 0,
-            "m_idleAnimation": "",
-            "m_spamTime": 0,
-            "m_playSoundIfSpamming": false,
-            "m_playMusicIfSpamming": false,
-            "m_stopMusicFadeTime": 0,
-            "m_restartMusicFadeTime": 0,
-            "m_meetsRequirements": false,
-            "m_secondaryCameraInitalDelay": 0,
-            "m_displayButtonsOnTimedDialog": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "",
-            "m_nameOverride": "",
-            "m_nameSTKey": "",
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_dialog": "\u003CITALICS\u003EThe Wash that Onyx Rain-Sun made smells crisp, sweet, sharp, and has a citrus note. \u003C/ITALICS\u003E",
-            "m_picture": "GUI/QuestButtons/Art_Quest_AZ_Jar_of_Five_Suns.dds",
-            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/Narrator_AZT_55.mp3",
+            "m_dialog": "WizQstA8402_00000003",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/OnyxRainSun_AZT_20.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 0,
@@ -1199,7 +964,7 @@
         "m_noAggroNoDelay": false
       },
       {
-        "m_dialogTag": "Underway",
+        "m_dialogTag": "QuestInfo",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -1209,12 +974,146 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "Use the Wash to get into the Charred Tower! I\u0027m sure you can defeat the Shadow Queen\u0027s servant and free Chantico\u0027s men.",
-            "m_picture": "GUI/NpcPortraits/Portrait_Jaguar_ShamanF_B_NPC.dds",
-            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/OnyxRainSun_AZT_20.mp3",
+            "m_dialog": "WizQstA8402_00000004",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/OnyxRainSun_AZT_18.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 689136,
+            "m_actorTemplateID": 0,
+            "m_cameraName": "",
+            "m_interpolationDuration": 0,
+            "m_cameraOffsetX": 0,
+            "m_cameraOffsetY": 0,
+            "m_cameraOffsetZ": 0,
+            "m_pitch": 0,
+            "m_yaw": 0,
+            "m_roll": 0,
+            "m_cameraShakeType": "",
+            "m_cameraShakeDuration": 0,
+            "m_cameraShakeAmplitude": 0,
+            "m_bypassCameraOnReview": false,
+            "m_cameraZoneName": "",
+            "m_duration": 0,
+            "m_delay": 0,
+            "m_cameraHidePlayers": 0,
+            "m_walkAwayNpcTemplateID": 0,
+            "m_walkAwayExitDirectionInDegrees": 0,
+            "m_walkAwayFadeTime": 0,
+            "m_walkAwayUseCurrentFacing": false,
+            "m_standInPlayerTag": "",
+            "m_fadeOutCamera": false,
+            "m_snapCameraToPlayerAtExit": false,
+            "m_secondaryCameraName": "",
+            "m_secondaryInterpolationDuration": 0,
+            "m_npcStandInList": [],
+            "m_dialogAnimationList": [],
+            "m_dialogTurningList": [],
+            "m_npcYawOffsetInDegrees": 0,
+            "m_allowPlayerToMove": false,
+            "m_soundEffectFile": "",
+            "m_musicFile": "",
+            "m_nonStackableMusic": false,
+            "m_nonRepeatableMusic": false,
+            "m_playMusicAtSFXVolume": false,
+            "m_soundEffectDelay": 0,
+            "m_musicDelay": 0,
+            "m_musicFadeTime": 0,
+            "m_dontReleaseCameraAtExit": false,
+            "m_disableBackButton": false,
+            "m_enableExitButton": false,
+            "m_cameraFadeType": "",
+            "m_cameraFadeTime": 0,
+            "m_idleAnimation": "",
+            "m_spamTime": 0,
+            "m_playSoundIfSpamming": false,
+            "m_playMusicIfSpamming": false,
+            "m_stopMusicFadeTime": 0,
+            "m_restartMusicFadeTime": 0,
+            "m_meetsRequirements": false,
+            "m_secondaryCameraInitalDelay": 0,
+            "m_displayButtonsOnTimedDialog": false
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "AZ-ZULTUN-NPC01_Persona",
+            "m_nameOverride": "",
+            "m_nameSTKey": "",
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_dialog": "WizQstA8402_00000005",
+            "m_picture": "",
+            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/OnyxRainSun_AZT_19.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 0,
+            "m_cameraName": "",
+            "m_interpolationDuration": 0,
+            "m_cameraOffsetX": 0,
+            "m_cameraOffsetY": 0,
+            "m_cameraOffsetZ": 0,
+            "m_pitch": 0,
+            "m_yaw": 0,
+            "m_roll": 0,
+            "m_cameraShakeType": "",
+            "m_cameraShakeDuration": 0,
+            "m_cameraShakeAmplitude": 0,
+            "m_bypassCameraOnReview": false,
+            "m_cameraZoneName": "",
+            "m_duration": 0,
+            "m_delay": 0,
+            "m_cameraHidePlayers": 0,
+            "m_walkAwayNpcTemplateID": 0,
+            "m_walkAwayExitDirectionInDegrees": 0,
+            "m_walkAwayFadeTime": 0,
+            "m_walkAwayUseCurrentFacing": false,
+            "m_standInPlayerTag": "",
+            "m_fadeOutCamera": false,
+            "m_snapCameraToPlayerAtExit": false,
+            "m_secondaryCameraName": "",
+            "m_secondaryInterpolationDuration": 0,
+            "m_npcStandInList": [],
+            "m_dialogAnimationList": [],
+            "m_dialogTurningList": [],
+            "m_npcYawOffsetInDegrees": 0,
+            "m_allowPlayerToMove": false,
+            "m_soundEffectFile": "",
+            "m_musicFile": "",
+            "m_nonStackableMusic": false,
+            "m_nonRepeatableMusic": false,
+            "m_playMusicAtSFXVolume": false,
+            "m_soundEffectDelay": 0,
+            "m_musicDelay": 0,
+            "m_musicFadeTime": 0,
+            "m_dontReleaseCameraAtExit": false,
+            "m_disableBackButton": false,
+            "m_enableExitButton": false,
+            "m_cameraFadeType": "",
+            "m_cameraFadeTime": 0,
+            "m_idleAnimation": "",
+            "m_spamTime": 0,
+            "m_playSoundIfSpamming": false,
+            "m_playMusicIfSpamming": false,
+            "m_stopMusicFadeTime": 0,
+            "m_restartMusicFadeTime": 0,
+            "m_meetsRequirements": false,
+            "m_secondaryCameraInitalDelay": 0,
+            "m_displayButtonsOnTimedDialog": false
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+            "m_personaName": "",
+            "m_nameOverride": "",
+            "m_nameSTKey": "",
+            "m_guiDisplay": "",
+            "m_maxTimeSeconds": 0,
+            "m_invisible": false,
+            "m_dialog": "WizQstA8402_00000006",
+            "m_picture": "GUI/QuestButtons/Art_Quest_AZ_Jar_of_Five_Suns.dds",
+            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/Narrator_AZT_55.mp3",
+            "m_action": "",
+            "m_dialogEvent": "",
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,

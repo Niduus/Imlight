@@ -1,0 +1,158 @@
+[
+  {
+    "ZoneName": "Novus/NV_Z01_Conatus",
+    "Teleports": [
+      {
+        "TriggerName": "NV-LeyLineDoor_To_NVic",
+        "Teleport": {
+          "m_destinationLoc": "Start",
+          "m_destinationZone": "Novus/NV_Z04_NewVicorgia",
+          "m_exitTeleporter": 0,
+          "m_teleporterTag": 0,
+          "m_teleportType": "TELEPORT_STATIC",
+          "m_transitionID": 0
+        }
+      },
+      {
+        "TriggerName": "NV-LeyLineDoor_To_PNVoP",
+        "Teleport": {
+          "m_destinationLoc": "Start",
+          "m_destinationZone": "Novus/NV_Z03_PuertoNuovo_VA",
+          "m_exitTeleporter": 0,
+          "m_teleporterTag": 0,
+          "m_teleportType": "TELEPORT_STATIC",
+          "m_transitionID": 0
+        }
+      },
+      {
+        "TriggerName": "NV-LeyLineDoor_To_LVR",
+        "Teleport": {
+          "m_destinationLoc": "Start",
+          "m_destinationZone": "Novus/NV_Z05_LaVilleRose",
+          "m_exitTeleporter": 0,
+          "m_teleporterTag": 0,
+          "m_teleportType": "TELEPORT_STATIC",
+          "m_transitionID": 0
+        }
+      },
+      {
+        "TriggerName": "NV-LeyLineDoor_to_SoH",
+        "Teleport": {
+          "m_destinationLoc": "Start",
+          "m_destinationZone": "Novus/NV_Z02_StoneOfHeaven",
+          "m_exitTeleporter": 0,
+          "m_teleporterTag": 0,
+          "m_teleportType": "TELEPORT_STATIC",
+          "m_transitionID": 0
+        }
+      },
+      {
+        "TriggerName": "NV-LeyLineDoor_To_Estate",
+        "Teleport": {
+          "m_destinationLoc": "Target_From_Conatus",
+          "m_destinationZone": "Novus/NV_Z08_DaseinEstate",
+          "m_exitTeleporter": 0,
+          "m_teleporterTag": 0,
+          "m_teleportType": "TELEPORT_STATIC",
+          "m_transitionID": 0
+        }
+      }
+    ]
+  },
+  {
+    "ZoneName": "Novus/NV_Z04_NewVicorgia",
+    "Teleports": [
+      {
+        "TriggerName": "NV-LeyLineDoor_NewVic",
+        "Teleport": {
+          "m_destinationLoc": "From_NewVicorgia",
+          "m_destinationZone": "Novus/NV_Z01_Conatus",
+          "m_exitTeleporter": 0,
+          "m_teleporterTag": 0,
+          "m_teleportType": "TELEPORT_STATIC",
+          "m_transitionID": 0
+        }
+      }
+    ]
+  },
+  {
+    "ZoneName": "Novus/NV_Z03_PuertoNuovo_VA",
+    "Teleports": [
+      {
+        "TriggerName": "NV-LeyLine_01",
+        "Teleport": {
+          "m_destinationLoc": "From_PuertoNuovo",
+          "m_destinationZone": "Novus/NV_Z01_Conatus",
+          "m_exitTeleporter": 0,
+          "m_teleporterTag": 0,
+          "m_teleportType": "TELEPORT_STATIC",
+          "m_transitionID": 0
+        }
+      }
+    ]
+  },
+  {
+    "ZoneName": "Novus/NV_Z05_LaVilleRose",
+    "Teleports": [
+      {
+        "TriggerName": "NV-LeyLineDoor_LVR",
+        "Teleport": {
+          "m_destinationLoc": "From_LaVilleRose",
+          "m_destinationZone": "Novus/NV_Z01_Conatus",
+          "m_exitTeleporter": 0,
+          "m_teleporterTag": 0,
+          "m_teleportType": "TELEPORT_STATIC",
+          "m_transitionID": 0
+        }
+      }
+    ]
+  },
+  {
+    "ZoneName": "Novus/NV_Z02_StoneOfHeaven",
+    "Teleports": [
+      {
+        "TriggerName": "NV-LeyLineDoor_SoH",
+        "Teleport": {
+          "m_destinationLoc": "From_StoneOfHeaven",
+          "m_destinationZone": "Novus/NV_Z01_Conatus",
+          "m_exitTeleporter": 0,
+          "m_teleporterTag": 0,
+          "m_teleportType": "TELEPORT_STATIC",
+          "m_transitionID": 0
+        }
+      }
+    ]
+  },
+  {
+    "ZoneName": "Novus/NV_Z08_DaseinEstate",
+    "Teleports": [
+      {
+        "TriggerName": "NV-LeyLineDoor_Estate_2_Con",
+        "Teleport": {
+          "m_destinationLoc": "Target_From_DaseinEstate",
+          "m_destinationZone": "Novus/NV_Z01_Conatus",
+          "m_exitTeleporter": 0,
+          "m_teleporterTag": 0,
+          "m_teleportType": "TELEPORT_STATIC",
+          "m_transitionID": 0
+        }
+      }
+    ]
+  },
+  {
+    "ZoneName": "Novus/Interiors/NV_Z03_ContestedShard",
+    "Teleports": [
+      {
+        "TriggerName": "NV-LeyLine_ContestedShard",
+        "Teleport": {
+          "m_destinationLoc": "Target_From_ContestedShard",
+          "m_destinationZone": "Novus/NV_Z03_PuertoNuovo_VA",
+          "m_exitTeleporter": 0,
+          "m_teleporterTag": 0,
+          "m_teleportType": "TELEPORT_STATIC",
+          "m_transitionID": 0
+        }
+      }
+    ]
+  }
+]

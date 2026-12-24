@@ -2,7 +2,7 @@
   "$type": "Imcodec.ObjectProperty.TypeCache.QuestTemplate, Imcodec.ObjectProperty",
   "m_questName": "WC-midMR-MAIN-002",
   "m_questNameID": 0,
-  "m_questTitle": "Darkkettle\u0027s Dark Business",
+  "m_questTitle": "Darkkettle's Dark Business",
   "m_questInfo": "",
   "m_questPrep": "",
   "m_questUnderway": "",
@@ -118,7 +118,7 @@
       },
       "m_tallyCounter": {
         "m_percentChance": 1,
-        "m_descriptor": "Gretta Darkkettle\u0027s House",
+        "m_descriptor": "Gretta Darkkettle's House",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
@@ -1713,7 +1713,7 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "Hmm. She lives on Firecat Alley and has the initials \u0022G\u0022 and \u0022D\u0022... Aha! Of course! It makes perfect sense - Gretta Darkkettle.",
+            "m_dialog": "Hmm. She lives on Firecat Alley and has the initials \"G\" and \"D\"... Aha! Of course! It makes perfect sense - Gretta Darkkettle.",
             "m_picture": "",
             "m_soundFile": "|Sound_Dialogue_MIR|WorldData|Sound/Dialogue/MerleAmbrose_MIR_23.mp3",
             "m_action": "",

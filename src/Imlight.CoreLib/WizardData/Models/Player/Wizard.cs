@@ -93,6 +93,9 @@ public class Wizard {
     public List<UsedQuestLook> UsedQuestLooks { get; set; } = [];
     // The tutorial tips this wizard read; the game shows them no more (Game/Quests/TutorialTipGate).
     public List<uint> TutorialTipsRead { get; set; } = [];
+    // The tutorial stage reached (Game/Services/TutorialService): echoed back in MSG_TUTORIALS on attach so a
+    // relogin mid-tutorial resumes the client's script at this stage instead of restarting it from stage 0.
+    public int TutorialStage { get; set; }
     // Badges earned by older fork builds. BadgeService moves them into BadgeBehavior at login.
     public List<uint> Badges { get; set; } = [];
     // The Monstrology tome: the Animus kept for each monster (its tome template id), see Game/Monstrology.
@@ -2982,10 +2985,11 @@ public class Wizard {
                 continue;
             }
 
-            // Remove completed quests. A quest the Quest Editor made repeatable keeps its "Complete" mark while a new
-            // run is under way, so that run stays.
+            // Remove completed quests. A quest the Quest Editor made repeatable, and an encounter run again in a fresh
+            // dungeon copy, keep their "Complete" mark while a new run is under way, so that run stays.
             if (QuestBehavior.HasCompletedQuest(quest.QuestName)
-                && !Imlight.CoreLib.Game.Quests.QuestOptions.IsRepeatable(quest.QuestName)) {
+                && !Imlight.CoreLib.Game.Quests.QuestOptions.IsRepeatable(quest.QuestName)
+                && QuestTemplateCollection.GetQuestByName(quest.QuestName) is not EncounterTemplate) {
                 QuestBehavior.CurrentQuestInstances.Remove(quest);
                 QuestInstanceCollection.RemoveQuestInstance(CharId, quest.QuestName);
 

@@ -150,7 +150,7 @@ internal static class MinimapIndex {
             return new Mark(SIGIL, string.IsNullOrWhiteSpace(where) ? "Sigil" : where.Trim(), id, adjectives, entity.ActiveGameObject, 0) { To = sigil.DestinationZoneName };
         }
 
-        if (entity.GetComponentOfType<InteractDoorTeleportComponent>() is { } door) {
+        if (entity.GetComponentOfType<InteractDoorTeleportComponent>() is { RideOnly: false } door) {
             var to = door.DestinationZone();
 
             return new Mark(DOOR, to.Length == 0 ? "Door" : "To " + World.ZoneNames.Shown(to), id, adjectives, entity.ActiveGameObject, 0) {

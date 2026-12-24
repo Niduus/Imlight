@@ -29,9 +29,12 @@ internal sealed partial class ZoneTriggerSupervisor {
     // Spawners that start switched off and that no trigger of this room switches on (read once when the room loads).
     private readonly List<SpawnObject> _sleepingSpawners = [];
     private readonly HashSet<ulong> _sleepingSpawnersWoken = [];
+    // Creatures a spawner of this room already brings out from the start, or when a trigger switches it on.
+    private readonly HashSet<ulong> _awakeCreatures = [];
 
     private void NoteSleepingSpawners(IEnumerable<SpawnObject> spawners, IEnumerable<Trigger> triggers) {
         _sleepingSpawners.Clear();
+        _awakeCreatures.Clear();
         try {
             var switchedOnByTriggers = new HashSet<ulong>();
             var switchedOffByTriggers = new HashSet<ulong>();
@@ -47,9 +50,21 @@ internal sealed partial class ZoneTriggerSupervisor {
 
             Zone.SpawnersSwitchedOffByTriggers = switchedOffByTriggers;
 
+            // A spawner a trigger spawns from when a monster is killed is a reinforcement, the room's to bring out: the
+            // Wellspring keeps Spawn_PrivateEye2_03 and _04 back and its MobDeath trigger spawns them (m_activate off) as
+            // the fight goes on. Woken from the start, each room stood twice as full.
+            var spawnedByTriggers = new HashSet<ulong>(switchedOnByTriggers);
+            foreach (var spawn in (triggers ?? []).Where(t => t?.m_results?.m_results is not null
+                         && (t.m_fireEvents ?? []).Any(e => string.Equals((string) e, "Monster_Killed", StringComparison.OrdinalIgnoreCase)))
+                         .SelectMany(t => t.m_results.m_results).OfType<ResSpawn>()) {
+                spawnedByTriggers.Add((ulong) spawn.m_spawnID);
+            }
             foreach (var spawner in spawners ?? []) {
-                if (spawner is { m_active: false, m_spawnList.Count: > 0 } && !switchedOnByTriggers.Contains(spawner.m_id.Full)) {
+                if (spawner is { m_active: false, m_spawnList.Count: > 0 } && !spawnedByTriggers.Contains(spawner.m_id.Full)) {
                     _sleepingSpawners.Add(spawner);
+                }
+                else if (spawner?.m_spawnList is { } list && (spawner.m_active || switchedOnByTriggers.Contains(spawner.m_id.Full))) {
+                    _awakeCreatures.UnionWith(list.Select(i => i?.m_objectInfo?.m_templateID.Full ?? 0).Where(t => t != 0));
                 }
             }
         }
@@ -87,7 +102,9 @@ internal sealed partial class ZoneTriggerSupervisor {
 
                 var templates = spawner.m_spawnList.Select(i => i?.m_objectInfo?.m_templateID.Full ?? 0).Where(t => t != 0).ToList();
                 var step = steps.FirstOrDefault(s => templates.Any(t => CreatureCounts(s.Goal, t)));
-                if (step.Goal is null) {
+                // The room brings this creature out already: Dundara's Tunnel's Boss and Minion spawners do its Kangaroo
+                // Bushwhackers, and its switched-off "Pop" spawners woken too stood six in one room (MoMi, 2026-12-09).
+                if (step.Goal is null || CopyOfWokenSpawner(spawner, templates) || templates.All(_awakeCreatures.Contains)) {
                     continue;
                 }
 
@@ -112,6 +129,17 @@ internal sealed partial class ZoneTriggerSupervisor {
         catch (Exception ex) {
             Logger.Warning("Zone {0}: the check for switched-off boss spawners failed: {1}", Logger.Args(Zone.ZonePath, ex.Message));
         }
+    }
+
+    // A spawner that copies one already switched on (same name but a last "_C", same creatures) stays off: Café Melee keeps
+    // Brain Freeze at "Spawn point-Pop1" for its encounter and at "Spawn point-Pop1_C" for Table Flip, and a wizard on
+    // both met four instead of two. One kill counts for both steps.
+    private bool CopyOfWokenSpawner(SpawnObject spawner, List<ulong> templates) {
+        static string Base(string name) => System.Text.RegularExpressions.Regex.Replace(name ?? "", @"_[A-Za-z]$", "");
+        var own = Base((string) spawner.m_name);
+        return _sleepingSpawners.Any(other => other != spawner && _sleepingSpawnersWoken.Contains(other.m_id.Full)
+            && string.Equals(Base((string) other.m_name), own, StringComparison.OrdinalIgnoreCase)
+            && other.m_spawnList.Select(i => i?.m_objectInfo?.m_templateID.Full ?? 0).Where(t => t != 0).ToHashSet().SetEquals(templates));
     }
 
     // The wizard's started, unfinished "defeat" steps, wherever they say they happen (many name no area).

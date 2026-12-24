@@ -1,0 +1,4 @@
+Fixed: No school rank badge after the first quest
+New wizards never got their school rank badge, such as Thaumaturge for Ice or Pyromancer for Fire, which the real game gives on reaching level 2 with the first quest. The server only checked the one badge the game files mark to check on their own, so about 370 badges that are earned by their own rules never came: the school ranks, finishing a street or a world, the library and explorer badges, learning every spell of a school, and more. They are now checked when a quest ends, on level up and at login, so wizards who already earned them get them the next time they log in.
+Where: the Badges page of the character window, every world.
+Test: make a new wizard and finish the first quest; the school rank badge appears. Log in an older wizard; badges for streets and worlds already finished appear.

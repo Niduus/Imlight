@@ -107,11 +107,38 @@
   "Ahmarra/Interiors/AH_Z10I13_LegionOfTheDeep_Hard": [
     "AH-DARK-ADV-ENC-005"
   ],
+  "Aquila/AQ_Z01_MountOlympus": [
+    "AQ-OLYM-C01-001"
+  ],
+  "Aquila/AQ_Z01_MountOlympus_Hard": [
+    "AQ-OLYM-C01-001_Hard"
+  ],
+  "Aquila/AQ_Z02_Atlantea": [
+    "AQ-ATLAN-C01-001"
+  ],
+  "Aquila/AQ_Z02_Atlantea_Hard": [
+    "AQ-ATLAN-C01-001_Hard"
+  ],
+  "Aquila/AQ_Z03_Tartarus": [
+    "AQ-TART-C01-001"
+  ],
+  "Aquila/AQ_Z03_Tartarus_Hard": [
+    "AQ-TART-C01-001_Hard"
+  ],
+  "Aquila/Interiors/AQ_Z02_PirateShip": [
+    "AQ-GARD-C07-001"
+  ],
+  "Aquila/Interiors/AQ_Z02_PirateShip_Hard": [
+    "AQ-GARD-C07-001_Hard"
+  ],
   "Arcanum/Interiors/AR_Z01_CursedRepository": [
     "AR-PreDM-ENC-004"
   ],
   "Arcanum/Interiors/AR_Z01_DeadArchive": [
     "AR-PreLM-ENC-001"
+  ],
+  "Arcanum/Interiors/AR_Z02_EnergyCorridor": [
+    "AR-PreDM-ENC-002"
   ],
   "Arcanum/Interiors/AR_Z02_PowerCore": [
     "AR-PreDM-ENC-001"
@@ -176,6 +203,9 @@
   "Azteca/Interiors/AZ_Z04_PyramidStormEye_Room01": [
     "AZ-SWAMP-C09-001"
   ],
+  "Azteca/Interiors/AZ_Z08_PyramidMotherMoon_Room01": [
+    "AZ-PITCH-C06-001"
+  ],
   "Azteca/Interiors/AZ_Z09_Weave_Life_Room1": [
     "AZ-WEAVE-LIFE-ENC-001"
   ],
@@ -184,6 +214,18 @@
   ],
   "Azteca/Interiors/AZ_Z11_Weave_Fire_Room1": [
     "AZ-WEAVE-FIRE-ENC-001"
+  ],
+  "Azteca/Interiors/PageEvent/AZ_TrashMobs": [
+    "HO-PAGE_EVENT-C19-001"
+  ],
+  "Battlegrounds/BG_PVE/BG_PVE_Zone_01": [
+    "BG_PVE_Event01"
+  ],
+  "Battlegrounds/BG_PVE/BG_PVE_Zone_02": [
+    "BG_PVE_Event02"
+  ],
+  "Battlegrounds/BG_PVE/BG_PVE_Zone_04": [
+    "BG_PVE_Event04"
   ],
   "Celestia/CL_Z04_Temple_Of_The_Stars": [
     "CL-STAR-C01-001"
@@ -266,6 +308,21 @@
   "Darkmoor/Interiors/DM_Z05_HereticalAcademy_Adv": [
     "DM-SCHOL-ADV-ENC-002"
   ],
+  "DD_DS_01/DD_DS_01_01/DD_DS_01_01_01": [
+    "DD-DS01-C01-001"
+  ],
+  "DD_DS_01/DD_DS_01_20/DD_DS_01_20_01": [
+    "DD-DS01-C01-020"
+  ],
+  "DD_DS_01/DD_DS_01_40/DD_DS_01_40_01": [
+    "DD-DS01-C01-040"
+  ],
+  "DD_DS_01/DD_DS_01_60/DD_DS_01_60_01": [
+    "DD-DS01-C01-060"
+  ],
+  "DD_DS_01/DD_DS_01_80/DD_DS_01_80_01": [
+    "DD-DS01-C01-080"
+  ],
   "DD_PA_01/DD_PA01_Tier01/DD_PA01_T01_Tanglewood": [
     "DD-PA01-C01-001"
   ],
@@ -284,8 +341,17 @@
   "DragonSpire/DS_A1_Knowledge/DS_A1Z4_GrandChasm_Past": [
     "DS-LIB4-C01-001"
   ],
+  "DragonSpire/DS_A1_Knowledge/Interiors/DS_CorruptorsDen": [
+    "DS-WEAVE-DEATH-ENC-001"
+  ],
+  "DragonSpire/DS_A1_Knowledge/Interiors/DS_ToK_T12_PrisonOfTheVoid_01": [
+    "DS-DSRAID-ENC-001"
+  ],
   "DragonSpire/DS_A2_Battle/DS_A2Z3_Detention": [
     "DS-NEC3-C01-001"
+  ],
+  "DragonSpire/DS_A3_Kings/Interiors/DS_Crystal_ChamberOfTrials_01": [
+    "DS-WEAVE-FIRE-ENC-001"
   ],
   "Empyrea/Interiors/EM_Z01_BeastmanCave": [
     "EM-AERI-J-ENC-005"
@@ -349,6 +415,9 @@
   ],
   "Empyrea/Interiors/EM_Z05_Brain": [
     "EM-SEPI-ENC-005"
+  ],
+  "Empyrea/Interiors/EM_Z05_Brain_Hard": [
+    "EM-SEPI-HARD-01"
   ],
   "Empyrea/Interiors/EM_Z05_HeartPath": [
     "EM-SEPI-ENC-001"
@@ -422,20 +491,167 @@
   "Empyrea/Interiors/EM_Z16_I05_BrokenBough_A": [
     "EM-HUSK-ENC-005"
   ],
+  "G14_DM/DM_Z02_MainHall": [
+    "DM-CAST-C03-001"
+  ],
   "G14_DM/DM_Z07_Graveyard": [
     "DM-CAST-C07-001"
+  ],
+  "G14_DM/Interiors/DM_Z05_I01_Hallway": [
+    "DM-CAST-C05-001"
+  ],
+  "G14_HS/HS_Z02_ZigazagLower": [
+    "KT-SCALES-C01-002"
+  ],
+  "G14_HS/HS_Z04_HouseOfScales": [
+    "KT-SCALES-C02-002"
+  ],
+  "G14_SB/SB_Z02_PagodaRoom01": [
+    "MS-SHANG-C02-001"
+  ],
+  "G14_SB/SB_Z05_CaveSystem": [
+    "MS-SHANG-C03-001"
+  ],
+  "Grizzleheim/GH_HFjord/GH_Nastrond": [
+    "GH-NAS-C01-001"
+  ],
+  "Grizzleheim/Interiors/GH_RedClaw_T1": [
+    "GH-CLAW-C05-001"
+  ],
+  "Housing_AV_Gauntlet/AV_Gauntlet_01/AV_Gauntlet_01_01": [
+    "AV-GAUNT-C01-001"
+  ],
+  "Housing_AV_Gauntlet/AV_Gauntlet_20/AV_Gauntlet_20_01": [
+    "AV-GAUNT-C01-020"
+  ],
+  "Housing_AV_Gauntlet/AV_Gauntlet_40/AV_Gauntlet_40_01": [
+    "AV-GAUNT-C01-040"
+  ],
+  "Housing_AV_Gauntlet/AV_Gauntlet_60/AV_Gauntlet_60_01": [
+    "AV-GAUNT-C01-060"
+  ],
+  "Housing_AV_Gauntlet/AV_Gauntlet_80/AV_Gauntlet_80_01": [
+    "AV-GAUNT-C01-080"
   ],
   "Housing_Gauntlet/KH_Gauntlet01/KH_Gauntlet01_01": [
     "MSC-PAGODA-C01-001"
   ],
+  "Housing_Gauntlet/KH_Gauntlet20/KH_Gauntlet20_01": [
+    "MSC-PAGODA-C02-001"
+  ],
+  "Housing_Gauntlet/KH_Gauntlet40/KH_Gauntlet40_01": [
+    "MSC-PAGODA-C03-001"
+  ],
+  "Housing_Gauntlet/KH_Gauntlet60/KH_Gauntlet60_01": [
+    "MSC-PAGODA-C04-001"
+  ],
+  "Housing_Gauntlet/KH_Gauntlet80/KH_Gauntlet80_01": [
+    "MSC-PAGODA-C05-001"
+  ],
   "Housing_Gauntlet_Forbidden_Library/Housing_Gauntlet_Forbidden_Library_Int01": [
     "HG-GAUNT-LIBRARY-001"
+  ],
+  "Housing_Gauntlet_Highlands/HG_Gauntlet_Highlands_Int01": [
+    "HG-GAUNT-HIGHLANDS-001"
+  ],
+  "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int01": [
+    "HG-GAUNT-PROFESSOR-001"
   ],
   "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01": [
     "HG-GAUNT-TABLETOP-001"
   ],
   "Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int01": [
     "HG-GAUNT-SINBAD-001"
+  ],
+  "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int01": [
+    "HG-GAUNT-SKULLISLAND-001"
+  ],
+  "Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int01": [
+    "HG-GAUNT-SWAMP-001"
+  ],
+  "Housing_Gauntlet_Theater/Gauntlet_01/TheaterGauntlet_G01_Int01": [
+    "TC-GAUNT-MACDEATH-001"
+  ],
+  "Housing_Gauntlet_Theater/Gauntlet_02/TheaterGauntlet_G02_Int01": [
+    "TC-GAUNT-MACDEATH-002"
+  ],
+  "Housing_Gauntlet_Theater/Gauntlet_03/TheaterGauntlet_G03_Int01": [
+    "TC-GAUNT-MACDEATH-003"
+  ],
+  "Housing_Gauntlet_Theater/Gauntlet_04/TheaterGauntlet_G04_Int01": [
+    "TC-GAUNT-MACDEATH-004"
+  ],
+  "Housing_Gauntlet_Theater/Gauntlet_05/TheaterGauntlet_G05_Int01": [
+    "TC-GAUNT-MACDEATH-005"
+  ],
+  "Housing_Gauntlet_Theater/Gauntlet_06/TheaterGauntlet_G06_Int01": [
+    "TC-GAUNT-MACDEATH-006"
+  ],
+  "Housing_Gauntlet_Train/HG_Gauntlet_Train_Int01": [
+    "HG-GAUNT-SKYTRAIN-001"
+  ],
+  "Housing_Gauntlet_Voyage/Gauntlet_01/Z01_KalypsoEngineRoom": [
+    "HG-GAUNT-VOYAGE-001"
+  ],
+  "Housing_Gauntlet_Voyage/Gauntlet_02/Z01_KalypsoEngineRoom": [
+    "HG-GAUNT-VOYAGE-002"
+  ],
+  "Housing_Gauntlet_Voyage/Gauntlet_03/Z01_KalypsoEngineRoom": [
+    "HG-GAUNT-VOYAGE-003"
+  ],
+  "Housing_Gauntlet_Voyage/Gauntlet_04/Z01_KalypsoEngineRoom": [
+    "HG-GAUNT-VOYAGE-004"
+  ],
+  "Housing_Gauntlet_Voyage/Gauntlet_05/Z01_KalypsoEngineRoom": [
+    "HG-GAUNT-VOYAGE-005"
+  ],
+  "Housing_GHGauntlet/GH_WinterbaneGauntlet01/GH_WinterbaneGauntlet01_R01": [
+    "GH-HALL-C01-001"
+  ],
+  "Housing_GHGauntlet/GH_WinterbaneGauntlet02/GH_WinterbaneGauntlet02_R01": [
+    "GH-HALL-C02-001"
+  ],
+  "Housing_GHGauntlet/GH_WinterbaneGauntlet03/GH_WinterbaneGauntlet03_R01": [
+    "GH-HALL-C03-001"
+  ],
+  "Housing_GHGauntlet/GH_WinterbaneGauntlet04/GH_WinterbaneGauntlet04_R01": [
+    "GH-HALL-C04-001"
+  ],
+  "Housing_GHGauntlet/GH_WinterbaneGauntlet05/GH_WinterbaneGauntlet05_R01": [
+    "GH-HALL-C05-001"
+  ],
+  "Housing_PA_Gauntlet/PA_Gauntlet_01/PA_Gauntlet_01_01": [
+    "PA-HousingGauntlet-C01-001"
+  ],
+  "Housing_PA_Gauntlet/PA_Gauntlet_20/PA_Gauntlet_20_01": [
+    "PA-HousingGauntlet-C01-020"
+  ],
+  "Housing_PA_Gauntlet/PA_Gauntlet_40/PA_Gauntlet_40_01": [
+    "PA-HousingGauntlet-C01-040"
+  ],
+  "Housing_PA_Gauntlet/PA_Gauntlet_60/PA_Gauntlet_60_01": [
+    "PA-HousingGauntlet-C01-060"
+  ],
+  "Housing_PA_Gauntlet/PA_Gauntlet_80/PA_Gauntlet_80_01": [
+    "PA-HousingGauntlet-C01-080"
+  ],
+  "Housing_VA_Gauntlet/VA_Clock_Gauntlet_020/VA_Level020_Exterior": [
+    "WC-GAUNT-CUCKOO-001"
+  ],
+  "Housing_VA_Gauntlet/VA_Clock_Gauntlet_040/VA_Level040_Exterior": [
+    "WC-GAUNT-CUCKOO-040"
+  ],
+  "Housing_VA_Gauntlet/VA_Clock_Gauntlet_060/VA_Level060_Exterior": [
+    "WC-GAUNT-CUCKOO-060"
+  ],
+  "Housing_VA_Gauntlet/VA_Clock_Gauntlet_080/VA_Level080_Exterior": [
+    "WC-GAUNT-CUCKOO-080"
+  ],
+  "Housing_VA_Gauntlet/VA_Clock_Gauntlet_100/VA_Level100_Exterior": [
+    "WC-GAUNT-CUCKOO-100"
+  ],
+  "Housing_VA_Gauntlet/VA_Clock_Gauntlet_120/VA_Level120_Exterior": [
+    "WC-GAUNT-CUCKOO-120"
   ],
   "Karamelle/Interiors/KM_Z00_CavityPassage": [
     "KM-KCITY-ENC-005"
@@ -566,6 +782,9 @@
   "Khrysalis/Interiors/KR_Z12_I04_MorgantheBossRoom": [
     "KR-PALA-C05-001"
   ],
+  "Krokotopia/Interiors/KT_PageEvent_MobRoom": [
+    "HO-PAGE_EVENT-C07-001"
+  ],
   "Krokotopia/KT_Krokosphinx/KT_Retreat": [
     "KT-SPH5-C01-001"
   ],
@@ -575,14 +794,170 @@
   "Krokotopia/KT_Pyramid/KT_ThroneRoom": [
     "KT-PYM4-C01-001"
   ],
+  "Krokotopia/KT_Selenopolis/Interiors/KT_Z04_Pyramid": [
+    "KT-SELE-ENC-001"
+  ],
+  "Krokotopia/KT_Selenopolis/Interiors/KT_Z04_Pyramid_Adv": [
+    "KT-SELE-ENC-001_Adv"
+  ],
+  "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I01_PrologueHall": [
+    "KT-MARK-ENC-001"
+  ],
+  "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I02_TheaterOfWar": [
+    "KT-MARK-ENC-002"
+  ],
+  "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I03_PropDepartment": [
+    "KT-MARK-ENC-003"
+  ],
+  "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I04_LieBrary": [
+    "KT-MARK-ENC-004"
+  ],
+  "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I05_Museum": [
+    "KT-MARK-ENC-005"
+  ],
+  "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I06_MainTheater": [
+    "KT-MARK-ENC-006"
+  ],
+  "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I11_LegendOfSutekh_Int": [
+    "KT-WEAVE-STORM-ENC-001"
+  ],
+  "Krokotopia/KT_Selenopolis/Interiors/KT_Z06I12_CryptOfRa_Int": [
+    "KT-TOMB-ENC-001"
+  ],
+  "Krokotopia/KT_Selenopolis/Interiors/KT_Z07I06_ChamberOfLegends": [
+    "KT-WEAVE-MYTH-ENC-001"
+  ],
+  "Krokotopia/KT_Selenopolis/Interiors/KT_Z07_MemoryofGalkoth_01": [
+    "KT-WEAVE-BALANCE-ENC-001"
+  ],
+  "Krokotopia/KT_Selenopolis/Interiors/KT_Z07_TrialsOfTreebow_01": [
+    "KT-WEAVE-LIFE-ENC-001"
+  ],
+  "Krokotopia/KT_Tomb/Interiors/KT_Crypt06_Map00_Storm": [
+    "KT-CRY7-C02-001"
+  ],
   "Krokotopia/KT_Tomb/KT_KaranahnPalace": [
     "KT-CRYHub-C01-003-Encounter"
   ],
   "Krokotopia/KT_Tomb/KT_TempleOfStorms": [
     "KT-CRY5-C01-001"
   ],
+  "Lemuria/Interiors/LM_Z00_I08_HallofHeroesInner": [
+    "LM-TELOS-ENC-003"
+  ],
+  "Lemuria/Interiors/LM_Z00_I08_HallofHeroesInner_Hard": [
+    "LM-TELOS-HARD-01"
+  ],
+  "Lemuria/Interiors/LM_Z00_I10_BassChamber": [
+    "LM-TELOS-ENC-001"
+  ],
+  "Lemuria/Interiors/LM_Z00_I11_TrebleChamber": [
+    "LM-TELOS-ENC-002"
+  ],
+  "Lemuria/Interiors/LM_Z01_TempleofAnswers": [
+    "LM-URSAI-ENC-001"
+  ],
+  "Lemuria/Interiors/LM_Z02_Volcano": [
+    "LM-URSAI-ENC-003"
+  ],
+  "Lemuria/Interiors/LM_Z02_VolcanoClimb": [
+    "LM-URSAI-ENC-002a"
+  ],
+  "Lemuria/Interiors/LM_Z03_Basement": [
+    "LM-NIGHT-ENC-001"
+  ],
+  "Lemuria/Interiors/LM_Z03_StoryTombOne": [
+    "LM-NIGHT-ENC-002"
+  ],
+  "Lemuria/Interiors/LM_Z03_StoryTombThree": [
+    "LM-NIGHT-ENC-004"
+  ],
+  "Lemuria/Interiors/LM_Z03_StoryTombTwo": [
+    "LM-NIGHT-ENC-003"
+  ],
+  "Lemuria/Interiors/LM_Z04_I03_CastleGraySchool": [
+    "LM-BAD-ENC-001"
+  ],
+  "Lemuria/Interiors/LM_Z05_I01_Dungeon": [
+    "LM-MAND-ENC-002"
+  ],
+  "Lemuria/Interiors/LM_Z05_I02_Cave": [
+    "LM-MAND-ENC-007"
+  ],
+  "Lemuria/Interiors/LM_Z05_I04_Tomb": [
+    "LM-MAND-ENC-004"
+  ],
+  "Lemuria/Interiors/LM_Z05_I05_ChiefsTent": [
+    "LM-MAND-ENC-005"
+  ],
+  "Lemuria/Interiors/LM_Z05_I06_Cavern": [
+    "LM-MAND-ENC-006"
+  ],
+  "Lemuria/Interiors/LM_Z05_I08_AncientTemple": [
+    "LM-MAND-ENC-001"
+  ],
+  "Lemuria/Interiors/LM_Z05_I09_JailorEncounter": [
+    "LM-MAND-ENC-003"
+  ],
+  "Lemuria/Interiors/LM_Z06_Fortress": [
+    "LM-SKY-ENC-004"
+  ],
+  "Lemuria/Interiors/LM_Z06_GuardComplex": [
+    "LM-SKY-ENC-003"
+  ],
+  "Lemuria/Interiors/LM_Z06_GuestQuarters": [
+    "LM-SKY-ENC-001"
+  ],
+  "Lemuria/Interiors/LM_Z06_WaterTreatment": [
+    "LM-SKY-ENC-002"
+  ],
+  "Lemuria/Interiors/LM_Z07_CommandCenter": [
+    "LM-HEAP-ENC-005"
+  ],
+  "Lemuria/Interiors/LM_Z07_Diner": [
+    "LM-HEAP-ENC-001"
+  ],
+  "Lemuria/Interiors/LM_Z07_LionsMind": [
+    "LM-HEAP-ENC-004"
+  ],
+  "Lemuria/Interiors/LM_Z07_LockUp": [
+    "LM-HEAP-ENC-002"
+  ],
+  "Lemuria/Interiors/LM_Z07_Wellspring": [
+    "LM-HEAP-ENC-003"
+  ],
+  "Marleybone/G14_Gauntlet/MB_G14_ThroneRoomB": [
+    "MB-SCOT-CHRON-001-Enc"
+  ],
+  "Marleybone/G14_Gauntlet/MB_G14_ThroneRoomB_Challenge": [
+    "MB-SCOT-CHRON-001-Enc-Challenge"
+  ],
+  "Marleybone/G14_Gauntlet/MB_Z02_PalaceWestWing_01": [
+    "MB-BARK-C03-001"
+  ],
+  "Marleybone/G14_Gauntlet/MB_Z02_PalaceWestWing_01_Challenge": [
+    "MB-BARK-C03-001_Challenge"
+  ],
+  "Marleybone/G14_Gauntlet/MB_Z06_Rooftop": [
+    "MB-BARK-C07-001"
+  ],
+  "Marleybone/G14_Gauntlet/MB_Z06_Rooftop_Challenge": [
+    "MB-BARK-C07-001_Challenge"
+  ],
+  "Marleybone/G14_Gauntlet/MB_Z10_MainHall_01": [
+    "MB-BARK-C05-001"
+  ],
+  "Marleybone/G14_Gauntlet/MB_Z10_MainHall_01_Challenge": [
+    "MB-BARK-C05-001_Challenge"
+  ],
+  "Marleybone/Interiors/MB_Event_Maestro/MB_Z00_TelepgraphBox": [
+    "HO-Maestro-C04-001"
+  ],
   "Marleybone/Interiors/MB_MuseumStorage_A": [
     "MB-PreLM-ENC-001"
+  ],
+  "Marleybone/Interiors/MB_WinterizedHall": [
+    "MB-WEAVE-ICE-ENC-001"
   ],
   "Marleybone/MB_BigBen/MB_BigBen": [
     "MB-MUSE3-C03-001"
@@ -595,6 +970,9 @@
   ],
   "Marleybone/MB_ScotlandYard/MB_KatzLab": [
     "MB-YARD3-C01-002"
+  ],
+  "Marleybone/MB_Station/MB_Airport_Instance01": [
+    "MB-INST1-C01-001"
   ],
   "Marleybone/MB_Station/MB_Ironworks": [
     "MB-AIR3-C01-001"
@@ -650,6 +1028,30 @@
   "MonthlyEvents/ME_SpiralCup/Spiral_Cup_01": [
     "ME_SpiralCup_ENC_001"
   ],
+  "MooShu/Interiors/MS_CAT_CaveOfTerror": [
+    "MS-CAT-ENC-002"
+  ],
+  "MooShu/Interiors/MS_CAT_SacredYarnTemple": [
+    "MS-CAT-ENC-001"
+  ],
+  "MooShu/Interiors/MS_CAT_TempleEternalSpool": [
+    "MS-CAT-ENC-003"
+  ],
+  "MooShu/Interiors/MS_MaestroEvent/MS_Z00_LandingZone": [
+    "HO-Maestro-C06-001"
+  ],
+  "MooShu/Interiors/MS_PageEvent_MobRoom": [
+    "HO-PAGE_EVENT-C10-001"
+  ],
+  "MooShu/MS_Death/Interiors/MS_Death2_HouseOfGhosts": [
+    "MS-WEAVE-BALANCE-ENC-001"
+  ],
+  "MooShu/MS_Death/Interiors/MS_Death2_HouseOfGhosts_2": [
+    "MS-WEAVE-BALANCE-ENC-001"
+  ],
+  "MooShu/MS_Death/Interiors/MS_Death2_HouseOfGhosts_3": [
+    "MS-WEAVE-BALANCE-ENC-001"
+  ],
   "MooShu/MS_Death/MS_Death_Zone3_AncientTree": [
     "MS-DTH3-C02-001"
   ],
@@ -668,14 +1070,35 @@
   "Novus/Interiors/NV_Z02_UpperPassage": [
     "NV-STONE-ENC-002"
   ],
+  "Novus/Interiors/NV_Z03_CliffsideNest": [
+    "NV-PUERT-ENC-004"
+  ],
   "Novus/Interiors/NV_Z03_ContestedShard": [
     "NV-PUERT-ENC-005"
   ],
   "Novus/Interiors/NV_Z03_CrazyStairs": [
     "NV-PUERT-ENC-001"
   ],
+  "Novus/Interiors/NV_Z03_FortressInt": [
+    "NV-PUERT-ENC-002"
+  ],
+  "Novus/Interiors/NV_Z03_SabotuerCave": [
+    "NV-PUERT-ENC-003"
+  ],
   "Novus/Interiors/NV_Z04_I01_GeneralQuarters": [
     "NV-NEWV-ENC-002"
+  ],
+  "Novus/Interiors/NV_Z04_I06_Mine": [
+    "NV-NEWV-ENC-001"
+  ],
+  "Novus/Interiors/NV_Z04_InvadingFleet": [
+    "NV-NEWV-ENC-004"
+  ],
+  "Novus/Interiors/NV_Z04_Splinter": [
+    "NV-NEWV-ENC-003"
+  ],
+  "Novus/Interiors/NV_Z05_CabalBase": [
+    "NV-ROSE-ENC-003"
   ],
   "Novus/Interiors/NV_Z05_CafeMelee": [
     "NV-ROSE-ENC-001"
@@ -683,11 +1106,38 @@
   "Novus/Interiors/NV_Z05_Hall": [
     "NV-ROSE-ENC-005"
   ],
+  "Novus/Interiors/NV_Z05_MatheusHouse": [
+    "NV-ROSE-ENC-002"
+  ],
+  "Novus/Interiors/NV_Z05_Theater": [
+    "NV-ROSE-ENC-004"
+  ],
+  "Novus/Interiors/NV_Z06_ManticoresMadness": [
+    "NV-GALL-ENC-003"
+  ],
+  "Novus/Interiors/NV_Z06_ManticoresPlan": [
+    "NV-GALL-ENC-002"
+  ],
   "Novus/Interiors/NV_Z06_NucleusDuelingSpace": [
     "NV-GALL-ENC-001"
   ],
   "Novus/Interiors/NV_Z07_I01_EngineeringWing": [
     "NV-DOOM-ENC-001"
+  ],
+  "Novus/Interiors/NV_Z07_I01_EngineeringWing_Hard": [
+    "NV-DOOM-HARD-002"
+  ],
+  "Novus/Interiors/NV_Z07_I02_WeaponsWing": [
+    "NV-DOOM-ENC-002"
+  ],
+  "Novus/Interiors/NV_Z07_I04_NovusSkies": [
+    "NV-DOOM-ENC-003"
+  ],
+  "Novus/Interiors/NV_Z07_I04_NovusSkies_Hard": [
+    "NV-DOOM-HARD-001"
+  ],
+  "Novus/Interiors/NV_Z08_OldOneMemories": [
+    "NV-PreAH-ENC-001"
   ],
   "Polaris/Interiors/PL_Z00_Palace": [
     "PL-WALR-ENC-003"
@@ -740,14 +1190,143 @@
   "Polaris/Interiors/Z01_I10_ProcessingWard": [
     "PL-WALR-ENC-002"
   ],
+  "Raids/Raid_AZ": [
+    "Raid_AZ_Hunhau_01"
+  ],
+  "Raids/Raid_DS_Knowledge": [
+    "Raid_DS_Knowledge_01"
+  ],
+  "Raids/Raid_LM_Heap": [
+    "Raid-LM-Heap-ENC"
+  ],
+  "Raids/Raid_MS_Pagoda": [
+    "Raid-MS-Pagoda-ENC"
+  ],
+  "Raids/Raid_PL_Fortress": [
+    "Raid-PL-Fortress-ENC"
+  ],
+  "Test/Court_Test": [
+    "COURT-TEST-ENC-001"
+  ],
+  "Test/Nathan_Test/MB_SherlockTest": [
+    "MB-BARK-C03-001"
+  ],
+  "Wallaru/Interiors/WL_Z01_I01_Bank": [
+    "WL-HOPE-ENC-002"
+  ],
+  "Wallaru/Interiors/WL_Z01_I03_HallOfJudgement": [
+    "WL-HOPE-ENC-004"
+  ],
+  "Wallaru/Interiors/WL_Z01_I10_DundarasTunnel": [
+    "WL-HOPE-ENC-001"
+  ],
+  "Wallaru/Interiors/WL_Z01_I12_FourthLark": [
+    "WL-HOPE-ENC-003"
+  ],
+  "Wallaru/Interiors/WL_Z02_I02_RebelMine": [
+    "WL-OUT-ENC-001"
+  ],
+  "Wallaru/Interiors/WL_Z02_I07_OutbackRidge": [
+    "WL-OUT-ENC-002"
+  ],
+  "Wallaru/Interiors/WL_Z02_I10_OutbackDungeon": [
+    "WL-DREAM-ENC-004"
+  ],
+  "Wallaru/Interiors/WL_Z02_I10_OutbackDungeon_Easy": [
+    "WL-DREAM-ENC-004_STD"
+  ],
+  "Wallaru/Interiors/WL_Z03_I02_WallabyCave": [
+    "WL-KING-ENC-001"
+  ],
+  "Wallaru/Interiors/WL_Z04_I02_SandiagosDream": [
+    "WL-DREAM-ENC-001"
+  ],
+  "Wallaru/Interiors/WL_Z04_I04_FurryosasDream": [
+    "WL-DREAM-ENC-002"
+  ],
+  "Wallaru/Interiors/WL_Z04_I05_FreddiesDomain": [
+    "WL-DREAM-ENC-003"
+  ],
+  "Wallaru/Interiors/WL_Z04_I05_FreddiesDomain_Hard": [
+    "WL-DREAM-HARD-001"
+  ],
+  "Wallaru/Interiors/WL_Z05_BanditCootCave_Hard": [
+    "WL-WOBB-HARD-001"
+  ],
+  "Wallaru/Interiors/WL_Z05_I02_BunyipWarrens": [
+    "WL-WOBB-ENC-001"
+  ],
+  "Wallaru/Interiors/WL_Z05_I05_PhantomTrail": [
+    "WL-WOBB-ENC-002"
+  ],
+  "Wallaru/Interiors/WL_Z06_I02_WestPasture": [
+    "WL-RANCH-ENC-001"
+  ],
+  "Wallaru/Interiors/WL_Z06_I04_DemolitionTunnels": [
+    "WL-RANCH-ENC-002"
+  ],
+  "Wallaru/Interiors/WL_Z06_I05_BarnPrison": [
+    "WL-RANCH-ENC-003"
+  ],
+  "Wallaru/Interiors/WL_Z06_I06_CollieHomestead": [
+    "WL-RANCH-ENC-004"
+  ],
+  "Wallaru/Interiors/WL_Z07_PinkLake": [
+    "WL-EUC-ENC-001"
+  ],
+  "Wallaru/Interiors/WL_Z08_I02_LagoonPipeline": [
+    "WL-BILLA-ENC-001"
+  ],
+  "WizardCity/Gauntlets/WC_Triton_Gauntlet1/WC_Triton_Gauntlet_01": [
+    "WC-TUG-C03-001"
+  ],
+  "WizardCity/WC_Streets/Interiors/WC_Catacombs_Avalon": [
+    "WC-CATA-ENC-005"
+  ],
+  "WizardCity/WC_Streets/Interiors/WC_Catacombs_Crypt01": [
+    "WC-CATA-ENC-002"
+  ],
+  "WizardCity/WC_Streets/Interiors/WC_Catacombs_DragonCave": [
+    "WC-CATA-ENC-008"
+  ],
+  "WizardCity/WC_Streets/Interiors/WC_Catacombs_RealityEdge": [
+    "WC-CATA-ENC-007"
+  ],
+  "WizardCity/WC_Streets/Interiors/WC_Catacombs_Valencia_A": [
+    "WC-CATA-ENC-006"
+  ],
+  "WizardCity/WC_Streets/Interiors/WC_Catacombs_ViggorsTomb": [
+    "WC-CATA-ENC-004"
+  ],
+  "WizardCity/WC_Streets/Interiors/WC_Catacombs_WhisperingSepulcher": [
+    "WC-CATA-ENC-003"
+  ],
   "WizardCity/WC_Streets/Interiors/WC_Event_Maestro/WC_Z00_TelegraphBox": [
     "HO-Maestro-C02-001"
+  ],
+  "WizardCity/WC_Streets/Interiors/WC_HauntedCave_T2": [
+    "HO-Halloween_2013-C02-001"
+  ],
+  "WizardCity/WC_Streets/Interiors/WC_PageEvent_MobRoom": [
+    "HO-PAGE_EVENT-C04-001"
+  ],
+  "WizardCity/WC_Streets/WC_Drains/WC_Drains_DeadsLair": [
+    "WC-UNICORN--CATA-ENC-001"
+  ],
+  "WizardCity/WC_Streets/WC_Drains/Z00_BetterNinjaTunnel": [
+    "WC-CATA-ENC-010"
+  ],
+  "WizardCity/WC_Streets/WC_Drains/Z00_ClubHouse": [
+    "WC-CATA-ENC-001"
   ],
   "WizardCity/WC_Streets/WC_Drains/Z04_OldeTownDrains": [
     "WC-DRAINS-ENC-001"
   ],
   "WizardCity/WC_Streets/WC_Sunken_City": [
     "WC-ST07-C02-001"
+  ],
+  "Wysteria/Interiors/PA_Gauntlet_01/PA_Gauntlet_01_Room1": [
+    "PA-HEL-C02-001"
   ],
   "Zafaria/Interiors/ZF_Event_Maestro/ZF_Z00_TelegraphBox": [
     "HO-Maestro-C08-001"
@@ -760,6 +1339,9 @@
   ],
   "Zafaria/Interiors/ZF_Z06_I04_Kings_Tomb": [
     "ZF-ZAMD-C09-001"
+  ],
+  "Zafaria/Interiors/ZF_Z07_HallOfFury": [
+    "ZF-WEAVE-STORM-ENC-001"
   ],
   "Zafaria/Interiors/ZF_Z08_I03_Black_Palace": [
     "ZF-STONE-C15-001"

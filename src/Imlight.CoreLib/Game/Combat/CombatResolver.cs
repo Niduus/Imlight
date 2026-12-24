@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -953,6 +954,15 @@ public partial class CombatResolver(Duel duel, CombatDuelSubCircle[] actorSubCir
     ];
 
     /// <summary>
+    /// Whether a spell is aimed at enemies. Empty placeholder steps (kInvalidSpellEffect) do nothing and do not count: the
+    /// game's "Pet - Defibrillate" (the Healing Current May Cast) carries one aimed at a single enemy beside its heals, so
+    /// the pet's heal went to an enemy.
+    /// </summary>
+    private static bool AimsAtEnemies(SpellTemplate template)
+        => (template.m_effects ?? []).Any(effect => effect is not null && effect.m_effectType != kSpellEffects.kInvalidSpellEffect
+                                                    && s_enemyTargets.Contains(effect.m_effectTarget));
+
+    /// <summary>
     /// The circle a free cast's pN (circle N of the caster's side) or eN (circle N of the other side) names, in the
     /// order the game numbers each side's circles (slot order: the creature side's symbols 1-4, the other side's
     /// 13-16), occupied or not. Null for any other code.
@@ -987,7 +997,7 @@ public partial class CombatResolver(Duel duel, CombatDuelSubCircle[] actorSubCir
             return circle.Occupied ? circle : null;
         }
 
-        if (!(template.m_effects ?? []).Any(effect => effect is not null && s_enemyTargets.Contains(effect.m_effectTarget))) {
+        if (!AimsAtEnemies(template)) {
             return caster;
         }
 
@@ -1023,7 +1033,7 @@ public partial class CombatResolver(Duel duel, CombatDuelSubCircle[] actorSubCir
                 ? AllFreeTargets(caster, action.SpellTemplate)
                 : [delayed.Free ? PickFreeTarget(caster, action.SpellTemplate, delayed.Target) : action.SelectedTarget];
             foreach (var target in targets) {
-                var revive = target is not null && !target.IsAlive && CanGoOnFallen(action.SpellTemplate)
+                var revive = target is not null && !target.IsAlive && CanGoOnFallen(action.SpellTemplate, target)
                              && target.OccupiedTeam == caster.OccupiedTeam;
                 if (!caster.IsAlive || target is null || (!target.IsAlive && !revive) || !target.AddedToDuel) {
                     continue;
@@ -1146,11 +1156,11 @@ public partial class CombatResolver(Duel duel, CombatDuelSubCircle[] actorSubCir
     /// a single-friend spell, else one cast as usual (the spell already hits everyone it can).
     /// </summary>
     private List<CombatDuelSubCircle> AllFreeTargets(CombatDuelSubCircle caster, SpellTemplate template) {
-        var effects = (template.m_effects ?? []).Where(effect => effect is not null).ToList();
+        var effects = (template.m_effects ?? []).Where(effect => effect is not null && effect.m_effectType != kSpellEffects.kInvalidSpellEffect).ToList();
         // A revive (Guardian Spirit) or a heal goes on fallen teammates too.
         var revive = CanGoOnFallen(template);
         var standing = caster._duelActor.ActiveSubCircles
-            .Where(c => c.AddedToDuel && (c.IsAlive || revive && c.OccupiedTeam == caster.OccupiedTeam)).OrderBy(c => c.SlotIndex);
+            .Where(c => c.AddedToDuel && (c.IsAlive || revive && c.IsHumanPlayer && c.OccupiedTeam == caster.OccupiedTeam)).OrderBy(c => c.SlotIndex);
         if (effects.Any(effect => s_singleEnemy.Contains(effect.m_effectTarget))) {
             return [.. standing.Where(c => c.OccupiedTeam != caster.OccupiedTeam)];
         }
@@ -1338,6 +1348,11 @@ public partial class CombatResolver(Duel duel, CombatDuelSubCircle[] actorSubCir
         => IsRevive(template) || Hits(template?.m_effects).Any(e => s_heals.Contains(e.m_effectType)
             && e.m_effectTarget is kEffectTarget.kFriendlySingle or kEffectTarget.kFriendlySingleNotMe);
 
+    // Whether this spell may go on this defeated circle: only a wizard comes back. A defeated creature is hidden by the
+    // game, so one brought back stood unseen and nobody could end the battle.
+    internal static bool CanGoOnFallen(SpellTemplate template, CombatDuelSubCircle target)
+        => target is { IsHumanPlayer: true } && CanGoOnFallen(template);
+
     private float ProcessQueuedAction(QueuedCombatAction action, CombatActionListObj combatActionList, float cinematicTimeSoFar) {
         var cinematicTime = 0.0f;
         {
@@ -1366,7 +1381,7 @@ public partial class CombatResolver(Duel duel, CombatDuelSubCircle[] actorSubCir
 
             // If our target is gone or we're stunned, pass the turn. A revive (an afterlife, such as Guardian Spirit) or a
             // heal may go on a defeated teammate.
-            var revivesFallenAlly = !action.SelectedTarget.IsAlive && CanGoOnFallen(action.SpellTemplate)
+            var revivesFallenAlly = !action.SelectedTarget.IsAlive && CanGoOnFallen(action.SpellTemplate, action.SelectedTarget)
                                     && action.SelectedTarget.OccupiedTeam == action.SpellCaster.OccupiedTeam;
             if (    action.SpellCaster.CombatParticipant.m_stunned > 0 
                 || (!action.SelectedTarget.IsAlive && !revivesFallenAlly)

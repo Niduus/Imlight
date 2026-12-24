@@ -36,7 +36,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "PL-URVI-NPC04_Persona",
+                  "m_personaName": "PL-MINE-NPC04_Persona",
                   "m_nameOverride": "WizQst1295A3_00000013",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -47,7 +47,7 @@
                   "m_soundFile": "|Sound_Dialogue_POL|WorldData|Sound/Dialogue/Cesar_POL_51.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1346306,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 2.5,
                   "m_cameraOffsetX": 89.23876,

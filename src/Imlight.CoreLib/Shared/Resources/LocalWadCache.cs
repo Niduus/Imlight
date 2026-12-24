@@ -125,7 +125,8 @@ internal static class LocalWadCache {
         // and its data files: the models, pictures and sounds only the game draws stay in the cache file and are read
         // from there in the rare case they are asked for (SlimWadStream). Reading an area's archive whole kept 50 times
         // what the server uses, and Root.wad sat in a 512 MB buffer.
-        SlimWadStream slim;
+        SlimWadStream slim = null;
+        string plainFile = null;
         lock (s_fileLock) {
             using var db = OpenDatabase();
             var fs = db.GetStorage<FileDefinition>();
@@ -141,11 +142,68 @@ internal static class LocalWadCache {
             }
 
             using var liteDbStream = fs.OpenRead(file.Id);
-            var id = file.Id;
-            slim = SlimWadStream.Read(liteDbStream, liteDbStream.Length, (offset, count) => ReadPart(id, offset, count));
+            if (KeptAsPlainFile(wadName)) {
+                plainFile = PlainFile(wadName, liteDbStream.Length, file.UploadDate);
+                if (!File.Exists(plainFile) && !WritePlainFile(wadName, liteDbStream, plainFile)) {
+                    plainFile = null;
+                }
+            }
+
+            if (plainFile is null) {
+                // A fresh stream: a failed plain copy may have read part of the first.
+                using var cached = fs.OpenRead(file.Id);
+                var id = file.Id;
+                slim = SlimWadStream.Read(cached, cached.Length, (offset, count) => ReadPart(id, offset, count));
+            }
+        }
+
+        if (plainFile is not null) {
+            using var plain = File.OpenRead(plainFile);
+            slim = SlimWadStream.Read(plain, plain.Length, (offset, count) => ReadPlainPart(plainFile, offset, count));
         }
 
         return ArchiveParser.Parse(slim);
+    }
+
+    // Root.wad is also kept as a plain file beside the cache: read out of the cache file it took 3.4 seconds of every
+    // start, one piece at a time under the cache's lock (2026-12-09). Its name carries the cached copy's size and the
+    // time it was cached, so a patched Root.wad (the cache updates at start) is written again and the old one goes.
+    private static bool KeptAsPlainFile(string wadName)
+        => string.Equals(wadName, "Root", StringComparison.OrdinalIgnoreCase);
+
+    private static string PlainFile(string wadName, long length, DateTime cachedAt)
+        => Path.Combine(Path.GetDirectoryName(Path.GetFullPath(s_path)) ?? ".", "wad-files",
+            $"{wadName}-{length}-{cachedAt.ToUniversalTime().Ticks}.wad");
+
+    private static bool WritePlainFile(string wadName, Stream source, string plainFile) {
+        try {
+            var dir = Path.GetDirectoryName(plainFile)!;
+            Directory.CreateDirectory(dir);
+            var temp = plainFile + ".tmp";
+            using (var target = File.Create(temp)) {
+                source.CopyTo(target, 1 << 20);
+            }
+
+            File.Move(temp, plainFile, overwrite: true);
+            foreach (var old in Directory.GetFiles(dir, wadName + "-*.wad").Where(f => !string.Equals(f, plainFile, StringComparison.OrdinalIgnoreCase))) {
+                File.Delete(old);
+            }
+
+            Logger.Information("Kept {0} as a plain file ({1}) so it reads fast at the next start.", Logger.Args(wadName, plainFile));
+            return true;
+        }
+        catch (Exception e) {
+            Logger.Warning("Could not keep {0} as a plain file: {1}", Logger.Args(wadName, e.Message));
+            return false;
+        }
+    }
+
+    private static byte[] ReadPlainPart(string plainFile, long offset, int count) {
+        using var stream = File.OpenRead(plainFile);
+        stream.Seek(offset, SeekOrigin.Begin);
+        var data = new byte[count];
+        stream.ReadExactly(data);
+        return data;
     }
 
     /// <summary>Reads <paramref name="count"/> bytes at <paramref name="offset"/> of a cached file (a part of an

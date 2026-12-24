@@ -31,7 +31,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Art_Use_AH_WingHarness.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH-BirdToBug instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -42,7 +44,10 @@
       "m_goalName": "1_WizardQuestGoalsUseItem",
       "m_goalTitle": "WizardQuestGoals_UseItem",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "AH-BirdToBug-Back.AdjRef",
+        "AH-BirdToBug.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {
@@ -140,7 +145,9 @@
       },
       "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Quest_AH_Water_Level_Panel01.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "AH-PRIM-HiveCork2 instance"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": true,
       "m_autoComplete": false,
@@ -151,7 +158,10 @@
       "m_goalName": "4_WizardQuestGoals00000925",
       "m_goalTitle": "WizardQuestGoals_00000925",
       "m_goalType": "GOAL_TYPE_USAGE",
-      "m_itemAdjectives": [],
+      "m_itemAdjectives": [
+        "AH-PRIM-HiveCork.AdjRef",
+        "AH-PRIM-HiveCork2.AdjRef"
+      ],
       "m_itemTotal": 1
     },
     {
@@ -233,7 +243,7 @@
                 "m_requirements": null,
                 "m_dialog": "There is something here, alive and afraid...",
                 "m_picture": "GUI/NpcPortraits/Portrait_Zander_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/AH/Zander_AH-PRIM_071.mp3",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Zander_AH-PRIM_071.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1756060,
@@ -370,7 +380,7 @@
             "m_requirements": null,
             "m_dialog": "...As the Pingouins say... voila!",
             "m_picture": "GUI/NpcPortraits/Portrait_Moose_Professor_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Tarrak_Hadfield_AH-PRIM_088.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Tarrak_Hadfield_AH-PRIM_088.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1761075,
@@ -387,7 +397,7 @@
             "m_requirements": null,
             "m_dialog": "Eh? What do you think?",
             "m_picture": "GUI/NpcPortraits/Portrait_Moose_Professor_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Tarrak_Hadfield_AH-PRIM_089.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Tarrak_Hadfield_AH-PRIM_089.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1761075,
@@ -404,7 +414,7 @@
             "m_requirements": null,
             "m_dialog": "I think I should mention I have a standing arrangement with Qismah that should I die, she will raise my spirit to haunt the Arcanum.",
             "m_picture": "GUI/NpcPortraits/Portrait_Zander_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Zander_AH-PRIM_062.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Zander_AH-PRIM_062.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1756060,
@@ -421,7 +431,7 @@
             "m_requirements": null,
             "m_dialog": "Hey, me too. And aren't you going to be levitating anyway?",
             "m_picture": "GUI/NpcPortraits/Portrait_Moose_Professor_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Tarrak_Hadfield_AH-PRIM_090.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Tarrak_Hadfield_AH-PRIM_090.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1761075,
@@ -438,7 +448,7 @@
             "m_requirements": null,
             "m_dialog": "I will be now.",
             "m_picture": "GUI/NpcPortraits/Portrait_Zander_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Zander_AH-PRIM_063.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Zander_AH-PRIM_063.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1756060,
@@ -455,7 +465,7 @@
             "m_requirements": null,
             "m_dialog": "Well, Lord Bartleby, any last words of encouragement?",
             "m_picture": "GUI/NpcPortraits/Portrait_Moose_Professor_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Tarrak_Hadfield_AH-PRIM_091.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Tarrak_Hadfield_AH-PRIM_091.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1761075,
@@ -472,7 +482,7 @@
             "m_requirements": null,
             "m_dialog": "None are needed.",
             "m_picture": "GUI/NpcPortraits/Portrait_Tree_BartlebyProjection_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Bartleby_AH-PRIM_090.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Bartleby_AH-PRIM_090.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1756054,
@@ -489,7 +499,7 @@
             "m_requirements": null,
             "m_dialog": "Well then, let's go to Bug Island.",
             "m_picture": "GUI/NpcPortraits/Portrait_Moose_Professor_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Tarrak_Hadfield_AH-PRIM_092.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Tarrak_Hadfield_AH-PRIM_092.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1761075,

@@ -17,7 +17,12 @@
       "m_hyperlink": null,
       "m_completeText": null,
       "m_completeResults": {
-        "m_results": []
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 1
+          }
+        ]
       },
       "m_goalRequirements": null,
       "m_tallyCounter": {
@@ -48,8 +53,8 @@
       "m_zoneExit": false
     },
     {
-      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 18,
+      "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 1662271668,
       "m_goalUnderway": null,
       "m_hyperlink": null,
       "m_completeText": null,
@@ -57,36 +62,34 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
-      "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": false,
-      "m_autoComplete": false,
-      "m_dialogList": null,
-      "m_noQuestHelper": false,
-      "m_destinationZone": "Lemuria/LM_Z01_WildLands",
-      "m_locationName": "LM_Z01_WildLands",
-      "m_goalName": "Step 18",
-      "m_goalTitle": "WizardQuestGoals_Explore",
-      "m_goalType": "GOAL_TYPE_WAYPOINT",
-      "m_zoneEntry": true,
-      "m_zoneTag": "Lemuria/LM_Z01_WildLands",
-      "m_proximityTag": "",
-      "m_zoneExit": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "LM_Z01_WildLands",
+        "m_descriptor": "Wildland Cherries",
         "m_descriptor2": "",
-        "m_count": 0,
+        "m_count": 3,
         "m_tallyResults": {
           "m_results": []
         }
-      }
+      },
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Quest_LM_Cherries.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": true,
+      "m_autoComplete": false,
+      "m_dialogList": null,
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Lemuria/LM_Z01_WildLands",
+      "m_locationName": "Wildlands",
+      "m_goalName": "W2_Collect",
+      "m_goalTitle": "WizardQuestGoals_00000058",
+      "m_goalType": "GOAL_TYPE_USAGE",
+      "m_itemAdjectives": [],
+      "m_itemTotal": 3
     },
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 19,
+      "m_goalNameID": 935155634,
       "m_goalUnderway": null,
       "m_hyperlink": null,
       "m_completeText": null,
@@ -94,66 +97,135 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_tallyCounter": {
+        "m_percentChance": 1.0,
+        "m_descriptor": "",
+        "m_descriptor2": "Fossa and Collect 3 Fur",
+        "m_count": 1,
+        "m_tallyResults": {
+          "m_results": []
+        }
+      },
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Fossa_Base_A_MOB.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "LM_Standin_Dasein_B_03_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17442F_00000005",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Khrulhu_Nothing_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Dasein_LM-HEAP_160.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1487466,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
-      "m_destinationZone": "Lemuria/LM_Z01_WildLands",
-      "m_locationName": "LM_Z01_WildLands",
-      "m_goalName": "Step 19",
-      "m_goalTitle": "WizardQuestGoals_Kill",
+      "m_destinationZone": "",
+      "m_locationName": "",
+      "m_goalName": "W3_Defeat",
+      "m_goalTitle": "WizardQuestGoals_00000201",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_bountyTotal": 1,
-      "m_bountyType": "BT_MOB_KILL",
       "m_npcAdjectives": [],
+      "m_bountyTotal": 1,
+      "m_bountyType": "BT_MOB_KILL"
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 1406950761,
+      "m_goalUnderway": null,
+      "m_hyperlink": null,
+      "m_completeText": null,
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Fossa",
+        "m_descriptor": "Renee Moosso",
         "m_descriptor2": "",
         "m_count": 1,
         "m_tallyResults": {
           "m_results": []
         }
-      }
-    },
-    {
-      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 20,
-      "m_goalUnderway": null,
-      "m_hyperlink": null,
-      "m_completeText": null,
-      "m_completeResults": {
-        "m_results": []
       },
-      "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cow_GangsterF_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
-      "m_autoQualify": false,
+      "m_autoQualify": true,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "LM-HEAP-NPC10_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17442F_00000006",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cow_GangsterF_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Renee_Moosso_LM-HEAP_001.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1524757,
+                "m_cameraName": ""
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "LM-HEAP-NPC10_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17442F_00000007",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cow_GangsterF_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Renee_Moosso_LM-HEAP_002.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1524757,
+                "m_cameraName": ""
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
-      "m_destinationZone": "Lemuria/LM_Z07_Heap",
-      "m_locationName": "LM_Z07_Heap",
-      "m_goalName": "Step 20",
-      "m_goalTitle": "WizardQuestGoals_TalkNPC",
-      "m_goalType": "GOAL_TYPE_PERSONA",
-      "m_personaName": "LM-HEAP-NPC10_Persona",
-      "m_usePatron": false,
-      "m_tallyCounter": {
-        "m_percentChance": 1.0,
-        "m_descriptor": "Renee Moosso",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      }
+      "m_destinationZone": "Lemuria/LM_Z01_WildLands",
+      "m_locationName": "Wildlands",
+      "m_goalName": "W4_DeliverSuppliesTo",
+      "m_goalTitle": "WizardQuestGoals_00000713",
+      "m_goalType": "GOAL_TYPE_USAGE",
+      "m_itemAdjectives": [],
+      "m_itemTotal": 1
     },
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
@@ -165,13 +237,86 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Cow_BullGangster_C_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "LM-HEAP-NPC11_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17442F_00000008",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Cow_BullGangster_C_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Paul_Cudd_LM-HEAP_001.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1524758,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -340.785,
+                "m_cameraOffsetY": 5517.707,
+                "m_cameraOffsetZ": -975.72,
+                "m_pitch": 0.15,
+                "m_yaw": -0.721365,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "LM-HEAP-NPC11_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17442F_00000009",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Cow_BullGangster_C_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Paul_Cudd_LM-HEAP_002.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1524758,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -340.785,
+                "m_cameraOffsetY": 5517.707,
+                "m_cameraOffsetZ": -975.72,
+                "m_pitch": 0.15,
+                "m_yaw": -0.721365,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Lemuria/LM_Z07_Heap",
       "m_locationName": "LM_Z07_Heap",
@@ -191,8 +336,8 @@
       }
     },
     {
-      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 22,
+      "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalNameID": 1406950697,
       "m_goalUnderway": null,
       "m_hyperlink": null,
       "m_completeText": null,
@@ -200,34 +345,218 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
-      "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": false,
-      "m_autoComplete": false,
-      "m_dialogList": null,
-      "m_noQuestHelper": false,
-      "m_destinationZone": "Lemuria/LM_Z07_Heap",
-      "m_locationName": "LM_Z07_Heap",
-      "m_goalName": "Step 22",
-      "m_goalTitle": "WizardQuestGoals_TalkNPC",
-      "m_goalType": "GOAL_TYPE_PERSONA",
-      "m_personaName": "LM-HEAP-NPC12_Persona",
-      "m_usePatron": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
         "m_descriptor": "Tom Holstein",
         "m_descriptor2": "",
-        "m_count": 0,
+        "m_count": 1,
         "m_tallyResults": {
           "m_results": []
         }
-      }
+      },
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Cow_BullGangster_A_NPC.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": true,
+      "m_autoComplete": false,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "LM-HEAP-NPC12_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17442F_00000010",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Cow_BullGangster_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Tom_Holstein_LM-HEAP_001.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1524759,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 9808.803,
+                "m_cameraOffsetY": -171.883,
+                "m_cameraOffsetZ": -1892.723,
+                "m_pitch": 0.15,
+                "m_yaw": -1.145685,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Shadoe_03_HolsteinConvo"
+                ]
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "LM-HEAP-NPC12_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17442F_00000011",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Cow_BullGangster_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Tom_Holstein_LM-HEAP_002.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1524759,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 9808.803,
+                "m_cameraOffsetY": -171.883,
+                "m_cameraOffsetZ": -1892.723,
+                "m_pitch": 0.15,
+                "m_yaw": -1.145685,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Shadoe_03_HolsteinConvo"
+                ]
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "LM_Standin_Shadoe_03_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17442F_00000012",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Deer_Hero_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Shadoe_LM-HEAP_025.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1487556,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 10058.607,
+                "m_cameraOffsetY": 13.674,
+                "m_cameraOffsetZ": -705.786,
+                "m_pitch": 0.15,
+                "m_yaw": 0.087606,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Shadoe_03_HolsteinConvo"
+                ]
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "LM_Standin_Shadoe_03_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17442F_00000013",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Deer_Hero_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Shadoe_LM-HEAP_026.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1487556,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 10058.607,
+                "m_cameraOffsetY": 13.674,
+                "m_cameraOffsetZ": -705.786,
+                "m_pitch": 0.15,
+                "m_yaw": 0.087606,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Shadoe_03_HolsteinConvo"
+                ]
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "LM-HEAP-NPC12_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17442F_00000014",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Cow_BullGangster_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Tom_Holstein_LM-HEAP_003.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1524759,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 9808.803,
+                "m_cameraOffsetY": -171.883,
+                "m_cameraOffsetZ": -1892.723,
+                "m_pitch": 0.15,
+                "m_yaw": -1.145685,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "LM_Standin_Shadoe_03_HolsteinConvo"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Lemuria/LM_Z07_Heap",
+      "m_locationName": "Heap",
+      "m_goalName": "W6_DeliverSuppliesTo",
+      "m_goalTitle": "WizardQuestGoals_00000713",
+      "m_goalType": "GOAL_TYPE_USAGE",
+      "m_itemAdjectives": [],
+      "m_itemTotal": 1
     },
     {
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
-      "m_goalNameID": 23,
+      "m_goalNameID": 1544204389,
       "m_goalUnderway": null,
       "m_hyperlink": null,
       "m_completeText": null,
@@ -235,30 +564,103 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
-      "m_displayImage2": "",
-      "m_clientTags": [],
-      "m_genericEvents": [],
-      "m_autoQualify": false,
-      "m_autoComplete": false,
-      "m_dialogList": null,
-      "m_noQuestHelper": false,
-      "m_destinationZone": "Lemuria/LM_Z07_Heap",
-      "m_locationName": "LM_Z07_Heap",
-      "m_goalName": "Step 23",
-      "m_goalTitle": "WizardQuestGoals_TalkNPC",
-      "m_goalType": "GOAL_TYPE_PERSONA",
-      "m_personaName": "LM-HEAP-NPC08b_Persona",
-      "m_usePatron": false,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Shadoe",
+        "m_descriptor": "",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
           "m_results": []
         }
-      }
+      },
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Deer_Hero_A_NPC.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "LM-HEAP-NPC08c_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17442F_00000015",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Deer_Hero_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Shadoe_LM-HEAP_027.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1524921,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 5315.32,
+                "m_cameraOffsetY": 1719.694,
+                "m_cameraOffsetZ": -1304.91,
+                "m_pitch": 0.15,
+                "m_yaw": -2.185767,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "LM-HEAP-NPC08c_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst17442F_00000016",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Deer_Hero_A_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Shadoe_LM-HEAP_028.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1524921,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 5315.32,
+                "m_cameraOffsetY": 1719.694,
+                "m_cameraOffsetZ": -1304.91,
+                "m_pitch": 0.15,
+                "m_yaw": -2.185767,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Lemuria/LM_Z07_Heap",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
+              }
+            ]
+          }
+        ]
+      },
+      "m_noQuestHelper": false,
+      "m_destinationZone": "Lemuria/LM_Z07_Heap",
+      "m_locationName": "Heap",
+      "m_goalName": "W7_TalkTo",
+      "m_goalTitle": "WizardQuestGoals_00000007",
+      "m_goalType": "GOAL_TYPE_PERSONA",
+      "m_personaName": "LM-HEAP-NPC08c_Persona",
+      "m_usePatron": false
     }
   ],
   "m_startResults": {
@@ -298,36 +700,36 @@
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "Step 18"
+        "W2_Collect"
       ],
       "m_completeQuest": false,
       "m_requiredORCount": 1
     },
     {
       "m_goalsAND": [
-        "Step 18"
+        "W2_Collect"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "Step 19"
+        "W3_Defeat"
       ],
       "m_completeQuest": false,
       "m_requiredORCount": 1
     },
     {
       "m_goalsAND": [
-        "Step 19"
+        "W3_Defeat"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "Step 20"
+        "W4_DeliverSuppliesTo"
       ],
       "m_completeQuest": false,
       "m_requiredORCount": 1
     },
     {
       "m_goalsAND": [
-        "Step 20"
+        "W4_DeliverSuppliesTo"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
@@ -342,25 +744,25 @@
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "Step 22"
+        "W6_DeliverSuppliesTo"
       ],
       "m_completeQuest": false,
       "m_requiredORCount": 1
     },
     {
       "m_goalsAND": [
-        "Step 22"
+        "W6_DeliverSuppliesTo"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "Step 23"
+        "W7_TalkTo"
       ],
       "m_completeQuest": false,
       "m_requiredORCount": 1
     },
     {
       "m_goalsAND": [
-        "Step 23"
+        "W7_TalkTo"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [],
@@ -380,19 +782,19 @@
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-HEAP-NPC08_Persona",
+            "m_personaName": "LM-HEAP-NPC08c_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "What would that solve? It doesn't fix the desperation that made them what they are. We're not dealing with monsters here, Wizard.",
+            "m_dialog": "WizQst17442F_00000000",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Deer_Hero_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/LM/Shadoe_LM-HEAP_021.mp3",
+            "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Shadoe_LM-HEAP_021.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1524754,
+            "m_actorTemplateID": 1524921,
             "m_cameraName": ""
           },
           {
@@ -404,9 +806,9 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "And yet they chose their path. They elected to be harmful. They weren't mind-controlled into it.",
+            "m_dialog": "WizQst17442F_00000001",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Khrulhu_Nothing_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/LM/Dasein_LM-HEAP_159.mp3",
+            "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Dasein_LM-HEAP_159.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1524741,
@@ -414,245 +816,75 @@
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-HEAP-NPC08_Persona",
+            "m_personaName": "LM-HEAP-NPC08c_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "People are responsible for the choices they make and the resulting consequences, but you can't dismiss the environment that creates those choices.",
+            "m_dialog": "WizQst17442F_00000002",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Deer_Hero_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/LM/Shadoe_LM-HEAP_022.mp3",
+            "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Shadoe_LM-HEAP_022.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1524754,
+            "m_actorTemplateID": 1524921,
             "m_cameraName": ""
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-HEAP-NPC08_Persona",
+            "m_personaName": "LM-HEAP-NPC08c_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "Just look at this place! Everyone here is scared, cold, hungry. Perhaps you need to see that for yourself. Try helping them, not fighting them.",
+            "m_dialog": "WizQst17442F_00000003",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Deer_Hero_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/LM/Shadoe_LM-HEAP_023.mp3",
+            "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Shadoe_LM-HEAP_023.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1524754,
+            "m_actorTemplateID": 1524921,
             "m_cameraName": ""
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-HEAP-NPC08_Persona",
+            "m_personaName": "LM-HEAP-NPC08c_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "Gather Fossa Fur to keep them warm and Wildland Cherries to keep them fed. Then maybe I can trust you to help with the Golden Lion.",
+            "m_dialog": "WizQst17442F_00000004",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Deer_Hero_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/LM/Shadoe_LM-HEAP_024.mp3",
+            "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Shadoe_LM-HEAP_024.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1524754,
+            "m_actorTemplateID": 1524921,
             "m_cameraName": ""
           }
         ]
       },
       {
-        "m_dialogTag": "Complete",
+        "m_dialogTag": "Underway",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-HEAP-NPC10_Persona",
+            "m_personaName": "LM-HEAP-NPC08c_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": null,
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "I ain't doin' nothin'. Oh, this is for me? Why? Is it poison? You working for Doctor Poisson? Lousy fishman.",
-            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cow_GangsterF_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/LM/Renee_Moosso_LM-HEAP_001.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 1524757,
-            "m_cameraName": ""
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-HEAP-NPC10_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": null,
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_requirements": null,
-            "m_dialog": "If you say so. Look, thanks. Boss ain't exactly been taking care of us since she got locked up. This really takes the edge off.",
-            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Cow_GangsterF_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/LM/Renee_Moosso_LM-HEAP_002.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 1524757,
-            "m_cameraName": ""
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-HEAP-NPC11_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": null,
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_requirements": null,
-            "m_dialog": "Hey, you the one what made the boss run off blubbering? Good. Guy's a real hard case.",
-            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Cow_BullGangster_C_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/LM/Paul_Cudd_LM-HEAP_001.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 1524758,
-            "m_cameraName": ""
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-HEAP-NPC11_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": null,
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_requirements": null,
-            "m_dialog": "But I got mouths to feed, you know. And each mouth has four stomachs to go with it. So thanks for this.",
-            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Cow_BullGangster_C_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/LM/Paul_Cudd_LM-HEAP_002.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 1524758,
-            "m_cameraName": ""
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-HEAP-NPC12_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": null,
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_requirements": null,
-            "m_dialog": "Hey, I think we fought in the jail! You ain't here to do it again, are you? Once was enough for me. But work's work. Let's-",
-            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Cow_BullGangster_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/LM/Tom_Holstein_LM-HEAP_001.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 1524759,
-            "m_cameraName": ""
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-HEAP-NPC12_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": null,
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_requirements": null,
-            "m_dialog": "Blankets and fruit, eh? You're a weird one. Most guys here would just whip a Bloodbat at me. But alright.",
-            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Cow_BullGangster_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/LM/Tom_Holstein_LM-HEAP_002.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 1524759,
-            "m_cameraName": ""
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-HEAP-NPC08_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": null,
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_requirements": null,
-            "m_dialog": "Mmahaha! Hahaha!",
+            "m_dialog": "WizQst17442F_00000004",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Deer_Hero_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/LM/Shadoe_LM-HEAP_025.mp3",
+            "m_soundFile": "|Sound_Dialogue_LM|WorldData|Sound/Dialogue/LM/Shadoe_LM-HEAP_024.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 1524754,
-            "m_cameraName": ""
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-HEAP-NPC08_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": null,
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_requirements": null,
-            "m_dialog": "And so the stranger sees the truth of Heap. Behind the monsters' masks are people, just trying to survive.",
-            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Deer_Hero_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/LM/Shadoe_LM-HEAP_026.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 1524754,
-            "m_cameraName": ""
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-HEAP-NPC12_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": null,
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_requirements": null,
-            "m_dialog": "Is... she narrating? That's weird. Boss hates narrators, calls them 'vestigial in a visual medium.' Me, I ain't so myopic.",
-            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Cow_BullGangster_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/LM/Tom_Holstein_LM-HEAP_003.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 1524759,
-            "m_cameraName": ""
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-HEAP-NPC08_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": null,
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_requirements": null,
-            "m_dialog": "At last the Shadoe may have an ally in her campaign, not of crimefighting, but of crime rehabilitation.",
-            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Deer_Hero_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/LM/Shadoe_LM-HEAP_027.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 1524754,
-            "m_cameraName": ""
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "LM-HEAP-NPC08_Persona",
-            "m_nameOverride": "",
-            "m_nameSTKey": null,
-            "m_guiDisplay": "",
-            "m_maxTimeSeconds": 0,
-            "m_invisible": false,
-            "m_requirements": null,
-            "m_dialog": "Hahahahahahahaha!",
-            "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Deer_Hero_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/LM/Shadoe_LM-HEAP_028.mp3",
-            "m_action": "",
-            "m_dialogEvent": "",
-            "m_actorTemplateID": 1524754,
+            "m_actorTemplateID": 1524921,
             "m_cameraName": ""
           }
         ]

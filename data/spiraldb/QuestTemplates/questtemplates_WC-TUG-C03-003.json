@@ -124,7 +124,9 @@
       "m_locationName": "ZoneLocName_439099",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_Lever.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "Tri_Gauntlet_Lever_2 instance"
+      ],
       "m_genericEvents": [
         "TriDoor2Open"
       ],

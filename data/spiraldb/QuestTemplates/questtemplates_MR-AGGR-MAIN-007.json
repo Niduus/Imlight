@@ -391,7 +391,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "MR-AGGR-NPC06_Persona",
+                  "m_personaName": "MR-AGGR-NPC06-B_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -402,7 +402,7 @@
                   "m_soundFile": "|Sound_Dialogue_MIR|WorldData|Sound/Dialogue/VizierFaizal_MIR_04.mp3",
                   "m_action": "",
                   "m_dialogEvent": "Music_Tense",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1381241,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 2,
                   "m_cameraOffsetX": 208.004,
@@ -533,7 +533,7 @@
                 },
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "MR-AGGR-NPC06_Persona",
+                  "m_personaName": "MR-AGGR-NPC06-B_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -544,7 +544,7 @@
                   "m_soundFile": "|Sound_Dialogue_MIR|WorldData|Sound/Dialogue/VizierFaizal_MIR_05.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1381241,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 0,
                   "m_cameraOffsetX": 98.91534,
@@ -751,7 +751,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "MR-AGGR-NPC08_Persona",
+                  "m_personaName": "MR-AGGR-NPC08-B_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -762,7 +762,7 @@
                   "m_soundFile": "|Sound_Dialogue_MIR|WorldData|Sound/Dialogue/Ozzy_MIR_36.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1381261,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 3,
                   "m_cameraOffsetX": 113.0842,
@@ -1127,14 +1127,14 @@
       },
       "m_tallyCounter": {
         "m_percentChance": 1,
-        "m_descriptor": "Sultana\u0027s Lounge",
+        "m_descriptor": "Sultana's Lounge",
         "m_descriptor2": "",
         "m_count": 0,
         "m_tallyResults": {
           "m_results": []
         }
       },
-      "m_locationName": "Sultana\u0027s Apartment",
+      "m_locationName": "Sultana's Apartment",
       "m_displayImage1": "GUI/QuestButtons/Location_MR_AggrobahSultanaLounge.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -1365,7 +1365,7 @@
           "m_results": []
         }
       },
-      "m_locationName": "Sultana\u0027s Apartment",
+      "m_locationName": "Sultana's Apartment",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Cat_WarriorF_D_MOB.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -1423,7 +1423,7 @@
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                "m_personaName": "MR-AGGR-NPC04-B_Persona",
+                "m_personaName": "MR-AGGR-NPC04_Persona",
                 "m_nameOverride": "",
                 "m_nameSTKey": "",
                 "m_guiDisplay": "",
@@ -1434,7 +1434,7 @@
                 "m_soundFile": "|Sound_Dialogue_MIR|WorldData|Sound/Dialogue/SultanaSharzad_MIR_35.mp3",
                 "m_action": "",
                 "m_dialogEvent": "TeleportPlayer_SultanaFoyer_01",
-                "m_actorTemplateID": 1381260,
+                "m_actorTemplateID": 1381236,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -1719,18 +1719,18 @@
           },
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-            "m_personaName": "MR-AGGR-NPC03_Persona",
+            "m_personaName": "MR-AGGR-NPC03-C_Persona",
             "m_nameOverride": "",
             "m_nameSTKey": "",
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "Exactly. A group of Fangs Street Snakes are in the River District now. They\u0027ve cornered the Ferals leader, Achmad Peece, in an alleyway.",
+            "m_dialog": "Exactly. A group of Fangs Street Snakes are in the River District now. They've cornered the Ferals leader, Achmad Peece, in an alleyway.",
             "m_picture": "GUI/NpcPortraits/Portrait_FennecFox_Boss_A_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_MIR|WorldData|Sound/Dialogue/Swan_MIR_12.mp3",
             "m_action": "",
             "m_dialogEvent": "WalkAwaySwan",
-            "m_actorTemplateID": 1381232,
+            "m_actorTemplateID": 1381292,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -1935,7 +1935,7 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "This is the moment of truth. The gangs are at each others\u0027 throats. If we can convince Peece to attend truce talks, the others will follow.",
+            "m_dialog": "This is the moment of truth. The gangs are at each others' throats. If we can convince Peece to attend truce talks, the others will follow.",
             "m_picture": "GUI/NpcPortraits/Portrait_Human_SultanaF_A_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_MIR|WorldData|Sound/Dialogue/SultanaSharzad_MIR_33.mp3",
             "m_action": "",

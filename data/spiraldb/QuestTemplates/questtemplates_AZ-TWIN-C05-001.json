@@ -2,13 +2,13 @@
   "$type": "Imcodec.ObjectProperty.TypeCache.QuestTemplate, Imcodec.ObjectProperty",
   "m_questName": "AZ-TWIN-C05-001",
   "m_questNameID": 0,
-  "m_questTitle": "Not a Cold Dead Place",
+  "m_questTitle": "QuestTitle_00001035",
   "m_questInfo": "",
   "m_questPrep": "",
   "m_questUnderway": "",
   "m_questComplete": "",
   "m_startGoals": [
-    "1_WizardQuestGoalsKill"
+    "Complete Huracan Encounter"
   ],
   "m_goals": [
     {
@@ -18,7 +18,7 @@
       ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL",
-      "m_goalName": "1_WizardQuestGoalsKill",
+      "m_goalName": "Complete Huracan Encounter",
       "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalUnderway": "",
@@ -55,52 +55,21 @@
             "m_zoneName": "Azteca/AZ_Z11_TwinGiants",
             "m_bShowsObject": false,
             "m_persist": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResRemoveDynaMod, Imcodec.ObjectProperty",
-            "m_dynaModClientTag": "AZ-TWIN-NPC10",
-            "m_useQuestAsOriginator": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResAddDynaMod, Imcodec.ObjectProperty",
-            "m_dynaModClientTag": "AZ-TWIN-NPC10",
-            "m_dynaModRemove": true,
-            "m_useQuestAsOriginator": false,
-            "m_dynaModState": "",
-            "m_zoneName": "",
-            "m_bShowsObject": false,
-            "m_persist": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResRemoveDynaMod, Imcodec.ObjectProperty",
-            "m_dynaModClientTag": "AZ-TWIN-NPC02",
-            "m_useQuestAsOriginator": false
-          },
-          {
-            "$type": "Imcodec.ObjectProperty.TypeCache.ResAddDynaMod, Imcodec.ObjectProperty",
-            "m_dynaModClientTag": "AZ-TWIN-NPC02",
-            "m_dynaModRemove": false,
-            "m_useQuestAsOriginator": false,
-            "m_dynaModState": "",
-            "m_zoneName": "Azteca/AZ_Z11_TwinGiants",
-            "m_bShowsObject": true,
-            "m_persist": false
           }
         ]
       },
       "m_tallyCounter": {
         "m_percentChance": 100,
         "m_descriptor": "",
-        "m_descriptor2": "Huracan Vicious Sky",
-        "m_count": 1,
-        "m_tallyResults": {
-          "m_results": []
-        }
+        "m_descriptor2": "WizardMobs_00001435",
+        "m_count": 1
       },
-      "m_locationName": "Twin Giants",
+      "m_locationName": "ZoneLocName_683154",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Tritops_Warrior_K_MOB.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "DDL_AZ_TG_Huracan"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -117,28 +86,18 @@
       "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
       "m_personaName": "AZ-TWIN-NPC02_Persona",
       "m_usePatron": false,
-      "m_goalName": "2_WizardQuestGoalsTalkNPC",
+      "m_goalName": "Speak with Chasca",
       "m_goalNameID": 0,
       "m_goalTitle": "WizardQuestGoals_TalkNPC",
       "m_goalUnderway": "",
       "m_hyperlink": "",
       "m_completeText": "",
-      "m_completeResults": {
-        "m_results": []
-      },
-      "m_tallyCounter": {
-        "m_percentChance": 1,
-        "m_descriptor": "",
-        "m_descriptor2": "",
-        "m_count": 0,
-        "m_tallyResults": {
-          "m_results": []
-        }
-      },
-      "m_locationName": "Twin Giants",
+      "m_locationName": "ZoneLocName_683131",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Pteradon_Queen_A_NPC.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "DDL_AZ_TG_Chasca"
+      ],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
@@ -147,7 +106,7 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
         "m_dialogs": [
           {
-            "m_dialogTag": "Completion",
+            "m_dialogTag": "Hyperlink",
             "m_dialogEntries": [
               {
                 "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -157,12 +116,12 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Your tale shatters my spirit!",
-                "m_picture": "GUI/NpcPortraits/Portrait_Pteradon_Queen_A_NPC.dds",
+                "m_dialog": "WizQstA6CB6_00000000",
+                "m_picture": "",
                 "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/ChascaDawnHour_AZT_16.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
-                "m_actorTemplateID": 470606,
+                "m_actorTemplateID": 0,
                 "m_cameraName": "",
                 "m_interpolationDuration": 0,
                 "m_cameraOffsetX": 0,
@@ -263,15 +222,6 @@
         "$type": "Imcodec.ObjectProperty.TypeCache.ResDropTable, Imcodec.ObjectProperty",
         "m_tableName": "AZ-TWIN-C05-001",
         "m_maxRolls": 0
-      },
-      {
-        "$type": "Imcodec.ObjectProperty.TypeCache.ResItemLoot, Imcodec.ObjectProperty",
-        "m_itemTemplateID": 730558,
-        "m_ignoreBankLimit": false,
-        "m_zoneLevelMin": 0,
-        "m_zoneLevelMax": 0,
-        "m_sendLootMessage": false,
-        "m_sourceType": ""
       }
     ]
   },
@@ -279,10 +229,18 @@
     "m_requirements": [
       {
         "$type": "Imcodec.ObjectProperty.TypeCache.ReqHasEntry, Imcodec.ObjectProperty",
-        "m_entryName": "Complete",
+        "m_entryName": "AZ-TWIN-C04-002_Complete",
         "m_displayName": "",
-        "m_isQuestRegistry": true,
-        "m_questName": "AZ-TWIN-C04-002",
+        "m_isQuestRegistry": false,
+        "m_questName": "",
+        "m_applyNOT": false,
+        "m_operator": "ROP_AND"
+      },
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ReqMagicLevel, Imcodec.ObjectProperty",
+        "m_magicSchool": "",
+        "m_numericValue": 80,
+        "m_operatorType": "OPERATOR_GREATER_THAN_EQ",
         "m_applyNOT": false,
         "m_operator": "ROP_AND"
       }
@@ -295,34 +253,34 @@
   "m_goalLogic": [
     {
       "m_goalsAND": [
-        "1_WizardQuestGoalsKill"
+        "Complete Huracan Encounter"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [
-        "2_WizardQuestGoalsTalkNPC"
+        "Speak with Chasca"
       ],
       "m_completeQuest": false,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     },
     {
       "m_goalsAND": [
-        "2_WizardQuestGoalsTalkNPC"
+        "Speak with Chasca"
       ],
       "m_goalsOR": [],
       "m_goalsToAdd": [],
       "m_completeQuest": true,
-      "m_requiredORCount": 1
+      "m_requiredORCount": 0
     }
   ],
-  "m_questLevel": 87,
-  "m_questRepeat": 0,
+  "m_questLevel": 1,
+  "m_questRepeat": 1,
   "m_onStartQuestScript": "",
   "m_onEndQuestScript": "",
   "m_dialogList": {
     "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
     "m_dialogs": [
       {
-        "m_dialogTag": "Prep",
+        "m_dialogTag": "Underway",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -332,12 +290,12 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "This tunnel will take you into the heart of the Pyramid of the Falling Star. Challenge the Shadow Queen and stop her ritual!",
+            "m_dialog": "WizQstA6CB6_00000001",
             "m_picture": "",
-            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/ChascaDawnHour_AZT_14.mp3",
+            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/ChascaDawnHour_AZT_15.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 683188,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,
@@ -398,7 +356,7 @@
         "m_noAggroNoDelay": false
       },
       {
-        "m_dialogTag": "Underway",
+        "m_dialogTag": "QuestInfo",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -408,12 +366,12 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "Follow this path into the heart of the Pyramid! Find the Shadow Queen and stop her ritual!",
+            "m_dialog": "WizQstA6CB6_00000002",
             "m_picture": "",
-            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/ChascaDawnHour_AZT_15.mp3",
+            "m_soundFile": "|Sound_Dialogue_AZT|WorldData|Sound/Dialogue/ChascaDawnHour_AZT_14.mp3",
             "m_action": "",
             "m_dialogEvent": "",
-            "m_actorTemplateID": 683188,
+            "m_actorTemplateID": 0,
             "m_cameraName": "",
             "m_interpolationDuration": 0,
             "m_cameraOffsetX": 0,

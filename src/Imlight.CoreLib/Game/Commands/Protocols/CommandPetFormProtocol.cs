@@ -104,6 +104,8 @@ internal class CommandPetFormProtocol : CommandProtocol {
         });
         session.Tell(new ZONE_102_PROTOCOL.MSG_PETFORMCHANGED { On = false }, null);
         TellGamePlayingAsPet(wizard, session, false);
+        // The mount put away for the look goes back on, where the zone allows mounts.
+        session.Tell(new ZONE_102_PROTOCOL.MSG_ENFORCEINTERIORMOUNT(), null);
         inform?.Invoke("You look like yourself again.");
 
         return true;
@@ -133,6 +135,9 @@ internal class CommandPetFormProtocol : CommandProtocol {
             return;
         }
 
+        // A rider keeps the wizard's own body on screen (the look was applied but never seen), so the mount is put
+        // away for the pet look and comes back when the look ends (EquipmentService.ReceiveEnforceInteriorMount).
+        session.Tell(new ZONE_102_PROTOCOL.MSG_ENFORCEINTERIORMOUNT { Force = true }, null);
         wizard.GameEffects.Add(effect);
         s_inPetForm[wizard.CharId] = 0;
         Broadcast(session, zone, new GAME_5_PROTOCOL.MSG_ADDEFFECT {
@@ -141,6 +146,8 @@ internal class CommandPetFormProtocol : CommandProtocol {
         });
         session.Tell(new ZONE_102_PROTOCOL.MSG_PETFORMCHANGED { On = true }, null);
         TellGamePlayingAsPet(wizard, session, true);
+        // A quest step done by using pet mode counts now (QuestService.CompletePetModeSteps).
+        session.Tell(new CHARACTER_103_PROTOCOL.MSG_QUESTCOMMAND { Action = "petmode", QuestName = "" }, null);
         Logger.Information("{0} took the look of their pet {1} (race {2}, colors {3}/{4}, pattern {5}, scale {6}).",
             Logger.Args(wizard.CharId, pet.m_templateID, (string) effect.m_sRace, look.Primary, look.Secondary, look.Pattern, look.Scale));
         inform("You now look like your pet. Press the button or type .petform again to turn back.");

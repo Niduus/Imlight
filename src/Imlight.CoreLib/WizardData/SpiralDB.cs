@@ -225,11 +225,17 @@ public static class SpiralDB {
             // Talk steps whose lines the game files keep only as "Hyperlink" say them when you talk.
             QuestTalkDialog.ApplyAll(questTemplates);
 
+            // Talk steps naming an NPC their zone lacks talk to the copy there that says their lines.
+            Imlight.CoreLib.Game.Quests.TalkStepCopies.ApplyAll(questTemplates);
+
             // Zone signals the real game's server sends when a quest step starts or ends (a boss spawning, a door opening).
             QuestGoalEvents.ApplyAll(questTemplates, extraPath);
 
             // The game's codes for the quests we rebuilt, so its zone scripts see them.
             QuestCodeAliases.Load(extraPath);
+
+            // Quests of the live game we have no file for, which the game's files wait on: they count as done.
+            QuestsCountedDone.Load(extraPath);
 
             // Spells the real game's quests teach that our quest files lack (school spells, Ra, Plow and Revive).
             QuestSpellRewards.ApplyAll(questTemplates, extraPath);

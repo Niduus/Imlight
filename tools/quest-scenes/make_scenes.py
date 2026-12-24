@@ -442,7 +442,9 @@ def main():
             wanted = {(g.get("m_tallyCounter") or {}).get("m_descriptor", "").strip() for g in goals} - {""}
             scores = {}
             for text in wanted:
-                for key in files_by_short.get(text, ()):
+                # A step text given as its key (WizQst1797CC_00000018, the Catmandu encounters) names its file itself.
+                keyed = re.match(r"(WizQst[0-9A-Fa-f]+)_\d+$", text)
+                for key in ([k for k in texts if k.upper() == keyed.group(1).upper()] if keyed else files_by_short.get(text, ())):
                     scores[key] = scores.get(key, 0) + 1
             best, score = max(sorted(scores.items()), key=lambda kv: kv[1], default=(None, 0))
             known = file_of.get(name) or file_of.get("#" + str(code_hash(name)))

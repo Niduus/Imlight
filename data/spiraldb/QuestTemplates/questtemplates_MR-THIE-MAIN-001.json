@@ -35,7 +35,7 @@
               "m_dialogEntries": [
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "MR-THIE-NPC01_Persona",
+                  "m_personaName": "MR-THIE-NPC01-B_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -46,7 +46,7 @@
                   "m_soundFile": "|Sound_Dialogue_MIR|WorldData|Sound/Dialogue/DevinnTheDrifter_MIR_19.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1397154,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 0,
                   "m_cameraOffsetX": -33.30589,
@@ -242,7 +242,7 @@
                 },
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "MR-THIE-NPC01_Persona",
+                  "m_personaName": "MR-THIE-NPC01-B_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -253,7 +253,7 @@
                   "m_soundFile": "|Sound_Dialogue_MIR|WorldData|Sound/Dialogue/DevinnTheDrifter_MIR_20.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1397154,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 0,
                   "m_cameraOffsetX": -219.778,
@@ -332,7 +332,7 @@
           "m_results": []
         }
       },
-      "m_locationName": "Thieves\u0027 Den",
+      "m_locationName": "Thieves' Den",
       "m_displayImage1": "GUI/QuestButtons/Location_MR_AliChamber.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -717,7 +717,7 @@
                 },
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "MR-THIE-NPC01_Persona",
+                  "m_personaName": "MR-THIE-NPC01-B_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -728,7 +728,7 @@
                   "m_soundFile": "|Sound_Dialogue_MIR|WorldData|Sound/Dialogue/DevinnTheDrifter_MIR_21.mp3",
                   "m_action": "",
                   "m_dialogEvent": "",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1397154,
                   "m_cameraName": "LOCATION",
                   "m_interpolationDuration": 0,
                   "m_cameraOffsetX": -102.6474,
@@ -859,7 +859,7 @@
                 },
                 {
                   "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
-                  "m_personaName": "MR-THIE-NPC01_Persona",
+                  "m_personaName": "MR-THIE-NPC01-B_Persona",
                   "m_nameOverride": "",
                   "m_nameSTKey": "",
                   "m_guiDisplay": "",
@@ -870,7 +870,7 @@
                   "m_soundFile": "|Sound_Dialogue_MIR|WorldData|Sound/Dialogue/DevinnTheDrifter_MIR_22.mp3",
                   "m_action": "",
                   "m_dialogEvent": "MR-THIE-MAIN-001_Goal01-B",
-                  "m_actorTemplateID": 0,
+                  "m_actorTemplateID": 1397154,
                   "m_cameraName": "",
                   "m_interpolationDuration": 0,
                   "m_cameraOffsetX": -141.3694,
@@ -1294,7 +1294,7 @@
           "m_results": []
         }
       },
-      "m_locationName": "Thieves\u0027 Den",
+      "m_locationName": "Thieves' Den",
       "m_displayImage1": "GUI/QuestButtons/Location_MR_AliChamber.dds",
       "m_displayImage2": "",
       "m_clientTags": [
@@ -1359,7 +1359,7 @@
                   "m_cameraOffsetX": -110.7643,
                   "m_cameraOffsetY": 735.7255,
                   "m_cameraOffsetZ": -903.5875,
-                  "m_pitch": -1.05463E-07,
+                  "m_pitch": -1.05463e-07,
                   "m_yaw": -0.5500005,
                   "m_roll": 0,
                   "m_cameraShakeType": "",
@@ -1432,7 +1432,7 @@
           "m_results": []
         }
       },
-      "m_locationName": "Thieves\u0027 Den",
+      "m_locationName": "Thieves' Den",
       "m_displayImage1": "GUI/QuestButtons/Location_MR_TheTrap.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -1474,7 +1474,7 @@
           "m_results": []
         }
       },
-      "m_locationName": "Thieves\u0027 Den",
+      "m_locationName": "Thieves' Den",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Skull_King_A_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -1694,7 +1694,7 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "It seems Ali Baboon is already waiting for us in his Audience Chamber, and he\u0027s anticipating three dancers, not just two.",
+            "m_dialog": "It seems Ali Baboon is already waiting for us in his Audience Chamber, and he's anticipating three dancers, not just two.",
             "m_picture": "",
             "m_soundFile": "|Sound_Dialogue_MIR|WorldData|Sound/Dialogue/DevinnTheDrifter_MIR_17.mp3",
             "m_action": "",
@@ -1761,7 +1761,7 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "Believe me, if there was any way out of this, I\u0027d take it. I know it might seem awkward, but follow us in and just... just dance.",
+            "m_dialog": "Believe me, if there was any way out of this, I'd take it. I know it might seem awkward, but follow us in and just... just dance.",
             "m_picture": "",
             "m_soundFile": "|Sound_Dialogue_MIR|WorldData|Sound/Dialogue/DevinnTheDrifter_MIR_18.mp3",
             "m_action": "",
@@ -1828,7 +1828,7 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "Oops! Forgot my dancing shoes! Not like I\u0027d need them, I suppose, but I\u0027d give us away anyhow. I\u0027ll stay out here. You go on. Break a leg!",
+            "m_dialog": "Oops! Forgot my dancing shoes! Not like I'd need them, I suppose, but I'd give us away anyhow. I'll stay out here. You go on. Break a leg!",
             "m_picture": "GUI/NpcPortraits/Portrait_Skull_King_A_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_MIR|WorldData|Sound/Dialogue/Ozzy_MIR_73.mp3",
             "m_action": "",

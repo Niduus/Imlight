@@ -189,7 +189,7 @@
         "m_count": 1
       },
       "m_locationName": "ZoneLocName_1217949",
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Location_Universal.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -509,7 +509,7 @@
         "m_count": 1
       },
       "m_locationName": "ZoneLocName_1217951",
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Location_Universal.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
@@ -829,7 +829,7 @@
         "m_count": 1
       },
       "m_locationName": "ZoneLocName_1217952",
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/QuestButtons/Location_Universal.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],

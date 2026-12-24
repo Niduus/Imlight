@@ -164,5 +164,21 @@
         }
       }
     ]
+  },
+  {
+    "ZoneName": "DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_Volcano2",
+    "Teleports": [
+      {
+        "TriggerName": "DS_ElevatorActivator",
+        "Teleport": {
+          "m_destinationLoc": "Target location-VolcanoDOWN",
+          "m_destinationZone": "DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_Volcano_Elevator_Down",
+          "m_exitTeleporter": 0,
+          "m_teleporterTag": 0,
+          "m_teleportType": "TELEPORT_STATIC",
+          "m_transitionID": 0
+        }
+      }
+    ]
   }
 ]

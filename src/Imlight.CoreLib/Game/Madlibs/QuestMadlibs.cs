@@ -81,11 +81,10 @@ internal static class QuestMadlibs {
         => gTemplate.m_goalType switch {
             GOAL_TYPE.GOAL_TYPE_WAYPOINT => GetMadlibBlockForWaypointGoal(gTemplate),
             GOAL_TYPE.GOAL_TYPE_PERSONA => GetMadlibBlockForPersonaGoal(gTemplate),
-            GOAL_TYPE.GOAL_TYPE_BOUNTY 
-                or GOAL_TYPE.GOAL_TYPE_BOUNTYCOLLECT 
-                or GOAL_TYPE.GOAL_TYPE_USAGE 
-                    => GetMadlibBlockForTalliedGoal(gTemplate, gInstance),
-            _ => new MadlibBlock()
+            // Every other kind (photo and collect steps, defeat-then-collect, fishing, encounters, ranks) words its step
+            // with the same title, place, what and count. With no words the game put "0" in their place ("Take Photo of 0
+            // in", "Defeat 0 and Collect 0 in", "Catch 0 in").
+            _ => GetMadlibBlockForTalliedGoal(gTemplate, gInstance),
         };
 
     private static MadlibBlock GetMadlibBlockForWaypointGoal(GoalTemplate gTemplate)

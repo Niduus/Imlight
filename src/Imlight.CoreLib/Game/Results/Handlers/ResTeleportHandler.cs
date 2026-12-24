@@ -101,6 +101,17 @@ internal sealed class ResTeleportHandler : BaseResultHandler<ResTeleport> {
             destinationLocation = stored.m_destinationLoc;
         }
 
+        // A teleporter inside a housing gauntlet names no destination, and none was ever recorded: its name says which room
+        // of the gauntlet it leads to (GauntletRooms). The wizard stood still on every one of them (issue #1787).
+        if (string.IsNullOrEmpty(destinationZone)
+            && context is GenericResultContext { TriggerName: { Length: > 0 } gauntletTrigger }
+            && Imlight.CoreLib.Game.Housing.GauntletRooms.Destination(context.GetZonePath(), gauntletTrigger) is { } gauntletRoom) {
+            Logger.Information("Teleport: trigger {0} in gauntlet room {1} names no destination; it leads to {2}.",
+                Logger.Args(gauntletTrigger, context.GetZonePath(), gauntletRoom));
+            destinationZone = gauntletRoom;
+            destinationLocation = "";
+        }
+
         // An airship flight (Marleybone's blimps to Chelsea Court and the Ironworks) teleports the player off at the end
         // of the trip, and names no destination either: it goes where the ride's own sign goes (RideZones). The players
         // sat on the blimp after it landed until they clicked the sign.
@@ -152,6 +163,20 @@ internal sealed class ResTeleportHandler : BaseResultHandler<ResTeleport> {
             // A way whose zone has its landing spot under the same name ("Teleport_Up_5thFloor (1)" lands on the Beacon of
             // Hope's "Target_Up_5thFloor") goes to that spot in this zone. The stored teleports pair most such ways, but not
             // one with a copy number, which then went to the zone its name seemed to name.
+            // A dungeon's way out goes where Wizard404's zone records say it does (DungeonExits.json), before any guess from
+            // names. Not a way on (named for one, or turned on partway through: the onward-step rule below handles those).
+            if (string.IsNullOrEmpty(destinationZone)
+                && context is GenericResultContext { TriggerName: { Length: > 0 } outTrigger }
+                && string.IsNullOrEmpty(Result.m_destinationLoc)
+                && Imlight.CoreLib.Game.World.DungeonExits.Of(context.GetZonePath()) is { } dungeonExit
+                && (outTrigger.Contains("Exit", StringComparison.OrdinalIgnoreCase) || !IsForwardDungeonTrigger(outTrigger))
+                && !TurnedOnLater(context.GetZonePath(), outTrigger)) {
+                destinationZone = dungeonExit.ExitZone;
+                destinationLocation = dungeonExit.Spot ?? "";
+                Logger.Information("Teleport: way out {0} of {1} names no destination; Wizard404 says it leads to {2} ({3}).",
+                    Logger.Args(outTrigger, context.GetZonePath(), destinationZone, destinationLocation.Length > 0 ? destinationLocation : "its start"));
+            }
+
             if (string.IsNullOrEmpty(destinationZone)
                 && context is GenericResultContext { TriggerName: { Length: > 0 } spotTrigger }
                 && LandingSpotNamedFor(context.GetZonePath(), spotTrigger) is { } landing) {
@@ -421,9 +446,20 @@ internal sealed class ResTeleportHandler : BaseResultHandler<ResTeleport> {
         try {
             if (ResourceManager.TryLoadArchive(zone, out var wad) && wad.OpenFile("gamedata.bin")?.ToArray() is { } bytes
                 && new BindSerializer().Deserialize<WizZoneData>(bytes, 1, out var data)) {
-                return data?.m_locationList?
-                    .Select(l => (string) l?.m_locName)
-                    .FirstOrDefault(n => n is not null && string.Equals(n, "Target_" + name, StringComparison.OrdinalIgnoreCase));
+                var spots = data?.m_locationList?.Select(l => (string) l?.m_locName).Where(n => n is not null).ToList() ?? [];
+                var exact = spots.FirstOrDefault(n => string.Equals(n, "Target_" + name, StringComparison.OrdinalIgnoreCase));
+                if (exact is not null) {
+                    return exact;
+                }
+
+                // A floor-to-floor way lands on the one spot of the same "01_to_02" ending: the Stone of Heaven passages'
+                // "TeleportSource_Level_01_to_02" lands on "TargetLocation_Floor_01_to_02" (it went to Stone of Heaven).
+                var floors = System.Text.RegularExpressions.Regex.Match(name, @"(\d+_to_\d+)$");
+                var paired = floors.Success
+                    ? spots.Where(n => n.StartsWith("Target", StringComparison.OrdinalIgnoreCase)
+                                       && n.EndsWith("_" + floors.Groups[1].Value, StringComparison.OrdinalIgnoreCase)).ToList()
+                    : [];
+                return paired.Count == 1 ? paired[0] : null;
             }
         }
         catch (Exception e) {

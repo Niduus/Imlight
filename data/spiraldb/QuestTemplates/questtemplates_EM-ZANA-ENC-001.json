@@ -867,7 +867,9 @@
       "m_locationName": "ZoneLocName_1254429",
       "m_displayImage1": "GUI/QuestButtons/Art_Quest_EM_DJ_Stand.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "EM-DJBooth instance"
+      ],
       "m_genericEvents": [
         "Event_KahnDanceSuccess"
       ],
@@ -912,7 +914,9 @@
       "m_locationName": "ZoneLocName_1254429",
       "m_displayImage1": "GUI/NpcPortraits/Portraits_Alphoi_Warrior_A_MOB.dds",
       "m_displayImage2": "",
-      "m_clientTags": [],
+      "m_clientTags": [
+        "EM-DanceHall-InvisoAlphoi instance"
+      ],
       "m_genericEvents": [
         "Event_DanceHallBattleVictory"
       ],

@@ -38,6 +38,7 @@
 
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using Imcodec.Cryptography;
 using Imcodec.ObjectProperty;
 using Imcodec.ObjectProperty.TypeCache;
@@ -57,14 +58,25 @@ internal class SpellFactory : RootDirectoryResourceSingleton<SpellFactory>, IMem
     private static readonly Dictionary<uint, string> s_spellTemplatePaths = [];
 
     protected override void AfterLoad() {
-        var serializer = new BindSerializer();
         var counter = 0;
 
-        foreach (var file in base.Files) {
-            var fileRecord = file.Key;
-            var fileStream = file.Value;
+        // Decoded side by side (one serializer per thread), then filed in the files' order: one at a time, the 18,621 spell
+        // files took 1.9 seconds of the server's start (2026-12-09).
+        var files = base.Files.ToArray();
+        var decoded = new (bool Ok, SpellTemplate Template)[files.Length];
+        System.Threading.Tasks.Parallel.For(0, files.Length,
+            () => new BindSerializer(),
+            (i, _, serializer) => {
+                decoded[i] = (serializer.Deserialize<SpellTemplate>(files[i].Value?.ToArray(), 1, out var template), template);
+                return serializer;
+            },
+            _ => { });
 
-            if (!serializer.Deserialize<SpellTemplate>(fileStream?.ToArray(), 1, out var spellTemplate)) {
+        for (var i = 0; i < files.Length; i++) {
+            var fileRecord = files[i].Key;
+            var (ok, spellTemplate) = decoded[i];
+
+            if (!ok) {
                 Logger.Error("Could not deserialize {0} as {1}", 
                     Logger.Args(fileRecord.FileName, nameof(SpellTemplate)));
 

@@ -124,7 +124,7 @@
           "m_results": []
         }
       },
-      "m_locationName": "Thieves\u0027 Den",
+      "m_locationName": "Thieves' Den",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Baboon_Thug_A_MOB.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -166,7 +166,7 @@
           "m_results": []
         }
       },
-      "m_locationName": "Thieves\u0027 Den",
+      "m_locationName": "Thieves' Den",
       "m_displayImage1": "GUI/NpcPortraits/Portrait_Dromel_Merchant_D_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
@@ -188,7 +188,7 @@
                 "m_guiDisplay": "",
                 "m_maxTimeSeconds": 0,
                 "m_invisible": false,
-                "m_dialog": "Well then, if you want to bust into Ali Baboon\u0027s Private Lounge, you\u0027re going to have to get a Key from one of the Fortee Thieves. Good luck.",
+                "m_dialog": "Well then, if you want to bust into Ali Baboon's Private Lounge, you're going to have to get a Key from one of the Fortee Thieves. Good luck.",
                 "m_picture": "GUI/NpcPortraits/Portrait_Dromel_Merchant_D_NPC.dds",
                 "m_soundFile": "|Sound_Dialogue_MIR|WorldData|Sound/Dialogue/DevinnTheDrifter_MIR_25.mp3",
                 "m_action": "",
@@ -467,7 +467,7 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "See? What did I tell you? He\u0027s turned coward, hiding away like that. We\u0027re not letting him be, though. Not until we get Istar\u0027s lamp.",
+            "m_dialog": "See? What did I tell you? He's turned coward, hiding away like that. We're not letting him be, though. Not until we get Istar's lamp.",
             "m_picture": "GUI/NpcPortraits/Portrait_Skull_King_A_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_MIR|WorldData|Sound/Dialogue/Ozzy_MIR_84.mp3",
             "m_action": "",
@@ -543,7 +543,7 @@
             "m_guiDisplay": "",
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
-            "m_dialog": "Like I said, as far as I know, there\u0027s no way into the Private Lounge without getting one of the Fortee Thieves to give up a Key.",
+            "m_dialog": "Like I said, as far as I know, there's no way into the Private Lounge without getting one of the Fortee Thieves to give up a Key.",
             "m_picture": "GUI/NpcPortraits/Portrait_Dromel_Merchant_D_NPC.dds",
             "m_soundFile": "|Sound_Dialogue_MIR|WorldData|Sound/Dialogue/DevinnTheDrifter_MIR_26.mp3",
             "m_action": "",

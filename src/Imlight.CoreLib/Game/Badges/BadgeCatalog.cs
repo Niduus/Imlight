@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -139,7 +140,8 @@ internal sealed class BadgeCatalog {
 
         BuildFilters();
         BuildCounters();
-        AutoAddRecords = [.. Records.Where(d => d.AutoAdd && d.Requirements is not null)];
+        // Every badge whose rules the server can check, not only the one the game files mark auto add (BadgeRules).
+        AutoAddRecords = [.. Records.Where(BadgeRules.IsChecked)];
         BuildEarnable(quests);
 
         IsReady = Records.Count > 0 && _byId.ContainsKey(s_noTitleId);

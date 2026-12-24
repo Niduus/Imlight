@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -1187,11 +1188,12 @@ internal static class CombatEffectApplicator {
     }
 
     /// <summary>
-    /// A heal aimed at one teammate who is defeated brings them back with the heal, as in the real game. A heal on a
-    /// whole side only heals who stands.
+    /// A heal aimed at one defeated wizard teammate brings them back with the heal, as in the real game. A heal on a
+    /// whole side only heals who stands. A defeated creature never comes back from a heal: the game has already hidden
+    /// it, so it stood again unseen and the battle could not end.
     /// </summary>
     private static bool RevivesWithHeal(SpellEffect effect, CombatDuelSubCircle caster, CombatDuelSubCircle target)
-        => target is { IsAlive: false, Occupied: true } && caster is not null && target.OccupiedTeam == caster.OccupiedTeam
+        => target is { IsAlive: false, Occupied: true, IsHumanPlayer: true } && caster is not null && target.OccupiedTeam == caster.OccupiedTeam
            && effect.m_effectTarget is kEffectTarget.kFriendlySingle or kEffectTarget.kFriendlySingleNotMe;
 
     /// <summary>

@@ -546,6 +546,21 @@ internal class CrownShopService(SessionActor sessionActor) : MessageService(sess
             return 0;
         }
 
+        // A Level Up elixir (Level 50 Elixir, First Arc, test level elixirs) is used the moment it is bought, as in the
+        // game. It used to be taken and change nothing.
+        if (Imlight.CoreLib.Game.Commands.Protocols.Level50Elixir.LevelUpOf(wizItemTemplate) is { } levelUp) {
+            if (!Imlight.CoreLib.Game.Commands.Protocols.Level50Elixir.TryUseLevelUp(SessionActor.ActorRef, GetActiveGameObject(), wizard, levelUp,
+                    out var said)) {
+                InformGameClient(said);
+
+                return s_errorPurchase;
+            }
+
+            InformGameClient(said);
+
+            return 0;
+        }
+
         var useFromBackpack = false;
         if (behaviors is not null) {
             if (message.PurchaseElixirEquipNow > 0) {

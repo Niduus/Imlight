@@ -17,7 +17,12 @@
       "m_hyperlink": null,
       "m_completeText": null,
       "m_completeResults": {
-        "m_results": []
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 1
+          }
+        ]
       },
       "m_goalRequirements": null,
       "m_tallyCounter": {
@@ -57,13 +62,130 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Kangaroos_Judge_B_MOB.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "WL-RANCH-NPC09-Scene_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1852DD_00000004",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Kangaroos_Judge_B_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Economy_Judge_Decker_WL-RANCH_001.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1594163,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 2262.175,
+                "m_cameraOffsetY": -3500.859,
+                "m_cameraOffsetZ": -1236.3,
+                "m_pitch": 0.15,
+                "m_yaw": 2.355279,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/Interiors/WL_Z06_I04_DemolitionTunnels",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Huntsman instance",
+                  "WL-StandIn-JudgeDecker instance"
+                ]
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "",
+                "m_nameOverride": "Huntsman Spider (D)",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1852DD_00000005",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Spider_Huntsman_A_MOB.dds",
+                "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Economy_Huntsman_Spider_Demo_WL-RANCH_001.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 0,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 2071.052,
+                "m_cameraOffsetY": -3669.178,
+                "m_cameraOffsetZ": -1234.3,
+                "m_pitch": 0.15,
+                "m_yaw": 2.492822,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/Interiors/WL_Z06_I04_DemolitionTunnels",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Huntsman instance",
+                  "WL-StandIn-JudgeDecker instance"
+                ]
+              },
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "WL-RANCH-NPC09-Scene_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1852DD_00000006",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Kangaroos_Judge_B_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Economy_Judge_Decker_WL-RANCH_002.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1594163,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": 2262.175,
+                "m_cameraOffsetY": -3500.859,
+                "m_cameraOffsetZ": -1236.3,
+                "m_pitch": 0.15,
+                "m_yaw": 2.355279,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/Interiors/WL_Z06_I04_DemolitionTunnels",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2,
+                "m_npcStandInList": [
+                  "WL-StandIn-Huntsman instance",
+                  "WL-StandIn-JudgeDecker instance"
+                ]
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Wallaru/Interiors/WL_Z06_I04_DemolitionTunnels",
       "m_locationName": "WL_Z06_I04_DemolitionTunnels",
@@ -72,11 +194,13 @@
       "m_goalType": "GOAL_TYPE_BOUNTY",
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "WL_Koala_JudgeF_B_02.AdjRef"
+      ],
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Economy Judge Decker",
-        "m_descriptor2": "",
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00004414",
         "m_count": 1,
         "m_tallyResults": {
           "m_results": []
@@ -93,13 +217,54 @@
         "m_results": []
       },
       "m_goalRequirements": null,
-      "m_displayImage1": "",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
       "m_displayImage2": "",
       "m_clientTags": [],
       "m_genericEvents": [],
       "m_autoQualify": false,
       "m_autoComplete": false,
-      "m_dialogList": null,
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": [
+          {
+            "m_dialogTag": "Completion",
+            "m_dialogEntries": [
+              {
+                "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
+                "m_personaName": "WL-RANCH-NPC05_Persona",
+                "m_nameOverride": "",
+                "m_nameSTKey": null,
+                "m_guiDisplay": "",
+                "m_maxTimeSeconds": 0,
+                "m_invisible": false,
+                "m_requirements": null,
+                "m_dialog": "WizQst1852DD_00000007",
+                "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
+                "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Judge_Veg_WL-RANCH_061.mp3",
+                "m_action": "",
+                "m_dialogEvent": "",
+                "m_actorTemplateID": 1594073,
+                "m_cameraName": "LOCATION",
+                "m_interpolationDuration": 2,
+                "m_cameraOffsetX": -158.792,
+                "m_cameraOffsetY": -3646.205,
+                "m_cameraOffsetZ": -353.37,
+                "m_pitch": 0.15,
+                "m_yaw": -0.525206,
+                "m_roll": 0,
+                "m_cameraShakeType": "",
+                "m_cameraShakeDuration": 0,
+                "m_cameraShakeAmplitude": 0,
+                "m_bypassCameraOnReview": true,
+                "m_cameraZoneName": "Wallaru/WL_Z06_CollieRanch",
+                "m_duration": 0,
+                "m_delay": 0,
+                "m_cameraHidePlayers": 2
+              }
+            ]
+          }
+        ]
+      },
       "m_noQuestHelper": false,
       "m_destinationZone": "Wallaru/WL_Z06_CollieRanch",
       "m_locationName": "WL_Z06_CollieRanch",
@@ -201,9 +366,9 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "Holy radishes! These documents are land deeds made out to some Valencian Prince named Mario, dated well before I even got here.",
+            "m_dialog": "WizQst1852DD_00000000",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/Judge_Veg_WL-RANCH_057.mp3",
+            "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Judge_Veg_WL-RANCH_057.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1594073,
@@ -218,9 +383,9 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "You met him? Oof, sounds like a fun guy. Well, Collie was right. The Judges are trying to muscle him out and sell the land to make a theme park.",
+            "m_dialog": "WizQst1852DD_00000001",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/Judge_Veg_WL-RANCH_058.mp3",
+            "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Judge_Veg_WL-RANCH_058.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1594073,
@@ -235,9 +400,9 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "Oh, crikey! There's an authorization here too, for demolition charges. They're going to level this place down to the foundations.",
+            "m_dialog": "WizQst1852DD_00000002",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/Judge_Veg_WL-RANCH_059.mp3",
+            "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Judge_Veg_WL-RANCH_059.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1594073,
@@ -252,9 +417,9 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "Judges are placing bombs in tunnels as we speak. You go deal with those. I'll talk to Ned about next steps.",
+            "m_dialog": "WizQst1852DD_00000003",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/Judge_Veg_WL-RANCH_060.mp3",
+            "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Judge_Veg_WL-RANCH_060.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1594073,
@@ -263,7 +428,7 @@
         ]
       },
       {
-        "m_dialogTag": "Complete",
+        "m_dialogTag": "Underway",
         "m_dialogEntries": [
           {
             "$type": "Imcodec.ObjectProperty.TypeCache.NPCDialogEntry, Imcodec.ObjectProperty",
@@ -274,9 +439,9 @@
             "m_maxTimeSeconds": 0,
             "m_invisible": false,
             "m_requirements": null,
-            "m_dialog": "Tourist trade, huh? Makes sense, I guess. Townies are running out of Dream Water to sell, they need something else.",
+            "m_dialog": "WizQst1852DD_00000003",
             "m_picture": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Kangaroo_Cabal_B_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/Judge_Veg_WL-RANCH_061.mp3",
+            "m_soundFile": "|Sound_Dialogue_WL|WorldData|Sound/Dialogue/Judge_Veg_WL-RANCH_060.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1594073,

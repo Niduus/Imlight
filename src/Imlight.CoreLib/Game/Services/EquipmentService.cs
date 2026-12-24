@@ -773,7 +773,9 @@ internal partial class EquipmentService(SessionActor sessionActor) : MessageServ
                     SpawnPetEntity();
                 }
             }
-            else if (wizard.InteriorStowedMountId != 0 && !wizard.IsInDuel) {
+            // In the pet look the mount stays away (it hides the look), even in zones that allow it.
+            else if (wizard.InteriorStowedMountId != 0 && !wizard.IsInDuel
+                     && !Commands.Protocols.CommandPetFormProtocol.IsInPetForm(wizard)) {
                 var gid = wizard.InteriorStowedMountId;
                 wizard.InteriorStowedMountId = 0;
                 WizardCollection.UpdateCharacterInteriorStowedMount(wizard);
@@ -963,6 +965,31 @@ internal partial class EquipmentService(SessionActor sessionActor) : MessageServ
 
             PlaySound(elixirTemplate.m_equipSound);
             InformGameClient($"Your backpack now holds {wizard.InventoryBehavior.Limit} items.");
+
+            return;
+        }
+
+        // A Level Up elixir (Level 50 Elixir, First Arc, test level elixirs) sets the level and is used up. As a timed
+        // elixir it only sat in the elixir slot and changed nothing.
+        if (Imlight.CoreLib.Game.Commands.Protocols.Level50Elixir.LevelUpOf(itemTemplate) is { } levelUp) {
+            if (!Imlight.CoreLib.Game.Commands.Protocols.Level50Elixir.TryUseLevelUp(SessionActor.ActorRef, GetActiveGameObject(), wizard, levelUp,
+                    out var said)) {
+                InformGameClient(said);
+
+                return;
+            }
+
+            if (wizard.InventoryBehavior.RemoveItem(item.m_globalID, out _)) {
+                WizardItemCollection.RemoveItem(wizard.CharId, item.m_globalID, reason: "used (level elixir)");
+                WizardCollection.UpdateCharacterItems(wizard);
+                SendToSocket(new GAME_5_PROTOCOL.MSG_INVENTORYBEHAVIOR_REMOVEITEM {
+                    GlobalID = wizard.GameObjectID,
+                    ItemID = item.m_globalID
+                });
+            }
+
+            PlaySound(elixirTemplate.m_equipSound);
+            InformGameClient(said);
 
             return;
         }

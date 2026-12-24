@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -188,11 +189,11 @@ internal class TrainService(SessionActor sessionActor) : MessageService(sessionA
         OfferTrainerAgain(response.ZoneObject);
     }
 
-    // The game closes the training window once a spell is learned and drops the trainer's Press X. The trainer offers
-    // itself again, so more spells can be trained without walking away and back.
+    // Once a spell is learned the game drops the trainer's Press X, while its training window stays open. The trainer
+    // offers itself again with the spells still left, so more spells can be trained without walking away and back.
     private void OfferTrainerAgain(ZoneEntity trainer)
         => trainer?.GetComponentOfType<InteractServiceMementoComponent>()?.ActorRef.Tell(
-            new ZONE_102_PROTOCOL.MSG_REFRESHSERVICEOPTIONS { PlayerActor = SessionActor.ActorRef });
+            new ZONE_102_PROTOCOL.MSG_REFRESHSERVICEOPTIONS { PlayerActor = SessionActor.ActorRef, KeepSpellList = true });
 
 
     private void TrainVanilla(Wizard wizard, InteractTrainerComponent trainer, int index, uint spellId, ZoneEntity trainerEntity) {

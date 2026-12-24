@@ -22,7 +22,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Spider Clan Fang",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00005197",
         "m_count": 1,
         "m_tallyResults": {
@@ -42,7 +42,9 @@
       "m_goalName": "1_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "AH_Khrulhu_BugF_A_05.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -58,7 +60,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Tree Clan Bristle",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00005198",
         "m_count": 1,
         "m_tallyResults": {
@@ -78,7 +80,9 @@
       "m_goalName": "2_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "AH_Khrulhu_TreeF_A_04.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -94,7 +98,7 @@
       "m_goalRequirements": null,
       "m_tallyCounter": {
         "m_percentChance": 1.0,
-        "m_descriptor": "Raven Clan Talon",
+        "m_descriptor": "",
         "m_descriptor2": "WizardMobs_00005199",
         "m_count": 1,
         "m_tallyResults": {
@@ -114,7 +118,9 @@
       "m_goalName": "3_WizardQuestGoalsKill",
       "m_goalTitle": "WizardQuestGoals_Kill",
       "m_goalType": "GOAL_TYPE_BOUNTY",
-      "m_npcAdjectives": [],
+      "m_npcAdjectives": [
+        "AH_Khrulhu_Bird_A_03.AdjRef"
+      ],
       "m_bountyTotal": 1,
       "m_bountyType": "BT_MOB_KILL"
     },
@@ -160,7 +166,7 @@
                 "m_requirements": null,
                 "m_dialog": "Approaching with heart open works every time! Wizard, meet Avio of the Raven Clan, Arbora of the Tree Clan and Weaver of the Spider Clan.",
                 "m_picture": "GUI/NpcPortraits/Portrait_Jackalope_Professor_A_NPC.dds",
-                "m_soundFile": "Sound/Dialogue/AH/Jaki_Whisperwind_AH-WHITE_107.mp3",
+                "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Jaki_Whisperwind_AH-WHITE_107.mp3",
                 "m_action": "",
                 "m_dialogEvent": "",
                 "m_actorTemplateID": 1752362,
@@ -261,7 +267,7 @@
             "m_requirements": null,
             "m_dialog": "I mean... I guess we did see those corrupting ghosty monster things.",
             "m_picture": "GUI/NpcPortraits/Portrait_Moose_Professor_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Tarrak_Hadfield_AH-WHITE_152.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Tarrak_Hadfield_AH-WHITE_152.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1752268,
@@ -278,7 +284,7 @@
             "m_requirements": null,
             "m_dialog": "Ooh, is that what drove the Shellions mad?",
             "m_picture": "GUI/NpcPortraits/Portrait_Jackalope_Professor_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Jaki_Whisperwind_AH-WHITE_104.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Jaki_Whisperwind_AH-WHITE_104.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1752362,
@@ -295,7 +301,7 @@
             "m_requirements": null,
             "m_dialog": "Maybe? There were Shellions? Good sign, I guess. But these things were also impacting the Eldritch in here... distorting them somehow.",
             "m_picture": "GUI/NpcPortraits/Portrait_Moose_Professor_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Tarrak_Hadfield_AH-WHITE_153.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Tarrak_Hadfield_AH-WHITE_153.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1752268,
@@ -312,7 +318,7 @@
             "m_requirements": null,
             "m_dialog": "Weird they're not affecting us. Maybe they only affect aquatic creatures? Or just get to them first? Either way... the gallery was sacked. So now what?",
             "m_picture": "GUI/NpcPortraits/Portrait_Jackalope_Professor_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Jaki_Whisperwind_AH-WHITE_105.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Jaki_Whisperwind_AH-WHITE_105.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1752362,
@@ -329,7 +335,7 @@
             "m_requirements": null,
             "m_dialog": "Best guess is as everything was crumbling, the Eldritch grabbed up what they could and ran. Which means, these feuding factions might have what we need.",
             "m_picture": "GUI/NpcPortraits/Portrait_Moose_Professor_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Tarrak_Hadfield_AH-WHITE_154.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Tarrak_Hadfield_AH-WHITE_154.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1752268,
@@ -346,7 +352,7 @@
             "m_requirements": null,
             "m_dialog": "Then we just need a way to make someone from all three groups see reason. I bet if we just approach them, with hearts open, they will listen.",
             "m_picture": "GUI/NpcPortraits/Portrait_Jackalope_Professor_A_NPC.dds",
-            "m_soundFile": "Sound/Dialogue/AH/Jaki_Whisperwind_AH-WHITE_106.mp3",
+            "m_soundFile": "|Sound_Dialogue_AH|WorldData|Sound/Dialogue/AH/Jaki_Whisperwind_AH-WHITE_106.mp3",
             "m_action": "",
             "m_dialogEvent": "",
             "m_actorTemplateID": 1752362,

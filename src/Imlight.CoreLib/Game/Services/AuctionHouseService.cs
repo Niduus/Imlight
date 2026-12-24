@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -91,7 +92,10 @@ internal class AuctionHouseService(SessionActor sessionActor) : MessageService(s
     [MessageHandler(typeof(WIZARD_12_PROTOCOL.MSG_AUCTIONHOUSEREQUEST))]
     private void ReceiveAuctionHouseRequest(WIZARD_12_PROTOCOL.MSG_AUCTIONHOUSEREQUEST message) {
         // Turned off, still starting, or closed: tell the player and leave the stock alone.
-        if (BazaarLink.Visit() is var state and not BazaarState.Open) {
+        // Selling only pays gold, so it goes on while the Bazaar bot is still waking up (the server's own stock book
+        // answers meanwhile). Refused, the price question went unanswered and the game kept Sell grey.
+        if (BazaarLink.Visit() is var state and not BazaarState.Open
+            && !(state == BazaarState.Opening && IsSelling(message.Command) && BazaarBook.Mode != BazaarMode.Actual)) {
             RefuseBazaar(state, message);
 
             return;
@@ -107,6 +111,7 @@ internal class AuctionHouseService(SessionActor sessionActor) : MessageService(s
             case 2:
                 // LOCK_SELL_PRICE: the game asks what an item sells for and shows "Are you sure...?"; Yes sends 4.
                 // The game also asks again by itself when the backpack changes, so this never sells.
+                Logger.Information("Bazaar: sell price asked for item {0} (template {1}).", Logger.Args(message.itemGlobalID, message.itemTemplateID));
                 LockSellPrice(message.itemGlobalID, message.itemTemplateID);
                 break;
             case 3:
@@ -115,8 +120,10 @@ internal class AuctionHouseService(SessionActor sessionActor) : MessageService(s
             case 4:
                 // SELL_TO_AUCTIONHOUSE: the Yes of the sell question. A treasure card comes with only its card id.
                 Logger.Information("Bazaar: sell {0} (template {1}).", Logger.Args(message.itemGlobalID, message.itemTemplateID));
-                SellToAuctionHouse(message.itemGlobalID != 0 ? message.itemGlobalID
-                    : (message.itemTemplateID & ~0xFFFFFFFFUL) == CARD_TYPE ? message.itemTemplateID : _lockedSellId, message.key);
+                // The game may name the item by its Bazaar entry id (the template with the Bazaar's type bits) instead
+                // of the copy held, so that id is turned into a held copy of the same kind.
+                SellToAuctionHouse(HeldCopy(GetActiveWizard(), message.itemGlobalID != 0 ? message.itemGlobalID
+                    : (message.itemTemplateID & ~0xFFFFFFFFUL) == CARD_TYPE ? message.itemTemplateID : _lockedSellId), message.key);
                 break;
             case 5:
             case 7:
@@ -161,7 +168,12 @@ internal class AuctionHouseService(SessionActor sessionActor) : MessageService(s
                     InformGameClient(text, isImportant: state == BazaarState.Disabled);
                 }
 
-                SendList(message.npcGlobalID, message.category, []);
+                // While the Bazaar is waking up the tab gets no list at all: an empty list leaves the tab showing nothing
+                // until the window is opened again, and with no answer the next click asks again.
+                if (state != BazaarState.Opening) {
+                    SendList(message.npcGlobalID, message.category, []);
+                }
+
                 break;
             case 3:
                 SendBuyConfirm(failed: true);
@@ -170,9 +182,32 @@ internal class AuctionHouseService(SessionActor sessionActor) : MessageService(s
                 }
 
                 break;
+            case 2:
+                // The sell price question: the game keeps Sell grey until it is answered, so it gets a "no", and the
+                // player hears why (not every time: the game asks again by itself when the backpack changes).
+                Logger.Information("Bazaar: sell price asked, but the Bazaar is {0}.", Logger.Args(state));
+                SendToSocket(new WIZARD_12_PROTOCOL.MSG_AUCTIONRESPONSE {
+                    Command = 2,
+                    ItemTemplateID = message.itemTemplateID,
+                    Cost = 0,
+                    ReturnCode = 1,
+                });
+                if (DateTime.UtcNow - _lastSellRefusalTold > s_sellRefusalQuiet && RefusalText(state) is { Length: > 0 } priceText) {
+                    _lastSellRefusalTold = DateTime.UtcNow;
+                    InformGameClient(priceText);
+                }
+
+                break;
+            case 4:
+                SendToSocket(new WIZARD_12_PROTOCOL.MSG_SHOPSELLCONFIRM { ClientRequestID = 0, GlobalID = 0, Failure = 1 });
+                if (RefusalText(state) is { Length: > 0 } soldText) {
+                    InformGameClient(soldText);
+                }
+
+                break;
             case 1:
             case 6:
-                // The price lock and the stock request: nothing to say twice.
+                // The buy price lock and the stock request: nothing to say twice.
                 break;
             default:
                 // Selling or Buy More: nothing changes hands.
@@ -182,6 +217,56 @@ internal class AuctionHouseService(SessionActor sessionActor) : MessageService(s
 
                 break;
         }
+    }
+
+    // The price question (2), the Yes of a sale (4) and Sell More (8).
+    private static bool IsSelling(sbyte command) => command is 2 or 4 or 8;
+
+    // When the player was last told why a sale was refused, so the game's own repeat questions do not fill the chat.
+    private DateTime _lastSellRefusalTold = DateTime.MinValue;
+    private static readonly TimeSpan s_sellRefusalQuiet = TimeSpan.FromSeconds(10);
+
+    // The type bits the Bazaar puts on an item's, snack's or reagent's entry id.
+    private const ulong BAZAAR_TYPE = 9UL << 40;
+
+    /// <summary>
+    /// The held copy a sell is about. The game names a backpack item, snack or reagent by its own id, but may also name
+    /// it by its Bazaar entry id (the template id, with the Bazaar's type bits on top): that is turned into the id of a
+    /// held copy that can be sold, in the backpack first, then the snack bag, then the reagent bag. Any other id (a
+    /// treasure card's, or one that is not held) comes back as it is.
+    /// </summary>
+    private static ulong HeldCopy(Imlight.CoreLib.WizardData.Models.Player.Wizard wizard, ulong id) {
+        if (id == 0 || wizard.InventoryBehavior.HasItem(id) || wizard.PetSnackBehavior.HasSnackID(id) || wizard.AlchemyBehavior.HasReagentID(id)) {
+            return id;
+        }
+
+        var type = id & ~0xFFFFFFFFUL;
+        if (type != BAZAAR_TYPE && type != 0) {
+            return id;
+        }
+
+        var templateId = (uint) (id & 0xFFFFFFFFUL);
+        if ((wizard.InventoryBehavior.Items ?? []).FirstOrDefault(item => item is not null && item.m_templateID == templateId
+                && !ItemHelper.IsLocked(item) && !ItemHelper.IsStitched(item) && !wizard.IsFilledVault(item.m_globalID.Full)) is { } held) {
+            return held.m_globalID.Full;
+        }
+
+        if (wizard.PetSnackBehavior.GetSnack(templateId) is { } snack) {
+            return snack.m_globalID.Full;
+        }
+
+        return wizard.AlchemyBehavior.GetReagent(templateId) is { } reagent ? reagent.m_globalID.Full : id;
+    }
+
+    /// <summary>What the Bazaar pays for one backpack item: half its value (more when dyed), and never less than 1 gold.
+    /// A price of 0 counts as "cannot be sold", so starter gear worth nothing could never be sold.</summary>
+    private static int ItemSellPrice(WizItemTemplate template) {
+        var price = Math.Max(1, (int) Math.Ceiling(template.m_baseCost * 0.5f));
+        if (template.m_numPrimaryColors != 1 && template.m_numSecondaryColors != 0) {
+            price = (int) Math.Ceiling(price * 1.225f);
+        }
+
+        return price;
     }
 
     private void SendAuctionHouseContents(ulong npcId, uint category, uint key) {
@@ -370,7 +455,9 @@ internal class AuctionHouseService(SessionActor sessionActor) : MessageService(s
         // Buy More (7) never sells. A treasure card's bazaar id is the same as the id of the copies in the book, so Buy
         // More of a card the player already had sold those copies instead.
         var buying = message.Command == 7;
-        foreach (var id in new[] { message.itemGlobalID, message.itemTemplateID }.Where(id => id != 0)) {
+        foreach (var asked in new[] { message.itemGlobalID, message.itemTemplateID }.Where(id => id != 0)) {
+            // Sell More (8) may name the item by its Bazaar entry id: that becomes a held copy of the same kind.
+            var id = message.Command == 8 ? HeldCopy(wizard, asked) : asked;
             if (!buying) {
                 if (wizard.PetSnackBehavior.HasSnackID(id)) {
                     var snack = wizard.PetSnackBehavior.Snacks.First(s => s.m_globalID.Full == id);
@@ -595,10 +682,7 @@ internal class AuctionHouseService(SessionActor sessionActor) : MessageService(s
         }
 
         // Bazaar buys items at 50% of their value.
-        var each = (int) Math.Ceiling(template.m_baseCost * 0.5f);
-        if (template.m_numPrimaryColors != 1 && template.m_numSecondaryColors != 0) {
-            each = (int) Math.Ceiling(each * 1.225f);
-        }
+        var each = ItemSellPrice(template);
 
         var gold = each * sold.Count;
         foreach (var id in sold) {
@@ -671,27 +755,28 @@ internal class AuctionHouseService(SessionActor sessionActor) : MessageService(s
     /// </summary>
     private void LockSellPrice(ulong itemGlobalId, ulong templateId) {
         var wizard = GetActiveWizard();
-        var id = itemGlobalId != 0 ? itemGlobalId : templateId;
+        var id = HeldCopy(wizard, itemGlobalId != 0 ? itemGlobalId : templateId);
         _lockedSellId = id;
-        ulong shownTemplate = templateId;
+        // The answer names the item with the same id the game asked with (a Bazaar entry id: the template with the
+        // Bazaar's type bits). The game matches the answer to its question by that id; answered with the bare template
+        // id, it never showed "Are you sure...?" and Sell went back to waiting, so nothing ever sold.
+        ulong Shown(ulong heldTemplate) => templateId != 0 ? templateId : heldTemplate;
+        ulong shownTemplate;
         var price = 0;
         if (wizard.InventoryBehavior.GetItem(id) is { } item) {
-            shownTemplate = item.m_templateID;
+            shownTemplate = Shown(item.m_templateID);
             if (CoreObjectFactory.GetCoreTemplate(item.m_templateID) is WizItemTemplate template
                 && !ItemHelper.IsLocked(item) && !wizard.IsFilledVault(id) && !ItemHelper.IsStitched(item)
                 && !template.m_adjectiveList.Any(x => x == "FLAG_NoAuction")) {
-                price = (int) Math.Ceiling(template.m_baseCost * 0.5f);
-                if (template.m_numPrimaryColors != 1 && template.m_numSecondaryColors != 0) {
-                    price = (int) Math.Ceiling(price * 1.225f);
-                }
+                price = ItemSellPrice(template);
             }
         }
         else if (wizard.PetSnackBehavior.Snacks?.FirstOrDefault(snack => snack.m_globalID.Full == id) is { } snack) {
-            shownTemplate = snack.m_templateID;
+            shownTemplate = Shown(snack.m_templateID);
             price = BagPrice(snack.m_templateID);
         }
         else if (wizard.AlchemyBehavior.Reagents?.FirstOrDefault(reagent => reagent.m_globalID.Full == id) is { } reagent) {
-            shownTemplate = reagent.m_templateID;
+            shownTemplate = Shown(reagent.m_templateID);
             price = BagPrice(reagent.m_templateID);
         }
         else if ((id & ~0xFFFFFFFFUL) == CARD_TYPE && wizard.SpellbookBehavior.TreasureCardCount((uint) (id & 0xFFFFFFFFUL)) > 0) {
@@ -700,9 +785,11 @@ internal class AuctionHouseService(SessionActor sessionActor) : MessageService(s
         }
         else {
             // Gone already (the game asks again after a sale): nothing to answer.
+            Logger.Information("Bazaar: sell price of {0}, which the player does not hold: not answered.", Logger.Args(id));
             return;
         }
 
+        Logger.Information("Bazaar: sell price answer {0} gold (item {1}, answered as {2}).", Logger.Args(price, id, shownTemplate));
         SendToSocket(new WIZARD_12_PROTOCOL.MSG_AUCTIONRESPONSE {
             Command = 2,
             ItemTemplateID = shownTemplate,
@@ -756,7 +843,10 @@ internal class AuctionHouseService(SessionActor sessionActor) : MessageService(s
             return;
         }
 
-        var template = (WizItemTemplate) CoreObjectFactory.GetCoreTemplate(item.m_templateID);
+        if (CoreObjectFactory.GetCoreTemplate(item.m_templateID) is not WizItemTemplate template) {
+            SendToSocket(new WIZARD_12_PROTOCOL.MSG_SHOPSELLCONFIRM { ClientRequestID = 0, GlobalID = 0, Failure = 1 });
+            return;
+        }
 
         var isLocked = ItemHelper.IsLocked(item);
         if (isLocked) {
@@ -779,10 +869,7 @@ internal class AuctionHouseService(SessionActor sessionActor) : MessageService(s
         }
 
         // Calculate gold sell value.
-        var gold = (int) Math.Ceiling(template.m_baseCost * 0.5f); // Bazaar buys items at 50% of their value.
-        if (template.m_numPrimaryColors != 1 && template.m_numSecondaryColors != 0) {
-            gold = (int) Math.Ceiling(gold * 1.225f);
-        }
+        var gold = ItemSellPrice(template); // Bazaar buys items at 50% of their value.
 
         // Remove item from inventory, then put it up in the Bazaar (the Bazaar bot keeps the stock).
         _ = wizard.RemoveItemFromInventory(itemGlobalId, reason: "sold at the Bazaar");
