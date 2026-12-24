@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -119,8 +120,10 @@ internal sealed partial class CombatCreatureAIComponent(ZoneEntity entity) : Zon
     private bool _naturalAttackCooling;
 
     private Hand _roundHand;
+    // Only teammates still standing. A defeated one has 0 health, so it always looked the most hurt: a healer (the Dark
+    // Fairy beside Rattlebones) kept healing a defeated boss, which the game had already hidden.
     private CombatDuelSubCircle[] _friendlySubcircles
-        => [.. _currentDuelComponent.ActiveSubCircles.Where(x => x.OccupiedTeam == _currentSubCircle.OccupiedTeam)];
+        => [.. _currentDuelComponent.ActiveSubCircles.Where(x => x.OccupiedTeam == _currentSubCircle.OccupiedTeam && x.IsAlive)];
     private bool _isHealingViable
         => _friendlySubcircles.Any(x => HealthFraction(x) < _healingThreshold);
     // Whole numbers divided gave 0 or 1, never the fraction in between.
