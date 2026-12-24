@@ -4,11 +4,11 @@
 - Post: https://discord.com/channels/1576117907186782278/1577116828671414292
 - Started by: ANON1
 - Created: 2026-12-01T00:19:13.369Z
-- Tags: Not Fixed, Interactable
-- Status: open
+- Tags: Fixed, Interactable
+- Status: no longer tagged
 - Messages: 1, attachments: 2
 - GitHub issue: https://github.com/Niduus/Imlight/issues/1781
-- Saved: 2026-12-09T01:01:49.751Z
+- Saved: 2026-12-24T03:54:06.763Z
 
 ## Opening post
 **ANON1** · 2026-12-01T00:19:13.369Z

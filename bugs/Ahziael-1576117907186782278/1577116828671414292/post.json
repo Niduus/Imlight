@@ -10,19 +10,19 @@
   "authorName": "ANON1",
   "createdAt": "2026-12-01T00:19:13.369Z",
   "tags": [
-    "Not Fixed",
+    "Fixed",
     "Interactable"
   ],
-  "collected": true,
+  "collected": false,
   "issue": {
     "repo": "Niduus/Imlight",
     "number": 1781,
     "url": "https://github.com/Niduus/Imlight/issues/1781",
-    "state": "open"
+    "state": "closed"
   },
-  "archived": false,
-  "locked": false,
-  "syncedAt": "2026-12-09T01:01:49.751Z",
+  "archived": true,
+  "locked": true,
+  "syncedAt": "2026-12-24T03:54:06.763Z",
   "messages": [
     {
       "id": "1577116828671414292",
@@ -41,7 +41,7 @@
           "size": 802809,
           "isImage": true,
           "file": "1577116828671414292-1.png",
-          "pushed": false
+          "pushed": true
         },
         {
           "id": "1577116829560864851",
@@ -50,9 +50,12 @@
           "size": 1196261,
           "isImage": true,
           "file": "1577116828671414292-2.png",
-          "pushed": false
+          "pushed": true
         }
       ]
     }
-  ]
+  ],
+  "pushedAt": "2026-12-09T01:01:54.960Z",
+  "pushedRepo": "Niduus/Imlight#v2",
+  "fixedByIssue": true
 }
