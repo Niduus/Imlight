@@ -351,7 +351,11 @@ internal static class OverlayHost {
         s_glideTimer = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(16) };
         s_glideTimer.Tick += (_, _) => {
             try {
+#if HELLHOUND
                 if (OverlayMinimapData.Wanted.Length > 0 || OverlayUltimusData.Wanted) {
+#else
+                if (OverlayMinimapData.Wanted.Length > 0) {
+#endif
                     FollowAll();
                 }
             }
@@ -699,7 +703,9 @@ internal static class OverlayHost {
 
         OverlayMinimapData.Tick();
         OverlayQuestData.Tick();
+#if HELLHOUND
         OverlayUltimusData.Tick();
+#endif
         if (!TryTakeTurn()) {
             return;
         }
@@ -788,6 +794,7 @@ internal static class OverlayHost {
         // And the ones that show a Quest Tracker: the link asks the server for their quests.
         var wantsQuests = (ShowsMine(s_design) && OverlayRenderer.HasQuestTracker(s_design.Elements)) || OverlayRenderer.HasQuestTracker(ServerElements);
         OverlayQuestData.Wanted = wantsQuests ? [.. s_windows.Keys.Select(w => w.ToInt64())] : [];
+#if HELLHOUND
         // And whether any shows the Ultimus Spectator or the Quest Team Spectator (each needs the Minimap add-on downloaded,
         // not the player's Minimap on the overlay): the link asks the server for each one shown. They are separate feeds:
         // both can be on at once without touching each other.
@@ -800,6 +807,7 @@ internal static class OverlayHost {
         OverlayUltimusData.SetWanted(OverlayUltimusData.ANYONE_KEY, (canSpectate && OverlayAddon.IsInstalled(s_installFolder, "Spectate Anyone")
                                                                      && shown.Any(e => e.WatchesAnyone)) || OverlayUltimusData.PageWanted(OverlayUltimusData.ANYONE_KEY));
         OverlayUltimusData.SetWanted(OverlayUltimusData.TEAM_KEY, (canSpectate && shown.Any(e => e.WatchesTeam)) || OverlayUltimusData.PageWanted(OverlayUltimusData.TEAM_KEY));
+#endif
     }
 
     // The game's own moves, resizes, shows and hides reach the overlay as they happen, not only on the next tick.
@@ -1061,7 +1069,11 @@ internal static class OverlayHost {
         private int _drawnVersion = -1;
         private int _drawnMap = -1;
         private (int W, int H, double Scale) _drawnSize;
+#if HELLHOUND
         private ((bool Full, bool Note) Mine, (bool Full, bool Note) Ultimus, (bool Full, bool Note) Team, (bool Full, bool Note) Anyone) _drawnLayout;
+#else
+        private (bool Full, bool Note) _drawnLayout;
+#endif
         private int _drawnQuests = -1;
         private int _drawnUltimus = -1;
         private Control? _picture;
@@ -1299,13 +1311,18 @@ internal static class OverlayHost {
 
             // Each Quest Tracker line (a quest picks it, a list's name folds it), under the full screen map's buttons
             // and not while the full screen map covers the game.
+#if HELLHOUND
             if (OverlayMinimapData.FullZoom(game.ToInt64()) is null && OverlayUltimusData.Keys.All(k => OverlayMinimapData.FullZoom(k) is null)) {
+#else
+            if (OverlayMinimapData.FullZoom(game.ToInt64()) is null) {
+#endif
                 foreach (var tracker in Avalonia.VisualTree.VisualExtensions.GetVisualDescendants(picture).OfType<QuestTrackerView>()) {
                     foreach (var (area, line) in tracker.Lines(picture)) {
                         found.Add((new OverlayElement { Kind = OverlayElement.BUTTON, Action = line.Action, Command = line.Value, Visible = true }, false, Pixels(area)));
                     }
                 }
 
+#if HELLHOUND
                 // The Quest Team Spectator's names in its quest box: a click watches that member.
                 foreach (var name in Avalonia.VisualTree.VisualExtensions.GetVisualDescendants(picture).OfType<Control>()) {
                     if (name.Tag is UltimusViews.MemberPick pick && name.Bounds.Width > 0 && name.IsEffectivelyVisible
@@ -1335,6 +1352,7 @@ internal static class OverlayHost {
                         }, false, Pixels(new Rect(trackAt, name.Bounds.Size))));
                     }
                 }
+#endif
             }
 
             foreach (var child in picture is Panel panel ? panel.Children : []) {
@@ -1442,6 +1460,7 @@ internal static class OverlayHost {
             // A minimap's new map from the server, and its glide between maps, draw only the minimap's corner again;
             // the whole overlay is laid out again only when the design, the window or the minimap's size changes.
             // Ultimus's own minimap (Ultimus Spectator) is drawn again with the player's when either changes.
+#if HELLHOUND
             var map = OverlayMinimapData.VersionOf(game.ToInt64()) + OverlayMinimapData.VersionOf(OverlayUltimusData.KEY)
                       + OverlayMinimapData.VersionOf(OverlayUltimusData.TEAM_KEY) + OverlayMinimapData.VersionOf(OverlayUltimusData.ANYONE_KEY);
             var moving = OverlayMinimapData.Moving(game.ToInt64()) || OverlayMinimapData.Moving(OverlayUltimusData.KEY)
@@ -1450,6 +1469,12 @@ internal static class OverlayHost {
             var ultimus = OverlayUltimusData.Wanted ? OverlayUltimusData.Version : _drawnUltimus;
             var layout = (OverlayMinimapData.LayoutOf(game.ToInt64()), OverlayMinimapData.LayoutOf(OverlayUltimusData.KEY),
                 OverlayMinimapData.LayoutOf(OverlayUltimusData.TEAM_KEY), OverlayMinimapData.LayoutOf(OverlayUltimusData.ANYONE_KEY));
+#else
+            var map = OverlayMinimapData.VersionOf(game.ToInt64());
+            var moving = OverlayMinimapData.Moving(game.ToInt64());
+            var ultimus = _drawnUltimus;
+            var layout = OverlayMinimapData.LayoutOf(game.ToInt64());
+#endif
             // A Quest Tracker's quests, pick or folding changed: laid out again too.
             var quests = OverlayQuestData.Wanted.Length > 0 ? OverlayQuestData.Version : _drawnQuests;
             if (version != _drawnVersion || layout != _drawnLayout || quests != _drawnQuests || ultimus != _drawnUltimus || _drawnSize != (width, height, scale)
@@ -1989,7 +2014,11 @@ internal static class OverlayHost {
                         var mapAt = SendsMap && OverlayMinimapData.Wanted.Length > 0 ? s_nextMap : DateTime.MaxValue;
                         // A new pick is asked about at once (its way to another area comes with the quests).
                         var questsAt = SendsQuests && OverlayQuestData.Wanted.Length > 0 ? OverlayQuestData.TakeAskSoon() ? DateTime.MinValue : s_nextQuests : DateTime.MaxValue;
+#if HELLHOUND
                         var ultimusAt = SendsUltimus && OverlayUltimusData.Wanted ? s_nextUltimus : DateTime.MaxValue;
+#else
+                        var ultimusAt = DateTime.MaxValue;
+#endif
                         var wakeAt = mapAt < beatAt ? mapAt : beatAt;
                         wakeAt = questsAt < wakeAt ? questsAt : wakeAt;
                         wakeAt = ultimusAt < wakeAt ? ultimusAt : wakeAt;
@@ -2014,9 +2043,11 @@ internal static class OverlayHost {
                                 await AskQuestsAsync(tls, stop);
                             }
 
+#if HELLHOUND
                             if (DateTime.UtcNow >= ultimusAt) {
                                 await AskUltimusAsync(tls, stop);
                             }
+#endif
 
                             continue;
                         }
@@ -2069,6 +2100,7 @@ internal static class OverlayHost {
             s_nextMap = DateTime.UtcNow + s_mapEvery;
         }
 
+#if HELLHOUND
         // Ultimus for the Ultimus Spectator: his own map (streets once per area), quest and battle, once for every window.
         // The Quest Team Spectator's feed is asked for the same way, on its own.
         private static async Task AskUltimusAsync(SslStream tls, CancellationToken stop) {
@@ -2092,6 +2124,7 @@ internal static class OverlayHost {
 
             s_nextUltimus = DateTime.UtcNow + s_ultimusEvery;
         }
+#endif
 
         // Each game window's Quest Tracker, one after the other on this connection.
         private static async Task AskQuestsAsync(SslStream tls, CancellationToken stop) {

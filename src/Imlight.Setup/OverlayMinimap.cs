@@ -317,7 +317,11 @@ internal static class OverlayMinimapData {
     internal static void Tick() {
         lock (s_lock) {
             // Ultimus's own map (the Ultimus Spectator add-on) is kept while it shows, beside the game windows' maps.
+#if HELLHOUND
             long[] wanted = [.. Wanted, .. OverlayUltimusData.WantedKeys];
+#else
+            long[] wanted = [.. Wanted];
+#endif
             foreach (var window in wanted) {
                 var stale = !s_maps.TryGetValue(window, out var map) || map.Stale;
                 if (stale && s_staleShown.Add(window)) {
@@ -645,8 +649,12 @@ internal sealed class MinimapView : Control {
         var fill = _full ? Brush(_map.FullBackground)
             : OverlayRenderer.Brush(_element.Background) ?? new SolidColorBrush(Color.FromArgb(0xB4, 0x10, 0x14, 0x24));
         // The Quest Team Spectator's map wears the watched member's school colour, so who is shown is seen at a glance.
+#if HELLHOUND
         var edge = _element.BorderWidth > 0 && ((_window is OverlayUltimusData.TEAM_KEY or OverlayUltimusData.ANYONE_KEY ? OverlayUltimusData.SchoolColor(_window) : null)
                                                 ?? OverlayRenderer.Parse(_element.BorderColor)) is { } edgeColor
+#else
+        var edge = _element.BorderWidth > 0 && OverlayRenderer.Parse(_element.BorderColor) is { } edgeColor
+#endif
             ? new Pen(new SolidColorBrush(edgeColor), _element.BorderWidth) : null;
         var corner = Math.Min(_element.CornerRadius, Math.Min(_mapW, _mapH) / 2);
         Geometry shape = _map.Round ? new EllipseGeometry(area) : new RectangleGeometry(area, corner, corner);
@@ -717,7 +725,11 @@ internal sealed class MinimapView : Control {
         }
 
 
+#if HELLHOUND
         var sends = OverlayUltimusData.IsSpectator(_window) ? OverlayHost.Link.SendsUltimus : OverlayHost.Link.SendsMap;
+#else
+        var sends = OverlayHost.Link.SendsMap;
+#endif
         var note = stale
             ? data is { Note.Length: > 0 } ? data.Note : OverlayHost.Link.Connected ? sends
                 ? "Waiting for the map..." : "This server's Imlight is too old for the minimap. The host needs to update it."

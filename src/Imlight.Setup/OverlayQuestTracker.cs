@@ -865,7 +865,11 @@ internal static class OverlayQuestRouteDrawing {
         }
 
         // Ultimus's own map draws his line in the same colours and width as the player's Quest Tracker line.
+#if HELLHOUND
         var look = OverlayQuestData.LookOf(window) ?? (OverlayUltimusData.IsSpectator(window) ? OverlayQuestData.AnyLook() : null) ?? new OverlayQuestList();
+#else
+        var look = OverlayQuestData.LookOf(window) ?? new OverlayQuestList();
+#endif
         var color = OverlayRenderer.Parse(look.ColorOf(route.Kind)) ?? Colors.Gold;
         var width = look.RouteWidth;
         // The other steps' walks first, faded and thinner, so the nearest one's line reads on top.

@@ -252,6 +252,7 @@ internal sealed partial class ManagerWindow {
         return found;
     }
 
+#if HELLHOUND
     /// <summary>
     /// Lets a Quest Team or Ultimus wizard sheet draw its deck with the game's card pictures, like the game's deck window,
     /// and reads the game's spells if that has not happened yet (the sheet draws again once they are read).
@@ -265,6 +266,7 @@ internal sealed partial class ManagerWindow {
         sheet.PicturesReady ??= () => _spellBook is not null;
         EnsureGameIcons(() => Avalonia.Threading.Dispatcher.UIThread.Post(sheet.Redraw));
     }
+#endif
 
     /// <summary>
     /// Pointing at <paramref name="target"/> (a search result row) shows the spell's card big, as a card in a deck does,

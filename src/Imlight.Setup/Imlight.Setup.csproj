@@ -48,6 +48,36 @@
     <AvaloniaResource Include="Assets\**" />
   </ItemGroup>
 
+  <!-- The bots' pages and everything else about the bots are left out of Ahziael. -->
+  <ItemGroup Condition="'$(ImlightEdition)' != 'Hellhound'">
+    <Compile Remove="ManagerWindow.BotPlayers.cs" />
+    <Compile Remove="ManagerWindow.BotUpdates.cs" />
+    <Compile Remove="ManagerWindow.HiveMind.cs" />
+    <Compile Remove="ManagerWindow.Kitharas.cs" />
+    <Compile Remove="ManagerWindow.QuestTeam.cs" />
+    <Compile Remove="ManagerWindow.QuestTeamAiChat.cs" />
+    <Compile Remove="ManagerWindow.Tco7.cs" />
+    <Compile Remove="ManagerWindow.TrueForm.cs" />
+    <Compile Remove="ManagerWindow.Ultimus.cs" />
+    <Compile Remove="ManagerWindow.UltimusAi.cs" />
+    <Compile Remove="ManagerWindow.UltimusAiLearned.cs" />
+    <Compile Remove="ManagerWindow.UltimusAiSafety.cs" />
+    <Compile Remove="ManagerWindow.UltimusDailyReport.cs" />
+    <Compile Remove="ManagerWindow.UltimusDiary.cs" />
+    <Compile Remove="ManagerWindow.UltimusReadiness.cs" />
+    <Compile Remove="ManagerWindow.UltimusSolutions.cs" />
+    <Compile Remove="ManagerWindow.UltimusStuckWeek.cs" />
+    <Compile Remove="ManagerWindow.Zoom.cs" />
+    <Compile Remove="HiveMind.cs" />
+    <Compile Remove="HiveMindShelf.cs" />
+    <Compile Remove="AhziaelKillSwitch.cs" />
+    <Compile Remove="AhziaelSignal.cs" />
+    <Compile Remove="UltimusAiSwitches.cs" />
+    <Compile Remove="OverlayUltimus.cs" />
+    <Compile Remove="WizardSheet.cs" />
+    <Compile Remove="ManagerWindow.TrainingCards.cs" />
+  </ItemGroup>
+
   <ItemGroup>
     <!-- What a spell name covers in a cheat ("Scald" is every Scald), the same file the server uses. -->
     <Compile Include="..\Imlight.CoreLib\Game\Combat\SpellNameFamily.cs" Link="Shared\SpellNameFamily.cs" />
@@ -66,6 +96,9 @@
     <Compile Include="..\Imlight.CoreLib\Game\Tools\RemoteAdmin\AccountTransfer.cs" Link="Shared\AccountTransfer.cs" />
     <!-- Every in-game command with its help, the same list the server's .help shows. -->
     <Compile Include="..\Imlight.CoreLib\Game\Commands\CommandGuide.cs" Link="Shared\CommandGuide.cs" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(ImlightEdition)' == 'Hellhound'">
     <!-- Ultimus's AI services and their key file, the same list the server uses. -->
     <Compile Include="..\..\bots\Ultimus\UltimusAiProviders.cs" Link="Shared\UltimusAiProviders.cs" />
   </ItemGroup>

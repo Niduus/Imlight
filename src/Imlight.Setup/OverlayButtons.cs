@@ -60,6 +60,7 @@ internal static class OverlayButtons {
         }
 
         // A minimap button acts on the map it sits on: the player's (by game window) or Ultimus's own.
+#if HELLHOUND
         var mapKey = button.Command switch {
             OverlayRenderer.MapButton.ULTIMUS => OverlayUltimusData.KEY,
             OverlayRenderer.MapButton.TEAM => OverlayUltimusData.TEAM_KEY,
@@ -67,6 +68,10 @@ internal static class OverlayButtons {
             _ => game.ToInt64(),
         };
         long[] otherKeys = [.. new[] { game.ToInt64() }.Concat(OverlayUltimusData.Keys).Where(k => k != mapKey)];
+#else
+        var mapKey = game.ToInt64();
+        long[] otherKeys = [];
+#endif
         switch (button.Action) {
             case OverlayAction.DISMISS_NOTE:
                 OverlayHost.ShowNotice(game, "");
@@ -98,6 +103,7 @@ internal static class OverlayButtons {
                 done(true);
 
                 return;
+#if HELLHOUND
             case OverlayAction.TEAM_NEXT: {
                 // The Quest Team Spectator: only the four team members, one after the other.
                 if (!OverlayUltimusData.IsWanted(OverlayUltimusData.TEAM_KEY)) {
@@ -191,6 +197,7 @@ internal static class OverlayButtons {
 
                 return;
             }
+#endif
             case OverlayAction.MAP_FULL:
                 // One full screen map at a time: the player's, or Ultimus's (a button on Ultimus's map acts on his).
                 if (OverlayMinimapData.FullZoom(mapKey) is null) {
@@ -225,6 +232,7 @@ internal static class OverlayButtons {
                 done(true);
 
                 return;
+#if HELLHOUND
             case OverlayAction.SPECTATE_TRACK: {
                 // A spectator's Track line: its dungeon quest or the quest it plays, on its box and map.
                 var parts = button.Command.Split('|', 2);
@@ -244,6 +252,7 @@ internal static class OverlayButtons {
 
                 return;
             }
+#endif
             case OverlayAction.QUEST_PICK:
                 OverlayQuestData.TogglePick(game.ToInt64(), button.Command);
                 done(true);

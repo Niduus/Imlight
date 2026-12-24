@@ -75,7 +75,12 @@ internal sealed class OverlayAddon {
             .Distinct(StringComparer.OrdinalIgnoreCase).Take(5).ToList();
         Widgets = (Widgets ?? []).Where(w => w is not null).Take(MAX_WIDGETS).Select(w => {
             w.Name = Short(w.Name, 60);
+#if HELLHOUND
             w.Elements = (w.Elements ?? []).Where(e => e is not null).Take(OverlayDesign.MAX_ELEMENTS).Select(e => e.Clean()).ToList();
+#else
+            // Ahziael leaves out every piece about the bots.
+            w.Elements = (w.Elements ?? []).Where(e => e is not null && !e.IsForBots).Take(OverlayDesign.MAX_ELEMENTS).Select(e => e.Clean()).ToList();
+#endif
             OverlayDesign.FixFamily(w.Elements);
             return w;
         }).Where(w => w.Elements.Count > 0).ToList();
