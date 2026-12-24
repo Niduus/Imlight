@@ -30,7 +30,7 @@ internal sealed class ReqIsGenderHandler : BaseRequirementHandler<ReqIsGender> {
 
     public override bool Evaluate(IRequirementContext context) {
         var wizard = context.GetWizard();
-        var required = Requirement?.m_playerGender;
+        string required = Requirement is null ? null : (string) Requirement.m_playerGender;
         if (wizard is null || string.IsNullOrEmpty(required)) {
             return false;
         }
