@@ -1,0 +1,6 @@
+{
+ "_about": "Quests of the live game that this server has no quest file for, but that the game's files wait on. Each counts as finished for every wizard while the server has no quest of that code (WizardData/QuestsCountedDone.cs), so the doors, rides and quests that wait for it open. Value: what waits on it.",
+ "Quests": {
+  "WC-PreAQ-C02-002": "Cyclops Lane's chariot to Aquila (AQ-TeleportToAquila and its Dynamod) and Aquila's first quest, Garden of Evening (AQ-GARD-C01-001)"
+ }
+}
