@@ -1,6 +1,6 @@
 # Bug posts tagged "Not Fixed"
 
-15 posts, collected by The Visitor from the bug forum, oldest first.
+14 posts, collected by The Visitor from the bug forum, oldest first.
 Each folder has post.md (the whole chat, pictures inline), post.json (same data) and files/ (pictures and other attachments).
 A post drops off this list when its tag is removed.
 
@@ -9,7 +9,6 @@ A post drops off this list when its tag is removed.
 | [1576372187718488104](1576372187718488104/post.md) | Bazaar sales | ANON1 | 2026-11-28 | 2 | 3 | open | [Niduus/Imlight#1788](https://github.com/Niduus/Imlight/issues/1788) |
 | [1576616372664795176](1576616372664795176/post.md) | Gauntlet Bug | ANON1 | 2026-11-29 | 1 | 3 | open | [Niduus/Imlight#1787](https://github.com/Niduus/Imlight/issues/1787) |
 | [1576672376802910259](1576672376802910259/post.md) | card tasks and side tasks | ANON1 | 2026-11-29 | 5 | 5 | open | [Niduus/Imlight#1785](https://github.com/Niduus/Imlight/issues/1785) |
-| [1576689343706308849](1576689343706308849/post.md) | Box Bug | ANON1 | 2026-11-29 | 1 | 2 | open | [Niduus/Imlight#1783](https://github.com/Niduus/Imlight/issues/1783) |
 | [1578243086373486642](1578243086373486642/post.md) | Bug Report: Starting quest gets stuck on "Talk To Merle Ambrose in The Commons" | ANON1 | 2026-12-04 | 0 | 0 | closed | [Niduus/Imlight#1789](https://github.com/Niduus/Imlight/issues/1789) |
 | [1578324723861815306](1578324723861815306/post.md) | Maycast heal being sent on an oppponent | ANON1 | 2026-12-04 | 2 | 0 | open | [Niduus/Imlight#1777](https://github.com/Niduus/Imlight/issues/1777) |
 | [1578547673756082340](1578547673756082340/post.md) | game bugs in | ANON1 | 2026-12-04 | 7 | 6 | open | [Niduus/Imlight#1776](https://github.com/Niduus/Imlight/issues/1776) |
