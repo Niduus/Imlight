@@ -1,6 +1,6 @@
 # Bug posts tagged "Not Fixed"
 
-20 posts, collected by The Visitor from the bug forum, oldest first.
+19 posts, collected by The Visitor from the bug forum, oldest first.
 Each folder has post.md (the whole chat, pictures inline), post.json (same data) and files/ (pictures and other attachments).
 A post drops off this list when its tag is removed.
 
@@ -11,7 +11,6 @@ A post drops off this list when its tag is removed.
 | [1576670322219028661](1576670322219028661/post.md) | Qest and npc bug | ANON1 | 2026-11-29 | 1 | 10 | open | [Niduus/Imlight#1786](https://github.com/Niduus/Imlight/issues/1786) |
 | [1576672376802910259](1576672376802910259/post.md) | card tasks and side tasks | ANON1 | 2026-11-29 | 5 | 5 | open | [Niduus/Imlight#1785](https://github.com/Niduus/Imlight/issues/1785) |
 | [1576689343706308849](1576689343706308849/post.md) | Box Bug | ANON1 | 2026-11-29 | 1 | 2 | open | [Niduus/Imlight#1783](https://github.com/Niduus/Imlight/issues/1783) |
-| [1577063586197676062](1577063586197676062/post.md) | Bugs Npc | ANON1 | 2026-11-30 | 0 | 2 | open | [Niduus/Imlight#1782](https://github.com/Niduus/Imlight/issues/1782) |
 | [1578243086373486642](1578243086373486642/post.md) | Bug Report: Starting quest gets stuck on "Talk To Merle Ambrose in The Commons" | ANON1 | 2026-12-04 | 0 | 0 | closed | [Niduus/Imlight#1789](https://github.com/Niduus/Imlight/issues/1789) |
 | [1578264408113680394](1578264408113680394/post.md) | Unable to Talk to Lady Oriel | ANON1 | 2026-12-04 | 6 | 2 | open | [Niduus/Imlight#1778](https://github.com/Niduus/Imlight/issues/1778) |
 | [1578324723861815306](1578324723861815306/post.md) | Maycast heal being sent on an oppponent | ANON1 | 2026-12-04 | 2 | 0 | open | [Niduus/Imlight#1777](https://github.com/Niduus/Imlight/issues/1777) |

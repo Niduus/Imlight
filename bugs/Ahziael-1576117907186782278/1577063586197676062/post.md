@@ -4,11 +4,11 @@
 - Post: https://discord.com/channels/1576117907186782278/1577063586197676062
 - Started by: ANON1
 - Created: 2026-11-30T20:47:39.374Z
-- Tags: NPC, Not Fixed, Interactable
-- Status: open
+- Tags: NPC, Fixed, Interactable
+- Status: no longer tagged
 - Messages: 1, attachments: 2
 - GitHub issue: https://github.com/Niduus/Imlight/issues/1782
-- Saved: 2026-12-09T01:01:55.882Z
+- Saved: 2026-12-24T03:54:10.293Z
 
 ## Opening post
 **ANON1** · 2026-11-30T20:47:39.374Z
