@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -236,6 +237,9 @@ public static class SpiralDB {
 
             // Quests of the live game we have no file for, which the game's files wait on: they count as done.
             QuestsCountedDone.Load(extraPath);
+
+            // Old names of quest steps that were renamed, so wizards partway through those quests carry on.
+            QuestStepRenames.Load(extraPath);
 
             // Spells the real game's quests teach that our quest files lack (school spells, Ra, Plow and Revive).
             QuestSpellRewards.ApplyAll(questTemplates, extraPath);

@@ -1,0 +1,5469 @@
+{
+ "_about": "Old quest step names and the names they have now, so a wizard partway through a quest whose file changed carries on from the same step. Made by tools/quest-step-renames/make_table.py.",
+ "renames": {
+  "AQ-GARD-C01-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AQ-GARD-C01-002": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AQ-GARD-C02-001": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AQ-GARD-C03-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AQ-GARD-C03-002": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AQ-GARD-C04-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoals00000026": "Goal 2",
+   "3_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AQ-GARD-C05-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AQ-GARD-C05-002": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AQ-GARD-C06-001": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AQ-MYTH-C01-001": {
+   "1_WizardQuestGoalsExploreZone": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-ABBEY-C01-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-ABBEY-C01-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-ABBEY-C02-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-ABBEY-C03-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000058": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AV-ABBEY-C03-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-ABBEY-C04-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-ABBEY-C04-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-ABBEY-C05-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4",
+   "6_WizardQuestGoalsTalkNPC": "Goal 5",
+   "7_WizardQuestGoalsTalkNPC": "Goal 6",
+   "8_WizardQuestGoalsTalkNPC": "Goal 7",
+   "9_WizardQuestGoalsTalkNPC": "Goal 8"
+  },
+  "AV-ABBEY-C06-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsExplore": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AV-ABBEY-C07-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-ABBEY-C08-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-ABBEY-C09-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-ABBEY-C09-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-ABBEY-C10-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoals00000058": "Goal 2",
+   "4_WizardQuestGoals00000058": "Goal 4",
+   "5_WizardQuestGoals00000058": "Goal 5",
+   "6_WizardQuestGoals00000058": "Goal 6",
+   "7_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AV-ABBEY-C11-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-ABBEY-C12-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_Inspect": "Goal 5",
+   "3_Inspect": "Goal 6",
+   "4_Inspect": "Goal 7",
+   "5_Inspect": "Goal 8",
+   "6_Inspect": "Goal 1",
+   "7_WizardQuestGoalsTalkNPC": "Goal 2",
+   "8_WizardQuestGoalsTalkNPC": "Goal 3",
+   "9_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "AV-ABBEY-C13-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 1",
+   "3_WizardQuestGoals00000058": "Goal 2",
+   "4_WizardQuestGoals00000058": "Goal 3",
+   "5_WizardQuestGoals00000058": "Goal 4",
+   "6_WizardQuestGoals00000058": "Goal 5",
+   "7_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "AV-ABBEY-C13-002": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-CAER-C01-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-CAER-C01-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-CAER-C02-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-CAER-C02-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-CAER-C02-003": {
+   "1_WizardQuestGoalsKillCollect": "Goal 4",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AV-CAER-C02-004": {
+   "1_WizardQuestGoalsKillCollect": "Goal 4",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000058": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AV-CAER-C02-005": {
+   "1_WizardQuestGoals00000790": "Goal",
+   "2_Repair": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-CAER-C02-006": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-CAER-C03-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-CAER-C03-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-CAER-C04-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal 4",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AV-CAER-C04-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-CAER-C04-003": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 1",
+   "3_Repair": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AV-CAER-C04-004": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-CAER-C04-005": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-CAER-C05-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal 2",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-CAER-C06-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-CAER-C06-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000058": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AV-CAER-C06-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-CAER-C07-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-CAER-C08-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal 3",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-CAER-C08-002": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-CAER-C08-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-CAER-C09-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 4",
+   "3_WizardQuestGoalsKillCollect": "Goal 1",
+   "4_WizardQuestGoalsUseItem": "Goal 2",
+   "5_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AV-CAER-C10-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal 5",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "AV-CAER-C11-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-CAER-C11-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AV-CAER-C11-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-CAER-C12-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-CAER-C12-002": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 1",
+   "3_WizardQuestGoals00000058": "Goal 3",
+   "4_WizardQuestGoals00000058": "Goal 4",
+   "5_WizardQuestGoals00000058": "Goal 5",
+   "6_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-CAER-C12-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_Repair": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-CALI-C01-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-CALI-C01-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-CALI-C02-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-CALI-C03-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-CALI-C03-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-CALI-C04-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-CALI-C05-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 3",
+   "3_Restore": "Goal 1",
+   "4_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-CALI-C05-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-CALI-C06-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsExplore": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AV-CALI-C07-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AV-CALI-C08-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-CALI-C09-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-CALI-C10-001": {
+   "1_WizardQuestGoals00000790": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-CALI-C11-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AV-CALI-C11-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-CALI-C12-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsKill": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "AV-CALI-C13-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsUseItem": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-CALI-C14-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-CATA-C01-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-CATA-C01-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-CATA-C01-003": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-CATA-C02-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 2",
+   "3_WizardQuestGoalsTalkNPC": "Goal 4",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AV-CATA-C03-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-CATA-C04-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-CATA-C04-002": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-CRYS-C01-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsUseItem": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-CRYS-C01-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsUseItem": "Goal 1",
+   "3_WizardQuestGoalsUseItem": "Goal 2",
+   "4_WizardQuestGoalsUseItem": "Goal 3",
+   "5_WizardQuestGoalsUseItem": "Goal 4",
+   "6_WizardQuestGoalsTalkNPC": "Goal 5"
+  },
+  "AV-CRYS-C02-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsUseItem": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-CRYS-C02-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-DARA-C01-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-DARA-C02-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-DARA-C03-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-DARA-C03-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-DARA-C04-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoals00000058": "Goal 6",
+   "5_WizardQuestGoalsTalkNPC": "Goal 5",
+   "6_Restore": "Goal 3",
+   "7_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "AV-DARA-C04-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 5",
+   "5_WizardQuestGoalsTalkNPC": "Goal 3",
+   "6_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "AV-DARA-C05-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-DARA-C06-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-DARA-C07-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-DARA-C07-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 2",
+   "3_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-DARA-C08-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AV-DARA-C08-002": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-DARA-C08-003": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-DARA-C08-004": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsUseItem": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-DARA-C08-005": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-DARA-C08-006": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-DARA-C09-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsKillCollect": "Goal 2",
+   "4_WizardQuestGoalsKillCollect": "Goal 3",
+   "5_WizardQuestGoals00000015": "Goal 4",
+   "6_WizardQuestGoalsTalkNPC": "Goal 5"
+  },
+  "AV-DEEP-C01-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000058": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AV-DEEP-C01-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000058": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AV-DEEP-C01-003": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000058": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AV-DEEP-C01-004": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000058": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AV-Explorer-C01-001": {
+   "1_WizardQuestGoals00000165": "Goal 1",
+   "2_WizardQuestGoals00000165": "Goal",
+   "3_WizardQuestGoals00000165": "Goal 2",
+   "4_WizardQuestGoals00000165": "Goal 3",
+   "5_WizardQuestGoals00000165": "Goal 4",
+   "6_WizardQuestGoals00000165": "Goal 5",
+   "7_WizardQuestGoals00000165": "Goal 6",
+   "8_WizardQuestGoals00000165": "Goal 7",
+   "9_WizardQuestGoals00000165": "Goal 8",
+   "10_WizardQuestGoalsTalkNPC": "Goal 9"
+  },
+  "AV-Garden-C01-001": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsUseItem": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AV-Garden-C01-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AV-HIGH-C01-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-HIGH-C01-002": {
+   "1_WizardQuestGoalsExplore": "Goal 2",
+   "2_WizardQuestGoalsKill": "Goal",
+   "3_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-HIGH-C01-003": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-HIGH-C01-004": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-HIGH-C01-005": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-HIGH-C02-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-HIGH-C02-002": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-HIGH-C02-003": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsExplore": "Goal 3",
+   "5_WizardQuestGoalsKill": "Goal 4",
+   "6_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "AV-HIGH-C02-004": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-HIGH-C03-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsExplore": "Goal 2",
+   "4_WizardQuestGoalsKill": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "AV-HIGH-C04-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoals00000058": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "AV-LAKE-C01-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-LAKE-C01-002": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_Restore": "Goal 1",
+   "3_Restore": "Goal 2",
+   "4_CollectWaterfrom": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "AV-LAKE-C01-003": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoals00000142": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-LAKE-C02-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoals00000142": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-LAKE-C02-002": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-LAKE-C02-003": {
+   "1_Cut": "Goal",
+   "2_WizardQuestGoalsUseItem": "Goal 1",
+   "3_WizardQuestGoalsExplore": "Goal 2",
+   "4_WizardQuestGoalsKill": "Goal 3",
+   "5_WizardQuestGoalsExplore": "Goal 4",
+   "6_WizardQuestGoalsTalkNPC": "Goal 5"
+  },
+  "AV-LAKE-C03-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-LAKE-C04-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-LAKE-C04-002": {
+   "1_Restore": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-LIFE-C01-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-SPELL-C01-001": {
+   "1_WizardQuestGoals00000175": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-SPELL-C02-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-TRAIN-C01-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 1",
+   "3_WizardQuestGoals00000058": "Goal 2",
+   "4_WizardQuestGoals00000058": "Goal 3",
+   "5_WizardQuestGoals00000058": "Goal 4",
+   "6_WizardQuestGoalsTalkNPC": "Goal 5"
+  },
+  "AV-TRAIN-C01-003": {
+   "1_WizardQuestGoals00000008": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsKillCollect": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AV-WILD-C01-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-WILD-C03-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-WILD-C04-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-WILD-C05-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-WILD-C06-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-WILD-C06-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000058": "Goal 5",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "AV-WILD-C07-001": {
+   "1_WizardQuestGoals00000058": "Goal 2",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-WILD-C08-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-WILD-C09-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-WILD-C09-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-WILD-C10-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "AV-WILD-C11-001": {
+   "1_Activate": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-WILD-C12-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 3",
+   "3_WizardQuestGoalsKillCollect": "Goal 1",
+   "4_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-WILD-C12-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-WILD-C13-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-WILD-C13-002": {
+   "1_WizardQuestGoals00000015": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-WILD-C13-003": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 3",
+   "4_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-WILD-C13-004": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-WILD-C13-005": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-WILD-C13-006": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-WILD-C14-001": {
+   "1_Activate": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-WILD-C14-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-WILD-C15-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-WILD-C16-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-WILD-C17-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-WYRD-C01-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-WYRD-C02-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-WYRD-C03-001": {
+   "1_CollectWaterfrom": "Goal",
+   "2_Douse": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-WYRD-C03-002": {
+   "1_WizardQuestGoalsExplore": "Goal"
+  },
+  "AV-WYRD-C04-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-WYRD-C04-002": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsKillCollect": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4",
+   "6_WizardQuestGoalsTalkNPC": "Goal 5"
+  },
+  "AV-WYRD-C05-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-WYRD-C06-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 4",
+   "3_WizardQuestGoalsKill": "Goal 1",
+   "4_WizardQuestGoals00000058": "Goal 2",
+   "5_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AV-WYRD-C06-002": {
+   "1_Restore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-WYRD-C06-003": {
+   "1_WizardQuestGoalsKill": "Goal 1",
+   "2_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-WYRD-C08-001": {
+   "1_WizardQuestGoals00000006": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-WYRD-C08-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-WYRD-C08-003": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 5",
+   "4_WizardQuestGoalsExplore": "Goal 4",
+   "5_WizardQuestGoalsKill": "Goal 2",
+   "6_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AV-WYRD-C08-004": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-WYRD-C08-005": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-WYRD-C08-006": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-WYRD-C08-007": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000006": "Goal 2",
+   "4_WizardQuestGoals00000006": "Goal 4",
+   "5_WizardQuestGoals00000006": "Goal 5",
+   "6_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AV-WYRD-C09-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-YARD-C01-001": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsExplore": "Goal 4",
+   "4_WizardQuestGoalsTalkNPC": "Goal 2",
+   "5_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AV-YARD-C01-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-YARD-C02-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-YARD-C02-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-YARD-C03-001": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-YARD-C03-002": {
+   "1_WizardQuestGoalsExplore": "Goal 2",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-YARD-C03-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-YARD-C04-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-YARD-C04-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AV-YARD-C05-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-YARD-C05-002": {
+   "1_WizardQuestGoalsExplore": "Goal 3",
+   "2_WizardQuestGoalsKill": "Goal",
+   "3_WizardQuestGoalsUseItem": "Goal 1",
+   "4_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AV-YARD-C06-001": {
+   "1_WizardQuestGoalsExplore": "Goal 2",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-YARD-C06-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsUseItem": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AV-YARD-C06-003": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AV-YARD-C07-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-ALTO-C01-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-ALTO-C01-002": {
+   "1_WizardQuestGoals00000008": "Goal",
+   "2_WizardQuestGoals00000008": "Goal 1",
+   "3_WizardQuestGoals00000008": "Goal 3",
+   "4_WizardQuestGoals00000008": "Goal 2",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "AZ-ALTO-C02-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-ALTO-C03-001": {
+   "1_WizardQuestGoals00000006": "Goal",
+   "2_WizardQuestGoals00000006": "Goal 2",
+   "3_WizardQuestGoals00000006": "Goal 3",
+   "4_WizardQuestGoals00000006": "Goal 4",
+   "5_WizardQuestGoals00000006": "Goal 5",
+   "6_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-ALTO-C03-002": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-ALTO-C03-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-ALTO-C04-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-ALTO-C05-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_BreakUp": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-ALTO-C05-002": {
+   "1_WizardQuestGoalsExplore": "Goal 1",
+   "2_WizardQuestGoalsKill": "Goal",
+   "3_WizardQuestGoalsTalkNPC": "Goal 3",
+   "4_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-ALTO-C05-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-ALTO-C05-004": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 2",
+   "3_WizardQuestGoalsKillCollect": "Goal 1",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AZ-ALTO-C05-005": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-ALTO-C05-006": {
+   "1_Paint": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-ALTO-C06-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoals00000007": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "AZ-ALTO-C07-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-ALTO-C08-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 1",
+   "3_WizardQuestGoalsUseItem": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AZ-ALTO-C09-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-ALTO-C09-002": {
+   "1_TearAway": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-ALTO-C09-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-ALTO-C10-001": {
+   "1_PerformRitual": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-ALTO-C11-001": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-BAL-C01-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-CENO-C01-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-CENO-C01-002": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-CENO-C01-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-CENO-C02-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-CENO-C02-002": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-CENO-C02-003": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 2",
+   "3_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-CENO-C04-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoals00000015": "Goal 1",
+   "3_WizardQuestGoals00000015": "Goal 4",
+   "4_WizardQuestGoals00000015": "Goal 5",
+   "5_WizardQuestGoalsKillCollect": "Goal 2",
+   "6_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AZ-CENO-C04-002": {
+   "1_WizardQuestGoalsExplore": "Goal 3",
+   "2_WizardQuestGoalsKill": "Goal",
+   "3_Repair": "Goal 1",
+   "4_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-CENO-C04-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-CENO-C05-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-CLOUD-C01-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-CLOUD-C01-002": {
+   "1_WizardQuestGoals00000253": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoals00000058": "Goal 4",
+   "5_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AZ-CLOUD-C01-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-CLOUD-C02-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsUseItem": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AZ-CLOUD-C02-002": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsUseItem": "Goal 4",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AZ-CLOUD-C02-003": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-CLOUD-C03-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-CLOUD-C03-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-CLOUD-C04-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-CLOUD-C05-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-CLOUD-C05-002": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsUseItem": "Goal 1",
+   "3_WizardQuestGoalsUseItem": "Goal 3",
+   "4_WizardQuestGoalsUseItem": "Goal 4",
+   "5_WizardQuestGoalsUseItem": "Goal 5",
+   "6_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-CLOUD-C05-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-CLOUD-C06-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-CLOUD-C06-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-CLOUD-C07-001": {
+   "1_WizardQuestGoalsExplore": "Goal 3",
+   "2_WizardQuestGoalsKill": "Goal",
+   "3_WizardQuestGoals00000058": "Goal 1",
+   "4_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-CLOUD-C08-001": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-CLOUD-C09-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-CLOUD-C10-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-CLOUD-C10-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-CLOUD-C11-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-CLOUD-C12-001": {
+   "1_WizardQuestGoals00000018": "Goal 2",
+   "2_WizardQuestGoals00000018": "Goal 1",
+   "3_WizardQuestGoals00000018": "Goal 3",
+   "4_WizardQuestGoals00000018": "Goal",
+   "5_WizardQuestGoalsExplore": "Goal 4",
+   "6_WizardQuestGoalsKill": "Goal 5",
+   "7_WizardQuestGoalsTalkNPC": "Goal 6",
+   "8_WizardQuestGoalsTalkNPC": "Goal 7"
+  },
+  "AZ-CRAFT-C01-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_Craft": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-CRAFT-C02-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-DETH-C01-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-Explorer-C01-001": {
+   "1_WizardQuestGoals00000165": "Goal",
+   "2_WizardQuestGoals00000165": "Goal 1",
+   "3_WizardQuestGoals00000165": "Goal 2",
+   "4_WizardQuestGoals00000165": "Goal 3",
+   "5_WizardQuestGoals00000165": "Goal 4",
+   "6_WizardQuestGoals00000165": "Goal 11",
+   "7_WizardQuestGoals00000165": "Goal 5",
+   "8_WizardQuestGoals00000165": "Goal 6",
+   "9_WizardQuestGoals00000165": "Goal 7",
+   "10_WizardQuestGoals00000165": "Goal 8",
+   "11_WizardQuestGoals00000165": "Goal 9",
+   "12_WizardQuestGoalsTalkNPC": "Goal 10"
+  },
+  "AZ-FIRE-C01-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-FLOAT-C01-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000015": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3",
+   "5_WizardQuestGoals00000058": "Goal 4",
+   "6_WizardQuestGoalsTalkNPC": "Goal 5"
+  },
+  "AZ-FLOAT-C01-002": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoals00000022": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-FLOAT-C01-003": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsExploreZone": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoals00000006": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4",
+   "6_WizardQuestGoalsTalkNPC": "Goal 5"
+  },
+  "AZ-FLOAT-C01-004": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-FLOAT-C01-005": {
+   "1_WizardQuestGoals00000196": "Goal",
+   "2_WizardQuestGoalsUseItem": "Goal 1",
+   "3_WizardQuestGoalsExplore": "Goal 2",
+   "4_WizardQuestGoalsKill": "Goal 3",
+   "5_WizardQuestGoalsExplore": "Goal 4",
+   "6_WizardQuestGoalsKill": "Goal 5",
+   "7_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "AZ-FLOAT-C02-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AZ-FLOAT-C02-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-FLOAT-C02-003": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-FLOAT-C03-001": {
+   "1_UseItem": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-FLOAT-C04-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-ICE-C01-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-MANG-C01-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoals00000349": "Goal 1",
+   "3_WizardQuestGoalsExplore": "Goal 4",
+   "4_WizardQuestGoalsKill": "Goal 2",
+   "5_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AZ-MANG-C01-002": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-MANG-C02-001": {
+   "1_WizardQuestGoalsExplore": "Goal 3",
+   "2_WizardQuestGoalsKill": "Goal",
+   "3_WizardQuestGoals00000058": "Goal 1",
+   "4_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-MANG-C02-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-MANG-C03-001": {
+   "1_WizardQuestGoals00000007": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-MANG-C03-002": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-MANG-C03-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 2",
+   "3_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-MANG-C05-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-MANG-C05-002": {
+   "1_BurnAway": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-MANG-C06-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsExplore": "Goal 3",
+   "5_WizardQuestGoalsKill": "Goal 4",
+   "6_WizardQuestGoals00000058": "Goal 5",
+   "7_WizardQuestGoals00000146": "Goal 6",
+   "8_WizardQuestGoalsTalkNPC": "Goal 7"
+  },
+  "AZ-MANG-C07-002": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-MANG-C08-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-MANG-C08-002": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-PITCH-C01-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-PITCH-C01-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_Get": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AZ-PITCH-C01-003": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-PITCH-C01-004": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-PITCH-C01-005": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_Poke": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-PITCH-C01-006": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-PITCH-C02-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-PITCH-C02-002": {
+   "1_Catch": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoals00000022": "Goal 3",
+   "4_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-PITCH-C03-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsKill": "Goal 4",
+   "5_WizardQuestGoalsKill": "Goal 5",
+   "6_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "AZ-PITCH-C04-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-PITCH-C04-002": {
+   "1_Cover": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AZ-PITCH-C05-001": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsExploreZone": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AZ-PITCH-C07-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-PITCH-C08-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_Pop": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AZ-SPELL-C01-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-SPELL-C02-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_Activate": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "AZ-SPELL-C03-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 4",
+   "5_Activate": "Goal 5",
+   "6_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "AZ-SPELL-C04-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsExplore": "Goal 2",
+   "4_WizardQuestGoalsKill": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4",
+   "6_WizardQuestGoalsTalkNPC": "Goal 5",
+   "7_Activate": "Goal 6",
+   "8_WizardQuestGoalsTalkNPC": "Goal 7"
+  },
+  "AZ-SWAMP-C01-001": {
+   "1_WizardQuestGoals00000274": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000006": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AZ-SWAMP-C02-001": {
+   "1_WizardQuestGoals00000165": "Goal"
+  },
+  "AZ-SWAMP-C03-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-SWAMP-C03-002": {
+   "1_WizardQuestGoals00000018": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-SWAMP-C03-003": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-SWAMP-C04-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-SWAMP-C04-002": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-SWAMP-C04-003": {
+   "1_WizardQuestGoals00000274": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-SWAMP-C04-004": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-SWAMP-C05-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-SWAMP-C06-001": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal2"
+  },
+  "AZ-SWAMP-C07-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-SWAMP-C07-002": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_WizardQuestGoalsEncounterExplore": "Goal 1",
+   "3_WizardQuestGoalsEncounterExplore": "Goal 2",
+   "4_WizardQuestGoalsEncounterExplore": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "AZ-SWAMP-C07-003": {
+   "1_WizardQuestGoals00000184": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-SWAMP-C08-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoals00000018": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-SWAMP-C08-002": {
+   "1_Repair": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-SWAMP-C08-003": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_TricktheGuards": "Goal 1",
+   "3_WizardQuestGoalsExploreZone": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AZ-SWAMP-C10-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-SWAMP-C11-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-SWAMP-C11-002": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000058": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AZ-SWAMP-C11-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-SWAMP-C12-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsKillCollect": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4",
+   "6_WizardQuestGoalsTalkNPC": "Goal 5"
+  },
+  "AZ-SWAMP-C14-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoals00000022": "Goal 2",
+   "4_WizardQuestGoalsKill": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4",
+   "6_WizardQuestGoalsTalkNPC": "Goal 5"
+  },
+  "AZ-THREE-C01-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsKillCollect": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3",
+   "5_WizardQuestGoals00000058": "Goal 4",
+   "6_WizardQuestGoalsTalkNPC": "Goal 5"
+  },
+  "AZ-THREE-C01-002": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-THREE-C03-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_Bathein": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-THREE-C04-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-THREE-C07-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-THREE-C09-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-THREE-C10-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-THREE-C11-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AZ-THREE-C11-002": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoals00000058": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "AZ-THREE-C11-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_Restore": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-THREE-C11-004": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-THREE-C12-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-THREE-C13-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsUseItem": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "AZ-THREE-C14-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-THREE-C15-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoals00000007": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AZ-TIER-C01-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-TIER-C02-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000058": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AZ-TIER-C02-002": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-TIER-C02-003": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsExploreZone": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoals00000008": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "AZ-TIER-C02-004": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-TIER-C02-005": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-TIER-C03-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-TIER-C03-002": {
+   "1_SetBait": "Goal",
+   "2_SetBait": "Goal 1",
+   "3_SetBait": "Goal 2",
+   "4_SetBait": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "AZ-TIER-C03-003": {
+   "1_CheckBaitat": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-TIER-C03-004": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-TIER-C04-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-TIER-C04-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-TIER-C05-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-TIER-C06-001": {
+   "1_Gather": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AZ-TIER-C07-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-TIER-C07-002": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-TIER-C08-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000196": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AZ-TIER-C08-002": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 3",
+   "3_WizardQuestGoalsUseItem": "Goal 1",
+   "4_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-TIER-C08-003": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-TIER-C09-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-TIER-C09-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-TWIN-C01-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-TWIN-C01-002": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-TWIN-C01-003": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-TWIN-C01-004": {
+   "1_WizardQuestGoalsUseItem": "Open Hidden Door",
+   "2_WizardQuestGoalsKill": "Defeat Winged Tooth Knights",
+   "3_WizardQuestGoalsTalkNPC": "Speak with Yupanqui"
+  },
+  "AZ-TWIN-C02-001": {
+   "1_FreetheFirst": "Free Winged Tooth 1",
+   "2_FreetheSecond": "Free Winged Tooth 2",
+   "3_FreetheThird": "Free Winged Tooth 3",
+   "4_FreetheFinal": "Free Siza",
+   "5_WizardQuestGoalsExplore": "Go to Cave",
+   "6_WizardQuestGoalsUseItem": "Free Pacha",
+   "7_WizardQuestGoalsKill": "Defeat Pacha and Bitter",
+   "8_WizardQuestGoalsTalkNPC": "Speak with Pacha"
+  },
+  "AZ-TWIN-C03-001": {
+   "1_WizardQuestGoalsExplore": "Go to Cave",
+   "2_WizardQuestGoalsKill": "Defeat El Marrow",
+   "3_WizardQuestGoalsUseItem": "Pick up the Axe",
+   "4_WizardQuestGoalsTalkNPC": "Speak to Pacha"
+  },
+  "AZ-TWIN-C03-002": {
+   "1_WizardQuestGoalsUseItem": "Break the Ribs",
+   "2_WizardQuestGoalsTalkNPC": "Speak with Chasca",
+   "3_WizardQuestGoalsKillCollect": "Collect Key from Night Terrors",
+   "4_WizardQuestGoalsKill": "Defeat Zolton",
+   "5_WizardQuestGoalsTalkNPC": "Speak with Chasca 2",
+   "6_WizardQuestGoalsTalkNPC": "Speak with Chasca 3"
+  },
+  "AZ-TWIN-C04-001": {
+   "1_WizardQuestGoalsExplore": "Go to Shrine",
+   "2_WizardQuestGoalsExplore": "Enter Shrine",
+   "3_WizardQuestGoalsKill": "Defeat Belloq",
+   "4_WizardQuestGoalsUseItem": "Inspect the Shell",
+   "5_WizardQuestGoalsTalkNPC": "Speak to Chasca"
+  },
+  "AZ-TWIN-C04-002": {
+   "1_WizardQuestGoalsKill": "Kill Night Terrors Again",
+   "2_WizardQuestGoalsTalkNPC": "Speak to Chasca"
+  },
+  "AZ-TWIN-C05-001": {
+   "1_WizardQuestGoalsKill": "Complete Huracan Encounter",
+   "2_WizardQuestGoalsTalkNPC": "Speak with Chasca"
+  },
+  "AZ-TWIN-C07-001": {
+   "1_WizardQuestGoalsTalkNPC": "Speak to Turquoise Watersun"
+  },
+  "AZ-TWIN-C08-001": {
+   "1_WizardQuestGoalsKill": "Defeat Savage Paw",
+   "2_WizardQuestGoalsTalkNPC": "Speak with Chasca"
+  },
+  "AZ-TWIN-C08-002": {
+   "1_WizardQuestGoalsExplore": "Go to the Celestial Bow",
+   "2_WizardQuestGoalsTalkNPC": "Speak with Chasca"
+  },
+  "AZ-TWIN-C08-003": {
+   "1_WizardQuestGoalsTalkNPC": "Speak to Pascal"
+  },
+  "AZ-TWIN-C09-001": {
+   "1_WizardQuestGoalsKillCollect": "Get Map from Winged Tooth Knights",
+   "2_WizardQuestGoalsTalkNPC": "Speak to Kathleen"
+  },
+  "AZ-TWIN-C09-002": {
+   "1_WizardQuestGoalsKillCollect": "Defeat Goliaths",
+   "2_WizardQuestGoalsTalkNPC": "Speak to Kathleen"
+  },
+  "AZ-TWIN-C09-003": {
+   "1_WizardQuestGoalsKillCollect": "Defeat Night Terrors for Map",
+   "2_WizardQuestGoalsExplore": "Go to Cave",
+   "3_WizardQuestGoalsKill": "Defeat Crimson Eagle",
+   "4_WizardQuestGoalsTalkNPC": "Speak with Kathleen"
+  },
+  "AZ-ZOCA-C01-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-ZOCA-C01-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-ZOCA-C02-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-ZOCA-C02-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-ZOCA-C03-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-ZOCA-C04-001": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-ZOCA-C05-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-ZOCA-C06-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-ZOCA-C07-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-ZOCA-C08-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-ZOCA-C09-001": {
+   "1_WizardQuestGoalsKill": "Goal 5",
+   "2_WizardQuestGoalsExplore": "Goal",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoals00000006": "Goal 7",
+   "5_WizardQuestGoals00000006": "Goal 8",
+   "6_WizardQuestGoals00000006": "Goal 3",
+   "7_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "AZ-ZOCA-C09-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-ZOCA-C10-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 4",
+   "3_WizardQuestGoalsKill": "Goal 1",
+   "4_WizardQuestGoalsUseItem": "Goal 2",
+   "5_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AZ-ZOCA-C10-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-ZOCA-C11-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsExploreZone": "Goal 3",
+   "3_WizardQuestGoalsKill": "Goal 1",
+   "4_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-ZOCA-C11-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoals00000006": "Goal 1",
+   "3_WizardQuestGoals00000006": "Goal 10",
+   "4_WizardQuestGoals00000006": "Goal 9",
+   "5_WizardQuestGoals00000006": "Goal 8",
+   "6_WizardQuestGoalsTalkNPC": "Goal 2",
+   "7_WizardQuestGoalsUseItem": "Goal 3",
+   "8_WizardQuestGoals00000022": "Goal 4",
+   "9_WizardQuestGoalsKill": "Goal 5",
+   "10_WizardQuestGoals00000006": "Goal 11",
+   "11_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "AZ-ZOCA-C12-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 4",
+   "3_WizardQuestGoalsKill": "Goal 1",
+   "4_WizardQuestGoals00000058": "Goal 2",
+   "5_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AZ-ZOCA-C12-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-ZOCA-C13-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsKill": "Goal 3",
+   "5_WizardQuestGoalsKill": "Goal 4",
+   "6_WizardQuestGoalsKill": "Goal 5",
+   "7_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "AZ-ZOCA-C13-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsUseItem": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-ZOCA-C13-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-ZOCA-C14-001": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-ZOCA-C15-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 4",
+   "3_WizardQuestGoalsKill": "Goal 1",
+   "4_WizardQuestGoals00000058": "Goal 2",
+   "5_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AZ-ZOCA-C15-002": {
+   "1_PlaceGemin": "Goal",
+   "2_WizardQuestGoalsExploreZone": "Goal 1",
+   "3_Stop": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AZ-ZOCA-C16-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal 1",
+   "2_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-ZOCA-C17-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-ZOCA-C17-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoals00000253": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsKillCollect": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4",
+   "6_WizardQuestGoalsTalkNPC": "Goal 5"
+  },
+  "AZ-ZOCA-C18-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsKillCollect": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3",
+   "5_Create": "Goal 4",
+   "6_Create": "Goal 5",
+   "7_Create": "Goal 6",
+   "8_WizardQuestGoalsTalkNPC": "Goal 7"
+  },
+  "AZ-ZOCA-C19-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 1",
+   "3_WizardQuestGoals00000058": "Goal 2",
+   "4_WizardQuestGoals00000058": "Goal 3",
+   "5_WizardQuestGoals00000058": "Goal 4",
+   "6_WizardQuestGoalsTalkNPC": "Goal 5"
+  },
+  "AZ-ZOCA-C20-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoals00000058": "Goal 2",
+   "4_WizardQuestGoals00000058": "Goal 3",
+   "5_WizardQuestGoals00000058": "Goal 4",
+   "6_WizardQuestGoalsTalkNPC": "Goal 5"
+  },
+  "AZ-ZOCA-C21-001": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-ZOCA-C22-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-ZOCA-C23-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-ZOCA-C24-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-ZOCA-C25-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AZ-ZOCA-C26-001": {
+   "1_WizardQuestGoals00000018": "Goal",
+   "2_WizardQuestGoals00000018": "Goal 1",
+   "3_WizardQuestGoals00000018": "Goal 2",
+   "4_WizardQuestGoals00000018": "Goal 3",
+   "5_WizardQuestGoals00000018": "Goal 4",
+   "6_WizardQuestGoals00000018": "Goal 5",
+   "7_WizardQuestGoalsEncounterExplore": "Goal 6",
+   "8_WizardQuestGoalsEncounterExplore": "Goal 7",
+   "9_WizardQuestGoalsEncounterExplore": "Goal 8",
+   "10_WizardQuestGoalsEncounterExplore": "Goal 9",
+   "11_WizardQuestGoalsEncounterExplore": "Goal 10",
+   "12_WizardQuestGoalsEncounterExplore": "Goal 11",
+   "13_WizardQuestGoalsTalkNPC": "Goal 12"
+  },
+  "AZ-ZOCA-C26-002": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsUseItem": "Goal 1",
+   "3_WizardQuestGoalsUseItem": "Goal 2",
+   "4_WizardQuestGoalsUseItem": "Goal 3",
+   "5_WizardQuestGoalsUseItem": "Goal 4",
+   "6_WizardQuestGoalsUseItem": "Goal 5",
+   "7_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "AZ-ZULT-C01-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-ZULT-C01-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-ZULT-C02-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-ZULT-C02-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "AZ-ZULT-C02-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-ZULT-C03-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-ZULT-C03-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000058": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AZ-ZULT-C03-003": {
+   "1_WizardQuestGoals00000015": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 4",
+   "3_WizardQuestGoalsKill": "Goal 1",
+   "4_WizardQuestGoals00000006": "Goal 6",
+   "5_WizardQuestGoals00000006": "Goal 7",
+   "6_WizardQuestGoals00000006": "Goal 5",
+   "7_WizardQuestGoals00000006": "Goal 2",
+   "8_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "AZ-ZULT-C03-004": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "AZ-ZULT-C04-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_Burn": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "AZ-ZULT-C05-001": {
+   "1_WizardQuestGoals00000008": "Goal",
+   "2_WizardQuestGoals00000349": "Goal 1",
+   "3_WizardQuestGoalsExploreZone": "Goal 2",
+   "4_WizardQuestGoalsKill": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "CL-CAMP-C01-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "CL-CAMP-C01-002": {
+   "1_WizardQuestGoals00000058": "Goal 2",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-CAMP-C01-003": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoals00000256": "Goal 4",
+   "4_WizardQuestGoals00000256": "Goal 2",
+   "5_WizardQuestGoals00000256": "Goal 5",
+   "6_WizardQuestGoals00000256": "Goal 6",
+   "7_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "CL-CAMP-C01-004": {
+   "1_WizardQuestGoals00000018": "Goal Clue 1",
+   "2_WizardQuestGoals00000018": "Goal",
+   "3_WizardQuestGoals00000018": "Goal 5",
+   "4_WizardQuestGoalsTalkNPC": "Goal 1",
+   "5_WizardQuestGoalsKillCollect": "Goal 2",
+   "6_WizardQuestGoalsTalkNPC": "Goal 8",
+   "7_WizardQuestGoalsExplore": "Goal Locate Lt",
+   "8_WizardQuestGoalsKillCollect": "Goal 4",
+   "9_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "CL-CAMP-C01-005": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "CL-CAMP-C01-006": {
+   "1_WizardQuestGoalsTalkNPC": "Goal 2",
+   "2_WizardQuestGoalsUseItem": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "CL-CAMP-C02-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-CAMP-C03-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-CAMP-C03-002": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-CAMP-C03-003": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-CAMP-C04-001": {
+   "1_TakeRubbing": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-CAMP-C04-002": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-CAMP-C05-001": {
+   "1_WizardQuestGoals00000018": "Goal 1",
+   "2_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-CRAB-C01-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-CRAB-C01-002": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-CRAB-C01-003": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-CRAB-C01-004": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-CRAB-C01-005": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-CRAB-C02-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-CRAB-C02-002": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-CRAB-C02-003": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-CRAB-C03-001": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-CRAB-C03-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-CRAB-C03-003": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsExplore": "Goal 2",
+   "4_WizardQuestGoalsExplore": "Goal 5",
+   "5_WizardQuestGoalsKill": "Goal 4",
+   "6_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "CL-CRAB-C03-004": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-CRAB-C04-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsUseItem": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-CRAB-C04-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-CRAB-C05-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "CL-CRAB-C05-002": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-CRAB-C06-001": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsUseItem": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-CRAB-C06-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-CRAB-C07-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-CRAB-C07-002": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-CRAB-C07-003": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoals00000007": "Goal 2",
+   "4_WizardQuestGoalsKill": "Goal 3"
+  },
+  "CL-CRAB-C08-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "CL-CRAFT-C01-001": {
+   "1_Craft": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-DIST-C01-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsKillCollect": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "CL-DIST-C01-002": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-DIST-C01-003": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-DIST-C01-004": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsUseItem": "Goal 1",
+   "3_WizardQuestGoalsUseItem": "Goal 2",
+   "4_WizardQuestGoalsUseItem": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 5"
+  },
+  "CL-DIST-C01-005": {
+   "1_WizardQuestGoalsExploreZone": "Goal",
+   "2_WizardQuestGoalsExploreZone": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-DIST-C01-006": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoals00000008": "Goal 1",
+   "3_WizardQuestGoals00000008": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "CL-DIST-C01-007": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-DIST-C01-008": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "CL-DIST-C01-009": {
+   "1_WizardQuestGoalsUseItem": "Goal 3",
+   "2_Recover": "Goal",
+   "3_Install": "Goal 1",
+   "4_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-DIST-C02-001": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsUseItem": "Goal 1",
+   "3_WizardQuestGoalsUseItem": "Goal 2",
+   "4_WizardQuestGoalsUseItem": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "CL-DIST-C02-002": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsExplore": "Goal 2",
+   "4_WizardQuestGoalsKillCollect": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "CL-DIST-C03-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-DIST-C03-002": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 3",
+   "3_WizardQuestGoalsKillCollect": "Goal 1",
+   "4_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-DIST-C04-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-DIST-C04-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsUseItem": "Goal 1",
+   "3_WizardQuestGoalsExplore": "Goal 4",
+   "4_WizardQuestGoalsExplore": "Goal 2",
+   "5_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "CL-DIST-C04-003": {
+   "1_WizardQuestGoalsUseItem": "Goal 3",
+   "2_WizardQuestGoalsUseItem": "Goal",
+   "3_WizardQuestGoalsKill": "Goal 1",
+   "4_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-DIST-C05-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-DIST-C06-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsKill": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "CL-DIST-C07-001": {
+   "1_Examine": "Goal",
+   "2_Examine": "Goal 1",
+   "3_Examine": "Goal 2",
+   "4_Examine": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "CL-Explorer-C01-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 5",
+   "3_WizardQuestGoalsExplore": "Goal 6",
+   "4_WizardQuestGoalsExplore": "Goal 4",
+   "5_WizardQuestGoalsExplore": "Goal 8",
+   "6_WizardQuestGoalsExplore": "Goal 1",
+   "7_WizardQuestGoalsExplore": "Goal 3",
+   "8_WizardQuestGoalsExplore": "Goal 7",
+   "9_WizardQuestGoalsExplore": "Goal 9",
+   "10_WizardQuestGoalsExplore": "Goal 10",
+   "11_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-INFO-C01-001": {
+   "1_Visit": "Goal"
+  },
+  "CL-LAND-C01-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-LAND-C01-002": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsUseItem": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-LAND-C01-003": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-LAND-C01-004": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "CL-LAND-C02-001": {
+   "1_WizardQuestGoalsExplore": "Goal 2",
+   "2_WizardQuestGoalsKillCollect": "Goal",
+   "3_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-LAND-C02-002": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-LAND-C02-003": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsExplore": "Goal 4",
+   "4_WizardQuestGoalsKill": "Goal 2",
+   "5_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "CL-LAND-C02-004": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-LAND-C03-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-LAND-C03-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-LAND-C03-003": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-LAND-C03-004": {
+   "1_WizardQuestGoals00000018": "Goal",
+   "2_WizardQuestGoals00000018": "Goal 4",
+   "3_WizardQuestGoals00000018": "Goal 5",
+   "4_WizardQuestGoals00000018": "Goal 6",
+   "5_WizardQuestGoalsTalkNPC": "Goal 7",
+   "6_WizardQuestGoals00000018": "Goal 3",
+   "7_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-LAND-C04-001": {
+   "1_Gather": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-LAND-C04-002": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-LAND-C04-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsKillCollect": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "CL-LAND-C04-004": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-LAND-C05-001": {
+   "1_WizardQuestGoals00000018": "Goal",
+   "2_WizardQuestGoals00000018": "Goal 1",
+   "3_WizardQuestGoals00000018": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "CL-LAND-C05-002": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-LAND-C06-001": {
+   "1_Light": "Goal",
+   "2_Light": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-LAND-C07-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-LAND-C07-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-LAND-C08-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-LAND-C09-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-MAIN-C01-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "CL-MAIN-C01-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "CL-MAIN-C01-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "CL-MAIN-C01-004": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "CL-MAIN-C01-005": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_InstallMoonRelicin": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-MAIN-C01-006": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "CL-MAIN-C01-007": {
+   "1_WizardQuestGoalsExploreZone": "Goal 1",
+   "2_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-MAIN-C01-008": {
+   "1_WizardQuestGoalsExplore": "Goal 3",
+   "2_WizardQuestGoalsKill": "Goal",
+   "3_InstallSunRelicon": "Goal 1",
+   "4_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-MAIN-C01-009": {
+   "1_WizardQuestGoalsExploreZone": "Goal 3",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-MAIN-C02-001": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsUseItem": "Goal 1",
+   "3_WizardQuestGoalsUseItem": "Goal 2",
+   "4_WizardQuestGoalsUseItem": "Goal 3",
+   "5_WizardQuestGoalsUseItem": "Goal 4",
+   "6_WizardQuestGoalsUseItem": "Goal 5",
+   "7_WizardQuestGoalsUseItem": "Goal 6",
+   "8_WizardQuestGoalsUseItem": "Goal 7",
+   "9_WizardQuestGoalsUseItem": "Goal 8",
+   "10_WizardQuestGoalsUseItem": "Goal 9",
+   "11_WizardQuestGoalsUseItem": "Goal 10",
+   "12_WizardQuestGoalsUseItem": "Goal 11",
+   "13_WizardQuestGoalsTalkNPC": "Goal 12"
+  },
+  "CL-MOON-C02-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-REALM-C01-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-REALM-C01-002": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-REALM-C01-003": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-REALM-C01-004": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-REALM-C01-005": {
+   "1_WizardQuestGoalsExplore": "Goal 2",
+   "2_WizardQuestGoalsKill": "Goal",
+   "3_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-REALM-C01-006": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoals00000015": "Goal 1",
+   "3_WizardQuestGoalsExplore": "Goal 5",
+   "4_WizardQuestGoalsKill": "Goal 2",
+   "5_WizardQuestGoals00000058": "Goal 3",
+   "6_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "CL-REALM-C02-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-REALM-C02-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-REALM-C03-001": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-REALM-C03-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 2",
+   "3_WizardQuestGoalsKill": "Goal 3",
+   "4_WizardQuestGoalsKill": "Goal 4",
+   "5_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-RIVEN-C01-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoals00000256": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-RIVEN-C01-002": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsUseItem": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsUseItem": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "CL-RIVEN-C01-003": {
+   "1_WizardQuestGoals00000018": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-RIVEN-C01-004": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-RIVEN-C01-005": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "CL-RIVEN-C01-006": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "CL-RIVEN-C02-001": {
+   "1_WizardQuestGoals00000018": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsKillCollect": "Goal 4",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "CL-RIVEN-C02-002": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-RIVEN-C03-001": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsUseItem": "Goal 1",
+   "3_WizardQuestGoalsUseItem": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "CL-RIVEN-C03-002": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-RIVEN-C04-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 2",
+   "3_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-RIVEN-C05-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-RIVEN-C05-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-RIVEN-C06-001": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-RIVEN-C06-002": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-RIVEN-C07-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsKill": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "CL-SCI-C01-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-SCI-C01-002": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-SCI-C01-003": {
+   "1_Gather": "Goal",
+   "2_Energize": "Goal 1",
+   "3_Energize": "Goal 3",
+   "4_Energize": "Goal 4",
+   "5_Energize": "Goal 5",
+   "6_Energize": "Goal 6",
+   "7_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-SCI-C01-004": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "CL-SCI-C02-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-SCI-C02-002": {
+   "1_Gather": "Goal",
+   "2_WizardQuestGoals00000256": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-SCI-C02-003": {
+   "1_WizardQuestGoalsUseItem": "Goal 4",
+   "2_WizardQuestGoalsUseItem": "Goal 2",
+   "3_WizardQuestGoalsUseItem": "Goal 3",
+   "4_WizardQuestGoalsUseItem": "Goal",
+   "5_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-SCI-C02-004": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-SCI-C02-005": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsUseItem": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-SCI-C02-006": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-SCI-C02-007": {
+   "1_WizardQuestGoalsExplore": "Goal 2",
+   "2_WizardQuestGoals00000058": "Goal",
+   "3_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-SCI-C02-008": {
+   "1_WizardQuestGoalsUseItem": "Goal 1",
+   "2_WizardQuestGoalsKillCollect": "Goal 2",
+   "3_WizardQuestGoalsUseItem": "Goal 9",
+   "4_WizardQuestGoalsUseItem": "Goal 7",
+   "5_WizardQuestGoalsKillCollect": "Goal 8",
+   "6_WizardQuestGoalsUseItem": "Goal 3",
+   "7_WizardQuestGoalsUseItem": "Goal",
+   "8_WizardQuestGoalsExplore": "Goal 6",
+   "9_WizardQuestGoalsKill": "Goal 4",
+   "10_WizardQuestGoalsTalkNPC": "Goal 5"
+  },
+  "CL-SCI-C02-009": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-SCI-C03-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-SCI-C03-002": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-SCI-C03-003": {
+   "1_WizardQuestGoalsExplore": "Goal 3",
+   "2_WizardQuestGoalsKillCollect": "Goal",
+   "3_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-SCI-C03-004": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-STORM-C01-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 1",
+   "3_WizardQuestGoalsKillCollect": "Goal 2",
+   "4_WizardQuestGoalsUseItem": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "CL-STORM-C01-002": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsUseItem": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "CL-STORM-C02-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "CL-STORM-C02-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-SUN-C02-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "CL-SUN-C03-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000007": "Goal 4",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "CL-TRAIN-C01-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "CL-TRAIN-C01-003": {
+   "1_Craft": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "DM-BLACK-MAIN-005": {
+   "W3_CastMagicTouchTo": "Goal 3 Cast Cantrip"
+  },
+  "DM-CAST-C02-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsExploreZone": "Goal 3",
+   "3_WizardQuestGoals00000022": "Goal 1",
+   "4_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "DM-CAST-C04-001": {
+   "1_WizardQuestGoalsExploreZone": "Goal",
+   "2_WizardQuestGoals00000458": "Goal 3",
+   "3_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "DM-CAST-C06-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "DS-CRAFT-C01-001": {
+   "1_Craft": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "DS-CRAFT-C01-002": {
+   "1_Craft": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "DS-CRAFT-C01-003": {
+   "1_Craft": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "DS-CRAFT-C01-004": {
+   "1_Craft": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "DS-CRAFT-C01-005": {
+   "1_Craft": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "DS-CRAFT-C01-006": {
+   "1_Craft": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "DS-CRAFT-C01-007": {
+   "1_Craft": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "DS-CRAFT-C01-008": {
+   "1_Craft": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "DS-CRAFT-C01-009": {
+   "1_Craft": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "DS-CRAFT-C02-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "DS-FISH-C01-001": {
+   "1_Get": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "DS-FISH-C01-002": {
+   "1_Get": "Goal",
+   "2_Get": "Goal 1",
+   "3_Get": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "EM-HUSK-ENC-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal 3",
+   "2_WizardQuestGoals00000253": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2"
+  },
+  "GH-FISH-C01-001": {
+   "1_Catch": "Goal",
+   "2_Catch": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "GH-SPELL-C01-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsExplore": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "GH-SPELL-C02-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-BAST-C01-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-BAST-C01-002": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-BAST-C01-003": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-BAST-C01-004": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-BAST-C01-005": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsUseItem": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-BAST-C02-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal 6",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000253": "Goal 5",
+   "4_WizardQuestGoalsKill": "Goal 2",
+   "5_WizardQuestGoalsExplore": "Goal",
+   "6_Pickup": "Goal 3",
+   "7_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "KR-BAST-C02-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-BAST-C03-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-BAST-C03-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsExplore": "Goal 2",
+   "4_WizardQuestGoalsExplore": "Goal 6",
+   "5_WizardQuestGoalsKill": "Goal 3",
+   "6_WizardQuestGoalsTalkNPC": "Goal 5"
+  },
+  "KR-BAST-C04-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-BAST-C04-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-BAST-C05-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-BAST-C06-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-BAST-C07-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-BAST-C07-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-BAST-C08-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-BAST-C09-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-BAST-C10-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-BAST-C11-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-BAST-C11-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-BAST-C12-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsKill": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4",
+   "6_WizardQuestGoalsTalkNPC": "Goal 5"
+  },
+  "KR-BAST-C13-001": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-BAST-C14-001": {
+   "1_WizardQuestGoals00000058": "Goal 3",
+   "2_WizardQuestGoalsKillCollect": "Goal",
+   "3_WizardQuestGoalsExplore": "Goal 1",
+   "4_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-BAST-C15-001": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-BAST-C15-002": {
+   "1_WizardQuestGoalsExplore": "Goal 4",
+   "2_WizardQuestGoalsKill": "Goal",
+   "3_WizardQuestGoalsTalkNPC": "Goal 1",
+   "4_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-BAST-C16-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsUseItem": "Goal 3",
+   "3_WizardQuestGoalsUseItem": "Goal 4",
+   "4_WizardQuestGoalsUseItem": "Goal 5",
+   "5_WizardQuestGoalsUseItem": "Goal 1",
+   "6_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-BAST-C17-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-BAST-C17-002": {
+   "1_WizardQuestGoalsExploreZone": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000058": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-BAST-C18-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-BAST-C19-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 1",
+   "3_WizardQuestGoals00000058": "Goal 2",
+   "4_WizardQuestGoals00000058": "Goal 3",
+   "5_WizardQuestGoals00000058": "Goal 4",
+   "6_WizardQuestGoals00000058": "Goal 5",
+   "7_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "KR-BAST-C19-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_Restore": "Goal 1",
+   "3_WizardQuestGoalsUseItem": "Goal 3",
+   "4_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-BAST-C20-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-BAST-C21-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-CRAFT-C01-001": {
+   "1_Craft": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-CRES-C01-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-CRES-C01-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal 4",
+   "2_WizardQuestGoals00000274": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-CRES-C01-003": {
+   "1_WizardQuestGoals00000295": "Goal 4",
+   "2_WizardQuestGoalsKillCollect": "Goal",
+   "3_WizardQuestGoalsKillCollect": "Goal 1",
+   "4_WizardQuestGoals00000165": "Goal 5",
+   "5_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-CRES-C02-001": {
+   "1_WizardQuestGoals00000165": "Goal",
+   "2_WizardQuestGoals00000349": "Goal 1",
+   "3_WizardQuestGoals00000349": "Goal 2",
+   "4_WizardQuestGoalsKill": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "KR-CRES-C03-001": {
+   "1_WizardQuestGoals00000274": "Goal",
+   "2_WizardQuestGoals00000026": "Goal 3",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-CRES-C05-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-CRES-C06-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsExploreZone": "Goal 1",
+   "3_WizardQuestGoalsExploreZone": "Goal 2",
+   "4_WizardQuestGoalsKill": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "KR-CRES-C07-001": {
+   "1_WizardQuestGoals00000165": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsKillCollect": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "KR-CRES-C07-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-CRES-C08-001": {
+   "1_WizardQuestGoals00000165": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-CRES-C09-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-CRES-C10-001": {
+   "1_WizardQuestGoals00000165": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoals00000058": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "KR-CRES-C10-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-CRES-C11-001": {
+   "1_WizardQuestGoals00000165": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000058": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-CRES-C11-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000058": "Goal 4",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-CRES-C11-003": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-CRES-C11-004": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000058": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-CRES-C11-005": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-CRES-C14-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-CRES-C16-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-CRES-C17-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3",
+   "5_WizardQuestGoals00000058": "Goal 4",
+   "6_WizardQuestGoals00000192": "Goal 5",
+   "7_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "KR-CRES-C18-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-CRES-C18-002": {
+   "1_WizardQuestGoals00000253": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-EXPLORER-C01-001": {
+   "1_WizardQuestGoals00000165": "Goal",
+   "2_WizardQuestGoals00000165": "Goal 1",
+   "3_WizardQuestGoals00000165": "Goal 2",
+   "4_WizardQuestGoals00000165": "Goal 3",
+   "5_WizardQuestGoals00000165": "Goal 4",
+   "6_WizardQuestGoals00000165": "Goal 5",
+   "7_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "KR-Explorer-C02-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 1",
+   "3_WizardQuestGoals00000058": "Goal 2",
+   "4_WizardQuestGoals00000058": "Goal 3",
+   "5_WizardQuestGoals00000058": "Goal 4",
+   "6_WizardQuestGoals00000058": "Goal 5",
+   "7_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "KR-GORG-C01-001": {
+   "1_Scout": "Goal",
+   "2_Scout": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-GORG-C01-002": {
+   "1_Break": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-GORG-C01-003": {
+   "1_Gather": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-GORG-C01-004": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-GORG-C01-005": {
+   "1_Cut": "Goal",
+   "2_Release": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-GORG-C01-006": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-GORG-C07-001": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoals00000018": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "KR-GORG-C07-002": {
+   "1_Gather": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-GORG-C07-003": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoals00000022": "Goal 2",
+   "4_WizardQuestGoalsKill": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4",
+   "6_WizardQuestGoalsTalkNPC": "Goal 5"
+  },
+  "KR-GORG-C07-004": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoals00000022": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoals00000058": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "KR-GORG-C07-005": {
+   "1_Steal": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-GORG-C07-006": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-GORG-C08-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-GORG-C08-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-GORG-C09-001": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000146": "Goal 2",
+   "4_WizardQuestGoalsKill": "Goal 4",
+   "5_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-GORG-C11-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-GORG-C12-001": {
+   "1_WizardQuestGoals00000018": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-GORG-C14-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-GORG-C15-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-GORG-C15-002": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-GORG-C15-003": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 3",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-GORG-C17-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-GORG-C18-001": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000165": "Goal 2",
+   "4_WizardQuestGoalsKillCollect": "Goal 3",
+   "5_Project": "Goal 4",
+   "6_WizardQuestGoalsTalkNPC": "Goal 5"
+  },
+  "KR-GORG-C18-002": {
+   "1_Moveto": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-GORG-C19-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-GORG-C20-001": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-GORG-C21-001": {
+   "1_WizardQuestGoalsExplore": "Goal 2",
+   "2_WizardQuestGoalsKillCollect": "Goal",
+   "3_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-GORG-C21-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-GORG-C22-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-GORG-C23-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-Garden-C01-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-Garden-C02-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-Garden-C02-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-Garden-C03-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-HIVE-C01-001": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-HIVE-C01-002": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-HIVE-C02-001": {
+   "1_WizardQuestGoals00000411": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-HIVE-C02-002": {
+   "1_WizardQuestGoals00000411": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_MeetWith": "Goal 2"
+  },
+  "KR-HIVE-C03-001": {
+   "1_WizardQuestGoals00000411": "Goal",
+   "2_WizardQuestGoals00000022": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsKill": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "KR-HIVE-C03-002": {
+   "1_Cry": "Goal",
+   "2_WizardQuestGoalsExploreZone": "Goal 1",
+   "3_MeetWith": "Goal 2"
+  },
+  "KR-HIVE-C05-001": {
+   "1_Accompany": "Goal",
+   "2_WizardQuestGoalsExploreZone": "Goal 1",
+   "3_WizardQuestGoalsKillCollect": "Goal 2",
+   "4_WizardQuestGoals00000184": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "KR-HIVE-C06-001": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 4",
+   "3_WizardQuestGoals00000184": "Goal 1",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-HIVE-C07-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_Accompany": "Goal 2"
+  },
+  "KR-HIVE-C08-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-HIVE-C08-002": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-HIVE-C08-003": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-HIVE-C08-004": {
+   "1_Restore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-HIVE-C08-005": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_Accompany": "Goal 1"
+  },
+  "KR-HIVE-C09-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-HIVE-C09-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-HIVE-C09-003": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-HIVE-C09-004": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-HIVE-C09-005": {
+   "1_Unravel": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-HIVE-C09-006": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-HIVE-C10-001": {
+   "1_WizardQuestGoals00000026": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000006": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-HIVE-C11-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-HIVE-C12-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoals00000184": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-HIVE-C13-001": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoals00000007": "Goal 3"
+  },
+  "KR-KOND-C01-001": {
+   "1_WizardQuestGoals00000165": "Goal",
+   "2_WizardQuestGoals00000349": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-KOND-C02-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-KOND-C02-002": {
+   "1_WizardQuestGoalsExploreZone": "Goal",
+   "2_WizardQuestGoals00000015": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-KOND-C03-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-KOND-C04-001": {
+   "1_Gather": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-KOND-C05-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-KOND-C06-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-KOND-C07-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-KOND-C07-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000165": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-KOND-C07-003": {
+   "1_WizardQuestGoals00000339": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsExplore": "Goal 2",
+   "4_WizardQuestGoals00000165": "Goal 3",
+   "5_WizardQuestGoals00000349": "Goal 4",
+   "6_WizardQuestGoals00000274": "Goal 5",
+   "7_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "KR-KOND-C08-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-KOND-C08-002": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_Heal": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-KOND-C08-003": {
+   "1_WizardQuestGoals00000224": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-KOND-C09-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-KOND-C10-001": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-KOND-C10-002": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-KOND-C10-003": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-KOND-C10-004": {
+   "1_WizardQuestGoals00000274": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-KOND-C10-005": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-KOND-C10-006": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-KOND-C10-007": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-KOND-C10-008": {
+   "1_WizardQuestGoals00000274": "Goal",
+   "2_WizardQuestGoals00000026": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-KOND-C12-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-KOND-C13-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-KOND-C14-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-KOND-C15-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-KOND-C16-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-KOND-C17-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-KOND-C18-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-KOND-C19-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-KOND-C20-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 1",
+   "3_WizardQuestGoalsKillCollect": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "KR-KOND-C21-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-KOND-C21-002": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsExplore": "Goal 3",
+   "4_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-KOND-C22-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-KOND-C23-001": {
+   "1_WizardQuestGoals00000058": "Goal 1",
+   "2_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-LAST-C01-001": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_WizardQuestGoals00000349": "Goal 1",
+   "3_WizardQuestGoals00000349": "Goal 4",
+   "4_WizardQuestGoals00000349": "Goal 5",
+   "5_WizardQuestGoalsKill": "Goal 2",
+   "6_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-LAST-C02-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-LAST-C02-002": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000412": "Goal 2",
+   "4_WizardQuestGoals00000412": "Goal 4",
+   "5_WizardQuestGoals00000412": "Goal 5",
+   "6_WizardQuestGoals00000412": "Goal 6",
+   "7_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-LAST-C02-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-LAST-C03-001": {
+   "1_WizardQuestGoals00000165": "Goal",
+   "2_WizardQuestGoals00000349": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-LAST-C03-002": {
+   "1_WizardQuestGoals00000165": "Goal",
+   "2_WizardQuestGoals00000165": "Goal 4",
+   "3_WizardQuestGoalsKill": "Goal 1",
+   "4_WizardQuestGoalsTalkNPC": "Goal 2",
+   "5_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-LAST-C03-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-LAST-C04-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-LAST-C04-002": {
+   "1_Sneak": "Goal 8",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000165": "Goal 2",
+   "4_WizardQuestGoalsKill": "Goal 3",
+   "5_WizardQuestGoals00000165": "Goal 4",
+   "6_WizardQuestGoals00000274": "Goal 7",
+   "7_WizardQuestGoalsKill": "Goal 5",
+   "8_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "KR-LAST-C04-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-LAST-C05-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoals00000165": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 5",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "KR-LAST-C05-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-LAST-C06-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-LAST-C07-001": {
+   "1_Scout": "Goal 4",
+   "2_Scout": "Goal 3",
+   "3_Scout": "Goal",
+   "4_WizardQuestGoalsKill": "Goal 1",
+   "5_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-LAST-C07-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-LAST-C08-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-LAST-C08-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-LAST-C09-001": {
+   "1_Escort": "Goal",
+   "2_Escort": "Goal 1",
+   "3_Escort": "Goal 2",
+   "4_Escort": "Goal 3",
+   "5_Escort": "Goal 4",
+   "6_WizardQuestGoalsTalkNPC": "Goal 5"
+  },
+  "KR-LAST-C10-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_SetOff": "Goal 4",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-LAST-C11-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoals00000165": "Goal 2",
+   "3_WizardQuestGoalsKill": "Goal 1",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-LAST-C12-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-LAST-C13-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-LAST-C13-002": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-LAST-C13-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-LAST-C14-001": {
+   "1_WizardQuestGoals00000165": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-LAST-C14-002": {
+   "1_Restore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-LAST-C16-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-LAST-C17-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoals00000165": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoals00000196": "Goal 5",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "KR-LAST-C18-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoals00000274": "Goal 2",
+   "4_WizardQuestGoalsKill": "Goal 4",
+   "5_WizardQuestGoals00000058": "Goal 6",
+   "6_WizardQuestGoalsTalkNPC": "Goal 5"
+  },
+  "KR-MARK-C01-001": {
+   "1_WizardQuestGoals00000253": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-MARK-C01-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000008": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-MARK-C01-003": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-MARK-C01-004": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-MARK-C01-005": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-MARK-C01-006": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-MARK-C02-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 1",
+   "3_WizardQuestGoals00000058": "Goal 2",
+   "4_WizardQuestGoalsKill": "Goal 3",
+   "5_WizardQuestGoalsKill": "Goal 4",
+   "6_WizardQuestGoalsTalkNPC": "Goal 5"
+  },
+  "KR-MARK-C03-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-MARK-C04-001": {
+   "1_WizardQuestGoals00000018": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-MARK-C05-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoals00000165": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-MARK-C06-001": {
+   "1_WizardQuestGoalsEncounterExplore": "Goal 2",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-MARK-C07-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-MOON-C01-001": {
+   "1_WizardQuestGoalsExplore": "Goal 1",
+   "2_WizardQuestGoalsKill": "Goal 2",
+   "3_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-MOON-C01-002": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-MOON-C01-003": {
+   "1_WizardQuestGoals00000349": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-MOON-C02-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000058": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-MOON-C02-002": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-MOON-C02-003": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsUseItem": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-MOON-C02-004": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-MOON-C03-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000412": "Goal 2",
+   "4_WizardQuestGoals00000412": "Goal 3",
+   "5_WizardQuestGoals00000412": "Goal 4",
+   "6_WizardQuestGoals00000412": "Goal 5",
+   "7_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "KR-MOON-C03-002": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-MOON-C03-003": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-MOON-C03-004": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-MOON-C04-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-MOON-C04-002": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-MOON-C04-003": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-MOON-C05-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-MOON-C05-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoals00000006": "Goal 1",
+   "3_WizardQuestGoals00000006": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-MOON-C05-003": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-MOON-C06-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsUseItem": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-MOON-C07-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-MOON-C08-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-MOON-C09-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-MOON-C10-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-MOON-C11-001": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-MOON-C13-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-MOON-C14-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-MOON-C16-001": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-MOON-C16-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-MOON-C17-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-MOON-C18-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-MOON-C18-002": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 3",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-MOON-C18-003": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsUseItem": "Goal 1",
+   "3_WizardQuestGoalsExplore": "Goal 2",
+   "4_WizardQuestGoalsKill": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 5",
+   "6_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "KR-MOON-C19-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-MOON-C19-002": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsExplore": "Goal 4",
+   "4_Cure": "Goal 2",
+   "5_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-MOON-C19-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-MOON-C20-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-MOON-C21-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-MOON-C22-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-PALA-C01-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsExploreZone": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoals00000146": "Goal 3",
+   "5_WizardQuestGoals00000184": "Goal 5",
+   "6_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "KR-PALA-C02-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-PALA-C04-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-PALA-C06-001": {
+   "1_Restore": "Goal",
+   "2_Restore": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoals00000007": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "KR-RACH-C01-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoals00000022": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsUseItem": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "KR-RACH-C02-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoals00000006": "Goal 3",
+   "5_WizardQuestGoalsUseItem": "Goal 4",
+   "6_WizardQuestGoalsTalkNPC": "Goal 5"
+  },
+  "KR-RACH-C03-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoals00000165": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "KR-RACH-C04-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-RACH-C05-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-RACH-C05-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-RACH-C05-003": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsExplore": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "KR-RACH-C06-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-RACH-C06-002": {
+   "1_WizardQuestGoals00000008": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000006": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-RACH-C06-003": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-RACH-C06-004": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000142": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-RACH-C06-005": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-RACH-C07-001": {
+   "1_Break": "Goal",
+   "2_WizardQuestGoalsUseItem": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-RACH-C09-001": {
+   "1_Exit": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-RACH-C10-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-RACH-C10-002": {
+   "1_WizardQuestGoals00000142": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-RACH-C11-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-RACH-C11-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-RACH-C12-001": {
+   "1_WizardQuestGoals00000165": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-RACH-C12-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-RACH-C13-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-RACH-C14-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-RACH-C15-001": {
+   "1_WizardQuestGoals00000165": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-RADI-C01-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "KR-RADI-C01-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-RADI-C02-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoalsKill": "Goal 3",
+   "5_WizardQuestGoals00000058": "Goal 4",
+   "6_WizardQuestGoalsTalkNPC": "Goal 5"
+  },
+  "KR-RADI-C02-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-RADI-C02-003": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-RUIN-C01-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-RUIN-C02-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-RUIN-C03-001": {
+   "1_WizardQuestGoalsExplore": "Goal 3",
+   "2_WizardQuestGoalsKill": "Goal",
+   "3_WizardQuestGoalsTalkNPC": "Goal 1",
+   "4_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-RUIN-C03-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-RUIN-C04-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-RUIN-C04-006": {
+   "1_WizardQuestGoals00000192": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-RUIN-C05-001": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-RUIN-C06-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-RUIN-C06-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-SARD-C01-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-SARD-C02-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_Pickup": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-SARD-C02-004": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-SARD-C02-005": {
+   "1_WizardQuestGoals00000165": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-SARD-C02-006": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsExplore": "Goal 2",
+   "4_WizardQuestGoalsExplore": "Goal 3",
+   "5_WizardQuestGoalsKill": "Goal 4",
+   "6_WizardQuestGoalsExplore": "Goal 5",
+   "7_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "KR-SARD-C02-007": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoals00000165": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-SARD-C02-008": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-SARD-C03-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-SARD-C04-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000006": "Goal 2",
+   "4_Secure": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "KR-SARD-C05-001": {
+   "1_Light": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-SARD-C06-001": {
+   "1_WizardQuestGoals00000007": "Goal 3",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-SARD-C06-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoals00000253": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-SARD-C06-003": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoals00000007": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoals00000007": "Goal 3",
+   "5_WizardQuestGoals00000007": "Goal 4",
+   "6_WizardQuestGoalsTalkNPC": "Goal 5"
+  },
+  "KR-SARD-C07-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-SARD-C07-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-SARD-C07-004": {
+   "1_WizardQuestGoals00000026": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-SARD-C09-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-SARD-C10-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_Restore": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-SARD-C10-002": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_Restore": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-SARD-C10-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-SARD-C11-001": {
+   "1_Restore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-SARD-C12-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-SARD-C13-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "KR-SARD-C14-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-SARD-C15-001": {
+   "1_WizardQuestGoals00000165": "Goal",
+   "2_WizardQuestGoals00000165": "Goal 1",
+   "3_WizardQuestGoals00000165": "Goal 2",
+   "4_WizardQuestGoals00000165": "Goal 3",
+   "5_WizardQuestGoals00000165": "Goal 4",
+   "6_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "KR-SARD-C16-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "KR-SARD-C16-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000058": "Goal 2",
+   "4_WizardQuestGoals00000007": "Goal 3"
+  },
+  "KR-SARD-C17-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-SARD-C17-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "KR-SARD-C18-001": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4",
+   "6_WizardQuestGoalsTalkNPC": "Goal 5",
+   "7_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "KR-SARD-C19-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoals00000165": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "KR-SARD-C20-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoals00000022": "Goal 1",
+   "3_WizardQuestGoals00000165": "Goal 2",
+   "4_WizardQuestGoalsKill": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "KR-SARD-C21-001": {
+   "1_WizardQuestGoals00000007": "Goal 3",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-SARD-C22-001": {
+   "1_WizardQuestGoals00000165": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "KR-WISH-C01-001": {
+   "1_WizardQuestGoals00000411": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "MB-CRAFT-C01-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "MB-SPELL-C01-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoals00000165": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoals00000165": "Goal 3",
+   "5_WizardQuestGoalsKill": "Goal 4",
+   "6_WizardQuestGoals00000058": "Goal 5",
+   "7_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "MB-SPELL-C01-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoals00000165": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoals00000165": "Goal 3",
+   "5_WizardQuestGoalsKill": "Goal 4",
+   "6_WizardQuestGoalsUseItem": "Goal 5",
+   "7_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "MB-SPELL-C02-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoals00000165": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoals00000165": "Goal 3",
+   "5_WizardQuestGoalsKill": "Goal 4",
+   "6_WizardQuestGoals00000058": "Goal 5",
+   "7_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "MB-SPELL-C02-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoals00000165": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoals00000165": "Goal 3",
+   "5_WizardQuestGoalsKill": "Goal 4",
+   "6_WizardQuestGoalsUseItem": "Goal 5",
+   "7_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "MB-SPELL-C03-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoals00000165": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoals00000165": "Goal 3",
+   "5_WizardQuestGoalsKill": "Goal 4",
+   "6_WizardQuestGoals00000058": "Goal 6",
+   "7_WizardQuestGoalsTalkNPC": "Goal 5"
+  },
+  "MB-SPELL-C03-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoals00000165": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoals00000165": "Goal 3",
+   "5_WizardQuestGoalsKill": "Goal 4",
+   "6_WizardQuestGoalsUseItem": "Goal 5",
+   "7_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "MB-SPELL-C04-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoals00000165": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoals00000165": "Goal 3",
+   "5_WizardQuestGoalsKill": "Goal 4",
+   "6_WizardQuestGoals00000058": "Goal 5",
+   "7_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "MB-SPELL-C04-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoals00000165": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoals00000165": "Goal 3",
+   "5_WizardQuestGoalsKill": "Goal 4",
+   "6_WizardQuestGoalsUseItem": "Goal 5",
+   "7_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "MB-SPELL-C05-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoals00000165": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoals00000165": "Goal 3",
+   "5_WizardQuestGoalsKill": "Goal 4",
+   "6_WizardQuestGoals00000058": "Goal 5",
+   "7_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "MB-SPELL-C06-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoals00000165": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoals00000165": "Goal 3",
+   "5_WizardQuestGoalsKill": "Goal 4",
+   "6_WizardQuestGoals00000058": "Goal 5",
+   "7_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "MB-SPELL-C06-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoals00000165": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoals00000165": "Goal 3",
+   "5_WizardQuestGoalsKill": "Goal 4",
+   "6_WizardQuestGoalsUseItem": "Goal 5",
+   "7_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "MB-SPELL-C07-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoals00000165": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoals00000165": "Goal 3",
+   "5_WizardQuestGoalsKill": "Goal 4",
+   "6_WizardQuestGoals00000058": "Goal 5",
+   "7_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "MB-SPELL-C07-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoals00000165": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoals00000165": "Goal 3",
+   "5_WizardQuestGoalsKill": "Goal 4",
+   "6_WizardQuestGoalsUseItem": "Goal 5",
+   "7_WizardQuestGoalsTalkNPC": "Goal 6"
+  },
+  "MB-XTRA-C12-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 2",
+   "3_WizardQuestGoalsTalkNPC": "Goal 3",
+   "4_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "MS-CRAFT-C01-001": {
+   "1_Craft": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "MS-CRAFT-C01-002": {
+   "1_Craft": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "MS-CRAFT-C01-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "WC-ST07-C02-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal 3",
+   "2_WizardQuestGoals00000000": "Goal"
+  },
+  "ZF-BAOB-C01-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-BAOB-C02-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-BAOB-C03-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-BAOB-C03-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-BAOB-C04-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-BAOB-C05-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-BAOB-C06-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-BAOB-C07-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "ZF-BAOB-C07-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-BAOB-C08-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-BAOB-C08-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-BAOB-C09-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "ZF-BAOB-C09-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-BAOB-C10-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-BAOB-C11-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-BAOB-C12-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsUseItem": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "ZF-BAOB-C12-002": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "ZF-BAOB-C13-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal 1",
+   "2_WizardQuestGoals00000790": "Goal 2",
+   "3_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "ZF-BAOB-C13-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "ZF-BAOB-C14-001": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_Restore": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "ZF-BAOB-C15-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-BAOB-C16-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 1",
+   "3_WizardQuestGoalsExplore": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "ZF-BAOB-C17-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "ZF-BAOB-C18-001": {
+   "1_Light": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-BAOB-C18-002": {
+   "1_WizardQuestGoalsKill": "Goal 1",
+   "2_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "ZF-BAOB-C19-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-BAOB-C20-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-BAOB-C21-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-BAOB-C22-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-BAOB-C22-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal 4",
+   "2_WizardQuestGoalsKillCollect": "Goal",
+   "3_WizardQuestGoalsKillCollect": "Goal 1",
+   "4_WizardQuestGoalsKillCollect": "Goal 2",
+   "5_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "ZF-BAOB-C22-003": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "ZF-BAOB-C22-004": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-CRAFT-C01-001": {
+   "1_Craft": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-CRAFT-C02-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-DRUM-C01-001": {
+   "1_Scout": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-DRUM-C01-002": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-DRUM-C01-003": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "ZF-DRUM-C02-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-DRUM-C02-002": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-DRUM-C02-003": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-DRUM-C02-005": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "ZF-DRUM-C02-006": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-DRUM-C03-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-DRUM-C03-002": {
+   "1_WizardQuestGoals00000006": "Goal",
+   "2_WizardQuestGoals00000006": "Goal 2",
+   "3_WizardQuestGoals00000006": "Goal 3",
+   "4_WizardQuestGoals00000006": "Goal 4",
+   "5_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-DRUM-C03-003": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000058": "Goal 2",
+   "4_WizardQuestGoalsExplore": "Goal 5",
+   "5_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "ZF-DRUM-C03-005": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 5",
+   "3_WizardQuestGoalsKill": "Goal 1",
+   "4_WizardQuestGoalsTalkNPC": "Goal 2",
+   "5_WizardQuestGoals00000142": "Goal 3",
+   "6_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "ZF-DRUM-C03-006": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-DRUM-C04-001": {
+   "1_WizardQuestGoals00000022": "Goal 5",
+   "2_WizardQuestGoalsKill": "Goal",
+   "3_WizardQuestGoalsTalkNPC": "Goal 1",
+   "4_WizardQuestGoalsExplore": "Goal 2",
+   "5_WizardQuestGoalsKill": "Goal 3",
+   "6_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "ZF-DRUM-C04-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "ZF-DRUM-C04-003": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "ZF-DRUM-C04-004": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsExplore": "Goal 2",
+   "4_WizardQuestGoalsKill": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "ZF-DRUM-C04-005": {
+   "1_WizardQuestGoals00000256": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-Explorer-C01-001": {
+   "1_WizardQuestGoals00000165": "Goal",
+   "2_WizardQuestGoals00000165": "Goal 2",
+   "3_WizardQuestGoals00000165": "Goal 3",
+   "4_WizardQuestGoals00000165": "Goal 4",
+   "5_WizardQuestGoals00000165": "Goal 5",
+   "6_WizardQuestGoals00000165": "Goal 6",
+   "7_WizardQuestGoals00000165": "Goal 7",
+   "8_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-Explorer-C02-001": {
+   "1_WizardQuestGoals00000165": "Goal 6",
+   "2_WizardQuestGoals00000165": "Goal 7",
+   "3_WizardQuestGoals00000165": "Goal",
+   "4_WizardQuestGoals00000165": "Goal 1",
+   "5_WizardQuestGoals00000165": "Goal 2",
+   "6_WizardQuestGoalsTalkNPC": "Goal 5"
+  },
+  "ZF-Explorer-C03-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-GRAVE-C01-001": {
+   "1_Clear": "Goal",
+   "2_WizardQuestGoals00000274": "Goal 4",
+   "3_WizardQuestGoalsKill": "Goal 1",
+   "4_WizardQuestGoals00000058": "Goal 2",
+   "5_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "ZF-GRAVE-C01-002": {
+   "1_WizardQuestGoals00000192": "Goal 2",
+   "2_WizardQuestGoals00000192": "Goal 3",
+   "3_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-GRAVE-C01-003": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "ZF-GRAVE-C01-004": {
+   "1_Purify": "Goal 4",
+   "2_Purify": "Goal 5",
+   "3_WizardQuestGoalsExplore": "Goal 2",
+   "4_WizardQuestGoalsExplore": "Goal 1",
+   "5_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "ZF-GRAVE-C01-005": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsUseItem": "Goal 3",
+   "3_WizardQuestGoalsUseItem": "Goal 4",
+   "4_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "ZF-GRAVE-C01-007": {
+   "1_WizardQuestGoals00000165": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoals00000165": "Goal 2",
+   "4_WizardQuestGoalsKillCollect": "Goal 3",
+   "5_WizardQuestGoals00000165": "Goal 4",
+   "6_WizardQuestGoalsKillCollect": "Goal 5",
+   "7_WizardQuestGoals00000165": "Goal 6",
+   "8_WizardQuestGoalsKillCollect": "Goal 7",
+   "9_WizardQuestGoalsTalkNPC": "Goal 8"
+  },
+  "ZF-GRAVE-C01-008": {
+   "1_WizardQuestGoals00000274": "Goal",
+   "2_Save": "Goal 2",
+   "3_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "ZF-SAVA-C01-001": {
+   "1_WizardQuestGoalsExploreZone": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-SAVA-C01-002": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-SAVA-C02-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_Repair": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "ZF-SAVA-C02-002": {
+   "1_WizardQuestGoals00000015": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "ZF-SAVA-C02-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-SAVA-C03-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-SAVA-C04-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-SAVA-C04-002": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-SAVA-C04-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-SAVA-C05-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-SAVA-C06-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_Repair": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "ZF-SAVA-C06-002": {
+   "1_Repair": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-SAVA-C06-003": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_Scout": "Goal 2",
+   "3_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-SAVA-C06-004": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-SAVA-C07-001": {
+   "1_Plantseeds": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-SAVA-C07-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-SAVA-C08-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-SAVA-C09-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-SAVA-C09-002": {
+   "1_WizardQuestGoals00000274": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_Exit": "Goal 3",
+   "4_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "ZF-SAVA-C10-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-SAVA-C11-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_Repair": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "ZF-SAVA-C12-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-SAVA-C12-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-SAVA-C13-001": {
+   "1_WizardQuestGoals00000024": "Goal",
+   "2_PlayDrum": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "ZF-SAVA-C15-001": {
+   "1_WizardQuestGoals00000274": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-SAVA-C15-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-SAVA-C15-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-SAVA-C16-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 2",
+   "3_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-SAVA-C16-002": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-SAVA-C17-001": {
+   "1_WizardQuestGoals00000058": "Goal",
+   "2_WizardQuestGoalsEncounterExplore": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "ZF-SAVA-C18-001": {
+   "1_WizardQuestGoals00000018": "Goal",
+   "2_WizardQuestGoals00000018": "Goal 1",
+   "3_WizardQuestGoals00000018": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "ZF-SAVA-C18-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-SAVA-C19-001": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000022": "Goal 2",
+   "4_WizardQuestGoalsKill": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "ZF-SPELL-C01-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-SPELL-C02-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsExplore": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "ZF-SPELL-C03-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-SPELL-C04-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsExplore": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "ZF-STONE-C01-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-STONE-C02-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-STONE-C02-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-STONE-C03-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-STONE-C04-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-STONE-C04-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-STONE-C04-003": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-STONE-C04-004": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-STONE-C05-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-STONE-C06-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-STONE-C07-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-STONE-C07-002": {
+   "1_WizardQuestGoalsKillCollect": "Goal 2",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-STONE-C07-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "ZF-STONE-C08-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-STONE-C08-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-STONE-C09-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-STONE-C09-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-STONE-C10-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoals00000165": "Goal 2"
+  },
+  "ZF-STONE-C10-002": {
+   "1_Board": "Goal 2",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-STONE-C11-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-STONE-C11-002": {
+   "1_WizardQuestGoals00000274": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "ZF-STONE-C11-003": {
+   "1_WizardQuestGoals00000274": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000022": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "ZF-STONE-C11-004": {
+   "1_WizardQuestGoalsUseItem": "Goal 2",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-STONE-C12-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-STONE-C12-002": {
+   "1_WizardQuestGoals00000165": "Goal"
+  },
+  "ZF-STONE-C13-001": {
+   "1_Board": "Goal 2",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-STONE-C14-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-STONE-C14-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsUseItem": "Goal 1",
+   "3_WizardQuestGoals00000274": "Goal 2",
+   "4_WizardQuestGoals00000339": "Goal 3",
+   "5_WizardQuestGoalsKill": "Goal 5",
+   "6_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "ZF-STONE-C16-001": {
+   "1_WizardQuestGoals00000006": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-STONE-C16-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-STONE-C17-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-STONE-C19-001": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoals00000022": "Goal 2",
+   "4_WizardQuestGoalsKillCollect": "Goal 3",
+   "5_WizardQuestGoals00000022": "Goal 4",
+   "6_WizardQuestGoalsKillCollect": "Goal 5",
+   "7_WizardQuestGoals00000022": "Goal 6",
+   "8_WizardQuestGoalsKillCollect": "Goal 7",
+   "9_WizardQuestGoalsTalkNPC": "Goal 8"
+  },
+  "ZF-STONE-C20-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoals00000015": "Goal 3",
+   "5_WizardQuestGoalsUseItem": "Goal 5",
+   "6_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "ZF-STONE-C20-002": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "ZF-STONE-C20-003": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-STONE-C21-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsExplore": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "ZF-STONE-C22-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-STONE-C22-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoals00000790": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "ZF-STONE-C22-003": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-STONE-C23-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-STONE-C23-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-STONE-C23-003": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-STONE-C23-004": {
+   "1_WizardQuestGoalsUseItem": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-STONE-C24-001": {
+   "1_Catch": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-STONE-C24-002": {
+   "1_WizardQuestGoals00000352": "Goal",
+   "2_WizardQuestGoals00000274": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "ZF-TRAIN-C01-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-TRAIN-C01-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoalsExplore": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "ZF-TRAIN-C02-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-TRAIN-C02-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-ZAMD-C01-001": {
+   "1_Examine": "Goal",
+   "2_WizardQuestGoals00000165": "Goal 1",
+   "3_WizardQuestGoalsKillCollect": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "ZF-ZAMD-C01-002": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoals00000006": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "ZF-ZAMD-C01-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-ZAMD-C02-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_ReturnShields": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "ZF-ZAMD-C02-002": {
+   "1_Gather": "Goal",
+   "2_WizardQuestGoals00000274": "Goal 1",
+   "3_WizardQuestGoalsKill": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "ZF-ZAMD-C02-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-ZAMD-C03-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 2",
+   "3_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-ZAMD-C03-002": {
+   "1_WizardQuestGoalsExplore": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_WizardQuestGoals00000006": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "ZF-ZAMD-C04-001": {
+   "1_WizardQuestGoals00000165": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 1",
+   "3_WizardQuestGoals00000256": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "ZF-ZAMD-C05-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsExploreZone": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "ZF-ZAMD-C05-002": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-ZAMD-C05-003": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_PutOut": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "ZF-ZAMD-C05-004": {
+   "1_WizardQuestGoalsExploreZone": "Goal",
+   "2_Pickup": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "ZF-ZAMD-C06-001": {
+   "1_WizardQuestGoals00000015": "Goal 1",
+   "2_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-ZAMD-C07-001": {
+   "1_WizardQuestGoals00000274": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "ZF-ZAMD-C07-002": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-ZAMD-C07-003": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_Catch": "Goal 1",
+   "3_Catch": "Goal 2",
+   "4_WizardQuestGoalsKill": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4",
+   "6_WizardQuestGoalsTalkNPC": "Goal 5"
+  },
+  "ZF-ZAMD-C07-004": {
+   "1_WizardQuestGoals00000022": "Goal",
+   "2_Clear": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "ZF-ZAMD-C08-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsUseItem": "Goal 2",
+   "3_WizardQuestGoalsUseItem": "Goal 1",
+   "4_WizardQuestGoalsExploreZone": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4"
+  },
+  "ZF-ZAMD-C10-001": {
+   "1_WizardQuestGoalsKill": "Goal",
+   "2_WizardQuestGoalsKill": "Goal 1",
+   "3_ChopDown": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "ZF-ZAMD-C11-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-ZAMD-C12-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  },
+  "ZF-ZAMD-C13-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3",
+   "5_WizardQuestGoalsTalkNPC": "Goal 4",
+   "6_WizardQuestGoalsTalkNPC": "Goal 5"
+  },
+  "ZF-ZAMD-C14-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoals00000058": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "ZF-ZAMD-C14-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1",
+   "3_WizardQuestGoalsTalkNPC": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "ZF-ZAMD-C14-003": {
+   "1_StepOn": "Goal",
+   "2_StepOn": "Goal 1",
+   "3_StepOn": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "ZF-ZAMD-C15-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-ZAMD-C15-002": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-ZAMD-C15-003": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-ZAMD-C16-001": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-ZAMD-C16-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-ZAMD-C16-003": {
+   "1_WizardQuestGoalsKillCollect": "Goal 3",
+   "2_WizardQuestGoalsExplore": "Goal",
+   "3_WizardQuestGoalsKill": "Goal 1",
+   "4_WizardQuestGoalsTalkNPC": "Goal 2"
+  },
+  "ZF-ZAMD-C16-004": {
+   "1_WizardQuestGoalsTalkNPC": "Goal",
+   "2_WizardQuestGoalsTalkNPC": "Goal 1"
+  },
+  "ZF-ZAMD-C17-001": {
+   "1_WizardQuestGoalsKillCollect": "Goal",
+   "2_WizardQuestGoalsKillCollect": "Goal 1",
+   "3_WizardQuestGoalsKillCollect": "Goal 2",
+   "4_WizardQuestGoalsTalkNPC": "Goal 3"
+  },
+  "ZF-ZAMD-C17-002": {
+   "1_WizardQuestGoalsTalkNPC": "Goal"
+  }
+ },
+ "restart": [
+  "AR-PreNV-MAIN-001",
+  "AV-CRYS-C02-003",
+  "AV-DEEP-C01-005",
+  "AV-LAKE-C05-001",
+  "AV-WYRD-C07-001",
+  "AZ-COMET-C01-001",
+  "AZ-THREE-C05-001",
+  "CL-DIST-C05-002",
+  "CL-RIVEN-C06-003",
+  "CL-STRM-C01-001",
+  "CL-TRAIN-C01-001",
+  "DM-SCHOL-MAIN-001",
+  "DS-FISH-C01-003",
+  "DS-FISH-C01-004",
+  "EM-AERO-ENC-002",
+  "EM-HUSK-ENC-001",
+  "EM-HUSK-ENC-002",
+  "EM-HUSK-ENC-005",
+  "EM-NIMB-ENC-001",
+  "EM-NIMB-ENC-005",
+  "EM-REV-ENC-002",
+  "EM-SAMS-ENC-003",
+  "EM-SAMS-ENC-007",
+  "EM-ZANA-ENC-007",
+  "KR-BAST-C20-002",
+  "KR-CRES-C12-001",
+  "KR-CRES-C15-001",
+  "KR-RADI-C02-004",
+  "KR-RADI-C02-005",
+  "KR-RUIN-C04-002",
+  "KR-RUIN-C04-003",
+  "KR-RUIN-C04-004",
+  "KR-RUIN-C04-005",
+  "KR-SARD-C02-002",
+  "KR-SARD-C02-003",
+  "KR-SARD-C04-001",
+  "KR-SARD-C07-003",
+  "KT-CRYHub-C01-003-Encounter",
+  "KT-TOMBS-MAIN-005",
+  "KT-TOMBS-MAIN-006",
+  "KT-TOMBS-MAIN-008",
+  "LM-HEAP-MAIN-006",
+  "LM-HEAP-MAIN-008",
+  "LM-HEAP-MAIN-011",
+  "LM-NIGHT-MAIN-009",
+  "LM-SKY-MAIN-003",
+  "LM-TELOS-MAIN-002",
+  "MB-CRAFT-C01-001",
+  "MB-SPELL-C05-002",
+  "MB-YARD3-C01-001",
+  "MS-PreNV-MAIN-001",
+  "NV-PUERT-MAIN-006",
+  "NV-PUERT-MAIN-009",
+  "NV-PUERT-MAIN-011",
+  "WL-BILLA-MAIN-002",
+  "WL-BILLA-MAIN-004",
+  "WL-HOPE-MAIN-001",
+  "WL-HOPE-MAIN-006",
+  "ZF-BAOB-C16-002",
+  "ZF-DRUM-C02-004",
+  "ZF-GRAVE-C01-006",
+  "ZF-LAKE-C01-001",
+  "ZF-STONE-C18-001"
+ ]
+}

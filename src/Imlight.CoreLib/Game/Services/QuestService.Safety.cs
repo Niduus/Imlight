@@ -5,6 +5,7 @@ using Akka.Actor;
 using Imcodec.ObjectProperty.TypeCache;
 using Imlight.Common;
 using Imlight.CoreLib.Game.Quests;
+using Imlight.CoreLib.WizardData;
 using Imlight.CoreLib.WizardData.Collections;
 using Imlight.CoreLib.WizardData.Models.Player;
 
@@ -36,6 +37,10 @@ internal partial class QuestService {
     /// </summary>
     private void PrepareQuestsForZone(Wizard wizard) {
         try {
+            // Steps saved under names the quest no longer has first get today's names (or the quest starts again), so
+            // the quest book shows them and they can go on. Not a guard: it runs with the guards off too.
+            BringStepNamesUpToDate(wizard);
+
             if (wizard?.QuestBehavior is null || !QuestSafety.Enabled) {
                 return;
             }
@@ -69,6 +74,45 @@ internal partial class QuestService {
         }
         catch (Exception ex) {
             Logger.Error("Quest safety could not prepare the quests of {0}: {1} {2}", Logger.Args(wizard?.CharId, ex.Message, ex.StackTrace));
+        }
+    }
+
+    /// <summary>
+    /// A quest whose file named its steps anew after the wizard started it (QuestStepRenames): the wizard's steps take the
+    /// new names and keep their progress. When the quest changed too much to match its steps, or a started step has a
+    /// name the quest no longer knows at all, the quest starts again from its first step (rewards already given are not
+    /// given again, QuestSafety). Without this the quest book shows the quest with no step and it never moves on.
+    /// </summary>
+    private void BringStepNamesUpToDate(Wizard wizard) {
+        if (wizard?.QuestBehavior?.CurrentQuestInstances is null) {
+            return;
+        }
+
+        foreach (var qInstance in wizard.QuestBehavior.CurrentQuestInstances.Where(q => q is not null).ToList()) {
+            try {
+                var qTemplate = QuestTemplateCollection.GetQuestByName(qInstance.QuestName);
+                var goals = QuestStepRenames.Repair(qTemplate, qInstance.GoalProgress, wizard.CharId, out var startedAgain, out var renamed);
+                if (goals is null) {
+                    continue;
+                }
+
+                if (startedAgain) {
+                    // What the old run already gave is noted first, so starting again gives no reward twice.
+                    QuestSafety.RememberRewardsBeforeReset(wizard, qInstance.QuestName);
+                    Logger.Information("Quest steps renamed: {0} quest '{1}' had steps the quest no longer has; it starts again from its first step.",
+                        Logger.Args(wizard.CharId, qInstance.QuestName));
+                } else {
+                    Logger.Information("Quest steps renamed: {0} quest '{1}' steps now have their new names ({2}).",
+                        Logger.Args(wizard.CharId, qInstance.QuestName, string.Join(", ", renamed)));
+                }
+
+                qInstance.GoalProgress = goals;
+                QuestInstanceCollection.ReplaceGoals(qInstance.ID, goals);
+            }
+            catch (Exception ex) {
+                Logger.Error("Quest steps renamed: could not bring the steps of {0} quest '{1}' up to date: {2} {3}",
+                    Logger.Args(wizard.CharId, qInstance?.QuestName, ex.Message, ex.StackTrace));
+            }
         }
     }
 

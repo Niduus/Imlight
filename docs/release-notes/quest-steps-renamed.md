@@ -1,0 +1,4 @@
+Fixed: Quests with an empty card that never move on
+The update of December 10 gave new names to the steps of about 1,100 quests, most of them in Celestia, Zafaria, Avalon, Azteca and Khrysalis. A wizard who was partway through one of them kept the old step names, so the quest book showed the quest with no step and it could never go on. Now the server gives those steps their new names when the wizard logs in or changes zone, and the quest carries on from the same step. The few quests whose steps changed too much to match start again from their first step, without giving any reward twice.
+Where: every quest that was in progress before December 10, such as Rival Gangs, Night of the Hungry Dead, Black Orchid and Hollow at the Core.
+Test: log in with a wizard whose quest card was empty; the card shows its step again and the step can be done.

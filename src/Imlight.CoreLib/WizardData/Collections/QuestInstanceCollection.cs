@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -118,6 +119,29 @@ public static class QuestInstanceCollection {
 
         var known = questInstance.GoalProgress.Select(g => g.GoalName).ToHashSet();
         questInstance.GoalProgress = [.. questInstance.GoalProgress, .. goals.Where(g => !known.Contains(g.GoalName))];
+        session.SaveChanges();
+
+        return true;
+    }
+
+    /// <summary>
+    /// Saves a quest instance's steps as they are now, after its step names were brought up to date or it started again
+    /// (QuestStepRenames).
+    /// </summary>
+    public static bool ReplaceGoals(ulong questInstanceID, GoalInstance[] goals) {
+        if (goals is null) {
+            return false;
+        }
+
+        using var session = s_store.OpenSession();
+
+        var questInstance = session.Query<QuestInstance>(collectionName: CollectionName)
+            .FirstOrDefault(q => q.ID == questInstanceID);
+        if (questInstance == null) {
+            return false;
+        }
+
+        questInstance.GoalProgress = goals;
         session.SaveChanges();
 
         return true;
