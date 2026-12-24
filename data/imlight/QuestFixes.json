@@ -3,8 +3,10 @@
 // lines: dialog added to a quest ("goal" missing) or a step, under "tag"; "replace" swaps the whole dialog.
 // count: how many creatures a defeat step needs. tally: the text key the step's target is named by.
 // proximityTag: the zone volume a "go to" step finishes at, where the capture left it out.
+// legacy: a quest kept as legacy on purpose; never offered, only given by an admin (.quest grant).
 // See src/Imlight.CoreLib/WizardData/QuestFixes.cs.
 [
+  {"quest": "WC-ST03-C02-001", "legacy": true},
   {"quest": "DS-ACAD-C01-003", "goal": "Goal", "tally": "WizQst1ED8A_00000004"},
   // Lady Oriel (Hedge Maze): the "Talk to Lady Oriel" step had no place, so it finished only near the quest arrow spot behind
   // her. The game's older copy of this quest (WC-ST01-C04-003, Goal 3) names the volume in front of her.
