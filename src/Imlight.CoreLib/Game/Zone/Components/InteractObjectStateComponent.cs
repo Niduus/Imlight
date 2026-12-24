@@ -112,6 +112,21 @@ internal sealed class InteractObjectStateComponent(ZoneEntity entity)
     }
 
     /// <summary>
+    /// Whether one use now shows the object's own talk (a book that is read, like the Tome of Fishing's help pages).
+    /// Its choice carries no words of its own, so in a menu beside other choices it is labelled "Read".
+    /// </summary>
+    internal bool UseShowsDialog(Wizard playerCharacter) {
+        try {
+            var chosen = ChooseOption(GetOfferedOptions(playerCharacter).ToList(), CurrentState());
+
+            return Results(chosen)?.m_results?.Any(r => r is ResActorDialog) == true;
+        }
+        catch (Exception) {
+            return false;
+        }
+    }
+
+    /// <summary>
     /// Whether one use now takes the wizard somewhere (its option has a teleport among its results), as the Dragonspyre
     /// cathedral arches do (AcadPort1, LibraryPort1, NecroPort1: they light up and send the wizard through).
     /// </summary>
