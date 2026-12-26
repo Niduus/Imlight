@@ -54,6 +54,7 @@ internal sealed class SetupSteps : IDisposable {
 
     // Source, or Source-2 while Source is held by the running server (see KeepPreviousSource).
     private string? _sourceFolder;
+    private HashSet<string> _reusedLocalData = new(StringComparer.OrdinalIgnoreCase);
     internal string SourceFolder => _sourceFolder ?? Path.Combine(_options.InstallFolder, "Source");
     internal string ServerFolder => _options.ServerFolder;
 
@@ -207,6 +208,7 @@ internal sealed class SetupSteps : IDisposable {
     /// folder on this PC (the Server source card), that folder is copied instead and left as it is.
     /// </summary>
     internal async Task DownloadSourceAsync() {
+        _reusedLocalData.Clear();
         if (_options.SourceProblem is { } problem) {
             throw new SetupException(problem + " Change the Server source on the Server tab of the app, then update again.");
         }
@@ -274,7 +276,10 @@ internal sealed class SetupSteps : IDisposable {
         SetupLog.Info($"Copying Imlight from {from}. Your folder is not changed..");
         _sourceStamp = $"folder {from}";
         KeepPreviousSource();
-        CopySourceTree(from, SourceFolder);
+        _reusedLocalData = LocalSourceCopy.Copy(from, SourceFolder, PreviousSourceFolder, SetupLog.Info);
+        if (_reusedLocalData.Count > 0) {
+            SetupLog.Detail($"Reused {_reusedLocalData.Count:N0} byte-identical local data files without copying them again.");
+        }
         if (Directory.Exists(Path.Combine(ImcodecFolder, "src"))) {
             SetupLog.Detail("Using the Imcodec in the folder's submodule\\Imcodec.");
 
@@ -298,25 +303,6 @@ internal sealed class SetupSteps : IDisposable {
     private static bool IsSameOrInside(string path, string folder)
         => path.Equals(folder, StringComparison.OrdinalIgnoreCase)
            || path.StartsWith(folder + Path.DirectorySeparatorChar, StringComparison.OrdinalIgnoreCase);
-
-    // Build output, git's own data and editor folders are left behind; only the source is needed.
-    private static readonly string[] SKIPPED_FOLDERS = [".git", "bin", "obj", ".vs", ".idea"];
-
-    private static void CopySourceTree(string from, string to) {
-        Directory.CreateDirectory(to);
-        foreach (var file in Directory.EnumerateFiles(from)) {
-            // A submodule's .git is a file pointing into the parent's .git folder.
-            if (!Path.GetFileName(file).Equals(".git", StringComparison.OrdinalIgnoreCase)) {
-                File.Copy(file, Path.Combine(to, Path.GetFileName(file)), overwrite: true);
-            }
-        }
-
-        foreach (var folder in Directory.EnumerateDirectories(from)) {
-            if (!SKIPPED_FOLDERS.Contains(Path.GetFileName(folder), StringComparer.OrdinalIgnoreCase)) {
-                CopySourceTree(folder, Path.Combine(to, Path.GetFileName(folder)));
-            }
-        }
-    }
 
     /// <summary>The GitHub repository and branch a git folder came from, or null without git or a GitHub remote.</summary>
     private static (string Repository, string Branch)? GitRemote(string folder) {
@@ -563,8 +549,12 @@ internal sealed class SetupSteps : IDisposable {
         }
 
         var moved = 0;
-        var kept = 0;
-        var unchanged = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        // These files have already been checked against the checkout and retain the previous build's
+        // timestamps. Generator preparation does not write to data/; all other files still go through
+        // the original byte-comparison path below.
+        var unchanged = new HashSet<string>(_reusedLocalData, StringComparer.OrdinalIgnoreCase);
+        _reusedLocalData.Clear();
+        var kept = unchanged.Count;
         try {
             var pending = new Stack<string>();
             pending.Push(previous);
