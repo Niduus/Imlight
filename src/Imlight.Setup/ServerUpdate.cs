@@ -70,11 +70,12 @@ internal static class ServerUpdate {
     /// <summary>Sorts what installing the server in <paramref name="build"/> over <paramref name="server"/> changes.</summary>
     internal static ServerUpdateSort Sort(string build, string server) {
         var sort = new ServerUpdateSort([], [], []);
+        var comparer = new FileByteComparer();
         foreach (var file in Directory.EnumerateFiles(build, "*", SearchOption.AllDirectories)) {
             var relative = Path.GetRelativePath(build, file).Replace('\\', '/');
             if (s_stamps.Contains(relative, StringComparer.OrdinalIgnoreCase)
                 || relative.Equals("Config/Imlight.ini", StringComparison.OrdinalIgnoreCase)
-                || SameFile(file, Path.Combine(server, relative))) {
+                || comparer.SameInstalledFile(file, Path.Combine(server, relative))) {
                 // Imlight.ini only gets new settings added, and the server reads it again by itself.
                 continue;
             }
@@ -94,33 +95,8 @@ internal static class ServerUpdate {
     }
 
     /// <summary>Whether <paramref name="target"/> exists and holds exactly what <paramref name="source"/> does.</summary>
-    internal static bool SameFile(string source, string target) {
-        try {
-            var info = new FileInfo(target);
-            if (!info.Exists || info.Length != new FileInfo(source).Length) {
-                return false;
-            }
-
-            using var a = new FileStream(source, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete);
-            using var b = new FileStream(target, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete);
-            var bufferA = new byte[81920];
-            var bufferB = new byte[81920];
-            while (true) {
-                var read = a.ReadAtLeast(bufferA, bufferA.Length, throwOnEndOfStream: false);
-                if (b.ReadAtLeast(bufferB, read, throwOnEndOfStream: false) != read
-                    || !bufferA.AsSpan(0, read).SequenceEqual(bufferB.AsSpan(0, read))) {
-                    return false;
-                }
-
-                if (read < bufferA.Length) {
-                    return true;
-                }
-            }
-        }
-        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) {
-            return false;
-        }
-    }
+    internal static bool SameFile(string source, string target)
+        => new FileByteComparer().SameInstalledFile(source, target);
 
     /// <summary>Asks the running server to read its game data again.</summary>
     internal static void RequestReload(string serverFolder) {
