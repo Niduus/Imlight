@@ -94,12 +94,78 @@ internal sealed class ShippedExtraFiles {
     }
 
     /// <summary>Notes the version this update ships, so a later update knows it as Imlight's own.</summary>
-    internal void Add(string relative, string shippedFile) {
+    internal void Add(string relative, string shippedFile) => Versions(relative).Add(Hash(shippedFile));
+
+    /// <summary>
+    /// Records the incoming version and compares its bytes with the installed file in the same source read.
+    /// Call only after the custom-file keep decision. No saved hash is used to decide that files are equal.
+    /// </summary>
+    internal bool AddAndCompare(string relative, string shippedFile, string target) {
+        var versions = Versions(relative);
+        // As in Hash(), the incoming file is read with FileShare.Read. Failures reading it still stop the update.
+        using var source = File.OpenRead(shippedFile);
+        using var other = OpenComparableTarget(target, source.Length);
+        if (other is null) {
+            versions.Add(FormatHash(SHA256.HashData(source)));
+            return false;
+        }
+
+        using var hash = IncrementalHash.CreateHash(HashAlgorithmName.SHA256);
+        var sourceBuffer = _sourceBuffer ??= new byte[81920];
+        var targetBuffer = _targetBuffer ??= new byte[81920];
+        var equal = true;
+        while (true) {
+            var read = source.ReadAtLeast(sourceBuffer, sourceBuffer.Length, throwOnEndOfStream: false);
+            hash.AppendData(sourceBuffer, 0, read);
+            if (equal) {
+                equal = MatchesChunk(other, sourceBuffer.AsSpan(0, read), targetBuffer, read < sourceBuffer.Length);
+            }
+
+            if (read < sourceBuffer.Length) {
+                break;
+            }
+        }
+
+        // A failed target comparison still leaves a complete incoming hash, just as Add() before SameFile() did.
+        versions.Add(FormatHash(hash.GetHashAndReset()));
+        return equal;
+    }
+
+    // One sequential installation owns this instance; reuse the comparison buffers within it.
+    private byte[]? _sourceBuffer;
+    private byte[]? _targetBuffer;
+
+    private HashSet<string> Versions(string relative) {
         if (!_versions.TryGetValue(relative, out var hashes)) {
             _versions[relative] = hashes = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         }
 
-        hashes.Add(Hash(shippedFile));
+        return hashes;
+    }
+
+    private static FileStream? OpenComparableTarget(string target, long length) {
+        try {
+            var info = new FileInfo(target);
+            if (!info.Exists || info.Length != length) {
+                return null;
+            }
+
+            return new FileStream(target, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete);
+        }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) {
+            return null;
+        }
+    }
+
+    private static bool MatchesChunk(FileStream target, ReadOnlySpan<byte> source, byte[] buffer, bool last) {
+        try {
+            return target.ReadAtLeast(buffer, source.Length, throwOnEndOfStream: false) == source.Length
+                   && source.SequenceEqual(buffer.AsSpan(0, source.Length))
+                   && (!last || target.ReadByte() == -1);
+        }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) {
+            return false;
+        }
     }
 
     internal void Save(string serverFolder) {
@@ -113,8 +179,10 @@ internal sealed class ShippedExtraFiles {
     private static string Hash(string file) {
         using var stream = File.OpenRead(file);
 
-        // 16 bytes are plenty to tell versions of one file apart.
-        return Convert.ToHexString(SHA256.HashData(stream), 0, 16);
+        return FormatHash(SHA256.HashData(stream));
     }
+
+    // 16 bytes are plenty to tell versions of one file apart. File equality is always checked byte-for-byte.
+    private static string FormatHash(byte[] hash) => Convert.ToHexString(hash, 0, 16);
 
 }
