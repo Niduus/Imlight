@@ -989,16 +989,17 @@ internal sealed class SetupSteps : IDisposable {
                 keep = true;
             }
 
-            if (covered) {
-                shipped.Add(relative, file);
-            }
-
             if (keep) {
+                if (covered) {
+                    shipped.Add(relative, file);
+                }
+
                 continue;
             }
 
             // A file the update did not change is left alone, so a running server's files are only touched when they changed.
-            if (ServerUpdate.SameFile(file, target)) {
+            // For shipped extras, record the new version and compare exact bytes in a single incoming-file read.
+            if (covered ? shipped.AddAndCompare(relative, file, target) : ServerUpdate.SameFile(file, target)) {
                 continue;
             }
 
