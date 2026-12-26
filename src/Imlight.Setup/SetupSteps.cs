@@ -983,22 +983,28 @@ internal sealed class SetupSteps : IDisposable {
                 keep = true;
             }
 
-            if (!keep && covered && shipped.KeepReason(relative, target) is { } reason) {
-                SetupLog.Detail($"Kept {relative}: {reason}.");
-                kept++;
-                keep = true;
-            }
-
-            if (covered) {
-                shipped.Add(relative, file);
-            }
-
             if (keep) {
+                if (covered) {
+                    shipped.Add(relative, file);
+                }
+
                 continue;
             }
 
             // A file the update did not change is left alone, so a running server's files are only touched when they changed.
-            if (ServerUpdate.SameFile(file, target)) {
+            if (covered) {
+                var decision = shipped.AssessAndRecord(relative, file, target);
+                if (decision.KeepReason is { } reason) {
+                    SetupLog.Detail($"Kept {relative}: {reason}.");
+                    kept++;
+                    continue;
+                }
+
+                if (decision.SameFile) {
+                    continue;
+                }
+            }
+            else if (ServerUpdate.SameFile(file, target)) {
                 continue;
             }
 
