@@ -70,11 +70,12 @@ internal static class ServerUpdate {
     /// <summary>Sorts what installing the server in <paramref name="build"/> over <paramref name="server"/> changes.</summary>
     internal static ServerUpdateSort Sort(string build, string server) {
         var sort = new ServerUpdateSort([], [], []);
+        var programComparer = new ProgramFileComparer();
         foreach (var file in Directory.EnumerateFiles(build, "*", SearchOption.AllDirectories)) {
             var relative = Path.GetRelativePath(build, file).Replace('\\', '/');
             if (s_stamps.Contains(relative, StringComparer.OrdinalIgnoreCase)
                 || relative.Equals("Config/Imlight.ini", StringComparison.OrdinalIgnoreCase)
-                || SameFile(file, Path.Combine(server, relative))) {
+                || programComparer.SameFile(relative, file, Path.Combine(server, relative), SameFile)) {
                 // Imlight.ini only gets new settings added, and the server reads it again by itself.
                 continue;
             }

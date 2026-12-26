@@ -969,6 +969,7 @@ internal sealed class SetupSteps : IDisposable {
 
     private static void CopyFolder(string from, string to, string[] keepIfPresent, ShippedExtraFiles shipped, Func<string, bool>? only = null) {
         var kept = 0;
+        var programComparer = new ProgramFileComparer();
         foreach (var file in Directory.EnumerateFiles(from, "*", SearchOption.AllDirectories)) {
             var relative = Path.GetRelativePath(from, file).Replace('\\', '/');
             if (only is not null && !only(relative)) {
@@ -998,7 +999,7 @@ internal sealed class SetupSteps : IDisposable {
             }
 
             // A file the update did not change is left alone, so a running server's files are only touched when they changed.
-            if (ServerUpdate.SameFile(file, target)) {
+            if (programComparer.SameFile(relative, file, target, ServerUpdate.SameFile)) {
                 continue;
             }
 
