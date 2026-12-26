@@ -93,6 +93,13 @@ internal sealed class ShippedExtraFiles {
         return !_versions.TryGetValue(relative, out var shipped) || !shipped.Contains(Hash(file));
     }
 
+    // A backup uses its own loaded, read-only history. Unknown files need no hashing at all.
+    internal bool HasHistoryFor(string relative) => _known && _versions.ContainsKey(relative);
+
+    /// <summary>Compares the currently held input stream with the same shipped history as IsOwn.</summary>
+    internal bool IsOwnContent(string relative, Stream stream)
+        => !_known || !_versions.TryGetValue(relative, out var shipped) || !shipped.Contains(Hash(stream));
+
     /// <summary>Notes the version this update ships, so a later update knows it as Imlight's own.</summary>
     internal void Add(string relative, string shippedFile) {
         if (!_versions.TryGetValue(relative, out var hashes)) {
@@ -113,6 +120,10 @@ internal sealed class ShippedExtraFiles {
     private static string Hash(string file) {
         using var stream = File.OpenRead(file);
 
+        return Hash(stream);
+    }
+
+    private static string Hash(Stream stream) {
         // 16 bytes are plenty to tell versions of one file apart.
         return Convert.ToHexString(SHA256.HashData(stream), 0, 16);
     }
