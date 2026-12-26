@@ -59,12 +59,28 @@ internal sealed class SlimWadStream : Stream {
     /// <summary>Whether the server keeps this file of an archive in memory.</summary>
     internal static bool Keeps(string fileName) => !s_leftOut.Contains(Path.GetExtension(fileName ?? ""));
 
+    /// <summary>Read the server's plain Root.wad cache file; omitted data stays in the file for lazy reads.</summary>
+    internal static SlimWadStream ReadPlainFile(string path) {
+        using var source = File.OpenRead(path);
+        return Read(source, source.Length, (offset, count) => ReadPlainPart(path, offset, count), seekOmittedRanges: true);
+    }
+
+    private static byte[] ReadPlainPart(string path, long offset, int count) {
+        using var stream = File.OpenRead(path);
+        stream.Seek(offset, SeekOrigin.Begin);
+        var data = new byte[count];
+        stream.ReadExactly(data);
+        return data;
+    }
+
     /// <summary>
-    /// Reads an archive from the start of <paramref name="source"/> (read once, front to back, no seeking), keeping its
-    /// list of files and the files <see cref="Keeps"/> says. <paramref name="readLeftOut"/> reads a left-out part
-    /// (offset, count) when one is asked for.
+    /// Reads an archive from the start of <paramref name="source"/>, keeping its list of files and the files
+    /// <see cref="Keeps"/> says. <paramref name="readLeftOut"/> reads a left-out part (offset, count) when one is
+    /// asked for. Normally omitted ranges are read and discarded. Only opt into gap seeks for a plain file
+    /// where Length, Position and Seek describe the same bytes (not a database/storage stream).
     /// </summary>
-    internal static SlimWadStream Read(Stream source, long length, Func<long, int, byte[]> readLeftOut) {
+    internal static SlimWadStream Read(Stream source, long length, Func<long, int, byte[]> readLeftOut,
+        bool seekOmittedRanges = false) {
         // The header (the list of files), recorded as it is read.
         var recorder = new RecordingStream(source);
         var header = Imcodec.Wad.ArchiveParser.Parse(recorder)
@@ -104,6 +120,18 @@ internal sealed class SlimWadStream : Stream {
         var pieces = new List<(long Start, byte[] Data)> { (0, headerBytes) };
         var skip = new byte[81920];
         foreach (var (start, end) in joined) {
+            // A small discard is cheaper than several position/length queries. Large omitted gaps in
+            // Root.wad need not pass through memory; the kept ranges still use ReadExactly below.
+            if (seekOmittedRanges && start - at >= skip.Length) {
+                if (TrySeekGap(source, at, start, length)) {
+                    at = start;
+                }
+                else {
+                    // An unsupported or unusual stream keeps the original sequential behavior.
+                    seekOmittedRanges = false;
+                }
+            }
+
             while (at < start) {
                 var read = source.Read(skip, 0, (int) Math.Min(skip.Length, start - at));
                 if (read <= 0) {
@@ -120,6 +148,43 @@ internal sealed class SlimWadStream : Stream {
         }
 
         return new SlimWadStream(length, pieces, readLeftOut);
+    }
+
+    private static bool TrySeekGap(Stream source, long at, long start, long length) {
+        try {
+            // FileStream.Seek can succeed past EOF. Check the actual length as well as the caller's
+            // archive length and logical position; an inconsistent/truncated input uses the original
+            // discard loop, which still fails if it cannot reach the next kept range.
+            if (!source.CanSeek || source.Position != at || source.Length != length || start > length) {
+                return false;
+            }
+        }
+        catch (Exception ex) when (ex is IOException or NotSupportedException or ArgumentException) {
+            return false;
+        }
+
+        try {
+            if (source.Seek(start, SeekOrigin.Begin) == start && source.Position == start
+                && source.Length == length) {
+                return true;
+            }
+        }
+        catch (Exception ex) when (ex is IOException or NotSupportedException or ArgumentException) {
+            // A stream may advertise seeking but fail it, even after changing its position.
+        }
+
+        // Only continue sequentially if the attempted seek did not move the stream, or we can
+        // restore and verify its exact starting position. Never discard from an unknown offset.
+        try {
+            if (source.Position == at || (source.Seek(at, SeekOrigin.Begin) == at && source.Position == at)) {
+                return false;
+            }
+        }
+        catch (Exception ex) when (ex is IOException or NotSupportedException or ArgumentException) {
+            // No safe position from which to continue.
+        }
+
+        throw new IOException("Could not restore the archive position after seeking an omitted range.");
     }
 
     public override int Read(byte[] buffer, int offset, int count) {
