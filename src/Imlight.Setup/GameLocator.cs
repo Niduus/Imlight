@@ -67,7 +67,7 @@ internal static partial class GameLocator {
     /// <summary>
     /// True when this Root.wad is in a downloaded copy of the game files that the game can't run from, such as one of
     /// Aurorium's revision folders (data\V_r…, with Bin and Data inside, so it looks like an install). Its Bin has the
-    /// game program but no PatchConfig.xml, and the game started from there stops at once with the
+    /// game program but not the game's own settings file, and the game started from there stops at once with the
     /// "LoadMessageModule ... Base Messages" error (a player's report, 2026-11-13).
     /// </summary>
     internal static bool IsDownloadCopy(string? rootWad) {
@@ -89,7 +89,7 @@ internal static partial class GameLocator {
 
             var bin = Path.Combine(game, "Bin");
 
-            return File.Exists(Path.Combine(bin, "WizardGraphicalClient.exe")) && !File.Exists(Path.Combine(bin, "PatchConfig.xml"));
+            return File.Exists(Path.Combine(bin, "WizardGraphicalClient.exe")) && HostCheck.SettingsFile() is { Length: > 0 } settings && !File.Exists(Path.Combine(bin, settings));
         }
         catch (Exception ex) when (ex is ArgumentException or IOException or UnauthorizedAccessException or NotSupportedException) {
             return false;

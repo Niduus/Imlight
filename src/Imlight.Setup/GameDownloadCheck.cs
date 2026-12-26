@@ -28,23 +28,16 @@ namespace Imlight.Setup;
 /// Finds why Wizard101 may draw a wizard as a floating head and hands, or leave creatures (Rattlebones) unseen.
 /// </summary>
 /// <remarks>
-/// Wizard101 fetches clothing and creature art itself while it plays, straight from KingsIsle's patch servers
-/// (Bin\PatchConfig.xml names patch.us.wizard101.com), whichever server it logs in to. Its log shows it:
+/// Wizard101 fetches clothing and creature art itself while it plays, straight from KingsIsle's download servers,
+/// whichever server it logs in to. Its log shows it:
 /// "ClientPatcher::RequestPackage Equipment-WorldData", "Patching: Textures/Characters/... (Equipment-HighDetail)",
 /// "Patched Equipment-HighDetail". The head and hands are in Root.wad, but the robe and boots (the whole body) are in
-/// Equipment-WorldData / Equipment-HighDetail and most creatures in Mob-WorldData. When those can't be fetched (a hosts
-/// file or firewall blocking KingsIsle, the game's own download never finished), the game draws only the head and
+/// Equipment-WorldData / Equipment-HighDetail and most creatures in Mob-WorldData. When those can't be fetched (something on
+/// the PC stopping the download, or the game's own download never finished), the game draws only the head and
 /// hands. The Imlight server never sends these files, so no server or game-files setting changes it (a player's
 /// report, 2026-11-16: same on this fork, on Revive101's Imlight, and with game files from the PC or from Aurorium).
 /// </remarks>
 internal static partial class GameDownloadCheck {
-
-    /// <summary>KingsIsle hosts the game downloads its files from.</summary>
-    internal static readonly string[] DOWNLOAD_HOSTS = [
-        "patch.us.wizard101.com", "patch.eu.wizard101.com",
-        "versionak.us.wizard101.com", "versionak.eu.wizard101.com",
-        "version.us.wizard101.com", "version.eu.wizard101.com",
-    ];
 
     /// <summary>Game files that hold the wizard's body (clothing) and the creatures, with what each one shows.</summary>
     internal static readonly (string Wad, string Holds)[] BODY_FILES = [
@@ -120,7 +113,7 @@ internal static partial class GameDownloadCheck {
         }
     }
 
-    /// <summary>The KingsIsle download hosts a hosts file sends anywhere (any line naming one, comments aside).</summary>
+    /// <summary>The game's download servers a hosts file sends anywhere (any line naming one, comments aside), as that file names them.</summary>
     internal static List<string> BlockedHosts(IEnumerable<string> hostsLines) {
         var blocked = new List<string>();
         foreach (var raw in hostsLines) {
@@ -131,8 +124,8 @@ internal static partial class GameDownloadCheck {
             }
 
             foreach (var name in parts.Skip(1)) {
-                var host = DOWNLOAD_HOSTS.FirstOrDefault(h => h.Equals(name.TrimEnd('.'), StringComparison.OrdinalIgnoreCase));
-                if (host is not null && !blocked.Contains(host)) {
+                var host = name.TrimEnd('.').ToLowerInvariant();
+                if (HostCheck.IsDownload(host) && !blocked.Contains(host)) {
                     blocked.Add(host);
                 }
             }
@@ -158,10 +151,11 @@ internal static partial class GameDownloadCheck {
     /// that failed, or art it began fetching (clothing, creatures) that never arrived.
     /// </summary>
     internal static List<string> ReadLogProblems(IEnumerable<string> lines) {
-        // Only the newest run counts: each one starts by loading PatchConfig.xml.
+        // Only the newest run counts: each one starts by loading the game's own settings file.
+        var runStart = "Loaded " + HostCheck.SettingsFile();
         var run = new List<string>();
         foreach (var line in lines) {
-            if (line.Contains("Loaded PatchConfig.xml", StringComparison.Ordinal)) {
+            if (runStart.Length > 7 && line.Contains(runStart, StringComparison.Ordinal)) {
                 run.Clear();
             }
 
@@ -181,7 +175,7 @@ internal static partial class GameDownloadCheck {
         if (tried && !reached) {
             problems.Add("Wizard101 could not reach KingsIsle's patch server when it started, so it can't download clothing and " +
                 "creatures while you play (wizards show as a floating head and hands, some characters stay unseen). Check that the " +
-                "internet works, and that no firewall, VPN or hosts file line blocks patch.us.wizard101.com or versionak.us.wizard101.com.");
+                "internet works, and that no firewall, VPN or hosts file line blocks KingsIsle's download servers.");
         }
 
         // Packages a download failed for: the package named in the summary after a non-zero fail code.
@@ -213,7 +207,7 @@ internal static partial class GameDownloadCheck {
             problems.Add($"Wizard101 has not finished downloading {string.Join(", ", stuck.Select(Describe))} from KingsIsle. " +
                 "Until it does, those show as missing (a floating head and hands, unseen characters). If the game is still open it may " +
                 "still be downloading; otherwise " + char.ToLowerInvariant(MESSAGE_FIX[0]) + MESSAGE_FIX[1..] +
-                " If it still happens, check that no firewall, VPN or hosts file line blocks wizard101.com.");
+                " If it still happens, check that no firewall, VPN or hosts file line blocks KingsIsle's download servers.");
         }
 
         return problems;
