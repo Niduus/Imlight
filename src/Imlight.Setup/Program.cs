@@ -378,6 +378,7 @@ internal static class Program {
         using var heldLock = updateLock;
         using var steps = new SetupSteps(options);
         var exitCode = 0;
+        var waitingForRestart = false;
         try {
             // Never a server built by another version. Nothing is changed; the app opens as it was and builds the right
             // one.
@@ -407,9 +408,10 @@ internal static class Program {
                 InstallProgress.Warning("The backup could not be made. See setup-log.txt for details.");
             }
 
-            InstallProgress.Report("Compare and copy", "Checking what can be installed now.");
+            if (running) InstallProgress.Report("Compare and copy", "Checking what can be installed now.");
             var sort = running ? steps.SortPendingServer() : null;
             if (sort is { NeedsRestart: true }) {
+                waitingForRestart = true;
                 steps.LeavePendingServerForRestart();
                 InstallProgress.Warning("Some server changes are waiting for a safe restart.");
                 SetupLog.Detail("Changed server program files: " + string.Join(", ", sort.Program.Take(20)));
@@ -462,9 +464,11 @@ internal static class Program {
         heldLock.Dispose();
 
         var opened = OpenApp(options.InstallFolder, options.StartServer);
-        InstallProgress.Finish(exitCode == 0 && opened, opened
-            ? (exitCode == 0 ? "Ahziael is reopening." : "Ahziael is reopening. See setup-log.txt for details.")
-            : "Ahziael could not reopen. Open it manually and check setup-log.txt.");
+        var installed = exitCode == 0 && opened;
+        InstallProgress.Finish(installed, opened
+            ? (exitCode == 0 ? waitingForRestart ? "The update is prepared; server program files apply on restart." : "The update is installed and Ahziael is reopening." : "Ahziael is reopening. See setup-log.txt for details.")
+            : "Ahziael could not reopen. Open it manually and check setup-log.txt.",
+            installed && waitingForRestart ? "Update waiting for restart" : null);
         return opened ? exitCode : 1;
     }
 
