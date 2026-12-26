@@ -811,6 +811,7 @@ internal sealed class SetupSteps : IDisposable {
         }
 
         InstallServer(PendingServerFolder);
+        InstallProgress.Report("Cleanup", "Removing the prepared files after installation.");
         ClearUnfinishedMark(_options.InstallFolder);
         Directory.Delete(PendingServerFolder, recursive: true);
         File.Delete(Path.Combine(PendingFolder, ServerUpdate.WAITING_FILE));
@@ -828,6 +829,7 @@ internal sealed class SetupSteps : IDisposable {
 
         var shipped = ShippedExtraFiles.Load(ServerFolder);
         CopyFolder(PendingServerFolder, ServerFolder, keepIfPresent: ["spiraldb-extra/DropOdds.json"], shipped, data.Contains);
+        InstallProgress.Report("History and settings", "Saving the history of the data installed now.");
         shipped.Save(ServerFolder);
     }
 
@@ -919,8 +921,10 @@ internal sealed class SetupSteps : IDisposable {
         var existingConfig = File.Exists(ConfigFile);
         // DropOdds.json is tuned by hand on this PC (the drop chances of every Wizard404 drop table), so an update keeps it.
         // Any other spiraldb-extra file changed or deleted on this PC is kept as it is too (ShippedExtraFiles).
+        InstallProgress.Report("Compare and copy", "Checking the prepared files against your server.");
         var shipped = ShippedExtraFiles.Load(ServerFolder);
         CopyFolder(build, ServerFolder, keepIfPresent: ["Config/Imlight.ini", "spiraldb-extra/DropOdds.json"], shipped);
+        InstallProgress.Report("History and settings", "Saving file history and updating configuration defaults.");
         shipped.Save(ServerFolder);
         if (!File.Exists(Path.Combine(build, ServerSource.STAMP_FILE))) {
             // An older build's stamp would say the server is still that version.
@@ -994,16 +998,19 @@ internal sealed class SetupSteps : IDisposable {
             }
 
             if (keep) {
+                InstallProgress.CountKept();
                 continue;
             }
 
             // A file the update did not change is left alone, so a running server's files are only touched when they changed.
             if (ServerUpdate.SameFile(file, target)) {
+                InstallProgress.CountUnchanged();
                 continue;
             }
 
             Directory.CreateDirectory(Path.GetDirectoryName(target)!);
             File.Copy(file, target, overwrite: true);
+            InstallProgress.CountCopied();
         }
 
         if (kept > 0) {

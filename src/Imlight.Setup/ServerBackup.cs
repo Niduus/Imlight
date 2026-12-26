@@ -137,10 +137,12 @@ internal static class ServerBackup {
             using (var zip = ZipFile.Open(temp, ZipArchiveMode.Create)) {
                 void Add(string file, string entry, string part) {
                     try {
-                        using var source = new FileStream(file, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete);
-                        using var to = zip.CreateEntry(entry, level).Open();
-                        source.CopyTo(to);
+                        using (var source = new FileStream(file, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete))
+                        using (var to = zip.CreateEntry(entry, level).Open()) {
+                            source.CopyTo(to);
+                        }
                         counts[part] = counts.GetValueOrDefault(part) + 1;
+                        InstallProgress.BackupCount(counts.Values.Sum());
                     }
                     catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) {
                         // A file in use or gone is left out; the rest still counts.
