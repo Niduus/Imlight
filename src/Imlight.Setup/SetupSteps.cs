@@ -448,14 +448,8 @@ internal sealed class SetupSteps : IDisposable {
             throw new SetupException($"The type dump {typeDump} does not exist.");
         }
 
-        // Only one dump may sit there: a dump from an older game version next to it would be built in as well.
-        foreach (var stale in Directory.EnumerateFiles(typeInput, "*.json")) {
-            if (!string.Equals(Path.GetFileName(stale), Path.GetFileName(typeDump), StringComparison.OrdinalIgnoreCase)) {
-                File.Delete(stale);
-            }
-        }
-
-        File.Copy(typeDump, Path.Combine(typeInput, Path.GetFileName(typeDump)), overwrite: true);
+        // Keep an exact unchanged input (including its time) instead of writing it again.
+        GeneratorInputFiles.SyncTypeDump(typeDump, typeInput);
         SetupLog.Info($"Using type dump {Path.GetFileName(typeDump)}.");
         _typeDumpName = Path.GetFileName(typeDump);
 
@@ -464,13 +458,9 @@ internal sealed class SetupSteps : IDisposable {
         var archive = ArchiveParser.Parse(stream)
             ?? throw new SetupException($"{rootWadPath} could not be read. Make sure the game is fully installed and patched.");
 
-        // Message files from an older game version would be built in next to these ones.
-        foreach (var stale in Directory.EnumerateFiles(messageInput, "*.xml")) {
-            File.Delete(stale);
-        }
-
         var count = 0;
         var read = new Dictionary<string, byte[]>(StringComparer.OrdinalIgnoreCase);
+        var inputs = new List<(string Name, byte[] Bytes)>();
         foreach (var name in archive.Files.Keys) {
             if (!GamePatch.IsMessageFile(name)) {
                 continue;
@@ -480,7 +470,7 @@ internal sealed class SetupSteps : IDisposable {
             var data = archive.OpenFile(name)
                 ?? throw new SetupException($"{name} could not be read from Root.wad.");
             var bytes = data.ToArray();
-            File.WriteAllBytes(Path.Combine(messageInput, fileName), bytes);
+            inputs.Add((fileName, bytes));
             read[fileName] = bytes;
             SetupLog.Detail($"Extracted {name}");
             count++;
@@ -493,7 +483,8 @@ internal sealed class SetupSteps : IDisposable {
             throw new SetupException("No message files were found in Root.wad. Make sure the game is fully installed and patched.");
         }
 
-        SetupLog.Info($"Read {count} message files from your game.");
+        var written = GeneratorInputFiles.SyncMessages(messageInput, inputs);
+        SetupLog.Info($"Read {count} message files from your game ({written} written, {count - written} unchanged).");
     }
 
     // ---------------------------------------------------------------------
@@ -567,7 +558,14 @@ internal sealed class SetupSteps : IDisposable {
         var unchanged = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         try {
             var pending = new Stack<string>();
-            pending.Push(previous);
+            // A removed AdditionalFile has no new timestamp to invalidate the old generator output.
+            // Do not carry any build output across a deletion/rename in the generator input set.
+            if (GeneratorInputFiles.HasRemovedInputs(previous, SourceFolder)) {
+                SetupLog.Detail("The generator input set lost a file, so the server is built again without the previous build output.");
+            }
+            else {
+                pending.Push(previous);
+            }
             while (pending.Count > 0) {
                 var folder = pending.Pop();
                 var relative = Path.GetRelativePath(previous, folder);
