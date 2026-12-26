@@ -39,13 +39,16 @@ internal static class SourceParts {
         "src/Imlight.Setup/", "src/Imlight.Launcher/", "src/Imlight.Director/Config/Imlight.ini",
     ];
 
-    internal static string Hash(string sourceFolder) {
+    internal static string Hash(string sourceFolder, Action<string>? progress = null) {
         var files = Directory.EnumerateFiles(sourceFolder, "*", SearchOption.AllDirectories)
             .Select(f => (Full: f, Rel: Path.GetRelativePath(sourceFolder, f).Replace('\\', '/')))
             .Where(f => Counts(f.Rel))
             .OrderBy(f => f.Rel, StringComparer.OrdinalIgnoreCase)
             .ToList();
         using var all = IncrementalHash.CreateHash(HashAlgorithmName.SHA256);
+        var checkedFiles = 0;
+        var clock = System.Diagnostics.Stopwatch.StartNew();
+        progress?.Invoke($"Hashing: 0 / {files.Count:N0} source files.");
         foreach (var (full, rel) in files) {
             all.AppendData(Encoding.UTF8.GetBytes(rel.ToLowerInvariant() + "\n"));
             // Text the same whatever line endings the download gave it.
@@ -55,6 +58,11 @@ internal static class SourceParts {
             }
 
             all.AppendData(SHA256.HashData(bytes));
+            checkedFiles++;
+            if (clock.Elapsed.TotalSeconds >= 2 || checkedFiles == files.Count) {
+                progress?.Invoke($"Hashing: {checkedFiles:N0} / {files.Count:N0} source files.");
+                clock.Restart();
+            }
         }
 
         return Convert.ToHexString(all.GetHashAndReset());

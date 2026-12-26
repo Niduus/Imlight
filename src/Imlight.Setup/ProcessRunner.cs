@@ -30,7 +30,7 @@ internal static class ProcessRunner {
 
     /// <summary>
     /// Runs a program to the end and returns its exit code. Its output goes to the log; with
-    /// <paramref name="showProgress"/>, a dot is printed now and then so it does not look stuck.
+    /// <paramref name="showProgress"/>, each nonempty build output line is also sent to the console.
     /// <paramref name="workingDirectory"/>, when given, is the folder it runs in.
     /// </summary>
     internal static async Task<int> RunAsync(string fileName, IEnumerable<string> arguments, bool showProgress = false,
@@ -43,15 +43,20 @@ internal static class ProcessRunner {
         SetupLog.Detail($"> {fileName} {string.Join(' ', startInfo.ArgumentList)}");
 
         using var process = new Process { StartInfo = startInfo };
-        var lines = 0;
+        var outputLock = new object();
         void OnLine(string? line) {
             if (line is null) {
                 return;
             }
 
-            SetupLog.Detail(line);
-            if (showProgress && ++lines % 10 == 0) {
-                Console.Write('.');
+            lock (outputLock) {
+                if (showProgress && !string.IsNullOrWhiteSpace(line)) {
+                    // A real compiler message, not a synthetic percentage or a buffered dot.
+                    SetupLog.Info(line);
+                }
+                else {
+                    SetupLog.Detail(line);
+                }
             }
         }
 

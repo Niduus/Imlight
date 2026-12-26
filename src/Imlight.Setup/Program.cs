@@ -309,9 +309,13 @@ internal static class Program {
                 return 0;
             }
 
+            SetupLog.Info("Preparing: checking .NET SDK.");
             var dotnet = await steps.EnsureDotnetAsync();
+            SetupLog.Info("Preparing: copying or downloading server source.");
             await steps.DownloadSourceAsync();
+            SetupLog.Info("Preparing: extracting game messages and generator inputs.");
             steps.PrepareGeneratorInputs(rootWad);
+            SetupLog.Info("Preparing: checking live-patch eligibility.");
             // Live patches on and only the server's own code changed: the fixes go into the running server now, before the
             // build, so nobody waits for it (LiveUpdate). The build below is then only for the server's files at its next start.
             var version = SelfUpdate.CurrentVersion.ToString();

@@ -562,8 +562,11 @@ internal sealed class SetupSteps : IDisposable {
             return false;
         }
 
+        SetupLog.Info("Reusing: comparing previous build files.");
         var moved = 0;
         var kept = 0;
+        var compared = 0;
+        var progressClock = System.Diagnostics.Stopwatch.StartNew();
         var unchanged = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         try {
             var pending = new Stack<string>();
@@ -592,6 +595,11 @@ internal sealed class SetupSteps : IDisposable {
 
                 foreach (var file in Directory.EnumerateFiles(folder)) {
                     var newFile = Path.Combine(newFolder, Path.GetFileName(file));
+                    compared++;
+                    if (progressClock.Elapsed.TotalSeconds >= 2) {
+                        SetupLog.Info($"Reusing: examined {compared:N0} files, {kept:N0} unchanged, {moved:N0} build folders reused.");
+                        progressClock.Restart();
+                    }
                     if (File.Exists(newFile) && SameBytes(file, newFile)) {
                         File.SetLastWriteTimeUtc(newFile, File.GetLastWriteTimeUtc(file));
                         unchanged.Add(Path.GetFullPath(newFile));
@@ -608,6 +616,7 @@ internal sealed class SetupSteps : IDisposable {
         // Every new or changed file is newer than the last build, whatever time the download gave it (a file's time in
         // GitHub's zip is its commit's, which can be older than the last build): it is built again for sure.
         if (moved > 0) {
+            SetupLog.Info("Reusing: marking changed files for recompilation.");
             var now = DateTime.UtcNow;
             foreach (var file in Directory.EnumerateFiles(SourceFolder, "*", SearchOption.AllDirectories)) {
                 var full = Path.GetFullPath(file);
@@ -629,13 +638,14 @@ internal sealed class SetupSteps : IDisposable {
         }
 
         try {
+            SetupLog.Info("Reusing: removing the superseded build copy.");
             Directory.Delete(previous, recursive: true);
         }
         catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) {
             SetupLog.Detail("The last build's folder could not be removed yet: " + ex.Message);
         }
 
-        SetupLog.Detail($"Quicker build: reused {moved} build folders and {kept} unchanged files from the last build.");
+        SetupLog.Info($"Reusing: finished; {compared:N0} files examined, {moved:N0} build folders and {kept:N0} unchanged files reused.");
 
         return moved > 0;
     }
@@ -714,13 +724,15 @@ internal sealed class SetupSteps : IDisposable {
         // straight into the running server (LiveUpdate.EarlyWhyNot).
         string? sourceParts = null;
         if (File.Exists(Path.Combine(_options.InstallFolder, ServerManager.LIVE_PATCHES_ON_FILE))) {
-            sourceParts = SourceParts.Hash(SourceFolder);
+            SetupLog.Info("Hashing: checking source parts for live-patch eligibility.");
+            sourceParts = SourceParts.Hash(SourceFolder, SetupLog.Info);
             SetupLog.Info("Live patches are on, so the server is built ready for fixes that go in without a restart.");
             // Without the repository's commit stamped in, a part whose code didn't change builds to the same file, so an
             // update that only changes the server's own code can go into the running server (LiveUpdate).
             publish = [.. publish, "-p:LivePatches=true", "-p:IncludeSourceRevisionInInformationalVersion=false", "-p:EnableSourceLink=false",
                 "-p:EnableSourceControlManagerQueries=false"];
         }
+        SetupLog.Info("Compiling: starting .NET publish.");
         var exitCode = await ProcessRunner.RunAsync(dotnet, publish, showProgress: true, workingDirectory: SourceFolder, lowPriority: toPending);
         if (exitCode != 0 && reused) {
             // The last build's leftovers are never a reason for an update to fail: the whole server is built again.
@@ -737,6 +749,7 @@ internal sealed class SetupSteps : IDisposable {
             throw new SetupException("The server could not be built. The errors are in the setup log.");
         }
 
+        SetupLog.Info("Staging: compilation succeeded; preparing published server files.");
         if (_sourceStamp is not null) {
             File.WriteAllText(Path.Combine(staging, ServerSource.STAMP_FILE), _sourceStamp);
         }
