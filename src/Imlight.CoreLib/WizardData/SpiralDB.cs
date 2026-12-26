@@ -153,6 +153,7 @@ public static class SpiralDB {
     /// </summary>
     public static void Load() {
         ReadResult read;
+        var wait = Stopwatch.StartNew();
         try {
             read = (s_reading ?? Task.Run(ReadFiles)).GetAwaiter().GetResult();
         }
@@ -161,6 +162,8 @@ public static class SpiralDB {
             Logger.Error("Failed to load SpiralDB: {0}", Logger.Args(ex.Message));
         }
         s_reading = null;
+        Logger.Information("SpiralDB remaining read wait: {Elapsed} ms (result available: {Available}).",
+            Logger.Args(wait.ElapsedMilliseconds, read is not null));
 
         if (read is null) {
             ClearUnlessRollback();
@@ -217,6 +220,7 @@ public static class SpiralDB {
             s_badgeDefinitions = badgeDefinitions;
             s_npcSeamstresses = npcSeamstresses;
 
+            var questPasses = Stopwatch.StartNew();
             // Lines and defeat counts the captured quests got wrong or lack, checked against the game's quest files.
             QuestFixes.ApplyAll(questTemplates, extraPath);
 
@@ -250,6 +254,10 @@ public static class SpiralDB {
             // The Manager's quest changes (Create page, Quest Editor) go on copies; the files' own quests stay as they are.
             s_originalQuestTemplates = questTemplates;
             Imlight.CoreLib.Game.Quests.QuestOptions.Apply();
+            if (!keepOnFailure) {
+                Logger.Information("SpiralDB startup quest passes completed in {Elapsed} ms.",
+                    Logger.Args(questPasses.ElapsedMilliseconds));
+            }
 
             Logger.Information(
                 "SpiralDB loaded {0} files: {1} spellbooks, {2} drop tables, {3} NPC inventories, " +
