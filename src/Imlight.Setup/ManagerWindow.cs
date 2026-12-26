@@ -2438,23 +2438,28 @@ internal sealed partial class ManagerWindow : Window {
         start.ArgumentList.Add(_manager.InstallFolder);
         using var process = Process.Start(start)
             ?? throw new PanelException("The update could not be started.");
-        _updateButton.Content = "Building...";
-        var startedAt = DateTime.Now;
-        process.OutputDataReceived += (_, e) => {
-            // The build's own progress lines, shown under the button's "Building" so it never looks stuck.
-            if (!string.IsNullOrWhiteSpace(e.Data)) {
-                var line = e.Data.Trim();
-                Dispatcher.UIThread.Post(() => {
-                    var minutes = (int) (DateTime.Now - startedAt).TotalMinutes;
-                    _updateButton.Content = $"Building... {minutes} min";
-                    Say($"Building {name} in the background: {(line.Length > 140 ? line[..140] + "..." : line)}");
-                });
-            }
-        };
-        process.ErrorDataReceived += (_, _) => { };
-        process.BeginOutputReadLine();
-        process.BeginErrorReadLine();
-        await process.WaitForExitAsync();
+        var progress = new BuildProgress();
+        var elapsed = Stopwatch.StartNew();
+        var timer = new DispatcherTimer { Interval = TimeSpan.FromSeconds(1) };
+        void ShowProgress() {
+            var current = progress.Snapshot(elapsed.Elapsed);
+            _updateButton.Content = current.Button;
+            Say($"{name}: {current.Detail}");
+        }
+        timer.Tick += (_, _) => ShowProgress();
+        process.OutputDataReceived += (_, e) => progress.Observe(e.Data);
+        process.ErrorDataReceived += (_, e) => progress.Observe(e.Data);
+        ShowProgress();
+        timer.Start();
+        try {
+            process.BeginOutputReadLine();
+            process.BeginErrorReadLine();
+            await process.WaitForExitAsync();
+            ShowProgress();
+        }
+        finally {
+            timer.Stop();
+        }
         if (process.ExitCode == 3) {
             // Another setup (usually the last update still installing, which makes a backup first) has the log open: not a
             // failed build.
