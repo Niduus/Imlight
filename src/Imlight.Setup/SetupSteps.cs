@@ -969,41 +969,53 @@ internal sealed class SetupSteps : IDisposable {
 
     private static void CopyFolder(string from, string to, string[] keepIfPresent, ShippedExtraFiles shipped, Func<string, bool>? only = null) {
         var kept = 0;
-        foreach (var file in Directory.EnumerateFiles(from, "*", SearchOption.AllDirectories)) {
-            var relative = Path.GetRelativePath(from, file).Replace('\\', '/');
-            if (only is not null && !only(relative)) {
-                continue;
+        var progress = new InstallCopyProgress();
+        var complete = false;
+        try {
+            foreach (var file in Directory.EnumerateFiles(from, "*", SearchOption.AllDirectories)) {
+                var relative = Path.GetRelativePath(from, file).Replace('\\', '/');
+                if (only is not null && !only(relative)) {
+                    continue;
+                }
+
+                var target = Path.Combine(to, relative);
+                var covered = ShippedExtraFiles.Covers(relative);
+                var keep = File.Exists(target) && keepIfPresent.Contains(relative, StringComparer.OrdinalIgnoreCase);
+                if (!keep && File.Exists(target) && IsEditedArea(relative, target)) {
+                    SetupLog.Detail($"Kept {relative}: it was changed in the Customs tab.");
+                    keep = true;
+                }
+
+                if (!keep && covered && shipped.KeepReason(relative, target) is { } reason) {
+                    SetupLog.Detail($"Kept {relative}: {reason}.");
+                    kept++;
+                    keep = true;
+                }
+
+                if (covered) {
+                    shipped.Add(relative, file);
+                }
+
+                if (keep) {
+                    progress.Kept();
+                    continue;
+                }
+
+                // A file the update did not change is left alone, so a running server's files are only touched when they changed.
+                if (ServerUpdate.SameFile(file, target)) {
+                    progress.Unchanged();
+                    continue;
+                }
+
+                Directory.CreateDirectory(Path.GetDirectoryName(target)!);
+                File.Copy(file, target, overwrite: true);
+                progress.Copied();
             }
 
-            var target = Path.Combine(to, relative);
-            var covered = ShippedExtraFiles.Covers(relative);
-            var keep = File.Exists(target) && keepIfPresent.Contains(relative, StringComparer.OrdinalIgnoreCase);
-            if (!keep && File.Exists(target) && IsEditedArea(relative, target)) {
-                SetupLog.Detail($"Kept {relative}: it was changed in the Customs tab.");
-                keep = true;
-            }
-
-            if (!keep && covered && shipped.KeepReason(relative, target) is { } reason) {
-                SetupLog.Detail($"Kept {relative}: {reason}.");
-                kept++;
-                keep = true;
-            }
-
-            if (covered) {
-                shipped.Add(relative, file);
-            }
-
-            if (keep) {
-                continue;
-            }
-
-            // A file the update did not change is left alone, so a running server's files are only touched when they changed.
-            if (ServerUpdate.SameFile(file, target)) {
-                continue;
-            }
-
-            Directory.CreateDirectory(Path.GetDirectoryName(target)!);
-            File.Copy(file, target, overwrite: true);
+            complete = true;
+        }
+        finally {
+            progress.Finish(complete);
         }
 
         if (kept > 0) {
