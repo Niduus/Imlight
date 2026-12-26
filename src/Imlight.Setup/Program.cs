@@ -116,6 +116,9 @@ internal static class Program {
             case SetupMode.Start:
                 return await InstalledCommands.StartAsync(options.InstallFolder, options.NoWait);
             case SetupMode.Panel:
+                if (options.WaitForProcess is { } previous && !await WaitForWindowExitAsync(previous)) {
+                    return 3;
+                }
                 return SafelyOpen(options.InstallFolder, () => ManagerApp.Run(options.InstallFolder, options.StartServer));
             case SetupMode.Overlay:
                 return SafelyOpen(options.InstallFolder, () => OverlayStandalone.Run(options.InstallFolder));
@@ -301,6 +304,8 @@ internal static class Program {
                         (SelfUpdate.SourceCommit is { } commit ? $" (commit {commit})." : "."));
         using var steps = new SetupSteps(options);
         try {
+            // A different prepare, even of the same version, must invalidate the previous ticket.
+            ServerOnlyUpdate.Clear(options.InstallFolder);
             var rootWad = steps.FindRootWad();
             if (steps.RunsInPlace) {
                 // A server built elsewhere runs where it is; only the app itself updates.
@@ -327,6 +332,17 @@ internal static class Program {
             }
 
             await steps.BuildServerAsync(dotnet, toPending: true);
+            if (options.ServerOnlyTicket is not null) {
+                try {
+                    if (!ServerOnlyUpdate.Record(options.InstallFolder, options.ServerOnlyTicket, Environment.ProcessPath)) {
+                        SetupLog.Detail("Manager image no longer matches; a normal update is required.");
+                    }
+                }
+                catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) {
+                    SetupLog.Detail("The server-only ticket could not be recorded: " + ex.Message);
+                }
+            }
+
             SetupLog.Info($"Imlight {SelfUpdate.CurrentVersion} is ready to install.");
 
             return 0;
@@ -345,7 +361,12 @@ internal static class Program {
     /// <summary>
     /// Installs what --prepare-update built, once the app has closed (which stops the server), then opens the app again.
     /// </summary>
-    private static async Task<int> ApplyUpdateAsync(SetupOptions options) {
+    private static Task<int> ApplyUpdateAsync(SetupOptions options)
+        => ApplyUpdateCoreAsync(options, Environment.ProcessPath, folder => ServerBackup.Make(folder, ServerBackup.BEFORE_UPDATE));
+
+    // Keep the verified production process path and backup operation at the boundary. The same core can be exercised
+    // on synthetic test fixtures without writing real Documents backups or launching a manager.
+    private static async Task<int> ApplyUpdateCoreAsync(SetupOptions options, string? processPath, Func<string, string> backup) {
         if (options.WaitForProcess is { } pid) {
             try {
                 using var app = Process.GetProcessById(pid);
@@ -359,14 +380,16 @@ internal static class Program {
         // Another update step may still be finishing (a build the app started for a game patch, say): wait for it
         // rather than put two updates in at once. If it never finishes, the app opens as it was.
         var updateLock = UpdateLock.TryTake(options.InstallFolder, $"Installing Imlight {SelfUpdate.CurrentVersion}");
-        for (var waited = 0; updateLock is null && waited < 600; waited += 5) {
+        for (var waited = 0; !options.KeepManagerOpen && updateLock is null && waited < 600; waited += 5) {
             await Task.Delay(TimeSpan.FromSeconds(5));
             updateLock = UpdateLock.TryTake(options.InstallFolder, $"Installing Imlight {SelfUpdate.CurrentVersion}");
         }
 
         if (updateLock is null || !SetupLog.Open(options.InstallFolder)) {
             updateLock?.Dispose();
-            OpenApp(options.InstallFolder, options.StartServer);
+            if (!options.KeepManagerOpen) {
+                OpenApp(options.InstallFolder, options.StartServer);
+            }
 
             return 3;
         }
@@ -375,6 +398,19 @@ internal static class Program {
         using var steps = new SetupSteps(options);
         var exitCode = 0;
         try {
+            // A server-only install is deliberately restricted to the stopped-server case. A live server uses the
+            // original install/restart/live-patch flow. The ticket and image are checked again under the update lock.
+            using var managerImage = options.KeepManagerOpen
+                ? ServerOnlyUpdate.HoldImage(options.InstallFolder, options.ServerOnlyTicket!, processPath) : null;
+            using var serverTransition = options.KeepManagerOpen ? ServerOnlyUpdate.TryTakeServerTransition(options.InstallFolder) : null;
+            if (options.KeepManagerOpen && (managerImage is null || serverTransition is null || steps.RunsInPlace
+                || steps.PendingServerBuiltBy() != SelfUpdate.CurrentVersion || SetupSteps.ServerWaits(options.InstallFolder)
+                || SetupSteps.InstallWasInterrupted(options.InstallFolder) || InstalledCommands.IsServerRunning(options.InstallFolder))) {
+                SetupLog.Info("This update needs the normal install flow; no server files were changed.");
+                return ServerOnlyUpdate.NotEligible;
+            }
+
+            ServerOnlyUpdate.Clear(options.InstallFolder);
             // Never a server built by another version. Nothing is changed; the app opens as it was and builds the right
             // one.
             if (steps.PendingServerBuiltBy() is { } builtBy && builtBy != SelfUpdate.CurrentVersion && SelfUpdate.CurrentVersion != new Version(0, 0, 0)) {
@@ -392,10 +428,15 @@ internal static class Program {
             // A backup of everything made on this PC before anything is replaced (Documents\Ahziael backups).
             SetupLog.Info($"Installing Imlight {SelfUpdate.CurrentVersion}: making a backup first (Documents\\Ahziael backups).");
             try {
-                SetupLog.Detail("Backup before the update: " + ServerBackup.Make(options.InstallFolder, ServerBackup.BEFORE_UPDATE));
+                SetupLog.Detail("Backup before the update: " + backup(options.InstallFolder));
             }
             catch (Exception ex) {
                 SetupLog.Detail("The backup before the update could not be made: " + ex.Message);
+            }
+
+            if (options.KeepManagerOpen && InstalledCommands.IsServerRunning(options.InstallFolder)) {
+                SetupLog.Info("The server started while the backup was made; rebuild or use the normal update flow.");
+                return ServerOnlyUpdate.NotEligible;
             }
 
             var sort = running ? steps.SortPendingServer() : null;
@@ -424,7 +465,11 @@ internal static class Program {
                 }
             }
             else {
-                steps.InstallPendingServer();
+                var refresh = steps.InstallPendingServer();
+                if (options.KeepManagerOpen && refresh) {
+                    // The server is already installed. Reopen only the manager to reload cached settings/data.
+                    exitCode = ServerOnlyUpdate.ReopenForData;
+                }
                 if (sort is not null) {
                     SetupLog.Info($"The server keeps running: {sort.Describe()}.");
                     if (sort.LiveData.Count > 0) {
@@ -433,7 +478,9 @@ internal static class Program {
                 }
             }
 
-            await steps.CreateShortcutsAsync();
+            if (!options.KeepManagerOpen) {
+                await steps.CreateShortcutsAsync();
+            }
             SetupLog.Info($"Updated to Imlight {SelfUpdate.CurrentVersion}.");
         }
         catch (Exception ex) {
@@ -448,7 +495,26 @@ internal static class Program {
         // The app opens again either way; a failed update leaves the old server in place.
         heldLock.Dispose();
 
-        return OpenApp(options.InstallFolder, options.StartServer) ? exitCode : 1;
+        return options.KeepManagerOpen ? exitCode : OpenApp(options.InstallFolder, options.StartServer) ? exitCode : 1;
+    }
+
+    // Reopening for data after a server-only install must not run a second installer or overlap two manager windows.
+    private static async Task<bool> WaitForWindowExitAsync(int pid) {
+        if (pid <= 0 || pid == Environment.ProcessId) {
+            return false;
+        }
+        try {
+            using var oldApp = Process.GetProcessById(pid);
+            using var timeout = new System.Threading.CancellationTokenSource(TimeSpan.FromMinutes(1));
+            await oldApp.WaitForExitAsync(timeout.Token);
+            return true;
+        }
+        catch (ArgumentException) {
+            return true; // Already closed.
+        }
+        catch (Exception ex) when (ex is InvalidOperationException or OperationCanceledException or System.ComponentModel.Win32Exception) {
+            return false;
+        }
     }
 
     private static bool OpenApp(string installFolder, bool startServer) {

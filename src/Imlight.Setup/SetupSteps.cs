@@ -791,9 +791,9 @@ internal sealed class SetupSteps : IDisposable {
     /// <summary>
     /// Puts the server that --prepare-update built in place. The server must not be running.
     /// </summary>
-    internal void InstallPendingServer() {
+    internal bool InstallPendingServer() {
         if (RunsInPlace) {
-            return;
+            return true;
         }
 
         if (!Directory.Exists(PendingServerFolder)) {
@@ -810,10 +810,11 @@ internal sealed class SetupSteps : IDisposable {
                 "Click Update Ahziael to build the right one.");
         }
 
-        InstallServer(PendingServerFolder);
+        var managerRefresh = InstallServer(PendingServerFolder);
         ClearUnfinishedMark(_options.InstallFolder);
         Directory.Delete(PendingServerFolder, recursive: true);
         File.Delete(Path.Combine(PendingFolder, ServerUpdate.WAITING_FILE));
+        return managerRefresh;
     }
 
     /// <summary>
@@ -913,18 +914,22 @@ internal sealed class SetupSteps : IDisposable {
         => File.Exists(Path.Combine(installFolder, "Pending", ServerUpdate.WAITING_FILE))
            && Directory.Exists(Path.Combine(installFolder, "Pending", "Server"));
 
-    private void InstallServer(string build) {
+    private bool InstallServer(string build) {
+        var managerRefresh = false;
         Directory.CreateDirectory(PendingFolder);
         File.WriteAllText(UnfinishedMark(_options.InstallFolder), Path.GetFullPath(build));
         var existingConfig = File.Exists(ConfigFile);
         // DropOdds.json is tuned by hand on this PC (the drop chances of every Wizard404 drop table), so an update keeps it.
         // Any other spiraldb-extra file changed or deleted on this PC is kept as it is too (ShippedExtraFiles).
         var shipped = ShippedExtraFiles.Load(ServerFolder);
-        CopyFolder(build, ServerFolder, keepIfPresent: ["Config/Imlight.ini", "spiraldb-extra/DropOdds.json"], shipped);
+        CopyFolder(build, ServerFolder, keepIfPresent: ["Config/Imlight.ini", "spiraldb-extra/DropOdds.json"], shipped,
+            copied: relative => managerRefresh |= ServerOnlyUpdate.RequiresManagerRefresh(relative));
         shipped.Save(ServerFolder);
         if (!File.Exists(Path.Combine(build, ServerSource.STAMP_FILE))) {
             // An older build's stamp would say the server is still that version.
-            File.Delete(Path.Combine(ServerFolder, ServerSource.STAMP_FILE));
+            var oldStamp = Path.Combine(ServerFolder, ServerSource.STAMP_FILE);
+            managerRefresh |= File.Exists(oldStamp);
+            File.Delete(oldStamp);
         }
 
         // A kept configuration gets the settings this version added, so they show up in the app.
@@ -935,9 +940,11 @@ internal sealed class SetupSteps : IDisposable {
             var updated = IniFile.UpdateChangedDefaults(lines);
             if (added > 0 || updated > 0) {
                 File.WriteAllLines(ConfigFile, lines);
+                managerRefresh = true;
                 SetupLog.Detail($"Added {added} new settings to Config\\Imlight.ini and moved {updated} to their new defaults.");
             }
         }
+        return managerRefresh;
     }
 
     private static string RuntimeIdentifier() {
@@ -967,7 +974,7 @@ internal sealed class SetupSteps : IDisposable {
         }
     }
 
-    private static void CopyFolder(string from, string to, string[] keepIfPresent, ShippedExtraFiles shipped, Func<string, bool>? only = null) {
+    private static void CopyFolder(string from, string to, string[] keepIfPresent, ShippedExtraFiles shipped, Func<string, bool>? only = null, Action<string>? copied = null) {
         var kept = 0;
         foreach (var file in Directory.EnumerateFiles(from, "*", SearchOption.AllDirectories)) {
             var relative = Path.GetRelativePath(from, file).Replace('\\', '/');
@@ -1004,6 +1011,7 @@ internal sealed class SetupSteps : IDisposable {
 
             Directory.CreateDirectory(Path.GetDirectoryName(target)!);
             File.Copy(file, target, overwrite: true);
+            copied?.Invoke(relative);
         }
 
         if (kept > 0) {

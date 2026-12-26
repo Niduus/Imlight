@@ -80,14 +80,14 @@ internal sealed partial class ManagerWindow {
         _preparingUpdate = true;
         try {
             const string NAME = "The server for the updated Wizard101";
-            var whenReady = InstallsWithoutAsking ? "Ahziael restarts into it by itself when it is ready" : "Ahziael asks to restart when it is ready";
+            var whenReady = InstallsWithoutAsking ? "Ahziael installs it when it is ready" : "Ahziael asks to install it when it is ready";
             Say("Wizard101 was updated, so the server is being built again for the new game version. This takes a few minutes; " +
                 $"{whenReady}. Wait for it before playing, or the game may not connect.");
             await BuildPendingAsync(exe, NAME);
         }
         finally {
             _preparingUpdate = false;
-            _updateButton.Content = _readyUpdate is not null ? "Restart to update" : "Update Ahziael";
+            _updateButton.Content = ReadyUpdateButtonText;
         }
     }
 
