@@ -699,7 +699,7 @@ internal sealed class SetupSteps : IDisposable {
         var project = Path.Combine(SourceFolder, "src", "Imlight.Director", "Imlight.Director.csproj");
         var staging = Path.Combine(_options.InstallFolder, "Build");
         if (Directory.Exists(staging)) {
-            Directory.Delete(staging, recursive: true);
+            InstallTiming.Measure("cleanup old staging build", () => Directory.Delete(staging, recursive: true));
         }
 
         var reused = ReusePreviousBuild();
@@ -765,22 +765,22 @@ internal sealed class SetupSteps : IDisposable {
             }
 
             if (Directory.Exists(PendingServerFolder)) {
-                Directory.Delete(PendingServerFolder, recursive: true);
+                InstallTiming.Measure("replace earlier pending build", () => Directory.Delete(PendingServerFolder, recursive: true));
             }
 
             Directory.CreateDirectory(PendingFolder);
-            Directory.Move(staging, PendingServerFolder);
+            InstallTiming.Measure("stage pending build", () => Directory.Move(staging, PendingServerFolder));
 
             return;
         }
 
         InstallServer(staging);
-        ClearUnfinishedMark(_options.InstallFolder);
-        Directory.Delete(staging, recursive: true);
+        InstallTiming.Measure("clear completed install marker", () => ClearUnfinishedMark(_options.InstallFolder));
+        InstallTiming.Measure("cleanup fresh build", () => Directory.Delete(staging, recursive: true));
 
         // An older update left waiting for a restart would put the older server back the next time it starts.
         if (Directory.Exists(PendingServerFolder)) {
-            Directory.Delete(PendingServerFolder, recursive: true);
+            InstallTiming.Measure("cleanup older pending build", () => Directory.Delete(PendingServerFolder, recursive: true));
         }
 
         if (File.Exists(Path.Combine(PendingFolder, ServerUpdate.WAITING_FILE))) {
@@ -811,9 +811,9 @@ internal sealed class SetupSteps : IDisposable {
         }
 
         InstallServer(PendingServerFolder);
-        ClearUnfinishedMark(_options.InstallFolder);
-        Directory.Delete(PendingServerFolder, recursive: true);
-        File.Delete(Path.Combine(PendingFolder, ServerUpdate.WAITING_FILE));
+        InstallTiming.Measure("clear completed install marker", () => ClearUnfinishedMark(_options.InstallFolder));
+        InstallTiming.Measure("cleanup pending build", () => Directory.Delete(PendingServerFolder, recursive: true));
+        InstallTiming.Measure("clear server waiting marker", () => File.Delete(Path.Combine(PendingFolder, ServerUpdate.WAITING_FILE)));
     }
 
     /// <summary>
@@ -826,9 +826,10 @@ internal sealed class SetupSteps : IDisposable {
             return;
         }
 
-        var shipped = ShippedExtraFiles.Load(ServerFolder);
-        CopyFolder(PendingServerFolder, ServerFolder, keepIfPresent: ["spiraldb-extra/DropOdds.json"], shipped, data.Contains);
-        shipped.Save(ServerFolder);
+        var shipped = InstallTiming.Measure("load shipped history", () => ShippedExtraFiles.Load(ServerFolder));
+        InstallTiming.Measure("compare/copy live data", () => CopyFolder(PendingServerFolder, ServerFolder,
+            keepIfPresent: ["spiraldb-extra/DropOdds.json"], shipped, data.Contains));
+        InstallTiming.Measure("save shipped history", () => shipped.Save(ServerFolder));
     }
 
     /// <summary>The version of Ahziael that built the server waiting in the Pending folder, or null when there is none.</summary>
@@ -887,9 +888,9 @@ internal sealed class SetupSteps : IDisposable {
 
         using var steps = new SetupSteps(SetupOptions.Parse(["--dir", installFolder]));
         steps.InstallServer(build);
-        File.Delete(mark);
-        Directory.Delete(build, recursive: true);
-        File.Delete(Path.Combine(installFolder, "Pending", ServerUpdate.WAITING_FILE));
+        InstallTiming.Measure("clear completed install marker", () => File.Delete(mark));
+        InstallTiming.Measure("cleanup recovered build", () => Directory.Delete(build, recursive: true));
+        InstallTiming.Measure("clear server waiting marker", () => File.Delete(Path.Combine(installFolder, "Pending", ServerUpdate.WAITING_FILE)));
 
         return $"Finished an earlier update that had stopped halfway (Imlight {BuiltBy(steps.ServerFolder)?.ToString() ?? "unknown version"}).";
     }
@@ -919,25 +920,28 @@ internal sealed class SetupSteps : IDisposable {
         var existingConfig = File.Exists(ConfigFile);
         // DropOdds.json is tuned by hand on this PC (the drop chances of every Wizard404 drop table), so an update keeps it.
         // Any other spiraldb-extra file changed or deleted on this PC is kept as it is too (ShippedExtraFiles).
-        var shipped = ShippedExtraFiles.Load(ServerFolder);
-        CopyFolder(build, ServerFolder, keepIfPresent: ["Config/Imlight.ini", "spiraldb-extra/DropOdds.json"], shipped);
-        shipped.Save(ServerFolder);
+        var shipped = InstallTiming.Measure("load shipped history", () => ShippedExtraFiles.Load(ServerFolder));
+        InstallTiming.Measure("compare/copy server files", () => CopyFolder(build, ServerFolder,
+            keepIfPresent: ["Config/Imlight.ini", "spiraldb-extra/DropOdds.json"], shipped));
+        InstallTiming.Measure("save shipped history", () => shipped.Save(ServerFolder));
         if (!File.Exists(Path.Combine(build, ServerSource.STAMP_FILE))) {
             // An older build's stamp would say the server is still that version.
             File.Delete(Path.Combine(ServerFolder, ServerSource.STAMP_FILE));
         }
 
         // A kept configuration gets the settings this version added, so they show up in the app.
-        var defaults = Path.Combine(build, "Config", "Imlight.ini");
-        if (existingConfig && File.Exists(defaults)) {
-            var lines = File.ReadAllLines(ConfigFile).ToList();
-            var added = IniFile.AddMissing(lines, File.ReadAllLines(defaults));
-            var updated = IniFile.UpdateChangedDefaults(lines);
-            if (added > 0 || updated > 0) {
-                File.WriteAllLines(ConfigFile, lines);
-                SetupLog.Detail($"Added {added} new settings to Config\\Imlight.ini and moved {updated} to their new defaults.");
+        InstallTiming.Measure("merge configuration", () => {
+            var defaults = Path.Combine(build, "Config", "Imlight.ini");
+            if (existingConfig && File.Exists(defaults)) {
+                var lines = File.ReadAllLines(ConfigFile).ToList();
+                var added = IniFile.AddMissing(lines, File.ReadAllLines(defaults));
+                var updated = IniFile.UpdateChangedDefaults(lines);
+                if (added > 0 || updated > 0) {
+                    File.WriteAllLines(ConfigFile, lines);
+                    SetupLog.Detail($"Added {added} new settings to Config\\Imlight.ini and moved {updated} to their new defaults.");
+                }
             }
-        }
+        });
     }
 
     private static string RuntimeIdentifier() {
