@@ -246,7 +246,7 @@ internal sealed partial class ManagerWindow {
         var lit = true;
         if (_readyUpdate is { } ready) {
             title = "Update ready";
-            line = $"{ready.Name} is ready. Click Restart to update to start using it.";
+            line = $"{ready.Name} is ready. Click {ReadyUpdateButtonText} to install it.";
         }
         else if (ServerNeedsRestartForUpdate() && !_preparingUpdate && !busy) {
             title = "Server update waiting";
@@ -256,7 +256,7 @@ internal sealed partial class ManagerWindow {
         }
         else if (busy || _preparingUpdate) {
             title = "Updating in the background";
-            line = InstallsWithoutAsking ? "Keep playing. It restarts into it by itself when it is ready." : "Keep playing. It asks to restart when it is ready.";
+            line = InstallsWithoutAsking ? "Keep playing. It installs the update when it is ready." : "Keep playing. It asks to install when it is ready.";
         }
         else if (_newerRelease is { } newer) {
             title = $"Version {newer} is out";

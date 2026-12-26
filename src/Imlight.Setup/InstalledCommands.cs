@@ -87,6 +87,10 @@ internal static class InstalledCommands {
             return Fail($"Imlight is not installed in this folder yet. Run {Edition.RELEASE_ASSET} first.");
         }
 
+        using var transition = ServerOnlyUpdate.TryTakeServerTransition(installFolder);
+        if (transition is null) {
+            return Fail("A server install or another server start is in progress. Try starting again when it finishes.");
+        }
         if (IsServerRunning(installFolder)) {
             return Fail("The Imlight server is already running in another window.");
         }
@@ -105,6 +109,8 @@ internal static class InstalledCommands {
         if (server is null) {
             return Fail("The server could not be started.");
         }
+
+        transition.Dispose(); // The server has started; its process now protects the stopped-server install path.
 
         // Ctrl+C reaches the server too; wait for it to shut down instead of leaving it behind.
         Console.CancelKeyPress += (_, e) => e.Cancel = true;

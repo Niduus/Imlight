@@ -75,6 +75,9 @@ internal sealed class SetupOptions {
 
     /// <summary>The app that has to close before --apply-update replaces its files.</summary>
     public int? WaitForProcess { get; private set; }
+    // Internal options for two workers started by the same manager (never for a new manager release).
+    internal string? ServerOnlyTicket { get; private set; }
+    internal bool KeepManagerOpen { get; private set; }
 
     /// <summary>If true, the app starts the server as soon as it opens (after an update that stopped it).</summary>
     public bool StartServer { get; private set; }
@@ -142,10 +145,20 @@ internal sealed class SetupOptions {
                 case "--no-wait": options.NoWait = true; break;
                 case "--prepare-update": options.Mode = SetupMode.PrepareUpdate; options.Unattended = true; break;
                 case "--apply-update": options.Mode = SetupMode.ApplyUpdate; options.Unattended = true; break;
+                case "--server-only-ticket": options.ServerOnlyTicket = Next(); break;
+                case "--keep-manager-open": options.KeepManagerOpen = true; break;
                 case "--wait-pid": options.WaitForProcess = int.TryParse(Next(), out var pid) ? pid : null; break;
                 case "--start-server": options.StartServer = true; break;
                 default: throw new SetupException($"Unknown option {args[i]}.\n\n{USAGE}");
             }
+        }
+
+        if ((options.ServerOnlyTicket is not null && !ServerOnlyUpdate.Valid(options.ServerOnlyTicket))
+            || (options.ServerOnlyTicket is not null && options.Mode is not (SetupMode.PrepareUpdate or SetupMode.ApplyUpdate))
+            || (options.KeepManagerOpen && (options.Mode != SetupMode.ApplyUpdate || options.ServerOnlyTicket is null
+                || options.WaitForProcess is not null || options.StartServer))
+            || (options.Mode == SetupMode.ApplyUpdate && options.ServerOnlyTicket is not null && !options.KeepManagerOpen)) {
+            throw new SetupException("Invalid server-only update options.");
         }
 
         options.UseSavedSource();

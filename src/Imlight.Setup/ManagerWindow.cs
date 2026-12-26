@@ -309,6 +309,12 @@ internal sealed partial class ManagerWindow : Window {
 
     internal ManagerWindow(ServerManager manager) {
         _manager = manager;
+        _managerImage = ServerOnlyUpdate.Capture(manager.InstallFolder, Environment.ProcessPath);
+        Closing += (_, e) => {
+            if (_applyingServerOnlyUpdate) {
+                e.Cancel = true;
+            }
+        };
         s_shown = this;
         // The saved overlay (design, grid and add-ons) is read before any page is built. The Overlay page used to be built
         // first, with an empty design: it showed nothing on, and the first change made there saved that empty design over the
@@ -1539,6 +1545,9 @@ internal sealed partial class ManagerWindow : Window {
     private bool _refreshAgain;
 
     private async void Refresh() {
+        if (_applyingServerOnlyUpdate) {
+            return;
+        }
         if (_refreshing) {
             _refreshAgain = true;
 
@@ -2200,8 +2209,12 @@ internal sealed partial class ManagerWindow : Window {
 
     // The update that was downloaded and built in the background and waits for a restart: what it is ("Imlight 1.2.0", or
     // the server from another GitHub copy) and the program that installs it.
-    private (string Name, string Path)? _readyUpdate;
+    private (string Name, string Path, string? Ticket)? _readyUpdate;
+    private string ReadyUpdateButtonText => _readyUpdate is { Ticket: not null } ? "Install update" : _readyUpdate is not null ? "Restart to update" : "Update Ahziael";
     private bool _preparingUpdate;
+    private readonly string? _managerImage;
+    private bool _applyingServerOnlyUpdate;
+    private int _guardedActions;
 
     /// <summary>
     /// When the app opens, gets a newer Imlight ready in the background (unless turned off on the Ahziael tab), then
@@ -2342,7 +2355,7 @@ internal sealed partial class ManagerWindow : Window {
         }
         finally {
             _preparingUpdate = false;
-            _updateButton.Content = _readyUpdate is not null ? "Restart to update" : "Update Ahziael";
+            _updateButton.Content = ReadyUpdateButtonText;
         }
     }
 
@@ -2365,13 +2378,13 @@ internal sealed partial class ManagerWindow : Window {
         _preparingUpdate = true;
         try {
             var name = $"The server from {_manager.Source.Describe()}";
-            var whenReady = InstallsWithoutAsking ? "the app restarts into it by itself when it is ready" : "the app asks to restart when it is ready";
+            var whenReady = InstallsWithoutAsking ? "the app installs it when it is ready" : "the app asks to install it when it is ready";
             Say($"{name} is building in the background, so keep playing. This can take a few minutes; {whenReady}.");
             await BuildPendingAsync(exe, name);
         }
         finally {
             _preparingUpdate = false;
-            _updateButton.Content = _readyUpdate is not null ? "Restart to update" : "Update Ahziael";
+            _updateButton.Content = ReadyUpdateButtonText;
         }
     }
 
@@ -2436,6 +2449,12 @@ internal sealed partial class ManagerWindow : Window {
         start.ArgumentList.Add("--prepare-update");
         start.ArgumentList.Add("--dir");
         start.ArgumentList.Add(_manager.InstallFolder);
+        // A new Ahziael release always follows the ordinary restart flow, even if metadata looks the same.
+        var ticket = version is null ? ServerOnlyUpdate.Ticket(_managerImage, _manager.InstallFolder, program) : null;
+        if (ticket is not null) {
+            start.ArgumentList.Add("--server-only-ticket");
+            start.ArgumentList.Add(ticket);
+        }
         using var process = Process.Start(start)
             ?? throw new PanelException("The update could not be started.");
         _updateButton.Content = "Building...";
@@ -2478,7 +2497,7 @@ internal sealed partial class ManagerWindow : Window {
             return;
         }
 
-        _readyUpdate = (name, program);
+        _readyUpdate = (name, program, ticket);
         await OfferRestartAsync(InstallsWithoutAsking);
     }
 
@@ -2512,6 +2531,31 @@ internal sealed partial class ManagerWindow : Window {
 
         var installFolder = _manager.InstallFolder;
         var running = await Task.Run(() => InstalledCommands.IsServerRunning(installFolder));
+        if (!running && update.Ticket is not null && CanInstallServerOnly()) {
+            if (!withoutAsking && !await ConfirmAsync($"{update.Name} is ready. Install it now? The server is stopped. " +
+                    "Ahziael stays open if the update only changes its server program; it may reopen once to load changed data.")) {
+                Say($"{update.Name} is ready. Click Install update when you want to install it.");
+                return;
+            }
+
+            // The dialog result can arrive before Avalonia removes the closed owned window, and the
+            // normal status refresh can still be finishing. Let the dispatcher settle, then recheck all
+            // guards without bypassing unsaved work, other dialogs, or concurrent operations.
+            if (!withoutAsking) {
+                await Dispatcher.UIThread.InvokeAsync(() => { }, DispatcherPriority.Background);
+                for (var waited = 0; waited < 20 && !CanInstallServerOnly(); waited++) {
+                    await Task.Delay(50);
+                }
+            }
+            if (!CanInstallServerOnly()) {
+                var reason = WhyRestartWaits() ?? (_refreshing ? "the server status is refreshing" : "another manager operation is active");
+                Say($"The update waits because {reason}. Click Install update when ready.");
+                return;
+            }
+
+            await InstallServerOnlyAsync(update.Name, update.Path, update.Ticket);
+            return;
+        }
         // What the update changes in the server decides whether it has to restart (ServerUpdate): only a change to the
         // server's program does, and that waits until it is safe. Ahziael itself restarts either way.
         var pendingServer = Path.Combine(installFolder, "Pending", "Server");
@@ -2539,6 +2583,90 @@ internal sealed partial class ManagerWindow : Window {
         ManagerApp.KeepServerRunning = running;
         Process.Start(start)?.Dispose();
         Close();
+    }
+
+    // Only the narrow, stopped-server case can keep the old window. Running servers still use the existing path with
+    // its live-patch handoff and restart planning. Wait for open questions, unsaved work, other operations, and the
+    // delayed announcement save rather than writing server files while Ahziael is editing them.
+    private bool CanInstallServerOnly() {
+#if HELLHOUND
+        return false;
+#else
+        return !_applyingServerOnlyUpdate && !IsRemote && !_restartingForUpdate
+            && !_refreshing && _guardedActions <= 1 && !_announcementSave.IsEnabled && _gameFilesCancel is null
+            && _claude is null && WhyRestartWaits() is null;
+#endif
+    }
+
+    private async Task InstallServerOnlyAsync(string name, string program, string ticket) {
+        _applyingServerOnlyUpdate = true;
+        IsEnabled = false;
+        _updateButton.Content = "Installing server...";
+        Say($"Installing {name}. The manager stays open; wait for the files to finish.");
+        int result;
+        try {
+            var start = new ProcessStartInfo(program) { WorkingDirectory = _manager.InstallFolder, UseShellExecute = false, CreateNoWindow = true,
+                RedirectStandardOutput = true, RedirectStandardError = true };
+            foreach (var arg in new[] { "--apply-update", "--keep-manager-open", "--server-only-ticket", ticket, "--dir", _manager.InstallFolder }) {
+                start.ArgumentList.Add(arg);
+            }
+            using var process = Process.Start(start) ?? throw new PanelException("The server-only installer could not be started.");
+            process.OutputDataReceived += (_, e) => {
+                if (!string.IsNullOrWhiteSpace(e.Data)) {
+                    Dispatcher.UIThread.Post(() => {
+                        if (_applyingServerOnlyUpdate) {
+                            Say(e.Data);
+                        }
+                    });
+                }
+            };
+            process.ErrorDataReceived += (_, _) => { };
+            process.BeginOutputReadLine();
+            process.BeginErrorReadLine();
+            await process.WaitForExitAsync();
+            result = process.ExitCode;
+        }
+        finally {
+            _applyingServerOnlyUpdate = false;
+            IsEnabled = true;
+        }
+
+        if (result == 3) {
+            _updateButton.Content = "Install update";
+            Say("Another update is busy. Click Install update when ready; nothing was installed.");
+            return;
+        }
+        _readyUpdate = null;
+        _updateButton.Content = "Update Ahziael";
+        if (result == ServerOnlyUpdate.NotEligible) {
+            // A newer prepare may have replaced the server pending here. Do not retry it using the old ticket or
+            // automatically install another build with the same version number.
+            Say("The prepared server or manager changed. Nothing was installed; rebuild the server again.", true);
+            return;
+        }
+        if (result == ServerOnlyUpdate.ReopenForData || result != 0 && SetupSteps.InstallWasInterrupted(_manager.InstallFolder)) {
+            // The old window may cache changed data (or a failed install may need recovery). Reopen just the manager,
+            // not another installer which would back up and copy everything a second time.
+            var start = new ProcessStartInfo(program) { WorkingDirectory = _manager.InstallFolder, UseShellExecute = false, CreateNoWindow = true };
+            foreach (var arg in new[] { "--dir", _manager.InstallFolder, "--panel", "--wait-pid", Environment.ProcessId.ToString(CultureInfo.InvariantCulture) }) {
+                start.ArgumentList.Add(arg);
+            }
+            ManagerApp.KeepServerRunning = true;
+            try {
+                using var process = Process.Start(start) ?? throw new PanelException("The server was installed but Ahziael could not reopen. Close and reopen it before editing server data.");
+                Close();
+            }
+            catch {
+                ManagerApp.KeepServerRunning = false;
+                throw;
+            }
+            return;
+        }
+        Refresh();
+        RefreshMissingNotes();
+        RefreshUpdatePanel();
+        Say(result == 0 ? "The server update is installed. Ahziael stayed open." :
+            "The server update failed. See setup-log.txt before trying again.", result != 0);
     }
 
     private async Task UninstallAsync() {
@@ -3095,6 +3223,10 @@ internal sealed partial class ManagerWindow : Window {
     /// Runs an action, showing any problem in the message bar instead of failing.
     /// </summary>
     private async Task Guard(Func<Task> action) {
+        if (_applyingServerOnlyUpdate) {
+            return;
+        }
+        _guardedActions++;
         try {
             await action();
         }
@@ -3105,6 +3237,9 @@ internal sealed partial class ManagerWindow : Window {
             // Not a "no" Ahziael meant to say: written down with where in the code it happened.
             AppLogs.Error($"Something went wrong: {ex.Message}", ex);
             Say($"Something went wrong: {ex.Message}", isError: true, log: false);
+        }
+        finally {
+            _guardedActions--;
         }
     }
 
