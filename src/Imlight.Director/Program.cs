@@ -41,6 +41,7 @@
 */
 
 using System;
+using System.Diagnostics;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Globalization;
@@ -103,6 +104,7 @@ internal static class Program {
         ConfigurationManager.Settings["Database.AdminAccountPassword"].AsString();
 
     private static void Main(string[] args) {
+        var startup = new StartupTiming();
         // The live patch check (the pull request check and the Publish live patch workflow): this program, built for live
         // patches, tries to put newer code into itself and says whether it can go live (Game/LivePatches).
         if (Array.IndexOf(args, "--live-patch-check") is var check and >= 0 && check + 1 < args.Length) {
@@ -163,6 +165,7 @@ internal static class Program {
         // =============================================================
         // IMLIGHT CONFIGURATION
         // =============================================================
+        var phase = Stopwatch.GetTimestamp();
         ConfigurationManager.Initialize(
             Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Config/Imlight.ini")
         );
@@ -174,12 +177,15 @@ internal static class Program {
         AppDomain.CurrentDomain.UnhandledException += (_, e) =>
             Logger.Fatal("The server stopped because of an error: {Exception}", Logger.Args(e.ExceptionObject));
 
+        StartupTiming.Completed("configuration and settings initialization", phase);
+
         // =============================================================
         // AKKA.NET CONFIGURATION
         // =============================================================
         // Akka.NET reports an actor that crashed through Serilog's shared logger, which wrote nowhere: a game server that
         // crashed and restarted left no trace in the log (Niduus's drop at the Unicorn Way gate, 2026-10-25). Its
         // warnings and errors now go to the server log.
+        phase = Stopwatch.GetTimestamp();
         Serilog.Log.Logger = new Serilog.LoggerConfiguration()
             .MinimumLevel.Warning()
             .WriteTo.Logger(Logger.Log)
@@ -194,6 +200,9 @@ internal static class Program {
         }
         Logger.Information("Akka.NET system created.");
         s_imlightSystem = system;
+        StartupTiming.Completed("Akka initialization", phase);
+
+        phase = Stopwatch.GetTimestamp();
 
         // The bots (Ultimus, the TCO7, the Quest Team, the Bot Players) are their own build, put in before the game servers
         // start and swapped for a published bot update without a restart (Game/BotDoor).
@@ -208,6 +217,7 @@ internal static class Program {
         // Ahziael on other PCs: Administrator accounts once [Remote Admin] Enabled is on, and players downloading their own
         // account while PlayerDownloads is on.
         Imlight.CoreLib.Game.Tools.RemoteAdmin.RemoteAdminServer.Start();
+        StartupTiming.Completed("bot, live patch and service initialization", phase);
 
         // =============================================================
         // PLAYER DATABASE
@@ -227,20 +237,23 @@ internal static class Program {
         // =============================================================
         // The patch server must start prior to any resources. This is to ensure that any
         // missing resources may be downloaded from the patch server as needed.
+        phase = Stopwatch.GetTimestamp();
         var task = StartPatchServer();
         task.Wait();
+        StartupTiming.Completed("patch server initialization", phase);
 
         // Load resources. Record the time it takes to load resources.
         var stopwatch = System.Diagnostics.Stopwatch.StartNew();
         Logger.Information("Director is now explicitly loading resources..");
         // SpiralDB's files need none of the game's, so they are read side by side with them.
         SpiralDB.StartReading();
+        phase = Stopwatch.GetTimestamp();
         var resourceContainer = new ResourceContainer();
+        StartupTiming.Completed("resource container construction", phase);
         LoadResources();
         Logger.Information("Director has called all resources to load.");
         stopwatch.Stop();
-        Logger.Information($"Resource loading completed in {0} ms.",
-            Logger.Args(stopwatch.ElapsedMilliseconds));
+        StartupTiming.ResourceCompleted(stopwatch.ElapsedMilliseconds);
 
         // The ID lookup reads every template, so it builds in the background.
         Imlight.CoreLib.Shared.Resources.IdCatalog.StartBackgroundBuild();
@@ -250,10 +263,13 @@ internal static class Program {
         // =============================================================
         // SERVERS
         // =============================================================
+        phase = Stopwatch.GetTimestamp();
         var loginServer = StartLoginServer();
         StartGameServers(loginServer);
+        StartupTiming.Completed("login and game actor startup requests", phase);
 
         // Wait for the database started above (and its admin account) before anyone can log in.
+        phase = Stopwatch.GetTimestamp();
         try {
             database.GetAwaiter().GetResult();
         }
@@ -264,9 +280,15 @@ internal static class Program {
             return;
         }
 
+        StartupTiming.Completed("remaining player database wait (overlapping work not added)", phase);
+
+        phase = Stopwatch.GetTimestamp();
         OnlinePlayerCollection.Clear();
         TradeEscrowCollection.RecoverAll();
         LoginWarmup.Run();
+        StartupTiming.Completed("database cleanup and login warmup", phase);
+
+        phase = Stopwatch.GetTimestamp();
 
         // The login and game servers accept no connection until everything above is done.
         if (!StartListening(loginServer)) {
@@ -275,6 +297,9 @@ internal static class Program {
             return;
         }
 
+        StartupTiming.Completed("listener acknowledgement", phase);
+
+        phase = Stopwatch.GetTimestamp();
         // The Bazaar runs as a program of its own, so its lists and stock never slow the game server down.
         Imlight.CoreLib.Game.Bazaar.BazaarLink.StartWatching();
 
@@ -286,7 +311,9 @@ internal static class Program {
         Imlight.CoreLib.Game.BotLoader.StartWatching();
 
         // Keep program busy with a while loop.
+        StartupTiming.Completed("watcher startup", phase);
         Logger.Information("Imlight may now be connected to.");
+        startup.Ready();
         while (true) {
             // Sleep for 5 minutes.
             Thread.Sleep(300000);
@@ -312,8 +339,13 @@ internal static class Program {
     }
 
     private static void LoadResources() {
+        // These are part of the resource total above; do not add their durations a second time.
+        var phase = Stopwatch.GetTimestamp();
         SpiralDB.Load();
+        StartupTiming.Completed("SpiralDB load call (includes remaining read wait and quest passes)", phase);
+        phase = Stopwatch.GetTimestamp();
         CrownShopHandler.Load();
+        StartupTiming.Completed("Crown Shop load call", phase);
     }
 
     private static IActorRef StartLoginServer() {
