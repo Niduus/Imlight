@@ -392,13 +392,14 @@ internal static class Program {
             // A backup of everything made on this PC before anything is replaced (Documents\Ahziael backups).
             SetupLog.Info($"Installing Imlight {SelfUpdate.CurrentVersion}: making a backup first (Documents\\Ahziael backups).");
             try {
-                SetupLog.Detail("Backup before the update: " + ServerBackup.Make(options.InstallFolder, ServerBackup.BEFORE_UPDATE));
+                SetupLog.Detail("Backup before the update: " + InstallTiming.Measure("backup",
+                    () => ServerBackup.Make(options.InstallFolder, ServerBackup.BEFORE_UPDATE)));
             }
             catch (Exception ex) {
                 SetupLog.Detail("The backup before the update could not be made: " + ex.Message);
             }
 
-            var sort = running ? steps.SortPendingServer() : null;
+            var sort = running ? InstallTiming.Measure("sort running server update", steps.SortPendingServer) : null;
             if (sort is { NeedsRestart: true }) {
                 steps.LeavePendingServerForRestart();
                 SetupLog.Detail("Changed server program files: " + string.Join(", ", sort.Program.Take(20)));
@@ -433,7 +434,7 @@ internal static class Program {
                 }
             }
 
-            await steps.CreateShortcutsAsync();
+            await InstallTiming.MeasureAsync("install app and shortcuts", steps.CreateShortcutsAsync);
             SetupLog.Info($"Updated to Imlight {SelfUpdate.CurrentVersion}.");
         }
         catch (Exception ex) {
