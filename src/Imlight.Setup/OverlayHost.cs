@@ -661,9 +661,45 @@ internal static class OverlayHost {
         }
     }
 
+#if !HELLHOUND
+    // What the AI shows on the game (Claude/AiOverlayMarks.cs), read again when the file changes.
+    private static AiOverlayMarks s_aiMarks = new();
+    private static DateTime s_aiMarksTime = DateTime.MinValue;
+    private static string s_aiShape = "";
+
+    private static void LoadAiMarks() {
+        var time = FileTime(AiOverlayMarks.PathIn(s_installFolder));
+        if (time != s_aiMarksTime) {
+            s_aiMarksTime = time;
+            s_aiMarks = AiOverlayMarks.Load(s_installFolder);
+        }
+
+        // Drawn again only when what shows changes: a note or ring that ran out, the bar's look, the eye.
+        var now = DateTime.UtcNow;
+        var shape = $"{time.Ticks}|{AiOverlayMarks.BarHidden(s_installFolder)}|{now - s_aiMarks.LastAt < TimeSpan.FromSeconds(6)}|"
+                    + $"{s_aiMarks.Notes.Count(n => n.Until > now)}|{s_aiMarks.Points.Count(p => p.Until > now)}|{now - s_aiMarks.StoppedAt < TimeSpan.FromMinutes(2)}";
+        if (shape != s_aiShape) {
+            s_aiShape = shape;
+            s_designVersion++;
+        }
+    }
+
+    // The server's pieces and any note, with the AI's bar, notes and rings on top.
+    private static IReadOnlyList<OverlayElement> WithAi(IntPtr game, IReadOnlyList<OverlayElement> under) {
+        var ai = s_aiMarks.Elements(game, !AiOverlayMarks.BarHidden(s_installFolder));
+        return ai.Count == 0 ? under : [.. ai, .. under];
+    }
+#else
+    private static void LoadAiMarks() {
+    }
+
+    private static IReadOnlyList<OverlayElement> WithAi(IntPtr game, IReadOnlyList<OverlayElement> under) => under;
+#endif
+
     private static void Scan() {
         QuestTeamAlerts();
         UltimusAlerts();
+        LoadAiMarks();
         foreach (var (game, notice) in s_notices.ToList()) {
             if (notice.Until < DateTime.UtcNow || !Native.IsWindow(game)) {
                 s_notices.Remove(game);
@@ -1483,7 +1519,7 @@ internal static class OverlayHost {
                 _drawnUltimus = ultimus;
                 _drawnMap = map;
                 _drawnLayout = layout;
-                var picture = OverlayRenderer.Build(design, new OverlayRenderer.Words(Version, Link.ServerLabel), showMine: ShowsMine(design), server: WithNotice(game),
+                var picture = OverlayRenderer.Build(design, new OverlayRenderer.Words(Version, Link.ServerLabel), showMine: ShowsMine(design), server: WithAi(game, WithNotice(game)),
                     window: game.ToInt64());
                 // Laid out on the design's 1280 x 720 terms and drawn bigger or smaller to fit this window.
                 var fit = OverlayDesign.Fit(width / scale, height / scale);

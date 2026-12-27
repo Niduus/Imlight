@@ -13,9 +13,10 @@ using System.Threading.Tasks;
 namespace Imlight.Setup;
 
 /// <summary>
-/// Ahziael's Claude connector (MCP, the Model Context Protocol): Claude talks to it on this PC only (127.0.0.1), over
-/// MCP's "Streamable HTTP" (one JSON-RPC message POSTed to /mcp, one JSON answer back). Claude desktop reaches it through
-/// "Imlight.exe --mcp" (<see cref="ClaudeBridge"/>); Claude Code can use the address directly. Web pages are turned away
+/// Ahziael's AI connector (MCP, the Model Context Protocol): any AI app that speaks MCP talks to it on this PC only
+/// (127.0.0.1), over MCP's "Streamable HTTP" (one JSON-RPC message POSTed to /mcp, one JSON answer back). Apps that start
+/// a program (Claude desktop and most others) reach it through "Imlight.exe --mcp" (<see cref="ClaudeBridge"/>); apps
+/// that take an address (Claude Code and others) use it directly. Web pages are turned away
 /// (a browser always says which page it comes from), so only programs on this PC get in. Off until Server > Ahziael >
 /// Claude turns it on.
 /// </summary>
@@ -27,16 +28,19 @@ internal sealed class ClaudeServer : IDisposable {
     private readonly CancellationTokenSource _stop = new();
     private readonly Func<string, JsonObject, Task<JsonObject>> _call;
     private readonly Action<string> _said;
+    private readonly Action<string>? _connected;
 
     public int Port { get; }
     public string Address => $"http://127.0.0.1:{Port}/mcp";
 
     /// <param name="call">Runs a tool by name with its arguments; returns the MCP tool result.</param>
     /// <param name="said">Hears what Claude did, in words, for the card on the Ahziael tab (kept in memory only).</param>
-    public ClaudeServer(int port, Func<string, JsonObject, Task<JsonObject>> call, Action<string> said) {
+    /// <param name="connected">Hears the name the AI app gives when it connects.</param>
+    public ClaudeServer(int port, Func<string, JsonObject, Task<JsonObject>> call, Action<string> said, Action<string>? connected = null) {
         Port = port;
         _call = call;
         _said = said;
+        _connected = connected;
         _listener = new TcpListener(IPAddress.Loopback, port);
         _listener.Start();
         _ = Task.Run(AcceptLoop);
@@ -193,9 +197,12 @@ internal sealed class ClaudeServer : IDisposable {
 
         try {
             switch (method) {
-                case "initialize":
-                    _said($"Claude connected ({AppLogs.Scrub(message?["params"]?["clientInfo"]?["name"]?.GetValue<string>() ?? "a program")}).");
+                case "initialize": {
+                    var client = AppLogs.Scrub(message?["params"]?["clientInfo"]?["name"]?.GetValue<string>() ?? "an AI app");
+                    _connected?.Invoke(client);
+                    _said($"{client} connected.");
                     return ClaudeTools.Reply(id, ClaudeTools.InitializeResult(message));
+                }
                 case "ping":
                     return ClaudeTools.Reply(id, new JsonObject());
                 case "tools/list":
@@ -207,12 +214,12 @@ internal sealed class ClaudeServer : IDisposable {
                         return ClaudeTools.Fail(id, -32602, "No tool named " + name);
                     }
 
-                    _said(AppLogs.Scrub($"Claude used {name} {args.ToJsonString()}"));
+                    _said(AppLogs.Scrub($"used {name} {ClaudeTools.Short(args)}"));
                     JsonObject result;
                     try {
                         result = await _call(name, (JsonObject) args.DeepClone());
                     } catch (Exception ex) {
-                        AppLogs.Error("Claude's " + name + " failed", ex);
+                        AppLogs.Error("The AI's " + name + " failed", ex);
                         result = ClaudeTools.Text($"{name} failed: {ex.Message}", error: true);
                     }
 
