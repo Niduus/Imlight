@@ -183,13 +183,14 @@ jobs:
           $tag = "${{ steps.version.outputs.tag }}"
           $notes = if ($env:GENERATOR_INPUTS) { "ImlightManager.exe installs this build with its Control Panel. ImlightLauncherSetup.exe installs this build; existing installs update through the launcher." } `
                    else { "ImlightManager.exe installs this build with its Control Panel. Launcher only for this build: attach ImlightServer-win-x64.zip so launchers can update the server." }
-          # What changed since the last release, one line per change: the app's What's New page and window show these.
+          # What changed since the last release: a count, the highlights, then New, Changed and Fixed in groups by area,
+          # one short line a change, with the detail folded away and a hidden block the app's What's New reads.
           # App versions only (v1.2.3): a bot update's tag (bots-v3) is never the previous release.
           $previous = git describe --tags --abbrev=0 --match 'v[0-9]*' --exclude $tag HEAD 2>$null
-          # Each change's note file (docs/release-notes), else its pull request's title; merges no longer hide them.
-          $changes = if ($previous) { @(& ./tools/release-notes.ps1 -From $previous -To HEAD | Where-Object { $_ } | ForEach-Object { "- $_" }) } else { @() }
-          if (-not $changes) { $changes = @("- Small fixes and improvements.") }
-          $notes = "## What's new`n" + ($changes -join "`n") + "`n`n## Downloads`n" + $notes
+          # Each change's note file (docs/release-notes), else its pull request's title (tools/release-notes.ps1).
+          $whatsNew = if ($previous) { @(& ./tools/release-notes.ps1 -From $previous -To HEAD -Format Release) } else { @() }
+          if (-not $whatsNew) { $whatsNew = @("## What's new", "- Small fixes and improvements.") }
+          $notes = ($whatsNew -join "`n") + "`n`n## Downloads`n" + $notes
           # From a file: a long list of notes passed on the command line is too long for Windows (v0.10.858 failed so).
           $notesFile = Join-Path $env:RUNNER_TEMP 'release-notes.md'
           Set-Content -Path $notesFile -Value $notes -Encoding utf8NoBOM

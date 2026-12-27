@@ -118,7 +118,8 @@ jobs:
         run: |
           $tag = "${{ steps.number.outputs.tag }}"
           $from = "${{ steps.changed.outputs.from }}"
-          $changes = if ($from) { @(& ./tools/release-notes.ps1 -From $from -To HEAD | Where-Object { $_ } | ForEach-Object { "- $_" }) } else { @() }
+          # One short line a change ("Fixed: Title"); the full notes come with the next release.
+          $changes = if ($from) { @(& ./tools/release-notes.ps1 -From $from -To HEAD -Format Short | Where-Object { $_ } | ForEach-Object { "- $_" }) } else { @() }
           $line = "${{ inputs.note }}".Trim()
           if ($line) { $changes = @("- $line") + $changes }
           if (-not $changes) { $changes = @("- Server fixes.") }

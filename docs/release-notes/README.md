@@ -1,41 +1,67 @@
 # Release notes
 
-Every change that players or Niduus will notice adds one small file here, named after its branch or topic
-(`side-bar-search-patch-notes.md`). The release writes these into the release's "What's new" list
-(`tools/release-notes.ps1`), and Ahziael's What's New page and pop-up show them: each note as New, Fixed or Changed,
-with a "Show me" button that opens the tab named on its Where line, and its How to test steps.
+Every change that players will notice adds one small file here, named after its branch or topic
+(`bazaar-sell-confirm.md`). The release turns these into its "What's new" list (`tools/release-notes.ps1`), and
+Ahziael's What's New page and pop-up show them.
 
-A change without a file here still shows up, as its pull request's title.
+A change without a file here still shows up, as its pull request's title, under "Everything else".
+
+## What players see
+
+The release page and the What's New pop-up read the same way, biggest first:
+
+1. One line that counts the update, such as "This update has 6 new things, 3 changes and 24 fixes."
+2. **Highlights**: the few changes most players care about.
+3. **New**, **Changed** and **Fixed**, each split into areas (Quests, Battles, Ahziael app…), one short line per change.
+4. The detail of each change, where to find it and how to test it, folded away under "More about each change" on the
+   release page, and behind a "More" button in the pop-up. The What's New page shows it all.
+
+So each note's title has to make sense on its own, as one line in a list.
 
 ## How to write one
 
 One note per change, notes split by an empty line:
 
 ```
-New: Choose what each NPC gives
-A new tab lets you switch on or off every quest, item, recipe, card and spell an NPC hands out.
-Where: Game Rules > What NPCs Give
-Test: Open it, pick Private Stillson, turn off one of his quests, then talk to him in the game.
+Fixed: The Bazaar Sell button sells again
+Area: Shops and items
+Clicking Sell now asks "Are you sure?" and pays the gold, instead of resetting the button.
+Where: Elik's Bazaar in Olde Town, Sell tab
+Test: Pick any gear on the Sell tab, press Sell, answer Yes, and check that your gold went up.
 ```
 
-- The first line starts with `New:`, `Fixed:` or `Changed:`, then a short title in plain words.
-- The next lines say what it does or what was wrong, in plain words a player understands. No code names.
-- `Where:` (optional) is the page and tab, as the side bar shows them, split by `>`. The last part must be a tab's name
-  for the Show me button to appear.
-- `Test:` (optional) is how to try it, in one or two sentences.
-- Never write Niduus's real first name.
+- **Title line**: `New:`, `Fixed:` or `Changed:`, then a short title, 80 characters or fewer. Say what the player gets
+  or what works now ("The Bazaar Sell button sells again"), not what was broken inside.
+- **`Area:`** (needed): one of `Ahziael app`, `AI helpers`, `Game overlay`, `Customs`, `Updates and backups`,
+  `Speed and stability`, `Quests`, `Battles`, `Worlds and travel`, `Shops and items`, `Pets`, `Housing`, `Other`.
+- **What it does** (optional): one or two plain sentences, 300 characters or fewer. What the player sees now. Leave out
+  why it broke, how it was fixed, code, file, setting and pull request names.
+- **`Highlight: yes`** (optional): for one of the few biggest changes of the update. The release shows at most six; with
+  none marked, its first three new things stand in.
+- **`Where:`** (optional): the page and tab, as the side bar shows them, split by `>`. The last part must be a tab's
+  name for the Show me button to appear.
+- **`Test:`** (optional): how to try it, in one or two sentences, 250 characters or fewer.
+- A big change is several notes, each with its own title line. No `#` headings, `-` bullets, numbered steps or
+  `**bold**` in a note.
+- Never write Niduus's real first name, and never quote anyone's messages.
 
-## Keep it simple
+## The check
 
-Niduus, 2026-11-14: the patch notes "seem to become more... cryptic". Each note becomes one line in the release and in
-Ahziael's What's New, so write it to read well as that one line:
+Every pull request runs `Patch notes read well` (`.github/workflows/build-check.yml`), which holds each note file it
+adds or changes to the rules above and points at the line to fix. To run it yourself:
 
-- One change per note. A big change is several notes, each with its own `New:`, `Fixed:` or `Changed:` title line.
-- Two to four plain sentences: what was wrong or what is new, and what happens now. Leave out inner workings, file
-  names, setting names and numbers a player doesn't need.
-- No `#` headings, no `-` bullet lists, no numbered steps, no `**bold**`. Put each note's own `Where:` and `Test:`
-  right under it, not in a block shared by several notes.
-- `Test:` is one or two sentences a player can follow.
+```
+pwsh tools/release-notes.ps1 -Check -From origin/quality-assurance -To HEAD
+pwsh tools/release-notes.ps1 -Check -Files docs/release-notes/my-change.md
+```
+
+To see a release page before it goes out:
+
+```
+pwsh tools/release-notes.ps1 -From v0.10.997 -To HEAD -Format Release
+```
+
+Older notes, written before areas and the check, still read as they did: they are listed under "Everything else".
 
 ## Bot-only changes
 

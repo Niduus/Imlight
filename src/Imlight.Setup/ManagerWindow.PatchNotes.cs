@@ -34,14 +34,33 @@ namespace Imlight.Setup;
 
 /// <summary>
 /// One patch note, read from a release's "What's new" line. Release notes are written as
-/// "New: Title. What it does in plain words | Where: Game Rules › What NPCs Give | Test: how to try it"
-/// (docs/release-notes/README.md); older ones were only a change's title, so their kind is guessed from their words.
+/// "New: Title. What it does in plain words | Where: Game Rules › What NPCs Give | Test: how to try it | Area: Quests | Highlight"
+/// (docs/release-notes/README.md); older ones were only a change's title, so their kind is guessed from their words, and
+/// notes with no area are filed under Other.
 /// </summary>
-internal sealed record PatchNote(Version Version, string Kind, string Title, string Detail, string Where, string Test) {
+internal sealed record PatchNote(Version Version, string Kind, string Title, string Detail, string Where, string Test, string Area = "Other", bool Highlight = false) {
 
     internal const string NEW = "New";
     internal const string FIXED = "Fixed";
     internal const string CHANGED = "Changed";
+    internal const string OTHER = "Other";
+
+    /// <summary>The areas a note is filed under, in the order they are listed (the same list as tools/release-notes.ps1).</summary>
+    internal static readonly string[] Areas = [
+        "Ahziael app", "AI helpers", "Game overlay", "Customs", "Updates and backups", "Speed and stability", "Quests",
+        "Battles", "Worlds and travel", "Shops and items", "Pets", "Housing", OTHER,
+    ];
+
+    /// <summary>Biggest first: highlights, then New, Changed and Fixed, each by area.</summary>
+    internal static IEnumerable<PatchNote> InOrder(IEnumerable<PatchNote> notes) => notes
+        .OrderBy(n => n.Highlight ? 0 : 1)
+        .ThenBy(n => KindRank(n.Kind))
+        .ThenBy(n => Array.IndexOf(Areas, n.Area));
+
+    internal static int KindRank(string kind) => kind == NEW ? 0 : kind == CHANGED ? 1 : 2;
+
+    /// <summary>How an area is headed in a list ("Other" reads as "Everything else").</summary>
+    internal static string AreaLabel(string area) => area == OTHER ? "Everything else" : area;
 
     private static readonly Regex s_kind = new(@"^\**\s*(New|Fixed|Fix|Changed|Change)\s*:\s*\**\s*", RegexOptions.IgnoreCase | RegexOptions.Compiled);
     private static readonly Regex s_fixWords = new(@"\b(fix|fixes|fixed|repair|repaired|no longer|stuck|broken|crash|crashed|wrong|missing|instead of|invisible wall|glitch|bug|freeze|froze|frozen|did nothing|didn't|doesn't|not working|lost|hang|hung)\b", RegexOptions.IgnoreCase | RegexOptions.Compiled);
@@ -71,8 +90,17 @@ internal sealed record PatchNote(Version Version, string Kind, string Title, str
 
         var where = "";
         var test = "";
+        var area = OTHER;
+        var highlight = false;
         foreach (var part in parts.Skip(1).Select(p => p.Trim())) {
-            if (part.StartsWith("Where:", StringComparison.OrdinalIgnoreCase)) {
+            if (part.StartsWith("Area:", StringComparison.OrdinalIgnoreCase)) {
+                var named = part[5..].Trim();
+                area = Areas.FirstOrDefault(a => a.Equals(named, StringComparison.OrdinalIgnoreCase)) ?? OTHER;
+            }
+            else if (part.Equals("Highlight", StringComparison.OrdinalIgnoreCase)) {
+                highlight = true;
+            }
+            else if (part.StartsWith("Where:", StringComparison.OrdinalIgnoreCase)) {
                 where = part[6..].Trim().Replace(" > ", "  ›  ", StringComparison.Ordinal).Replace(" › ", "  ›  ", StringComparison.Ordinal);
             }
             else if (part.StartsWith("Test:", StringComparison.OrdinalIgnoreCase)) {
@@ -86,7 +114,7 @@ internal sealed record PatchNote(Version Version, string Kind, string Title, str
             }
         }
 
-        return new PatchNote(version, kind, title.TrimEnd('.'), detail, where, test);
+        return new PatchNote(version, kind, title.TrimEnd('.'), detail, where, test, area, highlight);
     }
 
     /// <summary>The tab its Where line names (the last part of "Game Rules › What NPCs Give"), if there is one.</summary>
@@ -315,6 +343,14 @@ internal sealed partial class ManagerWindow {
 
         var note = row.Note;
         var body = new StackPanel { Spacing = 3 };
+        // Its area and whether it is a highlight, above the title (older notes have neither).
+        var label = string.Join("  ·  ", new[] { note.Highlight ? "★ HIGHLIGHT" : "", note.Area == PatchNote.OTHER ? "" : note.Area.ToUpperInvariant() }.Where(l => l.Length > 0));
+        if (label.Length > 0) {
+            body.Children.Add(new TextBlock {
+                Text = label, FontSize = 11, FontWeight = FontWeight.Bold, Foreground = note.Highlight ? ManagerTheme.Brush(ManagerTheme.ACCENT_LIGHT) : MUTED,
+            });
+        }
+
         body.Children.Add(new TextBlock { Text = note.Title, FontSize = 14.5, FontWeight = FontWeight.SemiBold, TextWrapping = TextWrapping.Wrap });
         if (note.Detail.Length > 0) {
             body.Children.Add(new TextBlock { Text = note.Detail, Foreground = ManagerTheme.Brush(ManagerTheme.TEXT_SOFT), TextWrapping = TextWrapping.Wrap });
@@ -473,8 +509,8 @@ internal sealed partial class ManagerWindow {
         var count = 0;
         foreach (var (version, notes) in releases) {
             var whole = query.Length > 0 && version.ToString().StartsWith(query, StringComparison.Ordinal);
-            var matched = notes.Where(n => (_notesKind == "All" || n.Kind == _notesKind)
-                                           && (query.Length == 0 || whole || SearchText.Matches($"{n.Title} {n.Detail} {n.Where} {n.Test}", query))).ToList();
+            var matched = PatchNote.InOrder(notes.Where(n => (_notesKind == "All" || n.Kind == _notesKind)
+                                           && (query.Length == 0 || whole || SearchText.Matches($"{n.Title} {n.Detail} {n.Where} {n.Test} {n.Area}", query)))).ToList();
             if (matched.Count == 0) {
                 continue;
             }
