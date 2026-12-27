@@ -21,6 +21,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 using Avalonia;
+using Avalonia.Automation;
 using Avalonia.Controls;
 using Avalonia.Controls.Primitives;
 using Avalonia.Input;
@@ -280,71 +281,158 @@ internal sealed partial class ManagerWindow {
         // The empty search lists the pages (and with Look in, everything of that kind) from the start.
         Dispatcher.UIThread.Post(() => _ = Guard(RenderHomeSearchAsync), DispatcherPriority.Background);
 
-        var hero = new Border {
-            Background = ManagerTheme.Gradient(60), BorderBrush = ManagerTheme.Brush(ManagerTheme.ACCENT_LIGHT, 110), BorderThickness = new Thickness(1),
-            Effect = ManagerTheme.Glow(ManagerTheme.ACCENT, 30, 0.45),
-            CornerRadius = new CornerRadius(ManagerTheme.RADIUS), Padding = new Thickness(26, 22),
-            Child = new DockPanel {
-                Children = {
-                    WithDock(new Border {
-                        Margin = new Thickness(0, 0, 20, 0), VerticalAlignment = VerticalAlignment.Top,
-                        Child = ManagerTheme.Tile("sparkle", ManagerTheme.Gradient(), 64),
-                    }, Dock.Left),
-                    new StackPanel {
-                        Spacing = 8,
-                        Children = {
-                            new TextBlock { Text = $"Welcome to {Edition.NAME}", FontSize = 28, FontWeight = FontWeight.Bold },
-                            new TextBlock {
-                                Text = "Your own Wizard101 server, all in one place. Pick a page from the list on the left, or search for anything (Ctrl+K).",
-                                Foreground = ManagerTheme.Brush(ManagerTheme.TEXT_SOFT), TextWrapping = TextWrapping.Wrap,
-                            },
-                            _homeStatus,
-                            new WrapPanel {
-                                Margin = new Thickness(0, 6, 0, 0),
-                                Children = {
-                                    Spaced(_homePlay), Spaced(_homeStart), Spaced(_homeStop),
+        var wordmark = ManagerTheme.BrandWordmark(Edition.NAME, 21);
+        wordmark.HorizontalAlignment = HorizontalAlignment.Left;
+        var hearth = ManagerTheme.Folio(new StackPanel {
+            Spacing = 14,
+            Children = {
+                new DockPanel {
+                    Children = {
+                        WithDock(new Border {
+                            Margin = new Thickness(0, 0, 14, 0), VerticalAlignment = VerticalAlignment.Center,
+                            Child = ManagerTheme.BrandEmblem(46),
+                        }, Dock.Left),
+                        new StackPanel {
+                            VerticalAlignment = VerticalAlignment.Center, Spacing = 4,
+                            Children = {
+                                new StackPanel {
+                                    Orientation = Orientation.Horizontal, Spacing = 10, VerticalAlignment = VerticalAlignment.Center,
+                                    Children = {
+                                        wordmark,
+                                        new TextBlock {
+                                            Text = "Spiral Workbench",
+                                            FontFamily = ManagerTheme.SERIF,
+                                            FontSize = 13.5,
+                                            Foreground = ManagerTheme.Brush(ManagerTheme.GOLD_LIGHT),
+                                            VerticalAlignment = VerticalAlignment.Bottom,
+                                            Margin = new Thickness(0, 0, 0, 1),
+                                        },
+                                    },
                                 },
+                                _homeStatus,
                             },
                         },
                     },
                 },
+                new WrapPanel {
+                    VerticalAlignment = VerticalAlignment.Center,
+                    Children = {
+                        Spaced(_homePlay), Spaced(_homeStart), Spaced(_homeStop),
+                    },
+                },
+                ManagerTheme.BrandStarRule(12),
+                new TextBlock {
+                    Text = "Select any realm on the left spine to open its chapter index, or press Ctrl+K to jump straight to any spell, setting, command, or zone.",
+                    FontSize = ManagerTheme.FONT_SMALL,
+                    Foreground = ManagerTheme.MUTED_BRUSH,
+                    TextWrapping = TextWrapping.Wrap,
+                },
+            },
+        }, topAccent: ManagerTheme.GOLD, padding: new Thickness(22, 18));
+
+        var realmStrip = new WrapPanel { Margin = new Thickness(0, 2, 0, 0) };
+        foreach (var group in s_groups) {
+            var g = group;
+            var realmBtn = new Button {
+                Classes = { "ui" },
+                Margin = new Thickness(0, 0, 8, 8),
+                Padding = new Thickness(12, 7),
+                Content = new StackPanel {
+                    Orientation = Orientation.Horizontal, Spacing = 8, VerticalAlignment = VerticalAlignment.Center,
+                    Children = {
+                        ManagerTheme.Icon(g.Icon, 14, ManagerTheme.Brush(ManagerTheme.GOLD)),
+                        new TextBlock { Text = g.Name, FontWeight = FontWeight.SemiBold, VerticalAlignment = VerticalAlignment.Center },
+                    },
+                },
+            };
+            ToolTip.SetTip(realmBtn, $"{g.Name}: {g.Line}");
+            realmBtn.Click += (_, _) => {
+                if (g.Tabs.Length > 0) {
+                    SelectTab(g.Tabs[0]);
+                }
+            };
+            realmStrip.Children.Add(realmBtn);
+        }
+
+        var searchFolio = Fold("search", HOME, "Spiral Index & Quick Search",
+            "Search every page, setting, command, item, spell, creature, zone, and quest.",
+            realmStrip,
+            _homeSearch,
+            SearchFilters(SearchFilter("Look in", _homeLookIn), SearchFilter("How many of each", _homeHowMany)),
+            _homeResults);
+
+        var mainColumn = new StackPanel {
+            Spacing = ManagerTheme.GAP,
+            Children = {
+                hearth,
+                searchFolio,
             },
         };
 
-        var cards = new List<Control> {
-            hero,
-            HomeGameFilesNotice(),
-            HomeWhosOnline(),
-            HomeLostItems(),
-            HomeCreateOnLogin(),
-            HomeWhatsNew(),
-            Fold("search", HOME, "Search everything",
-                "Every page, setting, command, item, spell, creature, zone and quest at once.",
-                _homeSearch,
-                SearchFilters(SearchFilter("Look in", _homeLookIn), SearchFilter("How many of each", _homeHowMany)),
-                _homeResults),
+        var telemetryRail = new StackPanel {
+            Spacing = ManagerTheme.GAP,
+            Children = {
+                HomeGameFilesNotice(),
+                HomeWhosOnline(),
+                HomeLostItems(),
+                HomeCreateOnLogin(),
+                HomeWhatsNew(),
+            },
         };
-        foreach (var group in s_groups) {
-            var tiles = new WrapPanel();
-            foreach (var name in group.Tabs) {
-                tiles.Children.Add(PageTile(name));
-            }
 
-            cards.Add(Fold(group.Icon, group.Name, group.Name, group.About, tiles));
+        var splitGrid = new Grid {
+            ColumnDefinitions = new ColumnDefinitions("1.65*,18,1*"),
+            RowDefinitions = new RowDefinitions("Auto,Auto"),
+            MaxWidth = ManagerTheme.WIDE_PAGE_MAX_WIDTH,
+            HorizontalAlignment = HorizontalAlignment.Stretch,
+            Margin = new Thickness(24, 20, 24, 32),
+        };
+        Grid.SetColumn(mainColumn, 0);
+        Grid.SetRow(mainColumn, 0);
+        Grid.SetColumn(telemetryRail, 2);
+        Grid.SetRow(telemetryRail, 0);
+        splitGrid.Children.Add(mainColumn);
+        splitGrid.Children.Add(telemetryRail);
+
+        void ApplyHomeSplit(double width) {
+            var stacked = width > 0 && width < 980;
+            if (stacked) {
+                splitGrid.ColumnDefinitions = new ColumnDefinitions("*");
+                Grid.SetColumn(mainColumn, 0);
+                Grid.SetRow(mainColumn, 0);
+                Grid.SetColumn(telemetryRail, 0);
+                Grid.SetRow(telemetryRail, 1);
+                telemetryRail.Margin = new Thickness(0, ManagerTheme.GAP, 0, 0);
+            }
+            else {
+                splitGrid.ColumnDefinitions = new ColumnDefinitions("1.65*,18,1*");
+                Grid.SetColumn(mainColumn, 0);
+                Grid.SetRow(mainColumn, 0);
+                Grid.SetColumn(telemetryRail, 2);
+                Grid.SetRow(telemetryRail, 0);
+                telemetryRail.Margin = new Thickness(0);
+            }
         }
 
-        return Page([.. cards]);
+        ApplyHomeSplit(Width);
+        SizeChanged += (_, e) => ApplyHomeSplit(e.NewSize.Width);
+
+        return new ScrollViewer {
+            HorizontalScrollBarVisibility = ScrollBarVisibility.Disabled,
+            VerticalScrollBarVisibility = ScrollBarVisibility.Auto,
+            Content = splitGrid,
+        };
     }
 
     /// <summary>A tab as a button on Home: its icon, name and what it is for. It opens the tab.</summary>
     private Button PageTile(string name) {
         var (icon, line) = s_tabs[name];
         var tile = new Button {
-            Classes = { "ui" }, Width = 288, Margin = new Thickness(0, 0, 10, 10), Padding = new Thickness(12, 10),
+            Classes = { "ui" }, Width = 284, Margin = new Thickness(0, 0, 10, 10), Padding = new Thickness(12, 9),
             HorizontalContentAlignment = HorizontalAlignment.Left,
             Content = new DockPanel {
                 Children = {
-                    WithDock(new Border { Margin = new Thickness(0, 0, 12, 0), VerticalAlignment = VerticalAlignment.Top, Child = ManagerTheme.Tile(icon, ManagerTheme.Accent(name), 36) }, Dock.Left),
+                    WithDock(new Border { Margin = new Thickness(0, 0, 10, 0), VerticalAlignment = VerticalAlignment.Top, Child = ManagerTheme.Tile(icon, ManagerTheme.Accent(name), 28) }, Dock.Left),
                     new StackPanel {
                         Spacing = 2,
                         Children = {
@@ -616,6 +704,7 @@ internal sealed partial class ManagerWindow {
             Classes = { "clear" }, Content = ManagerTheme.Icon("close", 12, MUTED), Focusable = false,
             IsVisible = !string.IsNullOrEmpty(box.Text),
         };
+        AutomationProperties.SetName(clear, "Clear search");
         ToolTip.SetTip(clear, "Clear the search (Esc)");
         clear.Click += (_, _) => {
             box.Text = "";

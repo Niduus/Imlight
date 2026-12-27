@@ -88,15 +88,20 @@ internal sealed partial class ManagerWindow {
         };
         private readonly Button _previous = new() { Classes = { "ui" }, Content = "‹ Previous" };
         private readonly Button _next = new() { Classes = { "ui" }, Content = "Next ›" };
+        private readonly Border _shade;
+        private readonly Border _panel;
 
         internal DetailsPopup(string title, Control details, Action close, Action<int> step) {
             _title.Text = title;
             IsVisible = false;
             Focusable = true;
-            var shade = new Border { Background = new Avalonia.Media.SolidColorBrush(Avalonia.Media.Color.FromArgb(170, 5, 6, 13)) };
+            _shade = new Border { Background = ManagerTheme.Brush(Avalonia.Media.Color.FromRgb(6, 7, 12), 185) };
             // A click beside the panel closes it, as Esc does.
-            shade.PointerPressed += (_, _) => close();
+            _shade.PointerPressed += (_, _) => close();
             var closeButton = new Button { Classes = { "ui" }, Padding = new Thickness(10, 4), Content = ManagerTheme.TextIcon("close", 14) };
+            Avalonia.Automation.AutomationProperties.SetName(closeButton, "Close details");
+            Avalonia.Automation.AutomationProperties.SetName(_previous, "Previous item");
+            Avalonia.Automation.AutomationProperties.SetName(_next, "Next item");
             ToolTip.SetTip(closeButton, "Close (Esc)");
             closeButton.Click += (_, _) => close();
             ToolTip.SetTip(_previous, "The one before it in the list (Left arrow)");
@@ -104,12 +109,13 @@ internal sealed partial class ManagerWindow {
             _previous.Click += (_, _) => step(-1);
             _next.Click += (_, _) => step(1);
             details.Margin = new Thickness(0);
-            var panel = new Border {
+            _panel = new Border {
                 MaxWidth = 960, Margin = new Thickness(40, 28), Padding = new Thickness(22, 18),
                 HorizontalAlignment = Avalonia.Layout.HorizontalAlignment.Center, VerticalAlignment = Avalonia.Layout.VerticalAlignment.Center,
-                Background = new Avalonia.Media.SolidColorBrush(Avalonia.Media.Color.FromArgb(244, 24, 26, 46)),
-                BorderBrush = ManagerTheme.Brush(ManagerTheme.ACCENT_LIGHT, 110), BorderThickness = new Thickness(1),
-                CornerRadius = new CornerRadius(18), Effect = ManagerTheme.Glow(Avalonia.Media.Colors.Black, 60, 0.7),
+                Background = ManagerTheme.SURFACE_BRUSH,
+                BorderBrush = ManagerTheme.Brush(ManagerTheme.LINE_STRONG), BorderThickness = new Thickness(1),
+                CornerRadius = new CornerRadius(ManagerTheme.RADIUS),
+                BoxShadow = new Avalonia.Media.BoxShadows(new Avalonia.Media.BoxShadow { Blur = 44, OffsetY = 16, Color = Avalonia.Media.Color.FromArgb(145, 0, 0, 0) }),
                 Child = new DockPanel {
                     Children = {
                         WithDock(new DockPanel {
@@ -126,8 +132,8 @@ internal sealed partial class ManagerWindow {
                     },
                 },
             };
-            Children.Add(shade);
-            Children.Add(panel);
+            Children.Add(_shade);
+            Children.Add(_panel);
             KeyDown += (_, e) => {
                 switch (e.Key) {
                     case Avalonia.Input.Key.Escape: close(); break;
@@ -153,6 +159,7 @@ internal sealed partial class ManagerWindow {
             _previous.IsEnabled = hasPrevious;
             _next.IsEnabled = hasNext;
             if (opening) {
+                ManagerMotion.AnimateModalEntrance(_panel, _shade);
                 Avalonia.Threading.Dispatcher.UIThread.Post(() => Focus(), Avalonia.Threading.DispatcherPriority.Background);
             }
         }

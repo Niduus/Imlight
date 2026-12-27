@@ -1,0 +1,56 @@
+using System;
+using System.Reflection;
+using Avalonia;
+using Avalonia.Controls;
+using Avalonia.Headless;
+using Avalonia.Input;
+using Avalonia.Media;
+using Avalonia.Media.Imaging;
+using Avalonia.Themes.Fluent;
+using Avalonia.Threading;
+using System.Runtime.InteropServices;
+using System.IO;
+
+AppBuilder.Configure<VerifyApp>().UseSkia().UseHeadless(new AvaloniaHeadlessPlatformOptions{UseHeadlessDrawing=false}).SetupWithoutStarting();
+var asm=Assembly.Load("ImlightManager");
+const BindingFlags flags=BindingFlags.Public|BindingFlags.NonPublic|BindingFlags.Instance|BindingFlags.Static;
+Type T(string name)=>asm.GetType("Imlight.Setup."+name,true)!;
+object New(string name,params object[] args)=>Activator.CreateInstance(T(name),BindingFlags.Public|BindingFlags.NonPublic|BindingFlags.Instance,null,args,null)!;
+object? Call(object obj,string name,params object[] args)=>obj.GetType().GetMethod(name,flags)!.Invoke(obj,args);
+object? Prop(object obj,string name)=>obj.GetType().GetProperty(name,flags)!.GetValue(obj);
+void Assert(bool b,string s){if(!b)throw new Exception(s); Console.WriteLine("PASS "+s);}
+void Pump(){Dispatcher.UIThread.RunJobs();}
+var bus=New("ObservatoryEventBus");
+var backdrop=(Control)New("AstralBackdropControl");
+Call(backdrop,"AttachEventBus",bus,false);
+var overlay=(Control)New("ObservatoryEchoOverlay",bus);
+var toggle=new CheckBox{Content="Test",Width=110,Height=44,HorizontalAlignment=Avalonia.Layout.HorizontalAlignment.Left,VerticalAlignment=Avalonia.Layout.VerticalAlignment.Top};
+var window=new Window{Width=760,Height=480,Content=new Panel{Children={backdrop,toggle,overlay}}};
+var coordinator=New("ObservatoryInteractionCoordinator",window,bus);
+window.Show(); Pump(); Avalonia.Threading.Dispatcher.UIThread.RunJobs(); window.CaptureRenderedFrame()?.Dispose(); Console.WriteLine("Toggle bounds "+toggle.Bounds);
+var tmp=Path.Combine(Path.GetTempPath(),"observatory-ui-verify-"+Guid.NewGuid());
+Directory.CreateDirectory(tmp);
+T("ManagerMotion").GetMethod("SetUserReducedMotion",flags)!.Invoke(null,new object[]{tmp,false});
+Call(backdrop,"SetMovingEnabled",true); Call(backdrop,"SetWindowFocusStateForTests",true,false);
+Call(bus,"SetManualClockForTests",10.0);
+var realm=Enum.Parse(T("ObservatoryRealm"),"Quests");
+Call(bus,"SetRealm",realm);
+Assert(Prop(bus,"CurrentRealm")!.Equals(realm),"realm changes");
+Call(bus,"SetSearchAperture",true);
+Assert((bool)Prop(bus,"SearchApertureActive")!,"search aperture state");
+Assert((long)Prop(bus,"TotalEmittedCount")!>=2,"visual impulses emitted");
+Call(bus,"AdvanceManualClockForTests",99.0);
+Assert(!(bool)Call(bus,"HasActiveImpulses",1000.0)!,"visual impulses expire");
+var n=(long)Prop(coordinator,"ToggleFeedbackCount")!;
+toggle.IsChecked=true; Pump();
+Assert((long)Prop(coordinator,"ToggleFeedbackCount")! == n,"programmatic toggle silent");
+toggle.IsChecked=false; Pump();
+window.MouseDown(new Point(15,22),MouseButton.Left); window.MouseUp(new Point(15,22),MouseButton.Left); Pump();
+Console.WriteLine("Mouse checked="+toggle.IsChecked+" feedback="+Prop(coordinator,"ToggleFeedbackCount")); Assert(toggle.IsChecked == true && (long)Prop(coordinator,"ToggleFeedbackCount")! == n+1,"genuine mouse toggle emits one visual impulse");
+toggle.Focus(); window.KeyPress(Key.Space,RawInputModifiers.None); window.KeyRelease(Key.Space,RawInputModifiers.None); Pump();
+Assert(toggle.IsChecked == false && (long)Prop(coordinator,"ToggleFeedbackCount")! == n+2,"genuine keyboard toggle emits one visual impulse");
+Call(backdrop,"SetMovingEnabled",false); Assert(!(bool)Prop(backdrop,"IsMotionActive")!,"disabled motion stops timer");
+Call(backdrop,"DisposeResources"); Call(overlay,"DisposeResources"); ((IDisposable)coordinator).Dispose();window.Close();
+Directory.Delete(tmp, true);
+Console.WriteLine("UI-only visual/interaction controls complete.");
+class VerifyApp:Application{public override void Initialize(){Styles.Add(new FluentTheme());}}

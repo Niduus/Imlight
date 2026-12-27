@@ -16,9 +16,11 @@
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
 
+using System;
 using System.Collections.Generic;
 using System.Globalization;
 using Avalonia;
+using Avalonia.Animation;
 using Avalonia.Controls;
 using Avalonia.Controls.Presenters;
 using Avalonia.Controls.Primitives;
@@ -26,6 +28,7 @@ using Avalonia.Controls.Shapes;
 using Avalonia.Data;
 using Avalonia.Layout;
 using Avalonia.Media;
+using Avalonia.Media.Transformation;
 using Avalonia.Styling;
 
 namespace Imlight.Setup;
@@ -41,37 +44,48 @@ internal static class ManagerTheme {
     // Colours
     // ---------------------------------------------------------------------
 
-    // Ahziael's look: deep night blues with a violet edge.
-    internal static readonly Color BACKGROUND = Color.FromRgb(16, 18, 27);
-    internal static readonly Color SIDEBAR = Color.FromRgb(11, 13, 20);
-    internal static readonly Color SURFACE = Color.FromRgb(24, 27, 39);
-    internal static readonly Color SURFACE_HIGH = Color.FromRgb(33, 37, 53);
-    internal static readonly Color SURFACE_HOVER = Color.FromRgb(43, 48, 67);
-    internal static readonly Color FIELD = Color.FromRgb(13, 15, 23);
-    internal static readonly Color LINE = Color.FromRgb(39, 44, 62);
-    internal static readonly Color LINE_STRONG = Color.FromRgb(57, 63, 87);
-    internal static readonly Color TEXT = Color.FromRgb(234, 236, 245);
-    internal static readonly Color TEXT_SOFT = Color.FromRgb(180, 186, 205);
-    internal static readonly Color MUTED = Color.FromRgb(140, 148, 172);
+    // Spiral Atlas & Arcane Scriptorium palette: nocturnal midnight slate-teal, burnished brass, and aether jade.
+    internal static readonly Color BACKGROUND = Color.FromRgb(10, 14, 20);
+    internal static readonly Color SIDEBAR = Color.FromRgb(15, 20, 29);
+    internal static readonly Color DRAWER = Color.FromRgb(17, 23, 34);
+    internal static readonly Color SURFACE = Color.FromRgb(20, 27, 39);
+    internal static readonly Color SURFACE_HIGH = Color.FromRgb(27, 36, 52);
+    internal static readonly Color SURFACE_HOVER = Color.FromRgb(35, 46, 66);
+    internal static readonly Color FIELD = Color.FromRgb(8, 11, 16);
+    internal static readonly Color LINE = Color.FromRgb(37, 48, 68);
+    internal static readonly Color LINE_STRONG = Color.FromRgb(54, 70, 99);
+    internal static readonly Color TEXT = Color.FromRgb(242, 239, 230);
+    internal static readonly Color TEXT_SOFT = Color.FromRgb(184, 192, 206);
+    internal static readonly Color MUTED = Color.FromRgb(131, 143, 164);
 
-    /// <summary>The colour of primary buttons, ticks and the selected tab.</summary>
-    internal static readonly Color ACCENT = Color.FromRgb(118, 100, 245);
-    internal static readonly Color ACCENT_LIGHT = Color.FromRgb(144, 128, 250);
-    internal static readonly Color ACCENT_DARK = Color.FromRgb(94, 76, 212);
+    /// <summary>Astral Amethyst: preserved intentionally for the official emblem and focused highlights.</summary>
+    internal static readonly Color ACCENT = Color.FromRgb(158, 123, 255);
+    internal static readonly Color ACCENT_LIGHT = Color.FromRgb(185, 158, 255);
+    internal static readonly Color ACCENT_DARK = Color.FromRgb(104, 71, 224);
 
     /// <summary>The second colour of Ahziael's name and banners, which fade from the accent into it.</summary>
-    internal static readonly Color ACCENT_GLOW = Color.FromRgb(70, 170, 245);
+    internal static readonly Color ACCENT_GLOW = Color.FromRgb(229, 181, 92);
 
-    internal static readonly Color GOOD = Color.FromRgb(46, 170, 98);
-    internal static readonly Color WARN = Color.FromRgb(221, 156, 44);
-    internal static readonly Color BAD = Color.FromRgb(224, 80, 68);
-    internal static readonly Color BAD_TEXT = Color.FromRgb(255, 150, 140);
+    internal static readonly Color ORCHID = Color.FromRgb(181, 128, 242);
+    internal static readonly Color GOLD = Color.FromRgb(229, 181, 92);
+    internal static readonly Color GOLD_LIGHT = Color.FromRgb(247, 215, 140);
+    internal static readonly Color GOLD_DARK = Color.FromRgb(168, 124, 50);
+    internal static readonly Color GOLD_INK = Color.FromRgb(20, 16, 8);
+
+    internal static readonly Color JADE = Color.FromRgb(76, 201, 176);
+    internal static readonly Color JADE_LIGHT = Color.FromRgb(126, 224, 204);
+    internal static readonly Color JADE_DARK = Color.FromRgb(43, 138, 120);
+
+    internal static readonly Color GOOD = JADE;
+    internal static readonly Color WARN = Color.FromRgb(226, 162, 66);
+    internal static readonly Color BAD = Color.FromRgb(223, 94, 94);
+    internal static readonly Color BAD_TEXT = Color.FromRgb(255, 176, 176);
 
     /// <summary>What the code does, in braces after a spell's own words: bright and full strength so it reads well.</summary>
-    internal static readonly Color CODE_TEXT = Color.FromRgb(120, 205, 255);
+    internal static readonly Color CODE_TEXT = Color.FromRgb(138, 204, 255);
 
-    internal static readonly Color LOG_BACK = Color.FromRgb(13, 16, 21);
-    internal static readonly Color LOG_TEXT = Color.FromRgb(216, 222, 233);
+    internal static readonly Color LOG_BACK = Color.FromRgb(8, 11, 16);
+    internal static readonly Color LOG_TEXT = Color.FromRgb(220, 226, 236);
 
     // The three kinds of block (Scratch-like: When, If, Do) and their darker edges.
     internal static readonly Color BLOCK_WHEN = Color.FromRgb(224, 163, 35);
@@ -186,14 +200,18 @@ internal static class ManagerTheme {
     internal static IBrush Brush(Color color, byte alpha = 255) => new SolidColorBrush(Color.FromArgb(alpha, color.R, color.G, color.B));
 
     internal static readonly IBrush BACKGROUND_BRUSH = Brush(BACKGROUND);
+    internal static readonly IBrush SIDEBAR_BRUSH = Brush(SIDEBAR, 208);
+    internal static readonly IBrush DRAWER_BRUSH = Brush(DRAWER, 188);
+    internal static readonly IBrush FOLIO_BRUSH = Brush(SURFACE, 174);
+    internal static readonly IBrush BRASS_HAIRLINE = Brush(GOLD, 128);
 
     // Glass and glow: the panels are see-through white over the window's slowly drifting colours
     // (ManagerWindow.Glass.cs), so the colours glow through them. Pop-ups keep solid colours.
     internal static IBrush Glass(byte alpha) => Brush(Colors.White, alpha);
 
-    internal static readonly IBrush SURFACE_BRUSH = Glass(13);
-    internal static readonly IBrush SURFACE_HIGH_BRUSH = Glass(19);
-    internal static readonly IBrush LINE_BRUSH = Glass(30);
+    internal static readonly IBrush SURFACE_BRUSH = Brush(SURFACE, 184);
+    internal static readonly IBrush SURFACE_HIGH_BRUSH = Brush(SURFACE_HIGH, 198);
+    internal static readonly IBrush LINE_BRUSH = Brush(LINE, 210);
     internal static readonly IBrush TEXT_BRUSH = Brush(TEXT);
     internal static readonly IBrush MUTED_BRUSH = Brush(MUTED);
 
@@ -202,16 +220,17 @@ internal static class ManagerTheme {
     // ---------------------------------------------------------------------
 
     internal static readonly FontFamily MONO = new("Cascadia Mono, Consolas, Menlo, DejaVu Sans Mono, monospace");
+    internal static readonly FontFamily SERIF = new("Georgia, Cambria, Palatino Linotype, Times New Roman, serif");
 
     internal const double FONT_APP = 19;
     internal const double FONT_PAGE = 24;
-    internal const double FONT_SECTION = 17;
+    internal const double FONT_SECTION = 16;
     internal const double FONT_HEADING = 15;
     internal const double FONT_BODY = 14;
     internal const double FONT_SMALL = 12;
 
-    internal const double RADIUS = 14;
-    internal const double RADIUS_SMALL = 8;
+    internal const double RADIUS = 6;
+    internal const double RADIUS_SMALL = 5;
     internal const double RADIUS_PILL = 999;
 
     internal const double GAP = 14;
@@ -403,11 +422,214 @@ internal static class ManagerTheme {
     private static Control Boxed(Path path, double size)
         => new Viewbox { Width = size, Height = size, Child = new Canvas { Width = 24, Height = 24, Children = { path } } };
 
-    /// <summary>An icon on a rounded tile of its colour, as the blocks and section headers show them.</summary>
-    internal static Border Tile(string name, IBrush background, double size = 34) => new() {
-        Width = size, Height = size, CornerRadius = new CornerRadius(size / 3.5), Background = background,
-        Child = new Border { Padding = new Thickness(size * 0.2), Child = Icon(name, size * 0.6, Brushes.White) },
+    /// <summary>An icon medallion: dark slate well with a subtle rim instead of loud rainbow squares.</summary>
+    internal static Border Tile(string name, IBrush background, double size = 34) {
+        var tint = (background as ISolidColorBrush)?.Color ?? GOLD;
+        var iconBrush = Brush(Mix(tint, TEXT, 0.35));
+        return new Border {
+            Width = size, Height = size, CornerRadius = new CornerRadius(Math.Max(5, size / 5.0)),
+            Background = Brush(SURFACE_HIGH, 210),
+            BorderBrush = Brush(Mix(LINE_STRONG, tint, 0.32), 185),
+            BorderThickness = new Thickness(1),
+            Child = new Border { Padding = new Thickness(size * 0.2), Child = Icon(name, size * 0.56, iconBrush) },
+        };
+    }
+
+    /// <summary>An engraved folio container with a subtle brass top-edge accent rule.</summary>
+    internal static Border Folio(Control content, Color? topAccent = null, Thickness? padding = null) {
+        var accent = topAccent ?? GOLD;
+        var rule = new Border {
+            Height = 2,
+            Background = new LinearGradientBrush {
+                StartPoint = new RelativePoint(0, 0, RelativeUnit.Relative),
+                EndPoint = new RelativePoint(1, 0, RelativeUnit.Relative),
+                GradientStops = {
+                    new GradientStop(Color.FromArgb(165, accent.R, accent.G, accent.B), 0),
+                    new GradientStop(Color.FromArgb(40, accent.R, accent.G, accent.B), 0.45),
+                    new GradientStop(Color.FromArgb(0, accent.R, accent.G, accent.B), 1),
+                },
+            },
+        };
+        var body = new Border {
+            Padding = padding ?? new Thickness(18, 14),
+            Child = content,
+        };
+        return new Border {
+            Background = FOLIO_BRUSH,
+            BorderBrush = LINE_BRUSH,
+            BorderThickness = new Thickness(1),
+            CornerRadius = new CornerRadius(RADIUS),
+            ClipToBounds = true,
+            Child = new DockPanel {
+                Children = {
+                    Docked(rule, Dock.Top),
+                    body,
+                },
+            },
+        };
+    }
+
+    private const string LOGO_HALO_ARC = "M188.30 88.32 A78.00 78.00 0 1 1 141.68 41.70";
+    private const string LOGO_MAIN_STAR = "M115.00 45.00 L119.21 104.84 L139.04 90.96 L125.16 110.79 L185.00 115.00 L125.16 119.21 L139.04 139.04 L119.21 125.16 L115.00 185.00 L110.79 125.16 L90.96 139.04 L104.84 119.21 L45.00 115.00 L104.84 110.79 L90.96 90.96 L110.79 104.84 Z";
+    private const string LOGO_SMALL_STAR = "M170.15 42.85 L171.38 56.89 L175.10 54.90 L173.11 58.62 L187.15 59.85 L173.11 61.07 L175.10 64.80 L171.38 62.80 L170.15 76.85 L168.93 62.80 L165.20 64.80 L167.20 61.07 L153.15 59.85 L167.20 58.62 L165.20 54.90 L168.93 56.89 Z";
+    private const string LOGO_RULE_STAR = "M11 0 L11.84 8.97 L14.53 7.46 L13.03 10.16 L22 11 L13.03 11.84 L14.53 14.54 L11.84 13.03 L11 22 L10.16 13.03 L7.46 14.54 L8.97 11.84 L0 11 L8.97 10.16 L7.46 7.46 L10.16 8.97 Z";
+    private const string LOGO_WORDMARK = "M269.648 74.36 306.272 154.328H286.112L262.816 95.976ZM245.568 146.824Q244.672 149.064 245.232 150.632Q245.792 152.2 247.136 153.04Q248.48 153.88 249.824 153.88H250.832V155.0H226.864V153.88Q226.864 153.88 227.368 153.88Q227.872 153.88 227.872 153.88Q230.448 153.88 233.192 152.256Q235.936 150.632 237.728 146.824ZM269.648 74.36 270.096 88.024 242.32 154.664H234.144L263.152 89.032Q263.488 88.36 264.328 86.512Q265.168 84.664 266.12 82.312Q267.072 79.96 267.856 77.776Q268.64 75.592 268.64 74.36ZM281.408 128.344V133.048H248.48V128.344ZM283.088 146.824H302.688Q304.592 150.632 307.28 152.256Q309.968 153.88 312.544 153.88Q312.544 153.88 312.992 153.88Q313.44 153.88 313.44 153.88V155.0H277.824V153.88H278.832Q281.072 153.88 282.752 152.032Q284.432 150.184 283.088 146.824ZM403.52 76.6V155.0H386.72V76.6ZM350.432 76.6V155.0H333.632V76.6ZM387.728 113.56V118.376H349.312V113.56ZM333.968 146.824V155.0H325.008V153.88Q325.008 153.88 325.736 153.88Q326.464 153.88 326.464 153.88Q329.376 153.88 331.448 151.808Q333.52 149.736 333.632 146.824ZM333.968 84.776H333.632Q333.52 81.864 331.448 79.792Q329.376 77.72 326.464 77.72Q326.464 77.72 325.736 77.72Q325.008 77.72 325.008 77.72V76.6H333.968ZM350.096 146.824H350.432Q350.544 149.736 352.616 151.808Q354.688 153.88 357.6 153.88Q357.6 153.88 358.272 153.88Q358.944 153.88 359.056 153.88V155.0H350.096ZM350.096 84.776V76.6H359.056V77.72Q358.944 77.72 358.272 77.72Q357.6 77.72 357.6 77.72Q354.688 77.72 352.616 79.792Q350.544 81.864 350.432 84.776ZM387.056 146.824V155.0H378.096V153.88Q378.208 153.88 378.88 153.88Q379.552 153.88 379.552 153.88Q382.464 153.88 384.592 151.808Q386.72 149.736 386.72 146.824ZM387.056 84.776H386.72Q386.72 81.864 384.592 79.792Q382.464 77.72 379.552 77.72Q379.552 77.72 378.88 77.72Q378.208 77.72 378.096 77.72V76.6H387.056ZM403.184 146.824H403.52Q403.632 149.736 405.704 151.808Q407.776 153.88 410.688 153.88Q410.688 153.88 411.416 153.88Q412.144 153.88 412.144 153.88V155.0H403.184ZM403.184 84.776V76.6H412.144V77.72Q412.144 77.72 411.416 77.72Q410.688 77.72 410.688 77.72Q407.776 77.72 405.704 79.792Q403.632 81.864 403.52 84.776ZM494.608 75.032Q494.608 75.032 494.608 75.536Q494.608 76.04 494.608 76.04L450.48 155.0H431.888V153.992L472.88 81.192H433.456V76.488H482.736Q484.976 76.488 487.496 76.264Q490.016 76.04 491.976 75.704Q493.936 75.368 494.608 75.032ZM493.376 150.296 492.704 155.0H439.728V150.296ZM497.744 132.488 493.712 155.0H473.216L474.672 151.416L476.464 150.296Q483.856 150.296 489.176 145.424Q494.496 140.552 496.624 132.488ZM445.888 81.192Q440.624 81.304 437.6 84.384Q434.576 87.464 434.576 92.728V94.072H433.456V80.856H445.888ZM433.456 74.472Q434.576 74.92 436.872 75.368Q439.168 75.816 441.968 76.152Q444.768 76.488 447.12 76.488L433.456 77.72ZM541.008 76.6V155.0H524.208V76.6ZM524.544 146.824V155.0H515.584V153.88Q515.584 153.88 516.312 153.88Q517.04 153.88 517.04 153.88Q519.952 153.88 522.024 151.808Q524.096 149.736 524.208 146.824ZM524.544 84.776H524.208Q524.096 81.864 522.024 79.792Q519.952 77.72 517.04 77.72Q517.04 77.72 516.312 77.72Q515.584 77.72 515.584 77.72V76.6H524.544ZM540.672 146.824H541.008Q541.12 149.736 543.192 151.808Q545.264 153.88 548.176 153.88Q548.176 153.88 548.848 153.88Q549.52 153.88 549.632 153.88V155.0H540.672ZM540.672 84.776V76.6H549.632V77.72Q549.52 77.72 548.848 77.72Q548.176 77.72 548.176 77.72Q545.264 77.72 543.192 79.792Q541.12 81.864 541.008 84.776ZM603.872 74.36 640.496 154.328H620.336L597.04 95.976ZM579.792 146.824Q578.896 149.064 579.456 150.632Q580.016 152.2 581.36 153.04Q582.704 153.88 584.048 153.88H585.056V155.0H561.088V153.88Q561.088 153.88 561.592 153.88Q562.096 153.88 562.096 153.88Q564.672 153.88 567.416 152.256Q570.16 150.632 571.952 146.824ZM603.872 74.36 604.32 88.024 576.544 154.664H568.368L597.376 89.032Q597.712 88.36 598.552 86.512Q599.392 84.664 600.344 82.312Q601.296 79.96 602.08 77.776Q602.864 75.592 602.864 74.36ZM615.632 128.344V133.048H582.704V128.344ZM617.312 146.824H636.912Q638.816 150.632 641.504 152.256Q644.192 153.88 646.768 153.88Q646.768 153.88 647.216 153.88Q647.664 153.88 647.664 153.88V155.0H612.048V153.88H613.056Q615.296 153.88 616.976 152.032Q618.656 150.184 617.312 146.824ZM684.656 76.6V155.0H667.856V76.6ZM714.224 150.184 716.912 155.0H684.32V150.184ZM710.08 114.008V118.712H684.32V114.008ZM715.568 76.6V81.416H684.32V76.6ZM722.4 132.04 717.248 155.0H695.296L699.328 150.184Q704.928 150.184 709.184 148.0Q713.44 145.816 716.464 141.728Q719.488 137.64 721.28 132.04ZM710.08 118.488V129.24H708.96V128.344Q708.96 124.2 706.272 121.512Q703.584 118.824 699.44 118.712V118.488ZM710.08 103.48V114.232H699.44V114.008Q703.584 113.896 706.272 111.152Q708.96 108.408 708.96 104.264V103.48ZM715.568 81.08V94.184H714.448V92.84Q714.448 87.688 711.368 84.552Q708.288 81.416 703.024 81.304V81.08ZM715.568 74.584V77.832L701.904 76.6Q704.368 76.6 707.112 76.264Q709.856 75.928 712.208 75.48Q714.56 75.032 715.568 74.584ZM668.192 146.824V155.0H659.232V153.88Q659.232 153.88 659.96 153.88Q660.688 153.88 660.688 153.88Q663.6 153.88 665.672 151.808Q667.744 149.736 667.856 146.824ZM668.192 84.776H667.856Q667.744 81.864 665.672 79.792Q663.6 77.72 660.688 77.72Q660.688 77.72 659.96 77.72Q659.232 77.72 659.232 77.72V76.6H668.192ZM765.44 76.6V155.0H748.64V76.6ZM795.008 150.184 797.696 155.0H765.104V150.184ZM803.184 132.04 798.032 155.0H776.08L780.112 150.184Q785.712 150.184 789.968 148.0Q794.224 145.816 797.248 141.728Q800.272 137.64 802.064 132.04ZM748.976 146.824V155.0H740.016V153.88Q740.016 153.88 740.744 153.88Q741.472 153.88 741.472 153.88Q744.384 153.88 746.456 151.808Q748.528 149.736 748.64 146.824ZM748.976 84.776H748.64Q748.528 81.864 746.456 79.792Q744.384 77.72 741.472 77.72Q741.472 77.72 740.744 77.72Q740.016 77.72 740.016 77.72V76.6H748.976ZM765.104 84.776V76.6H774.064V77.72Q773.952 77.72 773.28 77.72Q772.608 77.72 772.608 77.72Q769.696 77.72 767.624 79.792Q765.552 81.864 765.44 84.776Z";
+
+    private static Geometry? s_haloGeo, s_mainStarGeo, s_smallStarGeo, s_ruleStarGeo, s_wordmarkGeo;
+
+    internal static IBrush BrandHaloGradient() => new LinearGradientBrush {
+        StartPoint = new RelativePoint(0, 0, RelativeUnit.Relative), EndPoint = new RelativePoint(1, 1, RelativeUnit.Relative),
+        GradientStops = {
+            new GradientStop(ACCENT_LIGHT, 0),
+            new GradientStop(ACCENT_DARK, 1),
+        },
     };
+
+    internal static IBrush BrandStarGradient() => new LinearGradientBrush {
+        StartPoint = new RelativePoint(0, 0, RelativeUnit.Relative), EndPoint = new RelativePoint(0, 1, RelativeUnit.Relative),
+        GradientStops = {
+            new GradientStop(GOLD_LIGHT, 0),
+            new GradientStop(GOLD, 0.5),
+            new GradientStop(GOLD_DARK, 1),
+        },
+    };
+
+    internal static IBrush BrandRuleGradient(byte alpha = 255) => new LinearGradientBrush {
+        StartPoint = new RelativePoint(0, 0, RelativeUnit.Relative), EndPoint = new RelativePoint(1, 0, RelativeUnit.Relative),
+        GradientStops = {
+            new GradientStop(Color.FromArgb(alpha, ACCENT.R, ACCENT.G, ACCENT.B), 0),
+            new GradientStop(Color.FromArgb(alpha, ORCHID.R, ORCHID.G, ORCHID.B), 0.55),
+            new GradientStop(Color.FromArgb(alpha, ACCENT_GLOW.R, ACCENT_GLOW.G, ACCENT_GLOW.B), 1),
+        },
+    };
+
+    internal static Control BrandEmblem(double size, Action<Control>? onOrbitalRing = null) {
+        s_haloGeo ??= StreamGeometry.Parse(LOGO_HALO_ARC);
+        s_mainStarGeo ??= StreamGeometry.Parse(LOGO_MAIN_STAR);
+        s_smallStarGeo ??= StreamGeometry.Parse(LOGO_SMALL_STAR);
+
+        var haloBrush = BrandHaloGradient();
+        var starBrush = BrandStarGradient();
+        var coreBrush = new RadialGradientBrush {
+            Center = new RelativePoint(0.5, 0.5, RelativeUnit.Relative),
+            GradientOrigin = new RelativePoint(0.5, 0.5, RelativeUnit.Relative),
+            RadiusX = new RelativeScalar(0.5, RelativeUnit.Relative),
+            RadiusY = new RelativeScalar(0.5, RelativeUnit.Relative),
+            GradientStops = {
+                new GradientStop(Colors.White, 0),
+                new GradientStop(Color.FromRgb(255, 233, 176), 0.35),
+                new GradientStop(Color.FromRgb(239, 164, 50), 1),
+            },
+        };
+
+        var outerArc = new Path {
+            Data = s_haloGeo, Stroke = haloBrush, StrokeThickness = 7, StrokeLineCap = PenLineCap.Round,
+        };
+        var innerRing = new Ellipse {
+            Width = 120, Height = 120, Stroke = haloBrush, StrokeThickness = 2, Opacity = 0.65,
+            StrokeDashArray = [8, 6],
+        };
+        Canvas.SetLeft(innerRing, 55);
+        Canvas.SetTop(innerRing, 55);
+
+        var orbitalGroup = new Canvas { Width = 230, Height = 230, Children = { outerArc, innerRing } };
+        onOrbitalRing?.Invoke(orbitalGroup);
+
+        var coreDot = new Ellipse { Width = 18, Height = 18, Fill = coreBrush };
+        Canvas.SetLeft(coreDot, 106);
+        Canvas.SetTop(coreDot, 106);
+
+        var dot1 = new Ellipse { Width = 6.4, Height = 6.4, Fill = starBrush, Opacity = 0.9 };
+        Canvas.SetLeft(dot1, 28.66);
+        Canvas.SetTop(dot1, 159.8);
+        var dot2 = new Ellipse { Width = 4.4, Height = 4.4, Fill = starBrush, Opacity = 0.7 };
+        Canvas.SetLeft(dot2, 22.17);
+        Canvas.SetTop(dot2, 70.54);
+        var dot3 = new Ellipse { Width = 3.6, Height = 3.6, Fill = starBrush, Opacity = 0.6 };
+        Canvas.SetLeft(dot3, 70.09);
+        Canvas.SetTop(dot3, 205.64);
+
+        var canvas = new Canvas {
+            Width = 230, Height = 230,
+            Children = {
+                orbitalGroup,
+                new Path { Data = s_mainStarGeo, Fill = starBrush },
+                coreDot,
+                new Path { Data = s_smallStarGeo, Fill = starBrush },
+                dot1, dot2, dot3,
+            },
+        };
+
+        return new Viewbox { Width = size, Height = size, Child = canvas };
+    }
+
+    internal static Control BrandWordmark(string title, double height = 18) {
+        if (!string.Equals(title, "Ahziael", StringComparison.OrdinalIgnoreCase)) {
+            return new TextBlock {
+                Text = title, FontSize = height, FontWeight = FontWeight.Bold,
+                Foreground = BrandRuleGradient(), VerticalAlignment = VerticalAlignment.Center,
+            };
+        }
+
+        s_wordmarkGeo ??= StreamGeometry.Parse(LOGO_WORDMARK);
+        var path = new Path {
+            Data = s_wordmarkGeo,
+            Fill = BrandRuleGradient(),
+            RenderTransform = new TranslateTransform(-226.864, -74.36),
+        };
+        var canvas = new Canvas { Width = 576.32, Height = 80.64, Children = { path } };
+        var width = height * (576.32 / 80.64);
+
+        return new Viewbox { Width = width, Height = height, VerticalAlignment = VerticalAlignment.Center, Child = canvas };
+    }
+
+    internal static Control BrandLockup(string title, string? subtitle = null, double emblemSize = 34, double wordHeight = 16, Action<Control>? onOrbitalRing = null) {
+        var words = new StackPanel { VerticalAlignment = VerticalAlignment.Center, Spacing = 3 };
+        words.Children.Add(BrandWordmark(title, wordHeight));
+        if (!string.IsNullOrEmpty(subtitle)) {
+            words.Children.Add(new TextBlock {
+                Text = subtitle, FontSize = FONT_SMALL, Foreground = MUTED_BRUSH, VerticalAlignment = VerticalAlignment.Center,
+            });
+        }
+
+        return new StackPanel {
+            Orientation = Orientation.Horizontal, Spacing = 10, VerticalAlignment = VerticalAlignment.Center,
+            Children = { BrandEmblem(emblemSize, onOrbitalRing), words },
+        };
+    }
+
+    internal static Control BrandStarRule(double starSize = 14) {
+        s_ruleStarGeo ??= StreamGeometry.Parse(LOGO_RULE_STAR);
+        var grid = new Grid { ColumnDefinitions = new ColumnDefinitions("*,Auto,*"), VerticalAlignment = VerticalAlignment.Center };
+        var left = new Border {
+            Height = 1.5, CornerRadius = new CornerRadius(1), VerticalAlignment = VerticalAlignment.Center,
+            Margin = new Thickness(0, 0, 10, 0), Opacity = 0.85,
+            Background = new LinearGradientBrush {
+                StartPoint = new RelativePoint(0, 0, RelativeUnit.Relative), EndPoint = new RelativePoint(1, 0, RelativeUnit.Relative),
+                GradientStops = { new GradientStop(ACCENT, 0), new GradientStop(ORCHID, 1) },
+            },
+        };
+        var star = new Viewbox {
+            Width = starSize, Height = starSize, VerticalAlignment = VerticalAlignment.Center,
+            Child = new Canvas { Width = 22, Height = 22, Children = { new Path { Data = s_ruleStarGeo, Fill = BrandStarGradient() } } },
+        };
+        var right = new Border {
+            Height = 1.5, CornerRadius = new CornerRadius(1), VerticalAlignment = VerticalAlignment.Center,
+            Margin = new Thickness(10, 0, 0, 0), Opacity = 0.85,
+            Background = new LinearGradientBrush {
+                StartPoint = new RelativePoint(0, 0, RelativeUnit.Relative), EndPoint = new RelativePoint(1, 0, RelativeUnit.Relative),
+                GradientStops = { new GradientStop(ORCHID, 0), new GradientStop(ACCENT_GLOW, 1) },
+            },
+        };
+        Grid.SetColumn(left, 0);
+        Grid.SetColumn(star, 1);
+        Grid.SetColumn(right, 2);
+        grid.Children.Add(left);
+        grid.Children.Add(star);
+        grid.Children.Add(right);
+
+        return grid;
+    }
 
     // ---------------------------------------------------------------------
     // Buttons
@@ -459,38 +681,44 @@ internal static class ManagerTheme {
     // Pieces every tab uses
     // ---------------------------------------------------------------------
 
-    /// <summary>A tab's header: its icon tile, its name and one line on what it is for.</summary>
-    internal static Control PageHeader(string icon, IBrush accent, string title, string line) => new DockPanel {
-        Margin = new Thickness(24, 20, 24, 2), MaxWidth = TWO_COLUMN_MAX_WIDTH,
+    /// <summary>A tab's header: ceremonial serif title with unboxed brass glyph and hairline divider.</summary>
+    internal static Control PageHeader(string icon, IBrush accent, string title, string line) => new StackPanel {
+        Margin = new Thickness(24, 18, 24, 4), MaxWidth = TWO_COLUMN_MAX_WIDTH, Spacing = 6,
         Children = {
-            Docked(new Border { Margin = new Thickness(0, 0, 14, 0), VerticalAlignment = VerticalAlignment.Center, Child = Tile(icon, accent, 46) }, Dock.Left),
             new StackPanel {
-                VerticalAlignment = VerticalAlignment.Center, Spacing = 2,
+                Orientation = Orientation.Horizontal, Spacing = 10, VerticalAlignment = VerticalAlignment.Center,
                 Children = {
-                    new TextBlock { Text = title, FontSize = FONT_PAGE, FontWeight = FontWeight.Bold },
-                    new TextBlock { Text = line, Foreground = MUTED_BRUSH, TextWrapping = TextWrapping.Wrap },
+                    Icon(icon, 18, Brush(GOLD)),
+                    new TextBlock { Text = title, FontFamily = SERIF, FontSize = FONT_PAGE, FontWeight = FontWeight.SemiBold, VerticalAlignment = VerticalAlignment.Center },
+                },
+            },
+            new TextBlock { Text = line, Foreground = MUTED_BRUSH, TextWrapping = TextWrapping.Wrap, FontSize = FONT_SMALL + 1 },
+            new Border {
+                Height = 1, Margin = new Thickness(0, 4, 0, 0),
+                Background = new LinearGradientBrush {
+                    StartPoint = new RelativePoint(0, 0, RelativeUnit.Relative),
+                    EndPoint = new RelativePoint(1, 0, RelativeUnit.Relative),
+                    GradientStops = {
+                        new GradientStop(Color.FromArgb(130, GOLD.R, GOLD.G, GOLD.B), 0),
+                        new GradientStop(Color.FromArgb(70, LINE_STRONG.R, LINE_STRONG.G, LINE_STRONG.B), 0.35),
+                        new GradientStop(Color.FromArgb(0, LINE.R, LINE.G, LINE.B), 1),
+                    },
                 },
             },
         },
     };
 
     /// <summary>The accent fading into the glow colour, left to right: Ahziael's name, logo and banners.</summary>
-    internal static IBrush Gradient(byte alpha = 255) => new LinearGradientBrush {
-        StartPoint = new RelativePoint(0, 0, RelativeUnit.Relative), EndPoint = new RelativePoint(1, 1, RelativeUnit.Relative),
-        GradientStops = {
-            new GradientStop(Color.FromArgb(alpha, ACCENT.R, ACCENT.G, ACCENT.B), 0),
-            new GradientStop(Color.FromArgb(alpha, ACCENT_GLOW.R, ACCENT_GLOW.G, ACCENT_GLOW.B), 1),
-        },
-    };
+    internal static IBrush Gradient(byte alpha = 255) => BrandRuleGradient(alpha);
 
     /// <summary>A soft light around a control, in a colour.</summary>
     internal static IEffect Glow(Color color, double blur, double opacity) => new DropShadowEffect {
         Color = color, BlurRadius = blur, OffsetX = 0, OffsetY = 2, Opacity = opacity,
     };
 
-    /// <summary>A see-through glass panel with a faint bright edge.</summary>
+    /// <summary>A see-through folio panel with a crisp architectural edge.</summary>
     internal static Border GlassPanel(Control child, double radius = RADIUS) => new() {
-        Background = Glass(12), BorderBrush = Glass(34), BorderThickness = new Thickness(1),
+        Background = FOLIO_BRUSH, BorderBrush = LINE_BRUSH, BorderThickness = new Thickness(1),
         CornerRadius = new CornerRadius(radius), Child = child,
     };
 
@@ -590,30 +818,30 @@ internal static class ManagerTheme {
 
         // Buttons: secondary ones are a raised grey, primary ones the accent.
         yield return ("ButtonPadding", new Thickness(14, 7));
-        yield return ("ButtonBackground", Glass(20));
-        yield return ("ButtonBackgroundPointerOver", Glass(34));
-        yield return ("ButtonBackgroundPressed", Glass(12));
-        yield return ("ButtonBackgroundDisabled", Glass(8));
-        yield return ("ButtonBorderBrush", Glass(40));
-        yield return ("ButtonBorderBrushPointerOver", Brush(Mix(LINE_STRONG, Colors.White, 0.15)));
+        yield return ("ButtonBackground", Brush(SURFACE_HIGH));
+        yield return ("ButtonBackgroundPointerOver", Brush(SURFACE_HOVER));
+        yield return ("ButtonBackgroundPressed", Brush(SURFACE));
+        yield return ("ButtonBackgroundDisabled", Brush(SURFACE, 150));
+        yield return ("ButtonBorderBrush", Brush(LINE_STRONG));
+        yield return ("ButtonBorderBrushPointerOver", Brush(Mix(LINE_STRONG, ACCENT_LIGHT, 0.35)));
         yield return ("ButtonBorderBrushPressed", Brush(LINE_STRONG));
         yield return ("ButtonBorderBrushDisabled", Brush(LINE));
         yield return ("ButtonForeground", Brush(TEXT));
         yield return ("ButtonForegroundPointerOver", Brush(Colors.White));
         yield return ("ButtonForegroundPressed", Brush(TEXT_SOFT));
         yield return ("ButtonForegroundDisabled", Brush(MUTED, 150));
-        yield return ("AccentButtonBackground", Brush(ACCENT));
-        yield return ("AccentButtonBackgroundPointerOver", Brush(ACCENT_LIGHT));
-        yield return ("AccentButtonBackgroundPressed", Brush(ACCENT_DARK));
-        yield return ("AccentButtonBackgroundDisabled", Brush(ACCENT, 70));
-        yield return ("AccentButtonBorderBrush", Brush(ACCENT_LIGHT, 120));
-        yield return ("AccentButtonBorderBrushPointerOver", Brush(ACCENT_LIGHT));
-        yield return ("AccentButtonBorderBrushPressed", Brush(ACCENT_DARK));
-        yield return ("AccentButtonBorderBrushDisabled", Brush(ACCENT, 40));
-        yield return ("AccentButtonForeground", Brush(Colors.White));
-        yield return ("AccentButtonForegroundPointerOver", Brush(Colors.White));
-        yield return ("AccentButtonForegroundPressed", Brush(Colors.White, 220));
-        yield return ("AccentButtonForegroundDisabled", Brush(Colors.White, 130));
+        yield return ("AccentButtonBackground", Brush(GOLD));
+        yield return ("AccentButtonBackgroundPointerOver", Brush(GOLD_LIGHT));
+        yield return ("AccentButtonBackgroundPressed", Brush(GOLD_DARK));
+        yield return ("AccentButtonBackgroundDisabled", Brush(GOLD, 85));
+        yield return ("AccentButtonBorderBrush", Brush(GOLD_LIGHT, 160));
+        yield return ("AccentButtonBorderBrushPointerOver", Brush(GOLD_LIGHT));
+        yield return ("AccentButtonBorderBrushPressed", Brush(GOLD_DARK));
+        yield return ("AccentButtonBorderBrushDisabled", Brush(GOLD, 60));
+        yield return ("AccentButtonForeground", Brush(GOLD_INK));
+        yield return ("AccentButtonForegroundPointerOver", Brush(GOLD_INK));
+        yield return ("AccentButtonForegroundPressed", Brush(GOLD_INK));
+        yield return ("AccentButtonForegroundDisabled", Brush(GOLD_INK, 150));
 
         // Text boxes and drop-downs: a dark well that lights up in the accent when typed in.
         foreach (var state in new[] { "", "PointerOver" }) {
@@ -695,15 +923,140 @@ internal static class ManagerTheme {
 
     private static IEnumerable<IStyle> Styles() {
         yield return new Style(x => x.OfType<Button>()) {
-            Setters = { new Setter(TemplatedControl.FontWeightProperty, FontWeight.Medium) },
+            Setters = {
+                new Setter(TemplatedControl.FontWeightProperty, FontWeight.Medium),
+                new Setter(Visual.RenderTransformOriginProperty, RelativePoint.Center),
+                new Setter(Animatable.TransitionsProperty, new Transitions {
+                    new BrushTransition { Property = TemplatedControl.BackgroundProperty, Duration = ManagerMotion.MICRO },
+                    new BrushTransition { Property = TemplatedControl.BorderBrushProperty, Duration = ManagerMotion.FAST },
+                    new TransformOperationsTransition { Property = Visual.RenderTransformProperty, Duration = ManagerMotion.MICRO, Easing = ManagerMotion.EASE_OUT },
+                }),
+            },
         };
 
-        // Primary buttons glow in the accent, brighter when pointed at.
-        yield return new Style(x => x.OfType<Button>().Class("accent")) {
-            Setters = { new Setter(Visual.EffectProperty, Glow(ACCENT, 16, 0.55)) },
+        yield return new Style(x => x.OfType<Button>().Class("ui").Class(":pressed")) {
+            Setters = { new Setter(Visual.RenderTransformProperty, TransformOperations.Parse("scale(0.985)")) },
         };
-        yield return new Style(x => x.OfType<Button>().Class("accent").Class(":pointerover")) {
-            Setters = { new Setter(Visual.EffectProperty, Glow(ACCENT_LIGHT, 24, 0.8)) },
+
+        yield return new Style(x => x.OfType<Button>().Class("accent")) {
+            Setters = { new Setter(TemplatedControl.FontWeightProperty, FontWeight.SemiBold) },
+        };
+
+        yield return new Style(x => x.OfType<Button>().Class(":focus-visible")) {
+            Setters = {
+                new Setter(TemplatedControl.BorderBrushProperty, Brush(GOLD)),
+                new Setter(TemplatedControl.BorderThicknessProperty, new Thickness(2)),
+            },
+        };
+
+        yield return new Style(x => x.OfType<Button>().Class("section-header")) {
+            Setters = {
+                new Setter(TemplatedControl.BackgroundProperty, Brushes.Transparent),
+                new Setter(TemplatedControl.BorderBrushProperty, Brushes.Transparent),
+                new Setter(TemplatedControl.BorderThicknessProperty, new Thickness(0)),
+                new Setter(TemplatedControl.CornerRadiusProperty, new CornerRadius(RADIUS, RADIUS, 0, 0)),
+                new Setter(Layoutable.HorizontalAlignmentProperty, HorizontalAlignment.Stretch),
+                new Setter(ContentControl.HorizontalContentAlignmentProperty, HorizontalAlignment.Stretch),
+                new Setter(TemplatedControl.PaddingProperty, new Thickness(14, 11)),
+            },
+        };
+        yield return new Style(x => x.OfType<Button>().Class("section-header").Class(":pointerover").Template().OfType<ContentPresenter>().Name("PART_ContentPresenter")) {
+            Setters = { new Setter(ContentPresenter.BackgroundProperty, Brush(SURFACE_HIGH, 170)) },
+        };
+        yield return new Style(x => x.OfType<Button>().Class("section-header").Class(":pressed").Template().OfType<ContentPresenter>().Name("PART_ContentPresenter")) {
+            Setters = { new Setter(ContentPresenter.BackgroundProperty, Brush(SURFACE_HOVER, 190)) },
+        };
+        yield return new Style(x => x.OfType<Button>().Class("section-header").Class(":focus-visible")) {
+            Setters = {
+                new Setter(TemplatedControl.BorderBrushProperty, Brush(GOLD)),
+                new Setter(TemplatedControl.BorderThicknessProperty, new Thickness(2)),
+            },
+        };
+
+        yield return new Style(x => x.OfType<Button>().Class("chrome-chip")) {
+            Setters = {
+                new Setter(TemplatedControl.BackgroundProperty, Brush(ACCENT, 26)),
+                new Setter(TemplatedControl.BorderBrushProperty, Brush(ACCENT_LIGHT, 90)),
+                new Setter(TemplatedControl.BorderThicknessProperty, new Thickness(1)),
+                new Setter(TemplatedControl.CornerRadiusProperty, new CornerRadius(RADIUS_PILL)),
+                new Setter(TemplatedControl.PaddingProperty, new Thickness(4, 3, 10, 3)),
+            },
+        };
+        yield return new Style(x => x.OfType<Button>().Class("chrome-chip").Class(":pointerover").Template().OfType<ContentPresenter>().Name("PART_ContentPresenter")) {
+            Setters = {
+                new Setter(ContentPresenter.BackgroundProperty, Brush(ACCENT, 55)),
+                new Setter(ContentPresenter.BorderBrushProperty, Brush(ACCENT_LIGHT, 160)),
+            },
+        };
+
+        yield return new Style(x => x.OfType<Button>().Class("spine-btn")) {
+            Setters = {
+                new Setter(TemplatedControl.BackgroundProperty, Brushes.Transparent),
+                new Setter(TemplatedControl.BorderBrushProperty, Brushes.Transparent),
+                new Setter(TemplatedControl.BorderThicknessProperty, new Thickness(1)),
+                new Setter(TemplatedControl.CornerRadiusProperty, new CornerRadius(RADIUS_SMALL)),
+                new Setter(TemplatedControl.PaddingProperty, new Thickness(0)),
+                new Setter(Layoutable.HorizontalAlignmentProperty, HorizontalAlignment.Stretch),
+                new Setter(Layoutable.HeightProperty, 40.0),
+                new Setter(ContentControl.HorizontalContentAlignmentProperty, HorizontalAlignment.Center),
+                new Setter(ContentControl.VerticalContentAlignmentProperty, VerticalAlignment.Center),
+            },
+        };
+        yield return new Style(x => x.OfType<Button>().Class("spine-btn").Class(":pointerover").Template().OfType<ContentPresenter>().Name("PART_ContentPresenter")) {
+            Setters = {
+                new Setter(ContentPresenter.BackgroundProperty, Brush(SURFACE_HIGH, 190)),
+                new Setter(ContentPresenter.BorderBrushProperty, Brush(LINE_STRONG, 150)),
+            },
+        };
+        yield return new Style(x => x.OfType<Button>().Class("spine-btn").Class("spine-active")) {
+            Setters = {
+                new Setter(TemplatedControl.BackgroundProperty, Brush(GOLD, 30)),
+                new Setter(TemplatedControl.BorderBrushProperty, Brush(GOLD, 115)),
+            },
+        };
+
+        yield return new Style(x => x.OfType<Button>().Class("chapter-btn")) {
+            Setters = {
+                new Setter(TemplatedControl.BackgroundProperty, Brushes.Transparent),
+                new Setter(TemplatedControl.BorderBrushProperty, Brushes.Transparent),
+                new Setter(TemplatedControl.BorderThicknessProperty, new Thickness(1)),
+                new Setter(TemplatedControl.CornerRadiusProperty, new CornerRadius(RADIUS_SMALL)),
+                new Setter(Layoutable.HorizontalAlignmentProperty, HorizontalAlignment.Stretch),
+                new Setter(ContentControl.HorizontalContentAlignmentProperty, HorizontalAlignment.Stretch),
+                new Setter(Layoutable.MinHeightProperty, 32.0),
+                new Setter(TemplatedControl.PaddingProperty, new Thickness(8, 5)),
+            },
+        };
+        yield return new Style(x => x.OfType<Button>().Class("chapter-btn").Class(":pointerover").Template().OfType<ContentPresenter>().Name("PART_ContentPresenter")) {
+            Setters = {
+                new Setter(ContentPresenter.BackgroundProperty, Brush(SURFACE_HIGH, 175)),
+            },
+        };
+        yield return new Style(x => x.OfType<Button>().Class("chapter-btn").Class("chapter-active")) {
+            Setters = {
+                new Setter(TemplatedControl.BackgroundProperty, Brush(GOLD, 26)),
+                new Setter(TemplatedControl.BorderBrushProperty, Brush(GOLD, 105)),
+                new Setter(TemplatedControl.FontWeightProperty, FontWeight.SemiBold),
+            },
+        };
+
+        yield return new Style(x => x.OfType<TextBox>().Class(":focus-visible")) {
+            Setters = {
+                new Setter(TemplatedControl.BorderBrushProperty, Brush(GOLD)),
+                new Setter(TemplatedControl.BorderThicknessProperty, new Thickness(1.5)),
+            },
+        };
+        yield return new Style(x => x.OfType<ComboBox>().Class(":focus-visible")) {
+            Setters = {
+                new Setter(TemplatedControl.BorderBrushProperty, Brush(GOLD)),
+                new Setter(TemplatedControl.BorderThicknessProperty, new Thickness(1.5)),
+            },
+        };
+        yield return new Style(x => x.OfType<CheckBox>().Class(":focus-visible")) {
+            Setters = { new Setter(TemplatedControl.BorderBrushProperty, Brush(GOLD)) },
+        };
+        yield return new Style(x => x.OfType<ToggleSwitch>().Class(":focus-visible")) {
+            Setters = { new Setter(TemplatedControl.BorderBrushProperty, Brush(GOLD)) },
         };
 
         // Danger: a red-tinted button for what cannot be undone.

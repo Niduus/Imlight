@@ -17,6 +17,7 @@
  */
 
 using Avalonia;
+using Avalonia.Automation;
 using Avalonia.Controls;
 using Avalonia.Input;
 using Avalonia.Layout;
@@ -41,33 +42,41 @@ internal sealed partial class ManagerWindow {
     private TextBlock? _discordWord;
 
     /// <summary>The header's Discord button.</summary>
-    private Border DiscordButton() {
+    private Button DiscordButton() {
         _discordWord = new TextBlock {
-            Text = "Discord", FontSize = ManagerTheme.FONT_SMALL + 1, FontWeight = FontWeight.Bold,
+            Text = "Discord", FontSize = ManagerTheme.FONT_SMALL + 1, FontWeight = FontWeight.SemiBold,
             Foreground = Brushes.White, VerticalAlignment = VerticalAlignment.Center,
         };
-        var idle = new SolidColorBrush(s_discordBlue);
-        var lit = new SolidColorBrush(s_discordLight);
-        var button = new Border {
-            CornerRadius = new CornerRadius(9), Padding = new Thickness(12, 0), Height = 34, Margin = new Thickness(10, 0, 0, 0),
-            Background = idle, BorderBrush = lit, BorderThickness = new Thickness(1),
+        var button = new Button {
+            Classes = { "ui" },
+            CornerRadius = new CornerRadius(ManagerTheme.RADIUS_SMALL), Padding = new Thickness(10, 0), Height = ManagerTheme.CONTROL_HEIGHT,
+            Margin = new Thickness(8, 0, 8, 0),
+            Background = new SolidColorBrush(s_discordBlue),
+            BorderBrush = new SolidColorBrush(s_discordLight),
+            BorderThickness = new Thickness(1),
             VerticalAlignment = VerticalAlignment.Center, Cursor = new Cursor(StandardCursorType.Hand),
-            BoxShadow = new BoxShadows(new BoxShadow { Blur = 16, Color = Color.FromArgb(110, 88, 101, 242) }),
-            Child = new StackPanel {
-                Orientation = Orientation.Horizontal, Spacing = 8, VerticalAlignment = VerticalAlignment.Center,
-                Children = { ManagerTheme.Icon("discord", 18, Brushes.White), _discordWord },
+            Content = new StackPanel {
+                Orientation = Orientation.Horizontal, Spacing = 7, VerticalAlignment = VerticalAlignment.Center,
+                Children = { ManagerTheme.Icon("discord", 16, Brushes.White), _discordWord },
             },
         };
+        AutomationProperties.SetName(button, "Join the Ahziael Discord");
         ToolTip.SetTip(button, "Join the Ahziael Discord\nNews, updates and bug reports. Opens in your web browser.");
-        button.PointerEntered += (_, _) => button.Background = lit;
-        button.PointerExited += (_, _) => button.Background = idle;
-        button.PointerReleased += (_, e) => {
-            if (e.InitialPressMouseButton == MouseButton.Left) {
-                // Asks first whether all the game files are in (ManagerWindow.GameFilesNotice.cs).
-                _ = Guard(OpenDiscordAsync);
-            }
-        };
+        button.Click += (_, _) => _ = Guard(OpenDiscordAsync);
 
+        return button;
+    }
+
+    private Button DiscordSpineButton() {
+        var button = new Button {
+            Classes = { "spine-btn" },
+            Height = 38,
+            Cursor = new Cursor(StandardCursorType.Hand),
+            Content = ManagerTheme.Icon("discord", 18, new SolidColorBrush(s_discordLight)),
+        };
+        AutomationProperties.SetName(button, "Join the Ahziael Discord");
+        ToolTip.SetTip(button, "Join the Ahziael Discord\nNews, updates and bug reports. Opens in your web browser.");
+        button.Click += (_, _) => _ = Guard(OpenDiscordAsync);
         return button;
     }
 }
