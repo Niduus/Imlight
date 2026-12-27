@@ -1,0 +1,1205 @@
+{
+  "$type": "Imcodec.ObjectProperty.TypeCache.EncounterTemplate, Imcodec.ObjectProperty",
+  "m_vars": [],
+  "m_questName": "HG-GAUNT-SKULLISLAND-001",
+  "m_questNameID": 0,
+  "m_questTitle": "The Hidden Temple",
+  "m_questInfo": "",
+  "m_questPrep": "",
+  "m_questUnderway": "",
+  "m_questComplete": "",
+  "m_startGoals": [
+    "Goal 1",
+    "Goal 2"
+  ],
+  "m_startResults": {
+    "m_results": []
+  },
+  "m_endResults": {
+    "m_results": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ResDropTable, Imcodec.ObjectProperty",
+        "m_tableName": "HG-GAUNT-SKULLISLAND-001",
+        "m_maxRolls": 0
+      }
+    ]
+  },
+  "m_prepAlways": false,
+  "m_clientTags": [],
+  "m_questLevel": 1,
+  "m_questRepeat": 1,
+  "m_onStartQuestScript": "",
+  "m_onEndQuestScript": "",
+  "m_dialogList": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+    "m_dialogs": []
+  },
+  "m_missionDoors": [],
+  "m_dynaMods": [],
+  "m_isHidden": false,
+  "m_outdated": false,
+  "m_noQuestHelper": false,
+  "m_mainline": false,
+  "m_defaultDialogAnimation": [],
+  "m_skipQHAutoSelect": false,
+  "m_questEffectInfoList": [],
+  "m_forceInteraction": false,
+  "m_checkInventoryForCrafting": false,
+  "m_playAsYourPetNPC": false,
+  "m_activityType": "ACTIVITY_NotActivity",
+  "m_behaviors": [],
+  "m_goals": [
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Goal 1",
+      "m_goalNameID": 572984775,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Hidden Temple",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int01",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Hidden Temple",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Goal 2",
+      "m_goalNameID": 606539207,
+      "m_goalTitle": "WizardQuestGoals_TalkNPC",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
+            "m_eventName": "ImlightDropGoals:HG-GAUNT-SKULLISLAND-001\nGoal 1",
+            "m_subEventName": ""
+          }
+        ]
+      },
+      "m_locationName": "Hidden Temple",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Monkey_Adventurer_A_NPC.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_personaName": "HG-GAUNT-SIT-NPC01-A_Persona",
+      "m_usePatron": false,
+      "m_goalType": "GOAL_TYPE_PERSONA"
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Temple court",
+      "m_goalNameID": 1743684658,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Hidden Temple",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int01",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Hidden Temple",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Temple heights",
+      "m_goalNameID": 1620053568,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Hidden Temple",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int01",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Hidden Temple",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Silver Snake path",
+      "m_goalNameID": 391733014,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Hidden Temple",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int01",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Hidden Temple",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Purple Parrot path",
+      "m_goalNameID": 969549719,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Hidden Temple",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int01",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Hidden Temple",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Orange Iguana path",
+      "m_goalNameID": 963996522,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Hidden Temple",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int01",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Hidden Temple",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Defeat the Silver Snake",
+      "m_goalNameID": 249151668,
+      "m_goalTitle": "WizardQuestGoals_Kill",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 2
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
+            "m_eventName": "ImlightDropGoals:HG-GAUNT-SKULLISLAND-001\nTemple court,Temple heights,Silver Snake path,Purple Parrot path,Orange Iguana path,Defeat the Purple Parrot,Defeat the Orange Iguana",
+            "m_subEventName": ""
+          }
+        ]
+      },
+      "m_locationName": "Hidden Temple",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Ophidian_Thug_J_MOB.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_npcAdjectives": [
+        "HG-SIT-Snake-Elite"
+      ],
+      "m_bountyTotal": 1,
+      "m_bountyType": "BT_MOB_KILL",
+      "m_goalType": "GOAL_TYPE_BOUNTY",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00005086",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Defeat the Purple Parrot",
+      "m_goalNameID": 541767729,
+      "m_goalTitle": "WizardQuestGoals_Kill",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 2
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
+            "m_eventName": "ImlightDropGoals:HG-GAUNT-SKULLISLAND-001\nTemple court,Temple heights,Silver Snake path,Purple Parrot path,Orange Iguana path,Defeat the Silver Snake,Defeat the Orange Iguana",
+            "m_subEventName": ""
+          }
+        ]
+      },
+      "m_locationName": "Hidden Temple",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/ZombieParrot_A_MOB.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_npcAdjectives": [
+        "HG-SIT-Parrot-Elite",
+        "MONST_Birds",
+        "Parrot",
+        "Undead"
+      ],
+      "m_bountyTotal": 1,
+      "m_bountyType": "BT_MOB_KILL",
+      "m_goalType": "GOAL_TYPE_BOUNTY",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00005089",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Defeat the Orange Iguana",
+      "m_goalNameID": 552989904,
+      "m_goalTitle": "WizardQuestGoals_Kill",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 2
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
+            "m_eventName": "ImlightDropGoals:HG-GAUNT-SKULLISLAND-001\nTemple court,Temple heights,Silver Snake path,Purple Parrot path,Orange Iguana path,Defeat the Silver Snake,Defeat the Purple Parrot",
+            "m_subEventName": ""
+          }
+        ]
+      },
+      "m_locationName": "Hidden Temple",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Iguanna_A_MOB.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_npcAdjectives": [
+        "HG-SIT-Iguana-Elite"
+      ],
+      "m_bountyTotal": 1,
+      "m_bountyType": "BT_MOB_KILL",
+      "m_goalType": "GOAL_TYPE_BOUNTY",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00005091",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Inner court",
+      "m_goalNameID": 1307473118,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Hidden Temple",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int02",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int02",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Hidden Temple",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Inner heights",
+      "m_goalNameID": 2094366861,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Hidden Temple",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int02",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int02",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Hidden Temple",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Far court",
+      "m_goalNameID": 223673148,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Hidden Temple",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int02",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int02",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Hidden Temple",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Far heights",
+      "m_goalNameID": 1983482657,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Hidden Temple",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int02",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int02",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Hidden Temple",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Red Jaguar path",
+      "m_goalNameID": 905152811,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Hidden Temple",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int02",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int02",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Hidden Temple",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Green Monkey path",
+      "m_goalNameID": 830113104,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Hidden Temple",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int02",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int02",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Hidden Temple",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Blue Batacuda path",
+      "m_goalNameID": 1099830652,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Hidden Temple",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int02",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int02",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Hidden Temple",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Defeat the Red Jaguar",
+      "m_goalNameID": 180337194,
+      "m_goalTitle": "WizardQuestGoals_Kill",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 2
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
+            "m_eventName": "ImlightDropGoals:HG-GAUNT-SKULLISLAND-001\nInner court,Inner heights,Far court,Far heights,Red Jaguar path,Green Monkey path,Blue Batacuda path,Defeat the Green Monkey,Defeat the Blue Batacuda",
+            "m_subEventName": ""
+          }
+        ]
+      },
+      "m_locationName": "Hidden Temple",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Fossa_Base_C_MOB.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int02",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_npcAdjectives": [
+        "HG-SIT-Fossa-Elite"
+      ],
+      "m_bountyTotal": 1,
+      "m_bountyType": "BT_MOB_KILL",
+      "m_goalType": "GOAL_TYPE_BOUNTY",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00005090",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Defeat the Green Monkey",
+      "m_goalNameID": 28737971,
+      "m_goalTitle": "WizardQuestGoals_Kill",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 2
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
+            "m_eventName": "ImlightDropGoals:HG-GAUNT-SKULLISLAND-001\nInner court,Inner heights,Far court,Far heights,Red Jaguar path,Green Monkey path,Blue Batacuda path,Defeat the Red Jaguar,Defeat the Blue Batacuda",
+            "m_subEventName": ""
+          }
+        ]
+      },
+      "m_locationName": "Hidden Temple",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/MonkeySpider_Hunter_D_MOB.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int02",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_npcAdjectives": [
+        "HG-SIT-Monkey-Elite",
+        "MONST_Spiders"
+      ],
+      "m_bountyTotal": 1,
+      "m_bountyType": "BT_MOB_KILL",
+      "m_goalType": "GOAL_TYPE_BOUNTY",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00005088",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Defeat the Blue Batacuda",
+      "m_goalNameID": 1475840675,
+      "m_goalTitle": "WizardQuestGoals_Kill",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 2
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
+            "m_eventName": "ImlightDropGoals:HG-GAUNT-SKULLISLAND-001\nInner court,Inner heights,Far court,Far heights,Red Jaguar path,Green Monkey path,Blue Batacuda path,Defeat the Red Jaguar,Defeat the Green Monkey",
+            "m_subEventName": ""
+          }
+        ]
+      },
+      "m_locationName": "Hidden Temple",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Battacuda_A_MOB.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int02",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_npcAdjectives": [
+        "HG-SIT-Batacuda-Elite"
+      ],
+      "m_bountyTotal": 1,
+      "m_bountyType": "BT_MOB_KILL",
+      "m_goalType": "GOAL_TYPE_BOUNTY",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00005087",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Champions' hall",
+      "m_goalNameID": 1671436581,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Hidden Temple",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int03",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int03",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Champions' hall",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Defeat a Champion",
+      "m_goalNameID": 1558981156,
+      "m_goalTitle": "WizardQuestGoals_Kill",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 2
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
+            "m_eventName": "ImlightDropGoals:HG-GAUNT-SKULLISLAND-001\nChampions' hall",
+            "m_subEventName": ""
+          }
+        ]
+      },
+      "m_locationName": "Hidden Temple",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int03",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_npcAdjectives": [],
+      "m_bountyTotal": 1,
+      "m_bountyType": "BT_MOB_KILL",
+      "m_goalType": "GOAL_TYPE_BOUNTY",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Champion",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Inner sanctum",
+      "m_goalNameID": 51780710,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Hidden Temple",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int03",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int03",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Inner sanctum",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Defeat the Temple Guard",
+      "m_goalNameID": 183270910,
+      "m_goalTitle": "WizardQuestGoals_Kill",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 2
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
+            "m_eventName": "ImlightDropGoals:HG-GAUNT-SKULLISLAND-001\nInner sanctum",
+            "m_subEventName": ""
+          }
+        ]
+      },
+      "m_locationName": "Hidden Temple",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portraits_Dino_Undead_C_MOB.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int03",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_npcAdjectives": [
+        "HG-SIT-Olmec-Boss",
+        "MONST_Dinos",
+        "The_Great_Ubah",
+        "Undead"
+      ],
+      "m_bountyTotal": 1,
+      "m_bountyType": "BT_MOB_KILL",
+      "m_goalType": "GOAL_TYPE_BOUNTY",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00005098",
+        "m_count": 1
+      }
+    }
+  ],
+  "m_goalLogic": [
+    {
+      "m_goalsAND": [
+        "Goal 2"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "Temple court",
+        "Temple heights",
+        "Silver Snake path",
+        "Purple Parrot path",
+        "Orange Iguana path",
+        "Defeat the Silver Snake",
+        "Defeat the Purple Parrot",
+        "Defeat the Orange Iguana"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 0
+    },
+    {
+      "m_goalsAND": [],
+      "m_goalsOR": [
+        "Defeat the Silver Snake",
+        "Defeat the Purple Parrot",
+        "Defeat the Orange Iguana"
+      ],
+      "m_goalsToAdd": [
+        "Inner court",
+        "Inner heights",
+        "Far court",
+        "Far heights",
+        "Red Jaguar path",
+        "Green Monkey path",
+        "Blue Batacuda path",
+        "Defeat the Red Jaguar",
+        "Defeat the Green Monkey",
+        "Defeat the Blue Batacuda"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 1
+    },
+    {
+      "m_goalsAND": [],
+      "m_goalsOR": [
+        "Defeat the Red Jaguar",
+        "Defeat the Green Monkey",
+        "Defeat the Blue Batacuda"
+      ],
+      "m_goalsToAdd": [
+        "Champions' hall",
+        "Defeat a Champion"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 1
+    },
+    {
+      "m_goalsAND": [
+        "Defeat a Champion"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "Inner sanctum",
+        "Defeat the Temple Guard"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 0
+    },
+    {
+      "m_goalsAND": [
+        "Defeat the Temple Guard"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [],
+      "m_completeQuest": true,
+      "m_requiredORCount": 0
+    }
+  ]
+}
