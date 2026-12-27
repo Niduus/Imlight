@@ -365,6 +365,9 @@ internal sealed partial class ManagerWindow {
             Spacing = ManagerTheme.GAP,
             Children = {
                 hearth,
+#if !HELLHOUND
+                HomeSetupGuide(),
+#endif
                 searchFolio,
             },
         };
@@ -666,6 +669,7 @@ internal sealed partial class ManagerWindow {
         RefreshWhosOnline(status.Running);
         RefreshLagMeter(status.Running);
         RefreshLostItems();
+        RefreshSetupGuide(status);
     }
 
     // ---------------------------------------------------------------------
