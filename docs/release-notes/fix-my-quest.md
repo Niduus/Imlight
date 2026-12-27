@@ -1,0 +1,4 @@
+New: Fix my quest
+Every quest on the My Quests page has a Fix my quest button, and the top of the page can check all your quests at once. Checking changes nothing: it says in plain words what keeps the quest from going on, such as steps that were renamed after you started, a step that needs something turned off, an object that still looks used, a full count that didn't finish the step, or a step in another area. When there is a safe repair, a Do the safe repair button runs it, and Start this quest over begins the quest again from its first step without giving any reward twice. No quest is ever finished for you. In the game, .fixquest does the same.
+Where: Ahziael, Quests > My Quests, and .fixquest in the game's chat.
+Test: log in, open My Quests and click Fix my quest on a quest. The card says what it found; click Do the safe repair if it offers one and check the quest moves on in your quest book.

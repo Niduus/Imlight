@@ -1157,6 +1157,12 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
                 CommandStuck(wizard);
                 GoToStuckStep(wizard);
                 return;
+            // Fix my quest (QuestService.FixQuest): check one quest (or all), run its safe repair, or start it over.
+            case "fixcheck":
+            case "fixgo":
+            case "fixover":
+                CommandFixQuest(wizard, message.Action, questName);
+                return;
             // A server-run wizard (Ultimus) that stepping aside did not free goes back to where its area starts: it stood on the
             // Kraken isle, which only a teleporter leaves, for hours.
             case "botrecall":
