@@ -128,7 +128,7 @@ To start, set up Ahziael first, then download **`Hellhound.exe`** from the [Hell
 
 ## How it's made
 
-Ahziael is **vibecoded**: it's built by describing what it should do in plain words, with the code written by **Claude Opus 5.5**. If you want to keep building on it, Opus 5.5 is the recommended model.
+Ahziael is **vibecoded**: it's built by describing what it should do in plain words, with the code written by **various AI models**, such as Claude, GPT, DeepSeek, Gemini, etc. If you want to keep building on it, Claude Opus 5.5 is the recommended model.
 
 ## For developers
 
