@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -213,6 +214,7 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
         QuestLeftovers.ReleaseHidesBlockingActiveUsage(wizard);
         QuestLeftovers.ReleaseHidesBlockingActivePersonaGoals(wizard);
         QuestHiddenObjects.ReleaseFinishedHides(wizard);
+        Imlight.CoreLib.Game.Zone.Components.QuestScanPace.QuestsMoved(wizard.CharId);
         SessionActor.GetZoneActor()?.Tell(new ZONE_102_PROTOCOL.MSG_POSTEVENT {
             EventName = "QuestStateChanged",
             PlayerActor = SessionActor.ActorRef,
@@ -1777,6 +1779,11 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
         }
 
         _cachedQuestOffers.RemoveAll(_ => true);
+
+        // The zone's objects look at this wizard's quests again on their next move, however far away (QuestScanPace).
+        if (GetActiveWizard() is { } wizard) {
+            Imlight.CoreLib.Game.Zone.Components.QuestScanPace.QuestsMoved(wizard.CharId);
+        }
 
         zone.Tell(new ZONE_102_PROTOCOL.MSG_POSTEVENT {
             EventName = "EnterZone",

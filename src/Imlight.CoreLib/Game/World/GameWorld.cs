@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -67,6 +68,8 @@ public class GameWorld : ReceiveProtocolDispatcher, IWithTimers {
     public ITimerScheduler Timers { get; set; }
 
     private readonly Dictionary<string, IActorRef> _publicZones = [];
+    // The places loaded at the start for logins stay loaded when empty (Zone.EmptyPlaces).
+    private readonly HashSet<string> _keepLoaded = new(StringComparer.OrdinalIgnoreCase);
     private readonly List<uint> _dynamicZoneIds = [];
     private readonly Dictionary<ZONE_102_PROTOCOL.MSG_ZONETRANSFER, IActorRef> _awaitingTransfers = [];
     private readonly Dictionary<string, IActorRef> _zoneLoaderActors = [];
@@ -367,6 +370,9 @@ public class GameWorld : ReceiveProtocolDispatcher, IWithTimers {
             // Create the new public zone and inform it of the load results.
             _publicZones[zonePath] = CreateZone(zonePath);
             _publicZones[zonePath].Tell(message);
+            if (preloaded) {
+                _keepLoaded.Add(zonePath);
+            }
 
             if (!preloaded || anyoneWaiting) {
                 ProcessTransfersForPublicZone(zonePath);
@@ -397,6 +403,39 @@ public class GameWorld : ReceiveProtocolDispatcher, IWithTimers {
     private void ReceiveZoneClosed(ZONE_102_PROTOCOL.MSG_ZONECLOSED message) {
         var dynamicId = message.DynamicZoneId;
         _dynamicZoneIds.Remove(dynamicId);
+    }
+
+    // A shared place nobody has been in for a while (Zone.EmptyPlaces): no wizard is sent there any more, then it is asked to
+    // close if still nobody is in or on the way. The next wizard to go there loads it again.
+    [MessageHandler(typeof(Zone.Core.Zone.EmptyPlace))]
+    private void ReceiveEmptyPlace(Zone.Core.Zone.EmptyPlace message) {
+        var zonePath = message.ZonePath;
+        if (zonePath is null || _keepLoaded.Contains(zonePath)) {
+            return;
+        }
+
+        // A second copy left behind when a wizard arrived just as the first one was closing: it closes once empty.
+        if (!_publicZones.TryGetValue(zonePath, out var zone) || !zone.Equals(Sender)) {
+            Sender.Tell(new Zone.Core.Zone.CloseIfStillEmpty());
+
+            return;
+        }
+
+        // A wizard waits for this place: it stays.
+        if (_zoneLoaderActors.ContainsKey(zonePath) || _awaitingTransfers.Keys.Any(t => string.Equals(t.DestinationZone, zonePath, StringComparison.OrdinalIgnoreCase))) {
+            return;
+        }
+
+        _publicZones.Remove(zonePath);
+        Sender.Tell(new Zone.Core.Zone.CloseIfStillEmpty());
+    }
+
+    [MessageHandler(typeof(Zone.Core.Zone.KeepPlace))]
+    private void ReceiveKeepPlace(Zone.Core.Zone.KeepPlace message) {
+        // Someone reached the place as it was asked to close. If no new copy has started since, wizards go there again.
+        if (message.ZonePath is { } zonePath && !_publicZones.ContainsKey(zonePath) && !_zoneLoaderActors.ContainsKey(zonePath)) {
+            _publicZones[zonePath] = Sender;
+        }
     }
 
     [MessageHandler(typeof(ZONE_102_PROTOCOL.MSG_INSTANCECONTAINEREMPTY))]

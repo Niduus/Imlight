@@ -116,6 +116,8 @@ internal static class Program {
             case SetupMode.Start:
                 return await InstalledCommands.StartAsync(options.InstallFolder, options.NoWait);
             case SetupMode.Panel:
+                // Ahziael's own memory limit (Imlight.ini [Memory] AhziaelLimitMB); the server it starts is not part of it.
+                ManagerWindow.ApplyAhziaelMemoryLimit(options.InstallFolder);
                 return SafelyOpen(options.InstallFolder, () => ManagerApp.Run(options.InstallFolder, options.StartServer));
             case SetupMode.Overlay:
                 return SafelyOpen(options.InstallFolder, () => OverlayStandalone.Run(options.InstallFolder));

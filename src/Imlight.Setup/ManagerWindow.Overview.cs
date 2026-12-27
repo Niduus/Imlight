@@ -59,6 +59,7 @@ internal sealed partial class ManagerWindow {
                 "Everyone playing right now: the wizard they are on, its level and school, their account, where they are, " +
                 "whether they are in a battle and how long they have been on.",
                 _ovRows),
+            LagMeterCard(),
             Fold("clock", OVERVIEW, "Last online",
                 "The accounts that logged in to your server, the most recent first: when they were last on, on which wizard and where.",
                 new DockPanel {

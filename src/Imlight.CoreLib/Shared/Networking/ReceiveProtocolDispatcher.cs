@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -69,6 +70,12 @@ public class ReceiveProtocolDispatcher : ReceiveActor {
         ConfigureReceivers();
     }
 
+    /// <summary>
+    /// The place (zone path) whose lag meter this actor's work counts for (Shared/Resources/LagMeter): a zone, its
+    /// supervisors and its objects. Null for everything else, which is not timed.
+    /// </summary>
+    protected virtual string LagPlace => null;
+
     protected virtual void ConfigureReceivers() => Receive<object>(message => {
         var handler = MessageHandlerTable.DispatcherFor(GetType(), message.GetType());
         if (handler is null) {
@@ -76,7 +83,19 @@ public class ReceiveProtocolDispatcher : ReceiveActor {
             return;
         }
 
-        handler(this, message);
+        var place = LagPlace;
+        if (place is null) {
+            handler(this, message);
+            return;
+        }
+
+        var start = System.Diagnostics.Stopwatch.GetTimestamp();
+        try {
+            handler(this, message);
+        }
+        finally {
+            Imlight.CoreLib.Shared.Resources.LagMeter.Note(place, message, System.Diagnostics.Stopwatch.GetTimestamp() - start);
+        }
     });
 
 }

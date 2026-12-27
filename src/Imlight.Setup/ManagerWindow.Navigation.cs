@@ -664,6 +664,7 @@ internal sealed partial class ManagerWindow {
         _homeStop.IsEnabled = status.Running && !IsRemote;
         _homePlay.IsEnabled = status.ClientFound;
         RefreshWhosOnline(status.Running);
+        RefreshLagMeter(status.Running);
         RefreshLostItems();
     }
 

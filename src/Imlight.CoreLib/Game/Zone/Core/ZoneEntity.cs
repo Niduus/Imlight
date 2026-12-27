@@ -84,6 +84,9 @@ public class ZoneEntity(
     public CoreTemplate Template { get; protected set; } = template;
     public CoreObjectInfo Info { get; protected set; } = info;
     public Zone Zone { get; protected set; } = zone;
+
+    // Its work counts for its zone on the lag meter (LagMeter).
+    protected override string LagPlace => Zone?.ZonePath;
     public IActorRef SupervisorRef { get; protected set; } = Context.Parent;
 
     public virtual bool IsCombatOnlyMinion => false;

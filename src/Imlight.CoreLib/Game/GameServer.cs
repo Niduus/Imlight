@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -90,6 +91,7 @@ public class GameServer : Server {
         this.ActiveSessions.CollectionChanged += ActiveSessionsChangedEvent;
         Tools.ManagerCommands.Start(Context.System);
         Tools.OnlineList.Start();
+        Shared.Resources.LagMeter.Start();
         Tools.WizardList.Start();
         Tools.MemberBenefits.Start(Context.System);
         Quests.QuestRewardCatchUp.Start();

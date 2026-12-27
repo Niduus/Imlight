@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -171,6 +172,8 @@ internal static class Program {
         );
         Logger.Information("Imlight configuration loaded.");
         Imlight.CoreLib.Shared.Resources.ServerHealth.Start();
+        // The memory limit (Imlight.ini [Memory] ServerLimitMB) goes on before anything loads.
+        Imlight.CoreLib.Shared.Resources.ServerMemory.Check();
 
         // Saving Imlight.ini (by hand or from the Manager) applies at once.
         Imlight.CoreLib.Shared.Resources.LiveSettings.Start();
