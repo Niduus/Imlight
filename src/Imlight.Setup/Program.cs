@@ -346,7 +346,7 @@ internal static class Program {
     /// Installs what --prepare-update built, once the app has closed (which stops the server), then opens the app again.
     /// </summary>
     private static async Task<int> ApplyUpdateAsync(SetupOptions options) {
-        using var progress = options.WaitForProcess is not null ? InstallProgress.Start() : null;
+        using var progress = options.WaitForProcess is not null ? InstallProgress.Start(options.InstallFolder) : null;
         InstallProgress.Report("Preparing", "Waiting for Ahziael to close before installing.");
         if (options.WaitForProcess is { } pid) {
             try {

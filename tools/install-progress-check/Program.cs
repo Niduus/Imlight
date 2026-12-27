@@ -190,36 +190,105 @@ if (!window.IsVisible) throw new Exception("Progress window did not show");
 window.Close();
 if (!window.IsVisible) throw new Exception("An active installation could be closed");
 var controlType = assembly.GetType("Imlight.Setup.InstallProgressControl", true)!;
-foreach (var state in new[] { ("backup", "Backup", "Checking backup files."), ("copy", "Compare and copy", "Copying prepared files."), ("success", "Update finished", "The server update is installed."), ("failure", "Installation needs attention", "See setup-log.txt.") }) {
+foreach (var state in new[] { ("idle", "Preparing", "Waiting for installation."), ("backup", "Backup", "Checking backup files."), ("copy", "Compare and copy", "Copying prepared files."), ("success", "Update finished", "The server update is installed."), ("failure", "Installation needs attention", "See setup-log.txt."), ("deferred", "Update waiting for restart", "Restart to apply program files.") }) {
     progressType.GetMethod("BeginPublisher", flags)!.Invoke(null, null);
-    for (var i = 0; i < 12; i++) progressType.GetMethod("BackupChecked", flags)!.Invoke(null, null);
-    progressType.GetMethod("BackupCount", flags)!.Invoke(null, [3]);
-    for (var i = 0; i < 2; i++) progressType.GetMethod("CountKept", flags)!.Invoke(null, null);
-    for (var i = 0; i < 4; i++) progressType.GetMethod("CountUnchanged", flags)!.Invoke(null, null);
-    for (var i = 0; i < 5; i++) progressType.GetMethod("CountCopied", flags)!.Invoke(null, null);
-    progressType.GetMethod("Report", flags)!.Invoke(null, [state.Item2, state.Item3]);
+    if (state.Item1 != "idle") {
+        for (var i = 0; i < 12; i++) progressType.GetMethod("BackupChecked", flags)!.Invoke(null, null);
+        progressType.GetMethod("BackupCount", flags)!.Invoke(null, [3]);
+        for (var i = 0; i < 2; i++) progressType.GetMethod("CountKept", flags)!.Invoke(null, null);
+        for (var i = 0; i < 4; i++) progressType.GetMethod("CountUnchanged", flags)!.Invoke(null, null);
+        for (var i = 0; i < 5; i++) progressType.GetMethod("CountCopied", flags)!.Invoke(null, null);
+    }
+    if (state.Item1 is "success" or "failure" or "deferred") {
+        progressType.GetMethod("Report", flags)!.Invoke(null, ["Backup", "Verified backup files."]);
+        progressType.GetMethod("Report", flags)!.Invoke(null, ["Compare and copy", "Copying prepared files."]);
+    } else progressType.GetMethod("Report", flags)!.Invoke(null, [state.Item2, state.Item3]);
     if (state.Item1 == "success") progressType.GetMethod("Finish", flags)!.Invoke(null, [true, state.Item3, null]);
-    if (state.Item1 == "failure") progressType.GetMethod("Finish", flags)!.Invoke(null, [false, state.Item3, null]);
+    if (state.Item1 == "failure") {
+        progressType.GetMethod("Warning", flags)!.Invoke(null, ["The update could not finish. Existing settings remain intact."]);
+        progressType.GetMethod("Finish", flags)!.Invoke(null, [false, state.Item3, null]);
+    }
+    if (state.Item1 == "deferred") progressType.GetMethod("Finish", flags)!.Invoke(null, [true, state.Item3, state.Item2]);
     foreach (var size in new[] { new Size(900, 650), new Size(480, 400) }) {
         var host = new Window { Width = size.Width, Height = size.Height, Content = Activator.CreateInstance(controlType, flags, null, [], null) as Control };
         var metrics = (Panel)controlType.GetField("_metrics", flags)!.GetValue(host.Content)!;
         var labels = string.Join(" ", metrics.Children.OfType<Border>().SelectMany(b => ((StackPanel)b.Child!).Children.OfType<TextBlock>().Select(t => t.Text)));
         var steps = (Panel)controlType.GetField("_steps", flags)!.GetValue(host.Content)!;
         var stepLabels = string.Join(" ", steps.Children.OfType<TextBlock>().Select(t => t.Text));
-        if (!labels.Contains("Verified") || !labels.Contains("Archived") || !labels.Contains("Kept") || !labels.Contains("Unchanged") || !labels.Contains("Copied") || !labels.Contains("12") || !labels.Contains("3") || !labels.Contains("2") || !labels.Contains("4") || !labels.Contains("5") || !stepLabels.Contains("Recovery") || !stepLabels.Contains("Backup") || !stepLabels.Contains("History and settings") || !stepLabels.Contains("Cleanup")) throw new Exception("Metric or phase labels missing: " + labels + " / " + stepLabels);
+        if (!labels.Contains("Verified") || !labels.Contains("Archived") || !labels.Contains("Kept") || !labels.Contains("Unchanged") || !labels.Contains("Copied") || (state.Item1 == "idle" ? !labels.Contains("Verified 0 Archived 0 Kept 0 Unchanged 0 Copied 0") : !labels.Contains("Verified 12 Archived 3 Kept 2 Unchanged 4 Copied 5")) || !stepLabels.Contains("Recovery") || !stepLabels.Contains("Backup") || !stepLabels.Contains("History and settings") || !stepLabels.Contains("Cleanup")) throw new Exception("Metric or phase labels missing: " + labels + " / " + stepLabels);
+        assembly.GetType("Imlight.Setup.ManagerTheme", true)!.GetMethod("Apply", flags)!.Invoke(null, [host]);
         host.Show();
         Dispatcher.UIThread.RunJobs();
         AvaloniaHeadlessPlatform.ForceRenderTimerTick(2);
+        T Field<T>(string name) => (T)controlType.GetField(name, flags)!.GetValue(host.Content)!;
+        var finished = state.Item1 is "success" or "failure" or "deferred";
+        var expectedPill = state.Item1 switch { "success" => "Update complete", "failure" => "Needs attention", "deferred" => "Restart required", _ => "Updating" };
+        if (Field<TextBlock>("_phase").Text != state.Item2 || Field<TextBlock>("_statusPillText").Text != expectedPill || Field<Button>("_done").IsVisible != finished || Field<ProgressBar>("_bar").IsVisible == finished || !Field<ProgressBar>("_bar").IsIndeterminate) throw new Exception("Incorrect truthful phase/status presentation");
+        if (Field<TextBlock>("_warning").IsVisible != (state.Item1 == "failure")) throw new Exception("Warning visibility does not reflect installer state");
+        if (Field<Grid>("_metrics").ColumnDefinitions.Count != (size.Width < 580 ? 3 : 5)) throw new Exception("Metric ledger not responsive");
+        var rows = Field<StackPanel>("_steps").Children.OfType<TextBlock>().Select(t => t.Text!).ToArray();
+        if (state.Item1 == "backup" && !rows.Contains("\u2726   Backup")) throw new Exception("Active backup phase missing");
+        if (finished && !rows.Contains("\u2713   Backup")) throw new Exception("Visited backup step missing");
+        if (state.Item1 == "failure" && !rows.Contains("!   Compare and copy")) throw new Exception("Failed step not marked");
+        var bus = Field<object>("_observatoryBus");
+        long EventCount() => (long)bus.GetType().GetProperty("TotalEmittedCount", flags)!.GetValue(bus)!;
+        var initial = EventCount();
+        var refresh = controlType.GetMethod("Refresh", flags)!;
+        refresh.Invoke(host.Content, null);
+        if (initial < 1 || EventCount() != initial) throw new Exception("Repeated snapshot emitted a duplicate visual impulse");
+        if (!finished && size.Width < 580) {
+            var firstStep = Field<StackPanel>("_steps").Children[0];
+            progressType.GetMethod("CountCopied", flags)!.Invoke(null, null);
+            refresh.Invoke(host.Content, null);
+            if (!ReferenceEquals(firstStep, Field<StackPanel>("_steps").Children[0])) throw new Exception("Counter-only update rebuilt phase rows");
+            if (EventCount() != initial + 1) throw new Exception("Actual copy tick failed to emit one visual impulse");
+        }
+        if (finished && (bool)Field<object>("_installerBackdrop").GetType().GetProperty("IsMotionActive", flags)!.GetValue(Field<object>("_installerBackdrop"))!) throw new Exception("Terminal motion did not stop");
+        Dispatcher.UIThread.RunJobs();
+        AvaloniaHeadlessPlatform.ForceRenderTimerTick(2);
+        if (size.Width < 580 && state.Item1 is "copy" or "failure" or "deferred" && Field<ScrollViewer>("_stepsScroll").Offset.Y <= 0) throw new Exception("Compact step list did not reveal active or failed phase");
         using var frame = host.CaptureRenderedFrame();
         if (frame is null || frame.PixelSize.Width <= 0 || frame.PixelSize.Height <= 0) throw new Exception("Headless render failed");
         var renderFolder = Path.Combine(AppContext.BaseDirectory, "install-progress-renders");
         Directory.CreateDirectory(renderFolder);
         frame.Save(Path.Combine(renderFolder, $"{state.Item1}-{(int)size.Width}.png"));
+        if (state.Item1 == "copy" && size.Width < 580) {
+            var beforePhase = EventCount();
+            progressType.GetMethod("Report", flags)!.Invoke(null, ["Cleanup", "Removing temporary update files."]);
+            refresh.Invoke(host.Content, null);
+            if (EventCount() != beforePhase + 1 || Field<TextBlock>("_phase").Text != "Cleanup" || !Field<StackPanel>("_steps").Children.OfType<TextBlock>().Any(t => t.Text == "\u2726   Cleanup")) throw new Exception("Real phase change did not update presentation once");
+            refresh.Invoke(host.Content, null);
+            if (EventCount() != beforePhase + 1) throw new Exception("Repeated phase duplicated its visual impulse");
+        }
         host.Close();
     }
 }
-Console.WriteLine("PASS: headless window renders at wide and minimum sizes and rejects close until finished");
+Console.WriteLine("PASS: twelve themed headless renders, exact phase and warning state, real tick impulses, responsive metrics, terminal motion and close guard");
 
+var motionType = assembly.GetType("Imlight.Setup.ManagerMotion", true)!;
+var motionFolder = Path.Combine(Path.GetTempPath(), "installer-motion-check-" + Guid.NewGuid().ToString("N"));
+Directory.CreateDirectory(motionFolder);
+var motionMarker = Path.Combine(motionFolder, "reduced-motion.txt");
+try {
+    File.WriteAllText(motionMarker, "");
+    motionType.GetMethod("Load", flags)!.Invoke(null, [motionFolder]);
+    progressType.GetMethod("BeginPublisher", flags)!.Invoke(null, null);
+    var reduced = (Control)Activator.CreateInstance(controlType, flags, null, [], null)!;
+    var reducedHost = new Window { Width = 900, Height = 650, Content = reduced };
+    reducedHost.Show();
+    Dispatcher.UIThread.RunJobs();
+    var reducedBackdrop = controlType.GetField("_installerBackdrop", flags)!.GetValue(reduced)!;
+    if ((bool)reducedBackdrop.GetType().GetProperty("IsMotionActive", flags)!.GetValue(reducedBackdrop)!) throw new Exception("Reduced-motion preference did not disable decorative backdrop");
+    var reducedPhase = (TextBlock)controlType.GetField("_phase", flags)!.GetValue(reduced)!;
+    if (reducedPhase.Opacity != 1 || reducedPhase.RenderTransform is not null) throw new Exception("Reduced-motion preference did not disable phase entrance");
+    reducedHost.Close();
+    Console.WriteLine("PASS: standalone installer respects the persisted reduced-motion preference");
+}
+finally {
+    File.Delete(motionMarker);
+    Directory.Delete(motionFolder);
+    motionType.GetMethod("Load", flags)!.Invoke(null, [motionFolder]);
+}
 public sealed class TestApp : Application {
     public override void Initialize() => Styles.Add(new FluentTheme());
 }

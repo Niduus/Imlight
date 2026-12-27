@@ -60,13 +60,14 @@ internal sealed class InstallProgress : IDisposable {
     private static bool s_hasPublished, s_receiver, s_emitWire;
     private readonly Thread _thread;
 
-    private InstallProgress() {
+    private InstallProgress(string installFolder) {
         lock (s_gate) {
             Begin(false);
             s_emitWire = false; // The standalone view reads state directly.
         }
         _thread = new Thread(() => {
             try {
+                ManagerMotion.Load(installFolder);
                 AppBuilder.Configure<InstallProgressApp>().UsePlatformDetect().WithInterFont().StartWithClassicDesktopLifetime([]);
             }
             catch (Exception) {
@@ -89,9 +90,9 @@ internal sealed class InstallProgress : IDisposable {
     }
     internal static void BeginEmbedded() => BeginPublisher();
 
-    internal static InstallProgress? Start() {
+    internal static InstallProgress? Start(string installFolder) {
         try {
-            return new();
+            return new(installFolder);
         }
         catch (Exception) {
             lock (s_gate) s_enabled = false;
@@ -202,105 +203,256 @@ internal sealed class InstallProgressApp : Application {
 }
 
 internal sealed class InstallProgressControl : UserControl {
-    private readonly TextBlock _phase = Text("Preparing", 25, FontWeight.SemiBold);
+    private readonly TextBlock _phase = new() { Text = "Preparing", FontFamily = ManagerTheme.SERIF, FontSize = 23, FontWeight = FontWeight.SemiBold, Foreground = ManagerTheme.TEXT_BRUSH, TextWrapping = TextWrapping.Wrap };
     private readonly TextBlock _detail = Text("Starting the update.", 14);
-    private readonly TextBlock _elapsed = Text("Elapsed  0:00", 13);
-    private readonly WrapPanel _metrics = new() { Orientation = Orientation.Horizontal };
-    private readonly StackPanel _steps = new() { Spacing = 7 };
+    private readonly TextBlock _elapsed = new() { Text = "Elapsed  0:00", FontSize = 12.5, FontFamily = ManagerTheme.MONO, Foreground = ManagerTheme.MUTED_BRUSH };
+    private readonly Grid _metrics = new();
+    private readonly StackPanel _steps = new() { Spacing = 8 };
+    private readonly ScrollViewer _stepsScroll;
     private readonly TextBlock _history = Text("", 12);
     private readonly TextBlock _warning = Text("", 13);
-    private readonly ProgressBar _bar = new() { IsIndeterminate = true, Height = 6 };
-    private readonly Button _done = new() { Content = "Close", IsVisible = false, HorizontalAlignment = HorizontalAlignment.Right, MinWidth = 100 };
+    private readonly ProgressBar _bar = new() { IsIndeterminate = true, Height = 5 };
+    private readonly Button _done = new() { Content = "Close", Classes = { "ui", "accent" }, IsVisible = false, HorizontalAlignment = HorizontalAlignment.Right, MinWidth = 104 };
     private readonly DispatcherTimer _timer = new() { Interval = TimeSpan.FromMilliseconds(200) };
+    private readonly Border _card;
+    private readonly StackPanel _cardStack;
+    private readonly StackPanel _body;
+    private readonly TextBlock _footnote;
+    private bool _compact;
     private SnapshotViewKey? _lastVisual;
-    private sealed record SnapshotViewKey(string Phase, string History, int Backup, int Checked, int Kept, int Unchanged, int Copied, bool Finished, bool Success);
-    private readonly TextBlock _eyebrow = Text("UPDATE IN PROGRESS", 12, FontWeight.SemiBold);
-
+    private sealed record SnapshotViewKey(string Phase, string History, int Backup, int Checked, int Kept, int Unchanged, int Copied, bool Finished, bool Success, bool Compact);
+    private readonly TextBlock _statusPillText = new() { Text = "Updating", FontSize = 11.5, FontWeight = FontWeight.SemiBold, VerticalAlignment = VerticalAlignment.Center };
+    private readonly Border _statusPill;
+    private ManagerMotion.OrbitalHandle? _orbital;
+    private readonly ObservatoryEventBus _observatoryBus = new();
+    private readonly AstralBackdropControl _installerBackdrop = new();
+    private string? _lastPhase;
+    private long _lastWorkTotal;
 
     internal InstallProgressControl() {
-
-        var background = new Grid { IsHitTestVisible = false };
-        background.Children.Add(Glow(ManagerTheme.ACCENT, HorizontalAlignment.Left, VerticalAlignment.Top));
-        background.Children.Add(Glow(ManagerTheme.ACCENT_GLOW, HorizontalAlignment.Right, VerticalAlignment.Bottom));
-        var title = Text("AHZIAEL", 19, FontWeight.Bold);
-        title.Foreground = ManagerTheme.Brush(ManagerTheme.ACCENT_LIGHT);
-        var overline = _eyebrow;
-        overline.Foreground = ManagerTheme.Brush(ManagerTheme.ACCENT_LIGHT);
+        _installerBackdrop.AttachEventBus(_observatoryBus, installerMode: true);
+        _installerBackdrop.SetServerMood(BackdropMood.Starting);
+        _installerBackdrop.SetPauseWhenUnfocused(ManagerMotion.PauseBackgroundWhenUnfocused);
+        var brand = ManagerTheme.BrandLockup(Edition.NAME, "Update installer", emblemSize: 36, wordHeight: 17, onOrbitalRing: ring => _orbital = ManagerMotion.AttachOrbitalRotation(ring));
+        _statusPill = new Border {
+            CornerRadius = new CornerRadius(ManagerTheme.RADIUS_PILL),
+            Padding = new Thickness(10, 4),
+            BorderThickness = new Thickness(1),
+            VerticalAlignment = VerticalAlignment.Center,
+            HorizontalAlignment = HorizontalAlignment.Left,
+            Child = _statusPillText,
+        };
         _detail.Foreground = ManagerTheme.Brush(ManagerTheme.TEXT_SOFT);
         _history.Foreground = ManagerTheme.MUTED_BRUSH;
         _warning.Foreground = ManagerTheme.Brush(ManagerTheme.WARN);
         AutomationProperties.SetLiveSetting(_phase, AutomationLiveSetting.Polite);
         AutomationProperties.SetLiveSetting(_warning, AutomationLiveSetting.Polite);
         AutomationProperties.SetName(_bar, "Installation in progress; total work is unknown");
+        AutomationProperties.SetName(_done, "Close installation progress");
         _done.Click += (_, _) => {
             if (TopLevel.GetTopLevel(this) is InstallProgressWindow window && InstallProgress.Read().Finished) window.Close();
         };
-        var card = new Border {
-            MaxWidth = 680, HorizontalAlignment = HorizontalAlignment.Stretch,
-            Background = ManagerTheme.Glass(16), BorderBrush = ManagerTheme.Glass(35), BorderThickness = new Thickness(1),
-            CornerRadius = new CornerRadius(18), Padding = new Thickness(28),
-            Child = new StackPanel { Spacing = 12, Children = { overline, _phase, _detail, _bar, _elapsed, _metrics, _steps, _history, _warning, _done } },
+
+        var headerRow = new DockPanel {
+            Children = {
+                WithDock(_elapsed, Dock.Right),
+                _statusPill,
+            },
         };
-        var body = new StackPanel { Spacing = 28, MaxWidth = 740, Margin = new Thickness(28), VerticalAlignment = VerticalAlignment.Center, Children = {
-            title, card, Text("Your settings and custom files are kept according to your update settings.", 13),
-        } };
+        _elapsed.VerticalAlignment = VerticalAlignment.Center;
+
+        _stepsScroll = new ScrollViewer {
+            VerticalScrollBarVisibility = Avalonia.Controls.Primitives.ScrollBarVisibility.Auto,
+            HorizontalScrollBarVisibility = Avalonia.Controls.Primitives.ScrollBarVisibility.Disabled,
+            Content = new StackPanel { Spacing = 6, Children = { _steps, _history } },
+        };
+        var metricsLedger = new Border {
+            Background = ManagerTheme.Brush(ManagerTheme.FIELD, 210),
+            BorderBrush = ManagerTheme.LINE_BRUSH,
+            BorderThickness = new Thickness(1),
+            CornerRadius = new CornerRadius(ManagerTheme.RADIUS_SMALL),
+            Padding = new Thickness(10, 8),
+            Child = _metrics,
+        };
+        _cardStack = new StackPanel { Spacing = 14, Children = { headerRow, _phase, _detail, _bar, _warning, metricsLedger, _stepsScroll, _done } };
+        var topAccentRule = new Border {
+            Height = 2,
+            Background = new LinearGradientBrush {
+                StartPoint = new RelativePoint(0, 0, RelativeUnit.Relative),
+                EndPoint = new RelativePoint(1, 0, RelativeUnit.Relative),
+                GradientStops = {
+                    new GradientStop(ManagerTheme.GOLD, 0),
+                    new GradientStop(ManagerTheme.JADE, 0.55),
+                    new GradientStop(Color.FromArgb(0, ManagerTheme.JADE.R, ManagerTheme.JADE.G, ManagerTheme.JADE.B), 1),
+                },
+            },
+        };
+        _card = new Border {
+            MaxWidth = 700, HorizontalAlignment = HorizontalAlignment.Stretch,
+            Background = ManagerTheme.FOLIO_BRUSH, BorderBrush = ManagerTheme.Brush(ManagerTheme.LINE_STRONG), BorderThickness = new Thickness(1),
+            CornerRadius = new CornerRadius(ManagerTheme.RADIUS), Padding = new Thickness(24),
+            ClipToBounds = true,
+            Child = new StackPanel { Spacing = 12, Children = { topAccentRule, _cardStack } },
+        };
+        _footnote = Text("Your settings and custom files are kept according to your update settings.", 12.5);
+        _footnote.Foreground = ManagerTheme.MUTED_BRUSH;
+        _body = new StackPanel {
+            Spacing = 18, MaxWidth = 740, Margin = new Thickness(24), VerticalAlignment = VerticalAlignment.Center,
+            Children = { brand, ManagerTheme.BrandStarRule(13), _card, _footnote },
+        };
         var grid = new Grid { Background = ManagerTheme.BACKGROUND_BRUSH };
-        grid.Children.Add(background);
-        grid.Children.Add(new ScrollViewer { Content = body, VerticalScrollBarVisibility = Avalonia.Controls.Primitives.ScrollBarVisibility.Auto });
+        grid.Children.Add(_installerBackdrop);
+        grid.Children.Add(new ScrollViewer { Content = _body, VerticalScrollBarVisibility = Avalonia.Controls.Primitives.ScrollBarVisibility.Auto });
         Content = grid;
+        SizeChanged += (_, e) => ApplyCompactLayout(e.NewSize.Width, e.NewSize.Height);
         _timer.Tick += (_, _) => Refresh();
-        _timer.Start();
-        DetachedFromVisualTree += (_, _) => _timer.Stop();
-        AttachedToVisualTree += (_, _) => _timer.Start();
+        DetachedFromVisualTree += (_, _) => {
+            _timer.Stop();
+            ManagerMotion.Cancel(_phase);
+            _orbital?.Dispose();
+            _orbital = null;
+            _installerBackdrop.DisposeResources();
+        };
+        AttachedToVisualTree += (_, _) => {
+            Refresh();
+            if (!InstallProgress.Read().Finished) _timer.Start();
+            ApplyCompactLayout(Bounds.Width, Bounds.Height);
+        };
         Refresh();
+    }
+
+    private void ApplyCompactLayout(double width, double height) {
+        var compact = (width > 0 && width < 580) || (height > 0 && height < 480);
+        if (compact == _compact && _lastVisual is not null) {
+            return;
+        }
+
+        _compact = compact;
+        _body.Margin = compact ? new Thickness(12, 6) : new Thickness(24);
+        _body.Spacing = compact ? 6 : 18;
+        _body.VerticalAlignment = compact ? VerticalAlignment.Top : VerticalAlignment.Center;
+        _card.Padding = compact ? new Thickness(14, 8) : new Thickness(24);
+        _cardStack.Spacing = compact ? 5 : 14;
+        _phase.FontSize = compact ? 18 : 23;
+        _detail.FontSize = compact ? 12.5 : 14;
+        _steps.Spacing = compact ? 4 : 8;
+        _stepsScroll.MaxHeight = compact ? 80 : double.PositiveInfinity;
+        _footnote.IsVisible = !compact;
+        Refresh();
+    }
+    private static T WithDock<T>(T control, Dock dock) where T : Control {
+        DockPanel.SetDock(control, dock);
+        return control;
     }
     private static TextBlock Text(string text, double size, FontWeight weight = default) => new() {
         Text = text, FontSize = size, FontWeight = weight == default ? FontWeight.Normal : weight,
         Foreground = ManagerTheme.TEXT_BRUSH, TextWrapping = TextWrapping.Wrap,
     };
-    private static Border Glow(Color color, HorizontalAlignment horizontal, VerticalAlignment vertical) => new() {
-        Width = 650, Height = 650, HorizontalAlignment = horizontal, VerticalAlignment = vertical,
-        Background = new RadialGradientBrush { GradientStops = {
-            new GradientStop(Color.FromArgb(95, color.R, color.G, color.B), 0),
-            new GradientStop(Color.FromArgb(0, color.R, color.G, color.B), 1),
-        } },
-    };
     internal void ApplyWireEvent(string wire) => InstallProgress.TryApplyWire(wire);
 
     private void Refresh() {
         var state = InstallProgress.Read();
+        if (_lastPhase != state.Phase) {
+            _lastPhase = state.Phase;
+            if (!state.Finished) ManagerMotion.AnimateEntrance(_phase, 4, ManagerMotion.DELIBERATE);
+            else {
+                ManagerMotion.Cancel(_phase);
+                _phase.Opacity = 1;
+                _phase.RenderTransform = null;
+            }
+            _observatoryBus.Emit(ObservatoryImpulseKind.InstallPhase, new Rect(0, 0, 0, 0),
+                state.Finished ? (state.Success ? ManagerTheme.JADE_LIGHT : ManagerTheme.WARN) : ManagerTheme.GOLD_LIGHT);
+        }
+
+        var workTotal = (long)state.Backup + state.BackupChecked + state.Kept + state.Unchanged + state.Copied;
+        if (workTotal != _lastWorkTotal) {
+            _lastWorkTotal = workTotal;
+            if (!state.Finished) {
+                _observatoryBus.Emit(ObservatoryImpulseKind.InstallTick, new Rect(0, 0, 0, 0));
+            }
+        }
+
+        _installerBackdrop.SetServerMood(state.Finished ? (state.Success ? BackdropMood.Running : BackdropMood.Stopped) : BackdropMood.Starting);
+        _installerBackdrop.SetMovingEnabled(!state.Finished);
+
         _phase.Text = state.Phase;
         _phase.Foreground = state.Finished && !state.Success ? ManagerTheme.Brush(ManagerTheme.WARN) : ManagerTheme.TEXT_BRUSH;
         _detail.Text = state.Detail;
         _elapsed.Text = $"Elapsed  {(int) state.Elapsed.TotalMinutes}:{state.Elapsed.Seconds:00}";
-        _eyebrow.Text = state.Finished ? (state.Success ? "UPDATE STATUS" : "UPDATE INTERRUPTED") : "UPDATE IN PROGRESS";
-        var visual = new SnapshotViewKey(state.Phase, state.History, state.Backup, state.BackupChecked, state.Kept, state.Unchanged, state.Copied, state.Finished, state.Success);
+        _orbital?.SetActive(!state.Finished);
+
+        var pillColor = state.Finished ? (state.Success ? ManagerTheme.GOOD : ManagerTheme.WARN) : ManagerTheme.ACCENT_LIGHT;
+        _statusPillText.Text = state.Finished ? (state.Success ? (state.Phase == "Update waiting for restart" ? "Restart required" : "Update complete") : "Needs attention") : "Updating";
+        _statusPillText.Foreground = ManagerTheme.Brush(pillColor);
+        _statusPill.Background = ManagerTheme.Brush(pillColor, 28);
+        _statusPill.BorderBrush = ManagerTheme.Brush(pillColor, 110);
+
+        var visual = new SnapshotViewKey(state.Phase, state.History, state.Backup, state.BackupChecked, state.Kept, state.Unchanged, state.Copied, state.Finished, state.Success, _compact);
         if (visual != _lastVisual) {
-        _lastVisual = visual;
-        _metrics.Children.Clear();
-        foreach (var (label, value) in new[] { ("Verified", state.BackupChecked), ("Archived", state.Backup), ("Kept", state.Kept), ("Unchanged", state.Unchanged), ("Copied", state.Copied) }) {
-            var metric = new StackPanel { Spacing = 3, Children = { Text(label, 11, FontWeight.SemiBold), Text(value.ToString(), 19, FontWeight.Bold) } };
-            _metrics.Children.Add(new Border { MinWidth = 92, Margin = new Thickness(0, 0, 8, 8), Padding = new Thickness(12, 8), CornerRadius = new CornerRadius(10), Background = ManagerTheme.Glass(12), BorderBrush = ManagerTheme.Glass(32), BorderThickness = new Thickness(1), Child = metric });
-        }
-        _steps.Children.Clear();
-        var phaseNames = new[] { "Recovery", "Backup", "Read file history", "Compare and copy", "History and settings", "Cleanup", "Finishing" };
-        var reached = state.History.Split("  ·  ", StringSplitOptions.RemoveEmptyEntries);
-        var last = reached.LastOrDefault();
-        foreach (var step in phaseNames) {
-            var active = step == state.Phase && !state.Finished;
-            var failed = state.Finished && !state.Success && step == last;
-            var visited = reached.Contains(step);
-            var mark = failed ? "!" : active ? "●" : visited ? "✓" : state.Finished ? "–" : "○";
-            var row = Text($"{mark}   {step}", 12, active || failed ? FontWeight.SemiBold : FontWeight.Normal);
-            row.Foreground = failed ? ManagerTheme.Brush(ManagerTheme.WARN) : active ? ManagerTheme.Brush(ManagerTheme.ACCENT_LIGHT) : ManagerTheme.MUTED_BRUSH;
-            _steps.Children.Add(row);
-        }
+            var rebuildSteps = _lastVisual is null || _lastVisual.Phase != visual.Phase || _lastVisual.History != visual.History
+                || _lastVisual.Finished != visual.Finished || _lastVisual.Success != visual.Success || _lastVisual.Compact != visual.Compact;
+            _lastVisual = visual;
+            _metrics.Children.Clear();
+            var columns = _compact ? 3 : 5;
+            _metrics.ColumnDefinitions = new ColumnDefinitions(_compact ? "*,*,*" : "*,*,*,*,*");
+            _metrics.RowDefinitions = new RowDefinitions(_compact ? "Auto,Auto" : "Auto");
+            var metricItems = new[] { ("Verified", state.BackupChecked), ("Archived", state.Backup), ("Kept", state.Kept), ("Unchanged", state.Unchanged), ("Copied", state.Copied) };
+            for (var i = 0; i < metricItems.Length; i++) {
+                var (label, value) = metricItems[i];
+                var labelText = new TextBlock { Text = label, FontSize = _compact ? 10 : 11, FontWeight = FontWeight.Medium, Foreground = ManagerTheme.MUTED_BRUSH, TextWrapping = TextWrapping.Wrap };
+                var valueText = new TextBlock { Text = value.ToString(), FontFamily = ManagerTheme.MONO, FontSize = _compact ? 14 : 18, FontWeight = FontWeight.Bold, Foreground = ManagerTheme.TEXT_BRUSH, TextWrapping = TextWrapping.Wrap };
+                var cell = new Border {
+                    BorderBrush = ManagerTheme.LINE_BRUSH,
+                    BorderThickness = i % columns == 0 ? new Thickness(0) : new Thickness(1, 0, 0, 0),
+                    Padding = new Thickness(i % columns == 0 ? 2 : (_compact ? 8 : 12), 2, 4, 2),
+                    Child = new StackPanel { Spacing = _compact ? 1 : 2, Children = { labelText, valueText } },
+                };
+                Grid.SetColumn(cell, i % columns);
+                Grid.SetRow(cell, i / columns);
+                _metrics.Children.Add(cell);
+            }
+            if (rebuildSteps) {
+                _steps.Children.Clear();
+                var phaseNames = new[] { "Recovery", "Backup", "Read file history", "Compare and copy", "History and settings", "Cleanup", "Finishing" };
+                var reached = state.History.Split("  ·  ", StringSplitOptions.RemoveEmptyEntries);
+                var last = reached.LastOrDefault();
+                TextBlock? highlightedStep = null;
+                foreach (var step in phaseNames) {
+                    var active = step == state.Phase && !state.Finished;
+                    var failed = state.Finished && !state.Success && step == last;
+                    var visited = reached.Contains(step);
+                    var mark = failed ? "!" : active ? "✦" : visited ? "✓" : state.Finished ? "–" : "○";
+                    var row = new TextBlock {
+                        Text = $"{mark}   {step}",
+                        FontSize = 12.5,
+                        FontWeight = active || failed ? FontWeight.SemiBold : FontWeight.Normal,
+                        Foreground = failed
+                            ? ManagerTheme.Brush(ManagerTheme.WARN)
+                            : active
+                                ? ManagerTheme.Brush(ManagerTheme.GOLD_LIGHT)
+                                : visited
+                                    ? ManagerTheme.Brush(ManagerTheme.GOOD)
+                                    : ManagerTheme.MUTED_BRUSH,
+                        TextWrapping = TextWrapping.Wrap,
+                    };
+                    _steps.Children.Add(row);
+                    if (active || failed || (state.Finished && step == last)) highlightedStep = row;
+                }
+                if (_compact && highlightedStep is { } highlight) {
+                    Dispatcher.UIThread.Post(() => {
+                        if (_steps.Children.Contains(highlight)) highlight.BringIntoView();
+                    }, DispatcherPriority.Loaded);
+                }
+            }
         }
         _history.Text = state.History.Length == 0 ? "" : "Steps reached: " + state.History;
         _warning.Text = state.Warning;
         _warning.IsVisible = state.Warning.Length > 0;
         _bar.IsVisible = !state.Finished;
         _done.IsVisible = state.Finished;
+        if (_compact) {
+            _stepsScroll.MaxHeight = state.Finished && state.Warning.Length > 0 ? 48 : 64;
+        }
         if (state.Finished) {
             _timer.Stop();
             _done.Content = "Close";
@@ -310,7 +462,7 @@ internal sealed class InstallProgressControl : UserControl {
 
 internal sealed class InstallProgressWindow : Window {
     internal InstallProgressWindow() {
-        Title = "Ahziael | Installing update";
+        Title = $"{Edition.NAME} | Installing update";
         Width = 900; Height = 650; MinWidth = 480; MinHeight = 400;
         WindowStartupLocation = WindowStartupLocation.CenterScreen;
         ManagerTheme.Apply(this);
