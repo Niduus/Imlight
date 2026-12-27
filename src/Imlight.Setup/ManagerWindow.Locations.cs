@@ -99,6 +99,7 @@ internal sealed partial class ManagerWindow {
         _locationsList.ItemTemplate = new FuncDataTemplate<LocationRow>((row, _) => row is null ? new Panel() : LocationListRow(row));
         _locationsList.SelectionChanged += (_, e) => {
             if (e.Source == _locationsList && _locationsList.SelectedItem is LocationRow row && row != _locationsPicked) {
+                UiSounds.Play(UiSoundCue.WorldMap);
                 ShowLocation(row);
             }
         };

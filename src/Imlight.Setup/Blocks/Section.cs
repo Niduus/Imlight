@@ -70,7 +70,10 @@ internal sealed class Section : Border {
             },
         };
         ToolTip.SetTip(header, "Click to fold this section shut or open it");
-        header.PointerReleased += (_, _) => SetOpen(!_body.IsVisible);
+        header.PointerReleased += (_, _) => {
+            SetOpen(!_body.IsVisible);
+            UiSounds.Play(_body.IsVisible ? UiSoundCue.SectionExpand : UiSoundCue.SectionCollapse);
+        };
         var stripe = new Border { Height = 3, Background = accent, Opacity = 0.9 };
         Child = new StackPanel { Children = { stripe, header, _body } };
     }

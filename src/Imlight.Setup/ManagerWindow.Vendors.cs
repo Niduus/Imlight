@@ -91,6 +91,7 @@ internal sealed partial class ManagerWindow {
         _vendorList.ItemTemplate = new FuncDataTemplate<VendorRow>((row, _) => row is null ? new Panel() : VendorRowView(row));
         _vendorList.SelectionChanged += (_, e) => {
             if (e.Source == _vendorList && _vendorList.SelectedItem is VendorRow row && row.Npc != _vendorPicked) {
+                UiSounds.Play(UiSoundCue.Vendor);
                 ShowVendor(row.Npc);
             }
         };

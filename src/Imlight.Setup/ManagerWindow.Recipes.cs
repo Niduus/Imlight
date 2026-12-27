@@ -106,6 +106,7 @@ internal sealed partial class ManagerWindow {
         _recipeList.ItemTemplate = new FuncDataTemplate<Recipe>((recipe, _) => recipe is null ? new Panel() : RecipeRow(recipe));
         _recipeList.SelectionChanged += (_, e) => {
             if (e.Source == _recipeList && _recipeList.SelectedItem is Recipe recipe && recipe != _recipePicked) {
+                UiSounds.Play(UiSoundCue.Crafting);
                 ShowRecipe(recipe);
             }
         };

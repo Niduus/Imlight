@@ -108,6 +108,7 @@ internal sealed partial class ManagerWindow {
         page.List.ItemTemplate = new FuncDataTemplate<PetTalentRow>((row, _) => row is null ? new Panel() : PetTalentRowView(row));
         page.List.SelectionChanged += (_, e) => {
             if (e.Source == page.List && page.List.SelectedItem is PetTalentRow row && row.Talent != page.Picked) {
+                UiSounds.Play(UiSoundCue.Pet);
                 ShowPetTalent(page, row.Talent);
             }
         };

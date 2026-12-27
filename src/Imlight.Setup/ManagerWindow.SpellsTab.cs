@@ -484,6 +484,7 @@ internal sealed partial class ManagerWindow {
 
             _spellsPickedTile = tile;
             tile.BorderBrush = SPELL_PICKED;
+            UiSounds.Play(card.Treasure ? UiSoundCue.TreasureCard : UiSoundCue.SpellCard);
             ShowSpellsDetails(card);
         };
 
@@ -514,7 +515,9 @@ internal sealed partial class ManagerWindow {
             _spellsPickedTile = null;
         }
 
-        ShowSpellsDetails(_spellsShown[at + by]);
+        var nextCard = _spellsShown[at + by];
+        UiSounds.Play(nextCard.Treasure ? UiSoundCue.TreasureCard : UiSoundCue.SpellCard);
+        ShowSpellsDetails(nextCard);
     }
 
     /// <summary>Shows a card big in the pop-up with everything about it.</summary>

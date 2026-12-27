@@ -135,6 +135,7 @@ internal sealed partial class ManagerWindow {
         _gearList.ItemTemplate = new FuncDataTemplate<GearItem>((item, _) => item is null ? new Panel() : GearRow(item));
         _gearList.SelectionChanged += (_, e) => {
             if (e.Source == _gearList && _gearList.SelectedItem is GearItem item && item != _gearPicked) {
+                UiSounds.Play(UiSoundCue.Gear);
                 ShowGear(item);
             }
         };

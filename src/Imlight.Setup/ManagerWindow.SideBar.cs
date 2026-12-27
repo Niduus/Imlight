@@ -49,6 +49,7 @@ internal sealed partial class ManagerWindow {
     private readonly List<string> _forward = [];
     private readonly HashSet<string> _openGroups = [];
     private bool _historyMove;
+    private UiSoundCue? _pendingNavCue;
     private string? _lastShown;
 
     // ("the side bar in Ahziael not having spacing, thus having low menu options almost impossible to click"): a little
@@ -198,6 +199,7 @@ internal sealed partial class ManagerWindow {
         _back.RemoveAt(_back.Count - 1);
         _forward.Add(_lastShown);
         _historyMove = true;
+        _pendingNavCue = UiSoundCue.HistoryBack;
         SelectTab(to);
     }
 
@@ -210,6 +212,7 @@ internal sealed partial class ManagerWindow {
         _forward.RemoveAt(_forward.Count - 1);
         _back.Add(_lastShown);
         _historyMove = true;
+        _pendingNavCue = UiSoundCue.HistoryForward;
         SelectTab(to);
     }
 
@@ -222,6 +225,7 @@ internal sealed partial class ManagerWindow {
             _pinned.Add(tab);
         }
 
+        UiSounds.Play(UiSoundCue.Toggle);
         WritePageList(PINNED_FILE, _pinned);
         SideBarShown(_lastShown);
     }
@@ -261,6 +265,7 @@ internal sealed partial class ManagerWindow {
                     _openGroups.Add(name);
                 }
 
+                UiSounds.PlayTabNavigation();
                 RenderSideBar();
             }));
             if (!isOpen) {

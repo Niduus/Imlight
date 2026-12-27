@@ -138,6 +138,7 @@ internal sealed partial class ManagerWindow {
         _badgesList.ItemTemplate = new FuncDataTemplate<BadgeRow>((badge, _) => badge is null ? new Panel() : BadgeListRow(badge));
         _badgesList.SelectionChanged += (_, e) => {
             if (e.Source == _badgesList && _badgesList.SelectedItem is BadgeRow badge && badge != _badgesPicked) {
+                UiSounds.Play(UiSoundCue.Badge);
                 ShowBadge(badge);
             }
         };

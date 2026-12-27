@@ -135,6 +135,7 @@ internal sealed partial class ManagerWindow {
         _bossResults.ItemTemplate = new FuncDataTemplate<BossInfo>((boss, _) => boss is null ? new Panel() : BossRow(boss));
         _bossResults.SelectionChanged += async (_, _) => {
             if (_bossResults.SelectedItem is BossInfo boss && boss != _boss) {
+                UiSounds.Play(UiSoundCue.RareItemInspect);
                 await Guard(() => {
                     OpenBoss(boss);
 

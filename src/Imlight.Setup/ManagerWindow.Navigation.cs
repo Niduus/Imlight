@@ -257,7 +257,13 @@ internal sealed partial class ManagerWindow {
 
     private Control HomePage() {
         Action(_homePlay, async () => Say(await _manager.PlayHereAsync()));
-        Action(_homeStart, () => Task.FromResult(Say(_manager.StartServer())));
+        Action(_homeStart, () => {
+            var msg = _manager.StartServer();
+            if (msg.StartsWith("The server is starting", StringComparison.OrdinalIgnoreCase)) {
+                UiSounds.Play(UiSoundCue.OperationStart);
+            }
+            return Task.FromResult(Say(msg));
+        });
         Action(_homeStop, async () => {
             if (await ConfirmAsync("Stop the server? Everyone playing is disconnected.")) {
                 Say(await Task.Run(() => _manager.StopServer()));

@@ -149,6 +149,7 @@ internal sealed partial class ManagerWindow {
         /// <summary>Opens it (or closes it, with nothing picked), and greys out Previous or Next at either end of the list.</summary>
         internal void Show(bool open, bool hasPrevious = true, bool hasNext = true) {
             var opening = open && !IsVisible;
+            if (!open && IsVisible) UiSounds.Play(UiSoundCue.DialogClose);
             IsVisible = open;
             _previous.IsEnabled = hasPrevious;
             _next.IsEnabled = hasNext;

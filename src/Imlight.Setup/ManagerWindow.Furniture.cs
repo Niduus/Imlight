@@ -93,6 +93,7 @@ internal sealed partial class ManagerWindow {
         _furnitureList.ItemTemplate = new FuncDataTemplate<FurnitureItem>((item, _) => item is null ? new Panel() : FurnitureRow(item));
         _furnitureList.SelectionChanged += (_, e) => {
             if (e.Source == _furnitureList && _furnitureList.SelectedItem is FurnitureItem item && item != _furniturePicked) {
+                UiSounds.PlayFurniture();
                 ShowFurniture(item);
             }
         };

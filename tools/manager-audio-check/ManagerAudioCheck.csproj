@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="11.3.22" />
+    <PackageReference Include="Avalonia.Headless" Version="11.3.22" />
+    <PackageReference Include="Avalonia.Skia" Version="11.3.22" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="11.3.22" />
+    <Compile Include="../../src/Imlight.Setup/UiSounds.cs" Link="UiSounds.cs" />
+    <Compile Include="../../src/Imlight.Setup/PolyphonicAudioMixer.cs" Link="PolyphonicAudioMixer.cs" />
+    <Compile Include="../../src/Imlight.Setup/WaveOutAudioSink.cs" Link="WaveOutAudioSink.cs" />
+    <Compile Include="../../src/Imlight.Setup/AudioInteractionCoordinator.cs" Link="AudioInteractionCoordinator.cs" />
+    <Compile Include="../../src/Imlight.Setup/AudioSettingsLayout.cs" Link="AudioSettingsLayout.cs" />
+    <Compile Include="../../src/Imlight.Setup/UiSoundNavigation.cs" Link="UiSoundNavigation.cs" />
+    <AvaloniaResource Include="../../src/Imlight.Setup/Assets/Sounds/**/*" Link="Assets/Sounds/%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

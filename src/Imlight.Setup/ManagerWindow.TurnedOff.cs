@@ -331,6 +331,7 @@ internal sealed partial class ManagerWindow {
             var command = $".tp {zone}";
             panel.Children.Add(Spaced(Action(Primary("Teleport my wizard here"), () => {
                 _manager.SendCommand(command);
+                UiSounds.Play(UiSoundCue.MapTransition);
                 Say($"Sent {command} ({name}). Your wizard goes there in a few seconds.");
 
                 return Task.CompletedTask;

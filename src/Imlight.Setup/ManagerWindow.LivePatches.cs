@@ -42,9 +42,13 @@ internal sealed partial class ManagerWindow {
     private bool _showingLivePatches;
 
     private Control LivePatchesSwitch() {
+        AudioInteraction.SetAsyncCommit(_livePatches, true);
         _livePatches.IsCheckedChanged += async (_, _) => {
             if (!_showingLivePatches) {
-                await Guard(() => SetLivePatchesAsync(_livePatches.IsChecked == true));
+                var gen = AudioInteraction.BeginAsyncToggle(_livePatches);
+                var on = _livePatches.IsChecked == true;
+                var ok = await GuardAudioToggle(() => SetLivePatchesAsync(on));
+                AudioInteraction.CompleteAsyncToggle(_livePatches, gen, ok && _manager.LivePatches == on, _manager.LivePatches);
             }
         };
 
