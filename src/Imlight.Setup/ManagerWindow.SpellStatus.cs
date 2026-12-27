@@ -32,7 +32,7 @@ namespace Imlight.Setup;
 /// </summary>
 internal sealed partial class ManagerWindow {
 
-    private static readonly IBrush CODE_TEXT = ManagerTheme.Brush(ManagerTheme.CODE_TEXT);
+    private static IBrush CODE_TEXT => ManagerTheme.Brush(ManagerTheme.CODE_TEXT);
 
     private const string CORRECTED_TIP = "The words in { } say what the code does, written by Imlight from the spell's effects; the " +
         "words before them are the game's own card text.";
