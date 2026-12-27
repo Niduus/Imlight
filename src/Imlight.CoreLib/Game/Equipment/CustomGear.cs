@@ -195,7 +195,7 @@ internal static class CustomGear {
 
     private static readonly string[] s_schools = ["Fire", "Ice", "Storm", "Myth", "Life", "Death", "Balance", "Shadow"];
 
-    private static (string, WizStatisticEffect)? Effect(Stat stat) {
+    internal static (string, WizStatisticEffect)? Effect(Stat stat) {
         var school = s_schools.FirstOrDefault(s => s.Equals(stat.School?.Trim(), StringComparison.OrdinalIgnoreCase)) ?? "All";
         var v = stat.Value;
         var kind = (stat.Kind ?? "").Replace(" ", "").ToLowerInvariant();
