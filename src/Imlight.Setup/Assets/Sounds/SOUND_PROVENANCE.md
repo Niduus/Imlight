@@ -1,14 +1,8 @@
-# Ahziael Verified Freesound CC0 Palette (Pass 3)
+# Ahziael Freesound CC0 interface sound palette
 
-37 operator-approved CC0 1.0 cues bundled as verified PCM16 WAVs (`sound-manifest.json` SHA-256 verified):
-- **34 Pass 2 approved cues** (4 core originals/derived + 1 newly downloaded original + 29 official high-quality Freesound previews), preserved intact.
-- **3 Pass 3 operator-approved cues** (all from official high-quality Freesound previews, NOT original uploads):
-  - `WorkspaceReveal` (`workspace_reveal.wav`) — [876167](https://freesound.org/people/Assetsmith/sounds/876167/) by Assetsmith (`Soft Magic Spell Cast Whoosh (Fantasy RPG)`, 1.233s, `-15 dBFS`, SHA-256 `e2f2ecd313add960142525d37b761f25f8c5885f2fa7f5fd4dfe625bd29248c5`).
-  - `RareItemInspect` (`rare_item_inspect.wav`) — [878614](https://freesound.org/people/Qvantor/sounds/878614/) by Qvantor (`Gem Sparkle`, edited to 1.500s with linear fade from 1.000s to 1.500s, `-15 dBFS`, SHA-256 `a61711f255c410afeec9e9eef40572e31696f4cf8ea6bb2cfeb3f4aea8868fe2`).
-  - `MapTransition` (`map_transition_vibraphone.wav`) — [879784](https://freesound.org/people/Qvantor/sounds/879784/) by Qvantor (`Notification Two-Tone Vibraphone`, lowpass 2300Hz, 1.500s, `-24 dBFS`, SHA-256 `b03135f84aa15823f5bb495c1990c8eb52e309424b10161bcad350b4cbc574c9`).
+37 prepared PCM16 WAV cues, each documented with its CC0 1.0 source, author, provenance and file SHA-256 in sound-manifest.json. Four use original source downloads, one is a softened derivative of Confirm, and 32 use official high-quality Freesound previews (not original uploads). These are individual UI sound effects, not ambient music. All prepared assets are verified by the manager audio checks. No external audio download or account is required.
 
-No synthesized replacements. Optional ambience (`875046`, `523625`) is excluded entirely per operator decision. Rejected map alternatives (`880777`, `563542`, `653758`, `879801`, `578807`) and pending undecided candidates are not bundled.
-
+The rare-item cue is capped at 1.5 seconds with a fade over the final 0.5 seconds; the two-tone map transition is low-pass filtered at 2300 Hz and capped at 1.5 seconds. Full preparation details and hashes are in the manifest.
 | Cue | Sound ID | Author | Source form | License |
 |---|---:|---|---|---|
 | Confirm | [878235](https://freesound.org/people/Qvantor/sounds/878235/) | Qvantor | original | CC0-1.0 |
