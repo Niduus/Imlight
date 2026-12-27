@@ -142,6 +142,7 @@ internal sealed partial class ManagerWindow {
 
     /// <summary>Opens the search window with this typed in (Ctrl+K, or the search box at the top).</summary>
     private void OpenSearchWindow(string text = "") {
+        if (!_swOverlay.IsVisible) { UiSounds.Play(UiSoundCue.SearchOpen); }
         _swOverlay.IsVisible = true;
         if (text.Length > 0 || !string.IsNullOrEmpty(_swBox.Text)) {
             _swBox.Text = text;
@@ -154,7 +155,10 @@ internal sealed partial class ManagerWindow {
         }, DispatcherPriority.Background);
     }
 
-    private void CloseSearchWindow() => _swOverlay.IsVisible = false;
+    private void CloseSearchWindow() {
+        if (_swOverlay.IsVisible) { UiSounds.Play(UiSoundCue.SearchClose); }
+        _swOverlay.IsVisible = false;
+    }
 
     private void SearchWindowKey(object? sender, KeyEventArgs e) {
         switch (e.Key) {

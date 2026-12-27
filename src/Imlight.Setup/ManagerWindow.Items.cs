@@ -92,6 +92,7 @@ internal sealed partial class ManagerWindow {
         _itemsList.ItemTemplate = new FuncDataTemplate<OtherItem>((item, _) => item is null ? new Panel() : ItemRow(item));
         _itemsList.SelectionChanged += (_, e) => {
             if (e.Source == _itemsList && _itemsList.SelectedItem is OtherItem item && item != _itemsPicked) {
+                UiSounds.Play(UiSoundCue.Inventory);
                 ShowItem(item);
             }
         };

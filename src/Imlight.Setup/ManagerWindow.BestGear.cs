@@ -357,6 +357,7 @@ internal sealed partial class ManagerWindow {
             Orientation = Orientation.Horizontal, Spacing = 6, VerticalAlignment = VerticalAlignment.Top,
             Children = {
                 Action(show, () => {
+                    UiSounds.Play(UiSoundCue.RareItemInspect);
                     _gearSearch.Text = item.Id.ToString(CultureInfo.InvariantCulture);
                     SelectTab("Gear");
 

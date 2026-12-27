@@ -55,6 +55,9 @@ internal sealed partial class ManagerWindow : Window {
     private static readonly FontFamily MONO = ManagerTheme.MONO;
 
     private readonly ServerManager _manager;
+    private bool _serverStateObserved;
+    private bool _lastServerRunning;
+    private bool _lastServerReady;
     private readonly DispatcherTimer _timer = new() { Interval = TimeSpan.FromSeconds(2) };
 
     // Header and message bar.
@@ -309,6 +312,10 @@ internal sealed partial class ManagerWindow : Window {
 
     internal ManagerWindow(ServerManager manager) {
         _manager = manager;
+        UiSounds.Load(manager.InstallFolder);
+        var audioCoordinator = new AudioInteractionCoordinator(this);
+        Closed += (_, _) => { audioCoordinator.Dispose(); UiSounds.Shutdown(); };
+        AddHandler(Avalonia.Input.InputElement.TextInputEvent, OnWindowTextInput, Avalonia.Interactivity.RoutingStrategies.Tunnel);
         s_shown = this;
         // The saved overlay (design, grid and add-ons) is read before any page is built. The Overlay page used to be built
         // first, with an empty design: it showed nothing on, and the first change made there saved that empty design over the
@@ -617,6 +624,7 @@ internal sealed partial class ManagerWindow : Window {
 
         _shownPage = shownTab;
         SideBarShown(shownTab);
+        RoutePageNavigationSound(shownTab);
 #if HELLHOUND
         // The Ultimus pages show Ultimus, or the TCO7 member whose page is open (ManagerWindow.Tco7.cs).
         UltimusSeatFor(shownTab);
@@ -925,7 +933,14 @@ internal sealed partial class ManagerWindow : Window {
     }
 
     private Control ServerTab() {
-        Action(_startButton, () => Task.FromResult(Say(_manager.StartServer())));
+        Action(_startButton, () => {
+            var msg = _manager.StartServer();
+            if (msg.StartsWith("The server is starting", StringComparison.OrdinalIgnoreCase)) {
+                UiSounds.Play(UiSoundCue.OperationStart);
+            }
+
+            return Task.FromResult(Say(msg));
+        });
         Action(_restartButton, async () => {
             if (await ConfirmAsync("Restart the server? Everyone playing is disconnected.")) {
                 Say(await _manager.RestartServerAsync());
@@ -937,28 +952,44 @@ internal sealed partial class ManagerWindow : Window {
             }
         });
         Danger(_stopButton);
+        AudioInteraction.SetAsyncCommit(_randomizer, true);
         _randomizer.IsCheckedChanged += async (_, _) => {
             if (!_updatingRandomizer) {
-                await Guard(() => SetRandomizerAsync(_randomizer.IsChecked == true));
+                var gen = AudioInteraction.BeginAsyncToggle(_randomizer);
+                var on = _randomizer.IsChecked == true;
+                var ok = await GuardAudioToggle(() => SetRandomizerAsync(on));
+                AudioInteraction.CompleteAsyncToggle(_randomizer, gen, ok && _randomizer.IsChecked == on, _randomizer.IsChecked);
             }
         };
+        AudioInteraction.SetAsyncCommit(_dieDelete, true);
         _dieDelete.IsCheckedChanged += async (_, _) => {
             if (!_updatingRandomizer) {
-                await Guard(() => SetDieDeleteAsync(_dieDelete.IsChecked == true));
+                var gen = AudioInteraction.BeginAsyncToggle(_dieDelete);
+                var on = _dieDelete.IsChecked == true;
+                var ok = await GuardAudioToggle(() => SetDieDeleteAsync(on));
+                AudioInteraction.CompleteAsyncToggle(_dieDelete, gen, ok && _dieDelete.IsChecked == on, _dieDelete.IsChecked);
             }
         };
         foreach (var (key, name, toggle) in _trainerSwitches) {
+            AudioInteraction.SetAsyncCommit(toggle, true);
             toggle.IsCheckedChanged += async (_, _) => {
                 if (!_updatingRandomizer) {
-                    await Guard(() => SetTrainerSwitchAsync(key, name, toggle.IsChecked == true));
+                    var gen = AudioInteraction.BeginAsyncToggle(toggle);
+                    var on = toggle.IsChecked == true;
+                    var ok = await GuardAudioToggle(() => SetTrainerSwitchAsync(key, name, on));
+                    AudioInteraction.CompleteAsyncToggle(toggle, gen, ok && toggle.IsChecked == on, toggle.IsChecked);
                 }
             };
         }
 
         foreach (var (section, key, name, toggle) in _battleSwitches) {
+            AudioInteraction.SetAsyncCommit(toggle, true);
             toggle.IsCheckedChanged += async (_, _) => {
                 if (!_updatingRandomizer) {
-                    await Guard(() => SetSwitchAsync(section, key, name, toggle.IsChecked == true));
+                    var gen = AudioInteraction.BeginAsyncToggle(toggle);
+                    var on = toggle.IsChecked == true;
+                    var ok = await GuardAudioToggle(() => SetSwitchAsync(section, key, name, on));
+                    AudioInteraction.CompleteAsyncToggle(toggle, gen, ok && toggle.IsChecked == on, toggle.IsChecked);
                 }
             };
         }
@@ -1512,6 +1543,7 @@ internal sealed partial class ManagerWindow : Window {
                 "How Ahziael looks.",
                 SwitchRow("Moving background", _movingBackground,
                     "The colours behind the panels drift slowly and the server light breathes. They stop while you play.")),
+            Fold("sliders", "What's New", "Interface sounds", "Optional CC0 interface audio, disabled by default.", SoundControls()),
             IsRemote ? new Panel() : BackupsCard(),
             PrivacyCard(),
             BotFilesCard(),
@@ -1599,6 +1631,20 @@ internal sealed partial class ManagerWindow : Window {
 
         ManagerTheme.PaintBadge(_statusBadge, _statusText, _dot.Background);
         ShowHomeStatus(status);
+        if (RemoteSession.Current is null) {
+            if (_serverStateObserved) {
+                if (!_lastServerReady && status.Ready) {
+                    UiSounds.Play(UiSoundCue.ServerReady);
+                }
+                else if (_lastServerRunning && !status.Running) {
+                    UiSounds.Play(UiSoundCue.ServerStopped);
+                }
+            }
+
+            _serverStateObserved = true;
+            _lastServerRunning = status.Running;
+            _lastServerReady = status.Ready;
+        }
 #if !HELLHOUND
         TickServerRestart(status.Running);
 #else
@@ -2871,6 +2917,7 @@ internal sealed partial class ManagerWindow : Window {
     private async Task SaveSettingsAsync() {
         var count = _pending.Count;
         var restart = _manager.SaveSettings(_pending.Values.ToList());
+        UiSounds.Play(UiSoundCue.Confirm);
         LoadSettings();
         Refresh();
         Say($"Saved {count} setting{(count == 1 ? "" : "s")}." + (restart ? " Some of them are only read when the server starts." : " They apply right away, no restart needed."));
@@ -3088,12 +3135,331 @@ internal sealed partial class ManagerWindow : Window {
         _message.Foreground = isError ? Brushes.White : null;
         _messageBar.IsVisible = true;
 
+        if (isError) { UiSounds.Play(UiSoundCue.Attention); }
         return text;
     }
 
-    /// <summary>
-    /// Runs an action, showing any problem in the message bar instead of failing.
-    /// </summary>
+    private void RoutePageNavigationSound(string? shownTab) {
+        if (_pendingNavCue is { } navCue) {
+            _pendingNavCue = null;
+            UiSounds.Play(navCue);
+            return;
+        }
+
+        if (string.IsNullOrEmpty(shownTab)) {
+            return;
+        }
+
+        UiSoundNavigation.PlayChapter(shownTab);
+    }
+
+    internal static bool IsEligibleTypingTarget(object? source) {
+        if (source is not TextBox box || !box.IsEnabled || box.IsReadOnly || !box.IsFocused) {
+            return false;
+        }
+
+        if (box.PasswordChar != '\0') {
+            return false;
+        }
+
+        var hint = $"{box.Name} {box.Watermark} {box.Tag}";
+        if (hint.Contains("password", StringComparison.OrdinalIgnoreCase)
+            || hint.Contains("secret", StringComparison.OrdinalIgnoreCase)
+            || hint.Contains("token", StringComparison.OrdinalIgnoreCase)
+            || hint.Contains("api key", StringComparison.OrdinalIgnoreCase)
+            || hint.Contains("sk-ant", StringComparison.OrdinalIgnoreCase)) {
+            return false;
+        }
+
+        return true;
+    }
+
+    private void OnWindowTextInput(object? sender, Avalonia.Input.TextInputEventArgs e) {
+        if (string.IsNullOrEmpty(e.Text) || e.Text.All(char.IsControl)) {
+            return;
+        }
+
+        var target = FocusManager?.GetFocusedElement() ?? e.Source;
+        if (IsEligibleTypingTarget(target)) {
+            UiSounds.Play(UiSoundCue.Typing);
+        }
+    }
+
+    private sealed record PreviewOption(string Label, UiSoundCue? Cue, bool IsRandomFurniture, UiSoundAssetStatus Status, bool Available);
+
+    private static Control SoundRow(string title, Control control, string help) =>
+        AudioSettingsLayout.Row(title, control, help, MUTED);
+
+    private Control SoundControls() {
+        var toggle = new ToggleSwitch {
+            OnContent = "On", OffContent = "Off",
+            IsChecked = UiSounds.Enabled,
+        };
+        AudioInteraction.SetSoundRole(toggle, UiControlSoundRole.SoundMaster);
+        var muteToggle = new ToggleSwitch {
+            OnContent = "Muted", OffContent = "Active",
+            IsChecked = UiSounds.Muted,
+        };
+        AudioInteraction.SetSoundRole(muteToggle, UiControlSoundRole.SoundMute);
+        var tabNavToggle = new ToggleSwitch {
+            OnContent = "On", OffContent = "Off",
+            IsChecked = UiSounds.TabNavigationEnabled,
+        };
+        AudioInteraction.SetSoundRole(tabNavToggle, UiControlSoundRole.SoundCategory);
+        var tabNavLabel = new TextBlock {
+            Text = $"{(int)Math.Round(UiSounds.TabNavigationVolume * 100)}%",
+            FontFamily = MONO, FontSize = ManagerTheme.FONT_SMALL, Foreground = MUTED, MinWidth = 38, VerticalAlignment = VerticalAlignment.Center,
+        };
+        var tabNavSlider = new Slider {
+            Minimum = 0, Maximum = 100, Width = 120, Value = Math.Round(UiSounds.TabNavigationVolume * 100), VerticalAlignment = VerticalAlignment.Center,
+        };
+        var volumeLabel = new TextBlock {
+            Text = $"{(int)Math.Round(UiSounds.Volume * 100)}%",
+            FontFamily = MONO, FontSize = ManagerTheme.FONT_SMALL, Foreground = MUTED, MinWidth = 40, VerticalAlignment = VerticalAlignment.Center,
+        };
+        var slider = new Slider {
+            Minimum = 0, Maximum = 100, Width = 160, Value = Math.Round(UiSounds.Volume * 100), VerticalAlignment = VerticalAlignment.Center,
+        };
+        var pitchLabel = new TextBlock {
+            Text = UiSounds.PitchVariationPercent <= 0.01 ? "Off (0%)" : $"±{UiSounds.PitchVariationPercent:0.#}%",
+            FontFamily = MONO, FontSize = ManagerTheme.FONT_SMALL, Foreground = MUTED, MinWidth = 62, VerticalAlignment = VerticalAlignment.Center,
+        };
+        var pitchSlider = new Slider {
+            Minimum = 0, Maximum = 6, TickFrequency = 0.5, IsSnapToTickEnabled = true, Width = 150,
+            Value = UiSounds.PitchVariationPercent, VerticalAlignment = VerticalAlignment.Center,
+        };
+
+        var previewCombo = new ComboBox { MinWidth = 0, MaxWidth = 480, HorizontalAlignment = HorizontalAlignment.Stretch, VerticalAlignment = VerticalAlignment.Center };
+        Avalonia.Automation.AutomationProperties.SetName(previewCombo, "Sound cue preview selector");
+        var previewOriginal = Plain("Preview (Original)");
+        var previewRandom = Plain("Preview (Random pitch)");
+        var reloadButton = Plain("Reload sounds");
+        var previewDetail = Sub("");
+        var status = Sub("");
+
+        var categoryControls = new List<(UiSoundCategory Category, ToggleSwitch Toggle, Slider Slider, TextBlock Label)>();
+        Control CategoryRow(UiSoundCategory category, string title, string help) {
+            var catToggle = new ToggleSwitch { OnContent = "On", OffContent = "Off", IsChecked = UiSounds.IsCategoryEnabled(category) };
+            AudioInteraction.SetSoundRole(catToggle, UiControlSoundRole.SoundCategory);
+            var catLabel = new TextBlock {
+                Text = $"{(int)Math.Round(UiSounds.GetCategoryVolume(category) * 100)}%",
+                FontFamily = MONO, FontSize = ManagerTheme.FONT_SMALL, Foreground = MUTED, MinWidth = 38, VerticalAlignment = VerticalAlignment.Center,
+            };
+            var catSlider = new Slider {
+                Minimum = 0, Maximum = 100, Width = 120, Value = Math.Round(UiSounds.GetCategoryVolume(category) * 100), VerticalAlignment = VerticalAlignment.Center,
+            };
+            catToggle.IsCheckedChanged += (_, _) => {
+                var on = catToggle.IsChecked == true;
+                UiSounds.SetCategoryEnabled(category, on);
+                UiSounds.Save(_manager.InstallFolder);
+                catSlider.IsEnabled = toggle.IsChecked == true && !muteToggle.IsChecked.GetValueOrDefault() && on;
+            };
+            catSlider.PropertyChanged += (_, e) => {
+                if (e.Property == RangeBase.ValueProperty) {
+                    var pct = Math.Clamp(catSlider.Value, 0, 100);
+                    catLabel.Text = $"{(int)Math.Round(pct)}%";
+                    UiSounds.SetCategoryVolume(category, pct / 100.0);
+                    UiSounds.Save(_manager.InstallFolder);
+                }
+            };
+            categoryControls.Add((category, catToggle, catSlider, catLabel));
+            return SoundRow(title, new WrapPanel {
+                Orientation = Orientation.Horizontal, VerticalAlignment = VerticalAlignment.Center,
+                Children = { catSlider, catLabel, catToggle },
+            }, help);
+        }
+
+        string StatusBadge(UiSoundAssetStatus st) => st switch {
+            UiSoundAssetStatus.VerifiedCC0 => "Verified CC0",
+            UiSoundAssetStatus.LocalUnverified => "Local (Unverified)",
+            UiSoundAssetStatus.Invalid => "Invalid WAV",
+            _ => "Not installed",
+        };
+
+        List<PreviewOption> BuildPreviewOptions() {
+            var catalog = UiSounds.GetCatalogInfo();
+            var list = new List<PreviewOption>(catalog.Count + 1);
+            var furnAvailable = catalog.Any(c => c.Cue is UiSoundCue.Furniture or UiSoundCue.Furniture02 or UiSoundCue.Furniture03 or UiSoundCue.Furniture04 && c.IsLoaded);
+            var furnStatus = catalog.Any(c => c.Cue is UiSoundCue.Furniture or UiSoundCue.Furniture02 or UiSoundCue.Furniture03 or UiSoundCue.Furniture04 && c.Status == UiSoundAssetStatus.VerifiedCC0)
+                ? UiSoundAssetStatus.VerifiedCC0
+                : furnAvailable ? UiSoundAssetStatus.LocalUnverified : UiSoundAssetStatus.Missing;
+            list.Add(new PreviewOption($"Furniture (Random Wood) — {StatusBadge(furnStatus)}", null, true, furnStatus, furnAvailable));
+            foreach (var info in catalog) {
+                list.Add(new PreviewOption($"{info.DisplayName} — {StatusBadge(info.Status)}", info.Cue, false, info.Status, info.IsLoaded));
+            }
+
+            return list;
+        }
+
+        List<PreviewOption> previewOptions = [];
+
+        void RefreshPreviewList() {
+            var prevIndex = previewCombo.SelectedIndex;
+            previewOptions = BuildPreviewOptions();
+            previewCombo.ItemsSource = previewOptions.Select(o => o.Label).ToList();
+            previewCombo.SelectedIndex = prevIndex >= 0 && prevIndex < previewOptions.Count
+                ? prevIndex
+                : Math.Max(0, previewOptions.FindIndex(o => o.Available));
+
+            var verified = UiSounds.VerifiedCC0Count;
+            var local = UiSounds.LocalUnverifiedCount;
+            var missing = UiSounds.TotalCueCount - UiSounds.LoadedCueCount;
+            var parts = new List<string> { $"{verified} verified CC0" };
+            if (local > 0) {
+                parts.Add($"{local} local unverified");
+            }
+
+            if (missing > 0) {
+                parts.Add($"{missing} pending owner download");
+            }
+
+            status.Text = $"Sound assets ({UiSounds.LoadedCueCount}/{UiSounds.TotalCueCount} installed): {string.Join(", ", parts)}. System volume is never changed.";
+            SyncSoundUi();
+        }
+
+        void SyncSoundUi() {
+            var active = toggle.IsChecked == true;
+            var audible = active && muteToggle.IsChecked != true;
+            muteToggle.IsEnabled = active;
+            slider.IsEnabled = audible;
+            pitchSlider.IsEnabled = active;
+            foreach (var (_, catToggle, catSlider, _) in categoryControls) {
+                catToggle.IsEnabled = active;
+                catSlider.IsEnabled = audible && catToggle.IsChecked == true;
+            }
+
+            tabNavToggle.IsEnabled = active;
+            tabNavSlider.IsEnabled = audible && tabNavToggle.IsChecked == true;
+
+            var picked = previewCombo.SelectedIndex >= 0 && previewCombo.SelectedIndex < previewOptions.Count
+                ? previewOptions[previewCombo.SelectedIndex]
+                : null;
+            var canPreview = audible && picked is { Available: true };
+            previewOriginal.IsEnabled = canPreview;
+            previewRandom.IsEnabled = canPreview;
+            previewDetail.Text = picked is null
+                ? ""
+                : picked.Available
+                    ? $"Status: {StatusBadge(picked.Status)}. Preview plays on the bounded background worker without altering Windows volume."
+                    : $"Status: {StatusBadge(picked.Status)}. Place a matching PCM WAV in the manager Sounds folder and click Reload sounds.";
+        }
+
+        toggle.IsCheckedChanged += (_, _) => {
+            var on = toggle.IsChecked == true;
+            UiSounds.SetEnabled(on);
+            UiSounds.Save(_manager.InstallFolder);
+            SyncSoundUi();
+        };
+        tabNavToggle.IsCheckedChanged += (_, _) => {
+            var on = tabNavToggle.IsChecked == true;
+            UiSounds.SetTabNavigationEnabled(on);
+            UiSounds.Save(_manager.InstallFolder);
+            SyncSoundUi();
+        };
+        tabNavSlider.PropertyChanged += (_, e) => {
+            if (e.Property == RangeBase.ValueProperty) {
+                var pct = Math.Clamp(tabNavSlider.Value, 0, 100);
+                tabNavLabel.Text = $"{(int)Math.Round(pct)}%";
+                UiSounds.SetTabNavigationVolume(pct / 100.0);
+                UiSounds.Save(_manager.InstallFolder);
+            }
+        };
+        muteToggle.IsCheckedChanged += (_, _) => {
+            UiSounds.SetMuted(muteToggle.IsChecked == true);
+            UiSounds.Save(_manager.InstallFolder);
+            SyncSoundUi();
+        };
+        slider.PropertyChanged += (_, e) => {
+            if (e.Property == RangeBase.ValueProperty) {
+                var pct = Math.Clamp(slider.Value, 0, 100);
+                volumeLabel.Text = $"{(int)Math.Round(pct)}%";
+                UiSounds.SetVolume(pct / 100.0);
+                UiSounds.Save(_manager.InstallFolder);
+            }
+        };
+        pitchSlider.PropertyChanged += (_, e) => {
+            if (e.Property == RangeBase.ValueProperty) {
+                var pct = Math.Clamp(pitchSlider.Value, 0, 6);
+                pitchLabel.Text = pct <= 0.01 ? "Off (0%)" : $"±{pct:0.#}%";
+                UiSounds.SetPitchVariationPercent(pct);
+                UiSounds.Save(_manager.InstallFolder);
+            }
+        };
+        previewCombo.SelectionChanged += (_, _) => SyncSoundUi();
+        previewOriginal.Click += (_, _) => {
+            if (previewCombo.SelectedIndex < 0 || previewCombo.SelectedIndex >= previewOptions.Count) {
+                return;
+            }
+
+            var picked = previewOptions[previewCombo.SelectedIndex];
+            if (picked.IsRandomFurniture) {
+                UiSounds.PlayFurniture(preview: true, randomizePitch: false);
+            }
+            else if (picked.Cue is { } cue) {
+                UiSounds.Preview(cue, randomizePitch: false);
+            }
+        };
+        previewRandom.Click += (_, _) => {
+            if (previewCombo.SelectedIndex < 0 || previewCombo.SelectedIndex >= previewOptions.Count) {
+                return;
+            }
+
+            var picked = previewOptions[previewCombo.SelectedIndex];
+            if (picked.IsRandomFurniture) {
+                UiSounds.PlayFurniture(preview: true, randomizePitch: true);
+            }
+            else if (picked.Cue is { } cue) {
+                UiSounds.Preview(cue, randomizePitch: true);
+            }
+        };
+        reloadButton.Click += (_, _) => {
+            UiSounds.Reload(_manager.InstallFolder);
+            RefreshPreviewList();
+        };
+
+        var controls = new StackPanel {
+            Spacing = 8,
+            Children = {
+                SoundRow("Interface sounds (optional)", toggle, "Off by default. Plays restrained Freesound CC0 cues on deliberate actions, saves, updates, and verified status transitions."),
+                SoundRow("Mute all sounds", muteToggle, "Immediately suppresses playback and clears any pending queued cue."),
+                SoundRow("Master sound volume", new WrapPanel {
+                    Orientation = Orientation.Horizontal, VerticalAlignment = VerticalAlignment.Center,
+                    Children = { slider, volumeLabel },
+                }, "Independent of Windows system volume."),
+                SoundRow("Subtle pitch randomization", new WrapPanel {
+                    Orientation = Orientation.Horizontal, VerticalAlignment = VerticalAlignment.Center,
+                    Children = { pitchSlider, pitchLabel },
+                }, "Applies subtle random pitch variation to all cues at playback (default ±3%). Set to 0% for exact original rate."),
+                CategoryRow(UiSoundCategory.NavigationUi, "Navigation & UI cues", "Back/Forward, section folds, search, dialogs, and switches."),
+                SoundRow("Main realm navigation (optional)", new WrapPanel {
+                    Orientation = Orientation.Horizontal, VerticalAlignment = VerticalAlignment.Center,
+                    Children = { tabNavSlider, tabNavLabel, tabNavToggle },
+                }, "Soft cue for opening or closing main navigation groups; chapter selections use their themed cues."),
+                CategoryRow(UiSoundCategory.StatusOps, "Status & operation cues", "Saved settings, operation start, verified server ready/stopped, and warnings."),
+                CategoryRow(UiSoundCategory.WizardThemed, "Wizard101-themed cues", "Subtab and deliberate item or feature cues for Gear, Spells, Treasure Cards, Furniture, Quests, Crafting, Vendors, Badges, Maps, and Pets."),
+                CategoryRow(UiSoundCategory.Typing, "Subtle typing audio (opt-in)", "Off by default. Plays only in normal focused text fields inside Ahziael; never in password/key fields and never records text."),
+                SoundRow("Cue previewer", new StackPanel {
+                    Spacing = 5,
+                    Children = {
+                        previewCombo,
+                        new WrapPanel { Orientation = Orientation.Horizontal, Children = { Spaced(previewOriginal), Spaced(previewRandom), Spaced(reloadButton) } },
+                    },
+                }, "Audition any installed cue at original rate or with randomized pitch."),
+                previewDetail,
+                status,
+            },
+        };
+
+        RefreshPreviewList();
+        return controls;
+    }
+
+    private async Task<bool> GuardAudioToggle(Func<Task> action) {
+        try { await action(); return true; }
+        catch (Exception ex) when (ex is PanelException or AccountException or Imlight.RemoteAdmin.AccountTransferException) { Say(ex.Message, isError: true); return false; }
+        catch (Exception ex) { AppLogs.Error($"Something went wrong: {ex.Message}", ex); Say($"Something went wrong: {ex.Message}", isError: true, log: false); return false; }
+    }
+
     private async Task Guard(Func<Task> action) {
         try {
             await action();
@@ -3155,6 +3521,9 @@ internal sealed partial class ManagerWindow : Window {
 
         body.Children.Add(new StackPanel { Orientation = Orientation.Horizontal, Spacing = 8, HorizontalAlignment = HorizontalAlignment.Right, Children = { cancel, ok } });
         dialog.Content = body;
+        var audioCoordinator = new AudioInteractionCoordinator(dialog);
+        dialog.Opened += (_, _) => UiSounds.Play(UiSoundCue.DialogOpen);
+        dialog.Closed += (_, _) => { audioCoordinator.Dispose(); UiSounds.Play(UiSoundCue.DialogClose); };
 
         return dialog;
     }
