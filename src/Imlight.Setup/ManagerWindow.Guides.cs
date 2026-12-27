@@ -79,6 +79,16 @@ internal sealed partial class ManagerWindow {
     private const string OPEN_SERVER = "Open the Server folder";
 
     private static readonly Guide[] s_guides = [
+        // The same steps as the first-time setup card on Home (ManagerWindow.SetupGuide.cs).
+        new("setup", "sparkle", "Guides", "First-time setup", "How to set up Ahziael the first time",
+            "From no game files to your first wizard, in five steps.",
+            [
+                new GuideSteps("Do these once, in order", [.. SETUP_STEPS.Select(s => $"{s.Title}: {s.Text}")]),
+                new GuideTip(SETUP_PASSWORD_WARNING),
+                new GuideTip("Home shows these steps with a green tick for each one Ahziael finds done. Hid it? Press the button below."),
+                new GuideActions(SHOW_SETUP),
+            ]),
+
         new("mob", "paw", "Customs", "Custom mob", "How to make a custom mob",
             "Your own creature, copied from one in the game; the game's creature never changes.",
             [
@@ -710,17 +720,24 @@ internal sealed partial class ManagerWindow {
                 BACKUP => BackupExtraAsync,
                 OPEN_EXTRA => () => Open(_manager.ExtraFolder),
                 OPEN_SERVER => () => Open(Path.GetDirectoryName(_manager.ExtraFolder) ?? _manager.InstallFolder),
+                SHOW_SETUP => () => {
+                    HideSetupGuide(false);
+                    SelectTab(HOME);
+
+                    return Task.CompletedTask;
+                },
                 _ => () => Task.CompletedTask,
             };
             var button = Action(label == BACKUP ? Primary(label) : Plain(label), action);
             button.Content = new StackPanel {
                 Orientation = Orientation.Horizontal, Spacing = 7,
-                Children = { ManagerTheme.TextIcon(label == BACKUP ? "download" : "folder", 15), new TextBlock { Text = label, VerticalAlignment = VerticalAlignment.Center } },
+                Children = { ManagerTheme.TextIcon(label switch { BACKUP => "download", SHOW_SETUP => "sparkle", _ => "folder" }, 15), new TextBlock { Text = label, VerticalAlignment = VerticalAlignment.Center } },
             };
             row.Children.Add(Spaced(button));
         }
 
-        return new StackPanel { Spacing = 4, Children = { row, Sub(_manager.ExtraFolder) } };
+        // The folder line only goes with the folder buttons.
+        return actions.Labels.Contains(SHOW_SETUP) ? row : new StackPanel { Spacing = 4, Children = { row, Sub(_manager.ExtraFolder) } };
     }
 
     // "W|When ..." is a When block's words; anything else is plain.

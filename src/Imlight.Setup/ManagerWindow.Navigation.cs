@@ -365,6 +365,9 @@ internal sealed partial class ManagerWindow {
             Spacing = ManagerTheme.GAP,
             Children = {
                 hearth,
+#if !HELLHOUND
+                HomeSetupGuide(),
+#endif
                 searchFolio,
             },
         };
@@ -665,6 +668,7 @@ internal sealed partial class ManagerWindow {
         _homePlay.IsEnabled = status.ClientFound;
         RefreshWhosOnline(status.Running);
         RefreshLostItems();
+        RefreshSetupGuide(status);
     }
 
     // ---------------------------------------------------------------------
