@@ -49,6 +49,8 @@ internal sealed partial class ManagerWindow {
     private const string NOTES_CACHE = "whats-new-notes.json";
     private const string WHATS_NEW = "What's New";
     private const string WHATS_NEW_HEADING = "## What's new";
+    // The release page's hidden block with every change's whole line (tools/release-notes.ps1 -Format Release).
+    private const string NOTES_BLOCK = "<!-- ahziael-notes";
     // How many releases are read back: threads release often, so a few days away can be many versions.
     private const int WHATS_NEW_RELEASES = 60;
 
@@ -137,31 +139,54 @@ internal sealed partial class ManagerWindow {
                 : $"No notes for the versions since {since}."));
         }
 
+        // Each version as the release page has it: the highlights with a line on each, then New, Changed and Fixed in
+        // groups by area, one short line a change; a change's own words open under it with "More".
         foreach (var release in shown) {
-            var bullets = new StackPanel { Spacing = 6 };
-            // New first, then fixes, then the rest, each with its kind (ManagerWindow.PatchNotes.cs).
-            foreach (var note in release.Changes.Select(c => PatchNote.Parse(release.Version, c))
-                         .OrderBy(n => n.Kind == PatchNote.NEW ? 0 : n.Kind == PatchNote.FIXED ? 1 : 2)) {
-                var words = new StackPanel { Spacing = 2, Children = { new TextBlock { Text = note.Title, FontWeight = FontWeight.SemiBold, TextWrapping = TextWrapping.Wrap } } };
-                if (note.Detail.Length > 0) {
-                    words.Children.Add(new TextBlock { Text = note.Detail, Foreground = ManagerTheme.Brush(ManagerTheme.TEXT_SOFT), TextWrapping = TextWrapping.Wrap });
-                }
-
-                bullets.Children.Add(new DockPanel {
-                    Children = {
-                        WithDock(WithMargin(KindPill(note.Kind), new Thickness(0, 1, 10, 0)), Dock.Left),
-                        words,
-                    },
-                });
-            }
-
-            list.Children.Add(Card(new StackPanel {
-                Spacing = 10,
+            var ordered = PatchNote.InOrder(release.Changes.Select(c => PatchNote.Parse(release.Version, c))).ToList();
+            var highlights = ordered.Where(n => n.Highlight).ToList();
+            var card = new StackPanel {
+                Spacing = 8,
                 Children = {
                     new TextBlock { Text = $"Version {release.Version}", FontSize = ManagerTheme.FONT_HEADING, FontWeight = FontWeight.Bold },
-                    bullets,
+                    new TextBlock { Text = Summary(ordered), Foreground = MUTED },
                 },
-            }));
+            };
+
+            if (highlights.Count > 0) {
+                card.Children.Add(GroupHeading("★ Highlights", ManagerTheme.Brush(ManagerTheme.ACCENT_LIGHT)));
+                foreach (var note in highlights) {
+                    var words = new StackPanel { Spacing = 2, Children = { new TextBlock { Text = note.Title, FontWeight = FontWeight.SemiBold, TextWrapping = TextWrapping.Wrap } } };
+                    if (note.Detail.Length > 0) {
+                        words.Children.Add(new TextBlock { Text = note.Detail, Foreground = ManagerTheme.Brush(ManagerTheme.TEXT_SOFT), TextWrapping = TextWrapping.Wrap });
+                    }
+
+                    card.Children.Add(new DockPanel { Children = { WithDock(WithMargin(KindPill(note.Kind), new Thickness(0, 1, 10, 0)), Dock.Left), words } });
+                }
+            }
+
+            foreach (var kind in new[] { PatchNote.NEW, PatchNote.CHANGED, PatchNote.FIXED }) {
+                var ofKind = ordered.Where(n => !n.Highlight && n.Kind == kind).ToList();
+                if (ofKind.Count == 0) {
+                    continue;
+                }
+
+                card.Children.Add(new DockPanel {
+                    Margin = new Thickness(0, 6, 0, 0),
+                    Children = { WithDock(WithMargin(KindPill(kind), new Thickness(0, 0, 10, 0)), Dock.Left), new TextBlock { Text = $"{ofKind.Count}", Foreground = MUTED, VerticalAlignment = VerticalAlignment.Center } },
+                });
+                var named = ofKind.Any(n => n.Area != PatchNote.OTHER);
+                foreach (var area in ofKind.GroupBy(n => n.Area)) {
+                    if (named) {
+                        card.Children.Add(GroupHeading(PatchNote.AreaLabel(area.Key).ToUpperInvariant(), MUTED));
+                    }
+
+                    foreach (var note in area) {
+                        card.Children.Add(ShortNote(note));
+                    }
+                }
+            }
+
+            list.Children.Add(Card(card));
         }
 
         Window? shownDialog = null;
@@ -205,6 +230,34 @@ internal sealed partial class ManagerWindow {
         await dialog.ShowDialog(this);
     }
 
+    private static TextBlock GroupHeading(string text, IBrush color) => new() {
+        Text = text, FontSize = 11, FontWeight = FontWeight.Bold, Foreground = color, Margin = new Thickness(0, 4, 0, 0),
+    };
+
+    /// <summary>One change as one line, with a "More" button that opens its own words under it when it has any.</summary>
+    private static Control ShortNote(PatchNote note) {
+        var line = new DockPanel { Children = { WithDock(new TextBlock { Text = "•", Foreground = MUTED, Margin = new Thickness(2, 0, 8, 0) }, Dock.Left) } };
+        var words = new StackPanel { Spacing = 2 };
+        if (note.Detail.Length == 0) {
+            words.Children.Add(new TextBlock { Text = note.Title, TextWrapping = TextWrapping.Wrap });
+            line.Children.Add(words);
+
+            return line;
+        }
+
+        var detail = new TextBlock { Text = note.Detail, Foreground = ManagerTheme.Brush(ManagerTheme.TEXT_SOFT), TextWrapping = TextWrapping.Wrap, IsVisible = false };
+        var more = new Button { Classes = { "ui" }, Content = "More", Padding = new Thickness(8, 0), FontSize = 11.5, MinHeight = 0, VerticalAlignment = VerticalAlignment.Top };
+        more.Click += (_, _) => {
+            detail.IsVisible = !detail.IsVisible;
+            more.Content = detail.IsVisible ? "Less" : "More";
+        };
+        words.Children.Add(new DockPanel { Children = { WithDock(WithMargin(more, new Thickness(8, 0, 0, 0)), Dock.Right), new TextBlock { Text = note.Title, TextWrapping = TextWrapping.Wrap } } });
+        words.Children.Add(detail);
+        line.Children.Add(words);
+
+        return line;
+    }
+
     /// <summary>The newest releases' "What's new" lines, from GitHub.</summary>
     private static async Task<List<ReleaseNotes>> LoadReleaseNotesAsync(int pages = 1) {
         using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(15) };
@@ -235,12 +288,30 @@ internal sealed partial class ManagerWindow {
         return notes;
     }
 
-    /// <summary>The "- " lines under a release's "What's new" heading, without their pull request numbers.</summary>
+    /// <summary>
+    /// A release's changes: the lines of its hidden notes block when it has one (releases from 0.11.0 on), else the "- "
+    /// lines under its "What's new" heading, without their pull request numbers.
+    /// </summary>
     internal static List<string> ParseChanges(string body) {
         var changes = new List<string>();
+        var lines = body.ReplaceLineEndings("\n").Split('\n').Select(l => l.Trim()).ToList();
+        var block = lines.IndexOf(NOTES_BLOCK);
+        if (block >= 0) {
+            foreach (var line in lines.Skip(block + 1)) {
+                if (line.StartsWith("-->", StringComparison.Ordinal)) {
+                    break;
+                }
+
+                if (line.Length > 0) {
+                    changes.Add(line);
+                }
+            }
+
+            return changes;
+        }
+
         var inside = false;
-        foreach (var raw in body.ReplaceLineEndings("\n").Split('\n')) {
-            var line = raw.Trim();
+        foreach (var line in lines) {
             if (line.StartsWith('#')) {
                 inside = line.Equals(WHATS_NEW_HEADING, StringComparison.OrdinalIgnoreCase);
                 continue;
@@ -256,7 +327,6 @@ internal sealed partial class ManagerWindow {
 
         return changes;
     }
-
 
     /// <summary>The notes kept on this PC at once, then (once per session, or on Refresh) every release's from GitHub.</summary>
     private async Task LoadNotesAsync(bool refresh = false) {
