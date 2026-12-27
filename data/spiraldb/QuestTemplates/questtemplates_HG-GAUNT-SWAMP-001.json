@@ -1,0 +1,807 @@
+{
+  "$type": "Imcodec.ObjectProperty.TypeCache.EncounterTemplate, Imcodec.ObjectProperty",
+  "m_vars": [],
+  "m_questName": "HG-GAUNT-SWAMP-001",
+  "m_questNameID": 0,
+  "m_questTitle": "The Night Mire",
+  "m_questInfo": "",
+  "m_questPrep": "",
+  "m_questUnderway": "",
+  "m_questComplete": "",
+  "m_startGoals": [
+    "Goal 0",
+    "Goal"
+  ],
+  "m_startResults": {
+    "m_results": []
+  },
+  "m_endResults": {
+    "m_results": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ResDropTable, Imcodec.ObjectProperty",
+        "m_tableName": "HG-GAUNT-SWAMP-001",
+        "m_maxRolls": 0
+      }
+    ]
+  },
+  "m_prepAlways": false,
+  "m_clientTags": [],
+  "m_questLevel": 1,
+  "m_questRepeat": 1,
+  "m_onStartQuestScript": "",
+  "m_onEndQuestScript": "",
+  "m_dialogList": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+    "m_dialogs": []
+  },
+  "m_missionDoors": [],
+  "m_dynaMods": [],
+  "m_isHidden": false,
+  "m_outdated": false,
+  "m_noQuestHelper": false,
+  "m_mainline": false,
+  "m_defaultDialogAnimation": [],
+  "m_skipQHAutoSelect": false,
+  "m_questEffectInfoList": [],
+  "m_forceInteraction": false,
+  "m_checkInventoryForCrafting": false,
+  "m_playAsYourPetNPC": false,
+  "m_activityType": "ACTIVITY_NotActivity",
+  "m_behaviors": [],
+  "m_goals": [
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Goal 0",
+      "m_goalNameID": 539430343,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Night Mire Shoals",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int01",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Night Mire Shoals",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Goal",
+      "m_goalNameID": 2559431,
+      "m_goalTitle": "WizardQuestGoals_TalkNPC",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
+            "m_eventName": "ImlightDropGoals:HG-GAUNT-SWAMP-001\nGoal 0",
+            "m_subEventName": ""
+          }
+        ]
+      },
+      "m_locationName": "Night Mire Shoals",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Gator_CajunF_A_NPC.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_personaName": "HG-SWAMP-NPC01_Persona",
+      "m_usePatron": false,
+      "m_goalType": "GOAL_TYPE_PERSONA"
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Goal 1",
+      "m_goalNameID": 572984775,
+      "m_goalTitle": "WizardQuestGoals_UseItem",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Night Mire Shoals",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_itemAdjectives": [
+        "HG_SWAMP_Fanboat_01.AdjRef"
+      ],
+      "m_itemTotal": 1,
+      "m_goalType": "GOAL_TYPE_USAGE",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "WizardGameObjects_00000992",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Goal 2",
+      "m_goalNameID": 606539207,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Night Mire Swamp",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int02",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int02",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Night Mire Swamp",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Goal 3",
+      "m_goalNameID": 640093639,
+      "m_goalTitle": "WizardQuestGoals_Kill",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 2
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
+            "m_eventName": "ImlightDropGoals:HG-GAUNT-SWAMP-001\nGoal 1,Goal 2",
+            "m_subEventName": ""
+          }
+        ]
+      },
+      "m_locationName": "Night Mire Swamp",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Glowbug_Base_Balance_MOB.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int02",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_npcAdjectives": [
+        "HG_NM_Glowbug_Base_A",
+        "MONST_Insects"
+      ],
+      "m_bountyTotal": 1,
+      "m_bountyType": "BT_MOB_KILL",
+      "m_goalType": "GOAL_TYPE_BOUNTY",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00004319",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Goal 4",
+      "m_goalNameID": 673648071,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Night Mire Swamp",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int02",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int02",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Night Mire Swamp",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Goal 5",
+      "m_goalNameID": 707202503,
+      "m_goalTitle": "WizardQuestGoals_Kill",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 2
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
+            "m_eventName": "ImlightDropGoals:HG-GAUNT-SWAMP-001\nGoal 4",
+            "m_subEventName": ""
+          }
+        ]
+      },
+      "m_locationName": "Night Mire Swamp",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Gator_Cajun-Hair_A_Mob.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int02",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_npcAdjectives": [
+        "HG_NM_Gator_CajunHairF_A",
+        "HG_NM_Gator_CajunHair_A"
+      ],
+      "m_bountyTotal": 1,
+      "m_bountyType": "BT_MOB_KILL",
+      "m_goalType": "GOAL_TYPE_BOUNTY",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00004320",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Goal 6",
+      "m_goalNameID": 740756935,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Night Mire Swamp",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int02",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int02",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Night Mire Swamp",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Goal 7",
+      "m_goalNameID": 774311367,
+      "m_goalTitle": "WizardQuestGoals_Kill",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 2
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
+            "m_eventName": "ImlightDropGoals:HG-GAUNT-SWAMP-001\nGoal 6",
+            "m_subEventName": ""
+          }
+        ]
+      },
+      "m_locationName": "Night Mire Swamp",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Gator_Scientist_A_Mob.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int02",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_npcAdjectives": [
+        "HG_NM_Gator_Scientist_A"
+      ],
+      "m_bountyTotal": 1,
+      "m_bountyType": "BT_MOB_KILL",
+      "m_goalType": "GOAL_TYPE_BOUNTY",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00004321",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Goal 8",
+      "m_goalNameID": 807865799,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Night Mire Swamp",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int02",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int02",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Night Mire Swamp",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Goal 9",
+      "m_goalNameID": 841420231,
+      "m_goalTitle": "WizardQuestGoals_Kill",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 2
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
+            "m_eventName": "ImlightDropGoals:HG-GAUNT-SWAMP-001\nGoal 8",
+            "m_subEventName": ""
+          }
+        ]
+      },
+      "m_locationName": "Night Mire Swamp",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Gator_Cajun-Hair_A_Mob.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int02",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_npcAdjectives": [
+        "HG_NM_Gator_CajunHairF_A",
+        "HG_NM_Gator_CajunHair_A"
+      ],
+      "m_bountyTotal": 1,
+      "m_bountyType": "BT_MOB_KILL",
+      "m_goalType": "GOAL_TYPE_BOUNTY",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00004320",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Goal 10",
+      "m_goalNameID": 572984771,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Wrecked Riverboat",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int03",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int03",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Wrecked Riverboat",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Goal 11",
+      "m_goalNameID": 1646726595,
+      "m_goalTitle": "WizardQuestGoals_Kill",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 2
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
+            "m_eventName": "ImlightDropGoals:HG-GAUNT-SWAMP-001\nGoal 10",
+            "m_subEventName": ""
+          }
+        ]
+      },
+      "m_locationName": "Wrecked Riverboat",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Gator_Scientist_B_Mob.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int03",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_npcAdjectives": [
+        "HG_NM_Gator_ScientistMullet_A",
+        "NightMireGaunt001"
+      ],
+      "m_bountyTotal": 1,
+      "m_bountyType": "BT_MOB_KILL",
+      "m_goalType": "GOAL_TYPE_BOUNTY",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00004331",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Goal 12",
+      "m_goalNameID": 1574498877,
+      "m_goalTitle": "WizardQuestGoals_UseItem",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Wrecked Riverboat",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int03",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_itemAdjectives": [
+        "HG_SWAMP_Lifeboat_01.AdjRef"
+      ],
+      "m_itemTotal": 1,
+      "m_goalType": "GOAL_TYPE_USAGE",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "WizardGameObjects_00000993",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Goal 13",
+      "m_goalNameID": 500757053,
+      "m_goalTitle": "WizardQuestGoals_TalkNPC",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
+            "m_eventName": "ImlightDropGoals:HG-GAUNT-SWAMP-001\nGoal 12",
+            "m_subEventName": ""
+          }
+        ]
+      },
+      "m_locationName": "Night Mire Shoals",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Gator_CajunF_A_NPC.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_personaName": "HG-SWAMP-NPC01_Persona",
+      "m_usePatron": false,
+      "m_goalType": "GOAL_TYPE_PERSONA"
+    }
+  ],
+  "m_goalLogic": [
+    {
+      "m_goalsAND": [
+        "Goal"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "Goal 1",
+        "Goal 2",
+        "Goal 3"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 0
+    },
+    {
+      "m_goalsAND": [
+        "Goal 3"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "Goal 4",
+        "Goal 5"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 0
+    },
+    {
+      "m_goalsAND": [
+        "Goal 5"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "Goal 6",
+        "Goal 7"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 0
+    },
+    {
+      "m_goalsAND": [
+        "Goal 7"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "Goal 8",
+        "Goal 9"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 0
+    },
+    {
+      "m_goalsAND": [
+        "Goal 9"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "Goal 10",
+        "Goal 11"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 0
+    },
+    {
+      "m_goalsAND": [
+        "Goal 11"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "Goal 12",
+        "Goal 13"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 0
+    },
+    {
+      "m_goalsAND": [
+        "Goal 13"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [],
+      "m_completeQuest": true,
+      "m_requiredORCount": 0
+    }
+  ]
+}
