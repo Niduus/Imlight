@@ -38,6 +38,9 @@ internal sealed class ShippedExtraFiles {
 
     private readonly Dictionary<string, HashSet<string>> _versions;
     private readonly bool _known;
+    // One history instance is used for the sequential install pass. Reuse its buffers; never share them across passes.
+    private byte[]? _incomingBuffer;
+    private byte[]? _installedBuffer;
 
     private ShippedExtraFiles(Dictionary<string, HashSet<string>> versions, bool known) {
         _versions = versions;
@@ -102,6 +105,110 @@ internal sealed class ShippedExtraFiles {
         hashes.Add(Hash(shippedFile));
     }
 
+    /// <summary>
+    /// For a file not already explicitly kept, decides whether a previously shipped version must be preserved,
+    /// records the incoming version, and checks exact byte equality. Each opened file is read only once.
+    /// </summary>
+    internal (string? KeepReason, bool SameFile) AssessAndRecord(string relative, string shippedFile, string target) {
+        // Check history before recording this update's incoming hash. A locally changed or deleted version stays kept.
+        _versions.TryGetValue(relative, out var history);
+        var consultHistory = _known && history is not null;
+        if (consultHistory && !File.Exists(target)) {
+            Add(relative, shippedFile);
+            return ("it was deleted on this PC", false);
+        }
+
+        // The historical check formerly opened the installed file with FileShare.Read. Failure there still aborts
+        // the update. With no history, failure to open/read the target is simply a failed equality comparison.
+        using var historicalTarget = consultHistory ? File.OpenRead(target) : null;
+        // Recording the incoming hash still requires a readable source and uses the same share mode as Hash().
+        using var incoming = File.OpenRead(shippedFile);
+        using var comparisonTarget = consultHistory ? null : OpenComparisonTarget(target, incoming.Length);
+        var installed = historicalTarget ?? comparisonTarget;
+        if (installed is null) {
+            Record(relative, FormatHash(SHA256.HashData(incoming)));
+            return (null, false);
+        }
+
+        var compared = CompareAndHash(incoming, installed, consultHistory);
+        var reason = consultHistory && !history!.Contains(compared.InstalledHash!) ? "it was changed on this PC" : null;
+        Record(relative, compared.IncomingHash);
+        return (reason, reason is null && compared.SameFile);
+    }
+
+    private void Record(string relative, string hash) {
+        if (!_versions.TryGetValue(relative, out var hashes)) {
+            _versions[relative] = hashes = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        }
+
+        hashes.Add(hash);
+    }
+
+    private static FileStream? OpenComparisonTarget(string target, long length) {
+        try {
+            var info = new FileInfo(target);
+            if (!info.Exists || info.Length != length) {
+                return null;
+            }
+
+            return new FileStream(target, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete);
+        }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) {
+            return null;
+        }
+    }
+
+    // If the target's history matters, both streams must be hashed to completion even after an unequal chunk.
+    // Equality is always checked against the actual bytes, not their (truncated or persisted) hashes.
+    private (string IncomingHash, string? InstalledHash, bool SameFile) CompareAndHash(Stream incoming, Stream installed, bool hashInstalled) {
+        bool equal;
+        try {
+            equal = incoming.Length == installed.Length;
+        }
+        catch (Exception ex) when (!hashInstalled && (ex is IOException or UnauthorizedAccessException)) {
+            equal = false;
+        }
+
+        if (!equal) {
+            var installedHash = hashInstalled ? FormatHash(SHA256.HashData(installed)) : null;
+            return (FormatHash(SHA256.HashData(incoming)), installedHash, false);
+        }
+
+        using var incomingHash = IncrementalHash.CreateHash(HashAlgorithmName.SHA256);
+        using var installedHashState = hashInstalled ? IncrementalHash.CreateHash(HashAlgorithmName.SHA256) : null;
+        var incomingBytes = _incomingBuffer ??= new byte[81920];
+        var installedBytes = _installedBuffer ??= new byte[81920];
+        var incomingDone = false;
+        var installedDone = false;
+        while (!incomingDone || (hashInstalled && !installedDone)) {
+            var readIncoming = 0;
+            if (!incomingDone) {
+                readIncoming = incoming.ReadAtLeast(incomingBytes, incomingBytes.Length, throwOnEndOfStream: false);
+                incomingHash.AppendData(incomingBytes, 0, readIncoming);
+                incomingDone = readIncoming < incomingBytes.Length;
+            }
+
+            var readInstalled = 0;
+            if (!installedDone && (hashInstalled || equal)) {
+                try {
+                    readInstalled = installed.ReadAtLeast(installedBytes, installedBytes.Length, throwOnEndOfStream: false);
+                    installedHashState?.AppendData(installedBytes, 0, readInstalled);
+                    installedDone = readInstalled < installedBytes.Length;
+                }
+                catch (Exception ex) when (!hashInstalled && (ex is IOException or UnauthorizedAccessException)) {
+                    equal = false;
+                    installedDone = true;
+                }
+            }
+
+            if (equal && (readIncoming != readInstalled || !incomingBytes.AsSpan(0, readIncoming).SequenceEqual(installedBytes.AsSpan(0, readInstalled)))) {
+                equal = false;
+            }
+        }
+
+        return (FormatHash(incomingHash.GetHashAndReset()), installedHashState is not null ? FormatHash(installedHashState.GetHashAndReset()) : null, equal);
+    }
+
     internal void Save(string serverFolder) {
         var file = Path.Combine(serverFolder, FILE_NAME);
         var sorted = _versions.OrderBy(v => v.Key, StringComparer.OrdinalIgnoreCase)
@@ -113,8 +220,10 @@ internal sealed class ShippedExtraFiles {
     private static string Hash(string file) {
         using var stream = File.OpenRead(file);
 
-        // 16 bytes are plenty to tell versions of one file apart.
-        return Convert.ToHexString(SHA256.HashData(stream), 0, 16);
+        return FormatHash(SHA256.HashData(stream));
     }
+
+    // 16 bytes are plenty to tell versions of one file apart. Actual file equality is still byte-for-byte.
+    private static string FormatHash(byte[] hash) => Convert.ToHexString(hash, 0, 16);
 
 }
