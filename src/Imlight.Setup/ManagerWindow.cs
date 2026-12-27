@@ -111,7 +111,12 @@ internal sealed partial class ManagerWindow : Window {
             var text = new SelectableTextBlock { FontFamily = MONO, FontSize = 12.5, TextWrapping = TextWrapping.Wrap };
             void Show(LogRow? shown) {
                 text.Text = shown?.Text;
-                text.Foreground = shown?.Brush;
+                text.Foreground = shown?.Level switch {
+                    "WRN" => WARN,
+                    "ERR" or "FTL" => BAD,
+                    "DBG" or "VRB" => MUTED,
+                    _ => LOG_TEXT,
+                };
             }
 
             Show(row);
@@ -1725,7 +1730,7 @@ internal sealed partial class ManagerWindow : Window {
     }
 
     // One shown line of the server log.
-    private sealed record LogRow(string Text, IBrush Brush);
+    private sealed record LogRow(string Text, string Level);
 
     // The log is read away from the window, only while the Logs tab shows, and only when the file has changed; the
     // lines already on screen are kept and only new ones are added (redrawing all 400 every 2 seconds made it skip).
@@ -1779,12 +1784,7 @@ internal sealed partial class ManagerWindow : Window {
                                    }
                                    && (!repeated || line.Count > 1)
                                    && (words.Length == 0 || words.All(SearchText.Normalize(line.Text).Contains)))
-                    .Select(line => new LogRow(line.Count > 1 ? $"{line.Text}   ×{line.Count}" : line.Text, line.Level switch {
-                        "WRN" => WARN,
-                        "ERR" or "FTL" => BAD,
-                        "DBG" or "VRB" => MUTED,
-                        _ => LOG_TEXT,
-                    }))
+                    .Select(line => new LogRow(line.Count > 1 ? $"{line.Text}   ×{line.Count}" : line.Text, line.Level))
                     .ToList();
 
                 return (stamp, lines.Count, shown);
