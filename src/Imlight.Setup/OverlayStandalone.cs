@@ -66,6 +66,7 @@ internal static class OverlayStandalone {
 
     /// <summary>Called once the app is up: the overlay, its icon by the clock, and the designer on request.</summary>
     internal static void Begin(Application app, string installFolder) {
+        ThemeChoice.Load(installFolder);
         OverlayHost.Start(installFolder, standalone: true);
         // The sparkle button on the game: change it right there; "Full designer" opens the designer window.
         OverlayHost.DesignRequested += () => {
