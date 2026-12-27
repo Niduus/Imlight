@@ -383,18 +383,20 @@ internal sealed partial class RenderComponent(ZoneEntity entity) : ZoneEntityCom
             }
         }
 
+        // Quest looks are checked at the usual pace near the wizard and only now and then far away (QuestScanPace).
+        var near = QuestScanPace.IsNear(playerObj, Entity.ActiveGameObject);
         if (_hiddenUntilQuest.ContainsKey(playerActor)) {
-            ShowIfQuestCallsFor(playerActor, playerWizard);
+            ShowIfQuestCallsFor(playerActor, playerWizard, near);
 
             return;
         }
 
         if (playerWizard is not null) {
-            StepBackForAnotherForm(playerActor, playerWizard);
+            StepBackForAnotherForm(playerActor, playerWizard, near);
         }
 
         if (_waitingOnRequirements.ContainsKey(playerActor)) {
-            ShowIfRequirementsMet(playerActor, playerObj, playerWizard);
+            ShowIfRequirementsMet(playerActor, playerObj, playerWizard, near);
 
             return;
         }
@@ -1018,30 +1020,33 @@ internal sealed partial class RenderComponent(ZoneEntity entity) : ZoneEntityCom
         return _zoneTriggersShowIt.Value;
     }
 
-    // Looked at again every few seconds while the player moves, so a quest step that starts brings its NPC out.
-    private void ShowIfQuestCallsFor(IActorRef player, Wizard wizard) {
+    // Looked at again every few seconds while the player moves nearby (now and then from far away, and at once after
+    // their quests change), so a quest step that starts brings its NPC out.
+    private void ShowIfQuestCallsFor(IActorRef player, Wizard wizard, bool near) {
         var now = System.DateTime.UtcNow;
-        if (_questCheckedAt.TryGetValue(player, out var last) && now - last < QUEST_CHECK_INTERVAL) {
+        wizard ??= _hiddenUntilQuest[player];
+        if (_questCheckedAt.TryGetValue(player, out var last)
+            && !QuestScanPace.IsDue(last, now, near, QUEST_CHECK_INTERVAL, wizard?.CharId ?? 0)) {
             return;
         }
 
         _questCheckedAt[player] = now;
-        wizard ??= _hiddenUntilQuest[player];
         // A copy hidden for another copy (not quest-only) comes back once no step names the other.
         if (IsQuestOnly ? QuestCallsFor(wizard) : !IsHiddenCopyFor(wizard) && !IdleStepCopy(wizard)) {
             Reveal(player, wizard);
         }
     }
 
-    // Looked at again every few seconds while the player moves, as for a quest-only object.
-    private void ShowIfRequirementsMet(IActorRef player, CoreObject playerObj, Wizard wizard) {
+    // Looked at again at the same pace as a quest-only object.
+    private void ShowIfRequirementsMet(IActorRef player, CoreObject playerObj, Wizard wizard, bool near) {
         var now = System.DateTime.UtcNow;
-        if (_questCheckedAt.TryGetValue(player, out var last) && now - last < QUEST_CHECK_INTERVAL) {
+        wizard ??= _waitingOnRequirements[player];
+        if (_questCheckedAt.TryGetValue(player, out var last)
+            && !QuestScanPace.IsDue(last, now, near, QUEST_CHECK_INTERVAL, wizard?.CharId ?? 0)) {
             return;
         }
 
         _questCheckedAt[player] = now;
-        wizard ??= _waitingOnRequirements[player];
         var requirements = Entity.Info?.m_spawnRequirements;
         if (wizard is null || requirements is null || !IsEnabled
             || !RequirementDispatcher.EvaluateRequirements(requirements,
@@ -1089,7 +1094,7 @@ internal sealed partial class RenderComponent(ZoneEntity entity) : ZoneEntityCom
             return false;
         }
 
-        var placed = (Entity.Zone?.ZoneData?.m_objectList ?? []).Where(o => o is not null).Select(o => o.m_templateID.Full).ToHashSet();
+        HashSet<ulong> placed = null;
         foreach (var quest in (wizard.QuestBehavior?.CurrentQuestInstances ?? []).ToList()) {
             QuestTemplate template;
             try { template = Imlight.CoreLib.WizardData.Collections.QuestTemplateCollection.GetQuestByName(quest.QuestName); }
@@ -1102,6 +1107,7 @@ internal sealed partial class RenderComponent(ZoneEntity entity) : ZoneEntityCom
                 }
 
                 var other = Imlight.CoreLib.Game.Madlibs.QuestMadlibs.SpeakerTemplateOf(goal.m_personaName, 0);
+                placed ??= PlacedTemplates();
                 if (other != 0 && other != (ulong) self.m_templateID && placed.Contains(other)
                     && Imlight.CoreLib.Shared.Resources.CoreObjectFactory.GetCoreTemplate(other) is GameObjectTemplate form
                     && string.Equals((string) form.m_displayName, (string) self.m_displayName, System.StringComparison.Ordinal)) {
@@ -1115,10 +1121,27 @@ internal sealed partial class RenderComponent(ZoneEntity entity) : ZoneEntityCom
 
     private readonly Dictionary<IActorRef, System.DateTime> _formCheckedAt = new();
 
+    // The kinds (templates) of the objects the zone places, kept until the zone's object list changes. It was made anew on
+    // every look, a pass over every object of the zone, by every character of the zone for every wizard.
+    private HashSet<ulong> _placedTemplates;
+    private (object List, int Count) _placedTemplatesFrom;
+
+    private HashSet<ulong> PlacedTemplates() {
+        var list = Entity.Zone?.ZoneData?.m_objectList;
+        var from = ((object) list, list?.Count ?? 0);
+        if (_placedTemplates is null || !Equals(_placedTemplatesFrom.List, from.Item1) || _placedTemplatesFrom.Count != from.Item2) {
+            _placedTemplates = (list ?? []).Where(o => o is not null).Select(o => o.m_templateID.Full).ToHashSet();
+            _placedTemplatesFrom = from;
+        }
+
+        return _placedTemplates;
+    }
+
     // A quest-only character the player sees goes away again when another form of it is the one called for now.
-    private void StepBackForAnotherForm(IActorRef player, Wizard wizard) {
+    private void StepBackForAnotherForm(IActorRef player, Wizard wizard, bool near) {
         var now = System.DateTime.UtcNow;
-        if (_formCheckedAt.TryGetValue(player, out var last) && now - last < QUEST_CHECK_INTERVAL) {
+        if (_formCheckedAt.TryGetValue(player, out var last)
+            && !QuestScanPace.IsDue(last, now, near, QUEST_CHECK_INTERVAL, wizard.CharId)) {
             return;
         }
 

@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -384,10 +385,11 @@ internal sealed class InteractPersonaGoalComponent(ZoneEntity entity)
         var now = DateTime.UtcNow;
         var playerId = playerWizard.CharId;
 
-        if (_lastWizBangUpdate.TryGetValue(playerId, out var lastUpdate)) {
-            if ((now - lastUpdate).TotalSeconds < WIZBANG_UPDATE_INTERVAL_SECONDS) {
-                return;
-            }
+        // Every second near the wizard, now and then from far away, at once after their quests change (QuestScanPace).
+        if (_lastWizBangUpdate.TryGetValue(playerId, out var lastUpdate)
+            && !QuestScanPace.IsDue(lastUpdate, now, QuestScanPace.IsNear(playerObj, Entity.ActiveGameObject),
+                TimeSpan.FromSeconds(WIZBANG_UPDATE_INTERVAL_SECONDS), playerId)) {
+            return;
         }
 
         _lastWizBangUpdate[playerId] = now;

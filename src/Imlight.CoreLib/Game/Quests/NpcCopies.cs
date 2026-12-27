@@ -62,12 +62,7 @@ internal static class NpcCopies {
             return hidden;
         }
 
-        var tags = Zone.Core.ZoneObjectTags.Tags(zone);
-        foreach (var family in tags.Where(t => !t.Contains("standin", StringComparison.OrdinalIgnoreCase))
-                     .Select(t => (Tag: t, Name: PersonaName.Key(t.Replace(" instance", "", StringComparison.OrdinalIgnoreCase))))
-                     .Where(t => s_copy.IsMatch(t.Name))
-                     .GroupBy(t => s_copy.Match(t.Name).Groups["main"].Value, StringComparer.OrdinalIgnoreCase)
-                     .Where(g => g.Count() > 1)) {
+        foreach (var family in FamiliesOf(zone)) {
             if (family.Any(c => named.Contains(c.Name))) {
                 hidden.AddRange(family.Where(c => !named.Contains(c.Name)).Select(c => c.Tag));
             }
@@ -89,10 +84,31 @@ internal static class NpcCopies {
             return false;
         }
 
-        var main = m.Groups["main"].Value;
-        return Zone.Core.ZoneObjectTags.Tags(zone).Any(t => string.Equals(
-            PersonaName.Key(t.Replace(" instance", "", StringComparison.OrdinalIgnoreCase)), main, StringComparison.OrdinalIgnoreCase));
+        return NamesOf(zone).Contains(m.Groups["main"].Value);
     }
+
+    // The zone's placed objects never change while the server runs (ZoneObjectTags), so what is worked out from them is
+    // kept per zone. Worked out again on every look, every object of a zone went through every tag of the zone for each
+    // wizard every few seconds, which lagged the whole zone.
+    private static readonly System.Collections.Concurrent.ConcurrentDictionary<string, List<(string Tag, string Name)>[]> s_families
+        = new(StringComparer.OrdinalIgnoreCase);
+    private static readonly System.Collections.Concurrent.ConcurrentDictionary<string, HashSet<string>> s_names
+        = new(StringComparer.OrdinalIgnoreCase);
+
+    // The zone's NPCs placed more than once (a name and its lettered or numbered copies), each with its placed tags.
+    private static List<(string Tag, string Name)>[] FamiliesOf(string zone)
+        => s_families.GetOrAdd(zone, z => [.. Zone.Core.ZoneObjectTags.Tags(z)
+            .Where(t => !t.Contains("standin", StringComparison.OrdinalIgnoreCase))
+            .Select(t => (Tag: t, Name: PersonaName.Key(t.Replace(" instance", "", StringComparison.OrdinalIgnoreCase))))
+            .Where(t => s_copy.IsMatch(t.Name))
+            .GroupBy(t => s_copy.Match(t.Name).Groups["main"].Value, StringComparer.OrdinalIgnoreCase)
+            .Where(g => g.Count() > 1)
+            .Select(g => g.ToList())]);
+
+    // The names of the zone's placed objects, without " instance".
+    private static HashSet<string> NamesOf(string zone)
+        => s_names.GetOrAdd(zone, z => new HashSet<string>(Zone.Core.ZoneObjectTags.Tags(z)
+            .Select(t => PersonaName.Key(t.Replace(" instance", "", StringComparison.OrdinalIgnoreCase))), StringComparer.OrdinalIgnoreCase));
 
     private static Tuple<int, HashSet<string>> s_stepCopies = Tuple.Create(-1, new HashSet<string>());
 

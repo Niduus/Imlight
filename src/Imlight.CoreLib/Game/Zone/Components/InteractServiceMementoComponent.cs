@@ -94,6 +94,10 @@ internal sealed class InteractServiceMementoComponent(ZoneEntity entity)
     private readonly float _interactionRadius = 300.0f;
     private readonly Dictionary<ulong, IActorRef> _playersInInteractionRange = [];
     private readonly Dictionary<ulong, IActorRef> _playersInRenderRange = [];
+    // Where each player in the zone last was and whose wizard it is, and when their quest mark was last worked out
+    // (QuestScanPace: every second near this object, now and then far from it, at once after their quests change).
+    private readonly Dictionary<ulong, (CoreObject Spot, ulong CharId)> _wizBangPlayerSpots = [];
+    private readonly Dictionary<ulong, DateTime> _wizBangAskedAt = [];
     // Players who came into the zone already within reach (OnPlayerJoin) and have not moved since: they are sent the
     // options on the next wizbang round, which has their wizard (see OnPlayerJoin).
     private readonly HashSet<ulong> _arrivedInReach = [];
@@ -131,6 +135,8 @@ internal sealed class InteractServiceMementoComponent(ZoneEntity entity)
 
     public override void OnPlayerLeave(IActorRef playerActor, ulong id) {
         _arrivedInReach.Remove(id);
+        _wizBangPlayerSpots.Remove(id);
+        _wizBangAskedAt.Remove(id);
         _heldPrompts.Remove(playerActor);
         if (_playersInInteractionRange.Any(x => x.Value == playerActor)) {
             var playerObj = _playersInInteractionRange.First(x => x.Value == playerActor).Key;
@@ -202,6 +208,7 @@ internal sealed class InteractServiceMementoComponent(ZoneEntity entity)
         // a wizard replaces an old one (a relog or a trip back into the zone keeps the same object id): the old
         // session no longer answers, and asking it held up this NPC's symbol for everyone.
         _playersInRenderRange[playerId] = playerActor;
+        _wizBangPlayerSpots[playerId] = (playerObj, playerWizard?.CharId ?? _wizBangPlayerSpots.GetValueOrDefault(playerId).CharId);
     }
 
     // Effective interaction radius = the SMALLEST any attached service asks for (default 300).
@@ -673,11 +680,29 @@ internal sealed class InteractServiceMementoComponent(ZoneEntity entity)
             return;
         }
 
-        // Query every nearby player's wizard concurrently instead of
+        // Only the players whose mark is due: every second for a player near this object, now and then for one far
+        // away, and at once for one whose quests just changed (QuestScanPace). Asking every player in the zone every
+        // second, from every NPC, kept the zone and the players' sessions busy and lagged battles and monsters.
+        var now = DateTime.UtcNow;
+        var every = TimeSpan.FromSeconds(WIZBANG_UPDATE_INTERVAL_SECONDS);
+        var due = _playersInRenderRange.Where(pair => {
+            var (spot, charId) = _wizBangPlayerSpots.GetValueOrDefault(pair.Key);
+            return !_wizBangAskedAt.TryGetValue(pair.Key, out var last)
+                || QuestScanPace.IsDue(last, now, QuestScanPace.IsNear(spot, Entity.ActiveGameObject), every, charId);
+        }).ToList();
+        if (due.Count == 0) {
+            return;
+        }
+
+        foreach (var pair in due) {
+            _wizBangAskedAt[pair.Key] = now;
+        }
+
+        // Query every due player's wizard concurrently instead of
         // blocking on each one sequentially. A player who does not answer in time (a session that is gone) is
         // dropped, so it cannot hold up the symbol for the others.
         _wizBangQueryPending = true;
-        var playerActors = _playersInRenderRange.Values.ToArray();
+        var playerActors = due.Select(pair => pair.Value).ToArray();
         var queryTasks = playerActors.Select(async playerActor => {
             try {
                 var msg = new CHARACTER_103_PROTOCOL.MSG_QUERYACTIVEWIZARD();
@@ -715,6 +740,8 @@ internal sealed class InteractServiceMementoComponent(ZoneEntity entity)
             var gone = _playersInRenderRange.Where(x => x.Value.Equals(result.PlayerActors[i])).Select(x => x.Key).ToList();
             foreach (var playerId in gone) {
                 _playersInRenderRange.Remove(playerId);
+                _wizBangPlayerSpots.Remove(playerId);
+                _wizBangAskedAt.Remove(playerId);
             }
         }
     }
