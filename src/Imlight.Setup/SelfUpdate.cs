@@ -41,8 +41,14 @@ internal static class SelfUpdate {
 
     private const string ASSET = Edition.RELEASE_ASSET;
 
-    internal static Version CurrentVersion { get; } = ParseVersion(typeof(SelfUpdate).Assembly
-        .GetCustomAttribute<AssemblyInformationalVersionAttribute>()?.InformationalVersion) ?? new Version(0, 0, 0);
+    /// <summary>This program's whole version text, such as "0.11.0-test.2+abc123" (null for an odd build).</summary>
+    internal static string? InformationalVersion { get; } = typeof(SelfUpdate).Assembly
+        .GetCustomAttribute<AssemblyInformationalVersionAttribute>()?.InformationalVersion;
+
+    internal static Version CurrentVersion { get; } = ParseVersion(InformationalVersion) ?? new Version(0, 0, 0);
+
+    /// <summary>The test build's number (2 for 0.11.0-test.2), or null for a normal release.</summary>
+    internal static int? CurrentTestNumber { get; } = TestChannel.TestNumber(InformationalVersion);
 
     /// <summary>
     /// The exact commit this release was built from (the part after '+' in its informational version), or null for a
@@ -81,15 +87,11 @@ internal static class SelfUpdate {
             http.DefaultRequestHeaders.UserAgent.Add(new ProductInfoHeaderValue("ImlightSetup", CurrentVersion.ToString()));
             http.DefaultRequestHeaders.Accept.Add(new MediaTypeWithQualityHeaderValue("application/vnd.github+json"));
 
-            using var document = JsonDocument.Parse(await http.GetStringAsync($"https://api.github.com/repos/{RELEASE_REPOSITORY}/releases/latest"));
-            var release = document.RootElement;
-            var version = ParseVersion(release.GetProperty("tag_name").GetString());
-            var asset = release.GetProperty("assets").EnumerateArray()
-                .FirstOrDefault(a => string.Equals(a.GetProperty("name").GetString(), ASSET, StringComparison.OrdinalIgnoreCase));
-            if (version is null || version <= CurrentVersion || asset.ValueKind != JsonValueKind.Object) {
+            if (await TestChannel.NewestAsync(http) is not { } newest || !newest.IsNewer || AssetOf(newest.Release) is not { } asset) {
                 return false;
             }
 
+            var version = newest.Label;
             Console.WriteLine($"Getting the newer Imlight Setup {version}..");
             var path = Path.Combine(Path.GetTempPath(), $"{Path.GetFileNameWithoutExtension(ASSET)}-{version}.exe");
             var bytes = await http.GetByteArrayAsync(asset.GetProperty("browser_download_url").GetString());
@@ -139,14 +141,11 @@ internal static class SelfUpdate {
             http.DefaultRequestHeaders.UserAgent.Add(new ProductInfoHeaderValue("ImlightSetup", CurrentVersion.ToString()));
             http.DefaultRequestHeaders.Accept.Add(new MediaTypeWithQualityHeaderValue("application/vnd.github+json"));
 
-            using var document = JsonDocument.Parse(await http.GetStringAsync($"https://api.github.com/repos/{RELEASE_REPOSITORY}/releases/latest"));
-            var release = document.RootElement;
-            var version = ParseVersion(release.GetProperty("tag_name").GetString());
-            var asset = release.GetProperty("assets").EnumerateArray()
-                .FirstOrDefault(a => string.Equals(a.GetProperty("name").GetString(), ASSET, StringComparison.OrdinalIgnoreCase));
-            if (version is null || version <= CurrentVersion || asset.ValueKind != JsonValueKind.Object) {
+            if (await TestChannel.NewestAsync(http) is not { } newest || !newest.IsNewer || AssetOf(newest.Release) is not { } asset) {
                 return null;
             }
+
+            var version = newest.Version;
 
             // A release whose file is still uploading is skipped until it is whole (GitHub lists it while it uploads).
             if (asset.TryGetProperty("state", out var state) && state.GetString() is { } uploadState
@@ -182,7 +181,7 @@ internal static class SelfUpdate {
             }
 
             Directory.CreateDirectory(folder);
-            var path = Path.Combine(folder, $"{Path.GetFileNameWithoutExtension(ASSET)}-{version}.exe");
+            var path = Path.Combine(folder, $"{Path.GetFileNameWithoutExtension(ASSET)}-{newest.Label}.exe");
             foreach (var old in Directory.EnumerateFiles(folder, "*.exe")) {
                 if (Path.GetFullPath(old).Equals(Path.GetFullPath(path), StringComparison.OrdinalIgnoreCase)) {
                     continue;
@@ -223,18 +222,29 @@ internal static class SelfUpdate {
             http.DefaultRequestHeaders.UserAgent.Add(new ProductInfoHeaderValue("ImlightSetup", CurrentVersion.ToString()));
             http.DefaultRequestHeaders.Accept.Add(new MediaTypeWithQualityHeaderValue("application/vnd.github+json"));
 
-            using var document = JsonDocument.Parse(await http.GetStringAsync($"https://api.github.com/repos/{RELEASE_REPOSITORY}/releases/latest"));
-            var release = document.RootElement;
-            var version = ParseVersion(release.GetProperty("tag_name").GetString());
-            var hasAsset = release.GetProperty("assets").EnumerateArray()
-                .Any(a => string.Equals(a.GetProperty("name").GetString(), ASSET, StringComparison.OrdinalIgnoreCase));
-
-            return version is not null && version > CurrentVersion && hasAsset ? version : null;
+            return await TestChannel.NewestAsync(http) is { IsNewer: true } newest && AssetOf(newest.Release) is not null
+                ? newest.Version
+                : null;
         }
         catch (Exception ex) when (ex is HttpRequestException or TaskCanceledException or JsonException
                                        or KeyNotFoundException or InvalidOperationException) {
             return null;
         }
+    }
+
+    /// <summary>This edition's program among a release's files, or null when it has none.</summary>
+    internal static JsonElement? AssetOf(JsonElement release) {
+        if (!release.TryGetProperty("assets", out var assets) || assets.ValueKind != JsonValueKind.Array) {
+            return null;
+        }
+
+        foreach (var asset in assets.EnumerateArray()) {
+            if (string.Equals(asset.GetProperty("name").GetString(), ASSET, StringComparison.OrdinalIgnoreCase)) {
+                return asset;
+            }
+        }
+
+        return null;
     }
 
     /// <summary>

@@ -112,6 +112,8 @@ internal static class Program {
             return 2;
         }
 
+        // The test channel switch belongs to this install (TestChannel); updates read it.
+        TestChannel.InstallFolder = options.InstallFolder;
         switch (options.Mode) {
             case SetupMode.Start:
                 return await InstalledCommands.StartAsync(options.InstallFolder, options.NoWait);
@@ -403,8 +405,8 @@ internal static class Program {
 
             // A backup of everything made on this PC before anything is replaced (Documents\Ahziael backups).
             InstallProgress.Report("Backup", running
-                ? "Saving settings and custom files. Characters are excluded while the server is running."
-                : "Saving your settings and custom files before the update.");
+                ? "Saving settings, custom files and characters. The running server hands its characters over."
+                : "Saving your settings, custom files and characters before the update.");
             SetupLog.Info($"Installing Imlight {SelfUpdate.CurrentVersion}: making a backup first (Documents\\Ahziael backups).");
             try {
                 SetupLog.Detail("Backup before the update: " + InstallTiming.Measure("backup",
@@ -454,6 +456,14 @@ internal static class Program {
             }
 
             InstallProgress.Report("Finishing", "Updating the app and its shortcuts.");
+            // The Ahziael being replaced is kept, so Server > Ahziael > Updates can go back to it in one click.
+            try {
+                KeptVersion.Keep(options.InstallFolder);
+            }
+            catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) {
+                SetupLog.Detail("The version being replaced could not be kept for Go back: " + ex.Message);
+            }
+
             await InstallTiming.MeasureAsync("install app and shortcuts", steps.CreateShortcutsAsync);
             SetupLog.Info($"Updated to Imlight {SelfUpdate.CurrentVersion}.");
         }

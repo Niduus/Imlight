@@ -27,6 +27,11 @@ on:
         description: 'Hellhound version to publish with it, e.g. 1.0 (leave empty for none)'
         required: false
         default: ''
+      test:
+        description: 'Test build for the test channel only (a pre-release such as v0.11.0-test.1; everyone else never gets it)'
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: write
@@ -38,6 +43,8 @@ jobs:
     runs-on: windows-latest
     env:
       GENERATOR_INPUTS: ${{ secrets.IMCODEC_GENERATOR_INPUTS }}
+      # The code testers type into Ahziael's Test channel switch. Only its fingerprint is ever written anywhere.
+      TEST_CHANNEL_CODE: ${{ secrets.TEST_CHANNEL_CODE }}
     steps:
       - name: Checkout
         uses: actions/checkout@v5
@@ -59,11 +66,24 @@ jobs:
         run: |
           $version = if ("${{ github.event_name }}" -eq "workflow_dispatch") { "${{ inputs.version }}" } else { "${{ github.ref_name }}" }
           $version = $version.TrimStart('v')
-          "version=$version" >> $env:GITHUB_OUTPUT
-          "tag=v$version" >> $env:GITHUB_OUTPUT
           $hellhound = if ("${{ github.event_name }}" -eq "workflow_dispatch") { "${{ inputs.hellhound }}".Trim().TrimStart('v') } else { "" }
           if ($hellhound -and $hellhound -notmatch '^\d+\.\d+$') { throw "Hellhound version must look like 1.0, not '$hellhound'." }
+          # A test build gets the next test number of its version: v0.11.0-test.1, then v0.11.0-test.2.
+          $test = ""
+          if ("${{ github.event_name }}" -eq "workflow_dispatch" -and "${{ inputs.test }}" -eq "true") {
+            if ($version -notmatch '^\d+\.\d+\.\d+$') { throw "A test build's version must look like 1.2.3, not '$version'." }
+            if ($hellhound) { throw "A test build goes out alone: leave the other app's version empty." }
+            if (-not $env:TEST_CHANNEL_CODE) { throw "Add the repository secret TEST_CHANNEL_CODE (the code testers type in) first." }
+            if (git tag --list "v$version") { throw "v$version is already out, so a test build of it would reach nobody." }
+            $numbers = @(git tag --list "v$version-test.*" | ForEach-Object { if ($_ -match '-test\.(\d+)$') { [int]$Matches[1] } })
+            $next = if ($numbers.Count -gt 0) { ($numbers | Measure-Object -Maximum).Maximum + 1 } else { 1 }
+            $version = "$version-test.$next"
+            $test = "$next"
+          }
+          "version=$version" >> $env:GITHUB_OUTPUT
+          "tag=v$version" >> $env:GITHUB_OUTPUT
           "hellhound=$hellhound" >> $env:GITHUB_OUTPUT
+          "test=$test" >> $env:GITHUB_OUTPUT
 
       - name: Build the launcher
         shell: pwsh
@@ -79,6 +99,7 @@ jobs:
         shell: pwsh
         run: |
           $tags = @(git tag --list 'v*' | Where-Object { $_ -match '^v\d+\.\d+\.\d+$' } | Sort-Object { [version]$_.TrimStart('v') })
+          # A test build's notes count from the last normal release, like the real one will.
           $tag = "${{ steps.version.outputs.tag }}"
           $all = [System.Collections.Generic.List[object]]::new()
           $previous = $null
@@ -150,7 +171,8 @@ jobs:
           Compress-Archive -Path installer/publish/server/* -DestinationPath release/ImlightServer-win-x64.zip
 
       - name: Build the installer
-        if: env.GENERATOR_INPUTS != ''
+        # Not for test builds: the installer is for everyone.
+        if: env.GENERATOR_INPUTS != '' && steps.version.outputs.test == ''
         shell: pwsh
         run: |
           choco install innosetup --no-progress -y
@@ -186,11 +208,21 @@ jobs:
           # What changed since the last release: a count, the highlights, then New, Changed and Fixed in groups by area,
           # one short line a change, with the detail folded away and a hidden block the app's What's New reads.
           # App versions only (v1.2.3): a bot update's tag (bots-v3) is never the previous release.
-          $previous = git describe --tags --abbrev=0 --match 'v[0-9]*' --exclude $tag HEAD 2>$null
+          # Test builds (v1.2.3-test.1) are never the previous release either.
+          $previous = git describe --tags --abbrev=0 --match 'v[0-9]*' --exclude $tag --exclude '*-test.*' HEAD 2>$null
           # Each change's note file (docs/release-notes), else its pull request's title (tools/release-notes.ps1).
           $whatsNew = if ($previous) { @(& ./tools/release-notes.ps1 -From $previous -To HEAD -Format Release) } else { @() }
           if (-not $whatsNew) { $whatsNew = @("## What's new", "- Small fixes and improvements.") }
           $notes = ($whatsNew -join "`n") + "`n`n## Downloads`n" + $notes
+          $test = "${{ steps.version.outputs.test }}"
+          if ($test) {
+            # Only an Ahziael whose test code has this fingerprint takes this build (TestChannel.cs works it out the same way).
+            $code = ($env:TEST_CHANNEL_CODE -replace ' ', '').Trim().ToUpperInvariant()
+            $bytes = [Text.Encoding]::UTF8.GetBytes("ahziael-test-channel:$code")
+            $fingerprint = [Convert]::ToHexString([Security.Cryptography.SHA256]::HashData($bytes)).ToLowerInvariant()
+            $notes = "**Test build $test** for the test channel only. Players without the test code never get it.`n`n" + $notes +
+                     "`n`nTest code fingerprint: $fingerprint"
+          }
           # From a file: a long list of notes passed on the command line is too long for Windows (v0.10.858 failed so).
           $notesFile = Join-Path $env:RUNNER_TEMP 'release-notes.md'
           Set-Content -Path $notesFile -Value $notes -Encoding utf8NoBOM
@@ -202,6 +234,14 @@ jobs:
             gh release create $hellhoundTag (Get-ChildItem hellhound-release/*).FullName --title "Hellhound v$hellhound" `
               --notes-file .github/hellhound-release.md --target "${{ github.sha }}" --draft
             if ($LASTEXITCODE -ne 0) { throw "Could not make the Hellhound release." }
+          }
+          if ($test) {
+            # A pre-release is never the latest release, which is all an Ahziael off the test channel ever reads.
+            gh release create $tag (Get-ChildItem release/*).FullName --title $tag --notes-file $notesFile --target "${{ github.sha }}" --prerelease --latest=false
+            if ($LASTEXITCODE -ne 0) { throw "Could not make the test release." }
+            $latest = gh api "repos/${{ github.repository }}/releases/latest" --jq .tag_name
+            if ($latest -eq $tag) { throw "The test build became the latest release. Set the last normal release as the latest by hand now." }
+            exit 0
           }
           gh release create $tag (Get-ChildItem release/*).FullName --title $tag --notes-file $notesFile --target "${{ github.sha }}" --latest
           if ($LASTEXITCODE -ne 0) {
