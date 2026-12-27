@@ -43,15 +43,15 @@ namespace Imlight.Setup;
 internal sealed partial class ManagerWindow : Window {
 
     // The colours are the Manager's theme (ManagerTheme.cs), shared with the block editor and the Customs tab's areas.
-    private static IBrush BACKGROUND => ManagerTheme.BACKGROUND_BRUSH;
-    private static IBrush CARD => ManagerTheme.SURFACE_HIGH_BRUSH;
-    private static IBrush LINE => ManagerTheme.LINE_BRUSH;
-    private static IBrush GOOD => ManagerTheme.Brush(ManagerTheme.GOOD);
-    private static IBrush WARN => ManagerTheme.Brush(ManagerTheme.WARN);
-    private static IBrush BAD => ManagerTheme.Brush(ManagerTheme.BAD);
-    private static IBrush MUTED => ManagerTheme.MUTED_BRUSH;
-    private static IBrush LOG_BACK => ManagerTheme.Brush(ManagerTheme.LOG_BACK);
-    private static IBrush LOG_TEXT => ManagerTheme.Brush(ManagerTheme.LOG_TEXT);
+    private static readonly IBrush BACKGROUND = ManagerTheme.BACKGROUND_BRUSH;
+    private static readonly IBrush CARD = ManagerTheme.SURFACE_HIGH_BRUSH;
+    private static readonly IBrush LINE = ManagerTheme.LINE_BRUSH;
+    private static readonly IBrush GOOD = ManagerTheme.Brush(ManagerTheme.GOOD);
+    private static readonly IBrush WARN = ManagerTheme.Brush(ManagerTheme.WARN);
+    private static readonly IBrush BAD = ManagerTheme.Brush(ManagerTheme.BAD);
+    private static readonly IBrush MUTED = ManagerTheme.MUTED_BRUSH;
+    private static readonly IBrush LOG_BACK = ManagerTheme.Brush(ManagerTheme.LOG_BACK);
+    private static readonly IBrush LOG_TEXT = ManagerTheme.Brush(ManagerTheme.LOG_TEXT);
     private static readonly FontFamily MONO = ManagerTheme.MONO;
 
     private readonly ServerManager _manager;
@@ -425,12 +425,10 @@ internal sealed partial class ManagerWindow : Window {
             Tab("Collect Spells", CollectSpellsTab),
             Tab("Unlearn Spells", UnlearnSpellsTab),
             Tab("Monstrology", MonstrologyTab),
-            Tab(BONUS_STATS, BonusStatsTab),
             Tab("Bosses", BossesTab),
             Tab("Player Cheats", PlayerCheatsTab),
             Tab("Customs", CustomsTab),
             Tab("Share", ShareTab),
-            Tab(OVERRIDES_TAB, OverridesTab),
             Tab("Quest Editor", QuestEditorTab),
             Tab("Guides", GuidesTab),
             Tab(WHATS_NEW, WhatsNewPage),
@@ -504,8 +502,7 @@ internal sealed partial class ManagerWindow : Window {
         var body = SideBarLayout(nav);
 
         _echoOverlay = new ObservatoryEchoOverlay(_observatoryBus);
-        _echoOverlay.SetMovingEnabled(!MovingBackgroundOff && !ManagerMotion.Calm);
-        _echoOverlay.IsVisible = !ManagerMotion.Calm;
+        _echoOverlay.SetMovingEnabled(!MovingBackgroundOff);
         _interactionCoordinator = new ObservatoryInteractionCoordinator(this, _observatoryBus);
 
         void OnSectionToggled(Blocks.Section sec, bool open) {
@@ -573,20 +570,11 @@ internal sealed partial class ManagerWindow : Window {
             DailyBackup();
             await LoadPlayAsync();
             _timer.Start();
-            // Ahziael's Claude connector (Server > Ahziael > Claude), when it was left on. A window opened again for a new
-            // look starts it once the old window has let go of its port (ManagerWindow.Themes.cs).
-            if (!_reopenedForLook) {
-                ApplyClaude();
-            }
-
+            // Ahziael's Claude connector (Server > Ahziael > Claude), when it was left on.
+            ApplyClaude();
             _shownPage = ShownPage();
             // Instant Update looks every 5 minutes (ManagerWindow.InstantUpdate.cs); it skips while on another PC's server.
             StartInstantUpdate();
-            // A window opened again for a new look: the start-up work (server start, What's new, update checks) ran already.
-            if (_reopenedForLook) {
-                return;
-            }
-
             // On another PC's server, this PC's own server and its updates wait until "Back to my PC".
             if (IsRemote) {
                 _ = Guard(CheckForUpdateAsync);
@@ -676,12 +664,10 @@ internal sealed partial class ManagerWindow : Window {
             case "Collect Spells": LoadCollectSpells(); break;
             case "Unlearn Spells": LoadUnlearnSpells(); break;
             case "Monstrology": await LoadMonstrologyAsync(); break;
-            case BONUS_STATS: LoadBonusStats(); break;
             case "Bosses": await LoadBossesAsync(); break;
             case "Player Cheats": ShowPlayerCheats(); break;
             case "Customs": await LoadCustomsAsync(); break;
             case "Share": await LoadShareAsync(); break;
-            case OVERRIDES_TAB: LoadOverrides(); break;
             case "Quest Editor": LoadQuestEditor(); break;
             // The Make a custom wizard on the Guides tab searches the creature list.
             case "Guides":
@@ -1565,7 +1551,13 @@ internal sealed partial class ManagerWindow : Window {
                 GoBackRow(),
                 TestChannelRow()),
             IsRemote ? new Panel() : MemoryCard(),
-            LookCard(),
+            Fold("sliders", "What's New", "Look",
+                "Interface appearance and celestial motion preferences.",
+                SwitchRow("Moving celestial background", _movingBackground,
+                    "Shows gently drifting stars and orbital observatory arcs behind the workspace. Automatically switches to a static frame when off or when Reduced motion is on."),
+                SwitchRow("Pause background when unfocused", _pauseBackgroundUnfocused,
+                    "Off by default (slows gently to ~11 FPS while unfocused beside Wizard101). Turn on to freeze background motion whenever Ahziael loses focus."),
+                ReducedMotionRow()),
             IsRemote ? new Panel() : BackupsCard(),
             PrivacyCard(),
             BotFilesCard(),
@@ -3342,13 +3334,11 @@ internal sealed partial class ManagerWindow : Window {
         ["Unlearn Spells"] = ("undo", "Pick any spell your wizard knows and unlearn it: it leaves the spellbook and decks, and the training points it cost come back."),
         ["Collect Spells"] = ("sparkle", "Give a wizard every spell their finished quests, skipped side quests and trainers should have given them by now."),
         ["Monstrology"] = ("sparkle", "Give your wizard the game's own Summon Monster and Expel Monster treasure cards, for any monster with a Monstrology page."),
-        [BONUS_STATS] = ("bolt", "Give every player, or one wizard, extra stats or lower them: damage, resist, critical, health and more. Bonus stats, custom stats, buffs."),
         ["Best Gear"] = ("shield", "The best gear for your level and school by the stat you want, slot by slot, and where to get each piece."),
         ["Bosses"] = ("crown", "Change a boss's health, stats, spells and cheats."),
         ["Player Cheats"] = ("bolt", "Your own cheats in battle, made from the same blocks as a boss's."),
         ["Customs"] = ("puzzle", "Your own creatures and areas, built from the game's."),
         ["Share"] = ("link", "Export any of your customs to one file to share, or import a friend's file safely."),
-        [OVERRIDES_TAB] = ("folder", "Your own copies of Ahziael's data files, kept apart so updates never touch them and AIs never edit the base files: overrides, mods, changes."),
         ["Quest Editor"] = ("flag", "Change any quest's rewards, steps, giver, level and what it needs, or make quests of your own."),
         ["Guides"] = ("info", "Make a custom, and step-by-step help for everything else."),
         [WHATS_NEW] = ("sparkle", "What changed in each version of Ahziael: every version's patch notes, with a search."),
