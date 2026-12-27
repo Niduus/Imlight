@@ -429,6 +429,7 @@ internal sealed partial class ManagerWindow : Window {
             Tab("Player Cheats", PlayerCheatsTab),
             Tab("Customs", CustomsTab),
             Tab("Share", ShareTab),
+            Tab(OVERRIDES_TAB, OverridesTab),
             Tab("Quest Editor", QuestEditorTab),
             Tab("Guides", GuidesTab),
             Tab(WHATS_NEW, WhatsNewPage),
@@ -678,6 +679,7 @@ internal sealed partial class ManagerWindow : Window {
             case "Player Cheats": ShowPlayerCheats(); break;
             case "Customs": await LoadCustomsAsync(); break;
             case "Share": await LoadShareAsync(); break;
+            case OVERRIDES_TAB: LoadOverrides(); break;
             case "Quest Editor": LoadQuestEditor(); break;
             // The Make a custom wizard on the Guides tab searches the creature list.
             case "Guides":
@@ -3343,6 +3345,7 @@ internal sealed partial class ManagerWindow : Window {
         ["Player Cheats"] = ("bolt", "Your own cheats in battle, made from the same blocks as a boss's."),
         ["Customs"] = ("puzzle", "Your own creatures and areas, built from the game's."),
         ["Share"] = ("link", "Export any of your customs to one file to share, or import a friend's file safely."),
+        [OVERRIDES_TAB] = ("folder", "Your own copies of Ahziael's data files, kept apart so updates never touch them and AIs never edit the base files: overrides, mods, changes."),
         ["Quest Editor"] = ("flag", "Change any quest's rewards, steps, giver, level and what it needs, or make quests of your own."),
         ["Guides"] = ("info", "Make a custom, and step-by-step help for everything else."),
         [WHATS_NEW] = ("sparkle", "What changed in each version of Ahziael: every version's patch notes, with a search."),

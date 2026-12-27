@@ -38,8 +38,9 @@ internal static class ZoneLinks {
 
     private static Dictionary<string, string[]> s_links;
     private static readonly object s_lock = new();
+    private static int s_readAt;
 
-    private static string FilePath => Path.Combine(SpiralDB.ExtraPath, "Zones", "zone-links.json");
+    private static string FilePath => CustomOverrides.Pick(Path.Combine(SpiralDB.ExtraPath, "Zones", "zone-links.json"));
 
     /// <summary>The zones this zone is connected to (empty when the file does not know the zone).</summary>
     internal static IReadOnlyList<string> Of(string zone) {
@@ -55,9 +56,12 @@ internal static class ZoneLinks {
 
     private static Dictionary<string, string[]> Links() {
         lock (s_lock) {
-            if (s_links is not null) {
+            // Read again after the game data was (an update's files, or the owner's Custom Overrides changed).
+            if (s_links is not null && s_readAt == Imlight.CoreLib.Game.Tools.GameDataReload.Version) {
                 return s_links;
             }
+
+            s_readAt = Imlight.CoreLib.Game.Tools.GameDataReload.Version;
 
             var links = new Dictionary<string, string[]>(StringComparer.OrdinalIgnoreCase);
             try {

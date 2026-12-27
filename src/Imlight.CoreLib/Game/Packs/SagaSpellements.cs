@@ -92,7 +92,7 @@ public static partial class SagaSpellements {
     }
 
     private static Dictionary<string, Arc> Load() {
-        var path = Path.Combine(SpiralDB.ExtraPath, "Packs", FILE_NAME);
+        var path = CustomOverrides.Pick(Path.Combine(SpiralDB.ExtraPath, "Packs", FILE_NAME));
         if (!File.Exists(path)) {
             Logger.Warning("Saga Spellement Packs: no {0}, so their slots give a random Spellement.", Logger.Args(path));
             return [];

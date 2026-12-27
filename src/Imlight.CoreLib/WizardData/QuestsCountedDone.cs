@@ -42,7 +42,7 @@ public static class QuestsCountedDone {
     /// <summary>Reads the list. Runs after SpiralDB loads; a code the server has a quest for is left out.</summary>
     public static void Load(string extraPath) {
         try {
-            var path = Path.Combine(extraPath ?? "", FILE_NAME);
+            var path = CustomOverrides.Pick(Path.Combine(extraPath ?? "", FILE_NAME));
             if (!File.Exists(path)) {
                 s_done = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
                 return;

@@ -39,7 +39,7 @@ internal static class DungeonExits {
 
     internal sealed record Exit(string Zone, string ExitZone, string Spot);
 
-    private static readonly Lazy<Dictionary<string, Exit>> s_exits = new(Load);
+    private static readonly Imlight.CoreLib.Game.Tools.ReloadingLazy<Dictionary<string, Exit>> s_exits = new(Load);
 
     /// <summary>The way out of <paramref name="zonePath"/>, or null when Wizard404 had none.</summary>
     internal static Exit Of(string zonePath)
@@ -47,7 +47,7 @@ internal static class DungeonExits {
 
     private static Dictionary<string, Exit> Load() {
         var exits = new Dictionary<string, Exit>(StringComparer.OrdinalIgnoreCase);
-        var file = Path.Combine(SpiralDB.ExtraPath, "DungeonExits.json");
+        var file = CustomOverrides.Pick(Path.Combine(SpiralDB.ExtraPath, "DungeonExits.json"));
         try {
             if (File.Exists(file)) {
                 foreach (var exit in JsonSerializer.Deserialize<List<Exit>>(File.ReadAllText(file)) ?? []) {
