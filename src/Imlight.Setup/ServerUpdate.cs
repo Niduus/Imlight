@@ -20,6 +20,7 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
+using System.Threading;
 
 namespace Imlight.Setup;
 
@@ -68,27 +69,62 @@ internal static class ServerUpdate {
     ];
 
     /// <summary>Sorts what installing the server in <paramref name="build"/> over <paramref name="server"/> changes.</summary>
-    internal static ServerUpdateSort Sort(string build, string server) {
+    internal static ServerUpdateSort Sort(string build, string server)
+        => SortCore(build, server, Environment.ProcessorCount, CancellationToken.None);
+
+    // This phase only classifies files; no read result is reused to overwrite installed files. The installer still
+    // compares the current contents and applies the custom/deleted-file rules at the time it copies each file.
+    internal static ServerUpdateSort SortCore(string build, string server, int workers, CancellationToken cancellationToken) {
         var sort = new ServerUpdateSort([], [], []);
+        var data = new List<(string File, string Relative)>(OrderedReadChecks.MAX_BATCH);
+        void FlushData() {
+            if (data.Count == 0) {
+                return;
+            }
+
+            var changed = OrderedReadChecks.Run(data.Count, workers,
+                index => !SameFile(data[index].File, Path.Combine(server, data[index].Relative)), cancellationToken);
+            // Preserve Directory.EnumerateFiles order within each category, regardless of the order reads finish.
+            for (var i = 0; i < data.Count; i++) {
+                if (!changed[i]) {
+                    continue;
+                }
+                var relative = data[i].Relative;
+                if (s_liveData.Any(live => relative["spiraldb-extra/".Length..].StartsWith(live, StringComparison.OrdinalIgnoreCase))) {
+                    sort.LiveData.Add(relative);
+                }
+                else {
+                    sort.LaterData.Add(relative);
+                }
+            }
+            data.Clear();
+        }
+
         foreach (var file in Directory.EnumerateFiles(build, "*", SearchOption.AllDirectories)) {
+            cancellationToken.ThrowIfCancellationRequested();
             var relative = Path.GetRelativePath(build, file).Replace('\\', '/');
             if (s_stamps.Contains(relative, StringComparer.OrdinalIgnoreCase)
-                || relative.Equals("Config/Imlight.ini", StringComparison.OrdinalIgnoreCase)
-                || SameFile(file, Path.Combine(server, relative))) {
+                || relative.Equals("Config/Imlight.ini", StringComparison.OrdinalIgnoreCase)) {
                 // Imlight.ini only gets new settings added, and the server reads it again by itself.
                 continue;
             }
 
-            if (!relative.StartsWith("spiraldb-extra/", StringComparison.OrdinalIgnoreCase)) {
-                sort.Program.Add(relative);
-            }
-            else if (s_liveData.Any(live => relative["spiraldb-extra/".Length..].StartsWith(live, StringComparison.OrdinalIgnoreCase))) {
-                sort.LiveData.Add(relative);
+            if (relative.StartsWith("spiraldb-extra/", StringComparison.OrdinalIgnoreCase)) {
+                data.Add((file, relative));
+                if (data.Count == OrderedReadChecks.MAX_BATCH) {
+                    FlushData();
+                }
             }
             else {
-                sort.LaterData.Add(relative);
+                // Keep restart-sensitive program-file comparisons serial and in their traversal order.
+                FlushData();
+                if (!SameFile(file, Path.Combine(server, relative))) {
+                    sort.Program.Add(relative);
+                }
             }
         }
+        FlushData();
+        cancellationToken.ThrowIfCancellationRequested();
 
         return sort;
     }
