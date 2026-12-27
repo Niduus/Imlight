@@ -783,6 +783,7 @@ internal sealed class SetupSteps : IDisposable {
         }
 
         InstallServer(PendingServerFolder);
+        InstallProgress.Report("Cleanup", "Removing the prepared files after installation.");
         InstallTiming.Measure("clear completed install marker", () => ClearUnfinishedMark(_options.InstallFolder));
         InstallTiming.Measure("cleanup pending build", () => Directory.Delete(PendingServerFolder, recursive: true));
         InstallTiming.Measure("clear server waiting marker", () => File.Delete(Path.Combine(PendingFolder, ServerUpdate.WAITING_FILE)));
@@ -798,9 +799,12 @@ internal sealed class SetupSteps : IDisposable {
             return;
         }
 
+        InstallProgress.Report("Read file history", "Loading shipped-file history for the data update.");
         var shipped = InstallTiming.Measure("load shipped history", () => ShippedExtraFiles.Load(ServerFolder));
+        InstallProgress.Report("Compare and copy", "Checking the prepared data files against your server.");
         InstallTiming.Measure("compare/copy live data", () => CopyFolder(PendingServerFolder, ServerFolder,
             keepIfPresent: ["spiraldb-extra/DropOdds.json"], shipped, data.Contains));
+        InstallProgress.Report("History and settings", "Saving the history of the data installed now.");
         InstallTiming.Measure("save shipped history", () => shipped.Save(ServerFolder));
     }
 
@@ -892,9 +896,12 @@ internal sealed class SetupSteps : IDisposable {
         var existingConfig = File.Exists(ConfigFile);
         // DropOdds.json is tuned by hand on this PC (the drop chances of every Wizard404 drop table), so an update keeps it.
         // Any other spiraldb-extra file changed or deleted on this PC is kept as it is too (ShippedExtraFiles).
+        InstallProgress.Report("Read file history", "Loading shipped-file history before comparing custom files.");
         var shipped = InstallTiming.Measure("load shipped history", () => ShippedExtraFiles.Load(ServerFolder));
+        InstallProgress.Report("Compare and copy", "Checking the prepared files against your server.");
         InstallTiming.Measure("compare/copy server files", () => CopyFolder(build, ServerFolder,
             keepIfPresent: ["Config/Imlight.ini", "spiraldb-extra/DropOdds.json"], shipped));
+        InstallProgress.Report("History and settings", "Saving file history and updating configuration defaults.");
         InstallTiming.Measure("save shipped history", () => shipped.Save(ServerFolder));
         if (!File.Exists(Path.Combine(build, ServerSource.STAMP_FILE))) {
             // An older build's stamp would say the server is still that version.
@@ -970,6 +977,8 @@ internal sealed class SetupSteps : IDisposable {
                     }
 
                     progress.Kept();
+
+                    InstallProgress.CountKept();
                     continue;
                 }
 
@@ -980,22 +989,26 @@ internal sealed class SetupSteps : IDisposable {
                         SetupLog.Detail($"Kept {relative}: {reason}.");
                         kept++;
                         progress.Kept();
+                        InstallProgress.CountKept();
                         continue;
                     }
 
                     if (decision.SameFile) {
                         progress.Unchanged();
+                        InstallProgress.CountUnchanged();
                         continue;
                     }
                 }
                 else if (programComparer.SameFile(relative, file, target, comparer.SameInstalledFile)) {
                     progress.Unchanged();
+                    InstallProgress.CountUnchanged();
                     continue;
                 }
 
                 Directory.CreateDirectory(Path.GetDirectoryName(target)!);
                 File.Copy(file, target, overwrite: true);
                 progress.Copied();
+                InstallProgress.CountCopied();
             }
 
             complete = true;

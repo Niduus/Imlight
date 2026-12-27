@@ -350,6 +350,8 @@ internal static class Program {
     /// Installs what --prepare-update built, once the app has closed (which stops the server), then opens the app again.
     /// </summary>
     private static async Task<int> ApplyUpdateAsync(SetupOptions options) {
+        using var progress = options.WaitForProcess is not null ? InstallProgress.Start() : null;
+        InstallProgress.Report("Preparing", "Waiting for Ahziael to close before installing.");
         if (options.WaitForProcess is { } pid) {
             try {
                 using var app = Process.GetProcessById(pid);
@@ -362,6 +364,7 @@ internal static class Program {
 
         // Another update step may still be finishing (a build the app started for a game patch, say): wait for it
         // rather than put two updates in at once. If it never finishes, the app opens as it was.
+        InstallProgress.Report("Preparing", "Waiting for any other update to finish.");
         var updateLock = UpdateLock.TryTake(options.InstallFolder, $"Installing Imlight {SelfUpdate.CurrentVersion}");
         for (var waited = 0; updateLock is null && waited < 600; waited += 5) {
             await Task.Delay(TimeSpan.FromSeconds(5));
@@ -370,7 +373,8 @@ internal static class Program {
 
         if (updateLock is null || !SetupLog.Open(options.InstallFolder)) {
             updateLock?.Dispose();
-            OpenApp(options.InstallFolder, options.StartServer);
+            var reopened = OpenApp(options.InstallFolder, options.StartServer);
+            InstallProgress.Finish(false, reopened ? "Another update is still using the installer. Ahziael reopened." : "The installer was busy and Ahziael could not reopen. Open it again manually.");
 
             return 3;
         }
@@ -378,6 +382,7 @@ internal static class Program {
         using var heldLock = updateLock;
         using var steps = new SetupSteps(options);
         var exitCode = 0;
+        var waitingForRestart = false;
         try {
             // Never a server built by another version. Nothing is changed; the app opens as it was and builds the right
             // one.
@@ -388,12 +393,16 @@ internal static class Program {
 
             // The server keeps running whenever the update allows it: only a change to its program needs a restart, and
             // Ahziael does that when it is safe. An older app stopped the server before this runs.
+            InstallProgress.Report("Recovery", "Checking for an interrupted installation.");
             var running = InstalledCommands.IsServerRunning(options.InstallFolder);
             if (!running && SetupSteps.FinishInterruptedInstall(options.InstallFolder) is { } repaired) {
                 SetupLog.Info(repaired);
             }
 
             // A backup of everything made on this PC before anything is replaced (Documents\Ahziael backups).
+            InstallProgress.Report("Backup", running
+                ? "Saving settings and custom files. Characters are excluded while the server is running."
+                : "Saving your settings and custom files before the update.");
             SetupLog.Info($"Installing Imlight {SelfUpdate.CurrentVersion}: making a backup first (Documents\\Ahziael backups).");
             try {
                 SetupLog.Detail("Backup before the update: " + InstallTiming.Measure("backup",
@@ -401,11 +410,15 @@ internal static class Program {
             }
             catch (Exception ex) {
                 SetupLog.Detail("The backup before the update could not be made: " + ex.Message);
+                InstallProgress.Warning("The backup could not be made. See setup-log.txt for details.");
             }
 
+            if (running) InstallProgress.Report("Compare and copy", "Checking what can be installed now.");
             var sort = running ? InstallTiming.Measure("sort running server update", steps.SortPendingServer) : null;
             if (sort is { NeedsRestart: true }) {
+                waitingForRestart = true;
                 steps.LeavePendingServerForRestart();
+                InstallProgress.Warning("Some server changes are waiting for a safe restart.");
                 SetupLog.Detail("Changed server program files: " + string.Join(", ", sort.Program.Take(20)));
                 // Live patches on: the update's server code goes into the running server instead (LiveUpdate).
                 var whyNotLive = LiveUpdate.WhyNot(options.InstallFolder, steps.PendingServerFolder, steps.ServerFolder, sort);
@@ -438,12 +451,14 @@ internal static class Program {
                 }
             }
 
+            InstallProgress.Report("Finishing", "Updating the app and its shortcuts.");
             await InstallTiming.MeasureAsync("install app and shortcuts", steps.CreateShortcutsAsync);
             SetupLog.Info($"Updated to Imlight {SelfUpdate.CurrentVersion}.");
         }
         catch (Exception ex) {
             SetupLog.Error(ex is SetupException ? ex.Message : $"The update could not be installed: {ex.Message}");
             SetupLog.Detail(ex.ToString());
+            InstallProgress.Warning(ex is SetupException ? ex.Message : $"The update could not be installed: {ex.Message}");
             exitCode = 1;
         }
         finally {
@@ -453,7 +468,13 @@ internal static class Program {
         // The app opens again either way; a failed update leaves the old server in place.
         heldLock.Dispose();
 
-        return OpenApp(options.InstallFolder, options.StartServer) ? exitCode : 1;
+        var opened = OpenApp(options.InstallFolder, options.StartServer);
+        var installed = exitCode == 0 && opened;
+        InstallProgress.Finish(installed, opened
+            ? (exitCode == 0 ? waitingForRestart ? "The update is prepared; server program files apply on restart." : "The update is installed and Ahziael is reopening." : "Ahziael is reopening. See setup-log.txt for details.")
+            : "Ahziael could not reopen. Open it manually and check setup-log.txt.",
+            installed && waitingForRestart ? "Update waiting for restart" : null);
+        return opened ? exitCode : 1;
     }
 
     private static bool OpenApp(string installFolder, bool startServer) {

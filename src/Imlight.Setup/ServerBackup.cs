@@ -145,6 +145,7 @@ internal static class ServerBackup {
                         using var to = zip.CreateEntry(entry, level).Open();
                         source.CopyTo(to);
                         counts[part] = counts.GetValueOrDefault(part) + 1;
+                        InstallProgress.BackupCount(counts.Values.Sum());
                     }
                     catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) {
                         // A file in use or gone is left out; the rest still counts.
@@ -154,8 +155,9 @@ internal static class ServerBackup {
                 // Ahziael's own files and folders, minus what setup and updates make again.
                 var install = Path.GetFullPath(installFolder);
                 if (Directory.Exists(install)) {
-                    foreach (var file in Directory.EnumerateFiles(install).Where(Keep)) {
-                        Add(file, APP_PART + Path.GetFileName(file), "Ahziael");
+                    foreach (var file in Directory.EnumerateFiles(install)) {
+                        if (Keep(file)) Add(file, APP_PART + Path.GetFileName(file), "Ahziael");
+                        InstallProgress.BackupChecked();
                     }
 
                     foreach (var sub in Directory.EnumerateDirectories(install)) {
@@ -164,8 +166,9 @@ internal static class ServerBackup {
                             continue;
                         }
 
-                        foreach (var file in Directory.EnumerateFiles(sub, "*", SearchOption.AllDirectories).Where(Keep)) {
-                            Add(file, APP_PART + Relative(install, file), "Ahziael");
+                        foreach (var file in Directory.EnumerateFiles(sub, "*", SearchOption.AllDirectories)) {
+                            if (Keep(file)) Add(file, APP_PART + Relative(install, file), "Ahziael");
+                            InstallProgress.BackupChecked();
                         }
                     }
                 }
@@ -173,12 +176,12 @@ internal static class ServerBackup {
                 if (Directory.Exists(server)) {
                     // The settings, and the files the tabs save beside the server's program (Crown Shop, events, codes...).
                     var ini = Path.Combine(server, "Config", "Imlight.ini");
-                    if (File.Exists(ini)) {
-                        Add(ini, SERVER_PART + "Config/Imlight.ini", "Server");
-                    }
+                    if (File.Exists(ini)) Add(ini, SERVER_PART + "Config/Imlight.ini", "Server");
+                    InstallProgress.BackupChecked();
 
-                    foreach (var file in Directory.EnumerateFiles(server).Where(IsServerSave)) {
-                        Add(file, SERVER_PART + Path.GetFileName(file), "Server");
+                    foreach (var file in Directory.EnumerateFiles(server)) {
+                        if (IsServerSave(file)) Add(file, SERVER_PART + Path.GetFileName(file), "Server");
+                        InstallProgress.BackupChecked();
                     }
 
                     // Customs, areas, cheats, drop tables: every spiraldb-extra file made or changed on this PC.
@@ -193,6 +196,7 @@ internal static class ServerBackup {
                 if (withDatabase) {
                     foreach (var file in Directory.EnumerateFiles(database!, "*", SearchOption.AllDirectories)) {
                         Add(file, DATABASE_PART + Relative(database!, file), "Database");
+                        InstallProgress.BackupChecked();
                     }
                 }
 
