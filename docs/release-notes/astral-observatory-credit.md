@@ -1,4 +1,5 @@
 Changed: Credits name J3 for Ahziael's design
-Ahziael's look, the Astral Observatory, was designed by J3. Help > Credits now says so, and so does the Credits list on the project's GitHub page.
+Area: Ahziael app
+Help > Credits now says that J3 designed Ahziael's look, the Astral Observatory.
 Where: Help > Credits
 Test: Open Help > Credits and check that the line for J3 is there.
