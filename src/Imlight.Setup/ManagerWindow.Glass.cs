@@ -143,6 +143,11 @@ internal sealed partial class ManagerWindow {
     /// </summary>
     private Control Header() {
         var brandWordmark = ManagerTheme.BrandWordmark(Edition.NAME, 13);
+        // "Created by Niduus" stays readable beside the name in the top bar (it folds away only in a narrow window).
+        var brandCredit = new TextBlock {
+            Text = "Created by Niduus", FontSize = ManagerTheme.FONT_SMALL, Foreground = MUTED,
+            VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(2, 1, 0, 0),
+        };
         var brandButton = new Button {
             Classes = { "spine-btn" },
             Width = double.NaN,
@@ -152,7 +157,7 @@ internal sealed partial class ManagerWindow {
             Cursor = new Avalonia.Input.Cursor(Avalonia.Input.StandardCursorType.Hand),
             Content = new StackPanel {
                 Orientation = Orientation.Horizontal, Spacing = 8, VerticalAlignment = VerticalAlignment.Center,
-                Children = { ManagerTheme.BrandEmblem(24), brandWordmark },
+                Children = { ManagerTheme.BrandEmblem(24), brandWordmark, brandCredit },
             },
         };
         AutomationProperties.SetName(brandButton, $"{Edition.NAME} Home");
@@ -244,6 +249,7 @@ internal sealed partial class ManagerWindow {
 
         void ApplyHeaderLayout(double width) {
             brandWordmark.IsVisible = width >= 900;
+            brandCredit.IsVisible = width >= 1100;
             updateWords.IsVisible = width >= 1520;
             livePatches.IsVisible = width >= 1180;
             overflow.IsVisible = width < 1180;

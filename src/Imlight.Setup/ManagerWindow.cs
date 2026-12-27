@@ -3443,7 +3443,7 @@ internal sealed partial class ManagerWindow : Window {
         var (icon, line) = s_tabs.TryGetValue(header, out var look) ? look : ("sliders", "");
         var about = new TextBlock {
             Text = line, FontSize = ManagerTheme.FONT_SMALL, Foreground = MUTED, TextWrapping = TextWrapping.Wrap,
-            Margin = new Thickness(26, 2, 26, 0), MaxWidth = ManagerTheme.TWO_COLUMN_MAX_WIDTH - 4,
+            Margin = new Thickness(26, 14, 26, 6), MaxWidth = ManagerTheme.TWO_COLUMN_MAX_WIDTH - 4,
         };
         var top = new StackPanel { Children = { about } };
         if (s_testingTools.Contains(header)) {

@@ -300,7 +300,7 @@ internal sealed partial class ManagerWindow {
                                     Children = {
                                         wordmark,
                                         new TextBlock {
-                                            Text = "Spiral Workbench",
+                                            Text = "Created by Niduus",
                                             FontFamily = ManagerTheme.SERIF,
                                             FontSize = 13.5,
                                             Foreground = ManagerTheme.Brush(ManagerTheme.GOLD_LIGHT),
