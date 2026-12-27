@@ -19,6 +19,7 @@
 using System;
 using System.Diagnostics;
 using Avalonia;
+using Avalonia.Automation;
 using Avalonia.Controls;
 using Avalonia.Controls.Shapes;
 using Avalonia.Input;
@@ -39,7 +40,7 @@ internal sealed partial class ManagerWindow {
     private const double CREDIT_AVATAR_SIZE = 22;
 
     /// <summary>The credit beside the app's name in the header: a pill with the picture and "Created by Niduus".</summary>
-    private static Border CreditChip() {
+    private static Button CreditChip() {
         var avatar = new Ellipse {
             Width = CREDIT_AVATAR_SIZE, Height = CREDIT_AVATAR_SIZE,
             Stroke = ManagerTheme.Brush(ManagerTheme.ACCENT_LIGHT, 150), StrokeThickness = 1,
@@ -50,32 +51,49 @@ internal sealed partial class ManagerWindow {
             ? ManagerTheme.SURFACE_HIGH_BRUSH
             : new ImageBrush(picture) { Stretch = Stretch.UniformToFill };
 
-        var idle = ManagerTheme.Brush(ManagerTheme.ACCENT, 34);
-        var chip = new Border {
-            CornerRadius = new CornerRadius(ManagerTheme.RADIUS_PILL), Padding = new Thickness(3, 3, 12, 3), Background = idle,
-            BorderBrush = ManagerTheme.Brush(ManagerTheme.ACCENT_LIGHT, 90), BorderThickness = new Thickness(1),
+        var chip = new Button {
+            Classes = { "chrome-chip" },
             VerticalAlignment = VerticalAlignment.Center, Cursor = new Cursor(StandardCursorType.Hand),
-            Child = new StackPanel {
-                Orientation = Orientation.Horizontal, Spacing = 8,
+            Content = new StackPanel {
+                Orientation = Orientation.Horizontal, Spacing = 7,
                 Children = {
                     avatar,
                     new TextBlock {
-                        Text = "Created by Niduus", FontSize = ManagerTheme.FONT_SMALL, FontWeight = FontWeight.SemiBold,
+                        Text = "Created by Niduus", FontSize = ManagerTheme.FONT_SMALL, FontWeight = FontWeight.Medium,
                         Foreground = ManagerTheme.Brush(ManagerTheme.TEXT_SOFT), VerticalAlignment = VerticalAlignment.Center,
                     },
                 },
             },
         };
+        AutomationProperties.SetName(chip, "Created by Niduus — open GitHub");
         ToolTip.SetTip(chip, "github.com/Niduus");
-        chip.PointerEntered += (_, _) => chip.Background = ManagerTheme.Brush(ManagerTheme.ACCENT, 80);
-        chip.PointerExited += (_, _) => chip.Background = idle;
-        chip.PointerReleased += (_, e) => {
-            if (e.InitialPressMouseButton == MouseButton.Left) {
-                OpenInBrowser(CREDIT_URL);
-            }
-        };
+        chip.Click += (_, _) => OpenInBrowser(CREDIT_URL);
 
         return chip;
+    }
+
+    private static Button CreditSpineButton() {
+        var avatar = new Ellipse {
+            Width = 24, Height = 24,
+            Stroke = ManagerTheme.Brush(ManagerTheme.GOLD, 150), StrokeThickness = 1.2,
+            VerticalAlignment = VerticalAlignment.Center,
+            HorizontalAlignment = HorizontalAlignment.Center,
+        };
+        var picture = LoadAvatar();
+        avatar.Fill = picture is null
+            ? ManagerTheme.SURFACE_HIGH_BRUSH
+            : new ImageBrush(picture) { Stretch = Stretch.UniformToFill };
+
+        var button = new Button {
+            Classes = { "spine-btn" },
+            Height = 38,
+            Cursor = new Cursor(StandardCursorType.Hand),
+            Content = avatar,
+        };
+        AutomationProperties.SetName(button, "Created by Niduus — open GitHub");
+        ToolTip.SetTip(button, "Created by Niduus (github.com/Niduus)");
+        button.Click += (_, _) => OpenInBrowser(CREDIT_URL);
+        return button;
     }
 
     private const string CREDITS = "Credits";

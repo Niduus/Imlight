@@ -18,9 +18,12 @@
 
 using System.Collections.Generic;
 using Avalonia;
+using Avalonia.Animation;
+using Avalonia.Automation;
 using Avalonia.Controls;
 using Avalonia.Layout;
 using Avalonia.Media;
+using Avalonia.Media.Transformation;
 
 namespace Imlight.Setup.Blocks;
 
@@ -42,37 +45,67 @@ internal sealed class Section : Border {
         Title = title;
         Icon = icon;
         Accent = accent;
-        // The look is the Manager's theme (ManagerTheme.cs): every tab's sections are cards like this one.
-        Background = ManagerTheme.SURFACE_BRUSH;
+        // Engraved Manuscript Folio: translucent slate-teal surface, crisp 6px border, subtle top brass hairline, unboxed glyph, serif title.
+        Background = ManagerTheme.FOLIO_BRUSH;
         BorderBrush = ManagerTheme.LINE_BRUSH;
         BorderThickness = new Thickness(1);
         CornerRadius = new CornerRadius(ManagerTheme.RADIUS);
         ClipToBounds = true;
         Padding = new Thickness(0);
         // A section with nothing under its header (just a title and its line) needs no room below.
-        _body.Padding = content is Panel { Children.Count: 0 } ? new Thickness(0, 0, 0, 2) : new Thickness(18, 4, 18, 18);
+        _body.Padding = content is Panel { Children.Count: 0 } ? new Thickness(0, 0, 0, 2) : new Thickness(18, 6, 18, 16);
         _body.Child = content;
-        _chevron = BlockIcons.Icon("down", 16, ManagerTheme.MUTED_BRUSH);
-        var header = new Border {
-            Background = Brushes.Transparent, Padding = new Thickness(14, 12), Cursor = new Avalonia.Input.Cursor(Avalonia.Input.StandardCursorType.Hand),
-            Child = new DockPanel {
+        _chevron = BlockIcons.Icon("down", 14, ManagerTheme.MUTED_BRUSH);
+        _chevron.RenderTransformOrigin = RelativePoint.Center;
+        _chevron.Transitions = new Transitions {
+            new TransformOperationsTransition {
+                Property = RenderTransformProperty,
+                Duration = ManagerMotion.FAST,
+                Easing = ManagerMotion.EASE_OUT,
+            },
+        };
+        var accentColor = (accent as ISolidColorBrush)?.Color ?? ManagerTheme.GOLD;
+        var topRule = new Border {
+            Height = 2,
+            Background = new LinearGradientBrush {
+                StartPoint = new RelativePoint(0, 0, RelativeUnit.Relative),
+                EndPoint = new RelativePoint(1, 0, RelativeUnit.Relative),
+                GradientStops = {
+                    new GradientStop(Color.FromArgb(145, ManagerTheme.GOLD.R, ManagerTheme.GOLD.G, ManagerTheme.GOLD.B), 0),
+                    new GradientStop(Color.FromArgb(65, accentColor.R, accentColor.G, accentColor.B), 0.35),
+                    new GradientStop(Color.FromArgb(0, accentColor.R, accentColor.G, accentColor.B), 1),
+                },
+            },
+        };
+        var glyphColor = Color.FromRgb(
+            (byte)((accentColor.R + ManagerTheme.GOLD_LIGHT.R) / 2),
+            (byte)((accentColor.G + ManagerTheme.GOLD_LIGHT.G) / 2),
+            (byte)((accentColor.B + ManagerTheme.GOLD_LIGHT.B) / 2));
+        var header = new Button {
+            Classes = { "section-header" },
+            Cursor = new Avalonia.Input.Cursor(Avalonia.Input.StandardCursorType.Hand),
+            Content = new DockPanel {
                 Children = {
-                    Docked(new Border { Margin = new Thickness(0, 0, 12, 0), Child = BlockIcons.Tile(icon, accent), VerticalAlignment = VerticalAlignment.Center }, Dock.Left),
+                    Docked(new Border { Margin = new Thickness(0, 1, 11, 0), Child = BlockIcons.Icon(icon, 16, ManagerTheme.Brush(glyphColor)), VerticalAlignment = VerticalAlignment.Center }, Dock.Left),
                     Docked(new StackPanel { Orientation = Orientation.Horizontal, Spacing = 10, VerticalAlignment = VerticalAlignment.Center, Children = { _badge, _chevron } }, Dock.Right),
                     new StackPanel {
                         VerticalAlignment = VerticalAlignment.Center, Spacing = 2,
                         Children = {
-                            new TextBlock { Text = title, FontSize = ManagerTheme.FONT_SECTION, FontWeight = FontWeight.SemiBold },
-                            new TextBlock { Text = help, TextWrapping = TextWrapping.Wrap, Foreground = ManagerTheme.MUTED_BRUSH, IsVisible = help.Length > 0 },
+                            new TextBlock { Text = title, FontFamily = ManagerTheme.SERIF, FontSize = ManagerTheme.FONT_SECTION, FontWeight = FontWeight.SemiBold },
+                            new TextBlock { Text = help, TextWrapping = TextWrapping.Wrap, FontSize = ManagerTheme.FONT_SMALL, Foreground = ManagerTheme.MUTED_BRUSH, IsVisible = help.Length > 0 },
                         },
                     },
                 },
             },
         };
-        ToolTip.SetTip(header, "Click to fold this section shut or open it");
-        header.PointerReleased += (_, _) => SetOpen(!_body.IsVisible);
-        var stripe = new Border { Height = 3, Background = accent, Opacity = 0.9 };
-        Child = new StackPanel { Children = { stripe, header, _body } };
+        AutomationProperties.SetName(header, title);
+        if (help.Length > 0) {
+            AutomationProperties.SetHelpText(header, help);
+        }
+
+        ToolTip.SetTip(header, "Toggle section");
+        header.Click += (_, _) => SetOpen(!_body.IsVisible, userInitiated: true);
+        Child = new StackPanel { Children = { topRule, header, _body } };
     }
 
     private static T Docked<T>(T control, Dock dock) where T : Control {
@@ -81,9 +114,19 @@ internal sealed class Section : Border {
         return control;
     }
 
-    internal void SetOpen(bool open) {
+    internal static event System.Action<Section, bool>? SectionToggled;
+
+    internal void SetOpen(bool open, bool userInitiated = false) {
+        var changed = _body.IsVisible != open;
         _body.IsVisible = open;
-        _chevron.RenderTransform = open ? null : new RotateTransform(-90);
+        _chevron.RenderTransform = TransformOperations.Parse(open ? "rotate(0deg)" : "rotate(-90deg)");
+        if (open && changed) {
+            ManagerMotion.AnimateEntrance(_body, 4, ManagerMotion.STANDARD);
+        }
+
+        if (userInitiated && changed) {
+            SectionToggled?.Invoke(this, open);
+        }
     }
 
     /// <summary>A short note in the header, such as "Changed" or "3 cheats".</summary>

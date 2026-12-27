@@ -47,7 +47,7 @@ internal sealed partial class ManagerWindow {
     internal const string GAME_FILES_STEP_AURORIUM = "2. In Ahziael, go to Server > Game Files > Aurorium. Click Install " +
         "Aurorium, then Start Aurorium, and leave it open until it stops downloading. Then turn on \"Server uses Aurorium's files\".";
 
-    /// <summary>The gold notice at the top of Home, with buttons to the Aurorium card and to Discord.</summary>
+    /// <summary>Compact expandable brass-amber Setup Checklist Folio for the Home telemetry rail, preserving all text and actions.</summary>
     private Control HomeGameFilesNotice() {
         var warn = ManagerTheme.WARN;
         var goToFiles = Primary("Go to Game Files");
@@ -57,36 +57,73 @@ internal sealed partial class ManagerWindow {
 
         static TextBlock Line(string text, bool strong = false) => new() {
             Text = text, TextWrapping = TextWrapping.Wrap,
-            FontWeight = strong ? FontWeight.SemiBold : FontWeight.Normal,
+            FontSize = ManagerTheme.FONT_SMALL + 0.5,
+            Foreground = strong ? ManagerTheme.TEXT_BRUSH : ManagerTheme.Brush(ManagerTheme.TEXT_SOFT),
+            FontWeight = strong ? FontWeight.Medium : FontWeight.Normal,
         };
 
-        return new Border {
-            Background = ManagerTheme.Brush(warn, 34), BorderBrush = ManagerTheme.Brush(warn, 200), BorderThickness = new Thickness(2),
-            CornerRadius = new CornerRadius(ManagerTheme.RADIUS), Padding = new Thickness(22, 18),
-            Child = new DockPanel {
+        var detailsBody = new StackPanel {
+            Spacing = 7,
+            Children = {
+                Line(GAME_FILES_WHY),
+                Line(GAME_FILES_STEP_GAME, true),
+                Line(GAME_FILES_STEP_AURORIUM, true),
+                new WrapPanel {
+                    Margin = new Thickness(0, 4, 0, 0),
+                    Children = { Spaced(goToFiles), Spaced(discord) },
+                },
+            },
+        };
+
+        var chevron = ManagerTheme.Icon("down", 13, ManagerTheme.Brush(warn));
+        var headerBtn = new Button {
+            Classes = { "section-header" },
+            Padding = new Thickness(14, 10),
+            Cursor = new Avalonia.Input.Cursor(Avalonia.Input.StandardCursorType.Hand),
+            Content = new DockPanel {
                 Children = {
-                    WithDock(new Border {
-                        Margin = new Thickness(0, 0, 18, 0), VerticalAlignment = VerticalAlignment.Top,
-                        Child = ManagerTheme.Tile("info", ManagerTheme.Accent("warn"), 48),
-                    }, Dock.Left),
-                    new StackPanel {
-                        Spacing = 8,
-                        Children = {
-                            new TextBlock {
-                                Text = GAME_FILES_TITLE, FontSize = ManagerTheme.FONT_HEADING + 2, FontWeight = FontWeight.Bold,
-                                Foreground = ManagerTheme.Brush(warn), TextWrapping = TextWrapping.Wrap,
-                            },
-                            Line(GAME_FILES_WHY),
-                            Line(GAME_FILES_STEP_GAME, true),
-                            Line(GAME_FILES_STEP_AURORIUM, true),
-                            new WrapPanel {
-                                Margin = new Thickness(0, 4, 0, 0),
-                                Children = { Spaced(goToFiles), Spaced(discord) },
-                            },
-                        },
+                    WithDock(new Border { Margin = new Thickness(0, 1, 9, 0), VerticalAlignment = VerticalAlignment.Center, Child = ManagerTheme.Icon("info", 16, ManagerTheme.Brush(warn)) }, Dock.Left),
+                    WithDock(new Border { Margin = new Thickness(8, 0, 0, 0), VerticalAlignment = VerticalAlignment.Center, Child = chevron }, Dock.Right),
+                    new TextBlock {
+                        Text = GAME_FILES_TITLE,
+                        FontFamily = ManagerTheme.SERIF,
+                        FontSize = ManagerTheme.FONT_HEADING,
+                        FontWeight = FontWeight.SemiBold,
+                        Foreground = ManagerTheme.Brush(ManagerTheme.GOLD_LIGHT),
+                        TextWrapping = TextWrapping.Wrap,
                     },
                 },
             },
+        };
+        Avalonia.Automation.AutomationProperties.SetName(headerBtn, GAME_FILES_TITLE);
+        ToolTip.SetTip(headerBtn, "Expand or collapse the game files checklist");
+
+        var bodyWrap = new Border { Padding = new Thickness(14, 2, 14, 12), Child = detailsBody };
+        headerBtn.Click += (_, _) => {
+            bodyWrap.IsVisible = !bodyWrap.IsVisible;
+            chevron.RenderTransform = Avalonia.Media.Transformation.TransformOperations.Parse(bodyWrap.IsVisible ? "rotate(0deg)" : "rotate(-90deg)");
+        };
+
+        var topRule = new Border {
+            Height = 2,
+            Background = new LinearGradientBrush {
+                StartPoint = new RelativePoint(0, 0, RelativeUnit.Relative),
+                EndPoint = new RelativePoint(1, 0, RelativeUnit.Relative),
+                GradientStops = {
+                    new GradientStop(Color.FromArgb(220, warn.R, warn.G, warn.B), 0),
+                    new GradientStop(Color.FromArgb(80, warn.R, warn.G, warn.B), 0.6),
+                    new GradientStop(Color.FromArgb(0, warn.R, warn.G, warn.B), 1),
+                },
+            },
+        };
+
+        return new Border {
+            Background = ManagerTheme.Brush(Color.FromRgb(32, 26, 18), 228),
+            BorderBrush = ManagerTheme.Brush(warn, 165),
+            BorderThickness = new Thickness(1),
+            CornerRadius = new CornerRadius(ManagerTheme.RADIUS),
+            ClipToBounds = true,
+            Child = new StackPanel { Children = { topRule, headerBtn, bodyWrap } },
         };
     }
 
