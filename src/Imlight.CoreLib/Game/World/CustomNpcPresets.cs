@@ -425,7 +425,7 @@ internal static class CustomNpcPresets {
     }
 
     private static IEnumerable<Preset> VanillaTrainers() {
-        var path = Path.Combine(SpiralDB.ExtraPath, VANILLA_FILE);
+        var path = CustomOverrides.Pick(Path.Combine(SpiralDB.ExtraPath, VANILLA_FILE));
         if (!File.Exists(path)) {
             Logger.Warning("Vendor and trainer presets: {0} is missing; no vanilla trainers.", Logger.Args(VANILLA_FILE));
 

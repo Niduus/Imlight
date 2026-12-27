@@ -49,7 +49,7 @@ internal static class LiveShopLists {
         => s_shops.Value.TryGetValue(templateId, out var shops) ? shops : null;
 
     private static IReadOnlyDictionary<uint, IReadOnlyList<LiveShop>> Load() {
-        var path = Path.Combine(SpiralDB.ExtraPath, "Shops", "live-shop-lists.json");
+        var path = CustomOverrides.Pick(Path.Combine(SpiralDB.ExtraPath, "Shops", "live-shop-lists.json"));
         var result = new Dictionary<uint, IReadOnlyList<LiveShop>>();
         try {
             if (!File.Exists(path)) {

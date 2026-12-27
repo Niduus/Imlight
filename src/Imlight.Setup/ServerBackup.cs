@@ -220,6 +220,16 @@ internal static class ServerBackup {
                         BackupExtraFiles.Add(server, extra, shipped, kind == BEFORE_UPDATE, workers,
                             (file, relative, checkedSource) => Add(file, SERVER_PART + relative, "Server", checkedSource));
                     }
+
+                    // The owner's Custom Overrides (not the guides that ship in it).
+                    var overrides = CustomOverridesFolder.Folder(server, ini);
+                    if (Directory.Exists(overrides)) {
+                        foreach (var file in Directory.EnumerateFiles(overrides, "*", SearchOption.AllDirectories)) {
+                            if (!CustomOverridesFolder.Guides.Contains(Relative(overrides, file))) {
+                                Add(file, SERVER_PART + Relative(server, file), "Server");
+                            }
+                        }
+                    }
                 }
 
                 if (withDatabase) {

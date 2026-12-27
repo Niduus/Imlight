@@ -48,6 +48,13 @@
     <Content Include="..\..\data\imlight\**\*.json" Link="spiraldb-extra\%(RecursiveDir)%(Filename)%(Extension)">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
+    <!--
+      The owner's own changes go in Custom Overrides, next to spiraldb-extra (CustomOverrides.cs). Only its guides ship;
+      an update copies them in and never deletes the owner's files there.
+    -->
+    <Content Include="..\..\data\custom-overrides\**\*" Link="Custom Overrides\%(RecursiveDir)%(Filename)%(Extension)">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
   </ItemGroup>
 
   <ItemGroup>

@@ -419,6 +419,36 @@ public static class SpiralDB {
                             (int) baseElapsed.TotalMilliseconds));
         }
 
+        // The owner's own changes (Custom Overrides) are read last, so a record there (a quest, a drop table, a shop
+        // list of the same name) replaces Ahziael's and SpiralDB's, and a new one is added. Ahziael's file of the same
+        // name was left out above (JsonFiles).
+        if (CustomOverrides.LayerFolder is { } overridesPath) {
+            var mineFiles = 0;
+            var mineNpcInventories = new ConcurrentDictionary<ulong, NPCInventory>();
+            Parallel.Invoke(
+                () => Interlocked.Add(ref mineFiles, LoadCreatureSpellbooks(overridesPath, spellbooks)),
+                () => Interlocked.Add(ref mineFiles, LoadDropTables(overridesPath, dropTables)),
+                () => Interlocked.Add(ref mineFiles, LoadNpcInventories(overridesPath, mineNpcInventories)),
+                () => Interlocked.Add(ref mineFiles, LoadNpcSpellInventories(overridesPath, npcSpellInventories)),
+                () => Interlocked.Add(ref mineFiles, LoadNpcDropTables(overridesPath, npcDropTables)),
+                () => Interlocked.Add(ref mineFiles, LoadTreasureCardInventories(overridesPath, treasureCardInventories)),
+                () => Interlocked.Add(ref mineFiles, LoadNpcSeamstresses(overridesPath, npcSeamstresses)),
+                () => Interlocked.Add(ref mineFiles, LoadQuestTemplates(overridesPath, questTemplatesBag, questTemplatesByName)),
+                () => Interlocked.Add(ref mineFiles, LoadZoneData(overridesPath, zoneData)),
+                () => Interlocked.Add(ref mineFiles, LoadBadgeDefinitions(overridesPath, badgeDefinitions))
+            );
+            foreach (var (npcId, inventory) in mineNpcInventories) {
+                extraNpcInventories[npcId] = inventory;
+                npcInventories[npcId] = inventory;
+            }
+
+            mineFiles += AddDungeonTeleports(overridesPath, zoneData);
+            filesLoaded += mineFiles;
+            if (mineFiles > 0) {
+                Logger.Information("Loaded {0} of your own data files from {1}.", Logger.Args(mineFiles, overridesPath));
+            }
+        }
+
         return new ReadResult(spellbooks, dropTables, globalRegistry, npcInventories, extraNpcInventories,
             npcSpellInventories, npcDropTables, questTemplatesBag, questTemplatesByName, zoneData,
             treasureCardInventories, badgeDefinitions, npcSeamstresses, filesLoaded, extraPath);
@@ -599,13 +629,28 @@ public static class SpiralDB {
     public static IReadOnlyCollection<WizardZoneData> GetAllZoneData()
         => (IReadOnlyCollection<WizardZoneData>) s_zoneData.Values;
 
+    // The .json files of a data folder. In spiraldb-extra, a file the owner has a copy of in Custom Overrides is left
+    // out (that copy is read after it); in Custom Overrides, only the files that can be read.
+    private static string[] JsonFiles(string dir) {
+        var files = Directory.GetFiles(dir, "*.json");
+        if (CustomOverrides.LayerFolder is { } mine && CustomOverrides.Inside(mine, dir)) {
+            return [.. files.Where(CustomOverrides.IsUsable)];
+        }
+
+        if (CustomOverrides.On && CustomOverrides.Inside(ExtraPath, dir)) {
+            return [.. files.Where(file => CustomOverrides.Pick(file) == file)];
+        }
+
+        return files;
+    }
+
     private static int LoadCreatureSpellbooks(string basePath, ConcurrentDictionary<string, CreatureSpellbook> target) {
         var dir = Path.Combine(basePath, "CreatureSpellbook");
         if (!Directory.Exists(dir)) {
             return 0;
         }
 
-        var files = Directory.GetFiles(dir, "*.json");
+        var files = JsonFiles(dir);
         var count = 0;
 
         Parallel.ForEach(files, file => {
@@ -632,7 +677,7 @@ public static class SpiralDB {
             return 0;
         }
 
-        var files = Directory.GetFiles(dir, "*.json");
+        var files = JsonFiles(dir);
         var count = 0;
 
         Parallel.ForEach(files, file => {
@@ -683,7 +728,7 @@ public static class SpiralDB {
         if (!Directory.Exists(dir)) {
             return 0;
         }
-        var files = Directory.GetFiles(dir, "*.json");
+        var files = JsonFiles(dir);
         var count = 0;
 
         Parallel.ForEach(files, file => {
@@ -708,7 +753,7 @@ public static class SpiralDB {
         if (!Directory.Exists(dir)) {
             return 0;
         }
-        var files = Directory.GetFiles(dir, "*.json");
+        var files = JsonFiles(dir);
         var count = 0;
 
         Parallel.ForEach(files, file => {
@@ -733,7 +778,7 @@ public static class SpiralDB {
         if (!Directory.Exists(dir)) {
             return 0;
         }
-        var files = Directory.GetFiles(dir, "*.json");
+        var files = JsonFiles(dir);
         var count = 0;
 
         Parallel.ForEach(files, file => {
@@ -758,7 +803,7 @@ public static class SpiralDB {
         if (!Directory.Exists(dir)) {
             return 0;
         }
-        var files = Directory.GetFiles(dir, "*.json");
+        var files = JsonFiles(dir);
         var count = 0;
 
         Parallel.ForEach(files, file => {
@@ -783,7 +828,7 @@ public static class SpiralDB {
         if (!Directory.Exists(dir)) {
             return 0;
         }
-        var files = Directory.GetFiles(dir, "*.json");
+        var files = JsonFiles(dir);
         var count = 0;
 
         Parallel.ForEach(files, file => {
@@ -808,7 +853,7 @@ public static class SpiralDB {
         if (!Directory.Exists(dir)) {
             return 0;
         }
-        var files = Directory.GetFiles(dir, "*.json");
+        var files = JsonFiles(dir);
         var count = 0;
 
         Parallel.ForEach(files, file => {
@@ -839,7 +884,7 @@ public static class SpiralDB {
         if (!Directory.Exists(dir)) {
             return 0;
         }
-        var files = Directory.GetFiles(dir, "*.json");
+        var files = JsonFiles(dir);
         var count = 0;
         var retired = 0;
 
@@ -894,7 +939,7 @@ public static class SpiralDB {
 
         var files = 0;
         var added = 0;
-        foreach (var file in Directory.GetFiles(dir, "*.json")) {
+        foreach (var file in JsonFiles(dir)) {
             try {
                 using var stream = File.OpenRead(file);
                 var zones = JsonSerializer.Deserialize<List<WizardZoneData>>(stream, s_jsonOptions) ?? [];
@@ -932,7 +977,7 @@ public static class SpiralDB {
         if (!Directory.Exists(dir)) {
             return 0;
         }
-        var files = Directory.GetFiles(dir, "*.json");
+        var files = JsonFiles(dir);
         var count = 0;
 
         Parallel.ForEach(files, file => {

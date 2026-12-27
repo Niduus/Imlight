@@ -122,7 +122,7 @@ internal static class VanillaTrainers {
     internal static IEnumerable<Trainer> All => s_trainers.Value.Values;
 
     private static IReadOnlyDictionary<uint, Trainer> Load() {
-        var path = Path.Combine(SpiralDB.ExtraPath, "VanillaTrainers", "Trainers.json");
+        var path = CustomOverrides.Pick(Path.Combine(SpiralDB.ExtraPath, "VanillaTrainers", "Trainers.json"));
         var result = new Dictionary<uint, Trainer>();
         try {
             if (!File.Exists(path)) {

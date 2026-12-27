@@ -36,7 +36,7 @@ public static class QuestSpellRewards {
     /// <summary>Adds the listed spells to their quests' completion results. Runs once after SpiralDB loads.</summary>
     public static void ApplyAll(IReadOnlyList<QuestTemplate> quests, string extraPath) {
         try {
-            var path = Path.Combine(extraPath, FILE_NAME);
+            var path = CustomOverrides.Pick(Path.Combine(extraPath, FILE_NAME));
             if (!File.Exists(path)) {
                 return;
             }

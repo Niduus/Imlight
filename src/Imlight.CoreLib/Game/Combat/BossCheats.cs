@@ -835,7 +835,7 @@ internal static class BossCheats {
             return bosses;
         }
 
-        foreach (var file in Directory.GetFiles(dir, "*.json")) {
+        foreach (var file in CustomOverrides.Files(dir)) {
             try {
                 var boss = JsonSerializer.Deserialize<BossCheatFile>(File.ReadAllText(file), s_options);
                 if (boss is null || boss.TemplateID == 0) {

@@ -50,7 +50,7 @@ public static class QuestStepRenames {
     /// <summary>Reads the table. Runs when SpiralDB loads.</summary>
     public static void Load(string extraPath) {
         try {
-            var path = Path.Combine(extraPath ?? "", FILE_NAME);
+            var path = CustomOverrides.Pick(Path.Combine(extraPath ?? "", FILE_NAME));
             if (!File.Exists(path)) {
                 return;
             }
