@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -77,6 +78,15 @@ internal static class ZoneDataFileCache {
             files = node.Value.Files;
 
             return true;
+        }
+    }
+
+    /// <summary>Lets go of every kept zone's files (read from the archive again when next loaded), near the memory limit
+    /// (ServerMemory).</summary>
+    public static void Clear() {
+        lock (s_lock) {
+            s_entries.Clear();
+            s_recentlyUsed.Clear();
         }
     }
 

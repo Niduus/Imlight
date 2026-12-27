@@ -277,8 +277,26 @@ internal static partial class ZoneGround {
     private static readonly ConcurrentDictionary<string, Lazy<Ground>> s_grounds = new(StringComparer.OrdinalIgnoreCase);
 
     /// <summary>The ground of this zone (read once), or <see cref="Ground.Empty"/> when it has none.</summary>
-    internal static Ground Of(string zonePath)
-        => string.IsNullOrEmpty(zonePath) ? Ground.Empty : s_grounds.GetOrAdd(zonePath, z => new Lazy<Ground>(() => Load(z))).Value;
+    internal static Ground Of(string zonePath) {
+        if (string.IsNullOrEmpty(zonePath)) {
+            return Ground.Empty;
+        }
+
+        // Each place the minimap or a bot ever looked at stayed here for good; read again when needed instead.
+        if (s_grounds.Count > 64) {
+            s_grounds.Clear();
+        }
+
+        return s_grounds.GetOrAdd(zonePath, z => new Lazy<Ground>(() => Load(z))).Value;
+    }
+
+    /// <summary>Lets go of every place's ground, outlines and walking ground (read again when next asked), to give memory
+    /// back when the server comes near its memory limit (ServerMemory).</summary>
+    internal static void Forget() {
+        s_grounds.Clear();
+        s_outlines.Clear();
+        s_walkGrounds.Clear();
+    }
 
     private static Ground Load(string zonePath) {
         try {

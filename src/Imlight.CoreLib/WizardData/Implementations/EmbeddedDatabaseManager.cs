@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -96,6 +97,12 @@ public static class EmbeddedDatabaseManager {
                     Logger.Args(s_embeddedDatabaseFullPath));
             }
 
+            // The player database is a program of its own, started by the server, and it took .NET's big-server clean-up: a
+            // heap of objects per core (12 on Niduus's PC), each keeping memory set aside. It serves one PC's players, so two
+            // heaps are plenty, and its clean-up hands unused memory back sooner. It reads these when it starts (and
+            // restarts); the server's own clean-up was set when it started, so these do not change it.
+            Environment.SetEnvironmentVariable("DOTNET_GCHeapCount", "2");
+            Environment.SetEnvironmentVariable("DOTNET_GCConserveMemory", "5");
             EmbeddedServer.Instance.StartServer(serverOptions);
             IsRunning = true;
 
