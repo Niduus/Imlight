@@ -947,47 +947,61 @@ internal sealed class SetupSteps : IDisposable {
         var kept = 0;
         var comparer = new FileByteComparer();
         var programComparer = new ProgramFileComparer();
-        foreach (var file in Directory.EnumerateFiles(from, "*", SearchOption.AllDirectories)) {
-            var relative = Path.GetRelativePath(from, file).Replace('\\', '/');
-            if (only is not null && !only(relative)) {
-                continue;
-            }
+        var progress = new InstallCopyProgress();
+        var complete = false;
+        try {
+            foreach (var file in Directory.EnumerateFiles(from, "*", SearchOption.AllDirectories)) {
+                var relative = Path.GetRelativePath(from, file).Replace('\\', '/');
+                if (only is not null && !only(relative)) {
+                    continue;
+                }
 
-            var target = Path.Combine(to, relative);
-            var covered = ShippedExtraFiles.Covers(relative);
-            var keep = File.Exists(target) && keepIfPresent.Contains(relative, StringComparer.OrdinalIgnoreCase);
-            if (!keep && File.Exists(target) && IsEditedArea(relative, target)) {
-                SetupLog.Detail($"Kept {relative}: it was changed in the Customs tab.");
-                keep = true;
-            }
+                var target = Path.Combine(to, relative);
+                var covered = ShippedExtraFiles.Covers(relative);
+                var keep = File.Exists(target) && keepIfPresent.Contains(relative, StringComparer.OrdinalIgnoreCase);
+                if (!keep && File.Exists(target) && IsEditedArea(relative, target)) {
+                    SetupLog.Detail($"Kept {relative}: it was changed in the Customs tab.");
+                    keep = true;
+                }
 
-            if (keep) {
+                if (keep) {
+                    if (covered) {
+                        shipped.Add(relative, file);
+                    }
+
+                    progress.Kept();
+                    continue;
+                }
+
+                // A file the update did not change is left alone, so a running server's files are only touched when they changed.
                 if (covered) {
-                    shipped.Add(relative, file);
+                    var decision = shipped.AssessAndRecord(relative, file, target);
+                    if (decision.KeepReason is { } reason) {
+                        SetupLog.Detail($"Kept {relative}: {reason}.");
+                        kept++;
+                        progress.Kept();
+                        continue;
+                    }
+
+                    if (decision.SameFile) {
+                        progress.Unchanged();
+                        continue;
+                    }
                 }
-
-                continue;
-            }
-
-            // A file the update did not change is left alone, so a running server's files are only touched when they changed.
-            if (covered) {
-                var decision = shipped.AssessAndRecord(relative, file, target);
-                if (decision.KeepReason is { } reason) {
-                    SetupLog.Detail($"Kept {relative}: {reason}.");
-                    kept++;
+                else if (programComparer.SameFile(relative, file, target, comparer.SameInstalledFile)) {
+                    progress.Unchanged();
                     continue;
                 }
 
-                if (decision.SameFile) {
-                    continue;
-                }
-            }
-            else if (programComparer.SameFile(relative, file, target, comparer.SameInstalledFile)) {
-                continue;
+                Directory.CreateDirectory(Path.GetDirectoryName(target)!);
+                File.Copy(file, target, overwrite: true);
+                progress.Copied();
             }
 
-            Directory.CreateDirectory(Path.GetDirectoryName(target)!);
-            File.Copy(file, target, overwrite: true);
+            complete = true;
+        }
+        finally {
+            progress.Finish(complete);
         }
 
         if (kept > 0) {
