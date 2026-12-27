@@ -230,7 +230,7 @@ internal static class AiConnector {
         var check = AiOwnServer.Check(s_installFolder, window.ProcessId);
         if (!check.Own) {
             Terminate("game window #" + window.Number + " couldn't be confirmed to play on your own server (" + check.Why + ")");
-            throw new PanelException("Nothing was pressed: the game couldn't be confirmed to play on Niduus's own server, so the AI connector has shut off.");
+            throw new PanelException("Nothing was pressed: the game couldn't be confirmed to play on your own server, so the AI connector has shut off.");
         }
     }
 

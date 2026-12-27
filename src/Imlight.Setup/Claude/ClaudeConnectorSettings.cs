@@ -8,7 +8,7 @@ namespace Imlight.Setup;
 /// <summary>
 /// The AI connector's choices (Server > Ahziael > AI connector): on or off, whether the AI may change things, whether it
 /// may click and type in the game, and the port on this PC. Kept in claude-connector.json in the install folder, so "Imlight.exe --mcp" (started by Claude desktop)
-/// reads the same port. Off until Niduus turns it on. No key or password is ever kept here.
+/// reads the same port. Off until the player turns it on. No key or password is ever kept here.
 /// </summary>
 internal sealed class ClaudeConnectorSettings {
 

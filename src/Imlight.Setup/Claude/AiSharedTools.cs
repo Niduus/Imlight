@@ -52,11 +52,11 @@ internal static class AiSharedTools {
 
         var choices = AiConnector.Settings;
         if (tool.Changes && !choices.Changes) {
-            return Said("Changes are off. Niduus can allow them in Ahziael (Server > Ahziael > AI connector > \"Let the AI make changes too\") or with the Changes button on the AI bar on the game.", error: true);
+            return Said("Changes are off. The player can allow them in Ahziael (Server > Ahziael > AI connector > \"Let the AI make changes too\") or with the Changes button on the AI bar on the game.", error: true);
         }
 
         if (tool.Control && !choices.GameControl) {
-            return Said("Clicking and typing in the game is off. Niduus can allow it in Ahziael: Server > Ahziael > AI connector > \"Let the AI click and type in the game\".", error: true);
+            return Said("Clicking and typing in the game is off. The player can allow it in Ahziael: Server > Ahziael > AI connector > \"Let the AI click and type in the game\".", error: true);
         }
 
         if (tool.WindowOnly && !inWindow) {
@@ -255,7 +255,7 @@ internal static class AiSharedTools {
         var enabled = !string.Equals((IniFile.Get(ini, "Custom Overrides", "Enabled") ?? "true").Trim(), "false", StringComparison.OrdinalIgnoreCase);
         var folder = System.IO.Path.GetFullPath(System.IO.Path.Combine(server, setting.Length > 0 ? setting : "Custom Overrides"));
         if (!System.IO.Directory.Exists(folder)) {
-            return "This server has no Custom Overrides folder yet (it comes with a newer server). Until then, ask Niduus before changing game data.";
+            return "This server has no Custom Overrides folder yet (it comes with a newer server). Until then, ask the player before changing game data.";
         }
 
         var text = new StringBuilder();
