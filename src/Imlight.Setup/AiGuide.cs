@@ -19,6 +19,11 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
+using System.Linq;
+using System.Net.Http;
+using System.Text;
+using System.Text.Json.Nodes;
+using System.Threading.Tasks;
 using System.Runtime.CompilerServices;
 using System.Text.Json;
 using System.Threading;
@@ -32,13 +37,18 @@ namespace Imlight.Setup;
 internal sealed record AiGuideTurn(bool FromPlayer, string Text);
 
 /// <summary>
-/// The AI Guide's talk with Claude. Bring your own key only: the person's own Anthropic key, saved in the install folder
-/// on this PC and sent nowhere but to Anthropic. The guide is given no tools at all, so it can only answer in words: it
-/// cannot change Ahziael, the server, its settings or any file.
+/// The AI Guide's talk with an AI. Two ways, the person's pick: a free AI that runs on this PC (Ollama), so nothing leaves
+/// the PC and no key is needed, or Claude with the person's own Anthropic key, saved in the install folder and sent nowhere
+/// but to Anthropic. The guide is given no tools at all, so it can only answer in words: it cannot change Ahziael, the
+/// server, its settings or any file. What it reads has private values blanked (<see cref="ManagerWindow.AiSafeValue"/>),
+/// and every question is blanked the same way before it is sent.
 /// </summary>
 internal static class AiGuide {
 
     private const string SETTINGS_FILE = "ai-guide.json";
+
+    internal const string LOCAL = "local";
+    internal const string ANTHROPIC = "anthropic";
 
     /// <summary>Where a new key is made.</summary>
     internal const string KEYS_PAGE = "https://console.anthropic.com/settings/keys";
@@ -46,17 +56,33 @@ internal static class AiGuide {
     /// <summary>Where credit is added (the API is paid as you go, apart from a Claude.ai subscription).</summary>
     internal const string BILLING_PAGE = "https://console.anthropic.com/settings/billing";
 
-    /// <summary>The models offered: its ID, the name the app shows, and a line on cost.</summary>
+    /// <summary>Where the free AI that runs on this PC is downloaded.</summary>
+    internal const string OLLAMA_PAGE = "https://ollama.com/download";
+
+    /// <summary>The free AI on this PC answers here (Ollama's own address, this PC only).</summary>
+    private const string OLLAMA_ADDRESS = "http://127.0.0.1:11434";
+
+    /// <summary>The Claude models offered: its ID, the name the app shows, and a line on cost.</summary>
     internal static readonly (string Id, string Name, string Line)[] MODELS = [
-        ("claude-opus-5-5", "Claude Opus 5.5 (best answers)",
-            "The smartest. About 20 cents for the first question, then 1 to 3 cents each while you keep asking."),
-        ("claude-sonnet-5-5", "Claude Sonnet 5.5 (balanced)",
-            "Nearly as good for half the price: about 10 cents for the first question, then about a cent each."),
+        ("claude-sonnet-5-6", "Claude Sonnet 5.6 (balanced)",
+            "Very good answers for a small price: a few cents for the first question, then about a cent each while you keep asking."),
+        ("claude-opus-5-6", "Claude Opus 5.6 (best answers)",
+            "The smartest, and the dearest: about twice Sonnet's price."),
         ("claude-haiku-5-5", "Claude Haiku 5.5 (cheapest)",
             "Quick and very cheap, for simple questions: well under a cent a question."),
     ];
 
-    internal sealed record Settings(string Key, string Model);
+    /// <summary>Free models for this PC, smallest first: its name in Ollama, the name the app shows, and what it needs.</summary>
+    internal static readonly (string Id, string Name, string Line)[] LOCAL_MODELS = [
+        ("qwen3.5:4b", "Qwen 3.5, 4B (recommended)", "Good answers on most gaming PCs (about 3 GB download, 6 GB of graphics memory is plenty)."),
+        ("qwen3.5:0.8b", "Qwen 3.5, 0.8B (smallest)", "For older PCs: quick, but simpler answers (about 1 GB)."),
+        ("qwen3.5:9b", "Qwen 3.5, 9B (better)", "Better answers for strong PCs (about 6 GB, 10 GB of graphics memory or more)."),
+        ("gemma4:e4b", "Gemma 4, E4B", "Another good choice for most PCs (about 3 GB)."),
+    ];
+
+    internal sealed record Settings(string Provider, string Key, string Model, string LocalModel) {
+        internal bool Ready => Provider == LOCAL || Key.Length > 0;
+    }
 
     internal static Settings Load(string installFolder) {
         try {
@@ -64,35 +90,156 @@ internal static class AiGuide {
             if (File.Exists(path)) {
                 using var document = JsonDocument.Parse(File.ReadAllText(path));
                 var root = document.RootElement;
-                var key = root.TryGetProperty("Key", out var k) ? k.GetString() ?? "" : "";
-                var model = root.TryGetProperty("Model", out var m) ? m.GetString() ?? "" : "";
+                string Read(string name) => root.TryGetProperty(name, out var v) ? v.GetString() ?? "" : "";
+                var key = Read("Key");
+                var model = Read("Model");
+                var local = Read("LocalModel");
+                var saved = Read("Provider");
+                var provider = saved is LOCAL or ANTHROPIC ? saved : key.Length > 0 ? ANTHROPIC : LOCAL;
 
-                return new Settings(key, Array.Exists(MODELS, x => x.Id == model) ? model : MODELS[0].Id);
+                return new Settings(provider, key, Array.Exists(MODELS, x => x.Id == model) ? model : MODELS[0].Id,
+                    local.Length > 0 ? local : LOCAL_MODELS[0].Id);
             }
         }
         catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or JsonException) {
-            // A broken file counts as no key; saving again replaces it.
+            // A broken file counts as no choice yet; saving again replaces it.
         }
 
-        return new Settings("", MODELS[0].Id);
+        return new Settings(LOCAL, "", MODELS[0].Id, LOCAL_MODELS[0].Id);
     }
 
     internal static void Save(string installFolder, Settings settings) {
         Directory.CreateDirectory(installFolder);
-        File.WriteAllText(Path.Combine(installFolder, SETTINGS_FILE),
-            JsonSerializer.Serialize(new Dictionary<string, string> { ["Key"] = settings.Key, ["Model"] = settings.Model }));
+        File.WriteAllText(Path.Combine(installFolder, SETTINGS_FILE), JsonSerializer.Serialize(new Dictionary<string, string> {
+            ["Provider"] = settings.Provider, ["Key"] = settings.Key, ["Model"] = settings.Model, ["LocalModel"] = settings.LocalModel,
+        }));
     }
 
-    internal static void Forget(string installFolder) => File.Delete(Path.Combine(installFolder, SETTINGS_FILE));
+    /// <summary>Takes the saved key away (the other choices stay).</summary>
+    internal static void Forget(string installFolder) {
+        var kept = Load(installFolder);
+        Save(installFolder, kept with { Key = "", Provider = LOCAL });
+    }
 
     /// <summary>Whether a key looks like an Anthropic API key (they start "sk-ant-").</summary>
     internal static bool LooksLikeKey(string key) => key.StartsWith("sk-ant-", StringComparison.Ordinal) && key.Length > 20;
 
-    /// <summary>
-    /// The guide's answer to the last question in the chat, a piece at a time as it is written. The reference (rules and
-    /// what the app knows) goes first and is cached, so later questions within a few minutes cost far less.
-    /// </summary>
-    internal static async IAsyncEnumerable<string> AskAsync(Settings settings, string reference, IReadOnlyList<AiGuideTurn> chat,
+    /// <summary>The answer to the last question in the chat, a piece at a time as it is written.</summary>
+    internal static IAsyncEnumerable<string> AskAsync(Settings settings, string reference, IReadOnlyList<AiGuideTurn> chat, CancellationToken cancel) {
+        // The person's words are blanked like everything else before they leave Ahziael.
+        var safe = chat.Select(t => t with { Text = AppLogs.Scrub(t.Text) }).ToList();
+        return settings.Provider == ANTHROPIC ? AskClaudeAsync(settings, reference, safe, cancel) : AskLocalAsync(settings, reference, safe, cancel);
+    }
+
+    /// <summary>Whether the free AI is running on this PC, and which models it has.</summary>
+    internal static async Task<(bool Running, List<string> Models)> LocalStateAsync() {
+        try {
+            using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(3) };
+            var json = JsonNode.Parse(await http.GetStringAsync(OLLAMA_ADDRESS + "/api/tags"));
+            var models = (json?["models"] as JsonArray ?? []).Select(m => (string?) m?["name"] ?? "").Where(n => n.Length > 0).ToList();
+            return (true, models);
+        }
+        catch (Exception) {
+            return (false, []);
+        }
+    }
+
+    private static async IAsyncEnumerable<string> AskLocalAsync(Settings settings, string reference, IReadOnlyList<AiGuideTurn> chat,
+        [EnumeratorCancellation] CancellationToken cancel) {
+        var messages = new JsonArray { new JsonObject { ["role"] = "system", ["content"] = reference } };
+        foreach (var turn in chat) {
+            messages.Add(new JsonObject { ["role"] = turn.FromPlayer ? "user" : "assistant", ["content"] = turn.Text });
+        }
+
+        var body = new JsonObject { ["model"] = settings.LocalModel, ["messages"] = messages, ["stream"] = true }.ToJsonString();
+        using var http = new HttpClient { Timeout = Timeout.InfiniteTimeSpan };
+        using var request = new HttpRequestMessage(HttpMethod.Post, OLLAMA_ADDRESS + "/api/chat") {
+            Content = new StringContent(body, Encoding.UTF8, "application/json"),
+        };
+        HttpResponseMessage response;
+        try {
+            response = await http.SendAsync(request, HttpCompletionOption.ResponseHeadersRead, cancel);
+        }
+        catch (HttpRequestException) {
+            throw new PanelException("The free AI isn't running on this PC. Install Ollama with Get the free AI, open it once, then ask again.");
+        }
+
+        using var _ = response;
+        if (response.StatusCode == System.Net.HttpStatusCode.NotFound) {
+            throw new PanelException($"The free AI doesn't have the model {settings.LocalModel} yet. Press Download the model, wait for it to finish, then ask again.");
+        }
+
+        if (!response.IsSuccessStatusCode) {
+            throw new PanelException($"The free AI said no ({(int) response.StatusCode}). Open Ollama once and try again.");
+        }
+
+        using var stream = await response.Content.ReadAsStreamAsync(cancel);
+        using var reader = new StreamReader(stream);
+        while (await reader.ReadLineAsync(cancel) is { } line) {
+            if (line.Length == 0) {
+                continue;
+            }
+
+            JsonNode? piece;
+            try {
+                piece = JsonNode.Parse(line);
+            }
+            catch (JsonException) {
+                continue;
+            }
+
+            if ((string?) piece?["error"] is { Length: > 0 } error) {
+                throw new PanelException("The free AI stopped: " + AppLogs.Scrub(error));
+            }
+
+            if ((string?) piece?["message"]?["content"] is { Length: > 0 } text) {
+                yield return text;
+            }
+
+            if ((bool?) piece?["done"] == true) {
+                yield break;
+            }
+        }
+    }
+
+    /// <summary>Downloads a model into the free AI on this PC, saying how far it is.</summary>
+    internal static async Task PullAsync(string model, Action<string> progress, CancellationToken cancel) {
+        using var http = new HttpClient { Timeout = Timeout.InfiniteTimeSpan };
+        using var request = new HttpRequestMessage(HttpMethod.Post, OLLAMA_ADDRESS + "/api/pull") {
+            Content = new StringContent(new JsonObject { ["model"] = model, ["stream"] = true }.ToJsonString(), Encoding.UTF8, "application/json"),
+        };
+        HttpResponseMessage response;
+        try {
+            response = await http.SendAsync(request, HttpCompletionOption.ResponseHeadersRead, cancel);
+        }
+        catch (HttpRequestException) {
+            throw new PanelException("The free AI isn't running on this PC. Install Ollama with Get the free AI, open it once, then try again.");
+        }
+
+        using var _ = response;
+        using var stream = await response.Content.ReadAsStreamAsync(cancel);
+        using var reader = new StreamReader(stream);
+        while (await reader.ReadLineAsync(cancel) is { } line) {
+            JsonNode? piece;
+            try {
+                piece = JsonNode.Parse(line);
+            }
+            catch (JsonException) {
+                continue;
+            }
+
+            if ((string?) piece?["error"] is { Length: > 0 } error) {
+                throw new PanelException("The download stopped: " + AppLogs.Scrub(error));
+            }
+
+            var status = (string?) piece?["status"] ?? "";
+            var total = (double?) piece?["total"] ?? 0;
+            var done = (double?) piece?["completed"] ?? 0;
+            progress(total > 0 ? $"{status}: {done / total:P0}" : status);
+        }
+    }
+
+    private static async IAsyncEnumerable<string> AskClaudeAsync(Settings settings, string reference, IReadOnlyList<AiGuideTurn> chat,
         [EnumeratorCancellation] CancellationToken cancel) {
         var client = new AnthropicClient { ApiKey = settings.Key, BaseUrl = "https://api.anthropic.com" };
         // Always Anthropic itself: a base address set on the PC for other tools is not used, so the key goes nowhere else.

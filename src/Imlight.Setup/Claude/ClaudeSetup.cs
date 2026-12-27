@@ -91,6 +91,26 @@ internal static class ClaudeSetup {
             : "Done. Quit Claude desktop fully (also from the tray by the clock) and open it again: Ahziael shows in its connectors (the + button > Connectors).";
     }
 
+    /// <summary>
+    /// The setup most other MCP apps take: the usual "mcpServers" lines that start Ahziael's bridge, and the address for
+    /// apps that connect to one instead. Nothing private beyond the install folder's path, which the app needs to start it.
+    /// </summary>
+    internal static string OtherAppsSetup(string installFolder, int port) {
+        var (command, args) = Command(installFolder);
+        var servers = new JsonObject {
+            ["mcpServers"] = new JsonObject {
+                [ClaudeTools.SERVER_NAME] = new JsonObject {
+                    ["command"] = command,
+                    ["args"] = new JsonArray(args.Select(a => (JsonNode) a).ToArray()),
+                },
+            },
+        };
+        return "Apps that start a program (paste into the app's MCP settings, such as its mcp.json):\n"
+               + servers.ToJsonString(new JsonSerializerOptions { WriteIndented = true })
+               + $"\n\nApps that connect to an address (Streamable HTTP): http://127.0.0.1:{port}/mcp"
+               + "\n\nTurn on Ahziael > Server > Ahziael > AI connector > \"Let AI apps use Ahziael\" first.";
+    }
+
     internal static string ClaudeCodeLine(int port) => $"claude mcp add --transport http {ClaudeTools.SERVER_NAME} http://127.0.0.1:{port}/mcp";
 }
 #endif

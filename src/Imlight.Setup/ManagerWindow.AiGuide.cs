@@ -34,20 +34,32 @@ using Imlight.Setup.Blocks;
 namespace Imlight.Setup;
 
 /// <summary>
-/// The AI Guide page: ask Claude, with your own key, what Ahziael can do, where things are and what the server does. It
-/// is a guide only: it is given no tools, so its answers are words and nothing it says is run. The reference it reads is
-/// made from what the app already knows (its pages, commands, guides, settings and patch notes), so its answers follow
-/// the app as it changes.
+/// The AI Guide page: ask an AI what Ahziael can do, where things are and what the server does, with a free AI on this PC
+/// or Claude with your own key. It is a guide only: it is given no tools, so its answers are words and nothing it says is
+/// run. The reference it reads is made from what the app already knows (its pages, commands, guides, settings and patch
+/// notes, through <see cref="AiGuideOverview"/> and the other help parts), with private values blanked, so its answers
+/// follow the app as it changes and never hold an address, key, password or this PC's folder names.
 /// </summary>
 internal sealed partial class ManagerWindow {
 
     private const string AI_GUIDE = "AI Guide";
 
     /// <summary>
-    /// Whether the AI Guide shows. Off: no menu button, no search result and nothing is ever sent to Anthropic; the
-    /// code stays so it can come back. Turn it on here to bring it back.
+    /// Whether the AI Guide shows. Off: no menu button, no search result and nothing is ever sent anywhere. Back on in
+    /// v0.11.0, with the privacy lock (private values blanked in everything it reads and every question) and a free AI
+    /// that runs on this PC.
     /// </summary>
+#if HELLHOUND
     private static readonly bool AI_GUIDE_ON = false;
+#else
+    private static readonly bool AI_GUIDE_ON = true;
+#endif
+
+    private readonly ComboBox _aiProvider = new() { MinWidth = 260 };
+    private readonly ComboBox _aiLocalModel = new() { MinWidth = 260 };
+    private readonly TextBlock _aiLocalLine = new() { Foreground = MUTED, TextWrapping = TextWrapping.Wrap };
+    private readonly TextBlock _aiLocalState = new() { TextWrapping = TextWrapping.Wrap };
+    private Section? _aiLocalCard;
 
     private readonly TextBox _aiKey = new() { Watermark = "Paste your key here (it starts with sk-ant-)", PasswordChar = '•', MinWidth = 320 };
     private readonly ComboBox _aiModel = new() { MinWidth = 260 };
@@ -78,26 +90,92 @@ internal sealed partial class ManagerWindow {
 
     private Control AiGuidePage() {
         var settings = AiGuide.Load(_manager.InstallFolder);
+        string[] providers = [AiGuide.LOCAL, AiGuide.ANTHROPIC];
+        _aiProvider.ItemsSource = new[] { "Free AI on this PC (nothing leaves the PC)", "Claude, with my own Anthropic key" };
+        _aiProvider.SelectedIndex = Math.Max(0, Array.IndexOf(providers, settings.Provider));
+        _aiLocalModel.ItemsSource = AiGuide.LOCAL_MODELS.Select(m => m.Name).ToArray();
+        _aiLocalModel.SelectedIndex = Math.Max(0, Array.FindIndex(AiGuide.LOCAL_MODELS, m => m.Id == settings.LocalModel));
+        _aiLocalLine.Text = AiGuide.LOCAL_MODELS[_aiLocalModel.SelectedIndex].Line;
         _aiKey.Text = settings.Key;
         _aiModel.ItemsSource = AiGuide.MODELS.Select(m => m.Name).ToArray();
         _aiModel.SelectedIndex = Math.Max(0, Array.FindIndex(AiGuide.MODELS, m => m.Id == settings.Model));
         _aiModelLine.Text = AiGuide.MODELS[_aiModel.SelectedIndex].Line;
+
+        void Keep(Func<AiGuide.Settings, AiGuide.Settings> change) => _ = Guard(() => {
+            AiGuide.Save(_manager.InstallFolder, change(AiGuide.Load(_manager.InstallFolder)));
+            return Task.CompletedTask;
+        });
+
+        _aiProvider.SelectionChanged += (_, _) => {
+            if (_aiProvider.SelectedIndex < 0) {
+                return;
+            }
+
+            var provider = providers[_aiProvider.SelectedIndex];
+            Keep(s => s with { Provider = provider });
+            ShowAiProvider(provider);
+        };
+        _aiLocalModel.SelectionChanged += (_, _) => {
+            if (_aiLocalModel.SelectedIndex < 0) {
+                return;
+            }
+
+            _aiLocalLine.Text = AiGuide.LOCAL_MODELS[_aiLocalModel.SelectedIndex].Line;
+            var model = AiGuide.LOCAL_MODELS[_aiLocalModel.SelectedIndex].Id;
+            Keep(s => s with { LocalModel = model });
+            _ = Guard(ShowAiLocalStateAsync);
+        };
         _aiModel.SelectionChanged += (_, _) => {
             if (_aiModel.SelectedIndex < 0) {
                 return;
             }
 
             _aiModelLine.Text = AiGuide.MODELS[_aiModel.SelectedIndex].Line;
-            // The model is kept with the key, so it is remembered next time.
-            var saved = AiGuide.Load(_manager.InstallFolder);
-            if (saved.Key.Length > 0) {
-                _ = Guard(() => {
-                    AiGuide.Save(_manager.InstallFolder, saved with { Model = AiGuide.MODELS[_aiModel.SelectedIndex].Id });
-
-                    return Task.CompletedTask;
-                });
-            }
+            var model = AiGuide.MODELS[_aiModel.SelectedIndex].Id;
+            Keep(s => s with { Model = model });
         };
+
+        var whichCard = Fold("chat", AI_GUIDE, "Which AI",
+            "Pick the AI that answers. The free one runs on this PC, needs no account and sends nothing anywhere. Claude gives better answers and needs your own key.",
+            SwitchRow("The AI", _aiProvider, null),
+            Sub("Whichever you pick, what the guide reads has every private value blanked first (addresses, passwords, keys, accounts and your PC's folder names), "
+                + "and so does every question you ask."));
+
+        string[] localHowTo = [
+            "Press Get the free AI. Ollama's website opens; download it for Windows and install it (it is free and runs on this PC).",
+            "Pick a model below (the recommended one suits most PCs) and press Download the model. It downloads once, a few GB.",
+            "Ask away. Answers come from your own PC, so they are free and private; a weaker PC answers more slowly.",
+        ];
+        var localSteps = new StackPanel { Spacing = 4 };
+        for (var i = 0; i < localHowTo.Length; i++) {
+            localSteps.Children.Add(new TextBlock { Text = $"{i + 1}. {localHowTo[i]}", TextWrapping = TextWrapping.Wrap });
+        }
+
+        var pull = Primary("Download the model");
+        _aiLocalCard = Fold("download", AI_GUIDE, "The free AI on this PC",
+            "Ollama runs AI models on your own PC. Ahziael talks to it on this PC only.",
+            _aiLocalState,
+            localSteps,
+            new WrapPanel {
+                Children = {
+                    Spaced(Action(Plain("Get the free AI"), () => { OpenInBrowser(AiGuide.OLLAMA_PAGE); return Task.CompletedTask; })),
+                    Spaced(Action(pull, async () => {
+                        var model = AiGuide.LOCAL_MODELS[Math.Max(0, _aiLocalModel.SelectedIndex)].Id;
+                        pull.IsEnabled = false;
+                        try {
+                            await AiGuide.PullAsync(model, said => Dispatcher.UIThread.Post(() => _aiLocalState.Text = said), CancellationToken.None);
+                            Say($"{model} is ready. Ask the guide anything.");
+                        }
+                        finally {
+                            pull.IsEnabled = true;
+                            await ShowAiLocalStateAsync();
+                        }
+                    })),
+                    Spaced(Action(Plain("Check again"), ShowAiLocalStateAsync)),
+                },
+            },
+            SwitchRow("Model", _aiLocalModel, null),
+            _aiLocalLine);
 
         var steps = new StackPanel { Spacing = 4 };
         string[] howTo = [
@@ -110,8 +188,8 @@ internal sealed partial class ManagerWindow {
             steps.Children.Add(new TextBlock { Text = $"{i + 1}. {howTo[i]}", TextWrapping = TextWrapping.Wrap });
         }
 
-        _aiKeyCard = Fold("key", AI_GUIDE, "Your key",
-            "The AI Guide uses Claude, made by Anthropic, with your own key. No key comes with Ahziael.",
+        _aiKeyCard = Fold("key", AI_GUIDE, "Your Claude key",
+            "Claude, made by Anthropic, with your own key. No key comes with Ahziael.",
             _aiKeyState,
             Sub("No key yet? Four steps:"),
             steps,
@@ -134,6 +212,8 @@ internal sealed partial class ManagerWindow {
                 "without a question, the next one costs like a first one again."),
             Sub("Your key is saved only on this PC, in Ahziael's own folder, and is sent only to Anthropic when you ask a question."));
         ShowAiKeyState(settings.Key);
+        ShowAiProvider(settings.Provider);
+        _ = Guard(ShowAiLocalStateAsync);
 
         foreach (var starter in s_aiStarters) {
             var question = starter;
@@ -180,9 +260,25 @@ internal sealed partial class ManagerWindow {
             Children = {
                 WithDock(ManagerTheme.PageHeader("chat", ManagerTheme.Accent(AI_GUIDE), AI_GUIDE,
                     "Ask anything about " + Edition.NAME + " and your server, in plain words. It explains; it never changes anything."), Dock.Top),
-                Page(_aiKeyCard, chatCard),
+                Page(whichCard, _aiLocalCard, _aiKeyCard, chatCard),
             },
         };
+    }
+
+    private void ShowAiProvider(string provider) {
+        _aiLocalCard!.IsVisible = provider == AiGuide.LOCAL;
+        _aiKeyCard!.IsVisible = provider == AiGuide.ANTHROPIC;
+    }
+
+    private async Task ShowAiLocalStateAsync() {
+        var (running, models) = await AiGuide.LocalStateAsync();
+        var wanted = AiGuide.LOCAL_MODELS[Math.Max(0, _aiLocalModel.SelectedIndex)].Id;
+        var has = models.Any(m => m == wanted || m == wanted + ":latest");
+        _aiLocalState.Text = !running
+            ? "The free AI isn't running on this PC yet. Follow the steps below (if it is installed, open Ollama once)."
+            : has ? $"Ready: the free AI is running and has {wanted}." : $"The free AI is running, but {wanted} isn't downloaded yet: press Download the model.";
+        _aiLocalState.Foreground = running && has ? ManagerTheme.Accent("good") : ManagerTheme.Accent("warn");
+        _aiLocalCard?.SetOpen(!(running && has));
     }
 
     private void ShowAiKeyState(string key) {
@@ -202,7 +298,7 @@ internal sealed partial class ManagerWindow {
         }
 
         var model = AiGuide.MODELS[Math.Max(0, _aiModel.SelectedIndex)].Id;
-        AiGuide.Save(_manager.InstallFolder, new AiGuide.Settings(key, model));
+        AiGuide.Save(_manager.InstallFolder, AiGuide.Load(_manager.InstallFolder) with { Provider = AiGuide.ANTHROPIC, Key = key, Model = model });
         _aiKey.Text = key;
         ShowAiKeyState(key);
         Say("Key saved on this PC. Ask the guide anything.");
@@ -254,9 +350,9 @@ internal sealed partial class ManagerWindow {
         }
 
         var settings = AiGuide.Load(_manager.InstallFolder);
-        if (settings.Key.Length == 0) {
+        if (!settings.Ready) {
             _aiKeyCard?.SetOpen(true);
-            throw new PanelException("Save your Anthropic key first: see Your key at the top of this page.");
+            throw new PanelException("Save your Anthropic key first (Your Claude key, above), or pick the free AI on this PC.");
         }
 
         _aiStarters.IsVisible = false;
@@ -321,11 +417,8 @@ internal sealed partial class ManagerWindow {
     private string BuildAiReference() {
         var text = new StringBuilder();
         text.AppendLine($"""
-            You are the {Edition.NAME} Guide, built into {Edition.NAME}, a Windows app created by Niduus. {Edition.NAME} runs a personal
-            Wizard101 server called Imlight on the player's own PC, and lets them play on it, change it and make their own content.
-
-            Your job is to help the person understand what {Edition.NAME} can do, where to find things in it, and what the server does
-            behind the scenes. Most people asking are not technical.
+            You are the {Edition.NAME} Guide, built into {Edition.NAME}. Your job is to help the person understand what {Edition.NAME} can do,
+            where to find things in it, and what the server does behind the scenes. Most people asking are not technical.
 
             Rules:
             - You can only read and explain. You have no way to press buttons, change settings, edit files, run commands or change
@@ -335,79 +428,50 @@ internal sealed partial class ManagerWindow {
               kindly that you are a guide only, and point to the page in {Edition.NAME} that does it, if there is one.
             - Base your answers on the reference below. If it does not cover something, say you are not sure instead of guessing,
               and suggest where in the app they could look.
-            - Never suggest changing Wizard101's own game files. {Edition.NAME} never changes them: everything happens on the server,
-              so the normal, latest Wizard101 game keeps working.
+            - Never suggest changing Wizard101's own game files, and never help connect to or change the official game: {Edition.NAME}
+              is for the person's own server only.
+            - Private things never appear in your answers: addresses, passwords, keys, accounts, file paths or anyone's personal
+              details. Values shown as (private) or (empty) in the reference stay that way; never guess them. If asked for one,
+              say it is private and where in {Edition.NAME} the person can see it themselves.
             - Write plain text in short, friendly sentences. Use numbered steps for anything with more than one click. Do not use
               Markdown symbols such as #, ** or tables. Chat commands are typed in the game's chat box and start with a dot.
             - Keep answers short unless the person asks for detail.
 
-            How it all fits together:
-            - Wizard101 (the game) runs on this PC as normal. It is never modified.
-            - The Imlight server also runs on this PC. It does all the game's thinking: logins, characters, battles, spells, quests,
-              drops, shops, pets, houses, creatures and the extra features and cheats. Start and stop it on Home or the Server tab.
-            - {Edition.NAME} is the window around it all: it starts the server, opens the game pointed at it, shows the server's
-              settings with what each does, and has pages for looking things up, making customs and cheats, and reading logs.
-            - Settings live in a file called Imlight.ini; {Edition.NAME} shows each one on the Settings tab. Saved settings are used
-              by the running server straight away, with no restart.
-            - Chat commands need a permission level on the account: set it on the Accounts tab (Quality assurance or higher for most).
-            - Customs (custom mobs, bosses, areas, drop tables) are kept in the server's spiraldb-extra folder and never change the
-              game's own creatures. The Guides tab has step-by-step guides for making them.
-            - {Edition.NAME} updates itself from the update panel at the top of the window; What's New lists every version's changes.
-
-            The reference follows.
-
             """);
-
-        text.AppendLine("== Pages and tabs ==");
-        text.AppendLine("Home: Start here. Play, start or stop the server, see who is online, and search everything.");
-        text.AppendLine("What's New: Every version's changes.");
-        text.AppendLine("AI Guide: This chat.");
-        foreach (var group in s_groups) {
-            text.AppendLine($"{group.Name} page: {group.About} Tabs:");
-            foreach (var name in group.Tabs) {
-                text.AppendLine($"- {name}: {s_tabs[name].Line}");
-            }
-        }
-
+        text.AppendLine(AiGuideOverview());
+        text.AppendLine();
+        text.AppendLine("The reference follows.");
+        text.AppendLine();
+        text.AppendLine("== " + AiPagesText());
         text.AppendLine();
         text.AppendLine("== Chat commands (type in the game's chat) ==");
-        foreach (var command in Lookup.COMMANDS) {
-            text.AppendLine($"- {command.Name}: {command.Typed}. {command.Help} Who: {command.Detail}.");
+        foreach (var line in AiCommandLines()) {
+            text.AppendLine("- " + line);
         }
 
         text.AppendLine();
         text.AppendLine("== Guides (the Guides tab) ==");
-        text.AppendLine(GuidesMarkdown());
+        text.AppendLine(AiGuidesText());
 
         text.AppendLine();
-        text.AppendLine("== This server's settings (Settings tab; section, setting = value, then what it does) ==");
-        try {
-            if (_manager.IsInstalled) {
-                foreach (var (section, settings) in _manager.ReadSettings()) {
-                    text.AppendLine($"[{section}]");
-                    foreach (var setting in settings) {
-                        text.AppendLine(setting.Help.Length > 0 ? $"{setting.Key} = {setting.Value}: {setting.Help}" : $"{setting.Key} = {setting.Value}");
-                    }
-                }
-            }
-            else {
-                text.AppendLine("The server is not installed yet, so there are no settings to read.");
-            }
+        text.AppendLine("== This server's settings (Settings tab; [section] setting = value: what it does) ==");
+        var any = false;
+        foreach (var line in AiSettingLines()) {
+            text.AppendLine(line);
+            any = true;
         }
-        catch (Exception ex) when (ex is System.IO.IOException or UnauthorizedAccessException) {
-            text.AppendLine("The settings file could not be read right now.");
+
+        if (!any) {
+            text.AppendLine("The server is not installed yet (or its settings can't be read right now).");
         }
 
         text.AppendLine();
         text.AppendLine("== Latest changes (newest first) ==");
-        var notes = _notes.Count > 0 ? _notes : BuiltInNotes();
-        foreach (var version in notes.OrderByDescending(n => n.Version).Take(40)) {
-            foreach (var change in version.Changes) {
-                text.AppendLine($"- {version.Version}: {change}");
-            }
+        foreach (var line in AiChangeLines(40)) {
+            text.AppendLine("- " + line);
         }
 
-        return text.ToString();
+        return AppLogs.Scrub(text.ToString());
     }
 
 }
