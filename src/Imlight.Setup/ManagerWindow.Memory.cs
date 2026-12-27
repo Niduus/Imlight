@@ -34,8 +34,8 @@ namespace Imlight.Setup;
 /// </summary>
 internal sealed partial class ManagerWindow {
 
-    private const string MEMORY_SECTION = "Memory";
-    private const long AHZIAEL_SMALLEST_LIMIT_MB = 512;
+    private const string MEMORY_SECTION = ManagerMemoryPolicy.SECTION;
+    private const long AHZIAEL_SMALLEST_LIMIT_MB = ManagerMemoryPolicy.SMALLEST_LIMIT_MB;
 
     private readonly TextBlock _memoryNow = new() { TextWrapping = TextWrapping.Wrap, FontWeight = FontWeight.SemiBold };
     private readonly NumericUpDown _serverLimit = new() { Minimum = 0, Maximum = 256, Increment = 0.5m, FormatString = "0.0", Width = 140 };
@@ -43,19 +43,6 @@ internal sealed partial class ManagerWindow {
     private readonly NumericUpDown _emptyPlaceMinutes = new() { Minimum = 0, Maximum = 1440, Increment = 5, FormatString = "0", Width = 140 };
     private readonly DispatcherTimer _memoryTimer = new() { Interval = TimeSpan.FromSeconds(5) };
     private bool _showingMemory;
-
-    /// <summary>Puts Ahziael's own memory limit on when the window opens (Program).</summary>
-    internal static void ApplyAhziaelMemoryLimit(string installFolder) {
-        try {
-            var config = InstalledCommands.ConfigFile(installFolder);
-            if (long.TryParse(IniFile.Get(config, MEMORY_SECTION, "AhziaelLimitMB"), NumberStyles.Integer, CultureInfo.InvariantCulture, out var mb)) {
-                MemoryLimit.Apply(mb, AHZIAEL_SMALLEST_LIMIT_MB, withChildren: false);
-            }
-        }
-        catch {
-            // No settings yet (a first install): no limit.
-        }
-    }
 
     private Control MemoryCard() {
         LoadMemorySettings();
