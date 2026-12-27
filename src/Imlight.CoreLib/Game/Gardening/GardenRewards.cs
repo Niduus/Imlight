@@ -146,7 +146,7 @@ internal static class GardenLessons {
         => All.Where(lesson => lesson.Level <= level);
 
     private static IReadOnlyList<GardenLesson> Load() {
-        var path = Path.Combine(SpiralDB.ExtraPath, "Gardening", "Spells.json");
+        var path = CustomOverrides.Pick(Path.Combine(SpiralDB.ExtraPath, "Gardening", "Spells.json"));
         try {
             if (!File.Exists(path)) {
                 Logger.Warning("Gardening: {Path} is missing; no garden spells are taught.", Logger.Args(path));
@@ -244,7 +244,7 @@ internal static class GardenHarvests {
 
     private static Dictionary<uint, Harvest> LoadOverrides() {
         var found = new Dictionary<uint, Harvest>();
-        var path = Path.Combine(SpiralDB.ExtraPath, "Gardening", "Harvests.json");
+        var path = CustomOverrides.Pick(Path.Combine(SpiralDB.ExtraPath, "Gardening", "Harvests.json"));
         if (!File.Exists(path)) {
             return found;
         }

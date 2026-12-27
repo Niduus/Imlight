@@ -39,7 +39,7 @@ internal static class ZoneNames {
     private static DateTime s_readFrom = DateTime.MinValue;
     private static int s_zoneCount = -1;
 
-    private static string FilePath => Path.Combine(SpiralDB.ExtraPath, "Zones", "zone-details.json");
+    private static string FilePath => CustomOverrides.Pick(Path.Combine(SpiralDB.ExtraPath, "Zones", "zone-details.json"));
 
     /// <summary>Every zone of the game's zone list, named where the names file knows it.</summary>
     internal static IReadOnlyList<ZoneName> All {

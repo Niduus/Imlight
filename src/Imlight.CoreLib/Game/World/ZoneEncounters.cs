@@ -36,8 +36,9 @@ internal static class ZoneEncounters {
 
     private static Dictionary<string, string[]> s_encounters;
     private static readonly object s_lock = new();
+    private static int s_readAt;
 
-    private static string FilePath => Path.Combine(SpiralDB.ExtraPath, "Zones", "zone-encounters.json");
+    private static string FilePath => CustomOverrides.Pick(Path.Combine(SpiralDB.ExtraPath, "Zones", "zone-encounters.json"));
 
     /// <summary>The encounters the zone names (empty when it names none).</summary>
     internal static IReadOnlyList<string> Of(string zone) {
@@ -54,9 +55,12 @@ internal static class ZoneEncounters {
 
     private static Dictionary<string, string[]> All() {
         lock (s_lock) {
-            if (s_encounters is not null) {
+            // Read again after the game data was (an update's files, or the owner's Custom Overrides changed).
+            if (s_encounters is not null && s_readAt == Imlight.CoreLib.Game.Tools.GameDataReload.Version) {
                 return s_encounters;
             }
+
+            s_readAt = Imlight.CoreLib.Game.Tools.GameDataReload.Version;
 
             var encounters = new Dictionary<string, string[]>(StringComparer.OrdinalIgnoreCase);
             try {

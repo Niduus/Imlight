@@ -51,7 +51,7 @@ public static class QuestFixes {
     /// <summary>Applies the listed repairs. Runs once after SpiralDB loads, before quest text gets its keys.</summary>
     public static void ApplyAll(IReadOnlyList<QuestTemplate> quests, string extraPath) {
         try {
-            var path = Path.Combine(extraPath ?? "", FILE_NAME);
+            var path = CustomOverrides.Pick(Path.Combine(extraPath ?? "", FILE_NAME));
             if (!File.Exists(path)) {
                 return;
             }

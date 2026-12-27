@@ -26,7 +26,7 @@ public static class QuestCodeAliases {
     /// <summary>Reads the list. Runs after SpiralDB loads; a game code we have a quest of our own for is left alone.</summary>
     public static void Load(string extraPath) {
         try {
-            var path = Path.Combine(extraPath ?? "", FILE_NAME);
+            var path = CustomOverrides.Pick(Path.Combine(extraPath ?? "", FILE_NAME));
             if (!File.Exists(path)) {
                 return;
             }

@@ -62,7 +62,7 @@ internal static class WoodenChestLoot {
     private static int Setting(string key, int fallback) => ConfigurationManager.GetValue($"{SECTION}.{key}", fallback);
     private static double Setting(string key, double fallback) => ConfigurationManager.GetValue($"{SECTION}.{key}", fallback);
 
-    private static string FilePath => Path.Combine(SpiralDB.ExtraPath, "WoodenChests", "WoodenChests.json");
+    private static string FilePath => CustomOverrides.Pick(Path.Combine(SpiralDB.ExtraPath, "WoodenChests", "WoodenChests.json"));
 
     /// <summary>True when the template is one of the world's wooden chests.</summary>
     internal static bool IsWoodenChest(ulong templateId) => Load().Chests.ContainsKey(templateId);

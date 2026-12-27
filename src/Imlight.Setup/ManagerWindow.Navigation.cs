@@ -74,10 +74,10 @@ internal sealed partial class ManagerWindow {
             "Everything in the game, ready to search: a wiki page for every creature, spell and item, IDs, spell cards, gear, reagents, jewels, snacks and every other item, house items, badges, recipes, vendors and trainers, pet talents, bosses, and every line of text.",
             ["Wiki", "Lookup", "Locations", "Spells", "Gear", "Items", "Furniture", "Badges", "Recipes", "Vendors", "Pet Talents", "Pet Derby", "Bosses", "Phrases"]),
         ("Create", "puzzle", "Customs, cheats, announcements",
-            "Build your own creatures and areas and share them, make cheats for yourself, test the bosses' cheats, and word what the server announces.",
+            "Build your own creatures and areas and share them, keep your own copies of Ahziael's data files (Custom Overrides), make cheats for yourself, test the bosses' cheats, and word what the server announces.",
             // The bosses with cheats to test, beside the cheat editor. Every custom can be exported and imported for
             // sharing (Share, beside Customs).
-            ["Customs", "Share", "Player Cheats", "Announcements"]),
+            ["Customs", "Share", OVERRIDES_TAB, "Player Cheats", "Announcements"]),
         // The Server tab held a pile of cards that change how the game plays; they get a page of their own.
         ("Game Rules", "dice", "Modes, battles, events, shops",
             "Change how the game plays on your server: game modes and spell trainers, battle and world switches, what is turned on or off, how long spell animations wait, events, and the shops and codes.",

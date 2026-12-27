@@ -44,7 +44,7 @@ internal static class TradeTrainers {
         => s_trainers.Value.TryGetValue(templateId, out var trainer) ? trainer : null;
 
     private static IReadOnlyDictionary<uint, TradeTrainer> Load() {
-        var path = Path.Combine(SpiralDB.ExtraPath, "TradeTrainers", "Trainers.json");
+        var path = CustomOverrides.Pick(Path.Combine(SpiralDB.ExtraPath, "TradeTrainers", "Trainers.json"));
         var result = new Dictionary<uint, TradeTrainer>();
         try {
             if (!File.Exists(path)) {

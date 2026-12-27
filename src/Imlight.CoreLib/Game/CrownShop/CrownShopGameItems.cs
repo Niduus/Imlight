@@ -77,7 +77,7 @@ public static class CrownShopGameItems {
 
     /// <summary>Reads the file; both lists are empty when it is missing or broken.</summary>
     public static (List<Entry> Items, List<Versioned> Versioned) Load() {
-        var path = Path.Combine(SpiralDB.ExtraPath, "CrownShop", FILE_NAME);
+        var path = CustomOverrides.Pick(Path.Combine(SpiralDB.ExtraPath, "CrownShop", FILE_NAME));
         if (!File.Exists(path)) {
             Logger.Information("CrownShop: no {0}, so only SpiralDB's list is sold.", Logger.Args(path));
             return ([], []);
