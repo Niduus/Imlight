@@ -57,6 +57,21 @@ jobs:
       - name: Build Hellhound (the bots app)
         run: dotnet build src/Imlight.Setup/Imlight.Setup.csproj -c Release -p:ImlightEdition=Hellhound
 
+  patch-notes:
+    name: Patch notes read well
+    # Every note file a pull request adds or changes is held to docs/release-notes/README.md: a short title, an area,
+    # one or two plain sentences, no code names. Fails with the line and what to change.
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Check the notes
+        shell: pwsh
+        run: ./tools/release-notes.ps1 -Check -From "origin/${{ github.base_ref }}" -To HEAD
+
   server:
     name: Server build and Ultimus replay pack
     runs-on: windows-latest
