@@ -36,20 +36,40 @@ namespace Imlight.Setup;
 /// </summary>
 internal sealed partial class ManagerWindow {
 
-    private readonly ToggleSwitch _livePatches = new() { OnContent = "On", OffContent = "Off", VerticalAlignment = VerticalAlignment.Center };
+    private readonly ToggleSwitch _livePatches = new() { OnContent = "On", OffContent = "Off", MinWidth = 0, VerticalAlignment = VerticalAlignment.Center };
+    private readonly System.Collections.Generic.List<ToggleSwitch> _livePatchesMirrors = [];
     private Control? _livePatchesBox;
     private DispatcherTimer? _livePatchesTimer;
     private bool _showingLivePatches;
 
+    private ToggleSwitch CreateSyncedLivePatchesToggle() {
+        var toggle = new ToggleSwitch { OnContent = "On", OffContent = "Off", MinWidth = 0, VerticalAlignment = VerticalAlignment.Center, IsChecked = _livePatches.IsChecked };
+        ObservatoryInteraction.SetAsyncCommit(toggle, true);
+        toggle.IsCheckedChanged += async (_, _) => {
+            if (!_showingLivePatches) {
+                var gen = ObservatoryInteraction.BeginAsyncToggle(toggle);
+                var on = toggle.IsChecked == true;
+                var ok = await GuardBoolAsync(() => SetLivePatchesAsync(on));
+                ObservatoryInteraction.CompleteAsyncToggle(toggle, gen, ok && _manager.LivePatches == on, _manager.LivePatches);
+            }
+        };
+        _livePatchesMirrors.Add(toggle);
+        return toggle;
+    }
+
     private Control LivePatchesSwitch() {
+        ObservatoryInteraction.SetAsyncCommit(_livePatches, true);
         _livePatches.IsCheckedChanged += async (_, _) => {
             if (!_showingLivePatches) {
-                await Guard(() => SetLivePatchesAsync(_livePatches.IsChecked == true));
+                var gen = ObservatoryInteraction.BeginAsyncToggle(_livePatches);
+                var on = _livePatches.IsChecked == true;
+                var ok = await GuardBoolAsync(() => SetLivePatchesAsync(on));
+                ObservatoryInteraction.CompleteAsyncToggle(_livePatches, gen, ok && _manager.LivePatches == on, _manager.LivePatches);
             }
         };
 
         _livePatchesBox = new StackPanel {
-            Orientation = Orientation.Horizontal, Spacing = 6, VerticalAlignment = VerticalAlignment.Center, Margin = new Avalonia.Thickness(14, 0, 0, 0),
+            Orientation = Orientation.Horizontal, Spacing = 6, VerticalAlignment = VerticalAlignment.Center, Margin = new Avalonia.Thickness(4, 0, 2, 0),
             Children = {
                 new TextBlock { Text = "Live patches", VerticalAlignment = VerticalAlignment.Center, FontWeight = FontWeight.SemiBold },
                 _livePatches,
@@ -63,12 +83,18 @@ internal sealed partial class ManagerWindow {
     }
 
     private void RefreshLivePatches() {
-        _showingLivePatches = true;
-        try {
-            _livePatches.IsChecked = _manager.LivePatches;
-        }
-        finally {
-            _showingLivePatches = false;
+        using (ObservatoryInteraction.SuppressScope()) {
+            _showingLivePatches = true;
+            try {
+                var enabled = _manager.LivePatches;
+                _livePatches.IsChecked = enabled;
+                foreach (var mirror in _livePatchesMirrors) {
+                    mirror.IsChecked = enabled;
+                }
+            }
+            finally {
+                _showingLivePatches = false;
+            }
         }
 
         if (_livePatchesBox is not null) {

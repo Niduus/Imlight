@@ -56,6 +56,9 @@ internal sealed partial class ManagerWindow : Window {
 
     private readonly ServerManager _manager;
     private readonly DispatcherTimer _timer = new() { Interval = TimeSpan.FromSeconds(2) };
+    private bool _serverStateObserved;
+    private bool _lastServerRunning;
+    private bool _lastServerReady;
 
     // Header and message bar.
     private readonly Border _dot = new() { Width = 9, Height = 9, CornerRadius = new CornerRadius(5), Background = MUTED, VerticalAlignment = VerticalAlignment.Center };
@@ -309,6 +312,7 @@ internal sealed partial class ManagerWindow : Window {
 
     internal ManagerWindow(ServerManager manager) {
         _manager = manager;
+        ManagerMotion.Load(manager.InstallFolder);
         s_shown = this;
         // The saved overlay (design, grid and add-ons) is read before any page is built. The Overlay page used to be built
         // first, with an empty design: it showed nothing on, and the first change made there saved that empty design over the
@@ -497,6 +501,20 @@ internal sealed partial class ManagerWindow : Window {
         // drifting colours behind everything.
         var body = SideBarLayout(nav);
 
+        _echoOverlay = new ObservatoryEchoOverlay(_observatoryBus);
+        _echoOverlay.SetMovingEnabled(!MovingBackgroundOff);
+        _interactionCoordinator = new ObservatoryInteractionCoordinator(this, _observatoryBus);
+
+        void OnSectionToggled(Blocks.Section sec, bool open) {
+            if (ReferenceEquals(TopLevel.GetTopLevel(sec), this) && _interactionCoordinator is not null) {
+                var bounds = _interactionCoordinator.GetWindowBounds(sec);
+                _observatoryBus.Emit(open ? ObservatoryImpulseKind.SectionExpand : ObservatoryImpulseKind.SectionCollapse, bounds);
+            }
+        }
+
+        Blocks.Section.SectionToggled += OnSectionToggled;
+        Closed += (_, _) => Blocks.Section.SectionToggled -= OnSectionToggled;
+
         Content = new Panel {
             Children = {
                 Backdrop(),
@@ -514,6 +532,7 @@ internal sealed partial class ManagerWindow : Window {
                         body,
                     },
                 },
+                _echoOverlay,
                 // Over everything, shown by Ctrl+K or the search box at the top (ManagerWindow.SearchWindow.cs).
                 SearchWindow(),
             },
@@ -591,6 +610,7 @@ internal sealed partial class ManagerWindow : Window {
             _instantUpdateTimer.Stop();
             _positionTimer.Stop();
             _clientLogTimer.Stop();
+            _livePatchesTimer?.Stop();
             StopClaude();
             OverlayHost.Stop();
         };
@@ -617,6 +637,8 @@ internal sealed partial class ManagerWindow : Window {
 
         _shownPage = shownTab;
         SideBarShown(shownTab);
+        AnimateCurrentPage();
+
 #if HELLHOUND
         // The Ultimus pages show Ultimus, or the TCO7 member whose page is open (ManagerWindow.Tco7.cs).
         UltimusSeatFor(shownTab);
@@ -937,28 +959,44 @@ internal sealed partial class ManagerWindow : Window {
             }
         });
         Danger(_stopButton);
+        ObservatoryInteraction.SetAsyncCommit(_randomizer, true);
         _randomizer.IsCheckedChanged += async (_, _) => {
             if (!_updatingRandomizer) {
-                await Guard(() => SetRandomizerAsync(_randomizer.IsChecked == true));
+                var gen = ObservatoryInteraction.BeginAsyncToggle(_randomizer);
+                var on = _randomizer.IsChecked == true;
+                var ok = await GuardBoolAsync(() => SetRandomizerAsync(on));
+                ObservatoryInteraction.CompleteAsyncToggle(_randomizer, gen, ok && _randomizer.IsChecked == on, _randomizer.IsChecked);
             }
         };
+        ObservatoryInteraction.SetAsyncCommit(_dieDelete, true);
         _dieDelete.IsCheckedChanged += async (_, _) => {
             if (!_updatingRandomizer) {
-                await Guard(() => SetDieDeleteAsync(_dieDelete.IsChecked == true));
+                var gen = ObservatoryInteraction.BeginAsyncToggle(_dieDelete);
+                var on = _dieDelete.IsChecked == true;
+                var ok = await GuardBoolAsync(() => SetDieDeleteAsync(on));
+                ObservatoryInteraction.CompleteAsyncToggle(_dieDelete, gen, ok && _dieDelete.IsChecked == on, _dieDelete.IsChecked);
             }
         };
         foreach (var (key, name, toggle) in _trainerSwitches) {
+            ObservatoryInteraction.SetAsyncCommit(toggle, true);
             toggle.IsCheckedChanged += async (_, _) => {
                 if (!_updatingRandomizer) {
-                    await Guard(() => SetTrainerSwitchAsync(key, name, toggle.IsChecked == true));
+                    var gen = ObservatoryInteraction.BeginAsyncToggle(toggle);
+                    var on = toggle.IsChecked == true;
+                    var ok = await GuardBoolAsync(() => SetTrainerSwitchAsync(key, name, on));
+                    ObservatoryInteraction.CompleteAsyncToggle(toggle, gen, ok && toggle.IsChecked == on, toggle.IsChecked);
                 }
             };
         }
 
         foreach (var (section, key, name, toggle) in _battleSwitches) {
+            ObservatoryInteraction.SetAsyncCommit(toggle, true);
             toggle.IsCheckedChanged += async (_, _) => {
                 if (!_updatingRandomizer) {
-                    await Guard(() => SetSwitchAsync(section, key, name, toggle.IsChecked == true));
+                    var gen = ObservatoryInteraction.BeginAsyncToggle(toggle);
+                    var on = toggle.IsChecked == true;
+                    var ok = await GuardBoolAsync(() => SetSwitchAsync(section, key, name, on));
+                    ObservatoryInteraction.CompleteAsyncToggle(toggle, gen, ok && toggle.IsChecked == on, toggle.IsChecked);
                 }
             };
         }
@@ -1505,13 +1543,18 @@ internal sealed partial class ManagerWindow : Window {
                 : new Panel(),
             Fold("download", "Settings", "Updates",
                 $"{Edition.NAME} {SelfUpdate.CurrentVersion}. Update Ahziael and What's new are at the top of the window, on every page.",
+                SwitchRow("Live patches", CreateSyncedLivePatchesToggle(),
+                    "Put server fixes into the running server without restarting. Synced with the header switch."),
                 AutoUpdateBox(),
                 AutoInstallSwitch(),
                 InstantUpdateSwitch()),
-            Fold("sparkle", "What's New", "Look",
-                "How Ahziael looks.",
-                SwitchRow("Moving background", _movingBackground,
-                    "The colours behind the panels drift slowly and the server light breathes. They stop while you play.")),
+            Fold("sliders", "What's New", "Look",
+                "Interface appearance and celestial motion preferences.",
+                SwitchRow("Moving celestial background", _movingBackground,
+                    "Shows gently drifting stars and orbital observatory arcs behind the workspace. Automatically switches to a static frame when off or when Reduced motion is on."),
+                SwitchRow("Pause background when unfocused", _pauseBackgroundUnfocused,
+                    "Off by default (slows gently to ~11 FPS while unfocused beside Wizard101). Turn on to freeze background motion whenever Ahziael loses focus."),
+                ReducedMotionRow()),
             IsRemote ? new Panel() : BackupsCard(),
             PrivacyCard(),
             BotFilesCard(),
@@ -1598,7 +1641,25 @@ internal sealed partial class ManagerWindow : Window {
         }
 
         ManagerTheme.PaintBadge(_statusBadge, _statusText, _dot.Background);
+        _astralBackdrop.SetServerMood(
+            RemoteSession.Current is { Connected: true } || status.Ready ? BackdropMood.Running
+            : status.Running ? BackdropMood.Starting
+            : BackdropMood.Stopped);
         ShowHomeStatus(status);
+        if (RemoteSession.Current is null) {
+            if (_serverStateObserved) {
+                if (!_lastServerReady && status.Ready) {
+                    _observatoryBus.Emit(ObservatoryImpulseKind.ServerReady, new Rect(0, 0, 0, 0));
+                }
+                else if (_lastServerRunning && !status.Running) {
+                    _observatoryBus.Emit(ObservatoryImpulseKind.ServerStopped, new Rect(0, 0, 0, 0));
+                }
+            }
+
+            _serverStateObserved = true;
+            _lastServerRunning = status.Running;
+            _lastServerReady = status.Ready;
+        }
 #if !HELLHOUND
         TickServerRestart(status.Running);
 #else
@@ -2438,23 +2499,28 @@ internal sealed partial class ManagerWindow : Window {
         start.ArgumentList.Add(_manager.InstallFolder);
         using var process = Process.Start(start)
             ?? throw new PanelException("The update could not be started.");
-        _updateButton.Content = "Building...";
-        var startedAt = DateTime.Now;
-        process.OutputDataReceived += (_, e) => {
-            // The build's own progress lines, shown under the button's "Building" so it never looks stuck.
-            if (!string.IsNullOrWhiteSpace(e.Data)) {
-                var line = e.Data.Trim();
-                Dispatcher.UIThread.Post(() => {
-                    var minutes = (int) (DateTime.Now - startedAt).TotalMinutes;
-                    _updateButton.Content = $"Building... {minutes} min";
-                    Say($"Building {name} in the background: {(line.Length > 140 ? line[..140] + "..." : line)}");
-                });
-            }
-        };
-        process.ErrorDataReceived += (_, _) => { };
-        process.BeginOutputReadLine();
-        process.BeginErrorReadLine();
-        await process.WaitForExitAsync();
+        var progress = new BuildProgress();
+        var elapsed = Stopwatch.StartNew();
+        var timer = new DispatcherTimer { Interval = TimeSpan.FromSeconds(1) };
+        void ShowProgress() {
+            var current = progress.Snapshot(elapsed.Elapsed);
+            _updateButton.Content = current.Button;
+            Say($"{name}: {current.Detail}");
+        }
+        timer.Tick += (_, _) => ShowProgress();
+        process.OutputDataReceived += (_, e) => progress.Observe(e.Data);
+        process.ErrorDataReceived += (_, e) => progress.Observe(e.Data);
+        ShowProgress();
+        timer.Start();
+        try {
+            process.BeginOutputReadLine();
+            process.BeginErrorReadLine();
+            await process.WaitForExitAsync();
+            ShowProgress();
+        }
+        finally {
+            timer.Stop();
+        }
         if (process.ExitCode == 3) {
             // Another setup (usually the last update still installing, which makes a backup first) has the log open: not a
             // failed build.
@@ -2855,8 +2921,12 @@ internal sealed partial class ManagerWindow : Window {
     }
 
     private void UpdateSaveBar() {
+        var wasVisible = _saveBar.IsVisible;
         _saveBar.IsVisible = _pending.Count > 0;
         _saveCount.Text = $"{_pending.Count} unsaved change{(_pending.Count == 1 ? "" : "s")}";
+        if (_saveBar.IsVisible && !wasVisible) {
+            ManagerMotion.AnimateEntrance(_saveBar, 6, ManagerMotion.STANDARD);
+        }
     }
 
     private Task DiscardSettings() {
@@ -3083,17 +3153,75 @@ internal sealed partial class ManagerWindow : Window {
             AppLogs.Refused(text);
         }
 
+        var wasVisible = _messageBar.IsVisible;
         _message.Text = text;
         _messageBar.Background = isError ? BAD : CARD;
         _message.Foreground = isError ? Brushes.White : null;
         _messageBar.IsVisible = true;
+        if (!wasVisible) {
+            ManagerMotion.AnimateEntrance(_messageBar, 6, ManagerMotion.STANDARD);
+        }
+
+        if (isError) {
+            _observatoryBus.Emit(ObservatoryImpulseKind.Attention, new Rect(0, 0, 0, 0));
+        }
 
         return text;
+    }
+
+    private void AnimateCurrentPage() {
+        if (_nav?.SelectedItem is not TabItem top) {
+            return;
+        }
+
+        Control? target = null;
+        if (top.Tag is string name && _groupTabs.TryGetValue(name, out var inner) && inner.SelectedItem is TabItem sub) {
+            target = sub.Content as Control;
+        }
+        else {
+            target = top.Content as Control;
+        }
+
+        if (target is not null) {
+            ManagerMotion.AnimateEntrance(target, 6, ManagerMotion.STANDARD);
+        }
+    }
+
+    private Control ReducedMotionRow() {
+        var toggle = new ToggleSwitch {
+            OnContent = "On", OffContent = "Off",
+            IsChecked = ManagerMotion.UserReducedMotion,
+        };
+        toggle.IsCheckedChanged += (_, _) => {
+            var on = toggle.IsChecked == true;
+            ManagerMotion.SetUserReducedMotion(_manager.InstallFolder, on);
+        };
+        var help = ManagerMotion.OsPrefersReducedMotion
+            ? "Windows Reduce Motion is currently active, so decorative animations are already minimized."
+            : "Disables page transitions, hover/press scaling, and celestial background motion.";
+
+        return SwitchRow("Reduced motion", toggle, help);
     }
 
     /// <summary>
     /// Runs an action, showing any problem in the message bar instead of failing.
     /// </summary>
+    private async Task<bool> GuardBoolAsync(Func<Task> action) {
+        try {
+            await action();
+            return true;
+        }
+        catch (Exception ex) when (ex is PanelException or AccountException or Imlight.RemoteAdmin.AccountTransferException) {
+            Say(ex.Message, isError: true);
+            return false;
+        }
+        catch (Exception ex) {
+            AppLogs.Error($"Something went wrong: {ex.Message}", ex);
+            Say($"Something went wrong: {ex.Message}", isError: true, log: false);
+            return false;
+        }
+    }
+
     private async Task Guard(Func<Task> action) {
         try {
             await action();
@@ -3315,7 +3443,7 @@ internal sealed partial class ManagerWindow : Window {
         var (icon, line) = s_tabs.TryGetValue(header, out var look) ? look : ("sliders", "");
         var about = new TextBlock {
             Text = line, FontSize = ManagerTheme.FONT_SMALL, Foreground = MUTED, TextWrapping = TextWrapping.Wrap,
-            Margin = new Thickness(26, 2, 26, 0), MaxWidth = ManagerTheme.TWO_COLUMN_MAX_WIDTH - 4,
+            Margin = new Thickness(26, 14, 26, 6), MaxWidth = ManagerTheme.TWO_COLUMN_MAX_WIDTH - 4,
         };
         var top = new StackPanel { Children = { about } };
         if (s_testingTools.Contains(header)) {

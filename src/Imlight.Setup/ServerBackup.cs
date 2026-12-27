@@ -86,8 +86,9 @@ internal static class ServerBackup {
     }
 
     /// <summary>The backups on this PC, newest first.</summary>
-    internal static List<Backup> List(string installFolder) {
-        var folder = Folder(installFolder);
+    internal static List<Backup> List(string installFolder) => ListFolder(Folder(installFolder));
+
+    private static List<Backup> ListFolder(string folder) {
         if (!Directory.Exists(folder)) {
             return [];
         }
@@ -124,7 +125,10 @@ internal static class ServerBackup {
         var server = InstalledCommands.ServerFolder(installFolder);
         var database = InstalledCommands.DatabaseFolder(installFolder);
         var withDatabase = database is not null && Directory.Exists(database) && !InstalledCommands.IsServerRunning(installFolder);
-        var folder = Folder(installFolder);
+        return MakeCore(installFolder, kind, server, database, withDatabase, Folder(installFolder), Environment.ProcessorCount);
+    }
+
+    private static string MakeCore(string installFolder, string kind, string server, string? database, bool withDatabase, string folder, int workers) {
         Directory.CreateDirectory(folder);
         var name = $"Ahziael backup {DateTime.Now:yyyy-MM-dd HH-mm-ss} - {kind}{(withDatabase ? "" : " (no characters)")}.zip";
         var target = Path.Combine(folder, name);
@@ -135,12 +139,13 @@ internal static class ServerBackup {
         var level = kind == BEFORE_UPDATE ? CompressionLevel.Fastest : CompressionLevel.Optimal;
         try {
             using (var zip = ZipFile.Open(temp, ZipArchiveMode.Create)) {
-                void Add(string file, string entry, string part) {
+                void Add(string file, string entry, string part, Stream? checkedSource = null) {
                     try {
-                        using var source = new FileStream(file, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete);
+                        using var source = checkedSource ?? new FileStream(file, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete);
                         using var to = zip.CreateEntry(entry, level).Open();
                         source.CopyTo(to);
                         counts[part] = counts.GetValueOrDefault(part) + 1;
+                        InstallProgress.BackupCount(counts.Values.Sum());
                     }
                     catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) {
                         // A file in use or gone is left out; the rest still counts.
@@ -150,8 +155,9 @@ internal static class ServerBackup {
                 // Ahziael's own files and folders, minus what setup and updates make again.
                 var install = Path.GetFullPath(installFolder);
                 if (Directory.Exists(install)) {
-                    foreach (var file in Directory.EnumerateFiles(install).Where(Keep)) {
-                        Add(file, APP_PART + Path.GetFileName(file), "Ahziael");
+                    foreach (var file in Directory.EnumerateFiles(install)) {
+                        if (Keep(file)) Add(file, APP_PART + Path.GetFileName(file), "Ahziael");
+                        InstallProgress.BackupChecked();
                     }
 
                     foreach (var sub in Directory.EnumerateDirectories(install)) {
@@ -160,8 +166,9 @@ internal static class ServerBackup {
                             continue;
                         }
 
-                        foreach (var file in Directory.EnumerateFiles(sub, "*", SearchOption.AllDirectories).Where(Keep)) {
-                            Add(file, APP_PART + Relative(install, file), "Ahziael");
+                        foreach (var file in Directory.EnumerateFiles(sub, "*", SearchOption.AllDirectories)) {
+                            if (Keep(file)) Add(file, APP_PART + Relative(install, file), "Ahziael");
+                            InstallProgress.BackupChecked();
                         }
                     }
                 }
@@ -169,30 +176,27 @@ internal static class ServerBackup {
                 if (Directory.Exists(server)) {
                     // The settings, and the files the tabs save beside the server's program (Crown Shop, events, codes...).
                     var ini = Path.Combine(server, "Config", "Imlight.ini");
-                    if (File.Exists(ini)) {
-                        Add(ini, SERVER_PART + "Config/Imlight.ini", "Server");
-                    }
+                    if (File.Exists(ini)) Add(ini, SERVER_PART + "Config/Imlight.ini", "Server");
+                    InstallProgress.BackupChecked();
 
-                    foreach (var file in Directory.EnumerateFiles(server).Where(IsServerSave)) {
-                        Add(file, SERVER_PART + Path.GetFileName(file), "Server");
+                    foreach (var file in Directory.EnumerateFiles(server)) {
+                        if (IsServerSave(file)) Add(file, SERVER_PART + Path.GetFileName(file), "Server");
+                        InstallProgress.BackupChecked();
                     }
 
                     // Customs, areas, cheats, drop tables: every spiraldb-extra file made or changed on this PC.
                     var extra = Path.Combine(server, "spiraldb-extra");
                     if (Directory.Exists(extra)) {
                         var shipped = ShippedExtraFiles.Load(server);
-                        foreach (var file in Directory.EnumerateFiles(extra, "*", SearchOption.AllDirectories)) {
-                            var relative = Relative(server, file);
-                            if (shipped.IsOwn(relative, file, fallback: true)) {
-                                Add(file, SERVER_PART + relative, "Server");
-                            }
-                        }
+                        BackupExtraFiles.Add(server, extra, shipped, kind == BEFORE_UPDATE, workers,
+                            (file, relative, checkedSource) => Add(file, SERVER_PART + relative, "Server", checkedSource));
                     }
                 }
 
                 if (withDatabase) {
                     foreach (var file in Directory.EnumerateFiles(database!, "*", SearchOption.AllDirectories)) {
                         Add(file, DATABASE_PART + Relative(database!, file), "Database");
+                        InstallProgress.BackupChecked();
                     }
                 }
 
@@ -215,7 +219,7 @@ internal static class ServerBackup {
             throw;
         }
 
-        Prune(installFolder);
+        PruneFolder(folder);
 
         return target;
     }
@@ -322,15 +326,16 @@ internal static class ServerBackup {
         return (made, split > 0 ? core[(split + 3)..] : BY_HAND, hasDatabase);
     }
 
-    private static void Prune(string installFolder) {
+    private static void Prune(string installFolder) => PruneFolder(Folder(installFolder));
+
+    private static void PruneFolder(string folder) {
         foreach (var kind in new[] { DAILY, BEFORE_UPDATE, BEFORE_RESTORE }) {
-            foreach (var old in List(installFolder).Where(b => b.Kind == kind).Skip(KEEP_AUTOMATIC)) {
+            foreach (var old in ListFolder(folder).Where(b => b.Kind == kind).Skip(KEEP_AUTOMATIC)) {
                 TryDelete(old.Path);
             }
         }
 
         // Half-made backups from a closed Ahziael: never readable, and 130 to 330 MB each on Niduus's PC.
-        var folder = Folder(installFolder);
         if (Directory.Exists(folder)) {
             foreach (var part in new DirectoryInfo(folder).EnumerateFiles("Ahziael backup *.part")) {
                 if (DateTime.Now - part.LastWriteTime > s_staleUnfinished) {

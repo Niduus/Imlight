@@ -158,8 +158,7 @@ internal static class LocalWadCache {
         }
 
         if (plainFile is not null) {
-            using var plain = File.OpenRead(plainFile);
-            slim = SlimWadStream.Read(plain, plain.Length, (offset, count) => ReadPlainPart(plainFile, offset, count));
+            slim = SlimWadStream.ReadPlainFile(plainFile);
         }
 
         return ArchiveParser.Parse(slim);
@@ -196,14 +195,6 @@ internal static class LocalWadCache {
             Logger.Warning("Could not keep {0} as a plain file: {1}", Logger.Args(wadName, e.Message));
             return false;
         }
-    }
-
-    private static byte[] ReadPlainPart(string plainFile, long offset, int count) {
-        using var stream = File.OpenRead(plainFile);
-        stream.Seek(offset, SeekOrigin.Begin);
-        var data = new byte[count];
-        stream.ReadExactly(data);
-        return data;
     }
 
     /// <summary>Reads <paramref name="count"/> bytes at <paramref name="offset"/> of a cached file (a part of an

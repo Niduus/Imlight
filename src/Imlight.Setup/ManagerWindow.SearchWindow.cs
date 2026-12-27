@@ -21,6 +21,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 using Avalonia;
+using Avalonia.Automation;
 using Avalonia.Controls;
 using Avalonia.Controls.Primitives;
 using Avalonia.Input;
@@ -48,6 +49,8 @@ internal sealed partial class ManagerWindow {
     private sealed record SearchHit(string Kind, string Icon, string Accent, string Title, string Line, Action Open, Func<Control> Preview);
 
     private readonly Panel _swOverlay = new() { IsVisible = false };
+    private Border? _swDim;
+    private Border? _swPanel;
     private readonly TextBox _swBox = new() { Watermark = "Search everything: pages, settings, commands, NPCs, quests, spells, places…", FontSize = 18 };
     private readonly TextBlock _swCount = new() { Foreground = MUTED, VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(12, 0) };
     private readonly StackPanel _swKinds = new() { Spacing = 2 };
@@ -95,11 +98,13 @@ internal sealed partial class ManagerWindow {
         _swResultsScroll.Content = _swResults;
 
         var close = Plain("✕");
+        AutomationProperties.SetName(close, "Close search");
         close.Click += (_, _) => CloseSearchWindow();
         ToolTip.SetTip(close, "Close the search (Esc)");
 
-        var dim = new Border { Background = ManagerTheme.Brush(Color.FromRgb(6, 6, 12), 165) };
+        var dim = new Border { Background = ManagerTheme.Brush(Color.FromRgb(6, 7, 12), 185) };
         dim.PointerPressed += (_, _) => CloseSearchWindow();
+        _swDim = dim;
 
         var columns = new Grid { ColumnDefinitions = new ColumnDefinitions("210,2*,3*") };
         var kinds = new Border {
@@ -117,23 +122,25 @@ internal sealed partial class ManagerWindow {
         var keys = Sub("↑ ↓ pick   ·   Enter open   ·   Tab next kind   ·   Esc close");
         keys.FontSize = ManagerTheme.FONT_SMALL;
         var panel = new Border {
-            Background = ManagerTheme.BACKGROUND_BRUSH, BorderBrush = ManagerTheme.Brush(ManagerTheme.ACCENT_LIGHT, 120), BorderThickness = new Thickness(1),
-            CornerRadius = new CornerRadius(18), Margin = new Thickness(60, 40), MaxWidth = 1240, MaxHeight = 820,
-            BoxShadow = new BoxShadows(new BoxShadow { Blur = 60, OffsetY = 20, Color = Color.FromArgb(150, 0, 0, 0) }),
+            Background = ManagerTheme.Brush(ManagerTheme.SURFACE, 246), BorderBrush = ManagerTheme.BRASS_HAIRLINE, BorderThickness = new Thickness(1),
+            CornerRadius = new CornerRadius(8), Margin = new Thickness(48, 36), MaxWidth = 1200, MaxHeight = 800,
+            BoxShadow = new BoxShadows(new BoxShadow { Blur = 48, OffsetY = 18, Color = Color.FromArgb(165, 0, 0, 0) }),
             ClipToBounds = true,
             Child = new DockPanel {
                 Children = {
                     WithDock(new Border {
-                        BorderBrush = LINE, BorderThickness = new Thickness(0, 0, 0, 1), Padding = new Thickness(18, 14),
+                        Background = ManagerTheme.SIDEBAR_BRUSH,
+                        BorderBrush = LINE, BorderThickness = new Thickness(0, 0, 0, 1), Padding = new Thickness(16, 12),
                         Child = new DockPanel {
                             Children = { WithDock(close, Dock.Right), WithDock(_swCount, Dock.Right), _swBox },
                         },
                     }, Dock.Top),
-                    WithDock(new Border { BorderBrush = LINE, BorderThickness = new Thickness(0, 1, 0, 0), Padding = new Thickness(18, 8), Child = keys }, Dock.Bottom),
+                    WithDock(new Border { Background = ManagerTheme.SIDEBAR_BRUSH, BorderBrush = LINE, BorderThickness = new Thickness(0, 1, 0, 0), Padding = new Thickness(16, 8), Child = keys }, Dock.Bottom),
                     columns,
                 },
             },
         };
+        _swPanel = panel;
         _swOverlay.Children.Add(dim);
         _swOverlay.Children.Add(panel);
 
@@ -142,7 +149,12 @@ internal sealed partial class ManagerWindow {
 
     /// <summary>Opens the search window with this typed in (Ctrl+K, or the search box at the top).</summary>
     private void OpenSearchWindow(string text = "") {
+        var wasVisible = _swOverlay.IsVisible;
         _swOverlay.IsVisible = true;
+        if (!wasVisible && _swPanel is not null) {
+            _observatoryBus.SetSearchAperture(true);
+            ManagerMotion.AnimateModalEntrance(_swPanel, _swDim);
+        }
         if (text.Length > 0 || !string.IsNullOrEmpty(_swBox.Text)) {
             _swBox.Text = text;
         }
@@ -154,7 +166,13 @@ internal sealed partial class ManagerWindow {
         }, DispatcherPriority.Background);
     }
 
-    private void CloseSearchWindow() => _swOverlay.IsVisible = false;
+    private void CloseSearchWindow() {
+        var wasVisible = _swOverlay.IsVisible;
+        _swOverlay.IsVisible = false;
+        if (wasVisible) {
+            _observatoryBus.SetSearchAperture(false);
+        }
+    }
 
     private void SearchWindowKey(object? sender, KeyEventArgs e) {
         switch (e.Key) {

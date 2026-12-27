@@ -118,8 +118,14 @@ internal static class TalkStepCopies {
     /// </summary>
     private static bool SameNameStandingThere(QuestTemplate quest, PersonaGoalTemplate goal, string zone, string persona) {
         var placed = Placed(zone);
+        // If the original NPC is already there (or the zone is unknown), a name lookup cannot change the step.
+        // Do not read its object template merely to discard the result.
+        if (placed.Count == 0 || placed.Contains(persona)) {
+            return false;
+        }
+
         var name = DisplayKey(goal.m_personaName);
-        if (placed.Count == 0 || placed.Contains(persona) || string.IsNullOrEmpty(name)) {
+        if (string.IsNullOrEmpty(name)) {
             return false;
         }
 

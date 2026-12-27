@@ -54,6 +54,7 @@ internal sealed class SetupSteps : IDisposable {
 
     // Source, or Source-2 while Source is held by the running server (see KeepPreviousSource).
     private string? _sourceFolder;
+    private HashSet<string> _reusedLocalData = new(StringComparer.OrdinalIgnoreCase);
     internal string SourceFolder => _sourceFolder ?? Path.Combine(_options.InstallFolder, "Source");
     internal string ServerFolder => _options.ServerFolder;
 
@@ -207,6 +208,7 @@ internal sealed class SetupSteps : IDisposable {
     /// folder on this PC (the Server source card), that folder is copied instead and left as it is.
     /// </summary>
     internal async Task DownloadSourceAsync() {
+        _reusedLocalData.Clear();
         if (_options.SourceProblem is { } problem) {
             throw new SetupException(problem + " Change the Server source on the Server tab of the app, then update again.");
         }
@@ -274,7 +276,10 @@ internal sealed class SetupSteps : IDisposable {
         SetupLog.Info($"Copying Imlight from {from}. Your folder is not changed..");
         _sourceStamp = $"folder {from}";
         KeepPreviousSource();
-        CopySourceTree(from, SourceFolder);
+        _reusedLocalData = LocalSourceCopy.Copy(from, SourceFolder, PreviousSourceFolder, SetupLog.Info);
+        if (_reusedLocalData.Count > 0) {
+            SetupLog.Detail($"Reused {_reusedLocalData.Count:N0} byte-identical local data files without copying them again.");
+        }
         if (Directory.Exists(Path.Combine(ImcodecFolder, "src"))) {
             SetupLog.Detail("Using the Imcodec in the folder's submodule\\Imcodec.");
 
@@ -298,25 +303,6 @@ internal sealed class SetupSteps : IDisposable {
     private static bool IsSameOrInside(string path, string folder)
         => path.Equals(folder, StringComparison.OrdinalIgnoreCase)
            || path.StartsWith(folder + Path.DirectorySeparatorChar, StringComparison.OrdinalIgnoreCase);
-
-    // Build output, git's own data and editor folders are left behind; only the source is needed.
-    private static readonly string[] SKIPPED_FOLDERS = [".git", "bin", "obj", ".vs", ".idea"];
-
-    private static void CopySourceTree(string from, string to) {
-        Directory.CreateDirectory(to);
-        foreach (var file in Directory.EnumerateFiles(from)) {
-            // A submodule's .git is a file pointing into the parent's .git folder.
-            if (!Path.GetFileName(file).Equals(".git", StringComparison.OrdinalIgnoreCase)) {
-                File.Copy(file, Path.Combine(to, Path.GetFileName(file)), overwrite: true);
-            }
-        }
-
-        foreach (var folder in Directory.EnumerateDirectories(from)) {
-            if (!SKIPPED_FOLDERS.Contains(Path.GetFileName(folder), StringComparer.OrdinalIgnoreCase)) {
-                CopySourceTree(folder, Path.Combine(to, Path.GetFileName(folder)));
-            }
-        }
-    }
 
     /// <summary>The GitHub repository and branch a git folder came from, or null without git or a GitHub remote.</summary>
     private static (string Repository, string Branch)? GitRemote(string folder) {
@@ -448,14 +434,8 @@ internal sealed class SetupSteps : IDisposable {
             throw new SetupException($"The type dump {typeDump} does not exist.");
         }
 
-        // Only one dump may sit there: a dump from an older game version next to it would be built in as well.
-        foreach (var stale in Directory.EnumerateFiles(typeInput, "*.json")) {
-            if (!string.Equals(Path.GetFileName(stale), Path.GetFileName(typeDump), StringComparison.OrdinalIgnoreCase)) {
-                File.Delete(stale);
-            }
-        }
-
-        File.Copy(typeDump, Path.Combine(typeInput, Path.GetFileName(typeDump)), overwrite: true);
+        // Keep an exact unchanged input (including its time) instead of writing it again.
+        GeneratorInputFiles.SyncTypeDump(typeDump, typeInput);
         SetupLog.Info($"Using type dump {Path.GetFileName(typeDump)}.");
         _typeDumpName = Path.GetFileName(typeDump);
 
@@ -464,13 +444,9 @@ internal sealed class SetupSteps : IDisposable {
         var archive = ArchiveParser.Parse(stream)
             ?? throw new SetupException($"{rootWadPath} could not be read. Make sure the game is fully installed and patched.");
 
-        // Message files from an older game version would be built in next to these ones.
-        foreach (var stale in Directory.EnumerateFiles(messageInput, "*.xml")) {
-            File.Delete(stale);
-        }
-
         var count = 0;
         var read = new Dictionary<string, byte[]>(StringComparer.OrdinalIgnoreCase);
+        var inputs = new List<(string Name, byte[] Bytes)>();
         foreach (var name in archive.Files.Keys) {
             if (!GamePatch.IsMessageFile(name)) {
                 continue;
@@ -480,7 +456,7 @@ internal sealed class SetupSteps : IDisposable {
             var data = archive.OpenFile(name)
                 ?? throw new SetupException($"{name} could not be read from Root.wad.");
             var bytes = data.ToArray();
-            File.WriteAllBytes(Path.Combine(messageInput, fileName), bytes);
+            inputs.Add((fileName, bytes));
             read[fileName] = bytes;
             SetupLog.Detail($"Extracted {name}");
             count++;
@@ -493,7 +469,8 @@ internal sealed class SetupSteps : IDisposable {
             throw new SetupException("No message files were found in Root.wad. Make sure the game is fully installed and patched.");
         }
 
-        SetupLog.Info($"Read {count} message files from your game.");
+        var written = GeneratorInputFiles.SyncMessages(messageInput, inputs);
+        SetupLog.Info($"Read {count} message files from your game ({written} written, {count - written} unchanged).");
     }
 
     // ---------------------------------------------------------------------
@@ -562,12 +539,27 @@ internal sealed class SetupSteps : IDisposable {
             return false;
         }
 
+        SetupLog.Info("Reusing: comparing previous build files.");
         var moved = 0;
-        var kept = 0;
-        var unchanged = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        // These files have already been checked against the checkout and retain the previous build's
+        // timestamps. Generator preparation does not write to data/; all other files still go through
+        // the original byte-comparison path below.
+        var unchanged = new HashSet<string>(_reusedLocalData, StringComparer.OrdinalIgnoreCase);
+        _reusedLocalData.Clear();
+        var kept = unchanged.Count;
+        var compared = 0;
+        var progressClock = System.Diagnostics.Stopwatch.StartNew();
+        var comparer = new FileByteComparer();
         try {
             var pending = new Stack<string>();
-            pending.Push(previous);
+            // A removed AdditionalFile has no new timestamp to invalidate the old generator output.
+            // Do not carry any build output across a deletion/rename in the generator input set.
+            if (GeneratorInputFiles.HasRemovedInputs(previous, SourceFolder)) {
+                SetupLog.Detail("The generator input set lost a file, so the server is built again without the previous build output.");
+            }
+            else {
+                pending.Push(previous);
+            }
             while (pending.Count > 0) {
                 var folder = pending.Pop();
                 var relative = Path.GetRelativePath(previous, folder);
@@ -592,7 +584,12 @@ internal sealed class SetupSteps : IDisposable {
 
                 foreach (var file in Directory.EnumerateFiles(folder)) {
                     var newFile = Path.Combine(newFolder, Path.GetFileName(file));
-                    if (File.Exists(newFile) && SameBytes(file, newFile)) {
+                    compared++;
+                    if (progressClock.Elapsed.TotalSeconds >= 2) {
+                        SetupLog.Info($"Reusing: examined {compared:N0} files, {kept:N0} unchanged, {moved:N0} build folders reused.");
+                        progressClock.Restart();
+                    }
+                    if (File.Exists(newFile) && comparer.SameSourceBytes(file, newFile)) {
                         File.SetLastWriteTimeUtc(newFile, File.GetLastWriteTimeUtc(file));
                         unchanged.Add(Path.GetFullPath(newFile));
                         kept++;
@@ -608,6 +605,7 @@ internal sealed class SetupSteps : IDisposable {
         // Every new or changed file is newer than the last build, whatever time the download gave it (a file's time in
         // GitHub's zip is its commit's, which can be older than the last build): it is built again for sure.
         if (moved > 0) {
+            SetupLog.Info("Reusing: marking changed files for recompilation.");
             var now = DateTime.UtcNow;
             foreach (var file in Directory.EnumerateFiles(SourceFolder, "*", SearchOption.AllDirectories)) {
                 var full = Path.GetFullPath(file);
@@ -629,13 +627,14 @@ internal sealed class SetupSteps : IDisposable {
         }
 
         try {
+            SetupLog.Info("Reusing: removing the superseded build copy.");
             Directory.Delete(previous, recursive: true);
         }
         catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) {
             SetupLog.Detail("The last build's folder could not be removed yet: " + ex.Message);
         }
 
-        SetupLog.Detail($"Quicker build: reused {moved} build folders and {kept} unchanged files from the last build.");
+        SetupLog.Info($"Reusing: finished; {compared:N0} files examined, {moved:N0} build folders and {kept:N0} unchanged files reused.");
 
         return moved > 0;
     }
@@ -644,36 +643,6 @@ internal sealed class SetupSteps : IDisposable {
         => relative.Split(Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar)
             .Any(part => part.Equals("obj", StringComparison.OrdinalIgnoreCase) || part.Equals("bin", StringComparison.OrdinalIgnoreCase));
 
-    private static bool SameBytes(string a, string b) {
-        var infoA = new FileInfo(a);
-        var infoB = new FileInfo(b);
-        if (infoA.Length != infoB.Length) {
-            return false;
-        }
-
-        using var streamA = infoA.OpenRead();
-        using var streamB = infoB.OpenRead();
-        var bufferA = new byte[81920];
-        var bufferB = new byte[81920];
-        int read;
-        while ((read = streamA.Read(bufferA, 0, bufferA.Length)) > 0) {
-            var readB = 0;
-            while (readB < read) {
-                var got = streamB.Read(bufferB, readB, read - readB);
-                if (got == 0) {
-                    return false;
-                }
-
-                readB += got;
-            }
-
-            if (!bufferA.AsSpan(0, read).SequenceEqual(bufferB.AsSpan(0, read))) {
-                return false;
-            }
-        }
-
-        return true;
-    }
 
     /// <summary>Removes every obj and bin folder in the Source folder, for a build from nothing.</summary>
     private static void RemoveBuildOutput(string sourceFolder) {
@@ -699,7 +668,7 @@ internal sealed class SetupSteps : IDisposable {
         var project = Path.Combine(SourceFolder, "src", "Imlight.Director", "Imlight.Director.csproj");
         var staging = Path.Combine(_options.InstallFolder, "Build");
         if (Directory.Exists(staging)) {
-            Directory.Delete(staging, recursive: true);
+            InstallTiming.Measure("cleanup old staging build", () => Directory.Delete(staging, recursive: true));
         }
 
         var reused = ReusePreviousBuild();
@@ -714,13 +683,15 @@ internal sealed class SetupSteps : IDisposable {
         // straight into the running server (LiveUpdate.EarlyWhyNot).
         string? sourceParts = null;
         if (File.Exists(Path.Combine(_options.InstallFolder, ServerManager.LIVE_PATCHES_ON_FILE))) {
-            sourceParts = SourceParts.Hash(SourceFolder);
+            SetupLog.Info("Hashing: checking source parts for live-patch eligibility.");
+            sourceParts = SourceParts.Hash(SourceFolder, SetupLog.Info);
             SetupLog.Info("Live patches are on, so the server is built ready for fixes that go in without a restart.");
             // Without the repository's commit stamped in, a part whose code didn't change builds to the same file, so an
             // update that only changes the server's own code can go into the running server (LiveUpdate).
             publish = [.. publish, "-p:LivePatches=true", "-p:IncludeSourceRevisionInInformationalVersion=false", "-p:EnableSourceLink=false",
                 "-p:EnableSourceControlManagerQueries=false"];
         }
+        SetupLog.Info("Compiling: starting .NET publish.");
         var exitCode = await ProcessRunner.RunAsync(dotnet, publish, showProgress: true, workingDirectory: SourceFolder, lowPriority: toPending);
         if (exitCode != 0 && reused) {
             // The last build's leftovers are never a reason for an update to fail: the whole server is built again.
@@ -737,6 +708,7 @@ internal sealed class SetupSteps : IDisposable {
             throw new SetupException("The server could not be built. The errors are in the setup log.");
         }
 
+        SetupLog.Info("Staging: compilation succeeded; preparing published server files.");
         if (_sourceStamp is not null) {
             File.WriteAllText(Path.Combine(staging, ServerSource.STAMP_FILE), _sourceStamp);
         }
@@ -765,22 +737,22 @@ internal sealed class SetupSteps : IDisposable {
             }
 
             if (Directory.Exists(PendingServerFolder)) {
-                Directory.Delete(PendingServerFolder, recursive: true);
+                InstallTiming.Measure("replace earlier pending build", () => Directory.Delete(PendingServerFolder, recursive: true));
             }
 
             Directory.CreateDirectory(PendingFolder);
-            Directory.Move(staging, PendingServerFolder);
+            InstallTiming.Measure("stage pending build", () => Directory.Move(staging, PendingServerFolder));
 
             return;
         }
 
         InstallServer(staging);
-        ClearUnfinishedMark(_options.InstallFolder);
-        Directory.Delete(staging, recursive: true);
+        InstallTiming.Measure("clear completed install marker", () => ClearUnfinishedMark(_options.InstallFolder));
+        InstallTiming.Measure("cleanup fresh build", () => Directory.Delete(staging, recursive: true));
 
         // An older update left waiting for a restart would put the older server back the next time it starts.
         if (Directory.Exists(PendingServerFolder)) {
-            Directory.Delete(PendingServerFolder, recursive: true);
+            InstallTiming.Measure("cleanup older pending build", () => Directory.Delete(PendingServerFolder, recursive: true));
         }
 
         if (File.Exists(Path.Combine(PendingFolder, ServerUpdate.WAITING_FILE))) {
@@ -811,9 +783,10 @@ internal sealed class SetupSteps : IDisposable {
         }
 
         InstallServer(PendingServerFolder);
-        ClearUnfinishedMark(_options.InstallFolder);
-        Directory.Delete(PendingServerFolder, recursive: true);
-        File.Delete(Path.Combine(PendingFolder, ServerUpdate.WAITING_FILE));
+        InstallProgress.Report("Cleanup", "Removing the prepared files after installation.");
+        InstallTiming.Measure("clear completed install marker", () => ClearUnfinishedMark(_options.InstallFolder));
+        InstallTiming.Measure("cleanup pending build", () => Directory.Delete(PendingServerFolder, recursive: true));
+        InstallTiming.Measure("clear server waiting marker", () => File.Delete(Path.Combine(PendingFolder, ServerUpdate.WAITING_FILE)));
     }
 
     /// <summary>
@@ -826,9 +799,13 @@ internal sealed class SetupSteps : IDisposable {
             return;
         }
 
-        var shipped = ShippedExtraFiles.Load(ServerFolder);
-        CopyFolder(PendingServerFolder, ServerFolder, keepIfPresent: ["spiraldb-extra/DropOdds.json"], shipped, data.Contains);
-        shipped.Save(ServerFolder);
+        InstallProgress.Report("Read file history", "Loading shipped-file history for the data update.");
+        var shipped = InstallTiming.Measure("load shipped history", () => ShippedExtraFiles.Load(ServerFolder));
+        InstallProgress.Report("Compare and copy", "Checking the prepared data files against your server.");
+        InstallTiming.Measure("compare/copy live data", () => CopyFolder(PendingServerFolder, ServerFolder,
+            keepIfPresent: ["spiraldb-extra/DropOdds.json"], shipped, data.Contains));
+        InstallProgress.Report("History and settings", "Saving the history of the data installed now.");
+        InstallTiming.Measure("save shipped history", () => shipped.Save(ServerFolder));
     }
 
     /// <summary>The version of Ahziael that built the server waiting in the Pending folder, or null when there is none.</summary>
@@ -887,9 +864,9 @@ internal sealed class SetupSteps : IDisposable {
 
         using var steps = new SetupSteps(SetupOptions.Parse(["--dir", installFolder]));
         steps.InstallServer(build);
-        File.Delete(mark);
-        Directory.Delete(build, recursive: true);
-        File.Delete(Path.Combine(installFolder, "Pending", ServerUpdate.WAITING_FILE));
+        InstallTiming.Measure("clear completed install marker", () => File.Delete(mark));
+        InstallTiming.Measure("cleanup recovered build", () => Directory.Delete(build, recursive: true));
+        InstallTiming.Measure("clear server waiting marker", () => File.Delete(Path.Combine(installFolder, "Pending", ServerUpdate.WAITING_FILE)));
 
         return $"Finished an earlier update that had stopped halfway (Imlight {BuiltBy(steps.ServerFolder)?.ToString() ?? "unknown version"}).";
     }
@@ -919,25 +896,31 @@ internal sealed class SetupSteps : IDisposable {
         var existingConfig = File.Exists(ConfigFile);
         // DropOdds.json is tuned by hand on this PC (the drop chances of every Wizard404 drop table), so an update keeps it.
         // Any other spiraldb-extra file changed or deleted on this PC is kept as it is too (ShippedExtraFiles).
-        var shipped = ShippedExtraFiles.Load(ServerFolder);
-        CopyFolder(build, ServerFolder, keepIfPresent: ["Config/Imlight.ini", "spiraldb-extra/DropOdds.json"], shipped);
-        shipped.Save(ServerFolder);
+        InstallProgress.Report("Read file history", "Loading shipped-file history before comparing custom files.");
+        var shipped = InstallTiming.Measure("load shipped history", () => ShippedExtraFiles.Load(ServerFolder));
+        InstallProgress.Report("Compare and copy", "Checking the prepared files against your server.");
+        InstallTiming.Measure("compare/copy server files", () => CopyFolder(build, ServerFolder,
+            keepIfPresent: ["Config/Imlight.ini", "spiraldb-extra/DropOdds.json"], shipped));
+        InstallProgress.Report("History and settings", "Saving file history and updating configuration defaults.");
+        InstallTiming.Measure("save shipped history", () => shipped.Save(ServerFolder));
         if (!File.Exists(Path.Combine(build, ServerSource.STAMP_FILE))) {
             // An older build's stamp would say the server is still that version.
             File.Delete(Path.Combine(ServerFolder, ServerSource.STAMP_FILE));
         }
 
         // A kept configuration gets the settings this version added, so they show up in the app.
-        var defaults = Path.Combine(build, "Config", "Imlight.ini");
-        if (existingConfig && File.Exists(defaults)) {
-            var lines = File.ReadAllLines(ConfigFile).ToList();
-            var added = IniFile.AddMissing(lines, File.ReadAllLines(defaults));
-            var updated = IniFile.UpdateChangedDefaults(lines);
-            if (added > 0 || updated > 0) {
-                File.WriteAllLines(ConfigFile, lines);
-                SetupLog.Detail($"Added {added} new settings to Config\\Imlight.ini and moved {updated} to their new defaults.");
+        InstallTiming.Measure("merge configuration", () => {
+            var defaults = Path.Combine(build, "Config", "Imlight.ini");
+            if (existingConfig && File.Exists(defaults)) {
+                var lines = File.ReadAllLines(ConfigFile).ToList();
+                var added = IniFile.AddMissing(lines, File.ReadAllLines(defaults));
+                var updated = IniFile.UpdateChangedDefaults(lines);
+                if (added > 0 || updated > 0) {
+                    File.WriteAllLines(ConfigFile, lines);
+                    SetupLog.Detail($"Added {added} new settings to Config\\Imlight.ini and moved {updated} to their new defaults.");
+                }
             }
-        }
+        });
     }
 
     private static string RuntimeIdentifier() {
@@ -969,41 +952,69 @@ internal sealed class SetupSteps : IDisposable {
 
     private static void CopyFolder(string from, string to, string[] keepIfPresent, ShippedExtraFiles shipped, Func<string, bool>? only = null) {
         var kept = 0;
-        foreach (var file in Directory.EnumerateFiles(from, "*", SearchOption.AllDirectories)) {
-            var relative = Path.GetRelativePath(from, file).Replace('\\', '/');
-            if (only is not null && !only(relative)) {
-                continue;
+        var comparer = new FileByteComparer();
+        var programComparer = new ProgramFileComparer();
+        var progress = new InstallCopyProgress();
+        var complete = false;
+        try {
+            foreach (var file in Directory.EnumerateFiles(from, "*", SearchOption.AllDirectories)) {
+                var relative = Path.GetRelativePath(from, file).Replace('\\', '/');
+                if (only is not null && !only(relative)) {
+                    continue;
+                }
+
+                var target = Path.Combine(to, relative);
+                var covered = ShippedExtraFiles.Covers(relative);
+                var keep = File.Exists(target) && keepIfPresent.Contains(relative, StringComparer.OrdinalIgnoreCase);
+                if (!keep && File.Exists(target) && IsEditedArea(relative, target)) {
+                    SetupLog.Detail($"Kept {relative}: it was changed in the Customs tab.");
+                    keep = true;
+                }
+
+                if (keep) {
+                    if (covered) {
+                        shipped.Add(relative, file);
+                    }
+
+                    progress.Kept();
+
+                    InstallProgress.CountKept();
+                    continue;
+                }
+
+                // A file the update did not change is left alone, so a running server's files are only touched when they changed.
+                if (covered) {
+                    var decision = shipped.AssessAndRecord(relative, file, target);
+                    if (decision.KeepReason is { } reason) {
+                        SetupLog.Detail($"Kept {relative}: {reason}.");
+                        kept++;
+                        progress.Kept();
+                        InstallProgress.CountKept();
+                        continue;
+                    }
+
+                    if (decision.SameFile) {
+                        progress.Unchanged();
+                        InstallProgress.CountUnchanged();
+                        continue;
+                    }
+                }
+                else if (programComparer.SameFile(relative, file, target, comparer.SameInstalledFile)) {
+                    progress.Unchanged();
+                    InstallProgress.CountUnchanged();
+                    continue;
+                }
+
+                Directory.CreateDirectory(Path.GetDirectoryName(target)!);
+                File.Copy(file, target, overwrite: true);
+                progress.Copied();
+                InstallProgress.CountCopied();
             }
 
-            var target = Path.Combine(to, relative);
-            var covered = ShippedExtraFiles.Covers(relative);
-            var keep = File.Exists(target) && keepIfPresent.Contains(relative, StringComparer.OrdinalIgnoreCase);
-            if (!keep && File.Exists(target) && IsEditedArea(relative, target)) {
-                SetupLog.Detail($"Kept {relative}: it was changed in the Customs tab.");
-                keep = true;
-            }
-
-            if (!keep && covered && shipped.KeepReason(relative, target) is { } reason) {
-                SetupLog.Detail($"Kept {relative}: {reason}.");
-                kept++;
-                keep = true;
-            }
-
-            if (covered) {
-                shipped.Add(relative, file);
-            }
-
-            if (keep) {
-                continue;
-            }
-
-            // A file the update did not change is left alone, so a running server's files are only touched when they changed.
-            if (ServerUpdate.SameFile(file, target)) {
-                continue;
-            }
-
-            Directory.CreateDirectory(Path.GetDirectoryName(target)!);
-            File.Copy(file, target, overwrite: true);
+            complete = true;
+        }
+        finally {
+            progress.Finish(complete);
         }
 
         if (kept > 0) {
