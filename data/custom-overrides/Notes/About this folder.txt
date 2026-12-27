@@ -1,0 +1,1 @@
+Your notes, and an AI's notes, can go here. The server never reads this folder.

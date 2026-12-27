@@ -79,7 +79,11 @@ internal static class ServerUpdate {
                 continue;
             }
 
-            if (!relative.StartsWith("spiraldb-extra/", StringComparison.OrdinalIgnoreCase)) {
+            if (relative.StartsWith(CustomOverridesFolder.NAME + "/", StringComparison.OrdinalIgnoreCase)) {
+                // Only the guides of the owner's Custom Overrides folder ship; the server does not read them.
+                sort.LiveData.Add(relative);
+            }
+            else if (!relative.StartsWith("spiraldb-extra/", StringComparison.OrdinalIgnoreCase)) {
                 sort.Program.Add(relative);
             }
             else if (s_liveData.Any(live => relative["spiraldb-extra/".Length..].StartsWith(live, StringComparison.OrdinalIgnoreCase))) {

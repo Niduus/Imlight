@@ -476,6 +476,12 @@ internal sealed partial class ServerManager(string installFolder) {
     internal string ExtraFolder
         => RemoteSession.Current?.ExtraFolder ?? Path.GetFullPath(Path.Combine(ServerFolder, IniFile.Get(ConfigFile, "Database", "SpiralDBExtraPath") ?? "./spiraldb-extra"));
 
+    /// <summary>The owner's Custom Overrides folder next to spiraldb-extra: their own copies of Ahziael's data files.</summary>
+    internal string OverridesFolder => CustomOverridesFolder.Folder(ServerFolder, ConfigFile);
+
+    /// <summary>Whether the server reads the Custom Overrides folder (CoreLib WizardData/CustomOverrides).</summary>
+    internal bool HasOverridesFolder => ServerKnows("Custom Overrides.Enabled");
+
     /// <summary>Where the Customs tab keeps the customs, one file per custom number, and its rooms (Rooms.json).</summary>
     internal string CustomsFolder => Path.Combine(ExtraFolder, "Customs");
 

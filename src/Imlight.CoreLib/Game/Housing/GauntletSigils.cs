@@ -170,13 +170,16 @@ internal static class GauntletSigils {
         }
     }
 
-    private static string ShippedPath => Path.Combine(Imlight.CoreLib.WizardData.SpiralDB.ExtraPath, "Housing", FILE);
+    private static string ShippedPath => Imlight.CoreLib.WizardData.CustomOverrides.Pick(Path.Combine(Imlight.CoreLib.WizardData.SpiralDB.ExtraPath, "Housing", FILE));
 
     private static Dictionary<uint, GauntletSigilSetting> s_shipped;
+    private static int s_shippedReadAt;
 
     // The places shipped with Imlight, read once; empty when the file is missing or cannot be read.
     private static GauntletSigilSetting Shipped(uint templateId) {
-        if (s_shipped is null) {
+        // Read again after the game data was (an update's files, or the owner's Custom Overrides changed).
+        if (s_shipped is null || s_shippedReadAt != Imlight.CoreLib.Game.Tools.GameDataReload.Version) {
+            s_shippedReadAt = Imlight.CoreLib.Game.Tools.GameDataReload.Version;
             var read = new Dictionary<uint, GauntletSigilSetting>();
             try {
                 if (File.Exists(ShippedPath)) {

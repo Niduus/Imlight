@@ -188,6 +188,16 @@ internal static class ServerBackup {
                             }
                         }
                     }
+
+                    // The owner's Custom Overrides (not the guides that ship in it).
+                    var overrides = CustomOverridesFolder.Folder(server, ini);
+                    if (Directory.Exists(overrides)) {
+                        foreach (var file in Directory.EnumerateFiles(overrides, "*", SearchOption.AllDirectories)) {
+                            if (!CustomOverridesFolder.Guides.Contains(Relative(overrides, file))) {
+                                Add(file, SERVER_PART + Relative(server, file), "Server");
+                            }
+                        }
+                    }
                 }
 
                 if (withDatabase) {

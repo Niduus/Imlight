@@ -184,7 +184,7 @@ internal static class VendorGuide {
     internal static (List<string[]> Names, Dictionary<uint, int[]> Of) LoadZones() {
         var names = new List<string[]>();
         var of = new Dictionary<uint, int[]>();
-        var path = Path.Combine(SpiralDB.ExtraPath, ZONES_FILE);
+        var path = CustomOverrides.Pick(Path.Combine(SpiralDB.ExtraPath, ZONES_FILE));
         try {
             using var document = JsonDocument.Parse(File.ReadAllText(path));
             foreach (var zone in document.RootElement.GetProperty("Zones").EnumerateArray()) {

@@ -55,17 +55,39 @@ internal static class GameDataReload {
             return;
         }
 
+        Start("Ahziael installed new game data; reading it again while the server keeps running.",
+              "The update's new game data is in use now; nobody had to log out.");
+    }
+
+    // Set when a reload was asked for while one ran: the files may have changed again after it read them.
+    private static int s_again;
+
+    /// <summary>
+    /// Reads the game data again while the server runs, as after an update (the owner's Custom Overrides changed). Asked
+    /// while a reload runs, one more follows it.
+    /// </summary>
+    internal static void Request() {
+        Volatile.Write(ref s_again, 1);
+        Start(null, "Your Custom Overrides are in use now; nobody had to log out.");
+    }
+
+    private static void Start(string starting, string done) {
         if (Interlocked.Exchange(ref s_running, 1) != 0) {
             return;
         }
 
+        Volatile.Write(ref s_again, 0);
+
         // Reading every file takes a while, so the game keeps running on the old data until the new data is ready.
         _ = Task.Run(() => {
             try {
-                Logger.Information("Ahziael installed new game data; reading it again while the server keeps running.");
+                if (starting is not null) {
+                    Logger.Information(starting);
+                }
+
                 if (SpiralDB.Reload()) {
                     Interlocked.Increment(ref s_version);
-                    Logger.Information("The update's new game data is in use now; nobody had to log out.");
+                    Logger.Information(done);
                 }
             }
             catch (Exception ex) {
@@ -73,6 +95,9 @@ internal static class GameDataReload {
             }
             finally {
                 Volatile.Write(ref s_running, 0);
+                if (Interlocked.Exchange(ref s_again, 0) != 0) {
+                    Request();
+                }
             }
         });
     }

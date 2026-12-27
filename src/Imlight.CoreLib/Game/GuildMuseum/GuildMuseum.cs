@@ -159,7 +159,7 @@ internal static class GuildMuseum {
             }
 
             var galleries = new List<Gallery>();
-            var file = Path.Combine(SpiralDB.ExtraPath, FOLDER, GALLERIES_FILE);
+            var file = CustomOverrides.Pick(Path.Combine(SpiralDB.ExtraPath, FOLDER, GALLERIES_FILE));
             try {
                 if (File.Exists(file)) {
                     galleries = JsonSerializer.Deserialize<GalleryFile>(File.ReadAllText(file), s_options)?.Galleries ?? [];

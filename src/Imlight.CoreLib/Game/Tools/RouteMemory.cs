@@ -413,7 +413,7 @@ internal static class RouteMemory {
         // plays walks by this one book (OverlayQuestPath.Walk), so a fresh install starts with them; a walk the server learned
         // itself at the same spots is kept instead.
         try {
-            var shipped = Path.Combine(WizardData.SpiralDB.ExtraPath, "Routes", SHIPPED_FILE);
+            var shipped = WizardData.CustomOverrides.Pick(Path.Combine(WizardData.SpiralDB.ExtraPath, "Routes", SHIPPED_FILE));
             if (File.Exists(shipped) && JsonSerializer.Deserialize<Dictionary<string, Street>>(File.ReadAllText(shipped)) is { } known) {
                 foreach (var (zone, street) in known.Where(s => s.Value?.Legs is not null)) {
                     var mine = s_streets.TryGetValue(zone, out var had) ? had : s_streets[zone] = new Street();

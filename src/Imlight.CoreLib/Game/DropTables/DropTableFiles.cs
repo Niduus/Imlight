@@ -77,10 +77,16 @@ public static class DropTableFiles {
             var byName = new Dictionary<string, DropTable>(StringComparer.OrdinalIgnoreCase);
             try {
                 var folder = Path.Combine(SpiralDB.ExtraPath, "DropTables");
+                // The owner's own copies (Custom Overrides) are read instead of Ahziael's of the same name.
+                var mine = CustomOverrides.MineIn(folder);
                 if (Directory.Exists(folder)) {
                     // FileInfo carries the time from the folder listing itself: no extra look per file, as the
                     // folder holds about 11,000 tables now that every creature Wizard404 lists has its drops.
                     foreach (var info in new DirectoryInfo(folder).EnumerateFiles("*.json")) {
+                        if (mine.ContainsKey(info.Name)) {
+                            continue;
+                        }
+
                         var file = info.FullName;
                         var written = info.LastWriteTimeUtc;
                         if (!s_files.TryGetValue(file, out var kept) || kept.Written != written) {
@@ -91,6 +97,18 @@ public static class DropTableFiles {
                         if (kept.Table is { Name.Length: > 0 } table) {
                             byName[table.Name] = table;
                         }
+                    }
+                }
+
+                foreach (var file in mine.Values) {
+                    var written = File.GetLastWriteTimeUtc(file);
+                    if (!s_files.TryGetValue(file, out var kept) || kept.Written != written) {
+                        kept = (written, Read(file));
+                        s_files[file] = kept;
+                    }
+
+                    if (kept.Table is { Name.Length: > 0 } table) {
+                        byName[table.Name] = table;
                     }
                 }
             }
