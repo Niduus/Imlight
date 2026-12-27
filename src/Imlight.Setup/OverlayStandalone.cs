@@ -68,6 +68,10 @@ internal static class OverlayStandalone {
     internal static void Begin(Application app, string installFolder) {
         ThemeChoice.Load(installFolder);
         OverlayHost.Start(installFolder, standalone: true);
+#if !HELLHOUND
+        // The AI connector's game and overlay tools while Ahziael's window is closed (it takes over when Ahziael opens).
+        AiConnector.Start(installFolder, isWindow: false, (name, args) => RunAiTool(installFolder, name, args));
+#endif
         // The sparkle button on the game: change it right there; "Full designer" opens the designer window.
         OverlayHost.DesignRequested += () => {
             if (!OverlayGameEditor.Open(OpenDesigner)) {
@@ -117,7 +121,39 @@ internal static class OverlayStandalone {
         return File.Exists(installed) ? installed : Environment.ProcessPath ?? installed;
     }
 
+#if !HELLHOUND
+    private static async System.Threading.Tasks.Task<System.Text.Json.Nodes.JsonObject> RunAiTool(string installFolder, string name, System.Text.Json.Nodes.JsonObject args) {
+        if (AiSharedTools.Gate(name, inWindow: false) is { } refused) {
+            return refused;
+        }
+
+        try {
+            switch (name) {
+                case "get_status": {
+                    var windows = ClaudeGameWindows.List();
+                    return AiSharedTools.Said($"{NAME} {OverlayHost.Version}, on its own: Ahziael's window is closed, so only the game, overlay and picture tools answer. "
+                                              + (windows.Count == 0 ? "No Wizard101 window is open on this PC. " : $"{windows.Count} Wizard101 window(s) open on this PC. ")
+                                              + "Overlay: " + (OverlayHost.IsDrawing ? $"drawing on {OverlayHost.GameWindows} game window(s). " : "not drawing here. ")
+                                              + OverlayHost.Link.Status + " " + ManagerWindow.AiStatusLine());
+                }
+                case "listen":
+                    return AiSharedTools.Said(await AiSharedTools.ListenToGame(installFolder, SearchText.Words(AiSharedTools.Str(args, "search")),
+                        System.Math.Clamp((int) (AiSharedTools.Num(args, "most") ?? 60), 1, 300)) + "\n\n(Open Ahziael to hear the server too.)");
+                default:
+                    return await AiSharedTools.Run(installFolder, name, args)
+                           ?? AiSharedTools.Said("Open Ahziael for " + name + ".", error: true);
+            }
+        }
+        catch (PanelException ex) {
+            return AiSharedTools.Said(ex.Message, error: true);
+        }
+    }
+#endif
+
     internal static void Quit() {
+#if !HELLHOUND
+        AiConnector.Stop();
+#endif
         OverlayHost.Stop();
         if (Application.Current?.ApplicationLifetime is IClassicDesktopStyleApplicationLifetime desktop) {
             desktop.Shutdown();

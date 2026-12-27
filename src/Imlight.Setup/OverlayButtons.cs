@@ -103,6 +103,27 @@ internal static class OverlayButtons {
                 done(true);
 
                 return;
+#if !HELLHOUND
+            case OverlayAction.AI_STOP:
+                // The person's own stop: the whole connector off, in every copy, until it is turned on again in Ahziael.
+                if (!AiConnector.Settings.On && !AiOverlayMarks.Load(OverlayHost.InstallFolder).On) {
+                    Report("The AI connector is already off.", true, done);
+
+                    return;
+                }
+
+                AiConnector.Terminate("you pressed Stop AI on the game");
+                Report("The AI connector is off. Turn it back on in Ahziael when you want it again.", true, done);
+
+                return;
+            case OverlayAction.AI_CHANGES: {
+                var allow = !AiConnector.Settings.Changes;
+                AiConnector.Save(c => c.Changes = allow);
+                Report(allow ? "The AI may make changes now." : "The AI can only look now.", true, done);
+
+                return;
+            }
+#endif
 #if HELLHOUND
             case OverlayAction.TEAM_NEXT: {
                 // The Quest Team Spectator: only the four team members, one after the other.

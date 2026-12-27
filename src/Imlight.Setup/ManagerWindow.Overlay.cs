@@ -2333,6 +2333,12 @@ internal sealed partial class ManagerWindow {
                 case OverlayAction.OPEN_AHZIAEL:
                     panel.Children.Add(Sub("Brings Ahziael to the front (or starts it, when only the overlay is running)."));
                     break;
+#if !HELLHOUND
+                case OverlayAction.AI_STOP:
+                    panel.Children.Add(Sub("Shuts the AI connector off at once: every AI app loses Ahziael's tools until you turn it back on " +
+                        "in Ahziael (Server > Ahziael > AI connector). The AI bar on the game has this button too."));
+                    break;
+#endif
 #if HELLHOUND
                 case OverlayAction.PAUSE_AI:
                     panel.Children.Add(Sub("Pauses Ultimus's AI (his AI chat, stuck thinking and the Quest Team's AI answers) for one hour; clicking it " +

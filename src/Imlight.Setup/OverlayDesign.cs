@@ -684,12 +684,18 @@ internal static class OverlayAction {
     /// <summary>Spectate Anyone: watch the one named in the button's Command (a wizard's name, or the start of it).</summary>
     internal const string ANYONE_WATCH = "AnyoneWatch";
 
+    /// <summary>Stops the AI connector at once (it stays off until it is turned on again in Ahziael).</summary>
+    internal const string AI_STOP = "AiStop";
+
+    /// <summary>The AI bar's own button (not a choice in the designer): lets the AI make changes, or only look.</summary>
+    internal const string AI_CHANGES = "AiChanges";
+
 #if HELLHOUND
     internal static readonly string[] KINDS = [COMMAND, CHEAT, MOB_CHEAT, DESIGNER, TOGGLE_MINE, OPEN_AHZIAEL, TEAM_NEXT, PAUSE_AI, TEAM_WATCH, SPECTATE_GOTO,
         ANYONE_NEXT, ANYONE_WATCH];
 #else
     // Ahziael's buttons have nothing to do with the bots.
-    internal static readonly string[] KINDS = [COMMAND, CHEAT, MOB_CHEAT, DESIGNER, TOGGLE_MINE, OPEN_AHZIAEL];
+    internal static readonly string[] KINDS = [COMMAND, CHEAT, MOB_CHEAT, DESIGNER, TOGGLE_MINE, OPEN_AHZIAEL, AI_STOP];
 #endif
 
     /// <summary>The bots' buttons, which Ahziael leaves out of every design.</summary>
@@ -717,11 +723,18 @@ internal static class OverlayAction {
     internal const string DISMISS_NOTE = "DismissNote";
 
     /// <summary>The words for each kind in the designer.</summary>
-    internal static readonly string[] LABELS = ((string[]) [
+#if HELLHOUND
+    internal static readonly string[] LABELS = [
         "Run an Imlight or Ahziael command", "Use one of my player cheats", "Set off a mob (creature) cheat", "Open the overlay designer", "Show or hide my own pieces", "Open Ahziael",
         "Quest Team Spectator: next member", "Pause or resume Ultimus's AI (1 hour)", "Quest Team Spectator: watch one member",
         "Spectator: go to the bot watched", "Spectate Anyone: next one (or \"back\")", "Spectate Anyone: watch someone by name",
-    ])[..KINDS.Length];
+    ];
+#else
+    internal static readonly string[] LABELS = [
+        "Run an Imlight or Ahziael command", "Use one of my player cheats", "Set off a mob (creature) cheat", "Open the overlay designer", "Show or hide my own pieces", "Open Ahziael",
+        "Stop the AI connector",
+    ];
+#endif
 
     internal const string USE = "Use";
     internal const string ON = "On";
