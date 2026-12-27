@@ -21,6 +21,7 @@ using System.IO;
 using System.Linq;
 using System.Threading.Tasks;
 using Avalonia;
+using Avalonia.Automation;
 using Avalonia.Controls;
 using Ellipse = Avalonia.Controls.Shapes.Ellipse;
 using Avalonia.Layout;
@@ -46,15 +47,19 @@ internal sealed partial class ManagerWindow {
         (-0.05, 0.70, 520, Color.FromRgb(70, 120, 245), 0.045, 1.3),
     ];
 
-    private readonly Canvas _backdrop = new() { IsHitTestVisible = false };
-    private readonly DispatcherTimer _driftTimer = new() { Interval = TimeSpan.FromMilliseconds(50) };
+    private readonly Panel _backdrop = new() { IsHitTestVisible = false };
+    private readonly ObservatoryEventBus _observatoryBus = new();
+    private readonly AstralBackdropControl _astralBackdrop = new();
+    private ObservatoryEchoOverlay? _echoOverlay;
+    private ObservatoryInteractionCoordinator? _interactionCoordinator;
     private readonly ToggleSwitch _movingBackground = new() { OnContent = "On", OffContent = "Off" };
-    private readonly DropShadowEffect _dotGlow = new() { OffsetX = 0, OffsetY = 0, BlurRadius = 6, Opacity = 0.9 };
-    private double _driftTime;
+    private readonly ToggleSwitch _pauseBackgroundUnfocused = new() { OnContent = "On", OffContent = "Off" };
+    private Button? _headerOverflowButton;
+    private bool _initializingBackdropControls;
 
     // The update panel in the header.
-    private readonly TextBlock _updateLine = new() { FontSize = ManagerTheme.FONT_SMALL, Foreground = MUTED, TextWrapping = TextWrapping.Wrap, MaxWidth = 300 };
-    private readonly TextBlock _updateTitle = new() { FontWeight = FontWeight.SemiBold };
+    private readonly TextBlock _updateLine = new() { FontSize = ManagerTheme.FONT_SMALL, Foreground = MUTED, TextWrapping = TextWrapping.NoWrap, TextTrimming = TextTrimming.CharacterEllipsis, MaxWidth = 240 };
+    private readonly TextBlock _updateTitle = new() { FontWeight = FontWeight.SemiBold, FontSize = ManagerTheme.FONT_SMALL + 1 };
     private Border? _updatePanel;
     private Version? _newerRelease;
     private bool _updateChecked;
@@ -64,129 +69,122 @@ internal sealed partial class ManagerWindow {
 
     /// <summary>The colours behind everything, and what keeps them drifting while this window is the one in front.</summary>
     private Control Backdrop() {
-        foreach (var blob in s_blobs) {
-            _backdrop.Children.Add(new Ellipse {
-                Width = blob.Size, Height = blob.Size,
-                Fill = new RadialGradientBrush {
-                    GradientStops = {
-                        new GradientStop(Color.FromArgb(110, blob.Color.R, blob.Color.G, blob.Color.B), 0),
-                        new GradientStop(Color.FromArgb(44, blob.Color.R, blob.Color.G, blob.Color.B), 0.45),
-                        new GradientStop(Color.FromArgb(0, blob.Color.R, blob.Color.G, blob.Color.B), 1),
-                    },
-                },
-            });
+        _astralBackdrop.AttachEventBus(_observatoryBus);
+        _backdrop.Children.Add(_astralBackdrop);
+
+        void SyncBackdrop() {
+            using (ObservatoryInteraction.SuppressScope()) {
+                _initializingBackdropControls = true;
+                _pauseBackgroundUnfocused.IsChecked = ManagerMotion.PauseBackgroundWhenUnfocused;
+                _initializingBackdropControls = false;
+            }
+            var moving = _movingBackground.IsChecked == true;
+            _astralBackdrop.SetMovingEnabled(moving);
+            _astralBackdrop.SetPauseWhenUnfocused(ManagerMotion.PauseBackgroundWhenUnfocused);
+            _echoOverlay?.SetMovingEnabled(moving);
         }
 
-        _backdrop.SizeChanged += (_, _) => PlaceBlobs();
-        _dot.Effect = _dotGlow;
-        _driftTimer.Tick += (_, _) => {
-            _driftTime += _driftTimer.Interval.TotalSeconds;
-            PlaceBlobs();
-        };
-        // It only moves while this window is in front, so it costs nothing while you play.
-        Activated += (_, _) => StartDrift();
-        Opened += (_, _) => {
-            if (IsActive) {
-                StartDrift();
-            }
-        };
-        Deactivated += (_, _) => _driftTimer.Stop();
+        void OnMotionChanged() => Dispatcher.UIThread.Post(SyncBackdrop);
+        ManagerMotion.Changed += OnMotionChanged;
         Closed += (_, _) => {
-            _driftTimer.Stop();
             _updateCheckTimer.Stop();
+            ManagerMotion.Changed -= OnMotionChanged;
+            _astralBackdrop.DisposeResources();
+            _echoOverlay?.DisposeResources();
+            _interactionCoordinator?.Dispose();
         };
 
-        _movingBackground.IsChecked = !MovingBackgroundOff;
+        using (ObservatoryInteraction.SuppressScope()) {
+            _initializingBackdropControls = true;
+            _movingBackground.IsChecked = !MovingBackgroundOff;
+            _pauseBackgroundUnfocused.IsChecked = ManagerMotion.PauseBackgroundWhenUnfocused;
+            _initializingBackdropControls = false;
+        }
+        SyncBackdrop();
+
         _movingBackground.IsCheckedChanged += (_, _) => {
+            if (_initializingBackdropControls) {
+                return;
+            }
+
+            var on = _movingBackground.IsChecked == true;
             var path = Path.Combine(_manager.InstallFolder, MOVING_BACKGROUND_OFF);
             try {
-                if (_movingBackground.IsChecked == true) {
-                    File.Delete(path);
+                if (on) {
+                    if (File.Exists(path)) {
+                        File.Delete(path);
+                    }
                 }
                 else {
-                    File.WriteAllText(path, "Delete this file to make Ahziael's background colours drift again.");
+                    File.WriteAllText(path, "Delete this file to re-enable Ahziael's moving celestial background.");
                 }
             }
             catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) {
-                // Not saved for next time; it still changes now.
             }
 
-            if (_movingBackground.IsChecked == true) {
-                StartDrift();
+            SyncBackdrop();
+        };
+
+        _pauseBackgroundUnfocused.IsCheckedChanged += (_, _) => {
+            if (_initializingBackdropControls) {
+                return;
             }
-            else {
-                _driftTimer.Stop();
-                _dotGlow.BlurRadius = 6;
-            }
+
+            var pause = _pauseBackgroundUnfocused.IsChecked == true;
+            ManagerMotion.SetPauseBackgroundWhenUnfocused(_manager.InstallFolder, pause);
+            SyncBackdrop();
         };
 
         return _backdrop;
     }
 
-    private void StartDrift() {
-        if (_movingBackground.IsChecked == true) {
-            _driftTimer.Start();
-        }
-    }
-
-    private void PlaceBlobs() {
-        var width = _backdrop.Bounds.Width;
-        var height = _backdrop.Bounds.Height;
-        for (var i = 0; i < s_blobs.Length && i < _backdrop.Children.Count; i++) {
-            var blob = s_blobs[i];
-            var angle = (_driftTime * blob.Speed) + blob.Phase;
-            Canvas.SetLeft(_backdrop.Children[i], (blob.X * width) - (blob.Size / 2) + (Math.Sin(angle) * 90));
-            Canvas.SetTop(_backdrop.Children[i], (blob.Y * height) - (blob.Size / 2) + (Math.Cos(angle * 1.3) * 60));
-        }
-
-        // The server light breathes, in its own colour.
-        _dotGlow.Color = (_dot.Background as ISolidColorBrush)?.Color ?? ManagerTheme.MUTED;
-        _dotGlow.BlurRadius = 5 + (9 * (0.5 + (0.5 * Math.Sin(_driftTime * 3))));
-    }
-
     /// <summary>
-    /// The header: Ahziael's name with "Created by Niduus" and the version in one panel on the left, the update panel
-    /// in the middle, and the server's state on the right.
+    /// Slim 44px Top Command Ribbon: crest, integrated navigation/breadcrumbs, Ctrl+K command trigger, update cluster, and live server orb.
     /// </summary>
     private Control Header() {
-        // A slim bar, so the pages under it have the room.
-        var brand = new StackPanel {
-            Orientation = Orientation.Horizontal, Spacing = 10, VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(4, 0, 0, 0),
-            Children = {
-                ManagerTheme.Tile("sparkle", ManagerTheme.Gradient(), 34),
-                new StackPanel {
-                    VerticalAlignment = VerticalAlignment.Center, Spacing = 2,
-                    Children = {
-                        new TextBlock {
-                            Text = Edition.NAME, FontSize = 19, FontWeight = FontWeight.Bold, Foreground = ManagerTheme.Gradient(),
-                            VerticalAlignment = VerticalAlignment.Center,
-                        },
-                        CreditChip(),
-                    },
-                },
+        var brandWordmark = ManagerTheme.BrandWordmark(Edition.NAME, 13);
+        var brandButton = new Button {
+            Classes = { "spine-btn" },
+            Width = double.NaN,
+            Height = 32,
+            Padding = new Thickness(4, 2, 8, 2),
+            HorizontalAlignment = HorizontalAlignment.Left,
+            Cursor = new Avalonia.Input.Cursor(Avalonia.Input.StandardCursorType.Hand),
+            Content = new StackPanel {
+                Orientation = Orientation.Horizontal, Spacing = 8, VerticalAlignment = VerticalAlignment.Center,
+                Children = { ManagerTheme.BrandEmblem(24), brandWordmark },
             },
         };
+        AutomationProperties.SetName(brandButton, $"{Edition.NAME} Home");
+        ToolTip.SetTip(brandButton, $"{Edition.NAME} {SelfUpdate.CurrentVersion} — return to Home");
+        brandButton.Click += (_, _) => SelectTab(HOME);
 
-        var whatsNew = Action(Plain("What's new"), () => {
-            SelectTab(WHATS_NEW);
+        var ribbonDivider = new Border {
+            Width = 1, Height = 20, Background = ManagerTheme.LINE_BRUSH,
+            Margin = new Thickness(6, 0, 8, 0), VerticalAlignment = VerticalAlignment.Center,
+        };
 
-            return Task.CompletedTask;
-        });
-        var updateWords = new StackPanel { VerticalAlignment = VerticalAlignment.Center, Spacing = 2, Children = { _updateTitle, _updateLine } };
-        _updatePanel = ManagerTheme.GlassPanel(new DockPanel {
-            Children = {
-                WithDock(new StackPanel {
-                    Orientation = Orientation.Horizontal, Spacing = 8, VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(14, 0, 0, 0),
-                    Children = { Action(_updateButton, UpdateAsync), whatsNew, LivePatchesSwitch() },
-                }, Dock.Right),
-                WithDock(WithMargin(ManagerTheme.Tile("download", ManagerTheme.Accent("What's New"), 28), new Thickness(0, 0, 10, 0)), Dock.Left),
-                updateWords,
+        var navCluster = CreateRibbonNavCluster();
+
+        var livePatches = LivePatchesSwitch();
+        var overflow = HeaderOverflowButton();
+        _headerOverflowButton = overflow;
+        var updateWords = new StackPanel { VerticalAlignment = VerticalAlignment.Center, Spacing = 0, Margin = new Thickness(0, 0, 8, 0), Children = { _updateTitle, _updateLine } };
+        _updatePanel = new Border {
+            Background = ManagerTheme.Brush(ManagerTheme.SURFACE_HIGH, 170),
+            BorderBrush = ManagerTheme.LINE_BRUSH,
+            BorderThickness = new Thickness(1),
+            CornerRadius = new CornerRadius(ManagerTheme.RADIUS_SMALL),
+            Padding = new Thickness(6, 3),
+            Margin = new Thickness(0, 0, 8, 0),
+            HorizontalAlignment = HorizontalAlignment.Right,
+            VerticalAlignment = VerticalAlignment.Center,
+            Child = new StackPanel {
+                Orientation = Orientation.Horizontal, Spacing = 6, VerticalAlignment = VerticalAlignment.Center,
+                Children = { updateWords, Action(_updateButton, UpdateAsync), livePatches, overflow },
             },
-        });
-        _updatePanel.Padding = new Thickness(10, 6);
-        _updatePanel.HorizontalAlignment = HorizontalAlignment.Center;
-        _updatePanel.Margin = new Thickness(16, 0);
-        ToolTip.SetTip(_updatePanel, "Updates and what changed in each version. Turn automatic updates on or off on the Ahziael tab (Server page).");
+        };
+        ToolTip.SetTip(_updatePanel, "Updates and live server patches. Manage automatic updates in Server > Ahziael.");
         _updateButton.PropertyChanged += (_, e) => {
             if (e.Property == ContentControl.ContentProperty) {
                 RefreshUpdatePanel();
@@ -196,34 +194,132 @@ internal sealed partial class ManagerWindow {
         _updateCheckTimer.Start();
         RefreshUpdatePanel();
 
-        var bar = ManagerTheme.GlassPanel(new DockPanel {
+        var statusButton = new Button {
+            Background = Brushes.Transparent,
+            BorderThickness = new Thickness(0),
+            Padding = new Thickness(0),
+            VerticalAlignment = VerticalAlignment.Center,
+            Cursor = new Avalonia.Input.Cursor(Avalonia.Input.StandardCursorType.Hand),
+            Content = _statusBadge,
+        };
+        AutomationProperties.SetName(statusButton, "Server status — open Overview");
+        ToolTip.SetTip(statusButton, "Click to open Server > Overview");
+        statusButton.Click += (_, _) => SelectTab(OVERVIEW);
+
+        var rightCluster = new StackPanel {
+            Orientation = Orientation.Horizontal, Spacing = 6, VerticalAlignment = VerticalAlignment.Center,
             Children = {
-                WithDock(_statusBadge, Dock.Right),
-#if !HELLHOUND
-                WithDock(DiscordButton(), Dock.Right),
-#endif
-                WithDock(JumpBox(), Dock.Right),
-                WithDock(brand, Dock.Left),
+                JumpBox(),
                 _updatePanel,
+                statusButton,
             },
-        }, 18);
-        bar.Padding = new Thickness(10, 6);
-        bar.Margin = new Thickness(12, 10, 12, 0);
-        // A narrow window keeps the header on one line: the update panel drops its words, then its What's new button
-        // (Help has What's New too), and the Jump to box gets shorter.
-        SizeChanged += (_, e) => {
-            var width = e.NewSize.Width;
-            updateWords.IsVisible = width >= 1180;
-            whatsNew.IsVisible = width >= 980;
-            _jumpBox.Width = width >= 1100 ? 300 : 180;
-            // A narrow window keeps only the Discord logo.
-            if (_discordWord is not null) {
-                _discordWord.IsVisible = width >= 1100;
-            }
-            _jumpBox.Watermark = width >= 1100 ? "Search everything (Ctrl+K)" : "Search (Ctrl+K)";
         };
 
+        var leftCluster = new StackPanel {
+            Orientation = Orientation.Horizontal, VerticalAlignment = VerticalAlignment.Center,
+            Children = {
+                brandButton,
+                ribbonDivider,
+                navCluster,
+            },
+        };
+
+        var ribbonGrid = new Grid {
+            ColumnDefinitions = new ColumnDefinitions("*,Auto"),
+        };
+        leftCluster.ClipToBounds = true;
+        Grid.SetColumn(leftCluster, 0);
+        Grid.SetColumn(rightCluster, 1);
+        ribbonGrid.Children.Add(leftCluster);
+        ribbonGrid.Children.Add(rightCluster);
+
+        var bar = new Border {
+            Background = ManagerTheme.SIDEBAR_BRUSH,
+            BorderBrush = ManagerTheme.LINE_BRUSH,
+            BorderThickness = new Thickness(0, 0, 0, 1),
+            Padding = new Thickness(10, 6, 12, 6),
+            MinHeight = 46,
+            Child = ribbonGrid,
+        };
+
+        void ApplyHeaderLayout(double width) {
+            brandWordmark.IsVisible = width >= 900;
+            updateWords.IsVisible = width >= 1520;
+            livePatches.IsVisible = width >= 1180;
+            overflow.IsVisible = width < 1180;
+            _jumpBox.MinWidth = 92;
+            _jumpBox.Width = width >= 1340 ? 220 : width >= 980 ? 168 : 100;
+            _jumpBox.Watermark = width >= 1340
+                ? "Search everything (Ctrl+K)"
+                : width >= 980
+                    ? "Search (Ctrl+K)"
+                    : "Search";
+            _crumbGroup.IsVisible = width >= 900 && !string.IsNullOrEmpty(_crumbGroup.Text);
+            _crumbArrow.IsVisible = _crumbGroup.IsVisible;
+            _crumbTab.MaxWidth = width < 900 ? 112 : double.PositiveInfinity;
+            _crumbTab.TextTrimming = TextTrimming.CharacterEllipsis;
+            if (_pinButton.IsVisible) {
+                _pinButton.Content = PinContent(_pinned.Contains(_lastShown ?? HOME), compact: width > 0 && width < 860);
+            }
+        }
+
+        ApplyHeaderLayout(Width);
+        SizeChanged += (_, e) => ApplyHeaderLayout(e.NewSize.Width);
+
         return bar;
+    }
+
+    private Button HeaderOverflowButton() {
+        var overflow = Plain("More");
+        overflow.Padding = new Thickness(10, 0);
+        AutomationProperties.SetName(overflow, "More header actions (Live patches, What's new, Credits)");
+        ToolTip.SetTip(overflow, "Live patches, What's new, Created by Niduus, and keyboard shortcuts");
+
+        var flyout = new Flyout { Placement = PlacementMode.BottomEdgeAlignedRight };
+
+        var whatsNewItem = Plain("What's new");
+        whatsNewItem.HorizontalAlignment = HorizontalAlignment.Stretch;
+        whatsNewItem.HorizontalContentAlignment = HorizontalAlignment.Left;
+        AutomationProperties.SetName(whatsNewItem, "Open What's new");
+        whatsNewItem.Click += (_, _) => {
+            flyout.Hide();
+            SelectTab(WHATS_NEW);
+        };
+
+        var creditItem = Plain("Created by Niduus");
+        creditItem.HorizontalAlignment = HorizontalAlignment.Stretch;
+        creditItem.HorizontalContentAlignment = HorizontalAlignment.Left;
+        AutomationProperties.SetName(creditItem, "Created by Niduus — open GitHub");
+        creditItem.Click += (_, _) => {
+            flyout.Hide();
+            OpenInBrowser(CREDIT_URL);
+        };
+
+        var liveRow = SwitchRow("Live patches", CreateSyncedLivePatchesToggle(),
+            "Apply server fixes while running without restarting.");
+
+        var shortcuts = Sub("Shortcuts: Ctrl+K Search · Ctrl+F Find on page · Alt+← / Alt+→ History");
+        shortcuts.FontSize = ManagerTheme.FONT_SMALL;
+
+        flyout.Content = new Border {
+            Width = 300,
+            Padding = new Thickness(12),
+            Background = ManagerTheme.SURFACE_BRUSH,
+            BorderBrush = ManagerTheme.Brush(ManagerTheme.LINE_STRONG),
+            BorderThickness = new Thickness(1),
+            CornerRadius = new CornerRadius(ManagerTheme.RADIUS_SMALL),
+            Child = new StackPanel {
+                Spacing = 8,
+                Children = {
+                    liveRow,
+                    whatsNewItem,
+                    creditItem,
+                    shortcuts,
+                },
+            },
+        };
+        overflow.Flyout = flyout;
+        return overflow;
     }
 
     /// <summary>Asks GitHub whether a newer Ahziael is out, for the update panel.</summary>
@@ -270,9 +366,9 @@ internal sealed partial class ManagerWindow {
 
         _updateTitle.Text = title;
         _updateLine.Text = line;
-        _updatePanel.BorderBrush = lit ? ManagerTheme.Brush(ManagerTheme.ACCENT_LIGHT, 200) : ManagerTheme.Glass(34);
-        _updatePanel.Background = lit ? ManagerTheme.Brush(ManagerTheme.ACCENT, 60) : ManagerTheme.Glass(12);
-        _updatePanel.Effect = lit ? ManagerTheme.Glow(ManagerTheme.ACCENT_LIGHT, 28, 0.7) : null;
+        _updatePanel.BorderBrush = lit ? ManagerTheme.Brush(ManagerTheme.GOLD, 180) : ManagerTheme.LINE_BRUSH;
+        _updatePanel.Background = lit ? ManagerTheme.Brush(ManagerTheme.ACCENT, 34) : ManagerTheme.SURFACE_BRUSH;
+        _updatePanel.Effect = null;
     }
 
     /// <summary>What's new in this version, near the top of Home: its changes, and a button to every version's.</summary>

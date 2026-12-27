@@ -128,22 +128,20 @@ internal sealed partial class ManagerWindow {
     }
 
     private static Control OverviewStat(string number, string label, string icon) => new Border {
-        Background = ManagerTheme.SURFACE_HIGH_BRUSH, BorderBrush = LINE, BorderThickness = new Thickness(1),
-        CornerRadius = new CornerRadius(ManagerTheme.RADIUS), Padding = new Thickness(14, 10), Margin = new Thickness(0, 0, 10, 10),
-        MinWidth = 150,
-        Child = new DockPanel {
+        Background = ManagerTheme.Brush(ManagerTheme.SURFACE_HIGH, 200), BorderBrush = LINE, BorderThickness = new Thickness(1),
+        CornerRadius = new CornerRadius(ManagerTheme.RADIUS_SMALL), Padding = new Thickness(14, 9), Margin = new Thickness(0, 0, 10, 10),
+        MinWidth = 148,
+        Child = new StackPanel {
+            Spacing = 3,
             Children = {
-                WithDock(new Border {
-                    Margin = new Thickness(0, 0, 12, 0), VerticalAlignment = VerticalAlignment.Center,
-                    Child = ManagerTheme.Tile(icon, ManagerTheme.Accent(OVERVIEW), 32),
-                }, Dock.Left),
                 new StackPanel {
-                    VerticalAlignment = VerticalAlignment.Center,
+                    Orientation = Orientation.Horizontal, Spacing = 7, VerticalAlignment = VerticalAlignment.Center,
                     Children = {
-                        new TextBlock { Text = number, FontSize = ManagerTheme.FONT_SECTION + 4, FontWeight = FontWeight.Bold },
-                        new TextBlock { Text = label, FontSize = ManagerTheme.FONT_SMALL, Foreground = MUTED },
+                        ManagerTheme.Icon(icon, 13, ManagerTheme.Brush(ManagerTheme.GOLD)),
+                        new TextBlock { Text = label, FontSize = ManagerTheme.FONT_SMALL, Foreground = MUTED, VerticalAlignment = VerticalAlignment.Center },
                     },
                 },
+                new TextBlock { Text = number, FontFamily = MONO, FontSize = ManagerTheme.FONT_SECTION + 5, FontWeight = FontWeight.Bold, Foreground = ManagerTheme.TEXT_BRUSH },
             },
         },
     };
@@ -188,13 +186,13 @@ internal sealed partial class ManagerWindow {
         };
 
         return new Border {
-            Background = ManagerTheme.SURFACE_HIGH_BRUSH, BorderBrush = LINE, BorderThickness = new Thickness(1),
-            CornerRadius = new CornerRadius(ManagerTheme.RADIUS), Padding = new Thickness(12, 10),
+            Background = ManagerTheme.Brush(ManagerTheme.SURFACE_HIGH, 200), BorderBrush = LINE, BorderThickness = new Thickness(1),
+            CornerRadius = new CornerRadius(ManagerTheme.RADIUS_SMALL), Padding = new Thickness(12, 9),
             Child = new DockPanel {
                 Children = {
                     WithDock(new Border {
-                        Margin = new Thickness(0, 0, 12, 0), VerticalAlignment = VerticalAlignment.Center,
-                        Child = ManagerTheme.Tile(picking ? "users" : row.InBattle ? "swords" : "sparkle", ManagerTheme.Accent(OVERVIEW), 36),
+                        Margin = new Thickness(0, 0, 11, 0), VerticalAlignment = VerticalAlignment.Center,
+                        Child = ManagerTheme.Icon(picking ? "users" : row.InBattle ? "swords" : "map", 16, ManagerTheme.Brush(row.InBattle ? ManagerTheme.WARN : ManagerTheme.JADE)),
                     }, Dock.Left),
                     WithDock(WithMargin(pill, new Thickness(12, 0, 0, 0)), Dock.Right),
                     lines,
