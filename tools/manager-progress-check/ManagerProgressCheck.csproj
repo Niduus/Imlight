@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../src/Imlight.Setup/BuildProgress.cs" Link="BuildProgress.cs" />
+    <Compile Include="../../src/Imlight.Setup/SetupLog.cs" Link="SetupLog.cs" />
+    <Compile Include="../../src/Imlight.Setup/ProcessRunner.cs" Link="ProcessRunner.cs" />
+    <Compile Include="../../src/Imlight.Setup/SourceParts.cs" Link="SourceParts.cs" />
+  </ItemGroup>
+</Project>
