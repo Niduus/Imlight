@@ -40,7 +40,7 @@ internal sealed partial class ManagerWindow {
     private const string MOVING_BACKGROUND_OFF = "moving-background-off.txt";
 
     // The drifting colours: where each sits (a share of the window's width and height), its size, colour and how it moves.
-    private static readonly (double X, double Y, double Size, Color Color, double Speed, double Phase)[] s_blobs = [
+    private static (double X, double Y, double Size, Color Color, double Speed, double Phase)[] s_blobs => [
         (0.30, -0.10, 760, ManagerTheme.ACCENT, 0.07, 0.0),
         (0.85, 0.45, 680, ManagerTheme.ACCENT_GLOW, 0.05, 2.1),
         (0.55, 0.95, 560, Color.FromRgb(194, 91, 224), 0.06, 4.2),
@@ -78,7 +78,13 @@ internal sealed partial class ManagerWindow {
                 _pauseBackgroundUnfocused.IsChecked = ManagerMotion.PauseBackgroundWhenUnfocused;
                 _initializingBackdropControls = false;
             }
-            var moving = _movingBackground.IsChecked == true;
+            var moving = _movingBackground.IsChecked == true && !ManagerMotion.Calm;
+            // Calm mode: nothing is drawn behind the pages at all, only the window's plain colour.
+            _astralBackdrop.IsVisible = !ManagerMotion.Calm;
+            if (_echoOverlay is not null) {
+                _echoOverlay.IsVisible = !ManagerMotion.Calm;
+            }
+
             _astralBackdrop.SetMovingEnabled(moving);
             _astralBackdrop.SetPauseWhenUnfocused(ManagerMotion.PauseBackgroundWhenUnfocused);
             _echoOverlay?.SetMovingEnabled(moving);

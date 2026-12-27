@@ -43,15 +43,15 @@ namespace Imlight.Setup;
 internal sealed partial class ManagerWindow : Window {
 
     // The colours are the Manager's theme (ManagerTheme.cs), shared with the block editor and the Customs tab's areas.
-    private static readonly IBrush BACKGROUND = ManagerTheme.BACKGROUND_BRUSH;
-    private static readonly IBrush CARD = ManagerTheme.SURFACE_HIGH_BRUSH;
-    private static readonly IBrush LINE = ManagerTheme.LINE_BRUSH;
-    private static readonly IBrush GOOD = ManagerTheme.Brush(ManagerTheme.GOOD);
-    private static readonly IBrush WARN = ManagerTheme.Brush(ManagerTheme.WARN);
-    private static readonly IBrush BAD = ManagerTheme.Brush(ManagerTheme.BAD);
-    private static readonly IBrush MUTED = ManagerTheme.MUTED_BRUSH;
-    private static readonly IBrush LOG_BACK = ManagerTheme.Brush(ManagerTheme.LOG_BACK);
-    private static readonly IBrush LOG_TEXT = ManagerTheme.Brush(ManagerTheme.LOG_TEXT);
+    private static IBrush BACKGROUND => ManagerTheme.BACKGROUND_BRUSH;
+    private static IBrush CARD => ManagerTheme.SURFACE_HIGH_BRUSH;
+    private static IBrush LINE => ManagerTheme.LINE_BRUSH;
+    private static IBrush GOOD => ManagerTheme.Brush(ManagerTheme.GOOD);
+    private static IBrush WARN => ManagerTheme.Brush(ManagerTheme.WARN);
+    private static IBrush BAD => ManagerTheme.Brush(ManagerTheme.BAD);
+    private static IBrush MUTED => ManagerTheme.MUTED_BRUSH;
+    private static IBrush LOG_BACK => ManagerTheme.Brush(ManagerTheme.LOG_BACK);
+    private static IBrush LOG_TEXT => ManagerTheme.Brush(ManagerTheme.LOG_TEXT);
     private static readonly FontFamily MONO = ManagerTheme.MONO;
 
     private readonly ServerManager _manager;
@@ -502,7 +502,8 @@ internal sealed partial class ManagerWindow : Window {
         var body = SideBarLayout(nav);
 
         _echoOverlay = new ObservatoryEchoOverlay(_observatoryBus);
-        _echoOverlay.SetMovingEnabled(!MovingBackgroundOff);
+        _echoOverlay.SetMovingEnabled(!MovingBackgroundOff && !ManagerMotion.Calm);
+        _echoOverlay.IsVisible = !ManagerMotion.Calm;
         _interactionCoordinator = new ObservatoryInteractionCoordinator(this, _observatoryBus);
 
         void OnSectionToggled(Blocks.Section sec, bool open) {
@@ -570,11 +571,20 @@ internal sealed partial class ManagerWindow : Window {
             DailyBackup();
             await LoadPlayAsync();
             _timer.Start();
-            // Ahziael's Claude connector (Server > Ahziael > Claude), when it was left on.
-            ApplyClaude();
+            // Ahziael's Claude connector (Server > Ahziael > Claude), when it was left on. A window opened again for a new
+            // look starts it once the old window has let go of its port (ManagerWindow.Themes.cs).
+            if (!_reopenedForLook) {
+                ApplyClaude();
+            }
+
             _shownPage = ShownPage();
             // Instant Update looks every 5 minutes (ManagerWindow.InstantUpdate.cs); it skips while on another PC's server.
             StartInstantUpdate();
+            // A window opened again for a new look: the start-up work (server start, What's new, update checks) ran already.
+            if (_reopenedForLook) {
+                return;
+            }
+
             // On another PC's server, this PC's own server and its updates wait until "Back to my PC".
             if (IsRemote) {
                 _ = Guard(CheckForUpdateAsync);
@@ -1551,13 +1561,7 @@ internal sealed partial class ManagerWindow : Window {
                 GoBackRow(),
                 TestChannelRow()),
             IsRemote ? new Panel() : MemoryCard(),
-            Fold("sliders", "What's New", "Look",
-                "Interface appearance and celestial motion preferences.",
-                SwitchRow("Moving celestial background", _movingBackground,
-                    "Shows gently drifting stars and orbital observatory arcs behind the workspace. Automatically switches to a static frame when off or when Reduced motion is on."),
-                SwitchRow("Pause background when unfocused", _pauseBackgroundUnfocused,
-                    "Off by default (slows gently to ~11 FPS while unfocused beside Wizard101). Turn on to freeze background motion whenever Ahziael loses focus."),
-                ReducedMotionRow()),
+            LookCard(),
             IsRemote ? new Panel() : BackupsCard(),
             PrivacyCard(),
             BotFilesCard(),

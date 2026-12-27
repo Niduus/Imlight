@@ -57,7 +57,7 @@ internal sealed partial class ManagerWindow {
     private const string ALL_TYPES = "All types";
     private const string MINION = "Minion";
 
-    private static readonly IBrush SPELL_PICKED = ManagerTheme.Brush(ManagerTheme.ACCENT);
+    private static IBrush SPELL_PICKED => ManagerTheme.Brush(ManagerTheme.ACCENT);
 
     private static readonly string[] s_spellKinds = ["All cards", "Spells (no treasure cards)", "Treasure cards", "Item cards", "Pet cards"];
 

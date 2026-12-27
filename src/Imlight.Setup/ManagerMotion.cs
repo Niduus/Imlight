@@ -17,6 +17,8 @@ internal static class ManagerMotion {
 
     internal const string REDUCED_MOTION_FILE = "reduced-motion.txt";
     internal const string PAUSE_UNFOCUSED_FILE = "pause-background-unfocused.txt";
+    /// <summary>Calm mode (Settings > Ahziael > Look): one switch for slower PCs, kept as this file in the install folder.</summary>
+    internal const string CALM_MODE_FILE = "calm-mode.txt";
 
     internal static readonly TimeSpan MICRO = TimeSpan.FromMilliseconds(90);
     internal static readonly TimeSpan FAST = TimeSpan.FromMilliseconds(140);
@@ -31,6 +33,7 @@ internal static class ManagerMotion {
     private static readonly ConditionalWeakTable<Control, CancellationTokenSource> s_active = new();
     private static bool s_userReducedMotion;
     private static bool s_pauseBackgroundUnfocused;
+    private static bool s_calm;
 
     internal static event Action? Changed;
 
@@ -56,14 +59,22 @@ internal static class ManagerMotion {
         }
     }
 
-    internal static bool IsReducedMotion => s_userReducedMotion || OsPrefersReducedMotion;
+    /// <summary>
+    /// Calm mode: the background is a still, plain colour (nothing drawn behind the pages), nothing moves or glows, and
+    /// nothing is redrawn while Ahziael sits beside the game. For slower PCs.
+    /// </summary>
+    internal static bool Calm => s_calm;
+
+    internal static bool IsReducedMotion => s_calm || s_userReducedMotion || OsPrefersReducedMotion;
 
     internal static void Load(string installFolder) {
         try {
             s_userReducedMotion = File.Exists(Path.Combine(installFolder, REDUCED_MOTION_FILE));
             s_pauseBackgroundUnfocused = File.Exists(Path.Combine(installFolder, PAUSE_UNFOCUSED_FILE));
+            s_calm = File.Exists(Path.Combine(installFolder, CALM_MODE_FILE));
         }
         catch (Exception) {
+            s_calm = false;
             s_userReducedMotion = false;
             s_pauseBackgroundUnfocused = false;
         }
@@ -75,6 +86,23 @@ internal static class ManagerMotion {
         try {
             if (reduced) {
                 File.WriteAllText(path, "Delete this file to re-enable Ahziael interface motion.");
+            }
+            else if (File.Exists(path)) {
+                File.Delete(path);
+            }
+        }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) {
+        }
+
+        Changed?.Invoke();
+    }
+
+    internal static void SetCalm(string installFolder, bool calm) {
+        s_calm = calm;
+        var path = Path.Combine(installFolder, CALM_MODE_FILE);
+        try {
+            if (calm) {
+                File.WriteAllText(path, "Calm mode is on: Ahziael's background stays still and plain. Delete this file to turn it off.");
             }
             else if (File.Exists(path)) {
                 File.Delete(path);
