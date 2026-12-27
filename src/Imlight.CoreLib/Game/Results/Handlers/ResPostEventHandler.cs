@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -28,6 +29,10 @@ internal sealed class ResPostEventHandler : BaseResultHandler<ResPostEvent> {
     // type for it has no field for the encounter's name.
     internal const string START_ENCOUNTER_PREFIX = "ImlightStartEncounter:";
 
+    // A rebuilt house gauntlet quest sets aside the steps a finished stage left (QuestService "dropgoals"):
+    // "ImlightDropGoals:" + quest name + a new line + step names split by commas.
+    internal const string DROP_GOALS_PREFIX = "ImlightDropGoals:";
+
     public override bool Execute(IResultContext context) {
         string eventName = Result?.m_eventName;
         if (eventName is not null && eventName.StartsWith(START_ENCOUNTER_PREFIX, System.StringComparison.Ordinal)) {
@@ -39,6 +44,20 @@ internal sealed class ResPostEventHandler : BaseResultHandler<ResPostEvent> {
             playerRef.Tell(new CHARACTER_103_PROTOCOL.MSG_QUESTCOMMAND {
                 Action = "encounter",
                 QuestName = eventName[START_ENCOUNTER_PREFIX.Length..],
+            }, ActorRefs.NoSender);
+
+            return true;
+        }
+
+        if (eventName is not null && eventName.StartsWith(DROP_GOALS_PREFIX, System.StringComparison.Ordinal)) {
+            var playerRef = context.GetPlayerRef();
+            if (playerRef is null) {
+                return false;
+            }
+
+            playerRef.Tell(new CHARACTER_103_PROTOCOL.MSG_QUESTCOMMAND {
+                Action = "dropgoals",
+                QuestName = eventName[DROP_GOALS_PREFIX.Length..],
             }, ActorRefs.NoSender);
 
             return true;

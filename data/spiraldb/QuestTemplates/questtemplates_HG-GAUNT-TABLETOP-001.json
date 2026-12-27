@@ -1,0 +1,1275 @@
+{
+  "$type": "Imcodec.ObjectProperty.TypeCache.EncounterTemplate, Imcodec.ObjectProperty",
+  "m_vars": [],
+  "m_questName": "HG-GAUNT-TABLETOP-001",
+  "m_questNameID": 0,
+  "m_questTitle": "Liches & Legends",
+  "m_questInfo": "",
+  "m_questPrep": "",
+  "m_questUnderway": "",
+  "m_questComplete": "",
+  "m_startGoals": [
+    "Goal 1"
+  ],
+  "m_startResults": {
+    "m_results": []
+  },
+  "m_endResults": {
+    "m_results": [
+      {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ResDropTable, Imcodec.ObjectProperty",
+        "m_tableName": "HG-GAUNT-TABLETOP-001",
+        "m_maxRolls": 0
+      }
+    ]
+  },
+  "m_prepAlways": false,
+  "m_clientTags": [],
+  "m_questLevel": 1,
+  "m_questRepeat": 1,
+  "m_onStartQuestScript": "",
+  "m_onEndQuestScript": "",
+  "m_dialogList": {
+    "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+    "m_dialogs": []
+  },
+  "m_missionDoors": [],
+  "m_dynaMods": [],
+  "m_isHidden": false,
+  "m_outdated": false,
+  "m_noQuestHelper": false,
+  "m_mainline": false,
+  "m_defaultDialogAnimation": [],
+  "m_skipQHAutoSelect": false,
+  "m_questEffectInfoList": [],
+  "m_forceInteraction": false,
+  "m_checkInventoryForCrafting": false,
+  "m_playAsYourPetNPC": false,
+  "m_activityType": "ACTIVITY_NotActivity",
+  "m_behaviors": [],
+  "m_goals": [
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.PersonaGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Goal 1",
+      "m_goalNameID": 572984775,
+      "m_goalTitle": "WizardQuestGoals_TalkNPC",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Ravenwood Dorm",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Player_DungeonMaster_A_NPC.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_personaName": "HG-GAUNT-TABLETOP-NPC01-A_Persona",
+      "m_usePatron": false,
+      "m_goalType": "GOAL_TYPE_PERSONA"
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Choice_01",
+      "m_goalNameID": 1310041260,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Ravenwood Dorm",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Choose your path",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "A1_01",
+      "m_goalNameID": 18415105,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Ravenwood Dorm",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Open a door",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "B1_01",
+      "m_goalNameID": 18415106,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Ravenwood Dorm",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Open a door",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "C1_01",
+      "m_goalNameID": 18415107,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Ravenwood Dorm",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Open a door",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "A1_02",
+      "m_goalNameID": 19463681,
+      "m_goalTitle": "WizardQuestGoals_Kill",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 2
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
+            "m_eventName": "ImlightDropGoals:HG-GAUNT-TABLETOP-001\nChoice_01,A1_01,B1_01,C1_01,B1_02,C1_02",
+            "m_subEventName": ""
+          }
+        ]
+      },
+      "m_locationName": "Ravenwood Dorm",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Skeleton_Jumble_A_MOB.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_npcAdjectives": [
+        "Skeleton",
+        "Skeleton_Jumble",
+        "Undead"
+      ],
+      "m_bountyTotal": 1,
+      "m_bountyType": "BT_MOB_KILL",
+      "m_goalType": "GOAL_TYPE_BOUNTY",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00004781",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "B1_02",
+      "m_goalNameID": 19463682,
+      "m_goalTitle": "WizardQuestGoals_Kill",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 2
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
+            "m_eventName": "ImlightDropGoals:HG-GAUNT-TABLETOP-001\nChoice_01,A1_01,B1_01,C1_01,A1_02,C1_02",
+            "m_subEventName": ""
+          }
+        ]
+      },
+      "m_locationName": "Ravenwood Dorm",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Beetle_Moonguard_MOB.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_npcAdjectives": [
+        "MONST_Insects",
+        "MONST_Ungulates",
+        "Rhino"
+      ],
+      "m_bountyTotal": 1,
+      "m_bountyType": "BT_MOB_KILL",
+      "m_goalType": "GOAL_TYPE_BOUNTY",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00004783",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "C1_02",
+      "m_goalNameID": 19463683,
+      "m_goalTitle": "WizardQuestGoals_Kill",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 2
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
+            "m_eventName": "ImlightDropGoals:HG-GAUNT-TABLETOP-001\nChoice_01,A1_01,B1_01,C1_01,A1_02,B1_02",
+            "m_subEventName": ""
+          }
+        ]
+      },
+      "m_locationName": "Ravenwood Dorm",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Beetle_Scarab_C_MOB.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_npcAdjectives": [
+        "MONST_Insects"
+      ],
+      "m_bountyTotal": 1,
+      "m_bountyType": "BT_MOB_KILL",
+      "m_goalType": "GOAL_TYPE_BOUNTY",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00004784",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Choice_02",
+      "m_goalNameID": 1310042028,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Ravenwood Dorm",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Choose your path",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "A2_01",
+      "m_goalNameID": 18415201,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Ravenwood Dorm",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Open a door",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "B2_01",
+      "m_goalNameID": 18415202,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Ravenwood Dorm",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Open a door",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "C2_01",
+      "m_goalNameID": 18415203,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Ravenwood Dorm",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Open a door",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "A2_02",
+      "m_goalNameID": 19463777,
+      "m_goalTitle": "WizardQuestGoals_Kill",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 2
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
+            "m_eventName": "ImlightDropGoals:HG-GAUNT-TABLETOP-001\nChoice_02,A2_01,B2_01,C2_01,B2_02,C2_02",
+            "m_subEventName": ""
+          }
+        ]
+      },
+      "m_locationName": "Ravenwood Dorm",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Lice_DeepSpawn_B_MOB.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_npcAdjectives": [
+        "MONST_Insects"
+      ],
+      "m_bountyTotal": 1,
+      "m_bountyType": "BT_MOB_KILL",
+      "m_goalType": "GOAL_TYPE_BOUNTY",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00004785",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "B2_02",
+      "m_goalNameID": 19463778,
+      "m_goalTitle": "WizardQuestGoals_Kill",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 2
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
+            "m_eventName": "ImlightDropGoals:HG-GAUNT-TABLETOP-001\nChoice_02,A2_01,B2_01,C2_01,A2_02,C2_02",
+            "m_subEventName": ""
+          }
+        ]
+      },
+      "m_locationName": "Ravenwood Dorm",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Lice_DeepSpawn_A_MOB.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_npcAdjectives": [
+        "MONST_Insects"
+      ],
+      "m_bountyTotal": 1,
+      "m_bountyType": "BT_MOB_KILL",
+      "m_goalType": "GOAL_TYPE_BOUNTY",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00001742",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "C2_02",
+      "m_goalNameID": 19463779,
+      "m_goalTitle": "WizardQuestGoals_Kill",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 2
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
+            "m_eventName": "ImlightDropGoals:HG-GAUNT-TABLETOP-001\nChoice_02,A2_01,B2_01,C2_01,A2_02,B2_02",
+            "m_subEventName": ""
+          }
+        ]
+      },
+      "m_locationName": "Ravenwood Dorm",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Lich_Knight_A_MOB.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_npcAdjectives": [
+        "Undead"
+      ],
+      "m_bountyTotal": 1,
+      "m_bountyType": "BT_MOB_KILL",
+      "m_goalType": "GOAL_TYPE_BOUNTY",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00004786",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Choice_03",
+      "m_goalNameID": 1310041772,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Ravenwood Dorm",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Choose your path",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "A3_01",
+      "m_goalNameID": 18415169,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Ravenwood Dorm",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Open a door",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "B3_01",
+      "m_goalNameID": 18415170,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Ravenwood Dorm",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Open a door",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "C3_01",
+      "m_goalNameID": 18415171,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Ravenwood Dorm",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Open a door",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "A3_02",
+      "m_goalNameID": 19463745,
+      "m_goalTitle": "WizardQuestGoals_Kill",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 2
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
+            "m_eventName": "ImlightDropGoals:HG-GAUNT-TABLETOP-001\nChoice_03,A3_01,B3_01,C3_01,B3_02,C3_02",
+            "m_subEventName": ""
+          }
+        ]
+      },
+      "m_locationName": "Ravenwood Dorm",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Bear_Wizard_D_MOB.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_npcAdjectives": [
+        "PolarBear"
+      ],
+      "m_bountyTotal": 1,
+      "m_bountyType": "BT_MOB_KILL",
+      "m_goalType": "GOAL_TYPE_BOUNTY",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00004787",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "B3_02",
+      "m_goalNameID": 19463746,
+      "m_goalTitle": "WizardQuestGoals_Kill",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 2
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
+            "m_eventName": "ImlightDropGoals:HG-GAUNT-TABLETOP-001\nChoice_03,A3_01,B3_01,C3_01,A3_02,C3_02",
+            "m_subEventName": ""
+          }
+        ]
+      },
+      "m_locationName": "Ravenwood Dorm",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Lich_Knight_A_MOB.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_npcAdjectives": [
+        "Undead"
+      ],
+      "m_bountyTotal": 1,
+      "m_bountyType": "BT_MOB_KILL",
+      "m_goalType": "GOAL_TYPE_BOUNTY",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00004786",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "C3_02",
+      "m_goalNameID": 19463747,
+      "m_goalTitle": "WizardQuestGoals_Kill",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 2
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
+            "m_eventName": "ImlightDropGoals:HG-GAUNT-TABLETOP-001\nChoice_03,A3_01,B3_01,C3_01,A3_02,B3_02",
+            "m_subEventName": ""
+          }
+        ]
+      },
+      "m_locationName": "Ravenwood Dorm",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Spirit_Ignornance_A_MOB.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_npcAdjectives": [
+        "Undead"
+      ],
+      "m_bountyTotal": 1,
+      "m_bountyType": "BT_MOB_KILL",
+      "m_goalType": "GOAL_TYPE_BOUNTY",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00002408",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.WaypointGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Goal 9",
+      "m_goalNameID": 841420231,
+      "m_goalTitle": "WizardQuestGoals_Explore",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Ravenwood Dorm",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_zoneEntry": true,
+      "m_zoneTag": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_proximityTag": "",
+      "m_zoneExit": false,
+      "m_goalType": "GOAL_TYPE_WAYPOINT",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Ravenwood Dorm",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.BountyGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Goal 3",
+      "m_goalNameID": 640093639,
+      "m_goalTitle": "WizardQuestGoals_Kill",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": [
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResWait, Imcodec.ObjectProperty",
+            "m_secondsToWait": 2
+          },
+          {
+            "$type": "Imcodec.ObjectProperty.TypeCache.ResPostEvent, Imcodec.ObjectProperty",
+            "m_eventName": "ImlightDropGoals:HG-GAUNT-TABLETOP-001\nGoal 9",
+            "m_subEventName": ""
+          }
+        ]
+      },
+      "m_locationName": "Ravenwood Dorm",
+      "m_displayImage1": "|_Shared|WorldData|GUI/NpcPortraits/Portrait_Lich_Boss_A_MOB.dds",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_npcAdjectives": [
+        "KingAvernus",
+        "Undead"
+      ],
+      "m_bountyTotal": 1,
+      "m_bountyType": "BT_MOB_KILL",
+      "m_goalType": "GOAL_TYPE_BOUNTY",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "",
+        "m_descriptor2": "WizardMobs_00004788",
+        "m_count": 1
+      }
+    },
+    {
+      "$type": "Imcodec.ObjectProperty.TypeCache.ScavengeGoalTemplate, Imcodec.ObjectProperty",
+      "m_goalName": "Goal 4",
+      "m_goalNameID": 673648071,
+      "m_goalTitle": "WizardQuestGoals_UseItem",
+      "m_goalUnderway": "",
+      "m_hyperlink": "",
+      "m_completeText": "",
+      "m_completeResults": {
+        "m_results": []
+      },
+      "m_locationName": "Ravenwood Dorm",
+      "m_displayImage1": "",
+      "m_displayImage2": "",
+      "m_clientTags": [],
+      "m_genericEvents": [],
+      "m_autoQualify": false,
+      "m_autoComplete": false,
+      "m_destinationZone": "Housing_Gauntlet_RPG/HG_Gauntlet_RPG_Int01",
+      "m_noQuestHelper": false,
+      "m_petOnlyQuest": false,
+      "m_hideGoalFloatyText": false,
+      "m_hideGoal": false,
+      "m_requiresMagicWeavingSchool": "",
+      "m_behaviors": [],
+      "m_dialogList": {
+        "$type": "Imcodec.ObjectProperty.TypeCache.ActorDialogList, Imcodec.ObjectProperty",
+        "m_dialogs": []
+      },
+      "m_itemAdjectives": [
+        "EVENT_FIRE_HG-GAUNT-TABLETOP-001_Teleport_To_Reality_01.AdjRef"
+      ],
+      "m_itemTotal": 1,
+      "m_goalType": "GOAL_TYPE_USAGE",
+      "m_tallyCounter": {
+        "m_percentChance": 100,
+        "m_descriptor": "Return to reality",
+        "m_descriptor2": "",
+        "m_count": 1
+      }
+    }
+  ],
+  "m_goalLogic": [
+    {
+      "m_goalsAND": [
+        "Goal 1"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "Choice_01",
+        "A1_01",
+        "B1_01",
+        "C1_01",
+        "A1_02",
+        "B1_02",
+        "C1_02"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 0
+    },
+    {
+      "m_goalsAND": [],
+      "m_goalsOR": [
+        "A1_02",
+        "B1_02",
+        "C1_02"
+      ],
+      "m_goalsToAdd": [
+        "Choice_02",
+        "A2_01",
+        "B2_01",
+        "C2_01",
+        "A2_02",
+        "B2_02",
+        "C2_02"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 1
+    },
+    {
+      "m_goalsAND": [],
+      "m_goalsOR": [
+        "A2_02",
+        "B2_02",
+        "C2_02"
+      ],
+      "m_goalsToAdd": [
+        "Choice_03",
+        "A3_01",
+        "B3_01",
+        "C3_01",
+        "A3_02",
+        "B3_02",
+        "C3_02"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 1
+    },
+    {
+      "m_goalsAND": [],
+      "m_goalsOR": [
+        "A3_02",
+        "B3_02",
+        "C3_02"
+      ],
+      "m_goalsToAdd": [
+        "Goal 9",
+        "Goal 3"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 1
+    },
+    {
+      "m_goalsAND": [
+        "Goal 3"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [
+        "Goal 4"
+      ],
+      "m_completeQuest": false,
+      "m_requiredORCount": 0
+    },
+    {
+      "m_goalsAND": [
+        "Goal 4"
+      ],
+      "m_goalsOR": [],
+      "m_goalsToAdd": [],
+      "m_completeQuest": true,
+      "m_requiredORCount": 0
+    }
+  ]
+}

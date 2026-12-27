@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -1126,6 +1127,9 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
                 }
                 return;
             }
+            case "dropgoals":
+                DropLeftoverGoals(wizard, questName);
+                return;
             case "petmode":
                 CompletePetModeSteps(wizard);
                 return;
@@ -2420,6 +2424,37 @@ internal partial class QuestService(SessionActor sessionActor) : MessageService(
 
         // The Manager's Spell Quests tab shows which step each wizard is on.
         NoteProgress(wizard);
+    }
+
+    /// <summary>
+    /// A rebuilt house gauntlet quest (data/spiraldb/QuestTemplates/questtemplates_HG-GAUNT-*.json) shows the go-to steps
+    /// of a stage next to its fight, talk or use step, and offers three paths where the game lets the player pick one. Once
+    /// the stage's main step is done, the steps that were left (a place the player skipped, the two paths not taken) are
+    /// set aside: the quest book drops them, and they are kept as done so that no later step brings them back.
+    /// The text is "quest name", a new line, then the step names split by commas.
+    /// </summary>
+    private void DropLeftoverGoals(Wizard wizard, string text) {
+        var parts = text.Split('\n', 2);
+        if (parts.Length != 2) {
+            return;
+        }
+
+        var questInstance = wizard.QuestBehavior.CurrentQuestInstances.FirstOrDefault(q => q.QuestName == parts[0]);
+        if (questInstance is null) {
+            return;
+        }
+
+        foreach (var goalName in parts[1].Split(',', StringSplitOptions.TrimEntries | StringSplitOptions.RemoveEmptyEntries)) {
+            var goal = questInstance.GoalProgress.FirstOrDefault(g => g.GoalName == goalName);
+            if (goal is null || !goal.DoesPlayerHaveGoal() || goal.IsGoalCompleted()) {
+                continue;
+            }
+
+            goal.CompleteGoal();
+            SendToSocket(new QUEST_MESSAGES_52_PROTOCOL.MSG_REMOVEGOAL { QuestID = questInstance.ID, GoalID = goal.ID });
+            Logger.Information("Quest {0}: step {1} set aside, the stage it belonged to is done.",
+                Logger.Args(questInstance.QuestName, goalName));
+        }
     }
 
     /// <summary>
