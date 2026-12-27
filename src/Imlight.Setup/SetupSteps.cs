@@ -956,6 +956,7 @@ internal sealed class SetupSteps : IDisposable {
     private static void CopyFolder(string from, string to, string[] keepIfPresent, ShippedExtraFiles shipped, Func<string, bool>? only = null) {
         var kept = 0;
         var comparer = new FileByteComparer();
+        var programComparer = new ProgramFileComparer();
         foreach (var file in Directory.EnumerateFiles(from, "*", SearchOption.AllDirectories)) {
             var relative = Path.GetRelativePath(from, file).Replace('\\', '/');
             if (only is not null && !only(relative)) {
@@ -991,7 +992,7 @@ internal sealed class SetupSteps : IDisposable {
                     continue;
                 }
             }
-            else if (comparer.SameInstalledFile(file, target)) {
+            else if (programComparer.SameFile(relative, file, target, comparer.SameInstalledFile)) {
                 continue;
             }
 

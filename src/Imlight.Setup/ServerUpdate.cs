@@ -100,6 +100,7 @@ internal static class ServerUpdate {
             data.Clear();
         }
 
+        var programComparer = new ProgramFileComparer();
         foreach (var file in Directory.EnumerateFiles(build, "*", SearchOption.AllDirectories)) {
             cancellationToken.ThrowIfCancellationRequested();
             var relative = Path.GetRelativePath(build, file).Replace('\\', '/');
@@ -118,7 +119,7 @@ internal static class ServerUpdate {
             else {
                 // Keep restart-sensitive program-file comparisons serial and in their traversal order.
                 FlushData();
-                if (!SameFile(file, Path.Combine(server, relative))) {
+                if (!programComparer.SameFile(relative, file, Path.Combine(server, relative), SameFile)) {
                     sort.Program.Add(relative);
                 }
             }
