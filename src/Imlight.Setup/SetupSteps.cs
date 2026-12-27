@@ -559,6 +559,7 @@ internal sealed class SetupSteps : IDisposable {
         var compared = 0;
         var progressClock = System.Diagnostics.Stopwatch.StartNew();
         var unchanged = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        var comparer = new FileByteComparer();
         try {
             var pending = new Stack<string>();
             // A removed AdditionalFile has no new timestamp to invalidate the old generator output.
@@ -598,7 +599,7 @@ internal sealed class SetupSteps : IDisposable {
                         SetupLog.Info($"Reusing: examined {compared:N0} files, {kept:N0} unchanged, {moved:N0} build folders reused.");
                         progressClock.Restart();
                     }
-                    if (File.Exists(newFile) && SameBytes(file, newFile)) {
+                    if (File.Exists(newFile) && comparer.SameSourceBytes(file, newFile)) {
                         File.SetLastWriteTimeUtc(newFile, File.GetLastWriteTimeUtc(file));
                         unchanged.Add(Path.GetFullPath(newFile));
                         kept++;
@@ -652,36 +653,6 @@ internal sealed class SetupSteps : IDisposable {
         => relative.Split(Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar)
             .Any(part => part.Equals("obj", StringComparison.OrdinalIgnoreCase) || part.Equals("bin", StringComparison.OrdinalIgnoreCase));
 
-    private static bool SameBytes(string a, string b) {
-        var infoA = new FileInfo(a);
-        var infoB = new FileInfo(b);
-        if (infoA.Length != infoB.Length) {
-            return false;
-        }
-
-        using var streamA = infoA.OpenRead();
-        using var streamB = infoB.OpenRead();
-        var bufferA = new byte[81920];
-        var bufferB = new byte[81920];
-        int read;
-        while ((read = streamA.Read(bufferA, 0, bufferA.Length)) > 0) {
-            var readB = 0;
-            while (readB < read) {
-                var got = streamB.Read(bufferB, readB, read - readB);
-                if (got == 0) {
-                    return false;
-                }
-
-                readB += got;
-            }
-
-            if (!bufferA.AsSpan(0, read).SequenceEqual(bufferB.AsSpan(0, read))) {
-                return false;
-            }
-        }
-
-        return true;
-    }
 
     /// <summary>Removes every obj and bin folder in the Source folder, for a build from nothing.</summary>
     private static void RemoveBuildOutput(string sourceFolder) {
@@ -984,6 +955,7 @@ internal sealed class SetupSteps : IDisposable {
 
     private static void CopyFolder(string from, string to, string[] keepIfPresent, ShippedExtraFiles shipped, Func<string, bool>? only = null) {
         var kept = 0;
+        var comparer = new FileByteComparer();
         foreach (var file in Directory.EnumerateFiles(from, "*", SearchOption.AllDirectories)) {
             var relative = Path.GetRelativePath(from, file).Replace('\\', '/');
             if (only is not null && !only(relative)) {
@@ -1019,7 +991,7 @@ internal sealed class SetupSteps : IDisposable {
                     continue;
                 }
             }
-            else if (ServerUpdate.SameFile(file, target)) {
+            else if (comparer.SameInstalledFile(file, target)) {
                 continue;
             }
 
