@@ -53,15 +53,15 @@ internal static class AreaStyle {
     internal static readonly Color EXIT = ManagerTheme.AREA_EXIT;
     internal static readonly Color ADVANCED = ManagerTheme.AREA_ADVANCED;
 
-    internal static readonly Color LIVE = ManagerTheme.TIMING_LIVE;
+    internal static Color LIVE => ManagerTheme.TIMING_LIVE;
     internal static readonly Color NEXT_USE = ManagerTheme.TIMING_NEXT_USE;
-    internal static readonly Color RELOAD = ManagerTheme.TIMING_RELOAD;
+    internal static Color RELOAD => ManagerTheme.TIMING_RELOAD;
 
-    internal static readonly IBrush SECTION_BACK = ManagerTheme.SURFACE_BRUSH;
-    internal static readonly IBrush ITEM_BACK = ManagerTheme.SURFACE_HIGH_BRUSH;
-    internal static readonly IBrush MUTED = ManagerTheme.MUTED_BRUSH;
-    internal static readonly IBrush BAD = ManagerTheme.Brush(ManagerTheme.BAD);
-    internal static readonly IBrush DIRTY = new SolidColorBrush(RELOAD);
+    internal static IBrush SECTION_BACK => ManagerTheme.SURFACE_BRUSH;
+    internal static IBrush ITEM_BACK => ManagerTheme.SURFACE_HIGH_BRUSH;
+    internal static IBrush MUTED => ManagerTheme.MUTED_BRUSH;
+    internal static IBrush BAD => ManagerTheme.Brush(ManagerTheme.BAD);
+    internal static IBrush DIRTY => new SolidColorBrush(RELOAD);
 
     internal const double LABEL_WIDTH = 170;
     internal const double ICON = 18;

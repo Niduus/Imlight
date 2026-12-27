@@ -199,7 +199,18 @@ internal sealed class ObservatoryEventBus {
         _ => ObservatoryRealm.Home,
     };
 
-    internal static RealmSignature GetSignature(ObservatoryRealm realm) => realm switch {
+    // In any look other than the Observatory one, each page's tint leans towards that look's colours (ManagerTheme.Tinted).
+    internal static RealmSignature GetSignature(ObservatoryRealm realm) {
+        var sig = RawSignature(realm);
+
+        return sig with {
+            Primary = ManagerTheme.Tinted(sig.Primary),
+            Secondary = ManagerTheme.Tinted(sig.Secondary, second: true),
+            ArcTint = ManagerTheme.Tinted(sig.ArcTint, second: true),
+        };
+    }
+
+    private static RealmSignature RawSignature(ObservatoryRealm realm) => realm switch {
         ObservatoryRealm.Play => new RealmSignature(0.72, 0.34, Color.FromRgb(32, 148, 128), Color.FromRgb(212, 165, 72), ManagerTheme.JADE_LIGHT, 1.15, 1),
         ObservatoryRealm.Quests => new RealmSignature(0.68, 0.25, Color.FromRgb(186, 134, 52), Color.FromRgb(82, 92, 184), ManagerTheme.GOLD_LIGHT, 1.0, 2),
         ObservatoryRealm.Progress => new RealmSignature(0.78, 0.30, Color.FromRgb(208, 158, 62), Color.FromRgb(56, 168, 146), ManagerTheme.GOLD, 1.1, 3),

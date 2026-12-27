@@ -44,48 +44,71 @@ internal static class ManagerTheme {
     // Colours
     // ---------------------------------------------------------------------
 
+    // The colour set in use (ManagerThemes.cs): J3's Astral Observatory look unless the person picked another one in
+    // Settings > Ahziael > Look. Every colour below is read from it, so a new set recolours whatever is built after it.
+    private static ThemePalette s_palette = ThemePalette.Observatory;
+    private static int s_paletteVersion;
+
+    internal static ThemePalette Palette => s_palette;
+
+    /// <summary>Puts a colour set in use for everything built from now on (ThemeChoice.Load/Save call this).</summary>
+    internal static void Use(ThemePalette palette) {
+        if (!ReferenceEquals(s_palette, palette)) {
+            s_palette = palette;
+            s_paletteVersion++;
+        }
+    }
+
+    /// <summary>
+    /// A colour drawn for one page or one moment (the background's page tints, its sparks): unchanged in the Observatory
+    /// look, pulled towards the colours of any other look so the background matches it.
+    /// </summary>
+    internal static Color Tinted(Color color, bool second = false) => ReferenceEquals(s_palette, ThemePalette.Observatory)
+        ? color
+        : ThemePalette.Mix(color, second ? s_palette.Jade : s_palette.Accent, 0.7);
+
     // Spiral Atlas & Arcane Scriptorium palette: nocturnal midnight slate-teal, burnished brass, and aether jade.
-    internal static readonly Color BACKGROUND = Color.FromRgb(10, 14, 20);
-    internal static readonly Color SIDEBAR = Color.FromRgb(15, 20, 29);
-    internal static readonly Color DRAWER = Color.FromRgb(17, 23, 34);
-    internal static readonly Color SURFACE = Color.FromRgb(20, 27, 39);
-    internal static readonly Color SURFACE_HIGH = Color.FromRgb(27, 36, 52);
-    internal static readonly Color SURFACE_HOVER = Color.FromRgb(35, 46, 66);
-    internal static readonly Color FIELD = Color.FromRgb(8, 11, 16);
-    internal static readonly Color LINE = Color.FromRgb(37, 48, 68);
-    internal static readonly Color LINE_STRONG = Color.FromRgb(54, 70, 99);
-    internal static readonly Color TEXT = Color.FromRgb(242, 239, 230);
-    internal static readonly Color TEXT_SOFT = Color.FromRgb(184, 192, 206);
-    internal static readonly Color MUTED = Color.FromRgb(131, 143, 164);
+    internal static Color BACKGROUND => s_palette.Background;
+    internal static Color SIDEBAR => s_palette.Sidebar;
+    internal static Color DRAWER => s_palette.Drawer;
+    internal static Color SURFACE => s_palette.Surface;
+    internal static Color SURFACE_HIGH => s_palette.SurfaceHigh;
+    internal static Color SURFACE_HOVER => s_palette.SurfaceHover;
+    internal static Color FIELD => s_palette.Field;
+    internal static Color LINE => s_palette.Line;
+    internal static Color LINE_STRONG => s_palette.LineStrong;
+    internal static Color TEXT => s_palette.Text;
+    internal static Color TEXT_SOFT => s_palette.TextSoft;
+    internal static Color MUTED => s_palette.Muted;
 
     /// <summary>Astral Amethyst: preserved intentionally for the official emblem and focused highlights.</summary>
-    internal static readonly Color ACCENT = Color.FromRgb(158, 123, 255);
-    internal static readonly Color ACCENT_LIGHT = Color.FromRgb(185, 158, 255);
-    internal static readonly Color ACCENT_DARK = Color.FromRgb(104, 71, 224);
+    internal static Color ACCENT => s_palette.Accent;
+    internal static Color ACCENT_LIGHT => s_palette.AccentLight;
+    internal static Color ACCENT_DARK => s_palette.AccentDark;
 
     /// <summary>The second colour of Ahziael's name and banners, which fade from the accent into it.</summary>
-    internal static readonly Color ACCENT_GLOW = Color.FromRgb(229, 181, 92);
+    internal static Color ACCENT_GLOW => s_palette.AccentGlow;
 
-    internal static readonly Color ORCHID = Color.FromRgb(181, 128, 242);
-    internal static readonly Color GOLD = Color.FromRgb(229, 181, 92);
-    internal static readonly Color GOLD_LIGHT = Color.FromRgb(247, 215, 140);
-    internal static readonly Color GOLD_DARK = Color.FromRgb(168, 124, 50);
-    internal static readonly Color GOLD_INK = Color.FromRgb(20, 16, 8);
+    internal static Color ORCHID => s_palette.Orchid;
+    internal static Color GOLD => s_palette.Gold;
+    internal static Color GOLD_LIGHT => s_palette.GoldLight;
+    internal static Color GOLD_DARK => s_palette.GoldDark;
+    internal static Color GOLD_INK => s_palette.GoldInk;
 
-    internal static readonly Color JADE = Color.FromRgb(76, 201, 176);
-    internal static readonly Color JADE_LIGHT = Color.FromRgb(126, 224, 204);
-    internal static readonly Color JADE_DARK = Color.FromRgb(43, 138, 120);
+    internal static Color JADE => s_palette.Jade;
+    internal static Color JADE_LIGHT => s_palette.JadeLight;
+    internal static Color JADE_DARK => s_palette.JadeDark;
 
-    internal static readonly Color GOOD = JADE;
-    internal static readonly Color WARN = Color.FromRgb(226, 162, 66);
-    internal static readonly Color BAD = Color.FromRgb(223, 94, 94);
-    internal static readonly Color BAD_TEXT = Color.FromRgb(255, 176, 176);
+    internal static Color GOOD => s_palette.Good;
+    internal static Color WARN => s_palette.Warn;
+    internal static Color BAD => s_palette.Bad;
+    internal static Color BAD_TEXT => s_palette.BadText;
 
     /// <summary>What the code does, in braces after a spell's own words: bright and full strength so it reads well.</summary>
-    internal static readonly Color CODE_TEXT = Color.FromRgb(138, 204, 255);
+    internal static Color CODE_TEXT => s_palette.CodeText;
 
-    internal static readonly Color LOG_BACK = Color.FromRgb(8, 11, 16);
-    internal static readonly Color LOG_TEXT = Color.FromRgb(220, 226, 236);
+    internal static Color LOG_BACK => s_palette.LogBack;
+    internal static Color LOG_TEXT => s_palette.LogText;
 
     // The three kinds of block (Scratch-like: When, If, Do) and their darker edges.
     internal static readonly Color BLOCK_WHEN = Color.FromRgb(224, 163, 35);
@@ -112,9 +135,9 @@ internal static class ManagerTheme {
     internal static readonly Color AREA_ADVANCED = Color.FromRgb(120, 128, 140);
 
     // When a change counts.
-    internal static readonly Color TIMING_LIVE = GOOD;
+    internal static Color TIMING_LIVE => GOOD;
     internal static readonly Color TIMING_NEXT_USE = Color.FromRgb(70, 130, 220);
-    internal static readonly Color TIMING_RELOAD = WARN;
+    internal static Color TIMING_RELOAD => WARN;
 
     /// <summary>The colour of each tab and each kind of section, by name.</summary>
     private static readonly Dictionary<string, Color> s_accents = new() {
@@ -186,34 +209,36 @@ internal static class ManagerTheme {
         ["forms"] = Color.FromRgb(154, 92, 201),
         ["cheats"] = BLOCK_WHEN,
         // Other sections.
-        ["good"] = GOOD,
-        ["warn"] = WARN,
-        ["bad"] = BAD,
-        ["accent"] = ACCENT,
         ["zone"] = AREA_ZONE,
     };
 
-    internal static Color AccentColor(string name) => s_accents.TryGetValue(name, out var color) ? color : Color.FromRgb(108, 122, 140);
+    internal static Color AccentColor(string name) => name switch {
+        "good" => GOOD,
+        "warn" => WARN,
+        "bad" => BAD,
+        "accent" => ACCENT,
+        _ => s_accents.TryGetValue(name, out var color) ? color : Color.FromRgb(108, 122, 140),
+    };
 
     internal static IBrush Accent(string name) => Brush(AccentColor(name));
 
     internal static IBrush Brush(Color color, byte alpha = 255) => new SolidColorBrush(Color.FromArgb(alpha, color.R, color.G, color.B));
 
-    internal static readonly IBrush BACKGROUND_BRUSH = Brush(BACKGROUND);
-    internal static readonly IBrush SIDEBAR_BRUSH = Brush(SIDEBAR, 208);
-    internal static readonly IBrush DRAWER_BRUSH = Brush(DRAWER, 188);
-    internal static readonly IBrush FOLIO_BRUSH = Brush(SURFACE, 174);
-    internal static readonly IBrush BRASS_HAIRLINE = Brush(GOLD, 128);
+    internal static IBrush BACKGROUND_BRUSH => Brush(BACKGROUND);
+    internal static IBrush SIDEBAR_BRUSH => Brush(SIDEBAR, 208);
+    internal static IBrush DRAWER_BRUSH => Brush(DRAWER, 188);
+    internal static IBrush FOLIO_BRUSH => Brush(SURFACE, 174);
+    internal static IBrush BRASS_HAIRLINE => Brush(GOLD, 128);
 
     // Glass and glow: the panels are see-through white over the window's slowly drifting colours
     // (ManagerWindow.Glass.cs), so the colours glow through them. Pop-ups keep solid colours.
     internal static IBrush Glass(byte alpha) => Brush(Colors.White, alpha);
 
-    internal static readonly IBrush SURFACE_BRUSH = Brush(SURFACE, 184);
-    internal static readonly IBrush SURFACE_HIGH_BRUSH = Brush(SURFACE_HIGH, 198);
-    internal static readonly IBrush LINE_BRUSH = Brush(LINE, 210);
-    internal static readonly IBrush TEXT_BRUSH = Brush(TEXT);
-    internal static readonly IBrush MUTED_BRUSH = Brush(MUTED);
+    internal static IBrush SURFACE_BRUSH => Brush(SURFACE, 184);
+    internal static IBrush SURFACE_HIGH_BRUSH => Brush(SURFACE_HIGH, 198);
+    internal static IBrush LINE_BRUSH => Brush(LINE, 210);
+    internal static IBrush TEXT_BRUSH => Brush(TEXT);
+    internal static IBrush MUTED_BRUSH => Brush(MUTED);
 
     // ---------------------------------------------------------------------
     // Fonts, sizes and corners
@@ -785,7 +810,7 @@ internal static class ManagerTheme {
     // Styles
     // ---------------------------------------------------------------------
 
-    private static bool s_resourcesSet;
+    private static int s_resourcesVersion = -1;
 
     /// <summary>
     /// Gives a window the Manager's look. The colours of the app's controls go into the application's resources (the
@@ -794,8 +819,9 @@ internal static class ManagerTheme {
     internal static void Apply(Window window) {
         window.Background = BACKGROUND_BRUSH;
         window.FontSize = FONT_BODY;
-        if (!s_resourcesSet && Application.Current is { } app) {
-            s_resourcesSet = true;
+        // Again after a new look is picked, so the built-in controls (switches, ticks, menus) take its colours too.
+        if (s_resourcesVersion != s_paletteVersion && Application.Current is { } app) {
+            s_resourcesVersion = s_paletteVersion;
             foreach (var (key, value) in Resources()) {
                 app.Resources[key] = value;
             }

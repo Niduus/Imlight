@@ -140,6 +140,10 @@ internal sealed class ManagerApp : Application {
 
     public override void Initialize() {
         Styles.Add(new FluentTheme());
+        // The colour boxes of Settings > Ahziael > Look (My own colors).
+        Styles.Add(new Avalonia.Markup.Xaml.Styling.StyleInclude(new Uri("avares://ImlightSetup/")) {
+            Source = new Uri("avares://Avalonia.Controls.ColorPicker/Themes/Fluent/Fluent.xaml"),
+        });
         // Always dark, whatever Windows is set to.
         RequestedThemeVariant = ThemeVariant.Dark;
         Name = Edition.NAME;
@@ -160,6 +164,8 @@ internal sealed class ManagerApp : Application {
         }
 
         if (ApplicationLifetime is IClassicDesktopStyleApplicationLifetime desktop && s_manager is not null) {
+            // The look picked in Settings > Ahziael > Look, read before any colour of the window is.
+            ThemeChoice.Load(s_manager.InstallFolder);
             desktop.MainWindow = new ManagerWindow(s_manager);
             HideConsole();
         }
