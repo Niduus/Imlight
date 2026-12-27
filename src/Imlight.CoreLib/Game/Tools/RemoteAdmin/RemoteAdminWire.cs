@@ -189,7 +189,7 @@ public static class RemoteAdminPaths {
     public const string CONFIG = "Config/Imlight.ini";
 
     /// <summary>The folders inside the server folder whose files are data the app reads or writes.</summary>
-    public static readonly string[] SERVER_SUBFOLDERS = ["quest-progress", "fast-forward"];
+    public static readonly string[] SERVER_SUBFOLDERS = ["quest-progress", "fast-forward", "quest-fix"];
 
     private static readonly string[] s_dataExtensions = [".json", ".txt", ".csv"];
 

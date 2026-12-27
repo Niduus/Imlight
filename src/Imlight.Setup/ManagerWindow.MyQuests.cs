@@ -104,14 +104,16 @@ internal sealed partial class ManagerWindow {
 
                                 return Task.CompletedTask;
                             })),
+                            Spaced(MqFixAllButton()),
                         },
                     }, "Pick your wizard, or leave \"Follow the wizard playing now\" ticked: the page then shows whoever played last " +
                        "on this PC and changes by itself when you switch wizards. Everything here updates by itself while you play, a " +
                        "moment after a step or a quest starts or ends. The buttons run in the game for that wizard only, so start the " +
                        "server and log in first. Go there teleports you right to where a step happens (.tpstep). Complete this step " +
                        "finishes only that step (.quest completegoalfor). Finish quest completes the whole quest with its rewards " +
-                       "(.quest complete). Start gives you a quest now (.quest forcegrant). In the game, type .questbook to see the " +
-                       "same in chat."),
+                       "(.quest complete). Start gives you a quest now (.quest forcegrant). Fix my quest looks at a quest that seems stuck, " +
+                       "says what is wrong and offers a safe repair; checking changes nothing, and the repair runs only when you click " +
+                       "it (.fixquest). In the game, type .questbook to see the same in chat."),
                     _mqStatus,
                     Fold("flag", "Quests", "My quest book",
                         "Every quest your wizard has right now: the steps done, the step you are on, and what comes after it.",
@@ -138,6 +140,7 @@ internal sealed partial class ManagerWindow {
         changed |= LoadQuestDetails();
         changed |= FillMqWizards();
         changed |= LoadMqProgress();
+        changed |= LoadMqFix();
         if (changed || force) {
             RenderMyQuests();
         }
@@ -273,6 +276,11 @@ internal sealed partial class ManagerWindow {
 
     private void RenderMqBook() {
         _mqBook.Children.Clear();
+        // A repair that took the quest out of the book (finished it, or the quest is gone) says so here, as no card shows it.
+        if (_mqFixDone.Length > 0 && !_mqFixes.Keys.Any(k => _mqNow.Contains(k, StringComparer.OrdinalIgnoreCase))) {
+            _mqBook.Children.Add(new SelectableTextBlock { Text = "Fix my quest: " + _mqFixDone, TextWrapping = TextWrapping.Wrap, Foreground = GOOD });
+        }
+
         if (_mqNow.Count == 0) {
             _mqBook.Children.Add(Sub(_mqWizard.SelectedItem is QuestWizard
                 ? "Your quest book is empty. The story path below shows the quest to start next."
@@ -327,6 +335,7 @@ internal sealed partial class ManagerWindow {
         }
 
         var buttons = new WrapPanel { Margin = new Thickness(0, 6, 0, 0) };
+        buttons.Children.Add(Spaced(MqFixButton(code, title)));
         if (full is null || full.Goals.Count == 0) {
             var step = Plain("Complete the step I'm on");
             ToolTip.SetTip(step, "Finishes only the step you are on (.quest completegoalfor), so the quest moves on.");
@@ -343,6 +352,9 @@ internal sealed partial class ManagerWindow {
         }
 
         card.Children.Add(buttons);
+        if (MqFixPanel(code, title) is { } fix) {
+            card.Children.Add(fix);
+        }
 
         // What it opens once it is done.
         var after = _quests.Where(q => q.Needs.Contains(code, StringComparer.OrdinalIgnoreCase))
