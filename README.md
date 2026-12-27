@@ -213,4 +213,6 @@ Ahziael stands on the work of a lot of people. Thank you all.
 
 ## License
 
-Like Imlight, Ahziael and Hellhound are licensed under the [GNU Affero General Public License v3.0](LICENSE).
+Like Imlight, Ahziael is licensed under the [GNU Affero General Public License v3.0](LICENSE).
+
+Hellhound is a private project by Niduus.
