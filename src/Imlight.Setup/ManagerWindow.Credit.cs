@@ -108,6 +108,7 @@ internal sealed partial class ManagerWindow {
         "Credit to Revive101 Community for bug finding",
         "Credit to Revive101 Team and QA for bug hunting",
         "Credit to Atmoplex for Wizard404 for Wiki Data",
+        "Credit to J3 for the Astral Observatory design of Ahziael",
         // (after a tester's Ahziael on 0.10.793 would not open at all).
         "Shout out to Mitsu for being the first confirmed case of breaking Ahziael so badly that it had to be uninstalled and reinstalled to fix it. Top-tier QA member!",
         "Shout out to Discord user gese11 for sharing the bot concept",

@@ -204,6 +204,7 @@ Ahziael stands on the work of a lot of people. Thank you all.
 | **Phill** | [Aurorium](https://github.com/Revive101/Aurorium), the open source patch server |
 | **Jooty** | [Imcodec](https://github.com/Jooty/Imcodec), which reads the game's file formats |
 | **Atmoplex** | Wizard404, for its wiki data |
+| **J3** ([j3txgh](https://github.com/j3txgh)) | The Astral Observatory design of Ahziael |
 | **Kronos team** | The [Grimoire](https://kronos-project.github.io/grimoire/foreword.html), notes on how the game works |
 | **Revive101 community and QA** | Finding and hunting down bugs |
 | **Mitsu** | Being the first person to break Ahziael so badly it had to be reinstalled. Top-tier QA! |
