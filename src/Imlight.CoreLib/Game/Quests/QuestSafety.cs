@@ -376,4 +376,39 @@ internal static class QuestSafety {
         return restored;
     }
 
+    /// <summary>
+    /// The quest objects an active "use" step needs that still wear their used look for the wizard, without changing
+    /// anything (the Fix my quest check, QuestService.FixQuest). RestoreUsedLooks is what brings them back.
+    /// </summary>
+    internal static List<ulong> UsedLooksNeededAgain(Wizard wizard, Func<string, string, bool> isActiveUseStep) {
+        var needed = new List<ulong>();
+        if (!RestoreUsedObjects || wizard?.UsedQuestLooks is not { Count: > 0 } looks) {
+            return needed;
+        }
+
+        try {
+            foreach (var look in looks.ToList()) {
+                if (look is null || string.IsNullOrEmpty(look.Tag)) {
+                    continue;
+                }
+
+                var mod = wizard.DynamodSet?.Dynamods?.FirstOrDefault(d => d is not null && string.Equals(d.ClientTag, look.Tag, StringComparison.Ordinal));
+                if (mod is null || !string.Equals(mod.ModState, look.State, StringComparison.Ordinal)
+                    || CoreObjectFactory.GetCoreTemplate(look.TemplateId) is not GameObjectTemplate template) {
+                    continue;
+                }
+
+                if (InteractQuestSelectComponent.UsageGoalsOf(template).Any(g => g.Goal is not null && isActiveUseStep(g.Quest, g.Goal.m_goalName)
+                        && Covers(QuestTemplateCollection.GetQuestByName(g.Quest)))) {
+                    needed.Add(look.TemplateId);
+                }
+            }
+        }
+        catch (Exception ex) {
+            Logger.Error("Quest safety could not look at used quest objects: {0}", Logger.Args(ex.Message));
+        }
+
+        return needed;
+    }
+
 }
