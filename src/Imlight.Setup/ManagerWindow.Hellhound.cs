@@ -103,30 +103,56 @@ internal sealed partial class ManagerWindow {
     // The window
     // ---------------------------------------------------------------------
 
+    // The same slim top bar as Ahziael's (logo, back/forward and where you are on the left; search and the server light on
+    // the right), with Hellhound's own logo, name and version.
     private Control HellhoundHeader() {
         var brand = new StackPanel {
-            Orientation = Orientation.Horizontal, Spacing = 10, VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(4, 0, 0, 0),
+            Orientation = Orientation.Horizontal, Spacing = 8, VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(4, 0, 0, 0),
             Children = {
-                HellhoundLogo(34),
-                new StackPanel {
-                    VerticalAlignment = VerticalAlignment.Center, Spacing = 2,
-                    Children = {
-                        new TextBlock { Text = "Hellhound", FontSize = 19, FontWeight = FontWeight.Bold, Foreground = ManagerTheme.Gradient() },
-                        new TextBlock { Text = $"The bots' own app  ·  {HellhoundUpdate.CurrentVersion}", FontSize = ManagerTheme.FONT_SMALL, Foreground = MUTED },
-                    },
-                },
+                HellhoundLogo(26),
+                ManagerTheme.BrandWordmark("Hellhound", 16),
+                new TextBlock { Text = HellhoundUpdate.CurrentVersion, FontSize = ManagerTheme.FONT_SMALL, Foreground = MUTED, VerticalAlignment = VerticalAlignment.Center },
             },
         };
-        var bar = ManagerTheme.GlassPanel(new DockPanel {
+        ToolTip.SetTip(brand, $"Hellhound, the bots' own app  ·  {HellhoundUpdate.CurrentVersion}");
+
+        var leftCluster = new StackPanel {
+            Orientation = Orientation.Horizontal, VerticalAlignment = VerticalAlignment.Center, ClipToBounds = true,
             Children = {
-                WithDock(_statusBadge, Dock.Right),
-                WithDock(JumpBox(), Dock.Right),
-                WithDock(brand, Dock.Left),
-                new Panel(),
+                brand,
+                new Border {
+                    Width = 1, Height = 20, Background = ManagerTheme.LINE_BRUSH,
+                    Margin = new Thickness(10, 0, 8, 0), VerticalAlignment = VerticalAlignment.Center,
+                },
+                CreateRibbonNavCluster(),
             },
-        }, 18);
-        bar.Padding = new Thickness(10, 6);
-        bar.Margin = new Thickness(12, 10, 12, 0);
+        };
+        var rightCluster = new StackPanel {
+            Orientation = Orientation.Horizontal, Spacing = 6, VerticalAlignment = VerticalAlignment.Center,
+            Children = { JumpBox(), _statusBadge },
+        };
+        var grid = new Grid { ColumnDefinitions = new ColumnDefinitions("*,Auto") };
+        Grid.SetColumn(leftCluster, 0);
+        Grid.SetColumn(rightCluster, 1);
+        grid.Children.Add(leftCluster);
+        grid.Children.Add(rightCluster);
+
+        var bar = new Border {
+            Background = ManagerTheme.SIDEBAR_BRUSH,
+            BorderBrush = ManagerTheme.LINE_BRUSH,
+            BorderThickness = new Thickness(0, 0, 0, 1),
+            Padding = new Thickness(10, 6, 12, 6),
+            MinHeight = 46,
+            Child = grid,
+        };
+        bar.SizeChanged += (_, e) => {
+            var width = e.NewSize.Width;
+            _jumpBox.MinWidth = 92;
+            _jumpBox.Width = width >= 1340 ? 220 : width >= 980 ? 168 : 100;
+            _jumpBox.Watermark = width >= 1340 ? "Search everything (Ctrl+K)" : width >= 980 ? "Search (Ctrl+K)" : "Search";
+            _crumbGroup.IsVisible = width >= 900 && !string.IsNullOrEmpty(_crumbGroup.Text);
+            _crumbArrow.IsVisible = _crumbGroup.IsVisible;
+        };
 
         return bar;
     }
