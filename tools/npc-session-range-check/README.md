@@ -1,0 +1,7 @@
+# NPC service session range regression check
+
+Run `dotnet run --project tools/npc-session-range-check/NpcSessionRangeCheck.csproj -c Release`.
+
+The check compiles the actual `NpcServiceSession` helper without game data or third-party services. It exercises wizard-ID reuse after reconnect, stale interaction and render registrations, previous held prompts, queued arrival, same-session moves, late disconnect, query timeout, and isolation from unrelated players. It first demonstrates the previous condition (`ContainsKey(wizardId)`) incorrectly blocks a new session. The production component calls the helper on join/movement and uses the same leave logic on actual leave and failed wizbang queries. This is a deterministic state transition test, not a native server/player integration test.
+
+Observed on an independent local QA server: the quest template, NPC template 38119 (`WC-ST01-NPC04`), active PersonaGoal and existing NPC service component were all correct. The live NPC still tracked the wizard's prior session as in range while the current wizard was ~9,389 units away. On a later normal approach the stale record cleared, the original quest completed normally, and the next two quests proceeded. No forced quest completion or server restart was performed. The tested source fix proactively reconciles the stale ID/session pairing; the live incident is supporting evidence, not a claim that this patch was deployed there. No changes to game data or bot authorization.

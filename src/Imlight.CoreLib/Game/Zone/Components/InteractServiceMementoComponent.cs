@@ -133,21 +133,22 @@ internal sealed class InteractServiceMementoComponent(ZoneEntity entity)
         Timers.StartPeriodicTimer(WIZBANG_UPDATE_TIMER_KEY, updateMsg, updateInterval);
     }
 
-    public override void OnPlayerLeave(IActorRef playerActor, ulong id) {
-        _arrivedInReach.Remove(id);
-        _wizBangPlayerSpots.Remove(id);
-        _wizBangAskedAt.Remove(id);
-        _heldPrompts.Remove(playerActor);
-        if (_playersInInteractionRange.Any(x => x.Value == playerActor)) {
-            var playerObj = _playersInInteractionRange.First(x => x.Value == playerActor).Key;
-            _playersInInteractionRange.Remove(playerObj);
+    // The global wizard object ID is reused on reconnect, but the session actor is not.
+    // Drop a previous session's prompt membership before testing reach or queued arrival.
+    private void ReconcileServiceSession(ulong id, IActorRef actor) {
+        if (NpcServiceSession.ForgetPrevious(id, actor, _playersInInteractionRange,
+                _playersInRenderRange, _arrivedInReach, _heldPrompts)) {
+            _wizBangPlayerSpots.Remove(id);
+            _wizBangAskedAt.Remove(id);
         }
-        
-        if (_playersInRenderRange.Any(x => x.Value == playerActor)) {
-            var playerObj = _playersInRenderRange.First(x => x.Value == playerActor).Key;
-            _playersInRenderRange.Remove(playerObj);
-        }
+    }
 
+    public override void OnPlayerLeave(IActorRef playerActor, ulong id) {
+        if (NpcServiceSession.Leave(id, playerActor, _playersInInteractionRange,
+                _playersInRenderRange, _arrivedInReach, _heldPrompts)) {
+            _wizBangPlayerSpots.Remove(id);
+            _wizBangAskedAt.Remove(id);
+        }
     }
 
     public override void OnPlayerMove(CoreObject playerObj, IActorRef playerActor, Wizard playerWizard) {
@@ -156,6 +157,7 @@ internal sealed class InteractServiceMementoComponent(ZoneEntity entity)
         }
 
         var playerId = playerObj.m_globalID.Full;
+        ReconcileServiceSession(playerId, playerActor);
         _arrivedInReach.Remove(playerId);
 
         // A volume-held prompt (a ladder) is not the mesh reach. Moving must not open or close it.
@@ -424,7 +426,11 @@ internal sealed class InteractServiceMementoComponent(ZoneEntity entity)
             return;
         }
 
-        _playersInRenderRange[playerObj.m_globalID.Full] = playerActor;
+        var playerId = playerObj.m_globalID.Full;
+        ReconcileServiceSession(playerId, playerActor);
+        _playersInRenderRange[playerId] = playerActor;
+        _wizBangPlayerSpots[playerId] = (playerObj, playerWizard?.CharId ?? 0);
+        _wizBangAskedAt.Remove(playerId);
 
         // Options were only sent when a player moved into reach, so a player who arrived next to something and stood
         // still never got its "press X": the skip sign on the Krokotopia flying ship stands beside the spot a wizard
@@ -433,7 +439,14 @@ internal sealed class InteractServiceMementoComponent(ZoneEntity entity)
         // session that is adding the player, so the next wizbang round (once a second) sends them, and the session
         // keeps them until the game has loaded.
         if (InReach(playerObj)) {
-            _arrivedInReach.Add(playerObj.m_globalID.Full);
+            _arrivedInReach.Add(playerId);
+        }
+        else {
+            // A same-session re-entry away from this NPC must not retain its previous prompt.
+            if (!_heldPrompts.Contains(playerActor)) {
+                _playersInInteractionRange.Remove(playerId);
+            }
+            _arrivedInReach.Remove(playerId);
         }
     }
 
@@ -728,8 +741,14 @@ internal sealed class InteractServiceMementoComponent(ZoneEntity entity)
     [MessageHandler(typeof(ZONE_102_PROTOCOL.MSG_WIZBANG_UPDATE_RESULT))]
     private void HandleWizBangUpdateResult(ZONE_102_PROTOCOL.MSG_WIZBANG_UPDATE_RESULT result) {
         _wizBangQueryPending = false;
+        var currentSessions = _playersInRenderRange.Values.ToHashSet();
         for (int i = 0; i < result.PlayerActors.Length; i++) {
             var wizard = result.Wizards[i];
+            var respondingActor = result.PlayerActors[i];
+            if (!currentSessions.Contains(respondingActor)) {
+                // The session left or was replaced while its request was in flight.
+                continue;
+            }
             if (wizard != null) {
                 var start = System.Diagnostics.Stopwatch.GetTimestamp();
                 SendWizBang(result.PlayerActors[i], wizard);
@@ -741,9 +760,11 @@ internal sealed class InteractServiceMementoComponent(ZoneEntity entity)
 
             var gone = _playersInRenderRange.Where(x => x.Value.Equals(result.PlayerActors[i])).Select(x => x.Key).ToList();
             foreach (var playerId in gone) {
-                _playersInRenderRange.Remove(playerId);
-                _wizBangPlayerSpots.Remove(playerId);
-                _wizBangAskedAt.Remove(playerId);
+                if (NpcServiceSession.Leave(playerId, respondingActor, _playersInInteractionRange,
+                        _playersInRenderRange, _arrivedInReach, _heldPrompts)) {
+                    _wizBangPlayerSpots.Remove(playerId);
+                    _wizBangAskedAt.Remove(playerId);
+                }
             }
         }
     }
