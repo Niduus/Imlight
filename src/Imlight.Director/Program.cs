@@ -226,8 +226,13 @@ internal static class Program {
         // starts now and makes the admin account while the game data loads, instead of after it.
         var database = Task.Run(() => {
             var stopwatch = System.Diagnostics.Stopwatch.StartNew();
-            _ = PlayerDatabase.Instance.Store;
+            var store = PlayerDatabase.Instance.Store;
+            // A backup brought back in Ahziael while the server ran holds its characters as an export, read in here
+            // before anyone can log in (and before the admin account is made, so the backup's own one comes back).
+            Imlight.CoreLib.WizardData.CharacterExport.ImportIfAsked(store);
             CreateEmbeddedDatabaseAccounts();
+            // From now on Ahziael's backups can ask this server for every account and character while it runs.
+            Imlight.CoreLib.WizardData.CharacterExport.Started();
             Logger.Information("The player database was ready in {0} ms, while game data loaded.",
                 Logger.Args(stopwatch.ElapsedMilliseconds));
         });

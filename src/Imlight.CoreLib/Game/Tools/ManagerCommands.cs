@@ -63,6 +63,7 @@ internal static class ManagerCommands {
         PollAnnouncements();
         PollQuestCheck();
         GameDataReload.Poll();
+        Imlight.CoreLib.WizardData.CharacterExport.Poll();
         ItemSafety.ItemHistory.PollRestoreRequests();
         BotDoor.Side?.Poll();
         try {
