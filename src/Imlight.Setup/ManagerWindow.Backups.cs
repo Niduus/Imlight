@@ -47,8 +47,8 @@ internal sealed partial class ManagerWindow {
             "Everything you made on this server, saved where an uninstall or a broken install can't reach it.",
             Sub($"A backup is made by itself each day Ahziael opens, before every update and before an uninstall, in " +
                 $"{ServerBackup.Folder(_manager.InstallFolder)}. It holds your settings, customs, areas, cheats, drop tables, Crown Shop, " +
-                "events and codes, your overlay designs and add-ons, and Ahziael's own settings. Accounts and characters go in too " +
-                "whenever the server is stopped (a database in use can't be copied safely). Installing Ahziael again offers the " +
+                "events and codes, your overlay designs and add-ons, and Ahziael's own settings, and every account and character: " +
+                "copied while the server is stopped, or handed over by the running server (from v0.11.0 on). Installing Ahziael again offers the " +
                 "newest backup back. The newest 7 daily and 7 before-update backups are kept; the rest stay until you delete them."),
             _backupSummary,
             _backupRows,
@@ -96,7 +96,7 @@ internal sealed partial class ManagerWindow {
         _backupSummary.Text = backups.Count == 0
             ? "No backups yet. Click Back up now to make the first one."
             : $"{backups.Count} {(backups.Count == 1 ? "backup" : "backups")}, the newest from {backups[0].Made:yyyy-MM-dd HH:mm}." +
-              (backups.Any(b => b.HasDatabase) ? "" : " None has the characters yet: stop the server and click Back up now.");
+              (backups.Any(b => b.HasDatabase) ? "" : " None has the characters yet: click Back up now.");
         _backupRows.Children.Clear();
         foreach (var backup in backups.Take(BACKUPS_SHOWN)) {
             _backupRows.Children.Add(BackupRow(backup));
@@ -108,7 +108,7 @@ internal sealed partial class ManagerWindow {
             Spacing = 2, VerticalAlignment = VerticalAlignment.Center,
             Children = {
                 new TextBlock { Text = $"{backup.Made:yyyy-MM-dd HH:mm}  ·  {backup.Kind}", TextWrapping = TextWrapping.Wrap },
-                Sub((backup.HasDatabase ? "With accounts and characters" : "Without characters (the server was running)") +
+                Sub((backup.HasDatabase ? "With accounts and characters" : "Without characters (the server running then couldn't hand them over)") +
                     $"  ·  {Size(backup.Bytes)}"),
             },
         };
@@ -141,8 +141,8 @@ internal sealed partial class ManagerWindow {
             Say("Making a backup…");
             var file = await Task.Run(() => ServerBackup.Make(install, ServerBackup.BY_HAND));
             await ShowBackupsAsync();
-            Say($"Saved \"{Path.GetFileName(file)}\"." + (running
-                ? " The server is running, so the accounts and characters are not in it: stop the server and click Back up now again to have them."
+            Say($"Saved \"{Path.GetFileName(file)}\"." + (running && file.EndsWith(" (no characters).zip", StringComparison.Ordinal)
+                ? " The running server couldn't hand over the accounts and characters, so they are not in it: stop the server and click Back up now again to have them."
                 : ""));
         }
         finally {

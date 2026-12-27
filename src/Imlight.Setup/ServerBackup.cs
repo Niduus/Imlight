@@ -36,7 +36,9 @@ namespace Imlight.Setup;
 /// A backup is one zip with three parts: <c>Ahziael/</c> (Ahziael's own files: favorites, overlay designs, add-ons,
 /// servers and the rest), <c>Server/</c> (Imlight.ini, the server-side files the tabs save, and the spiraldb-extra files
 /// made or changed on this PC: customs, areas, cheats, drop tables) and <c>Database/</c> (every account and character,
-/// only while the server is stopped, because a database in use can't be copied safely).
+/// copied from the database's folder while the server is stopped). While the server runs, its folder can't be copied
+/// safely, so a server from v0.11.0 on hands over an export of the database instead (<c>Database export/</c>,
+/// <see cref="LiveCharacters"/>); a backup made before an update, which keeps the server running, has the characters too.
 /// </remarks>
 internal static class ServerBackup {
 
@@ -46,10 +48,13 @@ internal static class ServerBackup {
     internal const string BEFORE_UNINSTALL = "Before uninstall";
     internal const string BEFORE_RESTORE = "Before restore";
     internal const string BY_HAND = "Saved by you";
+    internal const string BEFORE_GO_BACK = "Before going back";
 
     private const string APP_PART = "Ahziael/";
     private const string SERVER_PART = "Server/";
     private const string DATABASE_PART = "Database/";
+    // The running server's export of its database (LiveCharacters); read back in at the server's next start.
+    private const string DATABASE_EXPORT = "Database export/characters.ravendbdump";
     private const string README = "What is in this backup.txt";
 
     // Daily and before-update backups pile up; the newest few of each are enough.
@@ -61,7 +66,7 @@ internal static class ServerBackup {
     // app window's browser data, no longer used.
     private static readonly HashSet<string> s_skippedAppFolders = new(StringComparer.OrdinalIgnoreCase) {
         "Server", "Game files", "Pending", "Logs", "Aurorium", "Import backups", "Source", "Source.previous", "Source-2",
-        "Source-2.previous", "Build", "AppWindow",
+        "Source-2.previous", "Build", "AppWindow", KeptVersion.FOLDER,
     };
 
     // Programs, archives, logs and the leftovers of a copy or save cut short (Imlight.exe.old is a whole old app).
@@ -124,13 +129,37 @@ internal static class ServerBackup {
     internal static string Make(string installFolder, string kind) {
         var server = InstalledCommands.ServerFolder(installFolder);
         var database = InstalledCommands.DatabaseFolder(installFolder);
-        var withDatabase = database is not null && Directory.Exists(database) && !InstalledCommands.IsServerRunning(installFolder);
-        return MakeCore(installFolder, kind, server, database, withDatabase, Folder(installFolder), Environment.ProcessorCount);
+        var running = InstalledCommands.IsServerRunning(installFolder);
+        var withDatabase = database is not null && Directory.Exists(database) && !running;
+        var folder = Folder(installFolder);
+        // The server is running: it is asked for an export of every account and character instead.
+        string? export = null;
+        string? whyNoExport = null;
+        if (running && database is not null) {
+            export = LiveCharacters.TryExport(installFolder, folder, out whyNoExport);
+            if (export is null) {
+                AppLogs.Error($"The backup ({kind}) is made without the characters: {whyNoExport}", null, kind: AppLogs.BACKUP_AND_GO_BACK);
+            }
+        }
+
+        try {
+            return MakeWith(installFolder, kind, server, database, withDatabase, folder, Environment.ProcessorCount, export, whyNoExport);
+        }
+        finally {
+            if (export is not null) {
+                LiveCharacters.TryDelete(export);
+            }
+        }
     }
 
-    private static string MakeCore(string installFolder, string kind, string server, string? database, bool withDatabase, string folder, int workers) {
+    private static string MakeCore(string installFolder, string kind, string server, string? database, bool withDatabase, string folder, int workers)
+        => MakeWith(installFolder, kind, server, database, withDatabase, folder, workers, null, null);
+
+    private static string MakeWith(string installFolder, string kind, string server, string? database, bool withDatabase, string folder,
+        int workers, string? export, string? whyNoExport) {
         Directory.CreateDirectory(folder);
-        var name = $"Ahziael backup {DateTime.Now:yyyy-MM-dd HH-mm-ss} - {kind}{(withDatabase ? "" : " (no characters)")}.zip";
+        var hasCharacters = withDatabase || export is not null;
+        var name = $"Ahziael backup {DateTime.Now:yyyy-MM-dd HH-mm-ss} - {kind}{(hasCharacters ? "" : " (no characters)")}.zip";
         var target = Path.Combine(folder, name);
         var temp = target + ".part";
         var counts = new Dictionary<string, int>();
@@ -199,6 +228,9 @@ internal static class ServerBackup {
                         InstallProgress.BackupChecked();
                     }
                 }
+                else if (export is not null) {
+                    Add(export, DATABASE_EXPORT, "Database");
+                }
 
                 using var readme = new StreamWriter(zip.CreateEntry(README).Open(), Encoding.UTF8);
                 readme.Write(
@@ -207,7 +239,10 @@ internal static class ServerBackup {
                     $"Server\\   {counts.GetValueOrDefault("Server")} files: Imlight.ini, customs, areas, cheats, drop tables, Crown Shop, events, codes.\r\n" +
                     (withDatabase
                         ? $"Database\\ {counts.GetValueOrDefault("Database")} files: every account and character.\r\n"
-                        : "Database\\ not in this one: the server was running. Backups made while it is stopped have the characters.\r\n") +
+                        : counts.ContainsKey("Database")
+                            ? "Database export\\ every account and character, saved by the running server.\r\n"
+                            : $"Database\\ not in this one: the server was running and could not hand them over ({whyNoExport ?? "no reason given"}). " +
+                              "Backups made while it is stopped have the characters.\r\n") +
                     "\r\nTo bring it back: in Ahziael go to Server > Ahziael > Backups and click Restore beside it.\r\n" +
                     "A new install of Ahziael also offers the newest backup.\r\n");
             }
@@ -249,8 +284,11 @@ internal static class ServerBackup {
         using var zip = ZipFile.OpenRead(backup);
         // The characters come back whole: what is in the database folder now is replaced, not mixed with the backup.
         // The old one is moved aside first and only deleted once everything came back.
+        // A backup made while the server ran holds an export instead: the server reads it into an empty database at its
+        // next start (CharacterExport in the server's code), before anyone can log in.
+        var export = zip.GetEntry(DATABASE_EXPORT);
         string? setAside = null;
-        if (zip.Entries.Any(e => e.FullName.StartsWith(DATABASE_PART, StringComparison.Ordinal)) && Directory.Exists(database)) {
+        if ((export is not null || zip.Entries.Any(e => e.FullName.StartsWith(DATABASE_PART, StringComparison.Ordinal))) && Directory.Exists(database)) {
             setAside = database.TrimEnd(Path.DirectorySeparatorChar) + $" (before restore {DateTime.Now:yyyy-MM-dd HH-mm-ss})";
             Directory.Move(database, setAside);
         }
@@ -258,6 +296,13 @@ internal static class ServerBackup {
         try {
             foreach (var entry in zip.Entries) {
                 if (entry.FullName.EndsWith('/')) {
+                    continue;
+                }
+
+                if (entry == export) {
+                    entry.ExtractToFile(Path.Combine(server, LiveCharacters.IMPORT_FILE), overwrite: true);
+                    restored++;
+
                     continue;
                 }
 
@@ -329,7 +374,7 @@ internal static class ServerBackup {
     private static void Prune(string installFolder) => PruneFolder(Folder(installFolder));
 
     private static void PruneFolder(string folder) {
-        foreach (var kind in new[] { DAILY, BEFORE_UPDATE, BEFORE_RESTORE }) {
+        foreach (var kind in new[] { DAILY, BEFORE_UPDATE, BEFORE_RESTORE, BEFORE_GO_BACK }) {
             foreach (var old in ListFolder(folder).Where(b => b.Kind == kind).Skip(KEEP_AUTOMATIC)) {
                 TryDelete(old.Path);
             }
