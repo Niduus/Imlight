@@ -51,6 +51,10 @@ internal static class QuestScanPace {
         }
     }
 
+    /// <summary>The time since <paramref name="start"/> (Stopwatch.GetTimestamp) goes on the lag meter as a quest look.</summary>
+    internal static void Took(Imlight.CoreLib.WizardData.Models.Player.Wizard wizard, string place, long start)
+        => Imlight.CoreLib.Shared.Resources.LagMeter.NoteQuestLook(wizard, place, System.Diagnostics.Stopwatch.GetTimestamp() - start);
+
     /// <summary>Whether the object stands near the wizard (on the ground, height left out).</summary>
     internal static bool IsNear(CoreObject player, CoreObject self) {
         if (player is null || self is null) {

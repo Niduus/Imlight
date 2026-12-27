@@ -1,6 +1,7 @@
 /*
  * Imlight
  * Copyright (C) 2025 Revive101
+ * Copyright (C) 2026 Niduus
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Affero General Public License as published by
@@ -36,6 +37,9 @@ namespace Imlight.CoreLib.Game.Zone.Supervisors;
 /// </summary>
 /// <param name="zone">The zone that this supervisor is responsible for.</param>
 internal abstract class ZoneEntitySupervisor(Core.Zone zone) : ReceiveProtocolDispatcher, IWithTimers {
+
+    // Its work counts for its zone on the lag meter (LagMeter).
+    protected override string LagPlace => Zone?.ZonePath;
 
     protected const uint OBJECT_CREATION_TIMEOUT_IN_MS = 5000;
     private const string EntityLoadTimeoutKey = "entity-load-timeout";

@@ -1031,8 +1031,11 @@ internal sealed partial class RenderComponent(ZoneEntity entity) : ZoneEntityCom
         }
 
         _questCheckedAt[player] = now;
+        var start = System.Diagnostics.Stopwatch.GetTimestamp();
         // A copy hidden for another copy (not quest-only) comes back once no step names the other.
-        if (IsQuestOnly ? QuestCallsFor(wizard) : !IsHiddenCopyFor(wizard) && !IdleStepCopy(wizard)) {
+        var calls = IsQuestOnly ? QuestCallsFor(wizard) : !IsHiddenCopyFor(wizard) && !IdleStepCopy(wizard);
+        QuestScanPace.Took(wizard, Entity.Zone?.ZonePath, start);
+        if (calls) {
             Reveal(player, wizard);
         }
     }
@@ -1048,9 +1051,12 @@ internal sealed partial class RenderComponent(ZoneEntity entity) : ZoneEntityCom
 
         _questCheckedAt[player] = now;
         var requirements = Entity.Info?.m_spawnRequirements;
-        if (wizard is null || requirements is null || !IsEnabled
-            || !RequirementDispatcher.EvaluateRequirements(requirements,
-                new ZoneRequirementContext(requirements, player, null, wizard, Entity.ZoneRef))) {
+        var start = System.Diagnostics.Stopwatch.GetTimestamp();
+        var met = wizard is not null && requirements is not null && IsEnabled
+                  && RequirementDispatcher.EvaluateRequirements(requirements,
+                      new ZoneRequirementContext(requirements, player, null, wizard, Entity.ZoneRef));
+        QuestScanPace.Took(wizard, Entity.Zone?.ZonePath, start);
+        if (!met) {
             return;
         }
 
@@ -1146,8 +1152,11 @@ internal sealed partial class RenderComponent(ZoneEntity entity) : ZoneEntityCom
         }
 
         _formCheckedAt[player] = now;
+        var start = System.Diagnostics.Stopwatch.GetTimestamp();
         var idleCopy = IdleStepCopy(wizard);
-        if (!_playersWithRequirementsMet.ContainsKey(wizard) || !(IsQuestOnly && AnotherFormIsCalled(wizard) || idleCopy)) {
+        var stepBack = _playersWithRequirementsMet.ContainsKey(wizard) && (IsQuestOnly && AnotherFormIsCalled(wizard) || idleCopy);
+        QuestScanPace.Took(wizard, Entity.Zone?.ZonePath, start);
+        if (!stepBack) {
             return;
         }
 

@@ -393,7 +393,9 @@ internal sealed class InteractPersonaGoalComponent(ZoneEntity entity)
         }
 
         _lastWizBangUpdate[playerId] = now;
+        var start = System.Diagnostics.Stopwatch.GetTimestamp();
         var state = GetOrUpdatePlayerState(playerWizard, forceUpdate: true);
+        QuestScanPace.Took(playerWizard, Entity.Zone?.ZonePath, start);
         WizBang = state.HasActiveGoal ? WizBangs.CompleteQuestGoal : WizBangs.None;
     }
 

@@ -111,6 +111,9 @@ public partial class Zone : ReceiveProtocolDispatcher, IWithTimers {
     /// </summary>
     public string ZonePath { get; init; }
 
+    // Its work counts for its own place on the lag meter (LagMeter).
+    protected override string LagPlace => ZonePath;
+
     /// <summary>
     /// The pretty name of the zone, as displayed in the game client.
     /// If the zone data is not loaded, this will be the same as <see cref="ZonePath"/>.

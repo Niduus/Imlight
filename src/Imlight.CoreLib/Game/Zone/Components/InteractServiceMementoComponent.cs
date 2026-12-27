@@ -731,7 +731,9 @@ internal sealed class InteractServiceMementoComponent(ZoneEntity entity)
         for (int i = 0; i < result.PlayerActors.Length; i++) {
             var wizard = result.Wizards[i];
             if (wizard != null) {
+                var start = System.Diagnostics.Stopwatch.GetTimestamp();
                 SendWizBang(result.PlayerActors[i], wizard);
+                QuestScanPace.Took(wizard, Entity.Zone?.ZonePath, start);
                 SendOptionsOnArrival(result.PlayerActors[i], wizard);
 
                 continue;
