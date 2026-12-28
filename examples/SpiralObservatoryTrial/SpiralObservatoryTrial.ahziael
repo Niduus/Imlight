@@ -1,0 +1,54 @@
+{
+  "Format": "Ahziael customs",
+  "FormatVersion": 1,
+  "MadeWith": "Ahziael example customs",
+  "Note": "Disabled private area variant, not an original client map. Review only; test in an isolated server.",
+  "Items": [
+    {
+      "Kind": "area",
+      "Key": "Lemuria-Interiors-LM_Z00_I08_HallofHeroesInner@SpiralObservatoryTrial",
+      "Name": "Spiral Observatory Trial",
+      "Data": {
+        "Zone": "Lemuria/Interiors/LM_Z00_I08_HallofHeroesInner",
+        "Variant": "SpiralObservatoryTrial",
+        "Enabled": false,
+        "Notes": "Original challenge variant, uses an existing arena and existing creature visuals; Stallion starts with two selected opponents and no reinforcements. Disabled until an isolated test.",
+        "Objects": [
+          {
+            "Name": "SpiralObservatoryTrial_Circle",
+            "TemplateID": 560,
+            "X": 12.22245,
+            "Y": 733.0845,
+            "Z": 6.200073,
+            "Yaw": 3.094485,
+            "CombatSigil": {
+              "SigilType": "CombatSigil8Actor",
+              "Radius": 1200
+            }
+          }
+        ],
+        "Remove": [
+          1530703,
+          1530714,
+          1530712,
+          1530707,
+          1530545,
+          1530504,
+          1530719
+        ],
+        "Encounters": [
+          {
+            "Boss": 1530633,
+            "Minions": [
+              1530703,
+              1530545
+            ],
+            "MinionCount": 2,
+            "JoinRadius": 0,
+            "Reinforcements": false
+          }
+        ]
+      }
+    }
+  ]
+}
