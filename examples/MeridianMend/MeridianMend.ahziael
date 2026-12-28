@@ -1,0 +1,38 @@
+{
+  "Format": "Ahziael customs",
+  "FormatVersion": 1,
+  "MadeWith": "Ahziael example customs",
+  "Note": "Private test only: import does not grant gear or cards. Existing client presentation is reused.",
+  "Items": [
+    {
+      "Kind": "customcard",
+      "Key": "9150501",
+      "Name": "Meridian Mend",
+      "Data": {
+        "Id": 9150501,
+        "Name": "Meridian Mend",
+        "ShownAs": 74836240,
+        "School": "Life",
+        "Pips": 2,
+        "Accuracy": 90,
+        "Effects": [
+          { "Type": "Heal", "Amount": 160, "School": "Life", "Target": "Self", "Rounds": 0 }
+        ]
+      }
+    },
+    {
+      "Kind": "customgear",
+      "Key": "9150502",
+      "Name": "Observatory Lens",
+      "Data": {
+        "Id": 9150502,
+        "Name": "Observatory Lens",
+        "Slot": "Amulet",
+        "Look": 0,
+        "Stats": [],
+        "Cards": [9150501],
+        "Spells": []
+      }
+    }
+  ]
+}
