@@ -46,16 +46,6 @@ internal static class GameClient {
     private const int LOG_MAX_LINES = 1500;
     private const int LOG_MAX_LINE_CHARS = 500;
 
-    /// <summary>
-    /// Domains of the live game. Connecting to any of them, or to an address they resolve to, is refused.
-    /// </summary>
-    private static readonly string[] LIVE_DOMAINS = ["wizard101.com", "kingsisle.com", "gameforge.com"];
-
-    private static readonly string[] LIVE_HOSTS = [
-        "login.us.wizard101.com", "patch.us.wizard101.com", "www.wizard101.com", "wizard101.com",
-        "login.eu.wizard101.com", "patch.eu.wizard101.com",
-    ];
-
     internal static string? ClientExe(string installFolder) {
         var info = InstallInfo.Load(installFolder);
         // A downloaded copy (Aurorium's) has the game program but can't run it: the game stops at "Base Messages".
@@ -104,28 +94,8 @@ internal static class GameClient {
         return Imlight.RemoteAdmin.RemoteAdminWire.DEFAULT_PORT;
     }
 
-    /// <summary>
-    /// True when the host is the live game: one of its domains, or an address one of its servers uses.
-    /// </summary>
-    internal static async Task<bool> IsLiveRealmAsync(string host) {
-        var name = host.Trim().TrimEnd('.').ToLowerInvariant();
-        if (LIVE_DOMAINS.Any(d => name == d || name.EndsWith("." + d, StringComparison.Ordinal))) {
-            return true;
-        }
-
-        var addresses = await ResolveAsync(name);
-        if (addresses.Length == 0 || addresses.All(IsPrivate)) {
-            return false;
-        }
-
-        foreach (var live in LIVE_HOSTS) {
-            if ((await ResolveAsync(live)).Any(addresses.Contains)) {
-                return true;
-            }
-        }
-
-        return false;
-    }
+    /// <summary>True when the host is the live game (see <see cref="HostCheck"/>).</summary>
+    internal static Task<bool> IsLiveRealmAsync(string host) => HostCheck.MatchesAsync(host);
 
     private static async Task<IPAddress[]> ResolveAsync(string host) {
         if (IPAddress.TryParse(host, out var address)) {
@@ -138,22 +108,6 @@ internal static class GameClient {
         catch (Exception ex) when (ex is SocketException or TimeoutException or ArgumentException) {
             return [];
         }
-    }
-
-    private static bool IsPrivate(IPAddress address) {
-        if (IPAddress.IsLoopback(address)) {
-            return true;
-        }
-
-        if (address.IsIPv4MappedToIPv6) {
-            address = address.MapToIPv4();
-        }
-
-        var b = address.GetAddressBytes();
-
-        return address.AddressFamily == AddressFamily.InterNetwork
-            ? b[0] == 10 || (b[0] == 172 && b[1] is >= 16 and <= 31) || (b[0] == 192 && b[1] == 168) || (b[0] == 100 && b[1] is >= 64 and <= 127)
-            : address.IsIPv6LinkLocal || address.IsIPv6SiteLocal || address.IsIPv6UniqueLocal;
     }
 
     // ---------------------------------------------------------------------

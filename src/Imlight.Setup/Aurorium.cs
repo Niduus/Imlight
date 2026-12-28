@@ -222,7 +222,7 @@ internal static partial class Aurorium {
                 "fetch_interval = 28800",
                 "",
                 "[patch]",
-                "host = \"patch.us.wizard101.com\"",
+                $"host = \"{HostCheck.PrimaryServer()}\"",
                 "port = \"12500\"",
                 "",
                 "[database]",
