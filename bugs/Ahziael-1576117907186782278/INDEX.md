@@ -18,4 +18,4 @@ A post drops off this list when its tag is removed.
 | [1580279348186062868](1580279348186062868/post.md) | dormitories | ANON1 | 2026-12-09 | 4 | 2 | open | [Niduus/Imlight#1794](https://github.com/Niduus/Imlight/issues/1794) |
 | [1580398595910144081](1580398595910144081/post.md) | Aquila tepeort bugs | ANON1 | 2026-12-10 | 4 | 3 | open | [Niduus/Imlight#1792](https://github.com/Niduus/Imlight/issues/1792) |
 | [1580976329778536478](1580976329778536478/post.md) | Bazaar Sell | ANON1 | 2026-12-11 | 7 | 2 | open | [Niduus/Imlight#1797](https://github.com/Niduus/Imlight/issues/1797) |
-| [1582570334966648832](1582570334966648832/post.md) | Reagents disappearing between zones | ANON1 | 2026-12-16 | 0 | 0 | open | [Niduus/Imlight#1815](https://github.com/Niduus/Imlight/issues/1815) |
+| [1582570334966648832](1582570334966648832/post.md) | Reagents disappearing between zones | ANON1 | 2026-12-16 | 1 | 0 | open | [Niduus/Imlight#1815](https://github.com/Niduus/Imlight/issues/1815) |
