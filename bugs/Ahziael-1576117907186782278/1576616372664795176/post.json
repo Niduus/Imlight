@@ -20,9 +20,9 @@
     "url": "https://github.com/Niduus/Imlight/issues/1787",
     "state": "open"
   },
-  "archived": false,
+  "archived": true,
   "locked": false,
-  "syncedAt": "2026-12-09T01:02:31.036Z",
+  "syncedAt": "2026-12-29T16:18:00.773Z",
   "messages": [
     {
       "id": "1576616372664795176",
@@ -41,7 +41,7 @@
           "size": 1089434,
           "isImage": true,
           "file": "1576616372664795176-1.jpg",
-          "pushed": false
+          "pushed": true
         },
         {
           "id": "1576616373386481719",
@@ -50,7 +50,7 @@
           "size": 935703,
           "isImage": true,
           "file": "1576616372664795176-2.jpg",
-          "pushed": false
+          "pushed": true
         },
         {
           "id": "1576616373747195964",
@@ -59,7 +59,7 @@
           "size": 1083335,
           "isImage": true,
           "file": "1576616372664795176-3.jpg",
-          "pushed": false
+          "pushed": true
         }
       ]
     },

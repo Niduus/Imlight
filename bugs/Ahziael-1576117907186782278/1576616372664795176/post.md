@@ -5,10 +5,10 @@
 - Started by: ANON1
 - Created: 2026-11-29T15:10:35.359Z
 - Tags: Not Fixed, Interactable
-- Status: open
+- Status: closed
 - Messages: 2, attachments: 3
 - GitHub issue: https://github.com/Niduus/Imlight/issues/1787
-- Saved: 2026-12-09T01:02:31.036Z
+- Saved: 2026-12-29T16:18:00.773Z
 
 ## Opening post
 **ANON1** · 2026-11-29T15:10:35.359Z · edited 2026-11-29T15:12:20.015Z
