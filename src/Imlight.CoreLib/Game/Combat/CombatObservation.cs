@@ -173,7 +173,7 @@ internal sealed class CombatObservation {
         children=[];
         if(e is null||e.m_chancePerTarget!=0)return TreeKind.Unsupported;
         if(e.GetType()==typeof(SpellEffect))
-            return Supported.Contains(e.m_effectType)&&e.m_actNum>=0&&e.m_effectTarget is not (kEffectTarget.kGlobal or kEffectTarget.kSpell or kEffectTarget.kSpecificSpells)
+            return (Supported.Contains(e.m_effectType)||e.m_effectType==kSpellEffects.kDamagePerTotalPipPower)&&e.m_actNum>=0&&e.m_effectTarget is not (kEffectTarget.kGlobal or kEffectTarget.kSpell or kEffectTarget.kSpecificSpells)
                 ?TreeKind.Leaf:TreeKind.Unsupported;
         if(e.GetType()==typeof(RandomSpellEffect)&&e is RandomSpellEffect random)children=random.m_effectList?.ToArray()??[];
         else if(e.GetType()==typeof(VariableSpellEffect)&&e is VariableSpellEffect variable)children=variable.m_effectList?.ToArray()??[];

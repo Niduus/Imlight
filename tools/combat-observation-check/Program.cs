@@ -98,6 +98,20 @@ Check(frames.GetArrayLength() == 2 && frames[0].GetProperty("phase").GetString()
       "exact leaf pip delta and final caster cost");
 Check(Finish(obs, fixture.Wire) is null, "complete receipt cannot be emitted twice");
 
+var perPipDamage = Leaf(kSpellEffects.kDamagePerTotalPipPower, 80, 0);
+var removePips = Leaf(kSpellEffects.kModifyPips, -3, 1);
+fixture = Fixture(perPipDamage, removePips);
+obs = Begin(fixture.Action);
+Check(obs is not null, "Mana Burn authored damage-per-pip followed by removal admitted");
+Before(obs, perPipDamage, 0); After(obs);
+Before(obs, removePips, 1); fixture.Target.m_pipCount.m_genericPips = 0; After(obs);
+frames = Parse(Finish(obs, fixture.Wire)).GetProperty("effects");
+Check(frames.GetArrayLength()==3 && frames[0].GetProperty("kind").GetString()=="kDamagePerTotalPipPower"
+    && frames[0].GetProperty("participants").GetArrayLength()==0
+    && frames[1].GetProperty("kind").GetString()=="kModifyPips"
+    && PathOf(frames[1]).SequenceEqual([1]) && Pip(frames[1].GetProperty("participants")[0],"after",0)==0,
+    "Mana Burn retains actual pip-loss stage and damage-before-loss order");
+
 var damage = Leaf(kSpellEffects.kDamage);
 fixture = Fixture(damage);
 var ward1 = Leaf(kSpellEffects.kModifyIncomingDamage, -70);
