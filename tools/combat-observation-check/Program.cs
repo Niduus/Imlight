@@ -112,6 +112,33 @@ Check(frames.GetArrayLength()==3 && frames[0].GetProperty("kind").GetString()=="
     && PathOf(frames[1]).SequenceEqual([1]) && Pip(frames[1].GetProperty("participants")[0],"after",0)==0,
     "Mana Burn retains actual pip-loss stage and damage-before-loss order");
 
+foreach(var timeKind in new[]{kSpellEffects.kDamageOverTime,kSpellEffects.kHealOverTime,kSpellEffects.kDeferredDamage}){
+    var initialHit=Leaf(kSpellEffects.kDamage,200,0);
+    var duration=Leaf(timeKind,500,2);
+    duration.m_numRounds=3;
+    fixture=Fixture(initialHit,duration);obs=Begin(fixture.Action);
+    Check(obs is not null,timeKind+" exact duration leaf admitted");
+    Before(obs,initialHit,0);After(obs);Before(obs,duration,1);
+    // The real applicator inserts a distinct effect per target; fixture emulates that
+    // state transition, not the game's damage math or future rounds.
+    fixture.Target.m_hangingEffects.Add(duration with{m_paramPerRound=167});
+    After(obs);frames=Parse(Finish(obs,fixture.Wire)).GetProperty("effects");
+    var added=frames[1].GetProperty("participants")[0].GetProperty("after").GetProperty("hanging")[0];
+    Check(frames[1].GetProperty("act").GetInt32()==2&&PathOf(frames[1]).SequenceEqual([1])&&
+        added.GetProperty("kind").GetString()==timeKind.ToString()&&added.GetProperty("rounds").GetInt32()==3&&
+        added.GetProperty("instance").GetUInt64()>0,
+        timeKind+" uses exact added instance and authored act; no future tick claim");
+}
+foreach(var hitKind in new[]{kSpellEffects.kStealHealth,kSpellEffects.kDivideDamage}){
+    var hit=Leaf(hitKind,100,0);
+    fixture=Fixture(hit);var used=Leaf(kSpellEffects.kModifyIncomingDamage,-50);
+    fixture.Target.m_hangingEffects.Add(used);obs=Begin(fixture.Action);
+    Before(obs,hit,0);fixture.Target.m_hangingEffects.Clear();After(obs);
+    frames=Parse(Finish(obs,fixture.Wire)).GetProperty("effects");
+    Check(frames[0].GetProperty("kind").GetString()==hitKind.ToString()&&
+        frames[0].GetProperty("participants")[0].GetProperty("after").GetProperty("hanging").GetArrayLength()==0,
+        hitKind+" actual incoming ring removal retained without guessing damage");
+}
 var damage = Leaf(kSpellEffects.kDamage);
 fixture = Fixture(damage);
 var ward1 = Leaf(kSpellEffects.kModifyIncomingDamage, -70);
