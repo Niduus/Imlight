@@ -1520,7 +1520,13 @@ public partial class CombatResolver(Duel duel, CombatDuelSubCircle[] actorSubCir
     private float HandleSuccessfulAction(QueuedCombatAction action, CombatActionListObj combatActionList, bool alreadyPaid = false) {
         var cinematicTime = 0.0f;
         var combatAction = InitializeCombatAction(action);
-        var spellWorthCasting = CombatActionResolver.ProcessedQueuedCombatAction(action, ref combatAction, ref cinematicTime, out var notes);
+        var observation = CombatObservation.TryBegin(action, _duel.m_duelID.Full, (int)_duel.m_roundNum,
+            combatActionList.m_actionList.Count, alreadyPaid);
+        bool spellWorthCasting;
+        string notes;
+        using (CombatObservation.Activate(observation)) {
+            spellWorthCasting = CombatActionResolver.ProcessedQueuedCombatAction(action, ref combatAction, ref cinematicTime, out notes);
+        }
 
         LogCombatAction(action, combatAction, spellWorthCasting, notes);
 
@@ -1539,6 +1545,7 @@ public partial class CombatResolver(Duel duel, CombatDuelSubCircle[] actorSubCir
         if (!alreadyPaid) {
             DoSpellCastConsequences(action.SpellCaster, combatAction);
         }
+        observation?.Finish(combatAction, notes);
 
         var animation = GetActionCinematicTime(action);
         if ((string) action.SpellTemplate?.m_name is { Length: > 0 } spellName) {

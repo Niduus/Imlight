@@ -152,13 +152,16 @@ internal static class CombatActionResolver {
         var standingBefore = action.SpellCaster?._duelActor?.ActiveSubCircles
             .Where(c => c is { Occupied: true, IsAlive: true } && c.OccupiedTeam != action.SpellCaster.OccupiedTeam).ToList() ?? [];
 
+        var observationIndex = 0;
         foreach (var spellEffect in topEffects) {
             // A broken effect must not take the rest of the spell (or the round) with it: exceptions in the duel's
             // actor vanish, and the round then never plays.
             try {
+                using var observationRoot = CombatObservation.EnterRoot(observationIndex++);
                 Resolve(spellEffect, cast, action.SelectedTarget, null);
             }
             catch (Exception e) {
+                CombatObservation.InvalidateCurrent();
                 cast.Notes.Add($"{spellEffect.GetType().Name} {spellEffect.m_effectType} failed");
                 Logger.Error("Spell {0} ({1}): effect {2} {3} failed: {4}",
                     Logger.Args(cast.TemplateId, (string) action.SpellTemplate.m_name, spellEffect.GetType().Name,
@@ -233,7 +236,10 @@ internal static class CombatActionResolver {
                     return;
                 }
 
-                Resolve(ChooseRandomEffect(random, cast.Stack), cast, selected, only);
+                var randomChoice = ChooseRandomEffect(random, cast.Stack);
+                using (CombatObservation.EnterChosenChild()) {
+                    Resolve(randomChoice, cast, selected, only);
+                }
                 return;
             case VariableSpellEffect variable:
                 if (variable.m_effectList is not { Count: > 0 }) {
@@ -241,7 +247,10 @@ internal static class CombatActionResolver {
                     return;
                 }
 
-                Resolve(ChooseVariableEffect(variable, cast.CombatAction.m_xPipCost, cast.Stack), cast, selected, only);
+                var variableChoice = ChooseVariableEffect(variable, cast.CombatAction.m_xPipCost, cast.Stack);
+                using (CombatObservation.EnterChosenChild()) {
+                    Resolve(variableChoice, cast, selected, only);
+                }
                 return;
             case ConditionalSpellEffect conditional:
                 ResolveConditional(conditional, cast, selected, only);
@@ -282,14 +291,18 @@ internal static class CombatActionResolver {
         // An effect list applies every effect in it. It used to apply one of them, picked by the pips paid (so 0 for
         // most spells): Age of Reckoning's critical, half of Arch Master and many more were lost.
         if (effect is EffectListSpellEffect list) {
+            var childIndex=0;
             foreach (var inner in list.m_effectList ?? []) {
+                using var observationChild = CombatObservation.EnterChild(childIndex++);
                 Resolve(inner, cast, selected, only);
             }
 
             return;
         }
 
+        CombatObservation.ObserveBeforeLeaf(effect);
         ApplyPlain(effect, cast, selected, only);
+        CombatObservation.ObserveAfterLeaf();
     }
 
     /// <summary>
@@ -342,6 +355,8 @@ internal static class CombatActionResolver {
                 continue;
             }
 
+            using var observationChild = CombatObservation.Active
+                ? CombatObservation.EnterChild(conditional.m_elements.IndexOf(element)) : null;
             Resolve(element.m_pEffect, cast, target, IsGroupTarget(conditional.m_effectTarget) ? target : only);
         }
     }
@@ -365,7 +380,10 @@ internal static class CombatActionResolver {
             return;
         }
 
-        Resolve(lists[Math.Clamp(standing, 1, lists.Count) - 1], cast, selected, only);
+        var chosen = lists[Math.Clamp(standing, 1, lists.Count) - 1];
+        using var observationChild = CombatObservation.Active
+            ? CombatObservation.EnterChild(targetCount.m_effectLists.IndexOf(chosen)) : null;
+        Resolve(chosen, cast, selected, only);
     }
 
     private static bool IsGroupTarget(kEffectTarget target) => target is kEffectTarget.kEnemyTeam
@@ -520,6 +538,7 @@ internal static class CombatActionResolver {
         var chosenEffect = randomSpellEffect.m_effectList[randomEffectIndex];
 
         effectStack.PushRandomEffectChoice(randomEffectIndex);
+        CombatObservation.ChosenIndex(randomEffectIndex);
 
         return chosenEffect;
     }
@@ -540,7 +559,9 @@ internal static class CombatActionResolver {
         }
 
         // Tell the client which tier resolved; it re-simulates the spell.
-        effectStack.PushRandomEffectChoice(effects.IndexOf(chosenEffect));
+        var index = effects.IndexOf(chosenEffect);
+        effectStack.PushRandomEffectChoice(index);
+        CombatObservation.ChosenIndex(index);
 
         return chosenEffect;
     }

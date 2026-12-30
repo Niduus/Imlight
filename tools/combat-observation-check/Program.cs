@@ -1,0 +1,203 @@
+using System.Diagnostics;
+using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Text.Json;
+using Imcodec.IO;
+using Imcodec.ObjectProperty.TypeCache;
+using Imlight.CoreLib.Game.Combat;
+
+// Run twice, in fresh processes: dotnet run --project tools/combat-observation-check
+// and dotnet run --project tools/combat-observation-check -- --disabled.
+// Real CoreLib/Imcodec fixture objects; no listener, server, game data, account or log needed.
+// State transitions are controlled test inputs. We test the observation contract, not damage math.
+var disabled = args is ["--disabled"];
+if (args.Length != 0 && !disabled) throw new ArgumentException("Expected no arguments or --disabled.");
+Environment.SetEnvironmentVariable("IMLIGHT_BMOBS1", disabled ? null : "1");
+
+const BindingFlags Members = BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance | BindingFlags.Static;
+var assembly = typeof(Imlight.CoreLib.Game.Combat.CombatResolver).Assembly;
+var observer = assembly.GetType("Imlight.CoreLib.Game.Combat.CombatObservation", true);
+var resolver = assembly.GetType("Imlight.CoreLib.Game.Combat.CombatActionResolver", true);
+var duelType = assembly.GetType("Imlight.CoreLib.Game.Zone.Components.CombatDuelComponent", true);
+var circleType = typeof(CombatDuelSubCircle);
+int checks = 0;
+void Check(bool ok, string label) {
+    if (!ok) throw new InvalidOperationException("FAIL " + label);
+    Console.WriteLine("PASS " + label); checks++;
+}
+object Call(string name, object instance, params object[] values) =>
+    observer.GetMethod(name, Members).Invoke(instance, values);
+void Set(System.Type type, object instance, string name, object value) =>
+    type.GetProperty(name, Members).SetValue(instance, value);
+SpellEffect Leaf(kSpellEffects kind = kSpellEffects.kModifyPips, int amount = -1, int act = 0) => new() {
+    m_effectType = kind, m_effectParam = amount, m_spellTemplateID = 12345,
+    m_disposition = kHangingDisposition.kBeneficial, m_sDamageType = new ByteString("Storm"), m_actNum = act,
+};
+(QueuedCombatAction Action, CombatAction Wire, CombatParticipant Caster, CombatParticipant Target) Fixture(params SpellEffect[] effects) {
+    var duel = RuntimeHelpers.GetUninitializedObject(duelType);
+    var circles = new CombatDuelSubCircle[2];
+    var participants = new CombatParticipant[2];
+    for (int i = 0; i < circles.Length; i++) {
+        var circle = (CombatDuelSubCircle)RuntimeHelpers.GetUninitializedObject(circleType);
+        Set(circleType, circle, "SlotIndex", i);
+        circleType.GetField("_duelActor", Members).SetValue(circle, duel);
+        Set(circleType, circle, "ParticipantObject", new CoreObject());
+        var participant = new CombatParticipant {
+            m_pipCount = new PipCount { m_genericPips = 3, m_powerPips = 1 }, m_hangingEffects = [],
+        };
+        Set(circleType, circle, "CombatParticipant", participant);
+        participants[i] = participant; circles[i] = circle;
+    }
+    Set(duelType, duel, "SubCircles", circles);
+    var action = new QueuedCombatAction {
+        SpellCaster = circles[0], Spell = new Spell { m_templateID = 12345 },
+        SpellTemplate = new SpellTemplate { m_effects = [.. effects] },
+    };
+    return (action, new CombatAction { m_spellCaster = 0, m_spell = action.Spell }, participants[0], participants[1]);
+}
+object Begin(QueuedCombatAction action, bool paid = false) =>
+    Call("TryBegin", null, action, 1234UL, 7, 2, paid);
+string Finish(object observation, CombatAction action, string notes = "") =>
+    (string)Call("BuildReceipt", observation, action, notes);
+void Before(object observation, SpellEffect effect, params int[] path) =>
+    Call("BeforeEffect", observation, path, effect);
+void After(object observation) => Call("AfterEffect", observation);
+JsonElement Parse(string json) {
+    using var doc = JsonDocument.Parse(json);
+    return doc.RootElement.Clone();
+}
+int Pip(JsonElement delta, string when, int index) =>
+    delta.GetProperty(when).GetProperty("pips")[index].GetInt32();
+int[] PathOf(JsonElement effect) =>
+    effect.GetProperty("path").EnumerateArray().Select(p => p.GetInt32()).ToArray();
+
+var leaf = Leaf();
+var fixture = Fixture(leaf);
+var obs = Begin(fixture.Action);
+if (disabled) {
+    Check(obs is null, "default disabled: no observer created");
+    return;
+}
+Check(obs is not null, "explicitly enabled: supported cast admitted");
+Before(obs, leaf, 0);
+fixture.Target.m_pipCount.m_genericPips = 2;
+After(obs);
+fixture.Caster.m_pipCount.m_genericPips = 1;
+var receipt = Parse(Finish(obs, fixture.Wire));
+using (var process = Process.GetCurrentProcess()) {
+    Check(receipt.GetProperty("processId").GetInt32() == process.Id &&
+        receipt.GetProperty("processStartUtcTicks").GetInt64() == process.StartTime.ToUniversalTime().Ticks,
+        "receipt bound to exact producing process");
+}
+var frames = receipt.GetProperty("effects");
+Check(frames.GetArrayLength() == 2 && frames[0].GetProperty("phase").GetString() == "effect" &&
+      PathOf(frames[0]).SequenceEqual([0]) && Pip(frames[0].GetProperty("participants")[0], "before", 0) == 3 &&
+      Pip(frames[0].GetProperty("participants")[0], "after", 0) == 2 &&
+      frames[1].GetProperty("phase").GetString() == "cast-end" &&
+      Pip(frames[1].GetProperty("participants")[0], "after", 0) == 1,
+      "exact leaf pip delta and final caster cost");
+Check(Finish(obs, fixture.Wire) is null, "complete receipt cannot be emitted twice");
+
+var damage = Leaf(kSpellEffects.kDamage);
+fixture = Fixture(damage);
+var ward1 = Leaf(kSpellEffects.kModifyIncomingDamage, -70);
+var ward2 = Leaf(kSpellEffects.kModifyIncomingDamage, -70);
+ward2.m_enchantmentSpellTemplateID = 86;
+fixture.Target.m_hangingEffects.Add(ward1); fixture.Target.m_hangingEffects.Add(ward2);
+obs = Begin(fixture.Action); Before(obs, damage, 0);
+fixture.Target.m_hangingEffects.RemoveAt(0); After(obs);
+var wardDelta = Parse(Finish(obs, fixture.Wire)).GetProperty("effects")[0].GetProperty("participants")[0];
+var wardsBefore = wardDelta.GetProperty("before").GetProperty("hanging");
+var wardsAfter = wardDelta.GetProperty("after").GetProperty("hanging");
+Check(wardsBefore[0].GetProperty("instance").GetUInt64() != wardsBefore[1].GetProperty("instance").GetUInt64() &&
+      wardsAfter[0].GetProperty("instance").GetUInt64() == wardsBefore[1].GetProperty("instance").GetUInt64() &&
+      wardsAfter[0].GetProperty("enchantment").GetUInt32() == 86,
+      "exact same-template ward instance removed; sibling retained");
+
+var a = Leaf(kSpellEffects.kModifyPips, -1, 2);
+var b = Leaf(kSpellEffects.kModifyPowerPips, -1, 5);
+var list = new EffectListSpellEffect { m_effectList = [a, b] };
+var random = new RandomSpellEffect { m_effectList = [list] };
+fixture = Fixture(random); obs = Begin(fixture.Action);
+using ((IDisposable)Call("Activate", null, obs)) {
+    using ((IDisposable)Call("EnterRoot", null, 0)) {
+        var stack = new CombatEffectStack();
+        var chosen = resolver.GetMethod("ChooseRandomEffect", Members).Invoke(null, [random, stack]);
+        Check(ReferenceEquals(chosen, list), "real random chooser selected authored list");
+        using ((IDisposable)Call("EnterChosenChild", null)) {
+            using ((IDisposable)Call("EnterChild", null, 0)) {
+                Call("ObserveBeforeLeaf", null, a); fixture.Target.m_pipCount.m_genericPips = 2; Call("ObserveAfterLeaf", null);
+            }
+            using ((IDisposable)Call("EnterChild", null, 1)) {
+                Call("ObserveBeforeLeaf", null, b); fixture.Target.m_pipCount.m_powerPips = 0; Call("ObserveAfterLeaf", null);
+            }
+        }
+    }
+}
+frames = Parse(Finish(obs, fixture.Wire)).GetProperty("effects");
+Check(frames.GetArrayLength() == 3 && PathOf(frames[0]).SequenceEqual([0, 0, 0]) &&
+      PathOf(frames[1]).SequenceEqual([0, 0, 1]) && frames[0].GetProperty("act").GetInt32() == 2 &&
+      frames[1].GetProperty("act").GetInt32() == 5 && Pip(frames[1].GetProperty("participants")[0], "after", 1) == 0,
+      "nested actual chooser/list paths, authored acts and exact observed pips");
+fixture = Fixture(random); obs = Begin(fixture.Action);
+Before(obs, b, 0, 0, 1); After(obs);
+Check(Finish(obs, fixture.Wire) is null, "skipped list child rejected");
+fixture = Fixture(random); obs = Begin(fixture.Action);
+Before(obs, b, 0, 0, 0); After(obs);
+Check(Finish(obs, fixture.Wire) is null, "wrong raw leaf identity rejected");
+
+a = Leaf(); a.m_pipNum = 1;
+b = Leaf(); b.m_pipNum = 3;
+var c = Leaf(); c.m_pipNum = 5;
+var variable = new VariableSpellEffect { m_effectList = [c, a, b] };
+fixture = Fixture(variable); obs = Begin(fixture.Action);
+using ((IDisposable)Call("Activate", null, obs)) {
+    using ((IDisposable)Call("EnterRoot", null, 0)) {
+        var chosen = resolver.GetMethod("ChooseVariableEffect", Members).Invoke(null, [variable, 4, new CombatEffectStack()]);
+        Check(ReferenceEquals(chosen, b), "real variable chooser selected affordable unordered tier");
+        using ((IDisposable)Call("EnterChosenChild", null)) {
+            Call("ObserveBeforeLeaf", null, b); fixture.Target.m_pipCount.m_genericPips = 1; Call("ObserveAfterLeaf", null);
+        }
+    }
+}
+frames = Parse(Finish(obs, fixture.Wire)).GetProperty("effects");
+Check(PathOf(frames[0]).SequenceEqual([0, 2]), "actual selected variable child index, not pip total");
+
+var conditional = new ConditionalSpellEffect {
+    m_effectTarget = kEffectTarget.kSelf, m_elements = [new ConditionalSpellElement { m_pEffect = a }, new ConditionalSpellElement { m_pEffect = b }],
+};
+fixture = Fixture(conditional); obs = Begin(fixture.Action);
+Before(obs, a, 0, 0); fixture.Caster.m_pipCount.m_genericPips = 2; After(obs);
+Check(PathOf(Parse(Finish(obs, fixture.Wire)).GetProperty("effects")[0]).SequenceEqual([0, 0]), "single-target conditional raw path");
+conditional.m_effectTarget = kEffectTarget.kFriendlyTeam;
+Check(Begin(Fixture(conditional).Action) is null, "repeated target conditional excluded");
+Check(Begin(Fixture(new RandomPerTargetSpellEffect { m_effectList = [a] }).Action) is null, "per-target random excluded");
+Check(Begin(Fixture(new RandomSpellEffect { m_effectList = [a, Leaf(kSpellEffects.kStun)] }).Action) is null,
+      "unsupported possible branch excluded");
+Check(Begin(Fixture(new EffectListSpellEffect { m_effectList = [a, a] }).Action) is null,
+      "duplicate child identity excluded");
+
+fixture = Fixture(damage);
+obs = Begin(fixture.Action); Before(obs, damage, 0);
+Call("Invalidate", obs); After(obs);
+Check(Finish(obs, fixture.Wire) is null, "failed effect suppresses receipt");
+fixture = Fixture(damage);
+obs = Begin(fixture.Action); fixture.Target.m_pipCount.m_genericPips = 1;
+Before(obs, damage, 0); After(obs);
+Check(Finish(obs, fixture.Wire) is null, "unobserved intervening mutation suppresses receipt");
+fixture.Action.ShownTemplateId = 999;
+Check(Begin(fixture.Action) is null && Begin(Fixture(damage).Action, true) is null, "alias and already-paid action excluded");
+
+fixture = Fixture(leaf); obs = Begin(fixture.Action);
+using ((IDisposable)Call("Activate", null, obs)) {
+    using ((IDisposable)Call("EnterRoot", null, 0)) {
+        using ((IDisposable)Call("Activate", null, (object)null)) {
+            Check(!(bool)observer.GetProperty("Active", Members).GetValue(null), "unsupported nested cast suspends outer observer");
+        }
+        Check((bool)observer.GetProperty("Active", Members).GetValue(null), "outer observer restored");
+        Call("ObserveBeforeLeaf", null, leaf); fixture.Target.m_pipCount.m_genericPips = 2; Call("ObserveAfterLeaf", null);
+    }
+}
+Check(Finish(obs, fixture.Wire) is not null && !(bool)observer.GetProperty("Active", Members).GetValue(null),
+      "outer cast and activation scope close correctly");
+Console.WriteLine(checks + " checks passed");
