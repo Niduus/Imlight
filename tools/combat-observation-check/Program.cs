@@ -139,6 +139,20 @@ foreach(var hitKind in new[]{kSpellEffects.kStealHealth,kSpellEffects.kDivideDam
         frames[0].GetProperty("participants")[0].GetProperty("after").GetProperty("hanging").GetArrayLength()==0,
         hitKind+" actual incoming ring removal retained without guessing damage");
 }
+var stun=Leaf(kSpellEffects.kStun,1,2);
+fixture=Fixture(stun);
+var oldBlock=Leaf(kSpellEffects.kStunBlock,1);
+fixture.Caster.m_hangingEffects.Add(oldBlock);obs=Begin(fixture.Action);
+Before(obs,stun,0);fixture.Caster.m_hangingEffects.Clear();fixture.Target.m_hangingEffects.Add(Leaf(kSpellEffects.kStunBlock,1));After(obs);
+frames=Parse(Finish(obs,fixture.Wire)).GetProperty("effects");
+Check(frames[0].GetProperty("participants").GetArrayLength()==2&&frames[0].GetProperty("kind").GetString()=="kStun",
+    "actual multi-target stun can consume and create distinct blocks on disjoint slots");
+fixture=Fixture(stun);fixture.Target.m_hangingEffects.Add(oldBlock);obs=Begin(fixture.Action);
+Before(obs,stun,0);fixture.Target.m_hangingEffects.Clear();fixture.Target.m_hangingEffects.Add(Leaf(kSpellEffects.kStunBlock,1));After(obs);
+Check(Finish(obs,fixture.Wire) is null,"same-slot stun block replacement is not asserted");
+var directBlock=Leaf(kSpellEffects.kStunBlock,1);
+fixture=Fixture(directBlock);obs=Begin(fixture.Action);Before(obs,directBlock,0);fixture.Target.m_hangingEffects.Add(directBlock with{});After(obs);
+Check(Finish(obs,fixture.Wire) is not null,"direct stun-block addition admitted");
 var damage = Leaf(kSpellEffects.kDamage);
 fixture = Fixture(damage);
 var ward1 = Leaf(kSpellEffects.kModifyIncomingDamage, -70);
@@ -213,7 +227,7 @@ Check(PathOf(Parse(Finish(obs, fixture.Wire)).GetProperty("effects")[0]).Sequenc
 conditional.m_effectTarget = kEffectTarget.kFriendlyTeam;
 Check(Begin(Fixture(conditional).Action) is null, "repeated target conditional excluded");
 Check(Begin(Fixture(new RandomPerTargetSpellEffect { m_effectList = [a] }).Action) is null, "per-target random excluded");
-Check(Begin(Fixture(new RandomSpellEffect { m_effectList = [a, Leaf(kSpellEffects.kStun)] }).Action) is null,
+Check(Begin(Fixture(new RandomSpellEffect { m_effectList = [a, Leaf(kSpellEffects.kPolymorph)] }).Action) is null,
       "unsupported possible branch excluded");
 Check(Begin(Fixture(new EffectListSpellEffect { m_effectList = [a, a] }).Action) is null,
       "duplicate child identity excluded");

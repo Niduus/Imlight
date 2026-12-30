@@ -173,7 +173,7 @@ internal sealed class CombatObservation {
         children=[];
         if(e is null||e.m_chancePerTarget!=0)return TreeKind.Unsupported;
         if(e.GetType()==typeof(SpellEffect))
-            return (Supported.Contains(e.m_effectType)||e.m_effectType is kSpellEffects.kDamagePerTotalPipPower or kSpellEffects.kDamageOverTime or kSpellEffects.kHealOverTime or kSpellEffects.kDeferredDamage or kSpellEffects.kStealHealth or kSpellEffects.kDivideDamage)&&e.m_actNum>=0&&e.m_effectTarget is not (kEffectTarget.kGlobal or kEffectTarget.kSpell or kEffectTarget.kSpecificSpells)
+            return (Supported.Contains(e.m_effectType)||e.m_effectType is kSpellEffects.kDamagePerTotalPipPower or kSpellEffects.kDamageOverTime or kSpellEffects.kHealOverTime or kSpellEffects.kDeferredDamage or kSpellEffects.kStealHealth or kSpellEffects.kDivideDamage or kSpellEffects.kStun or kSpellEffects.kStunBlock)&&e.m_actNum>=0&&e.m_effectTarget is not (kEffectTarget.kGlobal or kEffectTarget.kSpell or kEffectTarget.kSpecificSpells)
                 ?TreeKind.Leaf:TreeKind.Unsupported;
         if(e.GetType()==typeof(RandomSpellEffect)&&e is RandomSpellEffect random)children=random.m_effectList?.ToArray()??[];
         else if(e.GetType()==typeof(VariableSpellEffect)&&e is VariableSpellEffect variable)children=variable.m_effectList?.ToArray()??[];
@@ -255,7 +255,15 @@ internal sealed class CombatObservation {
         // Stable references prove ordinary insertion/removal. A possible replacement or transfer,
         // or a change to unencoded absorb/DoT remaining amount, is not claimed by this first version.
         var removed=oldIds.Keys.Any(id=>!newIds.ContainsKey(id));var added=newIds.Keys.Any(id=>!oldIds.ContainsKey(id));
-        Require(!removed||!added);
+        // ApplyStunEffect removes a pre-existing block OR creates a new block
+        // independently for each target. Mixed slots are not a transfer.
+        if(removed&&added){
+            Require(kind=="kStun");
+            var removedBlocks=oldIds.Where(kv=>!newIds.ContainsKey(kv.Key)).Select(kv=>kv.Value).ToArray();
+            var addedBlocks=newIds.Where(kv=>!oldIds.ContainsKey(kv.Key)).Select(kv=>kv.Value).ToArray();
+            Require(removedBlocks.All(x=>x.Data.Kind=="kStunBlock")&&addedBlocks.All(x=>x.Data.Kind=="kStunBlock")&&
+                !removedBlocks.Select(x=>x.Slot).Intersect(addedBlocks.Select(x=>x.Slot)).Any());
+        }
         foreach(var (id,old) in oldIds)if(newIds.TryGetValue(id,out var current))Require(old.Slot==current.Slot&&old.Data.ParamPerRound==current.Data.ParamPerRound);
         var deltas=next.Where(kv=>!Same(_latest[kv.Key],kv.Value)).OrderBy(kv=>kv.Key).Select(kv=>new Delta(kv.Key,_latest[kv.Key],kv.Value)).ToArray();
         _frames.Add(new(_frames.Count,phase,path,act,kind,deltas));_latest=next;
