@@ -14,6 +14,8 @@ foreach(var bad in new[]{"0 4 "+nonce,$"{duel} 0 {nonce}",$"{duel} -4 {nonce}",$
  Check(!Wire.TryParse("bm-round-sync-v1 complete "+bad,out _),"reject "+bad);
 Check(Wire.Reserved("bm-round-sync-v1 bad")&&!Wire.Reserved("bm-round-sync-v10 bad"),"reserved namespace only");
 Check(Wire.ValidNonce(Wire.NewNonce()),"server nonce canonical");
+Check(Wire.IsServerControl(Wire.Ready)&&Wire.IsServerControl(Wire.Challenge(duel,4,nonce)),"exact non-announcement server controls");
+Check(!Wire.IsServerControl("bm-round-sync-v1 hello")&&!Wire.IsServerControl("bm-round-sync-v1 ready other")&&!Wire.IsServerControl("bm-round-sync-v1 round 01 4 "+nonce),"malformed or client controls remain ordinary announcements");
 var gate=new BloodMoonRoundReady<string>();
 gate.Capability("a",true);
 Check(!gate.Begin(duel,4,nonce,both,true),"legacy mixed roster excluded");

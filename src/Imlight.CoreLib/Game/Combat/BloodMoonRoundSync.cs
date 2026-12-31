@@ -29,6 +29,10 @@ internal static class BloodMoonRoundSyncWire {
            words[2]!=duel.ToString(CultureInfo.InvariantCulture)||words[3]!=round.ToString(CultureInfo.InvariantCulture)||!ValidNonce(words[4]))return false;
         request=new(Kind.Complete,duel,round,words[4]);return true;
     }
+    // Server transport controls are not announcement text: only the exact ready/challenge grammar qualifies.
+    internal static bool IsServerControl(string text) => text==Ready ||
+        (text?.StartsWith(Prefix+" round ",StringComparison.Ordinal)==true &&
+         TryParse(Prefix+" complete "+text[(Prefix.Length+7)..],out var request) && request.Kind==Kind.Complete);
     internal static string Challenge(ulong duel,int round,string nonce)=>
         string.Create(CultureInfo.InvariantCulture,$"{Prefix} round {duel} {round} {nonce}");
     internal static string NewNonce() {

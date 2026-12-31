@@ -126,7 +126,7 @@ internal class CommandService(SessionActor sessionActor) : MessageService(sessio
 
     [MessageHandler(typeof(GAME_5_PROTOCOL.MSG_COMMAND))]
     private void ReceiveCommand(GAME_5_PROTOCOL.MSG_COMMAND message) {
-        var command = message.Command.ToString();
+        string command = message.Command;
         // Private feature negotiation is neither chat nor a privileged/admin command.
         // Never send malformed reserved messages to the generic command dispatcher.
         if(BloodMoonRoundSyncWire.Reserved(command)) {
