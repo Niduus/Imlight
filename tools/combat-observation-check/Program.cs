@@ -103,6 +103,49 @@ if(healthMode){
         "real HealParticipant hook retains requested amount and actual capped HP, cost frame empty");
     return;
 }
+if(!disabled){
+var removal=Leaf(kSpellEffects.kRemoveWard,1,0);
+var removeFixture=Fixture(removal);
+var oldestWard=Leaf(kSpellEffects.kModifyIncomingDamage,-50,0);
+var latestWard=oldestWard with {m_enchantmentSpellTemplateID=79};
+var stunWard=Leaf(kSpellEffects.kStunBlock,1,0);
+removeFixture.Target.m_hangingEffects=[oldestWard,latestWard,stunWard];
+var removeObservation=Begin(removeFixture.Action);
+Check(removeObservation is not null,"actual explicit ward removal supported");
+Before(removeObservation,removal,0);
+var applicator=assembly.GetType("Imlight.CoreLib.Game.Combat.CombatEffectApplicator",true);
+// A fixture-only empty timing table keeps the actual removal method independent of server data/config.
+var timings=assembly.GetType("Imlight.CoreLib.Game.Spells.AnimationTimes",true);
+timings.GetField("s_state",Members).SetValue(null,timings.GetField("s_empty",Members).GetValue(null));
+applicator.GetMethod("ApplyRemoveWardEffect",Members).Invoke(null,[removal,new[]{removeFixture.Circles[1]}]);
+After(removeObservation);
+var removalReceipt=Parse(Finish(removeObservation,removeFixture.Wire));
+var explicitWardDelta=removalReceipt.GetProperty("effects")[0].GetProperty("participants")[0];
+var oldWards=explicitWardDelta.GetProperty("before").GetProperty("hanging");
+var newWards=explicitWardDelta.GetProperty("after").GetProperty("hanging");
+Check(newWards.GetArrayLength()==2&&oldWards[0].GetProperty("instance").GetUInt64()==newWards[0].GetProperty("instance").GetUInt64()&&oldWards[2].GetProperty("instance").GetUInt64()==newWards[1].GetProperty("instance").GetUInt64(),
+    "real Pierce-like removal takes only newest exact ward; identical template sibling and stun block retained");
+var protectedFixture=Fixture(removal);
+protectedFixture.Target.m_hangingEffects=[latestWard with{m_protected=true}];
+var protectionObservation=Begin(protectedFixture.Action);
+Before(protectionObservation,removal,0);
+protectedFixture.Target.m_hangingEffects[0]=protectedFixture.Target.m_hangingEffects[0] with {m_protected=false};
+After(protectionObservation);
+Check(protectedFixture.Target.m_hangingEffects.Count==1&&!protectedFixture.Target.m_hangingEffects[0].m_protected&&Finish(protectionObservation,protectedFixture.Wire) is null,
+    "controlled protection replacement is correctly not misreported as a removed ward");
+foreach(var (kind,hangingKind) in new[]{
+    (kSpellEffects.kRemoveCharm,kSpellEffects.kModifyOutgoingDamage),
+    (kSpellEffects.kRemoveOverTime,kSpellEffects.kDamageOverTime),
+    (kSpellEffects.kRemoveAura,kSpellEffects.kModifyIncomingDamage)}){
+    var root=Leaf(kind,1,0);var f=Fixture(root);
+    f.Target.m_hangingEffects=[Leaf(hangingKind,30,0)];
+    var ob=Begin(f.Action);Check(ob is not null,kind+" exact raw leaf admitted");
+    Before(ob,root,0);f.Target.m_hangingEffects=[];After(ob);
+    var observed=Parse(Finish(ob,f.Wire));
+    Check(observed.GetProperty("effects")[0].GetProperty("participants")[0].GetProperty("after").GetProperty("hanging").GetArrayLength()==0,
+        kind+" exact state delta retained (controlled input)");
+}
+}
 var leaf = Leaf();
 var fixture = Fixture(leaf);
 var obs = Begin(fixture.Action);
