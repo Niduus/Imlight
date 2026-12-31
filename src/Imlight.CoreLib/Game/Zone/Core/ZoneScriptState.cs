@@ -3,6 +3,7 @@ using System.Collections.Concurrent;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading;
+using Akka.Actor;
 using Imcodec.ObjectProperty.TypeCache;
 using Imlight.CoreLib.Shared.Packets;
 
@@ -48,6 +49,15 @@ public sealed class ZoneScriptState {
     private HashSet<string> _presenceCounters = new(StringComparer.OrdinalIgnoreCase);
     private int _fullPlayerCount;
     private volatile int _playerCount;
+    private volatile IActorRef[] _roundSyncPlayers = [];
+
+    // Immutable-by-convention snapshots published by the zone actor, never its mutable player set.
+    internal void PublishRoundSyncPlayers(IActorRef[] players) => _roundSyncPlayers = players;
+    internal bool MatchesRoundSyncPlayers(IActorRef[] participants) {
+        var players = _roundSyncPlayers;
+        return players.Length == participants.Length && participants.Distinct().Count() == participants.Length &&
+            participants.All(players.Contains);
+    }
 
     /// <summary>
     /// Makes the zone's pads work for a smaller group than the zone is made for (a raid, Game/Raids). The presence

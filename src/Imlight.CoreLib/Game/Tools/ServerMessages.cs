@@ -26,6 +26,7 @@ using System.Threading;
 using Imcodec.MessageLayer;
 using Imcodec.MessageLayer.Generated;
 using Imlight.Common;
+using Imlight.CoreLib.Game.Combat;
 
 namespace Imlight.CoreLib.Game.Tools;
 
@@ -80,6 +81,8 @@ internal static class ServerMessages {
     /// <summary>The message as the Manager wants it sent, or null when it is turned off.</summary>
     internal static IMessage Apply(EXTENDEDBASE_2_PROTOCOL.MSG_SERVERMESSAGE message) {
         string text = message.Message.ToString();
+        // A negotiated private machine-to-machine control is not a configurable human announcement.
+        if (message.Modal == 0 && BloodMoonRoundSyncWire.IsServerControl(text)) return message;
         try {
             var shown = Apply(text);
             if (shown is null) {

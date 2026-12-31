@@ -154,7 +154,11 @@ internal sealed partial class CombatDuelComponent {
            + (_isActive && SubCircles is not null ? SubCircles.Count(c => c is { Occupied: true, IsHumanPlayer: true } && c.OccupiedTeam == side) : 0);
 
     public override void OnPlayerLeave(IActorRef playerActor, ulong id)
-        => DuelCircleLeave(playerActor);
+    {
+        _roundReady.Capability(playerActor, false);
+        _roundReady.Invalidate();
+        DuelCircleLeave(playerActor);
+    }
 
     private void DuelCircleLeave(IActorRef playerActor) {
         _mustStepOff.Remove(playerActor);

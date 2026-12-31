@@ -137,6 +137,12 @@ public sealed class COMBAT_106_PROTOCOL : IServerProtocol {
         public byte MessageOrder => 12;
         public byte ServiceID => 106;
 
+        // The same sigil and even the same PvP round can execute more than once. A
+        // canceled timer already in a mailbox cannot resolve a later execution.
+        public ulong DuelId;
+        public int Round;
+        public long Generation;
+
     }
 
     public sealed class MSG_QUERYCREATURESTATS : IServerMessage {
@@ -495,6 +501,23 @@ public sealed class COMBAT_106_PROTOCOL : IServerProtocol {
         public uint Subcircle;
         public IActorRef Actor;
 
+    }
+
+    // Internal only: CommandService authenticates the current session before forwarding
+    // the reserved command to CombatService, which supplies the actual session actor.
+    internal sealed class MSG_CLIENTROUNDSYNC : IServerMessage {
+        public byte MessageOrder => 40;
+        public byte ServiceID => 106;
+        public IActorRef Actor;
+        public BloodMoonRoundSyncWire.Request Request;
+    }
+
+    internal sealed class MSG_DUELROUNDSYNC : IServerMessage {
+        public byte MessageOrder => 41;
+        public byte ServiceID => 106;
+        public IActorRef Actor;
+        public bool Capability;
+        public BloodMoonRoundSyncWire.Request Request;
     }
 
 }

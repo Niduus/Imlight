@@ -52,6 +52,7 @@ using Imcodec.ObjectProperty.TypeCache;
 using Imlight.Common;
 using Imlight.CoreLib.Game.DropTables;
 using Imlight.CoreLib.Game.Pet;
+using Imlight.CoreLib.Game.Combat;
 using Imlight.CoreLib.Shared.Items;
 using Imlight.CoreLib.Shared.Networking;
 using Imlight.CoreLib.Shared.Packets;
@@ -81,6 +82,8 @@ internal class CombatService(SessionActor sessionActor) : MessageService(session
     );
 
     private IActorRef _currentDuelActor;
+    private bool _bloodMoonRoundSync;
+    private static bool RoundSyncEnabled => ConfigurationManager.GetValue("Battle.BloodMoonRoundSync",false);
     private bool _cheatInstantCinematics;
     private bool _cheatNoFizzle;
     private ulong _cachedMountId;
@@ -96,6 +99,8 @@ internal class CombatService(SessionActor sessionActor) : MessageService(session
     [MessageHandler(typeof(COMBAT_106_PROTOCOL.MSG_ACTORADDEDTODUEL))]
     private void RecieveDuelAdd(COMBAT_106_PROTOCOL.MSG_ACTORADDEDTODUEL message) {
         _currentDuelActor = message.DuelActor;
+        if(_bloodMoonRoundSync&&RoundSyncEnabled)
+            TellDuelRoundSync(new BloodMoonRoundSyncWire.Request(BloodMoonRoundSyncWire.Kind.Hello),true);
 
         if (_cheatInstantCinematics) {
             _currentDuelActor.Tell(new COMBAT_106_PROTOCOL.MSG_CHEATINSTANTCINEMATICS {
@@ -131,6 +136,28 @@ internal class CombatService(SessionActor sessionActor) : MessageService(session
         var orientation = (byte) (orientationDegrees / 360 * 256);
         wizard.SetPersistentOrientation(orientation);
     }
+
+    [MessageHandler(typeof(COMBAT_106_PROTOCOL.MSG_CLIENTROUNDSYNC))]
+    private void ReceiveRoundSyncCommand(COMBAT_106_PROTOCOL.MSG_CLIENTROUNDSYNC message) {
+        if(message.Actor!=SessionActor.ActorRef||!SessionActor.SessionValid||SessionActor.IsHeadless||GetActiveWizard() is null||
+           GetActiveGameObject() is null||GetActiveAccount() is null)return;
+        var request=message.Request;
+        if(request.Kind==BloodMoonRoundSyncWire.Kind.Off||!RoundSyncEnabled){
+            _bloodMoonRoundSync=false;
+            TellDuelRoundSync(new BloodMoonRoundSyncWire.Request(BloodMoonRoundSyncWire.Kind.Off),false);
+            return;
+        }
+        if(request.Kind==BloodMoonRoundSyncWire.Kind.Hello){
+            _bloodMoonRoundSync=true;
+            TellDuelRoundSync(request,true);
+            InformGameClient(BloodMoonRoundSyncWire.Ready);
+        }else if(_bloodMoonRoundSync&&request.Kind==BloodMoonRoundSyncWire.Kind.Complete){
+            TellDuelRoundSync(request,true);
+        }
+    }
+
+    private void TellDuelRoundSync(BloodMoonRoundSyncWire.Request request,bool capability) =>
+        _currentDuelActor?.Tell(new COMBAT_106_PROTOCOL.MSG_DUELROUNDSYNC {Actor=SessionActor.ActorRef,Capability=capability,Request=request},SessionActor.ActorRef);
 
     // Turning back from the pet look resets the game's own walking state, which let a wizard who came into a battle as
     // their pet walk off their circle. The game is told again to walk to the circle and stand there, after the switch.
