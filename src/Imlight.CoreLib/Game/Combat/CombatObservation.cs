@@ -73,6 +73,137 @@ internal sealed class CombatObservation {
             list.Add(new(owner._frames.Count,new(slot,kind,amount,before,after)));
         }catch(Exception){owner.Invalidate();}
     }
+    // Independent opt-in own-turn observations. The duration can tick on a pass, fizzle or
+    // unsupported spell, before the spell's recursive observer exists. Keep the existing
+    // BMOBS1/v2 envelope and activation signatures untouched.
+    internal sealed record PeriodicEvent(int Sequence,ulong Instance,uint Spell,uint Enchantment,int Source,
+        string Kind,string School,string Disposition,int RoundsBefore,int RoundsAfter,bool Removed,
+        int RawAmount,int Amount,int Before,int After);
+    internal sealed record PeriodicPending(SpellEffect Effect,ulong Instance,int Rounds,int RawAmount,int Before) {
+        internal int? Requested,After;
+    }
+    internal sealed class PeriodicBatch(CombatDuelSubCircle holder,ulong duel,int round) {
+        internal readonly CombatDuelSubCircle Holder=holder;
+        internal readonly ulong Duel=duel;
+        internal readonly int Round=round;
+        internal readonly List<PeriodicEvent> Events=[];
+        internal PeriodicPending Pending;
+        internal bool Valid=true;
+    }
+    private sealed record PeriodicBinding(PeriodicBatch Batch,CombatAction Action);
+    private static class PeriodicStore {
+        [ThreadStatic] internal static PeriodicBatch Active;
+        internal static readonly ConditionalWeakTable<CombatActionListObj,List<PeriodicBinding>> Bound=new();
+    }
+    private sealed class PeriodicActivation : IDisposable {
+        private readonly PeriodicBatch _old;
+        internal PeriodicActivation(PeriodicBatch batch){_old=PeriodicStore.Active;PeriodicStore.Active=batch;}
+        public void Dispose()=>PeriodicStore.Active=_old;
+    }
+    internal static PeriodicBatch TryBeginPeriodic(CombatDuelSubCircle holder,ulong duel,int round) {
+        if(!Enabled||!HealthStore.Enabled||ProcessBinding is null)return null;
+        try {
+            if(holder is null||holder.SlotIndex is <0 or >=32||duel==0||round<0)return null;
+            return new(holder,duel,round);
+        }catch(Exception){return null;}
+    }
+    internal static IDisposable ActivatePeriodic(PeriodicBatch batch)=>batch is null&&PeriodicStore.Active is null?null:new PeriodicActivation(batch);
+    internal static void AbortPeriodic()=>InvalidatePeriodic(PeriodicStore.Active);
+    private static void InvalidatePeriodic(PeriodicBatch batch){if(batch is not null){batch.Valid=false;batch.Pending=null;}}
+    internal static void BeginPeriodicTick(CombatDuelSubCircle holder,SpellEffect effect){
+        var batch=PeriodicStore.Active;if(batch is not {Valid:true})return;
+        try{
+            Require(ReferenceEquals(holder,batch.Holder)&&effect is not null&&batch.Pending is null);
+            var kind=effect.m_effectType;
+            // No activation for a deferred countdown or the existing post-death HOT removal.
+            if(kind==kSpellEffects.kDeferredDamage&&effect.m_numRounds>1||kind==kSpellEffects.kHealOverTime&&!holder.IsAlive)return;
+            if(kind is not (kSpellEffects.kDamageOverTime or kSpellEffects.kDeferredDamage or kSpellEffects.kHealOverTime))return;
+            Require(effect.m_numRounds>0&&effect.m_paramPerRound>=0&&effect.m_spellTemplateID>0&&
+                holder._hangingEffects.Any(e=>ReferenceEquals(e,effect))&&batch.Events.Count<64);
+            var before=holder.ParticipantGameStats?.m_currentHitpoints??-1;
+            Require(before>=0&&(batch.Events.Count==0||batch.Events[^1].After==before));
+            var id=s_instances.GetValue(effect,_=>new InstanceId((ulong)Interlocked.Increment(ref s_nextInstance))).Value;
+            Require(id>0&&batch.Events.All(e=>e.Instance!=id));
+            batch.Pending=new(effect,id,effect.m_numRounds,effect.m_paramPerRound,before);
+        }catch(Exception){InvalidatePeriodic(batch);}
+    }
+    internal static bool PeriodicHealthActive(CombatDuelSubCircle holder,SpellEffect effect){
+        var b=PeriodicStore.Active;
+        return b is {Valid:true,Pending:{ } tick}&&ReferenceEquals(b.Holder,holder)&&ReferenceEquals(tick.Effect,effect);
+    }
+    internal static void RecordPeriodicHealth(CombatDuelSubCircle holder,SpellEffect effect,int requested,int before,int after){
+        var batch=PeriodicStore.Active;if(batch is not {Valid:true})return;
+        try{
+            Require(PeriodicHealthActive(holder,effect));var tick=batch.Pending;
+            Require(tick.Requested is null&&before==tick.Before&&requested>=0&&after>=0&&
+                Math.Abs((long)after-before)<=requested&&
+                (effect.m_effectType==kSpellEffects.kHealOverTime?after>=before:after<=before));
+            tick.Requested=requested;tick.After=after;
+        }catch(Exception){InvalidatePeriodic(batch);}
+    }
+    internal static void FinishPeriodicTick(CombatDuelSubCircle holder,SpellEffect effect){
+        var batch=PeriodicStore.Active;if(batch is not {Valid:true,Pending:{ } tick})return;
+        try{
+            Require(ReferenceEquals(holder,batch.Holder)&&ReferenceEquals(effect,tick.Effect)&&tick.Requested.HasValue&&tick.After.HasValue&&
+                holder.ParticipantGameStats?.m_currentHitpoints==tick.After.Value&&effect.m_numRounds==tick.Rounds-1);
+            var removed=!holder._hangingEffects.Any(e=>ReferenceEquals(e,effect));
+            Require(removed==(effect.m_numRounds==0));
+            var school=(string)effect.m_sDamageType??"";var disposition=effect.m_disposition.ToString();var source=CombatCharms.SourceOf(effect);
+            Require(school.Length<=80&&school.All(c=>c is >= ' ' and <= '~')&&source is >=0 and <=2&&
+                disposition is "kBoth" or "kBeneficial" or "kHarmful");
+            batch.Events.Add(new(batch.Events.Count,tick.Instance,effect.m_spellTemplateID,effect.m_enchantmentSpellTemplateID,source,
+                effect.m_effectType.ToString(),school,disposition,tick.Rounds,effect.m_numRounds,removed,tick.RawAmount,tick.Requested.Value,tick.Before,tick.After.Value));
+            batch.Pending=null;
+        }catch(Exception){InvalidatePeriodic(batch);}
+    }
+    // The direct own-turn action is appended only AFTER tick-triggered cheats. Its object
+    // identity survives later announcement insertions. Bind exact final wire ordinal at publish.
+    private sealed class PeriodicActionBind(PeriodicBatch batch,CombatActionListObj list,int index):IDisposable {
+        public void Dispose(){
+            try{
+                if(batch is not {Valid:true,Pending:null}||batch.Events.Count==0)return;
+                Require(index>=0&&list.m_actionList.Count==index+1);
+                var action=list.m_actionList[index];
+                Require(action is not null&&action.m_spellCaster==batch.Holder.SlotIndex&&
+                    list.m_actionList.Count(a=>ReferenceEquals(a,action))==1);
+                var bound=PeriodicStore.Bound.GetValue(list,_=>[]);
+                Require(bound.Count<1024&&bound.All(b=>!ReferenceEquals(b.Action,action)));
+                bound.Add(new(batch,action));
+            }catch(Exception){InvalidatePeriodic(batch);}
+        }
+    }
+    internal static IDisposable BindPeriodicAction(PeriodicBatch batch,CombatActionListObj list){
+        try {
+            return batch is {Valid:true,Pending:null}&&batch.Events.Count>0?new PeriodicActionBind(batch,list,list.m_actionList.Count):null;
+        }catch(Exception){InvalidatePeriodic(batch);return null;}
+    }
+    // A distinct marker, so old consumers continue to parse BMOBS1(v1/v2) unchanged.
+    // No original casting slot is invented: SpellEffect retains the card and source type,
+    // not the ordinary caster; holder is the exact participant whose own turn ticked.
+    internal static string[] BuildPeriodicReceipts(CombatActionListObj list){
+        if(!PeriodicStore.Bound.TryGetValue(list,out var bindings))return [];
+        PeriodicStore.Bound.Remove(list);
+        try{
+            Require(list.m_actionList.Count<1024&&bindings.Count<1024&&ProcessBinding is not null);
+            var receipts=new List<(int Ordinal,string Json)>();
+            foreach(var binding in bindings){
+                var batch=binding.Batch;
+                if(!batch.Valid)continue;
+                var indexes=Enumerable.Range(0,list.m_actionList.Count).Where(i=>ReferenceEquals(list.m_actionList[i],binding.Action)).ToArray();
+                Require(indexes.Length==1&&binding.Action.m_spellCaster==batch.Holder.SlotIndex&&receipts.All(x=>x.Ordinal!=indexes[0]));
+                var json=JsonSerializer.Serialize(new {Version=1,Session,ProcessId=ProcessBinding.Id,ProcessStartUtcTicks=ProcessBinding.StartUtcTicks,
+                    batch.Duel,batch.Round,Ordinal=indexes[0],Holder=batch.Holder.SlotIndex,Spell=binding.Action.m_spell?.m_templateID??0,
+                    Complete=true,Ticks=batch.Events.ToArray()},JsonOptions);
+                Require(Encoding.UTF8.GetByteCount(json)<MaxBytes-200);
+                receipts.Add((indexes[0],json));
+            }
+            return receipts.OrderBy(x=>x.Ordinal).Select(x=>x.Json).ToArray();
+        }catch(Exception){return [];}
+    }
+    internal static void PublishPeriodic(CombatActionListObj list){
+        try{foreach(var json in BuildPeriodicReceipts(list))Logger.Debug("BMOBST1 {0}",Logger.Args(json));}catch(Exception){}
+    }
+
     private string SerializeReceipt(Envelope envelope){
         if(!HealthStore.Enabled)return JsonSerializer.Serialize(envelope,JsonOptions);
         var events=HealthStore.Events.TryGetValue(this,out var list)?list:[];

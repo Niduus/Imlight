@@ -772,7 +772,10 @@ internal static class CombatEffectApplicator {
         wards = CombatWards.GetWardsBySchool([.. wards], overTime.m_sDamageType, out _);
         damage = CombatWards.GetIncomingDamageFromWards(wards, damage);
         damage = CapDamage(target, damage);
-        target.DamageParticipant(Math.Max(0, damage));
+        var amount=Math.Max(0,damage);
+        var before=CombatObservation.PeriodicHealthActive(target,overTime)?target.ParticipantGameStats?.m_currentHitpoints??-1:-1;
+        target.DamageParticipant(amount);
+        if(before>=0)CombatObservation.RecordPeriodicHealth(target,overTime,amount,before,target.ParticipantGameStats?.m_currentHitpoints??-1);
         CombatWards.Consume(target, wards);
 
         return wards.Count;

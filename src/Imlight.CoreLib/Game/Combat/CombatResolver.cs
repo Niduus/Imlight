@@ -180,6 +180,7 @@ public partial class CombatResolver(Duel duel, CombatDuelSubCircle[] actorSubCir
         cinematicTime += announced;
         TimeHealthBeats(announced, instant: cinematicTime <= 0 || _subCircles[0]._duelActor.CheatInstantCinematics);
         ApplyCastLooks(combatActionListObj);
+        CombatObservation.PublishPeriodic(combatActionListObj);
 
         return cinematicTime;
     }
@@ -1366,8 +1367,12 @@ public partial class CombatResolver(Duel duel, CombatDuelSubCircle[] actorSubCir
 
             // We want to invoke the overtime effects after we check for death.
             // This is because the overtime effects can kill a participant, and we want to see the animation.
-            cinematicTime += InvokeOverTimeEffects(action.SpellCaster);
+            var periodic=CombatObservation.TryBeginPeriodic(action.SpellCaster,_duel.m_duelID.Full,(int)_duel.m_roundNum);
+            using(CombatObservation.ActivatePeriodic(periodic)) {
+                cinematicTime += InvokeOverTimeEffects(action.SpellCaster);
+            }
             cinematicTime += OverTimeTickCheats(action.SpellCaster, combatActionList, cinematicTimeSoFar + cinematicTime);
+            using var periodicBinding=CombatObservation.BindPeriodicAction(periodic,combatActionList);
 
             // A null spell indicates the caster is passing their turn.
             if (action.Spell is null || action.SelectedTarget is null) {
@@ -1583,6 +1588,7 @@ public partial class CombatResolver(Duel duel, CombatDuelSubCircle[] actorSubCir
             var auras = caster._hangingEffects.Where(CombatRequirements.IsAura).ToList();
 
             foreach (var effect in overTime) {
+                CombatObservation.BeginPeriodicTick(caster,effect);
                 switch (effect.m_effectType) {
                     case kSpellEffects.kDamageOverTime: {
                         cinematicTime += OVER_TIME_ACTIVATION_TIME;
@@ -1609,7 +1615,9 @@ public partial class CombatResolver(Duel duel, CombatDuelSubCircle[] actorSubCir
                         }
 
                         cinematicTime += OVER_TIME_ACTIVATION_TIME;
+                        var before=CombatObservation.PeriodicHealthActive(caster,effect)?caster.ParticipantGameStats?.m_currentHitpoints??-1:-1;
                         caster.HealParticipant(effect.m_paramPerRound);
+                        if(before>=0)CombatObservation.RecordPeriodicHealth(caster,effect,effect.m_paramPerRound,before,caster.ParticipantGameStats?.m_currentHitpoints??-1);
                         _ticked.Add(effect);
                         break;
                 }
@@ -1618,6 +1626,7 @@ public partial class CombatResolver(Duel duel, CombatDuelSubCircle[] actorSubCir
                 if (effect.m_numRounds <= 0) {
                     CombatCharms.RemoveExact(caster._hangingEffects, [effect]);
                 }
+                CombatObservation.FinishPeriodicTick(caster,effect);
             }
 
             // Auras (Fortify, Amplify, Infallible...) last their rounds and then go (they were used up on the first hit).
@@ -1629,6 +1638,7 @@ public partial class CombatResolver(Duel duel, CombatDuelSubCircle[] actorSubCir
             }
         }
         catch (Exception ex) {
+            CombatObservation.AbortPeriodic();
             Logger.Error("Duel {0} | Slot {1} | Over time effects failed: {2}",
                 Logger.Args(_duel.m_duelID.Full, caster.SlotIndex, ex));
         }
