@@ -79,6 +79,12 @@ internal static class CombatEffectApplicator {
         kSpellEffects.kCloakedCharm, kSpellEffects.kCloakedWard, kSpellEffects.kCloakedWardNoRemove,
     ];
 
+    // These effects add a status to a participant. They cannot apply to a defeated target.
+    // Direct heals and afterlives intentionally stay out: their revive semantics are separate.
+    internal static bool RequiresLivingStatusTarget(kSpellEffects type) =>
+        s_hangingEffects.Contains(type) || type is kSpellEffects.kDamageOverTime or kSpellEffects.kDeferredDamage
+        or kSpellEffects.kHealOverTime or kSpellEffects.kStun;
+
     // Effect types that are handled elsewhere (the duel, the AI, the enchanting of a card) and need nothing here.
     private static readonly HashSet<kSpellEffects> s_handledElsewhere = [
         kSpellEffects.kPacify, kSpellEffects.kTaunt, kSpellEffects.kModifyHate, kSpellEffects.kPolymorph,
@@ -930,7 +936,7 @@ internal static class CombatEffectApplicator {
     private static void ApplyHangingEffect(SpellEffect effect, CombatDuelSubCircle[] targets, uint spellTemplateId) {
         var id = spellTemplateId != 0 ? spellTemplateId : effect.m_spellTemplateID;
         foreach (var target in targets) {
-            if (target?._hangingEffects is not { } hanging) {
+            if (target is null || !target.IsAlive || target._hangingEffects is not { } hanging) {
                 continue;
             }
 

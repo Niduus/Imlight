@@ -435,6 +435,20 @@ internal static class CombatActionResolver {
         }
 
         var targets = Restrict(GetEffectTargets(chosenEffect, caster, selected), chosenEffect, only);
+        if (CombatEffectApplicator.RequiresLivingStatusTarget(chosenEffect.m_effectType)) {
+            // A direct selected target can have fallen in an earlier leaf of this very cast.
+            // Do not announce the effect, consume a charm, or assign a new status to its corpse.
+            if (targets.Length > 0) {
+                targets = [.. targets.Where(t => t.IsAlive)];
+                if (targets.Length == 0) return;
+            }
+            // Team selectors already omit defeated participants. If the cast has previously hit
+            // an occupant of the addressed team and no one now remains eligible, this status
+            // is an expected no-op, not a failed cast (or missing observation).
+            else if (cast.Worth && WasAddressedTeamDefeated(chosenEffect, cast, only)) {
+                return;
+            }
+        }
         if (targets.Length == 0) {
             cast.Notes.Add($"{chosenEffect.m_effectType} for {chosenEffect.m_effectTarget} found no target");
             return;
@@ -478,6 +492,19 @@ internal static class CombatActionResolver {
 
         cast.CinematicTime += CombatEffectApplicator.ApplyEffect(chosenEffect, [.. charms], caster, targets, 1f,
                                                                 cast.TemplateId);
+    }
+
+    private static bool WasAddressedTeamDefeated(SpellEffect effect, Cast cast, CombatDuelSubCircle only) {
+        var team = effect.m_effectTarget;
+        if (team is not (kEffectTarget.kEnemyTeam or kEffectTarget.kEnemyTeamAllAtOnce
+            or kEffectTarget.kFriendlyTeam or kEffectTarget.kFriendlyTeamAllAtOnce)) return false;
+        var caster = cast.Action.SpellCaster;
+        var prior = cast.CombatAction.m_targetSubcircleList;
+        if (prior is null || prior.Count == 0 || caster?._duelActor is null) return false;
+        var enemy = team is kEffectTarget.kEnemyTeam or kEffectTarget.kEnemyTeamAllAtOnce;
+        return caster._duelActor.ActiveSubCircles.Any(c => c is { Occupied: true, IsAlive: false }
+            && prior.Contains(c.SlotIndex) && (only is null || ReferenceEquals(c, only))
+            && (enemy ? c != caster && c.OccupiedTeam != caster.FightsFor : c.OccupiedTeam == caster.FightsFor));
     }
 
     /// <summary>
