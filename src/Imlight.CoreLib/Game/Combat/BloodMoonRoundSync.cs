@@ -75,6 +75,13 @@ internal sealed class BloodMoonRoundReady<T> where T:notnull {
         _completed=true;return true;
     }
     internal void EndExecution(){if(!_completed)Invalidate();}
-    internal bool CanShortenPlanning(ulong duel,int previousRound,IReadOnlyCollection<T> roster,bool eligible)=>
-        _completed&&duel==_duel&&previousRound==_round&&Matches(roster,eligible);
+    internal bool CanShortenPlanning(ulong duel,int previousRound,IReadOnlyCollection<T> roster,bool eligible) {
+        // The first round has no preceding animation to acknowledge. The ordinary join grace
+        // period has already finished before this check. Only a fully negotiated, eligible
+        // roster can skip the additional fixed planning pause, and the caller checks again
+        // immediately before opening the actual planning phase.
+        if(previousRound==0)return duel!=0&&eligible&&roster.Count>0&&
+            roster.Distinct().Count()==roster.Count&&roster.All(_capable.Contains);
+        return _completed&&duel==_duel&&previousRound==_round&&Matches(roster,eligible);
+    }
 }

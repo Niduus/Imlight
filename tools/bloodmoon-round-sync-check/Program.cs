@@ -18,6 +18,15 @@ Check(Wire.IsServerControl(Wire.Ready)&&Wire.IsServerControl(Wire.Challenge(duel
 Check(!Wire.IsServerControl("bm-round-sync-v1 hello")&&!Wire.IsServerControl("bm-round-sync-v1 ready other")&&!Wire.IsServerControl("bm-round-sync-v1 round 01 4 "+nonce),"malformed or client controls remain ordinary announcements");
 var gate=new BloodMoonRoundReady<string>();
 gate.Capability("a",true);
+Check(gate.CanShortenPlanning(duel,0,one,true),"negotiated first round can skip extra planning delay after normal grace");
+Check(!gate.CanShortenPlanning(duel,0,both,true),"first round mixed legacy roster retains delay");
+Check(!gate.CanShortenPlanning(duel,0,one,false),"first round disabled or ineligible retains delay");
+Check(!gate.CanShortenPlanning(duel,0,[],true)&&!gate.CanShortenPlanning(0,0,one,true),"first round requires real duel and participants");
+Check(!gate.CanShortenPlanning(duel,0,["a","a"],true),"first round duplicate actor roster rejected");
+Check(!gate.CanShortenPlanning(duel,1,one,true),"subsequent rounds still require exact completion");
+gate.Capability("a",false);
+Check(!gate.CanShortenPlanning(duel,0,one,true),"first round opt-out before timer fires restores original delay");
+gate.Capability("a",true);
 Check(!gate.Begin(duel,4,nonce,both,true),"legacy mixed roster excluded");
 Check(!gate.Begin(duel,4,nonce,one,false),"disabled, spectator, PvP, special or deferred eligibility excluded");
 gate.Capability("b",true);
