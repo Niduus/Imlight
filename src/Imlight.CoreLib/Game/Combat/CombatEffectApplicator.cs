@@ -317,7 +317,7 @@ internal static class CombatEffectApplicator {
                 cinematicTime += Remove(targets, t => OverTimes(t, effect.m_disposition), effect);
                 break;
             case kSpellEffects.kRemoveAura:
-                cinematicTime += Remove(targets, t => Auras(t, effect.m_disposition), effect);
+                cinematicTime += ApplyRemoveAuraEffect(effect, targets);
                 break;
             // The Devourer's Devour (and its End): the wizard sits out the rounds in between. The game hides them and
             // gives them no cards; the server passes for them so no one waits out the planning countdown.
@@ -856,6 +856,43 @@ internal static class CombatEffectApplicator {
             var going = Unprotected(target, effect, find(target).Take(HowMany(effect)));
             cinematicTime += going.Count * HANGING_EFFECT_CONSUME_TIME;
             CombatCharms.RemoveExact(target._hangingEffects, going);
+        }
+
+        return cinematicTime;
+    }
+
+    // An aura is a single spell, not a separate hanging effect for each stat it modifies.
+    private static float ApplyRemoveAuraEffect(SpellEffect effect, CombatDuelSubCircle[] targets) {
+        var cinematicTime = 0.0f;
+        foreach (var target in targets) {
+            var candidates = Auras(target, effect.m_disposition);
+            var all = Auras(target, kHangingDisposition.kBoth);
+            var chosen = new HashSet<SpellEffect>(ReferenceEqualityComparer.Instance);
+            var count = 0;
+            foreach (var candidate in candidates) {
+                if (chosen.Contains(candidate)) {
+                    continue;
+                }
+
+                if (count++ >= HowMany(effect)) {
+                    break;
+                }
+
+                // Unknown spell IDs have no reliable grouping identity.
+                var group = candidate.m_spellTemplateID == 0 ? [candidate] : all.Where(other =>
+                    other.m_spellTemplateID == candidate.m_spellTemplateID &&
+                    other.m_enchantmentSpellTemplateID == candidate.m_enchantmentSpellTemplateID &&
+                    CombatCharms.SourceOf(other) == CombatCharms.SourceOf(candidate)).ToList();
+                chosen.UnionWith(group);
+                var going = Unprotected(target, effect, group);
+                // Keep the aura intact when a protected component survives this removal.
+                if (going.Count != group.Count) {
+                    continue;
+                }
+
+                CombatCharms.RemoveExact(target._hangingEffects, going);
+                cinematicTime += HANGING_EFFECT_CONSUME_TIME;
+            }
         }
 
         return cinematicTime;
