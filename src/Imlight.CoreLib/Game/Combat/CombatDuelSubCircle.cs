@@ -1487,6 +1487,7 @@ public partial class CombatDuelSubCircle {
     }
 
     internal void DamageParticipant(int damage) {
+        var observedBefore=CombatObservation.HealthActive?ParticipantGameStats?.m_currentHitpoints??-1:-1;
         // If the participant is a player, update their health.
         if (_wizard is not null && !FightsWithCopy) {
             var currentHealth = ParticipantGameStats.m_currentHitpoints;
@@ -1511,6 +1512,7 @@ public partial class CombatDuelSubCircle {
         }
 
         NoteBeastHealth();
+        if(observedBefore>=0)CombatObservation.RecordHealth(SlotIndex,"damage",damage,observedBefore,ParticipantGameStats?.m_currentHitpoints??-1);
     }
 
     /// <summary>
@@ -1558,6 +1560,7 @@ public partial class CombatDuelSubCircle {
             return;
         }
 
+        var observedBefore=CombatObservation.HealthActive?ParticipantGameStats?.m_currentHitpoints??-1:-1;
         // If the participant is a player, update their health.
         if (_wizard is not null && !FightsWithCopy) {
             var currentHealth = ParticipantGameStats.m_currentHitpoints;
@@ -1582,6 +1585,7 @@ public partial class CombatDuelSubCircle {
         }
 
         NoteBeastHealth();
+        if(observedBefore>=0)CombatObservation.RecordHealth(SlotIndex,"heal",heal,observedBefore,ParticipantGameStats?.m_currentHitpoints??-1);
     }
 
     // [Battle] UnlimitedMana: spells cost no mana, and mana refills in the Commons.

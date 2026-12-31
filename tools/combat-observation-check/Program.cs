@@ -5,13 +5,16 @@ using System.Text.Json;
 using Imcodec.IO;
 using Imcodec.ObjectProperty.TypeCache;
 using Imlight.CoreLib.Game.Combat;
+using Imlight.CoreLib.Shared.Behaviors;
 
 // Run twice, in fresh processes: dotnet run --project tools/combat-observation-check
 // and dotnet run --project tools/combat-observation-check -- --disabled.
 // Real CoreLib/Imcodec fixture objects; no listener, server, game data, account or log needed.
 // State transitions are controlled test inputs. We test the observation contract, not damage math.
 var disabled = args is ["--disabled"];
-if (args.Length != 0 && !disabled) throw new ArgumentException("Expected no arguments or --disabled.");
+var healthMode=args is ["--health"];
+if (args.Length != 0 && !disabled && !healthMode) throw new ArgumentException("Expected no arguments, --disabled or --health.");
+Environment.SetEnvironmentVariable("IMLIGHT_BMOBS2",healthMode?"1":null);
 Environment.SetEnvironmentVariable("IMLIGHT_BMOBS1", disabled ? null : "1");
 
 const BindingFlags Members = BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance | BindingFlags.Static;
@@ -33,7 +36,7 @@ SpellEffect Leaf(kSpellEffects kind = kSpellEffects.kModifyPips, int amount = -1
     m_effectType = kind, m_effectParam = amount, m_spellTemplateID = 12345,
     m_disposition = kHangingDisposition.kBeneficial, m_sDamageType = new ByteString("Storm"), m_actNum = act,
 };
-(QueuedCombatAction Action, CombatAction Wire, CombatParticipant Caster, CombatParticipant Target) Fixture(params SpellEffect[] effects) {
+(QueuedCombatAction Action, CombatAction Wire, CombatParticipant Caster, CombatParticipant Target, CombatDuelSubCircle[] Circles) Fixture(params SpellEffect[] effects) {
     var duel = RuntimeHelpers.GetUninitializedObject(duelType);
     var circles = new CombatDuelSubCircle[2];
     var participants = new CombatParticipant[2];
@@ -53,7 +56,7 @@ SpellEffect Leaf(kSpellEffects kind = kSpellEffects.kModifyPips, int amount = -1
         SpellCaster = circles[0], Spell = new Spell { m_templateID = 12345 },
         SpellTemplate = new SpellTemplate { m_effects = [.. effects] },
     };
-    return (action, new CombatAction { m_spellCaster = 0, m_spell = action.Spell }, participants[0], participants[1]);
+    return (action, new CombatAction { m_spellCaster = 0, m_spell = action.Spell }, participants[0], participants[1], circles);
 }
 object Begin(QueuedCombatAction action, bool paid = false) =>
     Call("TryBegin", null, action, 1234UL, 7, 2, paid);
@@ -71,6 +74,35 @@ int Pip(JsonElement delta, string when, int index) =>
 int[] PathOf(JsonElement effect) =>
     effect.GetProperty("path").EnumerateArray().Select(p => p.GetInt32()).ToArray();
 
+ServerWizGameStats Stats(int hp,int max){
+    var stats=(ServerWizGameStats)RuntimeHelpers.GetUninitializedObject(typeof(ServerWizGameStats));
+    stats.m_currentHitpoints=hp;stats.m_baseHitpoints=max;return stats;
+}
+if(healthMode){
+    var dmg=Leaf(kSpellEffects.kDamage,400,1);var heal=Leaf(kSpellEffects.kHeal,200,2);
+    var hit=Fixture(dmg,heal);
+    Set(circleType,hit.Circles[0],"ParticipantGameStats",Stats(650,800));
+    Set(circleType,hit.Circles[1],"ParticipantGameStats",Stats(80,80));
+    var observe=Begin(hit.Action);
+    using((IDisposable)Call("Activate",null,observe)){
+        Before(observe,dmg,0);
+        circleType.GetMethod("DamageParticipant",Members).Invoke(hit.Circles[1],[400]);
+        After(observe);
+        Before(observe,heal,1);
+        circleType.GetMethod("HealParticipant",Members).Invoke(hit.Circles[0],[200]);
+        After(observe);
+    }
+    var v2=Parse(Finish(observe,hit.Wire));
+    var effects=v2.GetProperty("effects");
+    var damageEvent=effects[0].GetProperty("healthEvents")[0];var healed=effects[1].GetProperty("healthEvents")[0];
+    Check(v2.GetProperty("version").GetInt32()==2&&damageEvent.GetProperty("slot").GetInt32()==1&&damageEvent.GetProperty("kind").GetString()=="damage"&&
+        damageEvent.GetProperty("amount").GetInt32()==400&&damageEvent.GetProperty("before").GetInt32()==80&&damageEvent.GetProperty("after").GetInt32()==0,
+        "real creature DamageParticipant hook retains requested overkill and actual clamped HP");
+    Check(healed.GetProperty("slot").GetInt32()==0&&healed.GetProperty("kind").GetString()=="heal"&&healed.GetProperty("amount").GetInt32()==200&&
+        healed.GetProperty("before").GetInt32()==650&&healed.GetProperty("after").GetInt32()==800&&effects[2].GetProperty("healthEvents").GetArrayLength()==0,
+        "real HealParticipant hook retains requested amount and actual capped HP, cost frame empty");
+    return;
+}
 var leaf = Leaf();
 var fixture = Fixture(leaf);
 var obs = Begin(fixture.Action);

@@ -50,6 +50,40 @@ internal sealed class CombatObservation {
     private sealed record Frame(int Sequence,string Phase,int[] Path,int Act,string Kind,Delta[] Participants);
     private sealed record Envelope(int Version,Guid Session,int ProcessId,long ProcessStartUtcTicks,ulong Duel,int Round,int Ordinal,int Caster,uint Spell,bool Complete,Frame[] Effects);
 
+    // Optional v2 extension: preserve all existing v1 record/method signatures.
+    // Health events are scoped to the same real leaf, with requested overkill
+    // amount and actual clamped before/after state kept separately.
+    private sealed record HealthEvent(int Slot,string Kind,int Amount,int Before,int After);
+    private sealed record StoredHealth(int Sequence,HealthEvent Event);
+    private static class HealthStore {
+        internal static readonly bool Enabled=Environment.GetEnvironmentVariable("IMLIGHT_BMOBS2")=="1";
+        internal static readonly ConditionalWeakTable<CombatObservation,List<StoredHealth>> Events=new();
+    }
+    internal static bool HealthActive=>HealthStore.Enabled&&Active;
+    internal static void RecordHealth(int slot,string kind,int amount,int before,int after){
+        var owner=s_active;if(!HealthStore.Enabled||owner is not {_valid:true})return;
+        try{
+            Require(owner._path is not null&&owner._slots.ContainsKey(slot)&&kind is "damage" or "heal"&&
+                amount>=0&&before>=0&&after>=0&&Math.Abs((long)after-before)<=amount&&
+                (kind=="damage"?after<=before:after>=before));
+            var list=HealthStore.Events.GetValue(owner,_=>[]);
+            var prior=list.LastOrDefault(e=>e.Event.Slot==slot);
+            Require(list.Count<128&&list.Count(e=>e.Sequence==owner._frames.Count)<64&&
+                (prior is null||prior.Event.After==before));
+            list.Add(new(owner._frames.Count,new(slot,kind,amount,before,after)));
+        }catch(Exception){owner.Invalidate();}
+    }
+    private string SerializeReceipt(Envelope envelope){
+        if(!HealthStore.Enabled)return JsonSerializer.Serialize(envelope,JsonOptions);
+        var events=HealthStore.Events.TryGetValue(this,out var list)?list:[];
+        return JsonSerializer.Serialize(new {
+            Version=2,envelope.Session,envelope.ProcessId,envelope.ProcessStartUtcTicks,envelope.Duel,
+            envelope.Round,envelope.Ordinal,envelope.Caster,envelope.Spell,envelope.Complete,
+            Effects=envelope.Effects.Select(frame=>new{frame.Sequence,frame.Phase,frame.Path,frame.Act,frame.Kind,
+                frame.Participants,HealthEvents=events.Where(e=>e.Sequence==frame.Sequence).Select(e=>e.Event).ToArray()}).ToArray()
+        },JsonOptions);
+    }
+
     private readonly QueuedCombatAction _action;
     private readonly ulong _duel;
     private readonly int _round,_ordinal;
@@ -277,7 +311,7 @@ internal sealed class CombatObservation {
             // Capture actual end-of-cast removal, intercepts and pip expenditure after game logic did them.
             Add("cast-end",[],-1,"",Capture());
             var envelope=new Envelope(1,Session,ProcessBinding.Id,ProcessBinding.StartUtcTicks,_duel,_round,_ordinal,action.m_spellCaster,action.m_spell.m_templateID,true,_frames.ToArray());
-            var json=JsonSerializer.Serialize(envelope,JsonOptions);
+            var json=SerializeReceipt(envelope);
             _valid=false; // one complete receipt per accepted cast, never emit twice
             return Encoding.UTF8.GetByteCount(json)<MaxBytes-200?json:null;
         }catch(Exception){Invalidate();return null;}
