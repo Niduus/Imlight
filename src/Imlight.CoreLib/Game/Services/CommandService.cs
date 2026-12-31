@@ -43,6 +43,7 @@ using Akka.Actor;
 using Imlight.CoreLib.Shared.Packets;
 using Imlight.CoreLib.Shared.Networking;
 using Imlight.CoreLib.Game.Commands;
+using Imlight.CoreLib.Game.Combat;
 using Imlight.CoreLib.WizardData.Implementations;
 using Imlight.CoreLib.WizardData.Models.Player;
 using Imcodec.MessageLayer.Generated;
@@ -125,6 +126,16 @@ internal class CommandService(SessionActor sessionActor) : MessageService(sessio
 
     [MessageHandler(typeof(GAME_5_PROTOCOL.MSG_COMMAND))]
     private void ReceiveCommand(GAME_5_PROTOCOL.MSG_COMMAND message) {
+        var command = message.Command.ToString();
+        // Private feature negotiation is neither chat nor a privileged/admin command.
+        // Never send malformed reserved messages to the generic command dispatcher.
+        if(BloodMoonRoundSyncWire.Reserved(command)) {
+            if(SessionActor.SessionValid&&!SessionActor.IsHeadless&&GetActiveWizard() is not null&&
+               GetActiveGameObject() is not null&&GetActiveAccount() is not null&&
+               BloodMoonRoundSyncWire.TryParse(command,out var request))
+                TellOtherServices(new COMBAT_106_PROTOCOL.MSG_CLIENTROUNDSYNC {Actor=SessionActor.ActorRef,Request=request});
+            return;
+        }
         var coreObject = GetActiveGameObject();
         var wizard = GetActiveWizard();
         var account = GetActiveAccount();

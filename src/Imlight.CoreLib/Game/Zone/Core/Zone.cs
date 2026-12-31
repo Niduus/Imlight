@@ -580,6 +580,7 @@ public partial class Zone : ReceiveProtocolDispatcher, IWithTimers {
         _players.Add(message.PlayerActor);
         _everHadPlayer = true;
         ScriptState.PlayerCount = _players.Count;
+        ScriptState.PublishRoundSyncPlayers([.. _players]);
         NoteInstancedPlayer(message.PlayerActor, message.Wizard);
         NoteBattlegroundPlayerJoined(message.PlayerActor, message.Wizard);
         Timers.Cancel(IDLE_EXPIRE_TIMER);
@@ -647,6 +648,7 @@ public partial class Zone : ReceiveProtocolDispatcher, IWithTimers {
         NoteBattlegroundPlayerLeft(message.PlayerActor);
         _players.Remove(message.PlayerActor);
         ScriptState.PlayerCount = _players.Count;
+        ScriptState.PublishRoundSyncPlayers([.. _players]);
         if (_instancedCharIds.Remove(message.PlayerActor, out var charId)) {
             World.InstancedPlayers.Leave(charId, this);
             World.DungeonRecall.Left(ContainerOwnerId, charId);
@@ -1077,6 +1079,7 @@ public partial class Zone : ReceiveProtocolDispatcher, IWithTimers {
                 _players.Add(playerActor);
                 _everHadPlayer = true;
                 ScriptState.PlayerCount = _players.Count;
+                ScriptState.PublishRoundSyncPlayers([.. _players]);
                 NoteInstancedPlayer(playerActor, addPlayer.Wizard);
                 NoteBattlegroundPlayerJoined(playerActor, addPlayer.Wizard);
                 Timers.Cancel(IDLE_EXPIRE_TIMER);

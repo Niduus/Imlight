@@ -229,6 +229,8 @@ internal sealed partial class CombatDuelComponent(ZoneEntity entity)
             return;
         }
 
+        _roundReady.Invalidate();
+
         // Check if this player is in the duel. If they are, remove them from the duel.
         var subCircle = SubCircles.FirstOrDefault(x => x is not null && x.ParticipantActor == playerActor);
         if (subCircle is null) {
@@ -757,7 +759,7 @@ internal sealed partial class CombatDuelComponent(ZoneEntity entity)
 
         _tutorialDirector.OnNewRound(Duel.m_roundNum);
 
-        var delay = TimeSpan.FromSeconds(DUEL_NEW_ROUND_DELAY);
+        var delay = RoundSyncPlanningDelay();
         Timers.StartSingleTimer(PREPLANNING_TIME_KEY, new COMBAT_106_PROTOCOL.MSG_PLANNINGPHASEBEGIN(), delay);
     }
 
@@ -772,6 +774,9 @@ internal sealed partial class CombatDuelComponent(ZoneEntity entity)
 
             return;
         }
+
+        if (DelayPlanningForLegacyFallback()) return;
+        _roundReady.Invalidate();
 
         // Planning phase is when each participant notices their new stats and "plans" accordingly.
         Duel.m_duelPhase = kDuelPhase.kPhase_Planning;
@@ -1024,6 +1029,10 @@ internal sealed partial class CombatDuelComponent(ZoneEntity entity)
         // The hands the game holds now, before the round uses up its cards (see SendHandWith).
         var handsBeforeRound = SnapshotHands();
 
+        ++_roundResolutionGeneration;
+        _deferredSummonThisRound = false;
+        _endedWithRoundSync = false;
+
         // Determine how long the cinematics will take.
         var cinematicTimeInSeconds = CombatResolver.ApplyQueuedCombatActions(out var actions);
         // [Battle] AnimationExtraSeconds: more time on top of the estimate, for a slow PC (none with instant cinematics).
@@ -1052,10 +1061,10 @@ internal sealed partial class CombatDuelComponent(ZoneEntity entity)
             DuelID = SigilId,
             ActionData = buffer,
         };
-        ZoneBroadcast(msg);
+        SendRoundActions(msg, actions?.m_actionList?.Count > 0);
         ScheduleHealthGlobes();
 
-        Timers.StartSingleTimer(RESOUTION_TIME_KEY, new COMBAT_106_PROTOCOL.MSG_ROUNDRESOLUTION(), FirstRoundWait(actionExecutionTime));
+        Timers.StartSingleTimer(RESOUTION_TIME_KEY, RoundResolutionMessage(), FirstRoundWait(actionExecutionTime));
     }
 
     // [Battle] AnimationExtraSeconds: seconds added to every round's wait for its animations (0 to 10).
@@ -1118,13 +1127,13 @@ internal sealed partial class CombatDuelComponent(ZoneEntity entity)
 
                 if (state == GameLogWatch.State.NotWatching) {
                     // The game here is not in this battle: the estimate as before, and a look when it runs out.
-                    Timers.StartSingleTimer(RESOUTION_TIME_KEY, new COMBAT_106_PROTOCOL.MSG_ROUNDRESOLUTION(), _roundEstimateEnds - now);
+                    Timers.StartSingleTimer(RESOUTION_TIME_KEY, RoundResolutionMessage(), _roundEstimateEnds - now);
 
                     return true;
                 }
 
                 var next = _roundEstimateEnds - now < s_gameLogLookEvery ? _roundEstimateEnds - now : s_gameLogLookEvery;
-                Timers.StartSingleTimer(RESOUTION_TIME_KEY, new COMBAT_106_PROTOCOL.MSG_ROUNDRESOLUTION(), next);
+                Timers.StartSingleTimer(RESOUTION_TIME_KEY, RoundResolutionMessage(), next);
 
                 return true;
             }
@@ -1155,7 +1164,7 @@ internal sealed partial class CombatDuelComponent(ZoneEntity entity)
                     Logger.Args(SigilId, Duel.m_roundNum, GameLogWatch.MaxExtraSeconds));
             }
 
-            Timers.StartSingleTimer(RESOUTION_TIME_KEY, new COMBAT_106_PROTOCOL.MSG_ROUNDRESOLUTION(), s_gameLogLookEvery);
+            Timers.StartSingleTimer(RESOUTION_TIME_KEY, RoundResolutionMessage(), s_gameLogLookEvery);
 
             return true;
         }
@@ -1181,7 +1190,7 @@ internal sealed partial class CombatDuelComponent(ZoneEntity entity)
             _roundWait = null;
             Logger.Information("Duel {0} | Round {1} | animations done after {2:0.0} s (estimate {3:0.0} s, {4}{5}).",
                 Logger.Args(SigilId, wait.Round, (DateTime.UtcNow - wait.Sent).TotalSeconds, wait.Estimate,
-                    _endedWithGame ? "ended with the game" : _waitingForGameSince is null ? "by timer" : "waited for the game",
+                    _endedWithRoundSync ? "ended with Blood Moon clients" : _endedWithGame ? "ended with the game" : _waitingForGameSince is null ? "by timer" : "waited for the game",
                     s_animationExtraSeconds > 0 ? $", +{s_animationExtraSeconds:0.#} s extra" : ""));
         }
         catch (Exception e) {
@@ -1255,7 +1264,8 @@ internal sealed partial class CombatDuelComponent(ZoneEntity entity)
 
     [MessageHandler(typeof(COMBAT_106_PROTOCOL.MSG_ROUNDRESOLUTION))]
     private void ReceiveRoundResolution(COMBAT_106_PROTOCOL.MSG_ROUNDRESOLUTION message) {
-        if (!_isActive) {
+        if (!_isActive || Duel.m_duelPhase != kDuelPhase.kPhase_Execution ||
+            message.DuelId != SigilId || message.Round != Duel.m_roundNum || message.Generation != _roundResolutionGeneration) {
             return;
         }
 
@@ -1263,6 +1273,7 @@ internal sealed partial class CombatDuelComponent(ZoneEntity entity)
             return;
         }
 
+        _roundReady.EndExecution();
         LogRoundWaitOver();
 
         // Kick cheats: out once the round has played.
@@ -1463,6 +1474,7 @@ internal sealed partial class CombatDuelComponent(ZoneEntity entity)
             return;
         }
 
+        _roundReady.Capability(Sender, false);
         _pvp?.MarkDisconnected(Sender);
 
         // Handle this as if it were the flee action, without its mana cost: the wizard did not flee.
@@ -1537,6 +1549,8 @@ internal sealed partial class CombatDuelComponent(ZoneEntity entity)
     }
 
     private void InitializeDuel(Dictionary<IActorRef, CoreObject> startingParticipants) {
+        _roundReady.Reset();
+        _roundFastPlanningStartedUtc = null;
         Duel = CreateDuelWithDefaults();
         SubCircles = CreateDuelActorSubCircles(_sigilTemplate);
         CombatResolver = new Combat.CombatResolver(Duel, SubCircles);
@@ -1868,6 +1882,8 @@ internal sealed partial class CombatDuelComponent(ZoneEntity entity)
     };
 
     private void InitializePvPDuel(ZONE_102_PROTOCOL.MSG_STARTPVPMATCH message, PvPDuelRules rules) {
+        _roundReady.Reset();
+        _roundFastPlanningStartedUtc = null;
         Duel = CreateDuelWithPvPDefaults(rules, message.LeagueId);
         SubCircles = CreateDuelActorSubCircles(_sigilTemplate);
         CombatResolver = new Combat.CombatResolver(Duel, SubCircles);
@@ -2014,6 +2030,7 @@ internal sealed partial class CombatDuelComponent(ZoneEntity entity)
         }
 
         subCircle.AssignParticipant(actorRef, coreObject, isSummonedMinion, minionOwnerSubCircle);
+        if (subCircle.IsHumanPlayer) _roundReady.Invalidate();
 
         return true;
     }
@@ -2025,6 +2042,9 @@ internal sealed partial class CombatDuelComponent(ZoneEntity entity)
 
             return;
         }
+
+        _deferredSummonThisRound = true;
+        _roundReady.Invalidate();
 
         // Cinematics before this cast plus the summon animation: the minion appears mid-cast.
         var castOffset = CurrentActionCinematicOffsetSeconds;
@@ -3335,6 +3355,10 @@ internal sealed partial class CombatDuelComponent(ZoneEntity entity)
         }
 
         var actor = caster.ParticipantActor;
+        if (caster.IsHumanPlayer) {
+            _roundReady.Capability(actor, false);
+            _roundReady.Invalidate();
+        }
         var participantObjId = caster.ParticipantObject.m_globalID;
 
         // A wizard who logs out or drops keeps their pips for when they come back into this battle. Health already
@@ -3842,6 +3866,8 @@ internal sealed partial class CombatDuelComponent(ZoneEntity entity)
     }
 
     private void EndDuel() {
+        _roundReady.Reset();
+        _roundFastPlanningStartedUtc = null;
         if (IsPvPDuel) {
             EndPvPDuel();
 

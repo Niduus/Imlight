@@ -170,6 +170,7 @@ internal sealed partial class ManagerWindow : Window {
         ("Battle", "NoMobsJoinAfterKill", "No more monsters join a battle once an enemy in it is defeated", new() { OnContent = "On", OffContent = "Off" }),
         ("Battle", "ResetTimerWhenMobJoins", "Card timer starts over when a monster joins the battle", new() { OnContent = "On", OffContent = "Off" }),
         ("Battle", "FastAnimationTiming", "Shorter waits between turns, using animation times measured in the game (extra seconds under Settings, Battle)", new() { OnContent = "On", OffContent = "Off" }),
+        ("Battle", "BloodMoonRoundSync", "Blood Moon round sync: shorter waits only when every participant has opted in (ordinary solo/group PvE, no observers)", new() { OnContent = "On", OffContent = "Off" }),
         ("Battle", "FullPipConserve", "100% pip conserve (a half-used power pip always comes back)", new() { OnContent = "On", OffContent = "Off" }),
         ("Battle", "FullPipConversion", "100% pip conversion (with Pip Conversion gear, a spell's school always turns a normal pip into a power pip)", new() { OnContent = "On", OffContent = "Off" }),
         ("Battle", "NoPipsFromDaybreakerNightbringer", "Daybreaker and Nightbringer do not add pips to card", new() { OnContent = "On", OffContent = "Off" }),
