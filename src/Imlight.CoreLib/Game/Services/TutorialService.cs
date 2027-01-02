@@ -718,6 +718,11 @@ internal sealed class TutorialService(SessionActor sessionActor) : MessageServic
             return;
         }
 
+        // Character creation fills the base pools before the first starter gear is equipped.
+        // Preserve their full state through this one grant, without healing an existing
+        // injured wizard or a wizard returning to the tutorial.
+        var healthWasFull = wizard.GameStats.m_currentHitpoints >= wizard.GameStats.m_baseHitpoints;
+        var manaWasFull = wizard.GameStats.m_currentMana >= wizard.GameStats.m_baseMana;
         var grantedItems = templateIds.Length > 0 ? wizard.GrantStarterItems(templateIds) : [];
         // A batch of its own: the kit already fills most of the 16 items RavenDB saves at once.
         var adeptItems = new List<WizClientObjectItem>();
@@ -763,6 +768,15 @@ internal sealed class TutorialService(SessionActor sessionActor) : MessageServic
             catch (Exception ex) {
                 Logger.Error("Could not put Adept starter item {0} on {1}: {2}",
                     Logger.Args(item.m_templateID, wizard.PlayerNameBehavior.GetWizardName(), ex.Message));
+            }
+        }
+
+        if (grantedItems.Count > 0) {
+            if (healthWasFull && wizard.GameStats.m_currentHitpoints < wizard.GameStats.m_baseHitpoints) {
+                RefillHealth(wizard);
+            }
+            if (manaWasFull && wizard.GameStats.m_currentMana < wizard.GameStats.m_baseMana) {
+                RefillMana(wizard);
             }
         }
 
